@@ -3,11 +3,77 @@
   "2278": "Bản sao 100% của seq 2277 (cùng tiêu đề 'Cuộc chiến với Tu La Thù(3)'). Phần (4) có thể bị mất khỏi nguồn."
  },
  "label_typos": {
-  "1539": {"printed": 155, "likely": 1545},
-  "1540": {"printed": 1546, "likely": 1546}
+  "1539": {
+   "printed": 155,
+   "likely": 1545
+  },
+  "1540": {
+   "printed": 1546,
+   "likely": 1546
+  }
  },
  "notes": [
   "Trùng số in nhưng nội dung khác nhau (seq 323/324, 1368/1369, 1815/1816): hai chương thật, chỉ gõ nhầm số; dùng seq.",
-  "Chuỗi seq 2054-2056 là Thượng/Trung/Hạ của một chương (số in 2060, 2060, 2062)."
- ]
+  "Chuỗi seq 2054-2056 là Thượng/Trung/Hạ của một chương (số in 2060, 2060, 2062).",
+  "Các chỗ 'thiếu số in' 404, 428, 434, 505 KHÔNG phải chương mất mà là chương bị gộp vì tiêu đề gõ sai (xem merged_chapters). Giữ nguyên seq để không làm lệch tham chiếu của các lô đã trích xuất. Riêng seq 1270 gộp 4 chương với số in mâu thuẫn (xem mục 1270).",
+  "seq 430 (46-61KB) chỉ có một tiêu đề, agent đọc hết xác nhận là một chương rất dài liền mạch, không gộp."
+ ],
+ "merged_chapters": {
+  "401": {
+   "hidden_heading": "Chưong 404: Yêu Thi",
+   "file_line": 135,
+   "contains_printed": [
+    403,
+    404
+   ],
+   "note": "Tiêu đề thứ hai gõ sai chính tả nên script chia chương không nhận ra"
+  },
+  "424": {
+   "hidden_heading": "Ch428: Cực Âm tổ sư",
+   "file_line": 145,
+   "contains_printed": [
+    427,
+    428
+   ]
+  },
+  "429": {
+   "hidden_heading": "Chưong 434: Quỷ vụ di hài",
+   "file_line": 151,
+   "contains_printed": [
+    433,
+    434
+   ]
+  },
+  "499": {
+   "hidden_heading": "Chuơng 505: Hải uyên yêu thú",
+   "file_line": 115,
+   "contains_printed": [
+    504,
+    505
+   ]
+  },
+  "1270": {
+   "hidden_headings": [
+    {
+     "text": "Chươmg 1330: Chân Thiềm Dịch và Ngọc Thanh Đan",
+     "file_line": 137
+    },
+    {
+     "text": "Chương1331: Thiên Lôi Thành Mộc",
+     "file_line": 261
+    },
+    {
+     "text": "Chương1332: Lôi văn thần bí",
+     "file_line": 363
+    }
+   ],
+   "contains_printed": [
+    1277,
+    1330,
+    1331,
+    1332
+   ],
+   "note": "seq 1270 (in 1277, 37KB) gộp 4 chương; ba tiêu đề sau gõ sai chính tả (Chươmg / Chương1331 không có dấu cách) nên không bị tách. Số 1330-1332 trùng với số in của seq 1323-1325 nhưng NỘI DUNG KHÁC HẲN (0 đoạn trùng): nguồn tự mâu thuẫn, ba chương này có thể bị đánh số sai (có lẽ thuộc khoảng 1278-1280 gốc). Cần rà soát. Lô chứa seq 1270 CHƯA trích xuất lúc ghi."
+  }
+ }
 }

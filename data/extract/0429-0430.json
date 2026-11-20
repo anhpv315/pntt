@@ -1,0 +1,574 @@
+{
+ "batch": "0429-0430",
+ "chapters": [
+  {
+   "seq": 429,
+   "title": "Chương 433: Đề hồn + Chương 434: Quỷ vụ di hài (file gộp 2 chương)",
+   "summary": "Hàn Lập cùng Tử Linh tiên tử gặp Cát Lạp của Thiên Thai Đảo ở Hư Thiên Điện, Cát Lạp đề nghị liên thủ vượt ải. Người áo đen tu ma đạo từ chối, một mình xông vào quỷ vụ bằng linh thú Đề Hồn; ba người đi theo dấu. Giữa quỷ vụ họ thấy bạch cốt của Ngọc chân nhân, Cát Lạp nhận ra qua Ích Hỏa Bảo Y.",
+   "key_points": [
+    "Cát Lạp đề nghị liên thủ",
+    "Đề Hồn thú hút hồn quỷ, luyện bằng huyết tế tà pháp",
+    "Hàn Lập dùng kiếm khí Thanh Trúc Phong Vân kiếm (kèm Kim Lôi Trúc) hộ thể trong quỷ vụ",
+    "Thấy hài cốt Ngọc chân nhân, Kết đan sơ kỳ sắp trung kỳ, chết ở cửa ải đầu"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 430,
+   "title": "Chương 435: Quỷ vương",
+   "summary": "Cát Lạp bỏ cuộc quay về; Hàn Lập chôn hài cốt Ngọc chân nhân, lấy Ích Hỏa Bảo Y rồi cùng Tử Linh đi tiếp, nghe nàng kể về Hư Thiên Điện. Họ gặp người áo đen bị hai quỷ ảnh và hai Quỷ Dạ Xoa vây, Hàn Lập cứu hắn, rồi giao chiến với quỷ ảnh có khí linh yêu hổ và Phụ Linh thuật; Phệ Kim trùng ăn quỷ ảnh xám nhưng nó bị nuốt vào, hợp thể thành quái vật ba đầu.",
+   "key_points": [
+    "Cát Lạp rời đi",
+    "Hư Thiên Điện mở mỗi 300 năm, ba cửa ải",
+    "Hàn Lập cứu người áo đen bằng cách khiến quỷ ảnh lui",
+    "Khí linh yêu hổ, Phụ Linh thuật",
+    "Quái vật ba đầu bắt cự kiếm của Hàn Lập"
+   ],
+   "time_marker": "khoảng một bữa cơm đi đường"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Hàn Lập, Tử Linh tiên tử đã ở Hư Thiên Điện, vừa có thiếu nữ cười quyến rũ và lão giả Cát Lạp tới bắt chuyện",
+  "ends_mid_scene": true,
+  "ending_note": "Hàn Lập đang chiến đấu với quái vật ba đầu, vừa bắt kiếm quyết định mạo hiểm tốc chiến"
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn trưởng lão"
+   ],
+   "gender": "nam",
+   "race": "người",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "điềm tĩnh, không tin thiên mệnh",
+   "description": "Tu sĩ Kết đan sơ kỳ, trưởng lão Diệu Âm Môn, vào Hư Thiên Điện",
+   "identity_hints": [
+    "trưởng lão Diệu Âm Môn",
+    "tu Đại Diễn quyết, Thanh Nguyên Kiếm Quyết",
+    "có Phệ Kim trùng, Kim Lôi Trúc"
+   ],
+   "named": true,
+   "first_chapter": 429
+  },
+  {
+   "name": "Tử Linh tiên tử",
+   "aliases": [
+    "Tử Linh",
+    "thiếu nữ"
+   ],
+   "gender": "nữ",
+   "race": "người",
+   "origin": "Diệu Âm Môn",
+   "age_note": "",
+   "appearance": "không tuyệt sắc nhưng yểu điệu",
+   "personality": "thông tuệ, kiến thức rộng",
+   "description": "Tu sĩ Trúc Cơ kỳ của Diệu Âm Môn, đi cùng Hàn Lập; có công pháp tâm lãnh quỷ công",
+   "identity_hints": [
+    "Trúc Cơ kỳ",
+    "dùng bốn pháp khí viên châu và bia đá"
+   ],
+   "named": true,
+   "first_chapter": 429
+  },
+  {
+   "name": "Cát Lạp",
+   "aliases": [
+    "lão giả áo xám",
+    "Cát đạo hữu"
+   ],
+   "gender": "nam",
+   "race": "người",
+   "origin": "Thiên Thai Đảo",
+   "age_note": "tuổi đã lớn",
+   "appearance": "",
+   "personality": "khách khí, sợ chết",
+   "description": "Tu sĩ Kết đan sơ kỳ, dùng ô hồng sắc nhỏ, đến Hư Thiên Điện tìm Thọ Nguyên Quả, rút lui ở chương 430",
+   "identity_hints": [
+    "Thiên Thai Đảo",
+    "Kết đan sơ kỳ"
+   ],
+   "named": true,
+   "first_chapter": 429
+  },
+  {
+   "name": "người áo đen",
+   "aliases": [
+    "hắc y nhân",
+    "hắc bào nhân",
+    "tu sĩ ma đạo"
+   ],
+   "gender": "nam",
+   "race": "người",
+   "origin": "ma đạo",
+   "age_note": "",
+   "appearance": "che kín diện mạo",
+   "personality": "lạnh lùng, kiêu ngạo",
+   "description": "Tu sĩ ma đạo sở hữu Đề Hồn thú, phi chuỳ đỏ, gương đồng cổ",
+   "identity_hints": [
+    "có Đề Hồn thú",
+    "phi chuỳ đỏ ma hoả chùy"
+   ],
+   "named": false,
+   "first_chapter": 429
+  },
+  {
+   "name": "Ngọc chân nhân",
+   "aliases": [],
+   "gender": "nam",
+   "race": "người",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ Kết đan sơ kỳ sắp trung kỳ, dị linh căn băng, đã chết ở Hư Thiên Điện lần trước, hài cốt được Hàn Lập chôn",
+   "identity_hints": [
+    "mặc Ích Hỏa Bảo Y",
+    "tu băng hệ"
+   ],
+   "named": true,
+   "first_chapter": 429
+  },
+  {
+   "name": "Nam Cung Uyển",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "người",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "(chỉ được nhắc đến) từng lấy nguyên thần Mặc giao ở Huyết sắc cấm địa",
+   "identity_hints": [
+    "Huyết sắc cấm địa"
+   ],
+   "named": true,
+   "first_chapter": 430
+  },
+  {
+   "name": "quỷ ảnh đen",
+   "aliases": [
+    "bóng đen"
+   ],
+   "gender": "",
+   "race": "quỷ",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Quỷ có linh trí dùng lục châu Huyền Âm, sau nhập hổ khí linh thành quái vật",
+   "identity_hints": [
+    "lục châu Huyền Âm"
+   ],
+   "named": false,
+   "first_chapter": 430
+  },
+  {
+   "name": "quỷ ảnh xám",
+   "aliases": [
+    "bóng xám"
+   ],
+   "gender": "",
+   "race": "quỷ",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Quỷ am hiểu ẩn thân, bị Phệ Kim trùng cắn nuốt, sau bị quái vật nuốt vào",
+   "identity_hints": [
+    "ẩn thân hóa hình"
+   ],
+   "named": false,
+   "first_chapter": 430
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Đề Hồn",
+   "type": "linh thú",
+   "description": "Hầu nhỏ lông xanh, mũi lớn, tế luyện bằng bí thuật huyết tế",
+   "abilities": "hút hồn quỷ vào bụng luyện hóa",
+   "owner": "người áo đen",
+   "first_chapter": 429
+  },
+  {
+   "name": "Quỷ Dạ Xoa",
+   "type": "khác",
+   "description": "Cương thi lông xanh có sừng, cầm bạch cốt đoản xoa phun quỷ hoả",
+   "abilities": "không sợ Đề Hồn do có thân thể",
+   "owner": "",
+   "first_chapter": 430
+  },
+  {
+   "name": "Vĩ Ngô",
+   "type": "khác",
+   "description": "Quỷ hiếm có sừng, móng sắc, tương đương Trúc Cơ hậu kỳ",
+   "abilities": "phun quỷ hoả",
+   "owner": "",
+   "first_chapter": 430
+  },
+  {
+   "name": "Phệ Kim trùng",
+   "type": "linh trùng",
+   "description": "Trùng vàng nhạt, bảng Kỳ trùng",
+   "abilities": "ăn cả quỷ thể",
+   "owner": "Hàn Lập",
+   "first_chapter": 430
+  },
+  {
+   "name": "Mặc giao",
+   "type": "linh thú",
+   "description": "(chỉ được nhắc đến) giao long nhỏ",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 430
+  }
+ ],
+ "locations": [
+  {
+   "name": "Hư Thiên Điện",
+   "type": "mật điện",
+   "parent": "Loạn Tinh Hải",
+   "description": "Hạ xuống mỗi 300 năm, có ba cửa ải, nội điện có bảo vật",
+   "first_chapter": 429
+  },
+  {
+   "name": "Quỷ oan chi địa",
+   "type": "cửa ải",
+   "parent": "Hư Thiên Điện",
+   "description": "Cửa ải đầu đầy quỷ vụ",
+   "first_chapter": 430
+  },
+  {
+   "name": "Thiên Thai Đảo",
+   "type": "đảo",
+   "parent": "Loạn Tinh Hải",
+   "description": "Nơi Cát Lạp xuất thân",
+   "first_chapter": 429
+  },
+  {
+   "name": "Huyết sắc cấm địa",
+   "type": "",
+   "parent": "",
+   "description": "(chỉ được nhắc đến)",
+   "first_chapter": 430
+  }
+ ],
+ "factions": [
+  {
+   "name": "Diệu Âm Môn",
+   "type": "môn phái",
+   "leader": "",
+   "description": "Môn phái của Tử Linh, Hàn Lập là trưởng lão",
+   "first_chapter": 429
+  }
+ ],
+ "items": [
+  {
+   "name": "Ích Hỏa Bảo Y",
+   "type": "bảo y",
+   "grade": "",
+   "effects": "luyện từ băng tằm ti, lửa không tới gần",
+   "owner": "Hàn Lập",
+   "first_chapter": 429
+  },
+  {
+   "name": "Thanh Trúc Phong Vân kiếm",
+   "type": "phi kiếm",
+   "grade": "",
+   "effects": "hóa Thanh giao, hợp thành cự kiếm",
+   "owner": "Hàn Lập",
+   "first_chapter": 429
+  },
+  {
+   "name": "Kim Lôi Trúc",
+   "type": "linh vật",
+   "grade": "",
+   "effects": "khắc quỷ vụ",
+   "owner": "Hàn Lập",
+   "first_chapter": 429
+  },
+  {
+   "name": "Thọ Nguyên Quả",
+   "type": "linh quả",
+   "grade": "",
+   "effects": "",
+   "owner": "",
+   "first_chapter": 430
+  },
+  {
+   "name": "ma hoả chùy",
+   "type": "phi chuỳ",
+   "grade": "",
+   "effects": "phun hoả cầu lam",
+   "owner": "người áo đen",
+   "first_chapter": 430
+  },
+  {
+   "name": "quỷ châu xanh",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "phun Huyền Âm hàn khí, có khí linh yêu hổ",
+   "owner": "quỷ ảnh đen",
+   "first_chapter": 430
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Đại Diễn quyết",
+   "type": "công pháp",
+   "levels": "",
+   "effects": "ngưng thần định hồn",
+   "owner": "Hàn Lập",
+   "first_chapter": 429
+  },
+  {
+   "name": "Thanh Nguyên Kiếm Quyết",
+   "type": "kiếm quyết",
+   "levels": "",
+   "effects": "hộ thể kiếm thuẫn",
+   "owner": "Hàn Lập",
+   "first_chapter": 429
+  },
+  {
+   "name": "Phụ Linh thuật",
+   "type": "bí thuật",
+   "levels": "",
+   "effects": "nhập yêu thú, sinh thân thể mới, ước định sinh tử, hao tuổi thọ",
+   "owner": "quỷ ảnh đen",
+   "first_chapter": 430
+  },
+  {
+   "name": "tâm lãnh quỷ công",
+   "type": "công pháp",
+   "levels": "",
+   "effects": "nghịch máu huyết kẻ thấp hơn",
+   "owner": "Tử Linh tiên tử",
+   "first_chapter": 430
+  }
+ ],
+ "realms": [
+  {
+   "name": "Kết đan",
+   "path": "tu tiên",
+   "description": "gồm sơ, trung, hậu kỳ",
+   "first_chapter": 429
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Khí linh",
+   "category": "thuật ngữ",
+   "definition": "nguyên thần yêu thú phong ấn vào pháp bảo, chỉ một lần",
+   "first_chapter": 430
+  },
+  {
+   "term": "Phụ thân đại pháp",
+   "category": "thuật ngữ",
+   "definition": "mượn thân thể sinh linh thao túng từ xa",
+   "first_chapter": 430
+  },
+  {
+   "term": "Quỷ vương",
+   "category": "thuật ngữ",
+   "definition": "quỷ mạnh ít nhất Kết đan hậu kỳ",
+   "first_chapter": 429
+  }
+ ],
+ "events": [
+  {
+   "name": "Liên thủ vào quỷ vụ",
+   "type": "hành trình",
+   "chapter_start": 429,
+   "chapter_end": 430,
+   "location": "Hư Thiên Điện",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Tử Linh tiên tử",
+     "role": ""
+    },
+    {
+     "name": "Cát Lạp",
+     "role": "rút lui"
+    }
+   ],
+   "cause": "",
+   "outcome": "Cát Lạp bỏ về",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập chôn hài cốt Ngọc chân nhân",
+   "type": "khác",
+   "chapter_start": 430,
+   "chapter_end": 430,
+   "location": "quỷ vụ",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    }
+   ],
+   "cause": "",
+   "outcome": "lấy Ích Hỏa Bảo Y",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Trận chiến với quỷ ảnh và quái vật ba đầu",
+   "type": "chiến đấu",
+   "chapter_start": 430,
+   "chapter_end": 430,
+   "location": "Quỷ oan chi địa",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Tử Linh tiên tử",
+     "role": ""
+    },
+    {
+     "name": "người áo đen",
+     "role": ""
+    },
+    {
+     "name": "quỷ ảnh đen",
+     "role": ""
+    },
+    {
+     "name": "quỷ ảnh xám",
+     "role": ""
+    }
+   ],
+   "cause": "",
+   "outcome": "chưa phân thắng thua",
+   "consequences": [
+    "quỷ xám trọng thương bị nuốt vào hợp thể",
+    "Phệ Kim trùng bị thương"
+   ],
+   "winner": "",
+   "methods": "phi kiếm, Phệ Kim trùng, khôi lỗi cự viên",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Ích Hỏa Bảo Y",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "Ngọc chân nhân",
+   "new_value": "Hàn Lập",
+   "chapter": 430,
+   "note": "",
+   "quote": "kiện Ích Hỏa Bảo Y bay đến trong tay",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Cát Lạp",
+   "entity_type": "character",
+   "attribute": "location",
+   "old_value": "cùng đoàn",
+   "new_value": "quay đường cũ",
+   "chapter": 430,
+   "note": "",
+   "quote": "theo đường cũ biến mất giữa màn sương mù",
+   "kind": "explicit"
+  },
+  {
+   "entity": "quỷ ảnh xám",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "bị thương",
+   "new_value": "bị quỷ ảnh đen nuốt",
+   "chapter": 430,
+   "note": "",
+   "quote": "nuốt bóng xám vào bụng",
+   "kind": "explicit"
+  },
+  {
+   "entity": "gương đồng",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "vỡ",
+   "chapter": 430,
+   "note": "",
+   "quote": "Mặt gương đột nhiên nứt ra",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hàn Lập",
+   "relation": "thành viên",
+   "target": "Diệu Âm Môn",
+   "start_chapter": 430,
+   "end_chapter": null,
+   "note": "trưởng lão",
+   "quote": "đã là Trưởng lão của Diệu Âm môn",
+   "kind": "explicit"
+  },
+  {
+   "source": "Tử Linh tiên tử",
+   "relation": "thành viên",
+   "target": "Diệu Âm Môn",
+   "start_chapter": 429,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Tử Linh tiên tử của Diệu Âm Môn",
+   "kind": "explicit"
+  },
+  {
+   "source": "người áo đen",
+   "relation": "chủ sở hữu",
+   "target": "Đề Hồn",
+   "start_chapter": 429,
+   "end_chapter": null,
+   "note": "",
+   "quote": "hắn không ngờ sở hữu linh thú này",
+   "kind": "explicit"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Vượt ba cửa ải Hư Thiên Điện",
+   "type": "mục tiêu",
+   "description": "Đang ở cửa ải đầu Quỷ oan chi địa",
+   "opened_chapter": 429,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Khí linh giao long cho phi kiếm",
+   "type": "mục tiêu",
+   "description": "Hàn Lập muốn dùng giao long làm khí linh",
+   "opened_chapter": 430,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
+}

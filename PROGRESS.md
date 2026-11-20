@@ -17,7 +17,12 @@ Xây bot nắm bắt, xâu chuỗi, suy luận và giải đáp mọi thắc m�
 ## Hiện trạng (cuối phiên 1)
 - Đã chia nguồn thành 2439 chương (NFC đã chuẩn hoá): `data/chapters/`, `data/index.json`.
 - Đã chia 404 lô trích xuất: `data/batches/manifest.json` (mỗi lô ≤ 70.000 ký tự, TB 6 chương).
-- **Pha 1: 31/404 lô đã xong, phủ chương 1-246 (khoảng 10%)**, 0 lỗi cấu trúc. Kết quả ở `data/extract/<lô>.json`. Lô cuối đã xong: 0241-0246. Lô tiếp theo: 0247-... (chạy `python tools/next_batches.py 20`).
+- **Pha 1: 94/404 lô đã xong, phủ chương 1-663 (khoảng 27%)**, 0 lỗi cấu trúc (cập nhật 2026-11-17). Kết quả ở `data/extract/<lô>.json`. Lô cuối đã xong: 0657-0663. Lô tiếp theo: 0664-... (chạy `python tools/next_batches.py 20`). Toàn bộ 94 lô do Sonnet trích xuất.
+- **Lỗi chia chương đã phát hiện:** tiêu đề gõ sai ("Chưong 404/434", "Ch428", "Chuơng 505", "Chươmg 1330", "Chương1331", "Chương1332") khiến nhiều chương nguồn bị gộp vào một file: seq 401, 424, 429, 499 (mỗi file 2 chương) và **seq 1270 (4 chương, 37KB)**. Giữ nguyên seq (không chia lại để khỏi lệch tham chiếu). Chi tiết ở `data/audit/overrides.json` mục `merged_chapters`. Khi giao lô chứa seq 1270 (lô gần 1265-1275) phải dặn agent file này gộp 4 chương (in 1277, 1330, 1331, 1332; nội dung ba chương sau khác seq 1323-1325 cùng số in, nguồn tự mâu thuẫn, cần rà soát). Một số chỗ "thiếu số in" (404, 428, 434, 505) hoá ra do chương bị gộp chứ không phải mất chương.
+- Nguồn có dòng "Quyển N: <tên quyển>" lặp xen trong văn bản các chương cuối (nhãn quyển để chia giai đoạn ở Pha 2, đồng thời là nhiễu cần lọc).
+- Đã thử Haiku trên 2 lô (0010-0019, 0040-0049; file ở `data/extract_test/`, không dùng trong sản xuất): bỏ sót vật phẩm/sinh vật, tốn nhiều token và chậm hơn Sonnet, nên chốt dùng Sonnet.
+- Giới hạn 5 giờ của tài khoản đã bị chạm một lần khi chạy 10 lô cùng lúc; agent dừng giữa chừng, sau khi reset giao lại thì chạy bình thường. Nếu thấy lỗi `rate_limit` thì chờ reset rồi chạy lại các lô chưa có file.
+- Ghi chú từ agent cho bước rà soát/hợp nhất: `data/audit/agent_notes.md` (chương gộp nghi ngờ như seq 262, tên viết lệch trong nguồn, mâu thuẫn "Tam/Tứ muội" ở seq 297...).
 - Tóm tắt bản cũ (schema v1, không còn dùng): `data/summaries/0001-0010.json`; `data/extract/0001-0009_v2.json` (schema v2, bản thử). Có thể xoá.
 - Thống kê offline: `data/stats/stats.json` (chương xuất hiện đầu của cảnh giới/địa danh; danh sách tên còn nhiễu).
 

@@ -73,6 +73,14 @@ def check(name):
         for k in ("chapter_start", "chapter_end"):
             if e.get(k) not in rng:
                 warns.append(f"event '{e.get('name')}': {k}={e.get(k)} ngoài lô")
+    nch = max(1, len(d.get("chapters", [])))
+    if len(d.get("state_changes", [])) / nch < 0.3:
+        warns.append(f"MỎNG: chỉ {len(d.get('state_changes', []))} state_changes cho {nch} chương (thường >= 0.3/chương)")
+    if len(d.get("events", [])) / nch < 0.4:
+        warns.append(f"MỎNG: chỉ {len(d.get('events', []))} events cho {nch} chương (thường >= 0.4/chương)")
+    short = [c.get("seq") for c in d.get("chapters", []) if len(c.get("summary", "")) < 130]
+    if short:
+        warns.append(f"MỎNG: tóm tắt quá ngắn (<130 ký tự) ở seq {short}")
     counts = {k: len(d.get(k, [])) for k in REQ[3:]}
     return [f"{name}: {e}" for e in errs], [f"{name}: {w}" for w in warns] + [f"{name}: {counts}"]
 
