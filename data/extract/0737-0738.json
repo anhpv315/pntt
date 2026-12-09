@@ -1,0 +1,918 @@
+{
+ "batch": "0737-0738",
+ "chapters": [
+  {
+   "seq": 737,
+   "title": "Địch mưu khải",
+   "summary": "Hàn Lập hồi phục linh lực, lấy ra Hàng Linh Phù vừa luyện thành (uy lực kém hơn mô tả do ba lần thất bại). Cùng lúc, phe pháp sĩ Mộ Lan và hai người Âm La Tông họp trong thạch thất dưới đất, bàn kế đại chiến ngày mai, tranh cãi về sinh hồn và thoả thuận đối phó Hàn Lập.",
+   "key_points": [
+    "Thanh Nguyên Kiếm Quyết từ tầng mười giúp hồi phục linh lực nhanh hơn",
+    "Hàng Linh Phù luyện thành sau ba lần thất bại, giao hồn cấp tám mất nửa hồn lực",
+    "Âm La Tông giúp Mộ Lan để thu sinh hồn chữa Quỷ La Phiên",
+    "Thoả thuận: Mộ Lan mang đồng giáp luyện thi, bắt hoặc diệt người dùng Ích Tà Thần Lôi (Hàn Lập)"
+   ],
+   "time_marker": "đại chiến diễn ra vào ngày mai"
+  },
+  {
+   "seq": 738,
+   "title": "Ám thủ khải",
+   "summary": "Phe tu sĩ Thiên Nam họp bàn: Thiên Hận Lão Quái sẽ dẫn tán tu lẻn vào kho tài nguyên ở Điền Thiên Thành phá hoại, có nội ứng Đại Thượng Sư mở cấm chế. Các thế lực kể sát chiêu chuẩn bị, bàn về hắc bào nhân từ Đại Tấn và nhắc đến Phá Cấm Châu.",
+   "key_points": [
+    "Thiên Hận Lão Quái nhận lời, xuất phát sáng mai vào Ngu quốc, được hứa Tư quốc để khai tông lập phái",
+    "Nội ứng của Cửu Quốc Minh là Đại Thượng Sư canh kho sẽ giải cấm chế",
+    "Hắc bào nhân nghi là ma tu Đại Tấn, công pháp giống Quỷ Linh Tông",
+    "Chí Dương thượng nhân nhắc Phá Cấm Châu làm đối sách"
+   ],
+   "time_marker": "ngày mai sáng sớm xuất phát"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Chương đầu lô nối từ trước: Hàn Lập đang tĩnh tọa hồi phục sau khi luyện Hàng Linh Phù; chiến sự Thiên Nam - Mộ Lan đang diễn ra.",
+  "ends_mid_scene": true,
+  "ending_note": "Cuộc họp phe tu sĩ đang bàn về Phá Cấm Châu, Long Hàm vừa nghi vấn, Chí Dương thượng nhân chưa giải thích xong."
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "tu sĩ phóng ra kim hồ"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ Nguyên Anh sơ kỳ, luyện Thanh Nguyên Kiếm Quyết, dùng Kim Lôi Trúc, Ích Tà Thần Lôi, lôi độn và huyết độn thuật; vừa luyện xong Hàng Linh Phù.",
+   "identity_hints": [
+    "nhân vật chính",
+    "bị Trọng thần sư từng đuổi giết"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "Nhạc thượng sư",
+   "aliases": [
+    "nữ tử họ Nhạc",
+    "nữ tử áo xanh họ Nhạc"
+   ],
+   "gender": "nữ",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nữ tử áo xanh họ Nhạc, pháp sĩ Mộ Lan, từng dùng cổ đăng ở trận Hoàng Long Sơn gây phiền phức cho Hàn Lập; mang dầu thánh tích trữ hơn ngàn năm.",
+   "identity_hints": [
+    "nữ tử họ Nhạc",
+    "phụ trách dầu thánh/đèn thánh"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "Trọng thần sư",
+   "aliases": [
+    "Trọng huynh",
+    "nho sinh họ Trọng",
+    "Trọng đạo hữu"
+   ],
+   "gender": "nam",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Trung niên nho sinh, pháp sĩ Mộ Lan, từng đuổi giết Hàn Lập nhiều ngày; nghiên cứu pháp trận linh thuật trăm năm, tổ chức đại trận linh thuật.",
+   "identity_hints": [
+    "trung niên nho sinh",
+    "Trọng huynh"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "Chúc thần sư",
+   "aliases": [
+    "Chúc đạo hữu",
+    "lão giả khô gầy"
+   ],
+   "gender": "nam",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Lão giả khô gầy đen thui, pháp sĩ Mộ Lan, dẫn đầu cuộc họp, từng biết về Ích Tà Thần Lôi và tam đại thần mộc.",
+   "identity_hints": [
+    "lão giả khô gầy",
+    "mời Phòng tông chủ tới"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "Tất thần sư",
+   "aliases": [
+    "Tất huynh",
+    "gã lùn họ Tất"
+   ],
+   "gender": "nam",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Gã lùn cao chưa tới bốn thước, pháp sĩ Mộ Lan, được dặn cho pháp sĩ cao cấp gọi Hư linh thú tấn công.",
+   "identity_hints": [
+    "gã lùn họ Tất"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "đại hán cẩm y",
+   "aliases": [],
+   "gender": "nam",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Đại hán tướng mạo đường đường, thuộc phe pháp sĩ Mộ Lan, nghi ngờ phương pháp của Âm La Tông.",
+   "identity_hints": [
+    "đại hán cẩm y"
+   ],
+   "named": false,
+   "first_chapter": 737
+  },
+  {
+   "name": "Phòng tông chủ",
+   "aliases": [
+    "Phòng huynh",
+    "nam tử áo đen",
+    "nam tử hắc bào"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "Âm La Tông, Đại Tấn",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nam tử áo đen (hắc bào), tông chủ Âm La Tông, mang cự thú và đồng giáp luyện thi tới giúp Mộ Lan để thu sinh hồn; mắt hóa xanh biếc khi nổi giận.",
+   "identity_hints": [
+    "tông chủ Âm La Tông",
+    "nam tử hắc bào",
+    "Phòng huynh"
+   ],
+   "named": true,
+   "first_chapter": 737
+  },
+  {
+   "name": "nữ tử áo đen",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "",
+   "origin": "Âm La Tông, Đại Tấn",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nữ tử áo đen đi cùng Phòng tông chủ của Âm La Tông, dáng mảnh khảnh, giọng thô và nhỏ.",
+   "identity_hints": [
+    "nữ tử áo đen",
+    "Âm La Tông"
+   ],
+   "named": false,
+   "first_chapter": 737
+  },
+  {
+   "name": "Chí Dương thượng nhân",
+   "aliases": [
+    "Dương thượng nhân"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "Thiên Nam",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thượng nhân phe Chánh Đạo Minh, chủ trì cuộc họp tu sĩ Thiên Nam.",
+   "identity_hints": [
+    "Dương thượng nhân",
+    "Chánh Đạo Minh"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Ngụy Vô Nhai",
+   "aliases": [],
+   "gender": "nam",
+   "race": "",
+   "origin": "Thiên Nam",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Người của Cửu Quốc Minh, cung cấp Truyền Tống Trận vào thành, nói Cửu Quốc Minh hiểu linh thuật pháp trận.",
+   "identity_hints": [
+    "Cửu Quốc Minh"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Long Hàm",
+   "aliases": [],
+   "gender": "nam",
+   "race": "",
+   "origin": "Thiên Nam",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Người của Thiên Đạo Minh, thuộc Loan Minh Tông, nắm thượng cổ Ngọc phù.",
+   "identity_hints": [
+    "Thiên Đạo Minh",
+    "Loan Minh Tông"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Thiên Hận Lão Quái",
+   "aliases": [
+    "Thiên Hận đạo hữu"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "Thiên Nam, tán tu",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Lão giả mắt ưng đầu trọc râu bạc, Nguyên Anh Trung Kỳ ba bốn trăm năm chưa lên hậu kỳ, đeo nhẫn ngọc xanh; dẫn tán tu lẻn vào Điền Thiên Thành, muốn khai tông lập phái.",
+   "identity_hints": [
+    "Thiên Hận đạo hữu",
+    "lão giả mắt ưng",
+    "tán tu"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Hợp Hoan lão ma",
+   "aliases": [
+    "Dịch đạo hữu",
+    "Dịch huynh",
+    "hắc bào đại hán"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "Thiên Nam",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Ma đạo, đại diện Ma Đạo Lục Tông phía Hợp Hoan Tông; được gọi Dịch đạo hữu/Dịch huynh. Có thể trùng với hắc bào đại hán (suy ra từ cách xưng hô).",
+   "identity_hints": [
+    "Dịch đạo hữu",
+    "Hợp Hoan Tông",
+    "Ma Đạo Lục Tông"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Phượng phu nhân",
+   "aliases": [
+    "hồng sam mỹ phụ",
+    "hồng y mỹ phụ"
+   ],
+   "gender": "nữ",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Hồng sam mỹ phụ phe tu sĩ, giọng trong trẻo lạnh lùng, cho rằng hắc bào nhân chỉ là một phần nhỏ Ma Tông.",
+   "identity_hints": [
+    "hồng y mỹ phụ"
+   ],
+   "named": true,
+   "first_chapter": 738
+  },
+  {
+   "name": "Đại Thượng Sư canh kho",
+   "aliases": [],
+   "gender": "",
+   "race": "pháp sĩ Mộ Lan",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Một Đại Thượng Sư Mộ Lan canh kho tài nguyên, là nội ứng của Cửu Quốc Minh (chỉ được nhắc đến).",
+   "identity_hints": [
+    "nội ứng",
+    "kho hàng tài nguyên"
+   ],
+   "named": false,
+   "first_chapter": 738
+  },
+  {
+   "name": "hắc bào nhân",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nhóm bảy tám Nguyên Anh tu sĩ áo đen cùng một tông, dùng ma công tinh thuần, giống Quỷ Linh Tông; nghi từ Đại Tấn (chỉ được nhắc đến/nhóm).",
+   "identity_hints": [
+    "hắc bào nhân",
+    "Điền Thiên Thành"
+   ],
+   "named": false,
+   "first_chapter": 738
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Hư linh thú",
+   "type": "linh thú",
+   "description": "Thú do pháp sĩ cao cấp gọi về để tấn công hút công kích đối phương.",
+   "abilities": "",
+   "owner": "pháp sĩ Mộ Lan",
+   "first_chapter": 737
+  },
+  {
+   "name": "cự thú của Âm La Tông",
+   "type": "khác",
+   "description": "Hơn mười đầu cự thú Phòng tông chủ giao cho Mộ Lan trước khai chiến.",
+   "abilities": "",
+   "owner": "Phòng tông chủ",
+   "first_chapter": 737
+  },
+  {
+   "name": "đồng giáp luyện thi",
+   "type": "khác",
+   "description": "Thi binh luyện chế của Âm La Tông, dễ luyện; Mộ Lan đòi mang theo thả ra lúc mấu chốt.",
+   "abilities": "",
+   "owner": "Âm La Tông",
+   "first_chapter": 737
+  },
+  {
+   "name": "trấn tông tam thú",
+   "type": "yêu thú",
+   "description": "Ba con thú trấn tông của Ngự Linh Tông mang đến chiến trường.",
+   "abilities": "",
+   "owner": "Ngự Linh Tông",
+   "first_chapter": 738
+  }
+ ],
+ "locations": [
+  {
+   "name": "đại doanh Thiên Nam",
+   "type": "doanh trại",
+   "parent": "",
+   "description": "Doanh trại của tu sĩ Thiên Nam; nơi dừng chân của pháp sĩ cách hơn mười dặm.",
+   "first_chapter": 737
+  },
+  {
+   "name": "thạch thất dưới đất của pháp sĩ",
+   "type": "căn cứ",
+   "parent": "",
+   "description": "Gian thạch thất sâu hai ba mươi trượng, nơi pháp sĩ và Âm La Tông họp.",
+   "first_chapter": 737
+  },
+  {
+   "name": "Hoàng Long Sơn",
+   "type": "núi",
+   "parent": "",
+   "description": "Nơi từng có cuộc chiến (chỉ được nhắc đến).",
+   "first_chapter": 737
+  },
+  {
+   "name": "Điền Thiên Thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Thành có kho tài nguyên bí mật của Mộ Lan, có cấm chế đại trận.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Ngu quốc",
+   "type": "quốc gia",
+   "parent": "",
+   "description": "Một trong hai nước bị Mộ Lan chiếm; Thiên Hận Lão Quái lẻn vào trước.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Phong Nguyên Quốc",
+   "type": "quốc gia",
+   "parent": "",
+   "description": "Nước bị Mộ Lan tộc chiếm lĩnh.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Tư quốc",
+   "type": "quốc gia",
+   "parent": "",
+   "description": "Nước được hứa giao cho Thiên Hận để khai tông lập phái.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Đại Tấn",
+   "type": "quốc gia",
+   "parent": "",
+   "description": "Nơi có mười đại Ma Tông; nghi nguồn gốc hắc bào nhân.",
+   "first_chapter": 737
+  }
+ ],
+ "factions": [
+  {
+   "name": "Mộ Lan tộc",
+   "type": "bộ tộc pháp sĩ",
+   "leader": "",
+   "description": "Pháp sĩ thảo nguyên Mộ Lan, xâm lược Thiên Nam, có ba thần sư.",
+   "first_chapter": 737
+  },
+  {
+   "name": "Âm La Tông",
+   "type": "Ma Tông",
+   "leader": "Phòng tông chủ",
+   "description": "Một trong mười đại Ma Tông Đại Tấn; cần sinh hồn chữa Quỷ La Phiên.",
+   "first_chapter": 737
+  },
+  {
+   "name": "Cửu Quốc Minh",
+   "type": "liên minh",
+   "leader": "",
+   "description": "Liên minh Thiên Nam, có nội ứng trong phe pháp sĩ.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Chánh Đạo Minh",
+   "type": "liên minh",
+   "leader": "Chí Dương thượng nhân",
+   "description": "Các tông chính đạo, sẽ lấy thượng cổ kỳ bảo từ tổ sư đường.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Thiên Đạo Minh",
+   "type": "liên minh",
+   "leader": "",
+   "description": "Liên minh có Loan Minh Tông, yếu hơn nhưng có chuẩn bị.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Ma Đạo Lục Tông",
+   "type": "liên minh",
+   "leader": "",
+   "description": "Gồm Ngự Linh Tông, Hợp Hoan Tông, Quỷ Linh Tông và ba tông khác.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Hợp Hoan Tông",
+   "type": "Ma tông",
+   "leader": "",
+   "description": "Chuẩn bị âm dương song ma giải cấm.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Ngự Linh Tông",
+   "type": "Ma tông",
+   "leader": "",
+   "description": "Mang trấn tông tam thú.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Quỷ Linh Tông",
+   "type": "Ma tông",
+   "leader": "",
+   "description": "Có vạn hồn đại trận.",
+   "first_chapter": 738
+  },
+  {
+   "name": "Loan Minh Tông",
+   "type": "tông phái",
+   "leader": "",
+   "description": "Thuộc Thiên Đạo Minh, có thượng cổ Ngọc phù.",
+   "first_chapter": 738
+  },
+  {
+   "name": "tứ đại thế lực",
+   "type": "liên minh",
+   "leader": "",
+   "description": "Bốn thế lực Thiên Nam hứa Tư quốc cho Thiên Hận.",
+   "first_chapter": 738
+  }
+ ],
+ "items": [
+  {
+   "name": "Hàng Linh Phù",
+   "type": "phù lục",
+   "grade": "",
+   "effects": "Dùng giao hồn cấp tám luyện thành; uy lực thấp hơn mô tả vì mất nửa hồn lực.",
+   "owner": "Hàn Lập",
+   "first_chapter": 737
+  },
+  {
+   "name": "Quỷ La Phiên",
+   "type": "pháp bảo",
+   "grade": "trấn tông chi bảo",
+   "effects": "Bị chính đạo phá hủy, cần nhiều sinh hồn chữa trị.",
+   "owner": "Âm La Tông",
+   "first_chapter": 737
+  },
+  {
+   "name": "Kim Lôi Trúc",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Pháp bảo của Hàn Lập, bị Mộ Lan và Âm La Tông thèm muốn.",
+   "owner": "Hàn Lập",
+   "first_chapter": 737
+  },
+  {
+   "name": "Ích Tà Thần Lôi",
+   "type": "lôi",
+   "grade": "tam đại thần mộc",
+   "effects": "Ma Tông không muốn vật này lọt vào tay người khác.",
+   "owner": "Hàn Lập",
+   "first_chapter": 737
+  },
+  {
+   "name": "dầu thánh",
+   "type": "vật liệu",
+   "grade": "",
+   "effects": "Dầu đốt đèn thánh, quyết định thời gian thánh cầm xuất hiện.",
+   "owner": "Nhạc thượng sư",
+   "first_chapter": 737
+  },
+  {
+   "name": "đèn thánh",
+   "type": "pháp khí",
+   "grade": "",
+   "effects": "Đốt dầu thánh để thánh cầm hiện thế.",
+   "owner": "Mộ Lan tộc",
+   "first_chapter": 737
+  },
+  {
+   "name": "Phá Cấm Châu",
+   "type": "pháp khí",
+   "grade": "cấp thấp",
+   "effects": "Bài trừ cấm chế.",
+   "owner": "Chánh Đạo Minh",
+   "first_chapter": 738
+  },
+  {
+   "name": "thượng cổ Ngọc phù",
+   "type": "phù",
+   "grade": "thượng cổ",
+   "effects": "Thần thông lớn nhưng uy lực còn lại không nhiều.",
+   "owner": "Loan Minh Tông",
+   "first_chapter": 738
+  },
+  {
+   "name": "nhẫn ngọc xanh",
+   "type": "nhẫn",
+   "grade": "dị bảo",
+   "effects": "Có phù văn ẩn.",
+   "owner": "Thiên Hận Lão Quái",
+   "first_chapter": 738
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Thanh Nguyên Kiếm Quyết",
+   "type": "kiếm quyết",
+   "levels": "tầng mười",
+   "effects": "Từ tầng thứ mười hồi phục linh lực tăng.",
+   "owner": "Hàn Lập",
+   "first_chapter": 737
+  },
+  {
+   "name": "huyết độn thuật",
+   "type": "độn thuật",
+   "levels": "",
+   "effects": "Giúp chạy trốn.",
+   "owner": "Hàn Lập",
+   "first_chapter": 738
+  },
+  {
+   "name": "lôi độn",
+   "type": "độn thuật",
+   "levels": "",
+   "effects": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 738
+  },
+  {
+   "name": "đại trận linh thuật",
+   "type": "pháp trận",
+   "levels": "",
+   "effects": "Pháp sĩ dùng để áp chế công kích.",
+   "owner": "pháp sĩ Mộ Lan",
+   "first_chapter": 737
+  },
+  {
+   "name": "âm dương song ma giải cấm",
+   "type": "bí thuật",
+   "levels": "",
+   "effects": "Giải cấm chế.",
+   "owner": "Hợp Hoan Tông",
+   "first_chapter": 738
+  },
+  {
+   "name": "vạn hồn đại trận",
+   "type": "pháp trận",
+   "levels": "",
+   "effects": "",
+   "owner": "Quỷ Linh Tông",
+   "first_chapter": 738
+  }
+ ],
+ "realms": [
+  {
+   "name": "Nguyên Anh",
+   "path": "tu tiên",
+   "description": "Có Sơ kỳ, Trung kỳ, Hậu kỳ.",
+   "first_chapter": 737
+  }
+ ],
+ "concepts": [
+  {
+   "term": "pháp sĩ",
+   "category": "thuật ngữ",
+   "definition": "Người tu của Mộ Lan, dựa vào linh thuật pháp trận, kém tu sĩ Thiên Nam về pháp khí.",
+   "first_chapter": 737
+  },
+  {
+   "term": "thần sư / thượng sư",
+   "category": "thuật ngữ",
+   "definition": "Danh xưng cao cấp của pháp sĩ Mộ Lan.",
+   "first_chapter": 737
+  },
+  {
+   "term": "sinh hồn",
+   "category": "thuật ngữ",
+   "definition": "Hồn người chết trận, Âm La Tông cần để chữa Quỷ La Phiên; không phân biệt tu sĩ/pháp sĩ.",
+   "first_chapter": 737
+  },
+  {
+   "term": "tam đại thần mộc",
+   "category": "khác",
+   "definition": "Ba loại thần mộc của tu tiên giới, Ích Tà Thần Lôi liên quan.",
+   "first_chapter": 737
+  }
+ ],
+ "events": [
+  {
+   "name": "Hàn Lập kiểm tra Hàng Linh Phù",
+   "type": "sinh hoạt",
+   "chapter_start": 737,
+   "chapter_end": 737,
+   "location": "phòng của Hàn Lập",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "luyện phù"
+    }
+   ],
+   "cause": "",
+   "outcome": "Luyện thành sau ba lần thất bại, uy lực giảm",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Họp bàn của pháp sĩ Mộ Lan và Âm La Tông",
+   "type": "họp bàn",
+   "chapter_start": 737,
+   "chapter_end": 738,
+   "location": "thạch thất dưới đất của pháp sĩ",
+   "participants": [
+    {
+     "name": "Chúc thần sư",
+     "role": ""
+    },
+    {
+     "name": "Nhạc thượng sư",
+     "role": ""
+    },
+    {
+     "name": "Trọng thần sư",
+     "role": ""
+    },
+    {
+     "name": "Tất thần sư",
+     "role": ""
+    },
+    {
+     "name": "Phòng tông chủ",
+     "role": ""
+    },
+    {
+     "name": "nữ tử áo đen",
+     "role": ""
+    },
+    {
+     "name": "đại hán cẩm y",
+     "role": ""
+    }
+   ],
+   "cause": "Chuẩn bị đại chiến ngày mai",
+   "outcome": "Thoả thuận cho Âm La Tông thu sinh hồn lén sau chiến; Mộ Lan được thi binh; giết hoặc bắt người dùng Kim Lôi Trúc",
+   "consequences": [
+    "Âm La Tông cung cấp cự thú và đồng giáp luyện thi"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "trước đại chiến ngày mai",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Họp bàn của phe tu sĩ Thiên Nam",
+   "type": "họp bàn",
+   "chapter_start": 738,
+   "chapter_end": 738,
+   "location": "đại sảnh",
+   "participants": [
+    {
+     "name": "Chí Dương thượng nhân",
+     "role": ""
+    },
+    {
+     "name": "Ngụy Vô Nhai",
+     "role": ""
+    },
+    {
+     "name": "Long Hàm",
+     "role": ""
+    },
+    {
+     "name": "Thiên Hận Lão Quái",
+     "role": ""
+    },
+    {
+     "name": "Hợp Hoan lão ma",
+     "role": ""
+    },
+    {
+     "name": "Phượng phu nhân",
+     "role": ""
+    }
+   ],
+   "cause": "Chuẩn bị đại chiến",
+   "outcome": "Thiên Hận nhận kế lẻn vào Điền Thiên Thành phá kho; các bên kể thủ đoạn; bàn về hắc bào nhân và Phá Cấm Châu",
+   "consequences": [
+    "Thiên Hận xuất phát sáng mai vào Ngu quốc"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Hàng Linh Phù",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "chưa luyện",
+   "new_value": "luyện thành, uy lực thấp",
+   "chapter": 737,
+   "note": "",
+   "quote": "liên tiếp thất bại ba lần, cuối cùng mới luyện chế thành công",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Quỷ La Phiên",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "bị chính đạo phá hủy, cần chữa",
+   "chapter": 737,
+   "note": "",
+   "quote": "trấn tông chi bảo Quỷ La Phiên bị đám gia hỏa chính đạo phá hủy",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Thiên Hận Lão Quái",
+   "entity_type": "character",
+   "attribute": "affiliation",
+   "old_value": "tán tu",
+   "new_value": "nhận lời giúp liên minh, hứa Tư quốc khai tông",
+   "chapter": 738,
+   "note": "",
+   "quote": "đem Tư quốc cấp cho đạo hữu",
+   "kind": "inferred"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Phòng tông chủ",
+   "relation": "thành viên",
+   "target": "Âm La Tông",
+   "start_chapter": 737,
+   "end_chapter": null,
+   "note": "tông chủ",
+   "quote": "Phòng tông chủ",
+   "kind": "inferred"
+  },
+  {
+   "source": "Mộ Lan tộc",
+   "relation": "đồng minh",
+   "target": "Âm La Tông",
+   "start_chapter": 737,
+   "end_chapter": null,
+   "note": "hợp tác đại chiến",
+   "quote": "Âm La Tông các ngươi",
+   "kind": "explicit"
+  },
+  {
+   "source": "Thiên Hận Lão Quái",
+   "relation": "đồng minh",
+   "target": "Chí Dương thượng nhân",
+   "start_chapter": 738,
+   "end_chapter": null,
+   "note": "hợp tác có điều kiện",
+   "quote": "lão hủ cùng mấy vị bạn tốt",
+   "kind": "inferred"
+  },
+  {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "Trọng thần sư",
+   "start_chapter": 737,
+   "end_chapter": null,
+   "note": "từng đuổi giết",
+   "quote": "đã đuổi giết hắn mấy ngày",
+   "kind": "explicit"
+  },
+  {
+   "source": "Ngụy Vô Nhai",
+   "relation": "thành viên",
+   "target": "Cửu Quốc Minh",
+   "start_chapter": 738,
+   "end_chapter": null,
+   "note": "",
+   "quote": "chúng ta Cửu Quốc Minh",
+   "kind": "explicit"
+  },
+  {
+   "source": "Long Hàm",
+   "relation": "thành viên",
+   "target": "Loan Minh Tông",
+   "start_chapter": 738,
+   "end_chapter": null,
+   "note": "",
+   "quote": "chúng ta Loan Minh Tông",
+   "kind": "explicit"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Kế hoạch đánh cắp kho tài nguyên Điền Thiên Thành",
+   "type": "mục tiêu",
+   "description": "Thiên Hận Lão Quái và tán tu lẻn vào kho Mộ Lan với nội ứng Đại Thượng Sư.",
+   "opened_chapter": 738,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Âm mưu nhắm vào Hàn Lập",
+   "type": "mối thù",
+   "description": "Mộ Lan và Âm La Tông muốn diệt/bắt người dùng Kim Lôi Trúc, Ích Tà Thần Lôi.",
+   "opened_chapter": 737,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Lai lịch hắc bào nhân",
+   "type": "bí ẩn",
+   "description": "Nghi là ma tu Đại Tấn (Âm La Tông), công pháp giống Quỷ Linh Tông.",
+   "opened_chapter": 738,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Phá Cấm Châu đối phó ma tu",
+   "type": "phục bút",
+   "description": "Chí Dương thượng nhân tính dùng Phá Cấm Châu, chưa giải thích.",
+   "opened_chapter": 738,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
+}

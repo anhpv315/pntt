@@ -13,3 +13,13 @@
 - Lô 0619-0623: seq 619 gọi "lão giả họ Hồ" ra lệnh cấm địa, trong khi người cầm đầu nhóm Kết Đan là "Phùng"; agent giữ nguyên và ghi chú nghi vấn ở mục "gian tế họ Hồ".
 - Lô 0650-0656: seq 658 gọi Lữ Lạc là "thanh niên mặt dữ" rồi "trung niên họ Lữ"; agent coi là cùng một người nhưng truyện chưa nói thẳng (kiểm tra khi hợp nhất, đang là suy luận).
 - Rà soát sau (tóm tắt chương hơi ngắn <130 ký tự): seq 77 (lô 0069-0078) và seq 441 (lô 0438-0444). Lô 0664-0669 lần đầu quá mỏng (1 state_change/6 chương), bản cũ ở data/extract_test/0664-0669_thin.json, đã chạy lại.
+
+
+## Lô 0677-0785 (phiên 2026-12-08)
+- seq 718: nguồn lẫn "Hoàng Long Sơn"/"Hỏa Long Sơn", "Âm thượng sư"/"Ấm thượng sư". Việc Lục đạo hữu chết chỉ do Mã lão giả báo miệng.
+- seq 745-750: Nam Cung Uyển bị gọi "Nam Cung Nguyệt"/"Cung Uyển"; Mộ Phái Linh gọi "Mạc đạo hữu"; "Đại Canh Kiếm Trận (tiểu canh kiếm trận)"; "Nữ tử họ Nhạc" ghi chung với "vị đệ nhất nữ thượng sư Mộ Lan tộc" (seq 746) - cần xác nhận ở Pha 2.
+- seq 762-767: "Vân thị huynh đệ" gán alias hai ma tu Ngự Linh Tông (suy đoán); nữ tử họ Tống (Lạc Vân Tông, gọi Hàn Lập sư thúc, seq 762) chưa có tên; tên "Trần Xảo Thiến" vs "Trần Xảo Thiên" lệch.
+- seq 698-704: Lữ sư huynh bị gọi "Cổ tiền bối/Cổ sư huynh" (lỗi nguồn, đã vào aliases).
+- seq 719-724: chương 723 có "Lâm Hiên" phát biểu trong đại điện Thiên Đạo Minh (nghi lỗi nguồn); "Trọng thần sư" đã gộp với Mộ Lan Thần sư.
+- Mỏng: seq 728-730, 750 (tóm tắt <130 ký tự); seq 760 ngắn.
+- Số in lệch seq: +6 (seq 677) đến +7 (seq 745-785); không nhảy số trong lô.

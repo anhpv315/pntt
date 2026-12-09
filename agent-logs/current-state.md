@@ -2,17 +2,17 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-11-20
+updated: 2026-12-08
 branch: main
 task: Pha 1 – trích xuất tri thức theo lô (schema v3, subagent Sonnet)
 state: IN_PROGRESS
-stopped_at: 96/404 lô xong, phủ chương seq 1-676; lô cuối 0670-0676
-next: Chạy /pntt-extract 20 bắt đầu từ lô 0677-0683, rồi python tools/check_extract.py
+stopped_at: 116/404 lô xong, phủ chương seq 1-785; lô cuối 0780-0785, 0 lỗi nghiêm trọng
+next: Chạy /pntt-extract 20 bắt đầu từ lô 0786-0791, rồi python tools/check_extract.py
 blocker: -
-changelog: agent-logs/changelogs/2026-11-20-init-agent-logs.md
+changelog: agent-logs/changelogs/2026-12-08-extract-0677-0785.md
 <!-- STATUS:END -->
 
-### 🚧 2026-11-20 — Pha 1 trích xuất
+### 🚧 2026-12-08 — Pha 1 trích xuất (116/404 lô)
 - Kết quả ở `data/extract/`; lô chưa làm: `python tools/next_batches.py 20`. Lô lỗi thì xoá file hỏng và giao lại.
 - Lô chứa seq 1270 (gần 1265-1275): dặn agent file gộp 4 chương (in 1277, 1330, 1331, 1332). Lô chứa seq 2278: bỏ qua (bản sao seq 2277). Xem `data/audit/overrides.json`.
 - Gặp `rate_limit` (giới hạn 5 giờ): chờ reset rồi chạy lại các lô chưa có file.
