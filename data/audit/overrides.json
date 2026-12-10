@@ -74,6 +74,62 @@
     1332
    ],
    "note": "seq 1270 (in 1277, 37KB) gộp 4 chương; ba tiêu đề sau gõ sai chính tả (Chươmg / Chương1331 không có dấu cách) nên không bị tách. Số 1330-1332 trùng với số in của seq 1323-1325 nhưng NỘI DUNG KHÁC HẲN (0 đoạn trùng): nguồn tự mâu thuẫn, ba chương này có thể bị đánh số sai (có lẽ thuộc khoảng 1278-1280 gốc). Cần rà soát. Lô chứa seq 1270 CHƯA trích xuất lúc ghi."
+  },
+  "975": {
+   "hidden_headings": [
+    {
+     "text": "1008. Thái Âm Chân Hỏa",
+     "file_line": 133
+    },
+    {
+     "text": "1009. Âm Phách Ngưng Hình",
+     "file_line": 313
+    },
+    {
+     "text": "1010. Tu Di Ngũ Hành Bích",
+     "file_line": 447
+    },
+    {
+     "text": "1011. Nhất Phiến Kinh Địch",
+     "file_line": 605
+    }
+   ],
+   "contains_printed": [
+    982,
+    1008,
+    1009,
+    1010,
+    1011
+   ],
+   "note": "Gộp 5 chương trong 1 file (~77KB). Mạch truyện liền khớp tại mọi tiêu đề phụ và các ranh giới 974→975→976→977; trùng 8-từ với seq 1001-1009 gần như bằng 0 (2/25.596) nên KHÔNG phải bản dịch lặp hay spoiler chen vào. Số in của tiêu đề phụ (1008-1016) trùng số in của seq 1001-1009 nhưng nội dung khác, giống trường hợp seq 1270; số 1012 không xuất hiện. Giữ nguyên seq; không lọc dữ liệu trích xuất."
+  },
+  "976": {
+   "hidden_headings": [
+    {
+     "text": "1013. Vạn Cân Áp Thân",
+     "file_line": 143
+    },
+    {
+     "text": "1014. Hóa Tiên Nhị Nữ",
+     "file_line": 299
+    },
+    {
+     "text": "1015. Kim Từ Linh Mộc",
+     "file_line": 441
+    },
+    {
+     "text": "1016. Nguyên Sát Thánh Tổ",
+     "file_line": 591
+    }
+   ],
+   "contains_printed": [
+    983,
+    1013,
+    1014,
+    1015,
+    1016
+   ],
+   "note": "Xem ghi chú seq 975 (cùng hiện tượng)."
   }
  }
 }
