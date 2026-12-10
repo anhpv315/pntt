@@ -11,7 +11,7 @@ Tham số tuỳ chọn: số lô mỗi đợt (mặc định 10).
 1. Chạy `python tools/next_batches.py <N>` để lấy N lô chưa xong. Nếu không còn lô nào, báo "đã xong pha 1" và dừng.
 2. Với MỖI lô, giao một subagent riêng, chạy nền song song, `model: sonnet`, `subagent_type: general-purpose`, prompt đúng mẫu:
 
-   > Làm việc trong d:\Project\pntt. Đọc kỹ hướng dẫn và schema trong tools/extract_prompt.md (v3). Lô được giao: TÊN_LÔ = <tên>, gồm các file data/chapters/<đầu>.txt đến <cuối>.txt. Đọc đủ rồi ghi data/extract/<tên>.json đúng schema. Kiểm tra parse bằng Python. Báo cáo cuối theo mẫu trong hướng dẫn.
+   > Làm việc trong d:\Project\pntt. Đọc kỹ hướng dẫn và schema trong tools/extract_prompt.md (v3). Lô được giao: TÊN_LÔ = <tên>, gồm các file data/chapters/<đầu>.txt đến <cuối>.txt. Đọc đủ rồi ghi data/extract/<tên>.json đúng schema. Tạo mục riêng cho MỌI nhân vật, vật phẩm, linh dược, tài liệu, công pháp, thần thông, cảnh giới, địa danh, thế lực được nêu tên, kể cả chỉ nhắc qua; ghi state_changes cho mọi lần lộ/đổi cảnh giới, đổi chủ vật phẩm; mục explicit phải có quote đúng chương. Không thêm khoá ngoài schema. Kiểm tra parse bằng Python (PYTHONIOENCODING=utf8, tên file script tạm duy nhất). Báo cáo cuối theo mẫu trong hướng dẫn.
 
    Gửi tất cả lệnh giao việc trong cùng một lượt để chạy song song.
 3. Khi mọi agent xong (đợi thông báo hoàn thành, không poll), chạy `python tools/check_extract.py`.
