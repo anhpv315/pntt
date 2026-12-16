@@ -2,17 +2,19 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-10
+updated: 2026-12-16
 branch: main
 task: Pha 1 – trích xuất tri thức theo lô (schema v3, subagent Sonnet)
-state: PAUSED
-stopped_at: 266/404 lô (seq 1-1657), 0 lỗi nghiêm trọng; dừng vì chạm hạn mức 5 giờ (reset 3:40 sáng)
-next: Sau khi reset: chạy lại 1584-1589 (G-023), rồi /pntt-extract 20 từ lô 1658
-blocker: hạn mức 5 giờ, reset 3:40 sáng giờ VN
-changelog: agent-logs/changelogs/2026-12-10-extract-1538-1657.md
+state: IN_PROGRESS
+stopped_at: 326/404 lô (seq 1-1993), 0 lỗi nghiêm trọng; đợt 1876-1993 xong, chưa commit
+next: Chạy 20 lô tiếp theo từ seq 1994 (python3 tools/next_batches.py 20); G-023 (1584-1589) còn mở
+blocker: -
+changelog: agent-logs/changelogs/2026-12-16-extract-1876-1993.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-10 — Pha 1 trích xuất (266/404 lô)
+### 🚧 2026-12-16 — Pha 1 trích xuất (326/404 lô)
+- Đợt 1658-1772, 1773-1875 và 1876-1993 xong (60 lô). Prompt đã thêm: tóm tắt ≥130 ký tự, ghi rõ nếu chương lặp (nên giữ). Máy này dùng `python3`. Phần dưới là quy trình chung, vẫn áp dụng.
+
 - Kết quả ở `data/extract/`; lô chưa làm: `python tools/next_batches.py 20`. Lô lỗi thì xoá file hỏng và giao lại.
 - Prompt agent nên thêm câu (G-017): "tạo mục riêng cho MỌI nhân vật, vật phẩm, linh dược, tài liệu, công pháp, thần thông, cảnh giới, địa danh, thế lực được nêu tên, kể cả chỉ nhắc qua; ghi state_changes cho mọi lần lộ/đổi cảnh giới, đổi chủ vật phẩm; mục explicit phải có quote đúng chương". Nhắc agent không thêm khoá ngoài schema.
 - Sau mỗi đợt, đo mật độ (số mục/10KB văn bản); dưới khoảng 10 thì xem lại lô đó.
