@@ -2,18 +2,18 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-16
+updated: 2026-12-17
 branch: main
 task: Pha 1 – trích xuất tri thức theo lô (schema v3, subagent Sonnet)
 state: IN_PROGRESS
-stopped_at: 346/404 lô (seq 1-2109), 0 lỗi nghiêm trọng; đợt 1994-2109 xong (xem G-031)
-next: Chạy 20 lô tiếp theo từ seq 2110, dặn prompt tóm tắt ≥130 ký tự (python3 tools/next_batches.py 20); G-023 (1584-1589) còn mở
+stopped_at: 361/404 lô (seq 1-2198), 0 lỗi nghiêm trọng; đợt 2110-2198 xong (xem G-032)
+next: Chạy lô tiếp theo từ seq 2199 (còn 43 lô; chú ý seq 2278 trong skip_seq); cân nhắc chạy lại 2077-2081, 2082-2086, 2147-2152 (python3 tools/next_batches.py 20); G-023 (1584-1589) còn mở
 blocker: -
-changelog: agent-logs/changelogs/2026-12-16-extract-1994-2109.md
+changelog: agent-logs/changelogs/2026-12-17-extract-2110-2198.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-16 — Pha 1 trích xuất (346/404 lô)
-- Đợt 1994-2109 xong (20 lô). Đợt 1658-1772, 1773-1875 và 1876-1993 xong (60 lô). Prompt đã thêm: tóm tắt ≥130 ký tự, ghi rõ nếu chương lặp (nên giữ). Máy này dùng `python3`. Phần dưới là quy trình chung, vẫn áp dụng.
+### 🚧 2026-12-16 — Pha 1 trích xuất (361/404 lô)
+- Đợt 2110-2198 xong (15 lô). Đợt 1994-2109 xong (20 lô). Đợt 1658-1772, 1773-1875 và 1876-1993 xong (60 lô). Prompt đã thêm: tóm tắt ≥130 ký tự, ghi rõ nếu chương lặp (nên giữ). Máy này dùng `python3`. Phần dưới là quy trình chung, vẫn áp dụng.
 
 - Kết quả ở `data/extract/`; lô chưa làm: `python tools/next_batches.py 20`. Lô lỗi thì xoá file hỏng và giao lại.
 - Prompt agent nên thêm câu (G-017): "tạo mục riêng cho MỌI nhân vật, vật phẩm, linh dược, tài liệu, công pháp, thần thông, cảnh giới, địa danh, thế lực được nêu tên, kể cả chỉ nhắc qua; ghi state_changes cho mọi lần lộ/đổi cảnh giới, đổi chủ vật phẩm; mục explicit phải có quote đúng chương". Nhắc agent không thêm khoá ngoài schema.
