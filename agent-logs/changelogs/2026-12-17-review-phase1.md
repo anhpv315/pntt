@@ -70,3 +70,6 @@ Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa c
 
 ## Bổ sung: chạy lại 2 lô state_changes (G-042)
 - 1467-1473: 29→46; 1578-1583: 15→33 (+1 item). Mục cũ giữ nguyên, 0 quote lệch. Sao lưu `data/extract_bak_g039g/`.
+
+## pntt-audit chế độ A (G-043)
+- 3 agent Sonnet kiểm 12 gap, 6 oversize, 2 dup_label; kết quả gộp vào `data/audit/verdicts.json` (kèm kết luận cũ). Phát hiện: 2 mất chương thật (in 2247, in 2285), 4 chương gộp lẻ, 1160≈13 và 1222≈5 chương gộp; 718/739 nghi gộp độ tin cậy thấp.

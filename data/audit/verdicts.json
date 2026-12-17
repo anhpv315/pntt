@@ -1,0 +1,299 @@
+[
+ {
+  "seq": 25,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Cuối 24: Hàn Lập buồn vì mưa phùn kéo dài; đầu 25 (in 26): 'Ngay khi Hàn Lập cho rằng thời tiết âm u sẽ kéo dài nữa, mặt trời rốt cục ló ra'. Liền mạch, số in chỉ nhảy.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 263,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Cuối 262: Thanh dương ma hỏa xuất hiện, Lữ Thiên Mông giật mình; đầu 263 (in 265): 'Lui về, tất cả lui về đại trận!'. Liền mạch.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 322,
+  "type": "dup_label",
+  "verdict": "typo",
+  "evidence": "LƯU Ý: số seq theo file NNNN: cặp trùng nhãn thực sự là file 0322 (Chương 324: Huyết Linh Toản) và 0323 (Chương 324: Nhập trận), không phải 323/324 như ghi chú (0324 in 326). Hai chương khác hoàn toàn nội dung. Cuối 0322 (Việt Hoàng bị khôi lỗi vây) nối thẳng đầu 0323 (Việt Hoàng quát 'Cút đi', khôi lỗi bị phá); cuối 0323 (Hàn Lập kêu mọi người kích phù bảo) nối thẳng đầu 0324 (Trần Xảo Thiến, Chung Vệ Nương lấy phù bảo). Không trùng, không mất chương; 0323 đáng ra mang số 325 (0324 in 326 khớp). 0322-0324 độ dài 107-115 dòng bình thường.",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "-",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 323,
+  "type": "dup_label",
+  "verdict": "typo",
+  "evidence": "Xem seq 322: file 0323 in 'Chương 324: Nhập trận' là chương 325 thật, gõ nhầm trùng số với 0322; nội dung liền mạch cả hai phía.",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "-",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 324,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Cuối 323: Hàn Lập nói tự tin về Điên Đảo Ngũ Hành trận; đầu 324 (in 326): 'Nghe Hàn Lập nói tự tin như thế...'. Liền mạch.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 402,
+  "type": "gap",
+  "verdict": "merged",
+  "evidence": "Seq 401 (in 403) chứa chương in 404 'Yêu Thi' gõ sai tiêu đề (dòng 135, overrides). Cuối 401 bàn Tinh Cung, đầu 402 (in 405) tiếp 'Công pháp đại thành?' cùng cuộc nói chuyện. 404 nằm trong seq 401.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 425,
+  "type": "gap",
+  "verdict": "merged",
+  "evidence": "Seq 424 (in 427) chứa chương in 428 'Cực Âm tổ sư' (tiêu đề gõ 'Ch428', dòng 145). Cuối 424 Hàn Lập nghĩ về Hư thiên điện, đầu 425 (in 429) tiếp tục. 428 nằm trong seq 424.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 430,
+  "type": "gap",
+  "verdict": "merged",
+  "evidence": "Seq 429 (in 433) chứa chương in 434 'Quỷ vụ di hài' (dòng 151, overrides). Cuối 429 bàn nguy hiểm Đề Hồn thú, đầu 430 (in 435) tiếp 'Tử Linh cũng nghe lời này của Hàn Lập'. 434 nằm trong seq 429.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 430,
+  "type": "oversize",
+  "verdict": "ok",
+  "evidence": "Doc tron 691 dong. Mot chuoi lien mach: Ham Lap/Tu Linh chon cat hai cot -> theo dau nguoi ao den -> Quy am -> Phe Kim trung/Phu Linh thuat -> quai vat ba dau, het mot tran chien duy nhat, khong co dong tieu de, ghi chu dich gia, dong Quyen N hay cau ket chuong. Khong dut canh lon. Chi ~4x trung vi nhung nhip truyen lien tuc. Luu y danh so: seq429=Chuong 433, seq430=Chuong 435 (thieu 434, co the nam trong seq429 25KB), seq431=436. Cau cuoi chua ket (tran danh tiep o seq431).",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "Khong co link/quang cao; khong lap doan. Co loi chinh ta nho ('HanLapLap'), khong dang ke.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 500,
+  "type": "gap",
+  "verdict": "merged",
+  "evidence": "Seq 499 (in 504) chứa chương in 505 'Hải uyên yêu thú' (dòng 115, overrides). Cuối 499 cảnh đấu giá, đầu 500 (in 506) cùng bối cảnh phòng đấu giá. 505 nằm trong seq 499.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 718,
+  "type": "oversize",
+  "verdict": "merged",
+  "evidence": "1107 dong, 121KB (~8x trung vi 14KB). Khong co dong tieu de/ghi chu/Quyen trong than, tieu de 724 lien so voi 723/725 nen so hieu khong chung minh gop; ket luan dua tren do dai + cac cho doi canh. Noi dung: pha tran cua phap si Mo Lan (d1-107) -> Ham Lap trong suong mu (109) -> hop ban voi lao gia Ma (129) -> linh thuat dai tran (169-190) -> Ngan Nguyet cu nong (245) -> cu te pha tran / Luc lao giai chiem Nhac (319-357) -> Ham Lap vs nu tu ao xanh Nhac (357-1007) -> Than Su Trong xuat hien, chay tron (1009-1097) -> 4 ngay sau (1099-1107). Toan bo cung mot mach truyen nen la thieu chac chan; ranh gioi la ung vien theo doi canh/nhip.",
+  "boundaries": [
+   109,
+   191,
+   357,
+   669,
+   1009,
+   1099
+  ],
+  "approx_chapters": 7,
+  "noise": "Khong link/quang cao. Co dong lap hoi thoai/doi ten (Quat Dieu/Mục Thượng Sư lan) va nhieu loi dich ('Tử Thành Đâu', 'Hàn Lạp') nhung khong co doan lap nguyen van.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17",
+  "confidence": "low",
+  "note": "agent chỉ đọc ~90 ký tự đầu mỗi dòng; gộp suy từ độ dài và đổi cảnh"
+ },
+ {
+  "seq": 739,
+  "type": "oversize",
+  "verdict": "merged",
+  "evidence": "1135 dong, 114KB (~8x trung vi). Khong co dong tieu de/ghi chu giua than. Seq740 la Chuong 747 (seq739=745) nen thieu so 746 va seq740 mo dau thang tu cuoi seq739 (Nhac lay co dang dong) -> file bi cat dut o giua canh, khong phai ranh gioi chuong. Noi dung: dam phan/cuoc cuoc (d1-151) -> chuan bi, tran phap (153-191) -> Ham Lap vs hac bao ma tu, huyet la quang trao (191-331) -> ba lao quai + dai chien lon (333-593) -> Ham Lap pha huyet trao (595-751) -> ra ngoai, giet Dai Thuong Su (753-969) -> Dien Chung de tu Than Su, Phuong phu nhan (971-1135). Mot mach lien tuc nhung do dai ~8 chuong; ung vien ranh gioi theo doi canh.",
+  "boundaries": [
+   191,
+   333,
+   371,
+   595,
+   753,
+   971
+  ],
+  "approx_chapters": 7,
+  "noise": "Khong link/quang cao; co loi chinh ta dich ('Chí dương/Chí Dương', 'ta đi'), khong co doan lap nguyen van.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17",
+  "confidence": "low",
+  "note": "agent chỉ đọc ~90 ký tự đầu mỗi dòng; gộp suy từ độ dài và đổi cảnh"
+ },
+ {
+  "seq": 740,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Cuối 739 (in 745): nữ tử họ Nhạc đi ra trước hai phe; đầu 740 (in 747): 'Nữ tử họ Nhạc này đem cổ đăng phóng lên không trung'. Liền mạch; không có tiêu đề 746 ẩn.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 975,
+  "type": "prior",
+  "verdict": "merged",
+  "evidence": "đã xác nhận G-013: 5 chương gộp, số in trùng; không mất nội dung",
+  "action": "ignore",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 976,
+  "type": "prior",
+  "verdict": "merged",
+  "evidence": "như 975",
+  "action": "ignore",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 1160,
+  "type": "oversize",
+  "verdict": "merged",
+  "evidence": "Một tiêu đề duy nhất (Chương 1167) cho 1465 dòng/194KB, gấp ~13 lần chương thường (~110 dòng, ~13KB). Cả 13 điểm nghi (33,273,465,547,699,717,753,803,865,877,1031,1225,1279) đều là chuyển cảnh/thời gian (đổi địa điểm, 'nửa ngày sau', 'năm ngày sau', 'mấy canh giờ sau', chuyển POV sang địch) nhưng KHÔNG có tiêu đề chương hay đứt mạch cốt truyện: mạch liên tục Hàn Lập đến Thiên Tinh Thành -> họp bàn với Lăng Ngọc Linh -> giết Tây Môn trưởng lão -> đại chiến Tinh Cung/Nghịch Tinh Minh -> Hàn Lập vs Vạn Thiên Minh -> Lục Đạo Cực Thánh -> Ngũ Ma triệu hoán (dòng 1309). Mạch với 1159: cuối 1159 Hàn Lập trầm ngâm sau khi hỏi tin, đầu 1160 'nghe xong những lời này' liền mạch nhẹ (hơi nhảy nhưng chấp nhận được). Cuối 1160 (Ngũ Ma vừa hiện hình, Hàn Lập thúc pháp quyết) nối thẳng đầu 1161 (Chương 1168, Ngũ Ma/Ngũ Sắc Hỏa Diễm đánh Hắc Giao): liền mạch, không mất đoạn. Đánh số: 1159=1166, 1160=1167, 1161=1168 liên tiếp, nên các chương gốc bị gộp dưới nhãn 1167 và số in không phản ánh.",
+  "boundaries": [
+   33,
+   273,
+   465,
+   547,
+   699,
+   717,
+   753,
+   803,
+   865,
+   877,
+   1031,
+   1225,
+   1279
+  ],
+  "approx_chapters": 13,
+  "noise": "Chú thích người dịch dòng 351 ('Cô lậu quả văn: ...'), 439-441 ('青镂: Thanh lũ. Mình ko rõ...'); dòng 1065 và 1309 KHÔNG phải chú thích (là câu truyện thường, bác). Có ký tự '***' (dòng 879, 'ngọc ***') và chữ lỗi chính tả/nát mã rải rác.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 1222,
+  "type": "oversize",
+  "verdict": "merged",
+  "evidence": "Một tiêu đề (Chương 1229) cho 679 dòng/83KB (~6 lần chương thường). Các điểm 313 và 351 là chuyển ngày ('Một đêm vô sự. Sớm ngày thứ hai', 'sáng ngày thứ ba') liên tục; 103, 413, 591 chỉ là đổi giai đoạn trận (báo động, Báo Cầm Thú xuất hiện, kết thúc trận mãng xà); không tiêu đề giữa chừng. Mạch: Ngân Lang (cuối 1221 liền đầu 1222), trận phòng thủ An Viễn Thành nhiều ngày; cuối 1222 (côn trùng hoàng vụ tiến đến) liền đầu 1223 (Chương 1230: An Viễn Thành bị phá). Dòng 105-187 văn phong thô (sai chính tả: 'củng', 'lự lượng vủ trang', 'tu sỉ', 'hòa thượng' trong ngoặc) xác nhận là bản dịch thô khác. Dòng 293-301: câu hỏi của Trương Khuê (dòng 299 'Kim Cương Quyết tầng ba...?') không có câu trả lời riêng của Hàn Lập; dòng 301 gộp lẫn lời đáp 'Không có gì...' với lời Trương Khuê ('Xem ra Hàn huynh đệ thật có tiền đồ rộng lớn') thành một đoạn - xác nhận mất/ghép lỗi đoạn thoại.",
+  "boundaries": [
+   313,
+   351
+  ],
+  "approx_chapters": 5,
+  "noise": "Dòng 105-187 bản dịch thô (nhiều lỗi chính tả, chú thích trong ngoặc); dòng 299-301 mất câu trả lời của Hàn Lập, lời đáp bị dính vào lời Trương Khuê; điểm 103, 413, 591 là chuyển cảnh không phải ranh giới chương.",
+  "action": "flag_for_merge",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 1270,
+  "type": "prior",
+  "verdict": "merged",
+  "evidence": "4 chương gộp do tiêu đề gõ sai (overrides.merged_chapters)",
+  "action": "flag_for_merge",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 1368,
+  "type": "dup_label",
+  "verdict": "typo",
+  "evidence": "1368 = 'Chương 1375: Ngọc Hoàng đỉnh', 1369 = 'Chương 1375: Chúc Âm Tử', 1370 = 'Chương 1376'. Hai chương khác nội dung, mỗi chương ~123-141 dòng/14-15KB. 1368 kết thúc khi thiếu nữ áo trắng dẫn các thánh tử đi xếp chỗ ở; 1369 mở đầu Thánh tử Xích Dung tộc nói 'Làm phiền đạo hữu', phân chia số thánh tử các tộc, kết thúc Chúc Âm Tử và Xích Thiên bay về hướng Đông đến Giác kỹ tràng; 1370 (Giác kỹ tràng) mở đầu bằng cảnh Hàn Lập dạo phố: liền mạch. Không trùng lặp, không mất. Nhãn lệch từ 1369 trở đi (seq-số in: 7 trước, 6 từ 1369: 1370=1376, 1371=1377, ...), nên số in bị nhảy lùi 1 do nguồn gõ trùng 1375; dùng seq làm khoá là đúng.",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "1369 dòng 3 có ký tự rác ('Thánh t㸁ԩếp theo').",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 1369,
+  "type": "dup_label",
+  "verdict": "typo",
+  "evidence": "Xem seq 1368: 1369 'Chương 1375: Chúc Âm Tử' là chương riêng liền mạch, chỉ trùng số in.",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "Một ký tự nát mã ở dòng 3.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 1539,
+  "type": "prior",
+  "verdict": "typo",
+  "evidence": "số in 155 là gõ sai của 1545",
+  "action": "ignore",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 1540,
+  "type": "prior",
+  "verdict": "typo",
+  "evidence": "số in 1546 đúng",
+  "action": "ignore",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 1764,
+  "type": "oversize",
+  "verdict": "ok",
+  "evidence": "425 dong, 44KB (~3x trung vi). Mot canh lien mach: rut tham (d1-55) -> Ham Lap len Van Linh Dai dau Huy truong lao (89-331) -> Lung gia lao to ra tay 3 chieu (333-425). Khong co dau hieu ranh gioi (khong tieu de, ghi chu, cau ket chuong). Mo dau giua canh (tiep cau 'Nguoi nay chinh la dai truong lao...' cua seq1763) va ket o 'Anh mat han binh lang nhu nuoc!' truoc chieu thu ba -> kha nang day la mot chuong dai, hoac chuong ngan hon cong them. Khong the khang dinh gop.",
+  "boundaries": [],
+  "approx_chapters": 1,
+  "noise": "Khong link/quang cao; khong lap; loi dich nho ('Hàn Lạp', 'Thái Thiên Lê').",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 1872,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Cuối 1871 (in 1876): bầy Ma Dơi gào sóng âm; đầu 1872 (in 1878): 'Tầng tầng sóng âm từ trên hư không tỏa ra'. Liền mạch, số in nhảy.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 2056,
+  "type": "gap",
+  "verdict": "ok",
+  "evidence": "Chuỗi 2054-2056 là Thượng/Trung/Hạ (in 2060,2060,2062). Cuối 2055: ngân diễm bao trùm quang ảnh ma linh; đầu 2056: 'quang ảnh bị ngân diễm thiêu cháy thành khói xanh'. Liền mạch, in 2061 chỉ gõ nhầm số.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 2241,
+  "type": "gap",
+  "verdict": "missing_chapter",
+  "evidence": "Cuối 2240 (in 2246): thuyền Hàn Lập phá cấm chế vào Quảng Nguyên Trai, Tử Linh nói 'khách quý' đến. Đầu 2241 (in 2248): 'Hàn Lập biết những lời nói này của Tử Linh là chân tình... Sau đó Hàn Lập ở Quảng Nguyên Trai một tháng' - cuộc nói chuyện đã xong, đứt mạch, mất chương in 2247.",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 2278,
+  "type": "prior",
+  "verdict": "duplicate",
+  "evidence": "trùng 100% seq 2277",
+  "action": "skip_in_extraction",
+  "source": "kết luận trước 2026-12-10/17"
+ },
+ {
+  "seq": 2279,
+  "type": "gap",
+  "verdict": "missing_chapter",
+  "evidence": "Seq 2277 (in 2284 '(3)') kết ở trận với lão họ Dịch dùng Ngũ Sắc Thần Quang; seq 2278 là bản sao 2277; seq 2279 là '(5)' (in 2286), cảnh Tinh Kiếm/Lục tuyến/vòng tay xanh/Cự Viên đã giữa chừng, không có ở cuối 2277. Thiếu (4) (in 2285).",
+  "action": "ignore",
+  "source": "pntt-audit A 2026-12-17"
+ },
+ {
+  "seq": 2420,
+  "type": "dup_content",
+  "verdict": "duplicate",
+  "evidence": "thân bài trùng 100% seq 2419; phần Trung in 2427 mất khỏi nguồn",
+  "action": "skip_in_extraction",
+  "source": "xử lý tay 2026-12-17 (G-041)"
+ }
+]
