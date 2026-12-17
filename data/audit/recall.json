@@ -1,0 +1,3941 @@
+[
+ {
+  "lot": "0001-0009",
+  "first": 1,
+  "names": 8,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0010-0019",
+  "first": 10,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0020-0029",
+  "first": 20,
+  "names": 5,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0030-0039",
+  "first": 30,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0040-0049",
+  "first": 40,
+  "names": 4,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0050-0058",
+  "first": 50,
+  "names": 5,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0059-0068",
+  "first": 59,
+  "names": 10,
+  "miss": 2,
+  "recall": 0.8,
+  "top_miss": [
+   "Dư Tử Đổng",
+   "Trương Xuân"
+  ]
+ },
+ {
+  "lot": "0069-0078",
+  "first": 69,
+  "names": 7,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0079-0088",
+  "first": 79,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0089-0098",
+  "first": 89,
+  "names": 16,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0099-0108",
+  "first": 99,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0109-0118",
+  "first": 109,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0119-0125",
+  "first": 119,
+  "names": 31,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0126-0132",
+  "first": 126,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0133-0140",
+  "first": 133,
+  "names": 17,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0141-0148",
+  "first": 141,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0149-0155",
+  "first": 149,
+  "names": 8,
+  "miss": 2,
+  "recall": 0.75,
+  "top_miss": [
+   "Hần Lập",
+   "Vị Hứa"
+  ]
+ },
+ {
+  "lot": "0156-0162",
+  "first": 156,
+  "names": 12,
+  "miss": 1,
+  "recall": 0.92,
+  "top_miss": [
+   "Vị Mã"
+  ]
+ },
+ {
+  "lot": "0163-0167",
+  "first": 163,
+  "names": 7,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0168-0175",
+  "first": 168,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0176-0183",
+  "first": 176,
+  "names": 5,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0184-0190",
+  "first": 184,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0191-0197",
+  "first": 191,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0198-0203",
+  "first": 198,
+  "names": 7,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0204-0209",
+  "first": 204,
+  "names": 9,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0210-0215",
+  "first": 210,
+  "names": 3,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0216-0222",
+  "first": 216,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0223-0228",
+  "first": 223,
+  "names": 20,
+  "miss": 2,
+  "recall": 0.9,
+  "top_miss": [
+   "Trúc Cơ Kỳ",
+   "Tiêu Tâm Đắc"
+  ]
+ },
+ {
+  "lot": "0229-0234",
+  "first": 229,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0235-0240",
+  "first": 235,
+  "names": 9,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0241-0246",
+  "first": 241,
+  "names": 14,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0247-0253",
+  "first": 247,
+  "names": 14,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0254-0259",
+  "first": 254,
+  "names": 33,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Thần Phong Châu",
+   "Huyết Vụ"
+  ]
+ },
+ {
+  "lot": "0260-0264",
+  "first": 260,
+  "names": 39,
+  "miss": 4,
+  "recall": 0.9,
+  "top_miss": [
+   "Hán Việt",
+   "Viện Ngôn Ngữ Học",
+   "Thiên Tú Giáo",
+   "Đại Hiệp Cốc"
+  ]
+ },
+ {
+  "lot": "0265-0271",
+  "first": 265,
+  "names": 29,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Thiên Nam"
+  ]
+ },
+ {
+  "lot": "0272-0278",
+  "first": 272,
+  "names": 18,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Yến Linh Bảo"
+  ]
+ },
+ {
+  "lot": "0279-0285",
+  "first": 279,
+  "names": 25,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Phong Vũ"
+  ]
+ },
+ {
+  "lot": "0286-0292",
+  "first": 286,
+  "names": 9,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0293-0299",
+  "first": 293,
+  "names": 12,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0300-0306",
+  "first": 300,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0307-0313",
+  "first": 307,
+  "names": 36,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0314-0320",
+  "first": 314,
+  "names": 25,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0321-0327",
+  "first": 321,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0328-0334",
+  "first": 328,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0335-0341",
+  "first": 335,
+  "names": 27,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0342-0348",
+  "first": 342,
+  "names": 29,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hàn Phong Cốc"
+  ]
+ },
+ {
+  "lot": "0349-0355",
+  "first": 349,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0356-0362",
+  "first": 356,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0363-0368",
+  "first": 363,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0369-0374",
+  "first": 369,
+  "names": 42,
+  "miss": 3,
+  "recall": 0.93,
+  "top_miss": [
+   "Thiên Nam",
+   "Tiểu Hoàn Sơn",
+   "Kim Đan"
+  ]
+ },
+ {
+  "lot": "0375-0381",
+  "first": 375,
+  "names": 28,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Luyện Khí Kỳ"
+  ]
+ },
+ {
+  "lot": "0382-0388",
+  "first": 382,
+  "names": 35,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Thiên Nam"
+  ]
+ },
+ {
+  "lot": "0389-0395",
+  "first": 389,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0396-0401",
+  "first": 396,
+  "names": 31,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Xích Hoả"
+  ]
+ },
+ {
+  "lot": "0402-0408",
+  "first": 402,
+  "names": 26,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0409-0415",
+  "first": 409,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0416-0422",
+  "first": 416,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0423-0428",
+  "first": 423,
+  "names": 32,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0429-0430",
+  "first": 429,
+  "names": 19,
+  "miss": 2,
+  "recall": 0.89,
+  "top_miss": [
+   "Hàn LậpLập",
+   "Nguyên Anh"
+  ]
+ },
+ {
+  "lot": "0431-0437",
+  "first": 431,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0438-0444",
+  "first": 438,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0445-0451",
+  "first": 445,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Trúc Cơ"
+  ]
+ },
+ {
+  "lot": "0452-0458",
+  "first": 452,
+  "names": 29,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0459-0465",
+  "first": 459,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0466-0472",
+  "first": 466,
+  "names": 31,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0473-0478",
+  "first": 473,
+  "names": 33,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Huyết Ngọc Tri Chu",
+   "Vạn Thiên Mình"
+  ]
+ },
+ {
+  "lot": "0479-0485",
+  "first": 479,
+  "names": 23,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0486-0492",
+  "first": 486,
+  "names": 32,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Nghịch Minh Tinh",
+   "Cực Âm"
+  ]
+ },
+ {
+  "lot": "0493-0498",
+  "first": 493,
+  "names": 17,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0499-0504",
+  "first": 499,
+  "names": 39,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0505-0511",
+  "first": 505,
+  "names": 29,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0512-0518",
+  "first": 512,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0519-0525",
+  "first": 519,
+  "names": 34,
+  "miss": 4,
+  "recall": 0.88,
+  "top_miss": [
+   "Túi Trữ Vật",
+   "Trúc Cơ Kỳ",
+   "Luyện Khí",
+   "Truyện Tống Trận"
+  ]
+ },
+ {
+  "lot": "0526-0532",
+  "first": 526,
+  "names": 30,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Giao Long Nhất",
+   "Kết Đan Kỳ"
+  ]
+ },
+ {
+  "lot": "0533-0539",
+  "first": 533,
+  "names": 26,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Kiềm Lam Băng Diễm"
+  ]
+ },
+ {
+  "lot": "0540-0546",
+  "first": 540,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Loạn Tinh Hải"
+  ]
+ },
+ {
+  "lot": "0547-0553",
+  "first": 547,
+  "names": 26,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Huyền Âm"
+  ]
+ },
+ {
+  "lot": "0554-0560",
+  "first": 554,
+  "names": 27,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0561-0567",
+  "first": 561,
+  "names": 23,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0568-0573",
+  "first": 568,
+  "names": 15,
+  "miss": 2,
+  "recall": 0.87,
+  "top_miss": [
+   "Trúc Cơ Kỳ",
+   "Âm Tư"
+  ]
+ },
+ {
+  "lot": "0574-0580",
+  "first": 574,
+  "names": 14,
+  "miss": 1,
+  "recall": 0.93,
+  "top_miss": [
+   "Tinh Cung"
+  ]
+ },
+ {
+  "lot": "0581-0584",
+  "first": 581,
+  "names": 32,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Túi Trữ Vật"
+  ]
+ },
+ {
+  "lot": "0585-0591",
+  "first": 585,
+  "names": 34,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Túi Trữ Vật",
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "0592-0598",
+  "first": 592,
+  "names": 12,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0599-0605",
+  "first": 599,
+  "names": 32,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Hư Thiên Đỉnh",
+   "Nguyên Anh"
+  ]
+ },
+ {
+  "lot": "0606-0611",
+  "first": 606,
+  "names": 33,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hỏa Vân Phong"
+  ]
+ },
+ {
+  "lot": "0612-0618",
+  "first": 612,
+  "names": 31,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Vị Vệ",
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "0619-0623",
+  "first": 619,
+  "names": 31,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Trúc Cơ Kỳ",
+   "Hư Thiên Điện"
+  ]
+ },
+ {
+  "lot": "0624-0630",
+  "first": 624,
+  "names": 30,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Ma Diễm Môn"
+  ]
+ },
+ {
+  "lot": "0631-0636",
+  "first": 631,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0637-0642",
+  "first": 637,
+  "names": 28,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Hàn Lệ"
+  ]
+ },
+ {
+  "lot": "0643-0649",
+  "first": 643,
+  "names": 43,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Nguyên Anh Hậu Kỳ",
+   "Thiên Nam"
+  ]
+ },
+ {
+  "lot": "0650-0656",
+  "first": 650,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Trúc Cơ Kỳ"
+  ]
+ },
+ {
+  "lot": "0657-0663",
+  "first": 657,
+  "names": 28,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Thành Điền Thiên",
+   "Trúc Cơ Kỳ"
+  ]
+ },
+ {
+  "lot": "0664-0669",
+  "first": 664,
+  "names": 37,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Âm Minh",
+   "Trúc Cơ Kỳ"
+  ]
+ },
+ {
+  "lot": "0670-0676",
+  "first": 670,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0677-0683",
+  "first": 677,
+  "names": 29,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Nguyên Anh Kỳ",
+   "Vạn Xích Nhất Tuyết"
+  ]
+ },
+ {
+  "lot": "0684-0690",
+  "first": 684,
+  "names": 55,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0691-0697",
+  "first": 691,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0698-0704",
+  "first": 698,
+  "names": 40,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0705-0711",
+  "first": 705,
+  "names": 55,
+  "miss": 3,
+  "recall": 0.95,
+  "top_miss": [
+   "Kết Đan Tu Sĩ",
+   "Nguyên Anh Hậu Kỳ",
+   "Hóa Thần Kỳ"
+  ]
+ },
+ {
+  "lot": "0712-0717",
+  "first": 712,
+  "names": 16,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0718-0718",
+  "first": 718,
+  "names": 36,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Kết Đan Tu Sĩ",
+   "Kết Đan Kỳ"
+  ]
+ },
+ {
+  "lot": "0719-0724",
+  "first": 719,
+  "names": 48,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0725-0730",
+  "first": 725,
+  "names": 46,
+  "miss": 1,
+  "recall": 0.98,
+  "top_miss": [
+   "Kiềm Lam Băng Diễm"
+  ]
+ },
+ {
+  "lot": "0731-0736",
+  "first": 731,
+  "names": 37,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Nguỵ Vô Nhai",
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "0737-0738",
+  "first": 737,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0739-0739",
+  "first": 739,
+  "names": 27,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Nguyên Anh Kỳ",
+   "Kiềm Lam Băng Diễm"
+  ]
+ },
+ {
+  "lot": "0740-0744",
+  "first": 740,
+  "names": 27,
+  "miss": 4,
+  "recall": 0.85,
+  "top_miss": [
+   "Hóa Thần Kỳ",
+   "Hoả Điểu",
+   "Nguyên Anh Kỳ",
+   "Ích Tà Thần Lôi"
+  ]
+ },
+ {
+  "lot": "0745-0750",
+  "first": 745,
+  "names": 35,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Túi Trữ Vật"
+  ]
+ },
+ {
+  "lot": "0751-0756",
+  "first": 751,
+  "names": 25,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Túi Trữ Vật"
+  ]
+ },
+ {
+  "lot": "0757-0761",
+  "first": 757,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0762-0767",
+  "first": 762,
+  "names": 43,
+  "miss": 4,
+  "recall": 0.91,
+  "top_miss": [
+   "Hóa Thần Kỳ",
+   "Kết Đan Tu Sĩ",
+   "Nguyên Anh Kỳ",
+   "Túi Trữ Vật"
+  ]
+ },
+ {
+  "lot": "0768-0773",
+  "first": 768,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Linh Thạch Bậc Trung"
+  ]
+ },
+ {
+  "lot": "0774-0779",
+  "first": 774,
+  "names": 19,
+  "miss": 1,
+  "recall": 0.95,
+  "top_miss": [
+   "Kết Đan Tu Sĩ"
+  ]
+ },
+ {
+  "lot": "0780-0785",
+  "first": 780,
+  "names": 34,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Túi Trữ Vật",
+   "Hỏa Thềm Thú",
+   "Thềm Thú"
+  ]
+ },
+ {
+  "lot": "0786-0791",
+  "first": 786,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0792-0797",
+  "first": 792,
+  "names": 26,
+  "miss": 2,
+  "recall": 0.92,
+  "top_miss": [
+   "Túi Trữ Vật",
+   "Kết Đan Tu Sĩ"
+  ]
+ },
+ {
+  "lot": "0798-0803",
+  "first": 798,
+  "names": 27,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Túi Trữ Vật"
+  ]
+ },
+ {
+  "lot": "0804-0809",
+  "first": 804,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0810-0815",
+  "first": 810,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0816-0821",
+  "first": 816,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0822-0827",
+  "first": 822,
+  "names": 47,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Trừ Châu",
+   "Kết Đan Tu Sĩ"
+  ]
+ },
+ {
+  "lot": "0828-0833",
+  "first": 828,
+  "names": 44,
+  "miss": 5,
+  "recall": 0.89,
+  "top_miss": [
+   "Kết Đan Kỳ",
+   "Nguyên Anh Kỳ",
+   "Trúc Cơ Kỳ",
+   "Kết Nguyên",
+   "Hàn Lập Liếc"
+  ]
+ },
+ {
+  "lot": "0834-0839",
+  "first": 834,
+  "names": 42,
+  "miss": 1,
+  "recall": 0.98,
+  "top_miss": [
+   "Kiềm Lam Băng Diễm"
+  ]
+ },
+ {
+  "lot": "0840-0845",
+  "first": 840,
+  "names": 29,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hàn Lập Thần"
+  ]
+ },
+ {
+  "lot": "0846-0851",
+  "first": 846,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0852-0857",
+  "first": 852,
+  "names": 17,
+  "miss": 2,
+  "recall": 0.88,
+  "top_miss": [
+   "Thiên Thuỷ Hà",
+   "Đông Sơn"
+  ]
+ },
+ {
+  "lot": "0858-0862",
+  "first": 858,
+  "names": 13,
+  "miss": 1,
+  "recall": 0.92,
+  "top_miss": [
+   "Quỷ La"
+  ]
+ },
+ {
+  "lot": "0863-0867",
+  "first": 863,
+  "names": 16,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0868-0873",
+  "first": 868,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0874-0879",
+  "first": 874,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0880-0885",
+  "first": 880,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0886-0891",
+  "first": 886,
+  "names": 24,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Thiên Nam",
+   "Tứ Thư Ngũ Kinh",
+   "Loạn Tinh"
+  ]
+ },
+ {
+  "lot": "0892-0897",
+  "first": 892,
+  "names": 27,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Tam Hoàng",
+   "Xích Hoả"
+  ]
+ },
+ {
+  "lot": "0898-0903",
+  "first": 898,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0904-0909",
+  "first": 904,
+  "names": 19,
+  "miss": 1,
+  "recall": 0.95,
+  "top_miss": [
+   "Tấn Tây"
+  ]
+ },
+ {
+  "lot": "0910-0915",
+  "first": 910,
+  "names": 34,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0916-0921",
+  "first": 916,
+  "names": 26,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Tinh Tuỷ"
+  ]
+ },
+ {
+  "lot": "0922-0927",
+  "first": 922,
+  "names": 12,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0928-0933",
+  "first": 928,
+  "names": 21,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0934-0939",
+  "first": 934,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0940-0945",
+  "first": 940,
+  "names": 23,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0946-0951",
+  "first": 946,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0952-0957",
+  "first": 952,
+  "names": 14,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0958-0962",
+  "first": 958,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0963-0968",
+  "first": 963,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0969-0974",
+  "first": 969,
+  "names": 39,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0975-0975",
+  "first": 975,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0976-0976",
+  "first": 976,
+  "names": 18,
+  "miss": 4,
+  "recall": 0.78,
+  "top_miss": [
+   "Độc Thánh",
+   "Nguyên Sát",
+   "Trấn Ma",
+   "Hóa Thần"
+  ]
+ },
+ {
+  "lot": "0977-0981",
+  "first": 977,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0982-0987",
+  "first": 982,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "0988-0993",
+  "first": 988,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hoá Long Tỳ"
+  ]
+ },
+ {
+  "lot": "0994-0998",
+  "first": 994,
+  "names": 40,
+  "miss": 4,
+  "recall": 0.9,
+  "top_miss": [
+   "Tiểu Tông Môn",
+   "Đại Tông Môn",
+   "Hoá Tiên Tông",
+   "Hoả Tinh Tảo"
+  ]
+ },
+ {
+  "lot": "0999-1003",
+  "first": 999,
+  "names": 28,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Xích Diễm"
+  ]
+ },
+ {
+  "lot": "1004-1009",
+  "first": 1004,
+  "names": 36,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Phong Hoả Giao"
+  ]
+ },
+ {
+  "lot": "1010-1014",
+  "first": 1010,
+  "names": 31,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1015-1020",
+  "first": 1015,
+  "names": 50,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Tiểu Cổ",
+   "Cổ Tu"
+  ]
+ },
+ {
+  "lot": "1021-1025",
+  "first": 1021,
+  "names": 37,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Hoá Long Tỳ",
+   "Hắc Tuỷ Toản"
+  ]
+ },
+ {
+  "lot": "1026-1031",
+  "first": 1026,
+  "names": 51,
+  "miss": 3,
+  "recall": 0.94,
+  "top_miss": [
+   "Hoá Thần Kỳ",
+   "Hoá Thần Hậu Kỳ",
+   "Thiên Nam"
+  ]
+ },
+ {
+  "lot": "1032-1037",
+  "first": 1032,
+  "names": 26,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1038-1042",
+  "first": 1038,
+  "names": 26,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "1043-1048",
+  "first": 1043,
+  "names": 34,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1049-1053",
+  "first": 1049,
+  "names": 29,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1054-1058",
+  "first": 1054,
+  "names": 19,
+  "miss": 2,
+  "recall": 0.89,
+  "top_miss": [
+   "Truyện Tống Trận",
+   "Hoá Thần Kỳ"
+  ]
+ },
+ {
+  "lot": "1059-1064",
+  "first": 1059,
+  "names": 31,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Xích Diễm",
+   "Hỏa Vân"
+  ]
+ },
+ {
+  "lot": "1065-1070",
+  "first": 1065,
+  "names": 45,
+  "miss": 7,
+  "recall": 0.84,
+  "top_miss": [
+   "Trầm Thuỷ",
+   "Càm Lam Đỉnh",
+   "Kim Ti Kiếm Trận",
+   "Âm Linh Thuỷ",
+   "Tử Diễm",
+   "Lam Diễm",
+   "Cự Đỉnh"
+  ]
+ },
+ {
+  "lot": "1071-1076",
+  "first": 1071,
+  "names": 41,
+  "miss": 6,
+  "recall": 0.85,
+  "top_miss": [
+   "Hỏa Hải",
+   "Tử La Cực Hoả",
+   "Thái Âm Hoả Nha",
+   "Hoả Nha",
+   "Lục Hoả",
+   "Cự Đỉnh"
+  ]
+ },
+ {
+  "lot": "1077-1082",
+  "first": 1077,
+  "names": 42,
+  "miss": 5,
+  "recall": 0.88,
+  "top_miss": [
+   "Tử Diễm",
+   "Bạch Mang",
+   "Hoả Nha",
+   "Cự Phiên",
+   "Hư Thiện Điện"
+  ]
+ },
+ {
+  "lot": "1083-1088",
+  "first": 1083,
+  "names": 30,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1089-1094",
+  "first": 1089,
+  "names": 39,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Trúc Cơ Kỳ"
+  ]
+ },
+ {
+  "lot": "1095-1100",
+  "first": 1095,
+  "names": 32,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Phệ Kim Trung"
+  ]
+ },
+ {
+  "lot": "1101-1106",
+  "first": 1101,
+  "names": 32,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Ngọc Chuy",
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "1107-1112",
+  "first": 1107,
+  "names": 33,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Nhân Giới",
+   "Lục Hỏa"
+  ]
+ },
+ {
+  "lot": "1113-1119",
+  "first": 1113,
+  "names": 54,
+  "miss": 3,
+  "recall": 0.94,
+  "top_miss": [
+   "Hoá Thần",
+   "Kết Đan Kỳ",
+   "Trúc Cơ Kỳ"
+  ]
+ },
+ {
+  "lot": "1120-1124",
+  "first": 1120,
+  "names": 43,
+  "miss": 3,
+  "recall": 0.93,
+  "top_miss": [
+   "Hoá Thần",
+   "Hoá Thần Kỳ",
+   "Thạch Môn"
+  ]
+ },
+ {
+  "lot": "1125-1129",
+  "first": 1125,
+  "names": 37,
+  "miss": 3,
+  "recall": 0.92,
+  "top_miss": [
+   "Quỉ Linh Môn",
+   "Hoá Vũ Môn",
+   "Qủy Linh Môn"
+  ]
+ },
+ {
+  "lot": "1130-1135",
+  "first": 1130,
+  "names": 39,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1136-1141",
+  "first": 1136,
+  "names": 49,
+  "miss": 4,
+  "recall": 0.92,
+  "top_miss": [
+   "Hoả Linh Ti",
+   "Truỵ Ma Cốc",
+   "Hoả Kỳ Lân",
+   "Tử La Cực Hoả"
+  ]
+ },
+ {
+  "lot": "1142-1147",
+  "first": 1142,
+  "names": 35,
+  "miss": 4,
+  "recall": 0.89,
+  "top_miss": [
+   "Tiểu Phiến",
+   "Tam Sắc Vũ Phiến",
+   "Tam Sắc Diễm",
+   "Nhân Giới"
+  ]
+ },
+ {
+  "lot": "1148-1153",
+  "first": 1148,
+  "names": 25,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Truỵ Ma Cốc"
+  ]
+ },
+ {
+  "lot": "1154-1159",
+  "first": 1154,
+  "names": 70,
+  "miss": 1,
+  "recall": 0.99,
+  "top_miss": [
+   "Trữ Vật"
+  ]
+ },
+ {
+  "lot": "1160-1160",
+  "first": 1160,
+  "names": 70,
+  "miss": 6,
+  "recall": 0.91,
+  "top_miss": [
+   "Hắc Phong",
+   "Quý Cung",
+   "Thanh Bạch",
+   "Hoá Thần",
+   "Thúy Lục",
+   "Tử Sắc Quang Nhận"
+  ]
+ },
+ {
+  "lot": "1161-1166",
+  "first": 1161,
+  "names": 62,
+  "miss": 4,
+  "recall": 0.94,
+  "top_miss": [
+   "Đại Môn",
+   "Ngũ Sắc Hoả Diễm",
+   "Hoá Thần Kỳ",
+   "Khôi Lỗi"
+  ]
+ },
+ {
+  "lot": "1167-1172",
+  "first": 1167,
+  "names": 40,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hoá Thần"
+  ]
+ },
+ {
+  "lot": "1173-1178",
+  "first": 1173,
+  "names": 27,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Hoá Thần",
+   "Ma Tuỷ Phi Đao"
+  ]
+ },
+ {
+  "lot": "1179-1184",
+  "first": 1179,
+  "names": 29,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Hóa Thần Kỳ",
+   "Nguyên Anh Kỳ"
+  ]
+ },
+ {
+  "lot": "1185-1190",
+  "first": 1185,
+  "names": 23,
+  "miss": 5,
+  "recall": 0.78,
+  "top_miss": [
+   "Nhân Giới",
+   "Nguyên Anh Kỳ",
+   "Hoá Thần",
+   "Thái Âm Chân Hoả",
+   "Thái Âm Hoả Điểu"
+  ]
+ },
+ {
+  "lot": "1191-1196",
+  "first": 1191,
+  "names": 47,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1197-1202",
+  "first": 1197,
+  "names": 50,
+  "miss": 3,
+  "recall": 0.94,
+  "top_miss": [
+   "Cổ Ma",
+   "Hoả Linh Ti",
+   "Truỵ Ma Cốc"
+  ]
+ },
+ {
+  "lot": "1203-1208",
+  "first": 1203,
+  "names": 36,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hoá Thần"
+  ]
+ },
+ {
+  "lot": "1209-1214",
+  "first": 1209,
+  "names": 26,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1215-1220",
+  "first": 1215,
+  "names": 50,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Thất Yêu Địa",
+   "Yêu Tộc Thất Địa"
+  ]
+ },
+ {
+  "lot": "1221-1221",
+  "first": 1221,
+  "names": 8,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1222-1222",
+  "first": 1222,
+  "names": 21,
+  "miss": 2,
+  "recall": 0.9,
+  "top_miss": [
+   "Xích Giao",
+   "Xích Mãng Thú"
+  ]
+ },
+ {
+  "lot": "1223-1228",
+  "first": 1223,
+  "names": 20,
+  "miss": 1,
+  "recall": 0.95,
+  "top_miss": [
+   "Hoá Thần"
+  ]
+ },
+ {
+  "lot": "1229-1234",
+  "first": 1229,
+  "names": 45,
+  "miss": 1,
+  "recall": 0.98,
+  "top_miss": [
+   "NgânTâm Thạch"
+  ]
+ },
+ {
+  "lot": "1235-1240",
+  "first": 1235,
+  "names": 42,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1241-1246",
+  "first": 1241,
+  "names": 61,
+  "miss": 3,
+  "recall": 0.95,
+  "top_miss": [
+   "Nhân Yêu",
+   "Yêu Nhân",
+   "Huyết Sắc Liên Hoa"
+  ]
+ },
+ {
+  "lot": "1247-1252",
+  "first": 1247,
+  "names": 43,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1253-1258",
+  "first": 1253,
+  "names": 36,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Thanh Giáp"
+  ]
+ },
+ {
+  "lot": "1259-1264",
+  "first": 1259,
+  "names": 28,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Hắc Linh"
+  ]
+ },
+ {
+  "lot": "1265-1269",
+  "first": 1265,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1270-1273",
+  "first": 1270,
+  "names": 45,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Phệ Linh Thiên Hoả",
+   "Lôi Điện"
+  ]
+ },
+ {
+  "lot": "1274-1280",
+  "first": 1274,
+  "names": 56,
+  "miss": 5,
+  "recall": 0.91,
+  "top_miss": [
+   "Liên Hoa",
+   "Phỉ Thuý Tiểu Giao",
+   "Phệ Linh Thiên Hoả",
+   "Luyện Hư Kỳ",
+   "Kim Hồ"
+  ]
+ },
+ {
+  "lot": "1281-1287",
+  "first": 1281,
+  "names": 43,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1288-1293",
+  "first": 1288,
+  "names": 49,
+  "miss": 3,
+  "recall": 0.94,
+  "top_miss": [
+   "Phù Lê Chi Đạo",
+   "Nguyên Anh",
+   "Mặt Hàn Lập"
+  ]
+ },
+ {
+  "lot": "1294-1299",
+  "first": 1294,
+  "names": 49,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Linh Chu",
+   "Linh Quả"
+  ]
+ },
+ {
+  "lot": "1300-1305",
+  "first": 1300,
+  "names": 28,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1306-1311",
+  "first": 1306,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1312-1317",
+  "first": 1312,
+  "names": 26,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1318-1323",
+  "first": 1318,
+  "names": 9,
+  "miss": 1,
+  "recall": 0.89,
+  "top_miss": [
+   "Ngã Đằng"
+  ]
+ },
+ {
+  "lot": "1324-1329",
+  "first": 1324,
+  "names": 24,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Chân Thiềm Thú"
+  ]
+ },
+ {
+  "lot": "1330-1335",
+  "first": 1330,
+  "names": 24,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Hóa Thần Nhân"
+  ]
+ },
+ {
+  "lot": "1336-1341",
+  "first": 1336,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1342-1347",
+  "first": 1342,
+  "names": 28,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Hoa Mộc Linh",
+   "Khôn Ma Võng"
+  ]
+ },
+ {
+  "lot": "1348-1353",
+  "first": 1348,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1354-1359",
+  "first": 1354,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1360-1365",
+  "first": 1360,
+  "names": 7,
+  "miss": 1,
+  "recall": 0.86,
+  "top_miss": [
+   "Tu Di Đồ"
+  ]
+ },
+ {
+  "lot": "1366-1371",
+  "first": 1366,
+  "names": 16,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1372-1377",
+  "first": 1372,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1378-1384",
+  "first": 1378,
+  "names": 29,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1385-1391",
+  "first": 1385,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1392-1398",
+  "first": 1392,
+  "names": 32,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1399-1405",
+  "first": 1399,
+  "names": 40,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1406-1412",
+  "first": 1406,
+  "names": 21,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1413-1418",
+  "first": 1413,
+  "names": 17,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Minh Thủy"
+  ]
+ },
+ {
+  "lot": "1419-1424",
+  "first": 1419,
+  "names": 14,
+  "miss": 1,
+  "recall": 0.93,
+  "top_miss": [
+   "Nguyên Dao Nghiên Lệ"
+  ]
+ },
+ {
+  "lot": "1425-1430",
+  "first": 1425,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1431-1436",
+  "first": 1431,
+  "names": 18,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1437-1442",
+  "first": 1437,
+  "names": 16,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Nguyên Dao Nguyên Lệ"
+  ]
+ },
+ {
+  "lot": "1443-1448",
+  "first": 1443,
+  "names": 25,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Nguyên Dao Nghiên Lệ"
+  ]
+ },
+ {
+  "lot": "1449-1454",
+  "first": 1449,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1455-1460",
+  "first": 1455,
+  "names": 40,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1461-1466",
+  "first": 1461,
+  "names": 25,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1467-1473",
+  "first": 1467,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1474-1479",
+  "first": 1474,
+  "names": 19,
+  "miss": 1,
+  "recall": 0.95,
+  "top_miss": [
+   "Liệt Dương Đan"
+  ]
+ },
+ {
+  "lot": "1480-1485",
+  "first": 1480,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1486-1490",
+  "first": 1486,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1491-1496",
+  "first": 1491,
+  "names": 15,
+  "miss": 1,
+  "recall": 0.93,
+  "top_miss": [
+   "Lục Quanh Thành"
+  ]
+ },
+ {
+  "lot": "1497-1502",
+  "first": 1497,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1503-1509",
+  "first": 1503,
+  "names": 14,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1510-1516",
+  "first": 1510,
+  "names": 20,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1517-1523",
+  "first": 1517,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1524-1530",
+  "first": 1524,
+  "names": 30,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Nghiễm Hàn Lênh",
+   "Giáp Xi Tộc"
+  ]
+ },
+ {
+  "lot": "1531-1537",
+  "first": 1531,
+  "names": 24,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1538-1543",
+  "first": 1538,
+  "names": 27,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1544-1548",
+  "first": 1544,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1549-1553",
+  "first": 1549,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1554-1559",
+  "first": 1554,
+  "names": 18,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Hoá Thần Kỳ"
+  ]
+ },
+ {
+  "lot": "1560-1565",
+  "first": 1560,
+  "names": 14,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1566-1571",
+  "first": 1566,
+  "names": 12,
+  "miss": 1,
+  "recall": 0.92,
+  "top_miss": [
+   "Huyền Thiên Chí Bảo"
+  ]
+ },
+ {
+  "lot": "1572-1577",
+  "first": 1572,
+  "names": 8,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1578-1583",
+  "first": 1578,
+  "names": 10,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1584-1589",
+  "first": 1584,
+  "names": 13,
+  "miss": 1,
+  "recall": 0.92,
+  "top_miss": [
+   "Hỏa Điểu"
+  ]
+ },
+ {
+  "lot": "1590-1595",
+  "first": 1590,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1596-1600",
+  "first": 1596,
+  "names": 12,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1601-1607",
+  "first": 1601,
+  "names": 25,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1608-1614",
+  "first": 1608,
+  "names": 23,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1615-1620",
+  "first": 1615,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1621-1627",
+  "first": 1621,
+  "names": 19,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1628-1633",
+  "first": 1628,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1634-1639",
+  "first": 1634,
+  "names": 7,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1640-1645",
+  "first": 1640,
+  "names": 9,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1646-1651",
+  "first": 1646,
+  "names": 13,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1652-1657",
+  "first": 1652,
+  "names": 9,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1658-1663",
+  "first": 1658,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1664-1669",
+  "first": 1664,
+  "names": 5,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1670-1675",
+  "first": 1670,
+  "names": 11,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1676-1681",
+  "first": 1676,
+  "names": 34,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1682-1686",
+  "first": 1682,
+  "names": 37,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1687-1691",
+  "first": 1687,
+  "names": 29,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tên Thiên Vệ"
+  ]
+ },
+ {
+  "lot": "1692-1695",
+  "first": 1692,
+  "names": 27,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Ngũ Sắc Linh Văn"
+  ]
+ },
+ {
+  "lot": "1696-1701",
+  "first": 1696,
+  "names": 29,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hoá Thần Kỳ"
+  ]
+ },
+ {
+  "lot": "1702-1706",
+  "first": 1702,
+  "names": 32,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1707-1712",
+  "first": 1707,
+  "names": 30,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hoá Thần"
+  ]
+ },
+ {
+  "lot": "1713-1717",
+  "first": 1713,
+  "names": 28,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Trúc Cơ Kỳ",
+   "Bạch Hoá Cập"
+  ]
+ },
+ {
+  "lot": "1718-1723",
+  "first": 1718,
+  "names": 33,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Hóa Thần"
+  ]
+ },
+ {
+  "lot": "1724-1729",
+  "first": 1724,
+  "names": 48,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1730-1736",
+  "first": 1730,
+  "names": 63,
+  "miss": 2,
+  "recall": 0.97,
+  "top_miss": [
+   "Ẩn Ám Linh",
+   "Bổn Vương"
+  ]
+ },
+ {
+  "lot": "1737-1743",
+  "first": 1737,
+  "names": 28,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Chiến Chu"
+  ]
+ },
+ {
+  "lot": "1744-1749",
+  "first": 1744,
+  "names": 32,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1750-1755",
+  "first": 1750,
+  "names": 25,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Triệu Hỗ",
+   "Thường Kiến",
+   "Tùng Thẩm"
+  ]
+ },
+ {
+  "lot": "1756-1762",
+  "first": 1756,
+  "names": 34,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1763-1766",
+  "first": 1763,
+  "names": 15,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1767-1772",
+  "first": 1767,
+  "names": 42,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1773-1778",
+  "first": 1773,
+  "names": 35,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Nhân Yêu",
+   "Cự Cầm"
+  ]
+ },
+ {
+  "lot": "1779-1783",
+  "first": 1779,
+  "names": 21,
+  "miss": 2,
+  "recall": 0.9,
+  "top_miss": [
+   "Lôi Lan Thánh",
+   "Đội Chấp Pháp"
+  ]
+ },
+ {
+  "lot": "1784-1788",
+  "first": 1784,
+  "names": 22,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1789-1794",
+  "first": 1789,
+  "names": 25,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1795-1800",
+  "first": 1795,
+  "names": 25,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1801-1806",
+  "first": 1801,
+  "names": 36,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1807-1812",
+  "first": 1807,
+  "names": 5,
+  "miss": 0,
+  "recall": 1.0,
+  "top_miss": []
+ },
+ {
+  "lot": "1870-1875",
+  "first": 1870,
+  "names": 22,
+  "miss": 2,
+  "recall": 0.91,
+  "top_miss": [
+   "Linh Điêu",
+   "Cự Mãng"
+  ]
+ },
+ {
+  "lot": "1876-1881",
+  "first": 1876,
+  "names": 36,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "GIỚI CHI CHIẾN",
+   "Linh Điêu"
+  ]
+ },
+ {
+  "lot": "1882-1887",
+  "first": 1882,
+  "names": 17,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1888-1893",
+  "first": 1888,
+  "names": 32,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Lôi Minh",
+   "Phạm Thánh Kim Thân",
+   "Chi Tiên Linh"
+  ]
+ },
+ {
+  "lot": "1894-1899",
+  "first": 1894,
+  "names": 31,
+  "miss": 7,
+  "recall": 0.77,
+  "top_miss": [
+   "GIỚI CHI CHIẾN",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "Phàm Nhân",
+   "Kinh Hồng",
+   "Ma Tôn Hợp Thể",
+   "Linh Điêu"
+  ]
+ },
+ {
+  "lot": "1900-1905",
+  "first": 1900,
+  "names": 36,
+  "miss": 4,
+  "recall": 0.89,
+  "top_miss": [
+   "Phàm Nhân",
+   "Linh Điêu",
+   "GIỚI CHI CHIẾN",
+   "Ngũ Dương Hoá Nguyệt"
+  ]
+ },
+ {
+  "lot": "1906-1911",
+  "first": 1906,
+  "names": 17,
+  "miss": 3,
+  "recall": 0.82,
+  "top_miss": [
+   "Phàm Nhân",
+   "Linh Điêu",
+   "Nhân Ma"
+  ]
+ },
+ {
+  "lot": "1912-1917",
+  "first": 1912,
+  "names": 25,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Phàm Nhân",
+   "Linh Điêu",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1918-1923",
+  "first": 1918,
+  "names": 27,
+  "miss": 6,
+  "recall": 0.78,
+  "top_miss": [
+   "GIỚI CHI CHIẾN",
+   "Phàm Nhân",
+   "Linh Điêu",
+   "Trấn Ma Toả",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả"
+  ]
+ },
+ {
+  "lot": "1924-1929",
+  "first": 1924,
+  "names": 12,
+  "miss": 3,
+  "recall": 0.75,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1930-1935",
+  "first": 1930,
+  "names": 10,
+  "miss": 3,
+  "recall": 0.7,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1936-1940",
+  "first": 1936,
+  "names": 18,
+  "miss": 4,
+  "recall": 0.78,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Linh Điêu"
+  ]
+ },
+ {
+  "lot": "1941-1946",
+  "first": 1941,
+  "names": 19,
+  "miss": 4,
+  "recall": 0.79,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1947-1952",
+  "first": 1947,
+  "names": 28,
+  "miss": 5,
+  "recall": 0.82,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Huyền Thìên"
+  ]
+ },
+ {
+  "lot": "1953-1958",
+  "first": 1953,
+  "names": 28,
+  "miss": 5,
+  "recall": 0.82,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Họp Thể"
+  ]
+ },
+ {
+  "lot": "1959-1964",
+  "first": 1959,
+  "names": 21,
+  "miss": 6,
+  "recall": 0.71,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Họp Thể",
+   "Đại Thùa"
+  ]
+ },
+ {
+  "lot": "1965-1970",
+  "first": 1965,
+  "names": 29,
+  "miss": 3,
+  "recall": 0.9,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1971-1976",
+  "first": 1971,
+  "names": 18,
+  "miss": 4,
+  "recall": 0.78,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1977-1982",
+  "first": 1977,
+  "names": 15,
+  "miss": 4,
+  "recall": 0.73,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "1983-1988",
+  "first": 1983,
+  "names": 26,
+  "miss": 5,
+  "recall": 0.81,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Hợp Thể Trang Kỳ"
+  ]
+ },
+ {
+  "lot": "1989-1993",
+  "first": 1989,
+  "names": 12,
+  "miss": 5,
+  "recall": 0.58,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Nhân Yêu"
+  ]
+ },
+ {
+  "lot": "1994-1999",
+  "first": 1994,
+  "names": 35,
+  "miss": 4,
+  "recall": 0.89,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Linh Điêu"
+  ]
+ },
+ {
+  "lot": "2000-2005",
+  "first": 2000,
+  "names": 38,
+  "miss": 3,
+  "recall": 0.92,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2006-2011",
+  "first": 2006,
+  "names": 30,
+  "miss": 7,
+  "recall": 0.77,
+  "top_miss": [
+   "Linh Điêu",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Lương Sơn Bạc",
+   "Thủy Mạc",
+   "Độ Vũ"
+  ]
+ },
+ {
+  "lot": "2012-2017",
+  "first": 2012,
+  "names": 16,
+  "miss": 3,
+  "recall": 0.81,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2018-2023",
+  "first": 2018,
+  "names": 25,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2024-2029",
+  "first": 2024,
+  "names": 30,
+  "miss": 3,
+  "recall": 0.9,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2030-2035",
+  "first": 2030,
+  "names": 39,
+  "miss": 4,
+  "recall": 0.9,
+  "top_miss": [
+   "Môn Phong",
+   "Lôi Hỏa",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả"
+  ]
+ },
+ {
+  "lot": "2036-2041",
+  "first": 2036,
+  "names": 34,
+  "miss": 7,
+  "recall": 0.79,
+  "top_miss": [
+   "Môn Phong",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Hoá Thần",
+   "Luyện Hư Ma",
+   "Hóa Thần Ma"
+  ]
+ },
+ {
+  "lot": "2042-2047",
+  "first": 2042,
+  "names": 39,
+  "miss": 5,
+  "recall": 0.87,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Môn Phong",
+   "Vân Môn"
+  ]
+ },
+ {
+  "lot": "2048-2053",
+  "first": 2048,
+  "names": 33,
+  "miss": 6,
+  "recall": 0.82,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Ngọc Sách",
+   "Vân Môn",
+   "Hoả Vân"
+  ]
+ },
+ {
+  "lot": "2054-2059",
+  "first": 2054,
+  "names": 23,
+  "miss": 5,
+  "recall": 0.78,
+  "top_miss": [
+   "Vân Môn",
+   "GIỚI CHI CHIẾN",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "Thanh Vân Môn"
+  ]
+ },
+ {
+  "lot": "2060-2065",
+  "first": 2060,
+  "names": 30,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Vân Môn",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2066-2071",
+  "first": 2066,
+  "names": 23,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Vân Môn"
+  ]
+ },
+ {
+  "lot": "2072-2076",
+  "first": 2072,
+  "names": 22,
+  "miss": 2,
+  "recall": 0.91,
+  "top_miss": [
+   "Vân Môn",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2077-2081",
+  "first": 2077,
+  "names": 24,
+  "miss": 2,
+  "recall": 0.92,
+  "top_miss": [
+   "Vân Môn",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2082-2086",
+  "first": 2082,
+  "names": 29,
+  "miss": 4,
+  "recall": 0.86,
+  "top_miss": [
+   "Vân Môn",
+   "GIỚI CHI CHIẾN",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả"
+  ]
+ },
+ {
+  "lot": "2087-2092",
+  "first": 2087,
+  "names": 47,
+  "miss": 5,
+  "recall": 0.89,
+  "top_miss": [
+   "Vân Môn",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN",
+   "Ngụy Tiên Bảo"
+  ]
+ },
+ {
+  "lot": "2093-2098",
+  "first": 2093,
+  "names": 39,
+  "miss": 4,
+  "recall": 0.9,
+  "top_miss": [
+   "Vân Môn",
+   "Nhân Tu Tiên Truyện",
+   "Tác Giả",
+   "GIỚI CHI CHIẾN"
+  ]
+ },
+ {
+  "lot": "2099-2104",
+  "first": 2099,
+  "names": 39,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến"
+  ]
+ },
+ {
+  "lot": "2105-2109",
+  "first": 2105,
+  "names": 35,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Giới Chi Chiến",
+   "Vân Môn",
+   "Ma Tộc Thánh Tổ"
+  ]
+ },
+ {
+  "lot": "2110-2115",
+  "first": 2110,
+  "names": 25,
+  "miss": 4,
+  "recall": 0.84,
+  "top_miss": [
+   "Giới Chi Chiến",
+   "Vân Môn",
+   "Di Ma Kim",
+   "Tên Ma"
+  ]
+ },
+ {
+  "lot": "2116-2121",
+  "first": 2116,
+  "names": 31,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến"
+  ]
+ },
+ {
+  "lot": "2122-2127",
+  "first": 2122,
+  "names": 34,
+  "miss": 6,
+  "recall": 0.82,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến",
+   "BLH Vì",
+   "Bàn Long Hội",
+   "Huyết Ma Nhễ",
+   "Phượng Vũ"
+  ]
+ },
+ {
+  "lot": "2128-2133",
+  "first": 2128,
+  "names": 30,
+  "miss": 5,
+  "recall": 0.83,
+  "top_miss": [
+   "Vân Môn",
+   "BLH Vì",
+   "Bàn Long Hội",
+   "Giới Chi Chiến",
+   "Tiêu Linh Thiên"
+  ]
+ },
+ {
+  "lot": "2134-2140",
+  "first": 2134,
+  "names": 31,
+  "miss": 6,
+  "recall": 0.81,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến",
+   "Quá Liều",
+   "BLH Vì",
+   "Bàn Long Hội",
+   "Hàn Lạp"
+  ]
+ },
+ {
+  "lot": "2141-2146",
+  "first": 2141,
+  "names": 38,
+  "miss": 6,
+  "recall": 0.84,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến",
+   "Mộc Miên Thành",
+   "Vô Tình Quyết",
+   "Vong Tinh Quyết",
+   "Tinh Linh Liên"
+  ]
+ },
+ {
+  "lot": "2147-2152",
+  "first": 2147,
+  "names": 31,
+  "miss": 6,
+  "recall": 0.81,
+  "top_miss": [
+   "Giới Chi Chiến",
+   "Vân Môn",
+   "Quá Liều",
+   "Phàm Nhân",
+   "Nguyệt Hàn",
+   "Cung Điện"
+  ]
+ },
+ {
+  "lot": "2153-2158",
+  "first": 2153,
+  "names": 21,
+  "miss": 4,
+  "recall": 0.81,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến",
+   "Hắn Lập",
+   "Phi Tiêu Tích"
+  ]
+ },
+ {
+  "lot": "2159-2164",
+  "first": 2159,
+  "names": 21,
+  "miss": 3,
+  "recall": 0.86,
+  "top_miss": [
+   "Vân Môn",
+   "Giới Chi Chiến",
+   "Đại Trận Mộc Giới"
+  ]
+ },
+ {
+  "lot": "2165-2169",
+  "first": 2165,
+  "names": 25,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Giới Chi Chiến"
+  ]
+ },
+ {
+  "lot": "2170-2175",
+  "first": 2170,
+  "names": 27,
+  "miss": 3,
+  "recall": 0.89,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Quá Liều",
+   "Thực Lôi Kiếp"
+  ]
+ },
+ {
+  "lot": "2176-2181",
+  "first": 2176,
+  "names": 35,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Thiên Ngoại Ma Đầu",
+   "Quá Liều"
+  ]
+ },
+ {
+  "lot": "2182-2187",
+  "first": 2182,
+  "names": 29,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Quá Liều"
+  ]
+ },
+ {
+  "lot": "2188-2193",
+  "first": 2188,
+  "names": 26,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Hợp Thể Kỳ",
+   "Đại Thừa Kì"
+  ]
+ },
+ {
+  "lot": "2194-2198",
+  "first": 2194,
+  "names": 16,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2199-2204",
+  "first": 2199,
+  "names": 43,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Sơn Bạc"
+  ]
+ },
+ {
+  "lot": "2205-2210",
+  "first": 2205,
+  "names": 31,
+  "miss": 4,
+  "recall": 0.87,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Sâu Keo",
+   "Bảo Hao",
+   "Đại Thừa Kỳ"
+  ]
+ },
+ {
+  "lot": "2211-2215",
+  "first": 2211,
+  "names": 33,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "DỊCH THÔ",
+   "Đai Thừa"
+  ]
+ },
+ {
+  "lot": "2216-2221",
+  "first": 2216,
+  "names": 17,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2222-2226",
+  "first": 2222,
+  "names": 17,
+  "miss": 2,
+  "recall": 0.88,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Đại Thừa Kỳ"
+  ]
+ },
+ {
+  "lot": "2227-2231",
+  "first": 2227,
+  "names": 16,
+  "miss": 1,
+  "recall": 0.94,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2232-2237",
+  "first": 2232,
+  "names": 31,
+  "miss": 3,
+  "recall": 0.9,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Vực Hoa",
+   "Huyền Thiên Chi Vực"
+  ]
+ },
+ {
+  "lot": "2238-2243",
+  "first": 2238,
+  "names": 27,
+  "miss": 1,
+  "recall": 0.96,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2244-2249",
+  "first": 2244,
+  "names": 26,
+  "miss": 2,
+  "recall": 0.92,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Đại Thừa Kỳ"
+  ]
+ },
+ {
+  "lot": "2250-2255",
+  "first": 2250,
+  "names": 29,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Tiêu Linh Thiên"
+  ]
+ },
+ {
+  "lot": "2256-2261",
+  "first": 2256,
+  "names": 35,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2262-2267",
+  "first": 2262,
+  "names": 22,
+  "miss": 2,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Tu La Thù"
+  ]
+ },
+ {
+  "lot": "2268-2273",
+  "first": 2268,
+  "names": 23,
+  "miss": 2,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Nguyên Anh"
+  ]
+ },
+ {
+  "lot": "2274-2278",
+  "first": 2274,
+  "names": 27,
+  "miss": 2,
+  "recall": 0.93,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Thành Trì"
+  ]
+ },
+ {
+  "lot": "2279-2283",
+  "first": 2279,
+  "names": 30,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "TIÊN HÀNG LÂM"
+  ]
+ },
+ {
+  "lot": "2284-2289",
+  "first": 2284,
+  "names": 31,
+  "miss": 5,
+  "recall": 0.84,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Linh Vân",
+   "Lực Thời Không",
+   "Nhiên Hắc Lân",
+   "Hàn Băng"
+  ]
+ },
+ {
+  "lot": "2290-2295",
+  "first": 2290,
+  "names": 32,
+  "miss": 2,
+  "recall": 0.94,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "On Candle"
+  ]
+ },
+ {
+  "lot": "2296-2301",
+  "first": 2296,
+  "names": 77,
+  "miss": 2,
+  "recall": 0.97,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Nghịch Chuyển"
+  ]
+ },
+ {
+  "lot": "2302-2306",
+  "first": 2302,
+  "names": 43,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Cự Đài"
+  ]
+ },
+ {
+  "lot": "2307-2311",
+  "first": 2307,
+  "names": 58,
+  "miss": 9,
+  "recall": 0.84,
+  "top_miss": [
+   "Pháp Trận",
+   "Huyết Vụ",
+   "TIÊN HÀNG LÂM",
+   "Quyền Ảnh",
+   "Hỏa Cầu",
+   "Đại Trận",
+   "Thiên Sát Đại Trận",
+   "Phù Văn"
+  ]
+ },
+ {
+  "lot": "2312-2317",
+  "first": 2312,
+  "names": 46,
+  "miss": 3,
+  "recall": 0.93,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Nguyên Dao Nghiên Lệ",
+   "Long Hội"
+  ]
+ },
+ {
+  "lot": "2318-2323",
+  "first": 2318,
+  "names": 39,
+  "miss": 3,
+  "recall": 0.92,
+  "top_miss": [
+   "Long Hội",
+   "TIÊN HÀNG LÂM",
+   "Hoàng Kim Tủy"
+  ]
+ },
+ {
+  "lot": "2324-2329",
+  "first": 2324,
+  "names": 41,
+  "miss": 6,
+  "recall": 0.85,
+  "top_miss": [
+   "Đạo Qủa",
+   "Quảng Linh Đạo Qủa",
+   "Long Hội",
+   "TIÊN HÀNG LÂM",
+   "Linh Qủa",
+   "Phi Thăng"
+  ]
+ },
+ {
+  "lot": "2330-2335",
+  "first": 2330,
+  "names": 38,
+  "miss": 3,
+  "recall": 0.92,
+  "top_miss": [
+   "Long Hội",
+   "TIÊN HÀNG LÂM",
+   "Đại Thừa Kỳ"
+  ]
+ },
+ {
+  "lot": "2336-2341",
+  "first": 2336,
+  "names": 37,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "TIÊN HÀNG LÂM",
+   "Thiên Đỉnh Tiên Cung"
+  ]
+ },
+ {
+  "lot": "2342-2347",
+  "first": 2342,
+  "names": 23,
+  "miss": 3,
+  "recall": 0.87,
+  "top_miss": [
+   "Kim Đồng",
+   "Long Hội",
+   "TIÊN HÀNG LÂM"
+  ]
+ },
+ {
+  "lot": "2348-2353",
+  "first": 2348,
+  "names": 25,
+  "miss": 3,
+  "recall": 0.88,
+  "top_miss": [
+   "Long Hội",
+   "TIÊN HÀNG LÂM",
+   "Tiểu Băng Giao"
+  ]
+ },
+ {
+  "lot": "2354-2359",
+  "first": 2354,
+  "names": 26,
+  "miss": 2,
+  "recall": 0.92,
+  "top_miss": [
+   "Long Hội",
+   "TIÊN HÀNG LÂM"
+  ]
+ },
+ {
+  "lot": "2360-2364",
+  "first": 2360,
+  "names": 43,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Long Hội",
+   "Đại Môn"
+  ]
+ },
+ {
+  "lot": "2365-2370",
+  "first": 2365,
+  "names": 42,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Long Hội",
+   "TIÊN HÀNG LÂM"
+  ]
+ },
+ {
+  "lot": "2371-2376",
+  "first": 2371,
+  "names": 35,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2377-2381",
+  "first": 2377,
+  "names": 40,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2382-2387",
+  "first": 2382,
+  "names": 32,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Cự Mộc",
+   "Cự Ngao"
+  ]
+ },
+ {
+  "lot": "2388-2392",
+  "first": 2388,
+  "names": 38,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2393-2398",
+  "first": 2393,
+  "names": 46,
+  "miss": 2,
+  "recall": 0.96,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Cự Thú"
+  ]
+ },
+ {
+  "lot": "2399-2404",
+  "first": 2399,
+  "names": 34,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2405-2410",
+  "first": 2405,
+  "names": 22,
+  "miss": 2,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Băng Phương"
+  ]
+ },
+ {
+  "lot": "2411-2416",
+  "first": 2411,
+  "names": 26,
+  "miss": 4,
+  "recall": 0.85,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Lam Diễm",
+   "Hỏa Nhân",
+   "Kim Hà"
+  ]
+ },
+ {
+  "lot": "2417-2421",
+  "first": 2417,
+  "names": 35,
+  "miss": 3,
+  "recall": 0.91,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Vân Đạm Nguyệt Sơ",
+   "Huyết Linh"
+  ]
+ },
+ {
+  "lot": "2422-2426",
+  "first": 2422,
+  "names": 40,
+  "miss": 2,
+  "recall": 0.95,
+  "top_miss": [
+   "Tiên Giáng Thế",
+   "Pháp Tắc"
+  ]
+ },
+ {
+  "lot": "2427-2431",
+  "first": 2427,
+  "names": 48,
+  "miss": 1,
+  "recall": 0.98,
+  "top_miss": [
+   "Tiên Giáng Thế"
+  ]
+ },
+ {
+  "lot": "2432-2436",
+  "first": 2432,
+  "names": 37,
+  "miss": 1,
+  "recall": 0.97,
+  "top_miss": [
+   "Pháp Tắc"
+  ]
+ },
+ {
+  "lot": "2437-2439",
+  "first": 2437,
+  "names": 26,
+  "miss": 4,
+  "recall": 0.85,
+  "top_miss": [
+   "Nhân Tu Tiên Truyện",
+   "Lương Sơn Bạc",
+   "Tiên Giáng Thế",
+   "Thiên Phong"
+  ]
+ }
+]

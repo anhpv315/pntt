@@ -665,12 +665,12 @@
    "cause": "Hợp thể Nhân tộc bỏ chạy",
    "outcome": "Hai Ma tộc đuổi Ngân Quang và Lâm Loan, hắn ở lại công thành",
    "consequences": "",
-   "winner": [],
+   "winner": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": true,
    "open_at_end": false,
-   "kind": ""
+   "kind": "explicit"
   },
   {
    "name": "Công phá Ỷ Thiên thành",
@@ -721,12 +721,12 @@
    "cause": "Huyết Quang hạ thần niệm vào Dương Sát",
    "outcome": "Sa lão nghi ngờ bí thuật mới",
    "consequences": "",
-   "winner": [],
-   "methods": "",
+   "winner": "",
+   "methods": "Phân Giới kính",
    "time_marker": "",
-   "open_at_start": "",
+   "open_at_start": false,
    "open_at_end": false,
-   "kind": "Phân Giới kính"
+   "kind": "explicit"
   },
   {
    "name": "Hàn Lập cản thuyền máu",

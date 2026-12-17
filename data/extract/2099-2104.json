@@ -754,12 +754,12 @@
    "consequences": [
     "rời đi"
    ],
-   "win": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": true,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   },
   {
    "name": "Hàn Lập truyền tống rời Tẩy Linh Trì",
@@ -776,12 +776,12 @@
    "cause": "",
    "outcome": "Ra Khổ Linh Đảo, bình xanh có thêm thúy mang",
    "consequences": [],
-   "win": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   },
   {
    "name": "Giao linh dược cho Bảo Hoa và Nguyên Yểm",
@@ -806,12 +806,12 @@
    "cause": "lời hứa",
    "outcome": "Hàn Lập rời đi an toàn nhờ phân niệm",
    "consequences": [],
-   "win": "",
    "methods": "phân niệm gài trên linh dược",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   },
   {
    "name": "Hóa thân Niết Bàn đánh thức Hoàng Kim Giải",
@@ -836,12 +836,12 @@
    "cause": "hận Linh giới",
    "outcome": "Giải xuất thủ",
    "consequences": [],
-   "win": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   },
   {
    "name": "Hàn Lập đỡ hai đòn của Thánh Giải",
@@ -866,12 +866,12 @@
    "cause": "Niết Bàn ra lệnh giết",
    "outcome": "Hàn Lập trọng thương nhưng sống",
    "consequences": [],
-   "win": "Hoàng Kim Bàng Giải",
    "methods": "kéo vàng, khối cầu phù văn, Nhị niết biến thân, kiếm ảnh Huyền Thiên, khôi lỗi thế thân",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": "Hoàng Kim Bàng Giải"
   },
   {
    "name": "Hoàng Kim Giải quay giáo giết hóa thân Niết Bàn",
@@ -896,12 +896,12 @@
    "cause": "Hàn Lập dâng lục dịch",
    "outcome": "Hóa thân Niết Bàn bị kim ti xé xác",
    "consequences": [],
-   "win": "Hoàng Kim Cự Giải",
    "methods": "càng kẹp, cột sáng, kim ti",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": "Hoàng Kim Cự Giải"
   },
   {
    "name": "Hàn Lập ký khế ước với Hoàng Kim Giải",
@@ -922,12 +922,12 @@
    "cause": "cần năng lượng",
    "outcome": "Giải theo Hàn Lập, mỗi tháng một giọt Tạo Hóa Lộ",
    "consequences": [],
-   "win": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   },
   {
    "name": "Nguyên Yểm ban Diệt Tiên Lệnh",
@@ -944,12 +944,12 @@
    "cause": "bị Hàn Lập uy hiếp",
    "outcome": "Hàn Lập bị truy sát ở Thánh giới",
    "consequences": [],
-   "win": "",
    "methods": "",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": true,
-   "kind": "explicit"
+   "kind": "explicit",
+   "winner": ""
   }
  ],
  "state_changes": [

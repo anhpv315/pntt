@@ -1,131 +1,1112 @@
 {
-  "batch": "1658-1663",
-  "chapters": [
-    {"seq": 1658, "title": "Sụp đổ", "summary": "Khôi lỗi tự bạo, Hàn Lập thu mảnh vụn và dùng quyển trục sao chép tinh không đồ. Rời Tu di không gian, gặp lúc không gian dị biến, hội với Liễu Thuý Nhi và Thạch Côn rồi cả ba dùng truyền tống trận thoát ra trước khi nơi đó nổ tung.", "key_points": ["Chín khôi lỗi tự chém nổ, Hàn Lập thu mảnh vụn", "Sao chép tinh không đồ bằng quyển trục trắng", "Bình phong Tu di không gian nổ, Hàn Lập ra ngoài", "Không gian sụp đổ, ba người thoát qua truyền tống trận"], "time_marker": "ở Tu di không gian gần một ngày"},
-    {"seq": 1659, "title": "Đuổi kịp", "summary": "Ba người chia nhau chạy vì Giác Xi Tộc phát hiện. Thục Thử đặc sứ chia người truy đuổi, tự mình đuổi theo Hàn Lập bằng rắn mối sáu chân và ốc sên truy tung. Hàn Lập dừng lại phục kích, hai bên giao thủ.", "key_points": ["Liễu Thuý Nhi hẹn Hàn Lập mấy tháng sau gặp ở Vân thành", "Giác Xi Tộc chia hai đội truy Thạch Côn và Liễu Thuý Nhi", "Thục Thử tự đuổi Hàn Lập", "Hàn Lập đánh một quyền kim quang vào quái thú"], "time_marker": ""},
-    {"seq": 1660, "title": "Ngân thước và kim thân", "summary": "Thục Thử dùng Âm linh mâu xuyên Ích Tà Thần Lôi nhưng bị Thiên ngoại ma giáp chặn. Hắn tế ngân thước Đàm Hương Thiên Chủ; Hàn Lập dùng Xuân Lê kiếm trận và Oa oa cầm chân quái thú, tân kim thân cướp mất ngân thước rồi nuốt.", "key_points": ["Âm linh mâu bị ma giáp chặn", "Ngân thước khắc chế ảo thuật, phá thanh liên", "Tân kim thân bắt và nuốt ngân thước"], "time_marker": ""},
-    {"seq": 1661, "title": "Điên đảo càn khôn", "summary": "Thục Thử hiện lam sắc pháp tướng cầm chuỳ và gương hoả, Hàn Lập tăng thế công kiếm trận. Thục Thử thổi ra tiểu chung trắng làm càn khôn đảo lộn, phá Xuân Lê kiếm trận, bị Phá diệt pháp mục của Hàn Lập đẩy lộ hình, rồi tiếng chuông phá hết bảy mươi hai phi kiếm.", "key_points": ["Pháp tướng lam sắc cầm chuỳ ba đầu thú và gương hoả", "Tiểu chung làm đảo lộn kiếm trận", "Phá diệt pháp mục ép Thục Thử lộ diện", "Phi kiếm bị khí lãng không gian nghiền nát"], "time_marker": ""},
-    {"seq": 1662, "title": "Cự viên hung uy", "summary": "Thục Thử thúc tiểu chung liên tục, Hàn Lập dùng Huyền Thiên tàn nhận thành kim nhận chém ra, rồi chịu tiếng chuông, hoá thành kim mao cự viên và một trảo bóp nát đầu Thục Thử.", "key_points": ["Huyền Thiên tàn nhận hấp thu ngũ sắc quang hà thành kim nhận", "Tiếng chuông phá ma giáp và Phong Lôi Sí", "Hàn Lập biến thân cự viên đập chết Thục Thử"], "time_marker": ""},
-    {"seq": 1663, "title": "Giác Xi mưu đồ", "summary": "Nguyên anh Thục Thử và tiểu chung bị huỷ, Hàn Lập giết nốt quái thú. Ở Linh giới, ba Giác Xi Tộc bàn về việc mất một Huyền Thiên thánh khí. Hàn Lập quyết hoàn thành yêu cầu của Thạch Kiến Tộc, ẩn thân ở huyệt động và thả Báo Lân Thú, thấy nó có biến đổi.", "key_points": ["Hàn Lập diệt Nguyên anh Thục Thử bằng tiếng rống", "Ba Giác Xi Tộc ở Linh giới bàn kế hoạch phong ấn", "Hàn Lập ẩn nặc trong rừng, thả Báo Lân Thú"], "time_marker": "gần nửa ngày sau; Giác Xi nói mới qua nửa năm"}
-  ],
-  "boundary": {"opens_mid_scene": true, "opening_note": "Hàn Lập vừa sao chép tinh không đồ ở Tu di không gian, khôi lỗi bắt đầu tự nổ", "ends_mid_scene": false, "ending_note": "Hàn Lập vừa thả Báo Lân Thú ra ở huyệt động ẩn nấp để khôi phục pháp lực"},
-  "characters": [
-    {"name": "Hàn Lập", "aliases": ["Hàn mỗ"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "cẩn trọng, lạnh lùng", "description": "Tu sĩ Luyện Hư hậu kỳ, ở Nghiễm Hàn Giới, diệt Thục Thử", "identity_hints": ["nhân vật chính", "có kim thân, Xuân Lê kiếm trận"], "named": true, "first_chapter": 1658},
-    {"name": "Liễu Thuý Nhi", "aliases": [], "gender": "nữ", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Nữ tu đồng hành với Hàn Lập, có ngân sắc phi chu và tiểu điểu ngũ sắc", "identity_hints": ["hẹn gặp Hàn Lập ở Vân thành"], "named": true, "first_chapter": 1658},
-    {"name": "Thạch Côn", "aliases": ["Thạch mỗ"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Đồng hành cùng Hàn Lập và Liễu Thuý Nhi, độn quang hoàng sắc", "identity_hints": ["luyện hoá bảo vật trong mật thất"], "named": true, "first_chapter": 1658},
-    {"name": "Thục Thử", "aliases": ["Thục Thử đặc sứ", "kim giác thanh niên"], "gender": "nam", "race": "Giác Xi Tộc", "origin": "", "age_note": "", "appearance": "thanh niên một sừng vàng trên đầu", "personality": "kiêu ngạo, tự tin", "description": "Đặc sứ Giác Xi Tộc, tu vi Luyện Hư đỉnh giai, chết bởi Hàn Lập; giữ Huyền Thiên thánh khí", "identity_hints": ["đệ tử giữ Huyền Thiên thánh khí", "cưỡi rắn mối sáu chân"], "named": true, "first_chapter": 1659},
-    {"name": "Lãnh Hàn", "aliases": ["Lãnh đạo hữu"], "gender": "nam", "race": "Giác Xi Tộc", "origin": "", "age_note": "trông hơn bốn mươi tuổi", "appearance": "cao lớn, lân phiến phủ da, đôi sừng lam sắc loan", "personality": "", "description": "Giác Xi Tộc dẫn đội truy đuổi một trong hai người kia", "identity_hints": [], "named": true, "first_chapter": 1659},
-    {"name": "Bạch Quả", "aliases": [], "gender": "nữ", "race": "Giác Xi Tộc", "origin": "", "age_note": "", "appearance": "ngân y, nhỏ nhắn, xinh đẹp, ngân giác vài tấc giữa trán", "personality": "", "description": "Giác Xi Tộc dẫn đội truy đuổi", "identity_hints": [], "named": true, "first_chapter": 1659},
-    {"name": "Sĩ Tâm", "aliases": ["Sĩ Tâm huynh"], "gender": "nam", "race": "Giác Xi Tộc", "origin": "", "age_note": "", "appearance": "lão giả bạch bào, đôi thanh giác, râu", "personality": "", "description": "Lão giả Giác Xi Tộc ở Linh giới, phụ trách kế hoạch", "identity_hints": ["phụ trách kế hoạch phong ấn"], "named": true, "first_chapter": 1663},
-    {"name": "mỹ phụ Giác Xi Tộc", "aliases": [], "gender": "nữ", "race": "Giác Xi Tộc", "origin": "", "age_note": "trông hơn ba mươi tuổi", "appearance": "trung niên mỹ phụ, đôi tiểu giác xanh biếc", "personality": "", "description": "Một trong ba người ở lầu các Linh giới", "identity_hints": ["điều khiển cự chung"], "named": false, "first_chapter": 1663},
-    {"name": "trung niên lam bào Giác Xi Tộc", "aliases": [], "gender": "nam", "race": "Giác Xi Tộc", "origin": "", "age_note": "", "appearance": "bạch diện, lam bào", "personality": "", "description": "Một trong ba người ở lầu các Linh giới", "identity_hints": [], "named": false, "first_chapter": 1663},
-    {"name": "Đoạn Thiên Nhận", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "(chỉ được nhắc đến) Cần bảo vật cùng Thải Lưu Anh, đã nói không cần đặt yêu cầu Thạch Kiến Tộc trong lòng", "identity_hints": [], "named": true, "first_chapter": 1663},
-    {"name": "Thải Lưu Anh", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "(chỉ được nhắc đến) Cần bảo vật cùng Đoạn Thiên Nhận", "identity_hints": [], "named": true, "first_chapter": 1663}
-  ],
-  "creatures": [
-    {"name": "Oa oa", "type": "khác", "description": "Khôi lỗi thông linh, hình ngân sắc cự mãng dài vài chục trượng, thượng tộc thất giai, mang hai dị bảo băng thuộc tính", "abilities": "chế trụ quái thú Luyện Hư trung giai, nuốt tinh hồn", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Phệ Linh hoả điểu", "type": "linh trùng", "description": "Hoả điểu một trượng, phun ngân diễm", "abilities": "ngân diễm", "owner": "Hàn Lập", "first_chapter": 1661},
-    {"name": "Báo Lân Thú", "type": "linh thú", "description": "Tiểu thú trong tay áo, nuốt yêu đan Ngân sắc Tam nhãn ám thú, ngủ say rồi tỉnh, thêm hắc văn và hơi thở nguy hiểm", "abilities": "", "owner": "Hàn Lập", "first_chapter": 1663},
-    {"name": "Ngân sắc Tam nhãn ám thú", "type": "yêu thú", "description": "(chỉ được nhắc đến) Yêu đan bị Báo Lân Thú nuốt", "abilities": "", "owner": "", "first_chapter": 1663},
-    {"name": "rắn mối sáu chân của Thục Thử", "type": "yêu thú", "description": "Quái thú vàng sẫm sáu chân, bốn cánh thịt, Luyện Hư trung kỳ, bị Hàn Lập đánh thành bánh thịt, yêu đan bị lấy", "abilities": "bão cát, hoàng khí", "owner": "Thục Thử", "first_chapter": 1659},
-    {"name": "ốc sên truy tung", "type": "linh trùng", "description": "Quái trùng như ốc sên vỏ sáng, ăn đan dược đỏ để khoá chặt mục tiêu", "abilities": "truy tung bằng hồng quang", "owner": "Thục Thử", "first_chapter": 1659},
-    {"name": "tiểu bạch xà", "type": "linh thú", "description": "Rắn trắng nhỏ nhập vào độn quang của Hàn Lập khi chạy trốn", "abilities": "", "owner": "Hàn Lập", "first_chapter": 1659},
-    {"name": "tiểu điểu ngũ sắc", "type": "linh thú", "description": "Linh thú nhỏ ngũ sắc nhập vào cơ thể Liễu Thuý Nhi", "abilities": "", "owner": "Liễu Thuý Nhi", "first_chapter": 1659}
-  ],
-  "locations": [
-    {"name": "Tu di không gian", "type": "không gian bảo vật", "parent": "Nghiễm Hàn Giới", "description": "Không gian có đài cao, tinh không đồ, cung điện, bị luyện hoá, rồi sụp đổ", "first_chapter": 1658},
-    {"name": "Nghiễm Hàn Giới", "type": "giới", "parent": "", "description": "Nơi thiên địa nguyên khí nồng hơn linh giới mấy lần, nguy hiểm trùng trùng; nhiều dị tộc cử người vào", "first_chapter": 1662},
-    {"name": "Linh giới", "type": "giới", "parent": "", "description": "Nơi lầu các Giác Xi Tộc đặt cự chung", "first_chapter": 1662},
-    {"name": "Vân thành", "type": "thành", "parent": "", "description": "Nơi Liễu Thuý Nhi hẹn gặp Hàn Lập sau mấy tháng", "first_chapter": 1659},
-    {"name": "lầu các Giác Xi Tộc ở Linh giới", "type": "lầu các", "parent": "Linh giới", "description": "Lầu các nhiều cấm chế, có kim giác giáp sĩ gác, ngọc bàn đặt cự chung và năm pháp trận", "first_chapter": 1663}
-  ],
-  "factions": [
-    {"name": "Giác Xi Tộc", "type": "dị tộc", "leader": "", "description": "Tộc có sừng, theo đuổi kế hoạch phong ấn qua Huyền Thiên thánh khí, truy sát Hàn Lập và đồng bọn", "first_chapter": 1659},
-    {"name": "Thiên Vân Tộc", "type": "tộc", "leader": "", "description": "Tộc khác với Hàn Lập", "first_chapter": 1659},
-    {"name": "Thiên Vân mười ba tộc", "type": "liên minh", "leader": "", "description": "Giác Xi Tộc dự định đánh trận cuối với họ", "first_chapter": 1663},
-    {"name": "Thạch Kiến Tộc", "type": "tộc", "leader": "", "description": "Tộc đã giao Hàn Lập thu thập tài liệu luyện khí (cũng viết Thạch Kiến Thạch tộc)", "first_chapter": 1663}
-  ],
-  "items": [
-    {"name": "quyển trục trắng", "type": "bảo vật hoạ trục", "grade": "", "effects": "bao đài cao, sao chép tinh không đồ", "owner": "Hàn Lập", "first_chapter": 1658},
-    {"name": "tinh không đồ", "type": "đồ án", "grade": "", "effects": "ảo cảnh đưa Hàn Lập qua vô tận năm tháng; bản sao thu nhỏ được cất", "owner": "Hàn Lập", "first_chapter": 1658},
-    {"name": "bình phong Tu di không gian", "type": "bảo vật", "grade": "", "effects": "cổng vào Tu di không gian, đã bị luyện hoá, nổ khi Hàn Lập ra", "owner": "", "first_chapter": 1658},
-    {"name": "ngân sắc phi chu", "type": "phi chu", "grade": "", "effects": "độn tốc cao, to một trượng", "owner": "Liễu Thuý Nhi", "first_chapter": 1659},
-    {"name": "Huyền Thiên thánh khí", "type": "thánh khí phỏng chế", "grade": "", "effects": "phỏng chế Huyền Thiên chi bảo, nhằm phá phong ấn vật nọ, tự giải thể sau một thời gian; có năm phần", "owner": "Giác Xi Tộc", "first_chapter": 1659},
-    {"name": "Huyền Thiên chi bảo", "type": "bảo vật", "grade": "", "effects": "bảo vật nghịch thiên, pháp tắc chi lực", "owner": "", "first_chapter": 1662},
-    {"name": "Huyền Thiên tàn nhận", "type": "pháp bảo", "grade": "", "effects": "khuyết lưỡi; hấp ngũ sắc quang hà thành kim nhận dài một trượng", "owner": "Hàn Lập", "first_chapter": 1662},
-    {"name": "tiểu chung trắng (Huyền Thiên thánh khí)", "type": "thánh khí", "grade": "", "effects": "tiếng chuông làm đảo lộn không gian, khí lãng vết nứt không gian; thực thể ở Nghiễm Hàn Giới bị huỷ, bản thể quay về Linh giới", "owner": "Thục Thử", "first_chapter": 1661},
-    {"name": "cự chung Giác Xi", "type": "pháp bảo", "grade": "", "effects": "cự chung cao một trượng liên hệ với chung Chân Linh", "owner": "Giác Xi Tộc", "first_chapter": 1663},
-    {"name": "Âm linh mâu", "type": "thần thông ô mâu", "grade": "", "effects": "ô mâu xuyên qua hư ảnh, hắc quang như Cửu U minh quang", "owner": "Thục Thử", "first_chapter": 1660},
-    {"name": "ngân sắc đoản thước Đàm Hương Thiên Chủ", "type": "pháp bảo", "grade": "", "effects": "linh áp lớn, Ngân khoa văn, phá ảo thuật, hư ảnh và thuấn di", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Ngân khoa văn", "type": "phù văn", "grade": "", "effects": "phù văn bạc trên chuôi thước", "owner": "", "first_chapter": 1660},
-    {"name": "Thiên ngoại ma giáp", "type": "chiến giáp", "grade": "", "effects": "tự hộ chủ, toả hắc phù văn, tạo quái phong", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Thanh Trúc Phong Vân Kiếm", "type": "phi kiếm", "grade": "", "effects": "bảy mươi hai khẩu, thuấn di, bị khí lãng không gian nghiền vụn", "owner": "Hàn Lập", "first_chapter": 1661},
-    {"name": "chuỳ ba đầu thú", "type": "dị bảo", "grade": "", "effects": "phun hoả diễm và ngân hồ", "owner": "Thục Thử", "first_chapter": 1661},
-    {"name": "gương hoả tam giác", "type": "dị bảo hoả", "grade": "", "effects": "phóng hoả vân, hoả cầu, hoả lãng", "owner": "Thục Thử", "first_chapter": 1661},
-    {"name": "lam sắc chiến giáp", "type": "chiến giáp", "grade": "", "effects": "", "owner": "Thục Thử", "first_chapter": 1661},
-    {"name": "quyển đan dược đỏ đậm", "type": "đan dược", "grade": "", "effects": "kích thích ốc sên truy tung", "owner": "Thục Thử", "first_chapter": 1659},
-    {"name": "yêu đan của rắn mối sáu chân", "type": "yêu đan", "grade": "", "effects": "", "owner": "Hàn Lập", "first_chapter": 1663},
-    {"name": "yêu đan Ngân sắc Tam nhãn ám thú", "type": "yêu đan", "grade": "", "effects": "Báo Lân Thú nuốt và luyện hoá", "owner": "Báo Lân Thú", "first_chapter": 1663},
-    {"name": "tài liệu khôi lỗi lạ", "type": "tài liệu", "grade": "", "effects": "Hàn Lập chưa từng thấy, định nghiên cứu", "owner": "Hàn Lập", "first_chapter": 1658}
-  ],
-  "techniques": [
-    {"name": "Ích Tà Thần Lôi", "type": "thần thông", "levels": "", "effects": "kim sắc hồ quang khắc ma khí", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Xuân Lê kiếm trận", "type": "kiếm trận", "levels": "", "effects": "thanh liên huyễn thuật, ảo cảnh thảo nguyên, rừng", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Linh mục thần thông", "type": "thần thông", "levels": "", "effects": "nhìn xuyên ảo ảnh", "owner": "Hàn Lập", "first_chapter": 1659},
-    {"name": "tân kim thân pháp tướng", "type": "pháp tướng", "levels": "ba đầu sáu tay", "effects": "cướp và nuốt bảo vật đối thủ, cầm Huyền Thiên tàn nhận", "owner": "Hàn Lập", "first_chapter": 1660},
-    {"name": "Phá diệt pháp mục", "type": "thần thông", "levels": "đệ tam nhãn", "effects": "phun quang trụ phá hư không", "owner": "Hàn Lập", "first_chapter": 1661},
-    {"name": "Phong Lôi Sí", "type": "độn thuật", "levels": "", "effects": "cánh trong suốt, độn thuật", "owner": "Hàn Lập", "first_chapter": 1659},
-    {"name": "Kinh Chập Thập Nhị Quyết", "type": "công pháp biến thân", "levels": "", "effects": "biến kim mao cự viên", "owner": "Hàn Lập", "first_chapter": 1663},
-    {"name": "biến thân kim mao cự viên", "type": "thần thông", "levels": "", "effects": "cao 5-6 trượng, kháng không gian lực, tiếng rống phá nguyên anh", "owner": "Hàn Lập", "first_chapter": 1662},
-    {"name": "lam sắc pháp tướng của Thục Thử", "type": "pháp tướng", "levels": "", "effects": "cầm chuỳ và gương, huyễn hoá lam nhận", "owner": "Thục Thử", "first_chapter": 1661},
-    {"name": "bí pháp sao chép tinh không đồ", "type": "bí pháp", "levels": "", "effects": "", "owner": "Hàn Lập", "first_chapter": 1658}
-  ],
-  "realms": [
-    {"name": "Luyện Hư", "path": "tu tiên", "description": "Thục Thử đỉnh giai, quái thú trung kỳ, Hàn Lập hậu kỳ", "first_chapter": 1660},
-    {"name": "Hợp Thể Kỳ", "path": "tu tiên", "description": "Biến thân cự viên có thể đại chiến", "first_chapter": 1663},
-    {"name": "Nguyên anh", "path": "tu tiên", "description": "Thục Thử chạy ra sau khi thân thể vỡ", "first_chapter": 1663},
-    {"name": "thượng tộc thất giai", "path": "yêu/khôi lỗi", "description": "Tu vi của Oa oa", "first_chapter": 1660},
-    {"name": "thánh giai", "path": "", "description": "Mức tồn tại có thể gặp", "first_chapter": 1663}
-  ],
-  "concepts": [
-    {"term": "Huyền Thiên thánh khí", "category": "thuật ngữ", "definition": "Bảo vật phỏng chế từ Huyền Thiên chi bảo, nhằm phong ấn vật nọ, tự giải thể theo thời gian", "first_chapter": 1659},
-    {"term": "chung Chân Linh", "category": "thuật ngữ", "definition": "Cự chung liên hệ tài liệu với tiểu chung", "first_chapter": 1663},
-    {"term": "thiên địa pháp tắc", "category": "thuật ngữ", "definition": "Pháp tắc chi lực trong tiếng chuông", "first_chapter": 1661}
-  ],
-  "events": [
-    {"name": "Hàn Lập sao chép tinh không đồ", "type": "tu luyện", "chapter_start": 1658, "chapter_end": 1658, "location": "Tu di không gian", "participants": [{"name": "Hàn Lập", "role": "chủ thể"}], "cause": "khôi lỗi tự nổ", "outcome": "thu bản sao và mảnh vụn khôi lỗi", "consequences": ["rời Tu di không gian"], "winner": "", "methods": "quyển trục trắng", "time_marker": "", "open_at_start": true, "open_at_end": false, "kind": "explicit"},
-    {"name": "Tu di không gian sụp đổ", "type": "biến cố", "chapter_start": 1658, "chapter_end": 1659, "location": "Tu di không gian", "participants": [{"name": "Hàn Lập", "role": "thoát"}, {"name": "Liễu Thuý Nhi", "role": "thoát"}, {"name": "Thạch Côn", "role": "thoát"}], "cause": "cấm chế mất khống chế", "outcome": "cả ba truyền tống ra ngoài, nơi đó nổ", "consequences": ["Giác Xi Tộc phát hiện ba người"], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Chia tay và truy đuổi", "type": "truy sát", "chapter_start": 1659, "chapter_end": 1659, "location": "Nghiễm Hàn Giới", "participants": [{"name": "Thục Thử", "role": "đuổi Hàn Lập"}, {"name": "Lãnh Hàn", "role": "truy đuổi"}, {"name": "Bạch Quả", "role": "truy đuổi"}, {"name": "Thạch Côn", "role": "bị truy"}, {"name": "Liễu Thuý Nhi", "role": "bị truy"}], "cause": "Giác Xi Tộc phát hiện", "outcome": "ba người phân tán", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập đánh chết Thục Thử", "type": "chiến đấu", "chapter_start": 1659, "chapter_end": 1663, "location": "Nghiễm Hàn Giới", "participants": [{"name": "Hàn Lập", "role": "thắng"}, {"name": "Thục Thử", "role": "chết"}], "cause": "Thục Thử truy sát", "outcome": "Thục Thử và quái thú chết, tiểu chung và nguyên anh bị huỷ", "consequences": ["Giác Xi mất một Huyền Thiên thánh khí", "Hàn Lập cướp ngân thước"], "winner": "Hàn Lập", "methods": "Xuân Lê kiếm trận, tân kim thân, Oa oa, Huyền Thiên tàn nhận, cự viên biến thân", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Giác Xi bàn kế hoạch phong ấn", "type": "hội nghị", "chapter_start": 1663, "chapter_end": 1663, "location": "lầu các Giác Xi Tộc ở Linh giới", "participants": [{"name": "mỹ phụ Giác Xi Tộc", "role": ""}, {"name": "Sĩ Tâm", "role": ""}, {"name": "trung niên lam bào Giác Xi Tộc", "role": ""}], "cause": "mất một Huyền Thiên thánh khí", "outcome": "quyết định đánh trận cuối với Thiên Vân mười ba tộc", "consequences": [], "winner": "", "methods": "", "time_marker": "nửa năm", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập ẩn nấp khôi phục", "type": "nghỉ ngơi", "chapter_start": 1663, "chapter_end": 1663, "location": "rừng nhỏ ở Nghiễm Hàn Giới", "participants": [{"name": "Hàn Lập", "role": ""}, {"name": "Báo Lân Thú", "role": ""}], "cause": "khôi phục pháp lực rồi tìm tài liệu cho Thạch Kiến Tộc", "outcome": "thả Báo Lân Thú ra", "consequences": [], "winner": "", "methods": "", "time_marker": "gần nửa ngày sau", "open_at_start": false, "open_at_end": true, "kind": "explicit"}
-  ],
-  "state_changes": [
-    {"entity": "Thục Thử", "entity_type": "character", "attribute": "status", "old_value": "sống", "new_value": "chết, nguyên anh tiêu tan", "chapter": 1662, "note": "bị Hàn Lập cự viên giết", "quote": "đầu của tên thanh niên kia như một quả dưa hấu nổ tung ra", "kind": "explicit"},
-    {"entity": "Thục Thử", "entity_type": "character", "attribute": "status", "old_value": "nguyên anh thoát", "new_value": "nguyên anh bị huỷ", "chapter": 1663, "note": "", "quote": "hư ảnh chị kịp hét thảm một tiếng liền biến thành tro bụi", "kind": "explicit"},
-    {"entity": "ngân sắc đoản thước Đàm Hương Thiên Chủ", "entity_type": "item", "attribute": "owner", "old_value": "Thục Thử", "new_value": "Hàn Lập (tân kim thân nuốt)", "chapter": 1660, "note": "", "quote": "sau đó nuốt vào bụng", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "other", "old_value": "người", "new_value": "kim mao cự viên", "chapter": 1662, "note": "biến thân tạm thời", "quote": "trong nháy mắt hắn đã biên thành một đầu kim mao cự viên", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Luyện Hư hậu kỳ", "chapter": 1663, "note": "tu vi được nhắc rõ", "quote": "dưới tu vi Luyện Hư hậu kỳ thì uy lực chính thức mới bày ra", "kind": "explicit"},
-    {"entity": "Thục Thử", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Luyện Hư đỉnh giai", "chapter": 1662, "note": "", "quote": "cho dù hắn có tu vi Luyện Hư đỉnh giai", "kind": "explicit"},
-    {"entity": "tiểu chung trắng (Huyền Thiên thánh khí)", "entity_type": "item", "attribute": "status", "old_value": "nguyên vẹn", "new_value": "bị huỷ (bản thể về Linh giới)", "chapter": 1663, "note": "", "quote": "cũng bạo liệt mà hoá thành một đoàn bạch quang", "kind": "explicit"},
-    {"entity": "Xuân Lê kiếm trận", "entity_type": "item", "attribute": "status", "old_value": "đang vận", "new_value": "bị tiếng chuông phá", "chapter": 1661, "note": "phi kiếm hiện bản thể", "quote": "Xuân Lê kiếm trận thế vậy mà bị phá giải hoàn toàn", "kind": "explicit"},
-    {"entity": "Thanh Trúc Phong Vân Kiếm", "entity_type": "item", "attribute": "status", "old_value": "bảy mươi hai khẩu", "new_value": "bị huỷ", "chapter": 1661, "note": "", "quote": "tất cả phi kiếm liền tấc tấc vỡ vụn ra", "kind": "explicit"},
-    {"entity": "rắn mối sáu chân của Thục Thử", "entity_type": "creature", "attribute": "status", "old_value": "sống", "new_value": "chết", "chapter": 1663, "note": "tinh hồn bị Oa oa nuốt", "quote": "đã biến thành bánh thịt", "kind": "explicit"},
-    {"entity": "Tu di không gian", "entity_type": "location", "attribute": "status", "old_value": "tồn tại", "new_value": "sụp đổ nổ tung", "chapter": 1659, "note": "", "quote": "một tiếng nổ kinh thiên động địa từ phía sau", "kind": "explicit"},
-    {"entity": "mảnh vụn khôi lỗi", "entity_type": "item", "attribute": "owner", "old_value": "", "new_value": "Hàn Lập", "chapter": 1658, "note": "", "quote": "đống mảnh vụn khôi lỗi trên mặt đất đều bị thu hết", "kind": "explicit"}
-  ],
-  "relations": [
-    {"source": "Hàn Lập", "relation": "chủ sở hữu", "target": "Báo Lân Thú", "start_chapter": 1663, "end_chapter": null, "note": "", "quote": "Đúng là Báo Lân Thú!", "kind": "inferred"},
-    {"source": "Thục Thử", "relation": "kẻ thù", "target": "Hàn Lập", "start_chapter": 1659, "end_chapter": 1662, "note": "", "quote": "chỉ có thể nhận lấy cái chết mà thôi", "kind": "explicit"},
-    {"source": "Lãnh Hàn", "relation": "thành viên", "target": "Giác Xi Tộc", "start_chapter": 1659, "end_chapter": null, "note": "", "quote": "Một nam một nữ Giác Xi Tộc", "kind": "explicit"},
-    {"source": "Thục Thử", "relation": "thành viên", "target": "Giác Xi Tộc", "start_chapter": 1659, "end_chapter": null, "note": "", "quote": "tên Giác Xi Tộc này", "kind": "explicit"},
-    {"source": "Thục Thử", "relation": "chủ sở hữu", "target": "rắn mối sáu chân của Thục Thử", "start_chapter": 1659, "end_chapter": 1663, "note": "", "quote": "bay lên đứng lên phía trên cái đầu rắn mối", "kind": "inferred"}
-  ],
-  "plot_threads": [
-    {"title": "Kế hoạch phong ấn của Giác Xi Tộc", "type": "bí ẩn", "description": "Năm phần Huyền Thiên thánh khí nhằm phong ấn vật nọ; một phần mất, họ chuẩn bị đánh Thiên Vân mười ba tộc", "opened_chapter": 1663, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Hẹn gặp Liễu Thuý Nhi ở Vân thành", "type": "lời hứa", "description": "Mấy tháng sau", "opened_chapter": 1659, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Yêu cầu tài liệu của Thạch Kiến Tộc", "type": "mục tiêu", "description": "Hàn Lập đi lấy tài liệu luyện khí để mượn truyền tống trận", "opened_chapter": null, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Biến đổi của Báo Lân Thú", "type": "bí ẩn", "description": "Sau khi nuốt yêu đan thêm hắc văn, hơi thở nguy hiểm", "opened_chapter": 1663, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Hai truy binh Giác Xi đuổi Thạch Côn và Liễu Thuý Nhi", "type": "khác", "description": "Hai đội theo hai hướng", "opened_chapter": 1659, "resolved_chapter": null, "resolution": "", "status": "open"}
-  ]
+ "batch": "1658-1663",
+ "chapters": [
+  {
+   "seq": 1658,
+   "title": "Sụp đổ",
+   "summary": "Khôi lỗi tự bạo, Hàn Lập thu mảnh vụn và dùng quyển trục sao chép tinh không đồ. Rời Tu di không gian, gặp lúc không gian dị biến, hội với Liễu Thuý Nhi và Thạch Côn rồi cả ba dùng truyền tống trận thoát ra trước khi nơi đó nổ tung.",
+   "key_points": [
+    "Chín khôi lỗi tự chém nổ, Hàn Lập thu mảnh vụn",
+    "Sao chép tinh không đồ bằng quyển trục trắng",
+    "Bình phong Tu di không gian nổ, Hàn Lập ra ngoài",
+    "Không gian sụp đổ, ba người thoát qua truyền tống trận"
+   ],
+   "time_marker": "ở Tu di không gian gần một ngày"
+  },
+  {
+   "seq": 1659,
+   "title": "Đuổi kịp",
+   "summary": "Ba người chia nhau chạy vì Giác Xi Tộc phát hiện. Thục Thử đặc sứ chia người truy đuổi, tự mình đuổi theo Hàn Lập bằng rắn mối sáu chân và ốc sên truy tung. Hàn Lập dừng lại phục kích, hai bên giao thủ.",
+   "key_points": [
+    "Liễu Thuý Nhi hẹn Hàn Lập mấy tháng sau gặp ở Vân thành",
+    "Giác Xi Tộc chia hai đội truy Thạch Côn và Liễu Thuý Nhi",
+    "Thục Thử tự đuổi Hàn Lập",
+    "Hàn Lập đánh một quyền kim quang vào quái thú"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1660,
+   "title": "Ngân thước và kim thân",
+   "summary": "Thục Thử dùng Âm linh mâu xuyên Ích Tà Thần Lôi nhưng bị Thiên ngoại ma giáp chặn. Hắn tế ngân thước Đàm Hương Thiên Chủ; Hàn Lập dùng Xuân Lê kiếm trận và Oa oa cầm chân quái thú, tân kim thân cướp mất ngân thước rồi nuốt.",
+   "key_points": [
+    "Âm linh mâu bị ma giáp chặn",
+    "Ngân thước khắc chế ảo thuật, phá thanh liên",
+    "Tân kim thân bắt và nuốt ngân thước"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1661,
+   "title": "Điên đảo càn khôn",
+   "summary": "Thục Thử hiện lam sắc pháp tướng cầm chuỳ và gương hoả, Hàn Lập tăng thế công kiếm trận. Thục Thử thổi ra tiểu chung trắng làm càn khôn đảo lộn, phá Xuân Lê kiếm trận, bị Phá diệt pháp mục của Hàn Lập đẩy lộ hình, rồi tiếng chuông phá hết bảy mươi hai phi kiếm.",
+   "key_points": [
+    "Pháp tướng lam sắc cầm chuỳ ba đầu thú và gương hoả",
+    "Tiểu chung làm đảo lộn kiếm trận",
+    "Phá diệt pháp mục ép Thục Thử lộ diện",
+    "Phi kiếm bị khí lãng không gian nghiền nát"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1662,
+   "title": "Cự viên hung uy",
+   "summary": "Thục Thử thúc tiểu chung liên tục, Hàn Lập dùng Huyền Thiên tàn nhận thành kim nhận chém ra, rồi chịu tiếng chuông, hoá thành kim mao cự viên và một trảo bóp nát đầu Thục Thử.",
+   "key_points": [
+    "Huyền Thiên tàn nhận hấp thu ngũ sắc quang hà thành kim nhận",
+    "Tiếng chuông phá ma giáp và Phong Lôi Sí",
+    "Hàn Lập biến thân cự viên đập chết Thục Thử"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1663,
+   "title": "Giác Xi mưu đồ",
+   "summary": "Nguyên anh Thục Thử và tiểu chung bị huỷ, Hàn Lập giết nốt quái thú. Ở Linh giới, ba Giác Xi Tộc bàn về việc mất một Huyền Thiên thánh khí. Hàn Lập quyết hoàn thành yêu cầu của Thạch Kiến Tộc, ẩn thân ở huyệt động và thả Báo Lân Thú, thấy nó có biến đổi.",
+   "key_points": [
+    "Hàn Lập diệt Nguyên anh Thục Thử bằng tiếng rống",
+    "Ba Giác Xi Tộc ở Linh giới bàn kế hoạch phong ấn",
+    "Hàn Lập ẩn nặc trong rừng, thả Báo Lân Thú"
+   ],
+   "time_marker": "gần nửa ngày sau; Giác Xi nói mới qua nửa năm"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Hàn Lập vừa sao chép tinh không đồ ở Tu di không gian, khôi lỗi bắt đầu tự nổ",
+  "ends_mid_scene": false,
+  "ending_note": "Hàn Lập vừa thả Báo Lân Thú ra ở huyệt động ẩn nấp để khôi phục pháp lực"
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn mỗ"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "cẩn trọng, lạnh lùng",
+   "description": "Tu sĩ Luyện Hư hậu kỳ, ở Nghiễm Hàn Giới, diệt Thục Thử",
+   "identity_hints": [
+    "nhân vật chính",
+    "có kim thân, Xuân Lê kiếm trận"
+   ],
+   "named": true,
+   "first_chapter": 1658
+  },
+  {
+   "name": "Liễu Thuý Nhi",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nữ tu đồng hành với Hàn Lập, có ngân sắc phi chu và tiểu điểu ngũ sắc",
+   "identity_hints": [
+    "hẹn gặp Hàn Lập ở Vân thành"
+   ],
+   "named": true,
+   "first_chapter": 1658
+  },
+  {
+   "name": "Thạch Côn",
+   "aliases": [
+    "Thạch mỗ"
+   ],
+   "gender": "nam",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Đồng hành cùng Hàn Lập và Liễu Thuý Nhi, độn quang hoàng sắc",
+   "identity_hints": [
+    "luyện hoá bảo vật trong mật thất"
+   ],
+   "named": true,
+   "first_chapter": 1658
+  },
+  {
+   "name": "Thục Thử",
+   "aliases": [
+    "Thục Thử đặc sứ",
+    "kim giác thanh niên"
+   ],
+   "gender": "nam",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "thanh niên một sừng vàng trên đầu",
+   "personality": "kiêu ngạo, tự tin",
+   "description": "Đặc sứ Giác Xi Tộc, tu vi Luyện Hư đỉnh giai, chết bởi Hàn Lập; giữ Huyền Thiên thánh khí",
+   "identity_hints": [
+    "đệ tử giữ Huyền Thiên thánh khí",
+    "cưỡi rắn mối sáu chân"
+   ],
+   "named": true,
+   "first_chapter": 1659
+  },
+  {
+   "name": "Lãnh Hàn",
+   "aliases": [
+    "Lãnh đạo hữu"
+   ],
+   "gender": "nam",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "trông hơn bốn mươi tuổi",
+   "appearance": "cao lớn, lân phiến phủ da, đôi sừng lam sắc loan",
+   "personality": "",
+   "description": "Giác Xi Tộc dẫn đội truy đuổi một trong hai người kia",
+   "identity_hints": [],
+   "named": true,
+   "first_chapter": 1659
+  },
+  {
+   "name": "Bạch Quả",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "ngân y, nhỏ nhắn, xinh đẹp, ngân giác vài tấc giữa trán",
+   "personality": "",
+   "description": "Giác Xi Tộc dẫn đội truy đuổi",
+   "identity_hints": [],
+   "named": true,
+   "first_chapter": 1659
+  },
+  {
+   "name": "Sĩ Tâm",
+   "aliases": [
+    "Sĩ Tâm huynh"
+   ],
+   "gender": "nam",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "lão giả bạch bào, đôi thanh giác, râu",
+   "personality": "",
+   "description": "Lão giả Giác Xi Tộc ở Linh giới, phụ trách kế hoạch",
+   "identity_hints": [
+    "phụ trách kế hoạch phong ấn"
+   ],
+   "named": true,
+   "first_chapter": 1663
+  },
+  {
+   "name": "mỹ phụ Giác Xi Tộc",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "trông hơn ba mươi tuổi",
+   "appearance": "trung niên mỹ phụ, đôi tiểu giác xanh biếc",
+   "personality": "",
+   "description": "Một trong ba người ở lầu các Linh giới",
+   "identity_hints": [
+    "điều khiển cự chung"
+   ],
+   "named": false,
+   "first_chapter": 1663
+  },
+  {
+   "name": "trung niên lam bào Giác Xi Tộc",
+   "aliases": [],
+   "gender": "nam",
+   "race": "Giác Xi Tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "bạch diện, lam bào",
+   "personality": "",
+   "description": "Một trong ba người ở lầu các Linh giới",
+   "identity_hints": [],
+   "named": false,
+   "first_chapter": 1663
+  },
+  {
+   "name": "Đoạn Thiên Nhận",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "(chỉ được nhắc đến) Cần bảo vật cùng Thải Lưu Anh, đã nói không cần đặt yêu cầu Thạch Kiến Tộc trong lòng",
+   "identity_hints": [],
+   "named": true,
+   "first_chapter": 1663
+  },
+  {
+   "name": "Thải Lưu Anh",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "(chỉ được nhắc đến) Cần bảo vật cùng Đoạn Thiên Nhận",
+   "identity_hints": [],
+   "named": true,
+   "first_chapter": 1663
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Oa oa",
+   "type": "khác",
+   "description": "Khôi lỗi thông linh, hình ngân sắc cự mãng dài vài chục trượng, thượng tộc thất giai, mang hai dị bảo băng thuộc tính",
+   "abilities": "chế trụ quái thú Luyện Hư trung giai, nuốt tinh hồn",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Phệ Linh hoả điểu",
+   "type": "linh trùng",
+   "description": "Hoả điểu một trượng, phun ngân diễm",
+   "abilities": "ngân diễm",
+   "owner": "Hàn Lập",
+   "first_chapter": 1661
+  },
+  {
+   "name": "Báo Lân Thú",
+   "type": "linh thú",
+   "description": "Tiểu thú trong tay áo, nuốt yêu đan Ngân sắc Tam nhãn ám thú, ngủ say rồi tỉnh, thêm hắc văn và hơi thở nguy hiểm",
+   "abilities": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1663
+  },
+  {
+   "name": "Ngân sắc Tam nhãn ám thú",
+   "type": "yêu thú",
+   "description": "(chỉ được nhắc đến) Yêu đan bị Báo Lân Thú nuốt",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 1663
+  },
+  {
+   "name": "rắn mối sáu chân của Thục Thử",
+   "type": "yêu thú",
+   "description": "Quái thú vàng sẫm sáu chân, bốn cánh thịt, Luyện Hư trung kỳ, bị Hàn Lập đánh thành bánh thịt, yêu đan bị lấy",
+   "abilities": "bão cát, hoàng khí",
+   "owner": "Thục Thử",
+   "first_chapter": 1659
+  },
+  {
+   "name": "ốc sên truy tung",
+   "type": "linh trùng",
+   "description": "Quái trùng như ốc sên vỏ sáng, ăn đan dược đỏ để khoá chặt mục tiêu",
+   "abilities": "truy tung bằng hồng quang",
+   "owner": "Thục Thử",
+   "first_chapter": 1659
+  },
+  {
+   "name": "tiểu bạch xà",
+   "type": "linh thú",
+   "description": "Rắn trắng nhỏ nhập vào độn quang của Hàn Lập khi chạy trốn",
+   "abilities": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1659
+  },
+  {
+   "name": "tiểu điểu ngũ sắc",
+   "type": "linh thú",
+   "description": "Linh thú nhỏ ngũ sắc nhập vào cơ thể Liễu Thuý Nhi",
+   "abilities": "",
+   "owner": "Liễu Thuý Nhi",
+   "first_chapter": 1659
+  }
+ ],
+ "locations": [
+  {
+   "name": "Tu di không gian",
+   "type": "không gian bảo vật",
+   "parent": "Nghiễm Hàn Giới",
+   "description": "Không gian có đài cao, tinh không đồ, cung điện, bị luyện hoá, rồi sụp đổ",
+   "first_chapter": 1658
+  },
+  {
+   "name": "Nghiễm Hàn Giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi thiên địa nguyên khí nồng hơn linh giới mấy lần, nguy hiểm trùng trùng; nhiều dị tộc cử người vào",
+   "first_chapter": 1662
+  },
+  {
+   "name": "Linh giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi lầu các Giác Xi Tộc đặt cự chung",
+   "first_chapter": 1662
+  },
+  {
+   "name": "Vân thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Nơi Liễu Thuý Nhi hẹn gặp Hàn Lập sau mấy tháng",
+   "first_chapter": 1659
+  },
+  {
+   "name": "lầu các Giác Xi Tộc ở Linh giới",
+   "type": "lầu các",
+   "parent": "Linh giới",
+   "description": "Lầu các nhiều cấm chế, có kim giác giáp sĩ gác, ngọc bàn đặt cự chung và năm pháp trận",
+   "first_chapter": 1663
+  }
+ ],
+ "factions": [
+  {
+   "name": "Giác Xi Tộc",
+   "type": "dị tộc",
+   "leader": "",
+   "description": "Tộc có sừng, theo đuổi kế hoạch phong ấn qua Huyền Thiên thánh khí, truy sát Hàn Lập và đồng bọn",
+   "first_chapter": 1659
+  },
+  {
+   "name": "Thiên Vân Tộc",
+   "type": "tộc",
+   "leader": "",
+   "description": "Tộc khác với Hàn Lập",
+   "first_chapter": 1659
+  },
+  {
+   "name": "Thiên Vân mười ba tộc",
+   "type": "liên minh",
+   "leader": "",
+   "description": "Giác Xi Tộc dự định đánh trận cuối với họ",
+   "first_chapter": 1663
+  },
+  {
+   "name": "Thạch Kiến Tộc",
+   "type": "tộc",
+   "leader": "",
+   "description": "Tộc đã giao Hàn Lập thu thập tài liệu luyện khí (cũng viết Thạch Kiến Thạch tộc)",
+   "first_chapter": 1663
+  }
+ ],
+ "items": [
+  {
+   "name": "quyển trục trắng",
+   "type": "bảo vật hoạ trục",
+   "grade": "",
+   "effects": "bao đài cao, sao chép tinh không đồ",
+   "owner": "Hàn Lập",
+   "first_chapter": 1658
+  },
+  {
+   "name": "tinh không đồ",
+   "type": "đồ án",
+   "grade": "",
+   "effects": "ảo cảnh đưa Hàn Lập qua vô tận năm tháng; bản sao thu nhỏ được cất",
+   "owner": "Hàn Lập",
+   "first_chapter": 1658
+  },
+  {
+   "name": "bình phong Tu di không gian",
+   "type": "bảo vật",
+   "grade": "",
+   "effects": "cổng vào Tu di không gian, đã bị luyện hoá, nổ khi Hàn Lập ra",
+   "owner": "",
+   "first_chapter": 1658
+  },
+  {
+   "name": "ngân sắc phi chu",
+   "type": "phi chu",
+   "grade": "",
+   "effects": "độn tốc cao, to một trượng",
+   "owner": "Liễu Thuý Nhi",
+   "first_chapter": 1659
+  },
+  {
+   "name": "Huyền Thiên thánh khí",
+   "type": "thánh khí phỏng chế",
+   "grade": "",
+   "effects": "phỏng chế Huyền Thiên chi bảo, nhằm phá phong ấn vật nọ, tự giải thể sau một thời gian; có năm phần",
+   "owner": "Giác Xi Tộc",
+   "first_chapter": 1659
+  },
+  {
+   "name": "Huyền Thiên chi bảo",
+   "type": "bảo vật",
+   "grade": "",
+   "effects": "bảo vật nghịch thiên, pháp tắc chi lực",
+   "owner": "",
+   "first_chapter": 1662
+  },
+  {
+   "name": "Huyền Thiên tàn nhận",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "khuyết lưỡi; hấp ngũ sắc quang hà thành kim nhận dài một trượng",
+   "owner": "Hàn Lập",
+   "first_chapter": 1662
+  },
+  {
+   "name": "tiểu chung trắng (Huyền Thiên thánh khí)",
+   "type": "thánh khí",
+   "grade": "",
+   "effects": "tiếng chuông làm đảo lộn không gian, khí lãng vết nứt không gian; thực thể ở Nghiễm Hàn Giới bị huỷ, bản thể quay về Linh giới",
+   "owner": "Thục Thử",
+   "first_chapter": 1661
+  },
+  {
+   "name": "cự chung Giác Xi",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "cự chung cao một trượng liên hệ với chung Chân Linh",
+   "owner": "Giác Xi Tộc",
+   "first_chapter": 1663
+  },
+  {
+   "name": "Âm linh mâu",
+   "type": "thần thông ô mâu",
+   "grade": "",
+   "effects": "ô mâu xuyên qua hư ảnh, hắc quang như Cửu U minh quang",
+   "owner": "Thục Thử",
+   "first_chapter": 1660
+  },
+  {
+   "name": "ngân sắc đoản thước Đàm Hương Thiên Chủ",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "linh áp lớn, Ngân khoa văn, phá ảo thuật, hư ảnh và thuấn di",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Ngân khoa văn",
+   "type": "phù văn",
+   "grade": "",
+   "effects": "phù văn bạc trên chuôi thước",
+   "owner": "",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Thiên ngoại ma giáp",
+   "type": "chiến giáp",
+   "grade": "",
+   "effects": "tự hộ chủ, toả hắc phù văn, tạo quái phong",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Thanh Trúc Phong Vân Kiếm",
+   "type": "phi kiếm",
+   "grade": "",
+   "effects": "bảy mươi hai khẩu, thuấn di, bị khí lãng không gian nghiền vụn",
+   "owner": "Hàn Lập",
+   "first_chapter": 1661
+  },
+  {
+   "name": "chuỳ ba đầu thú",
+   "type": "dị bảo",
+   "grade": "",
+   "effects": "phun hoả diễm và ngân hồ",
+   "owner": "Thục Thử",
+   "first_chapter": 1661
+  },
+  {
+   "name": "gương hoả tam giác",
+   "type": "dị bảo hoả",
+   "grade": "",
+   "effects": "phóng hoả vân, hoả cầu, hoả lãng",
+   "owner": "Thục Thử",
+   "first_chapter": 1661
+  },
+  {
+   "name": "lam sắc chiến giáp",
+   "type": "chiến giáp",
+   "grade": "",
+   "effects": "",
+   "owner": "Thục Thử",
+   "first_chapter": 1661
+  },
+  {
+   "name": "quyển đan dược đỏ đậm",
+   "type": "đan dược",
+   "grade": "",
+   "effects": "kích thích ốc sên truy tung",
+   "owner": "Thục Thử",
+   "first_chapter": 1659
+  },
+  {
+   "name": "yêu đan của rắn mối sáu chân",
+   "type": "yêu đan",
+   "grade": "",
+   "effects": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1663
+  },
+  {
+   "name": "yêu đan Ngân sắc Tam nhãn ám thú",
+   "type": "yêu đan",
+   "grade": "",
+   "effects": "Báo Lân Thú nuốt và luyện hoá",
+   "owner": "Báo Lân Thú",
+   "first_chapter": 1663
+  },
+  {
+   "name": "tài liệu khôi lỗi lạ",
+   "type": "tài liệu",
+   "grade": "",
+   "effects": "Hàn Lập chưa từng thấy, định nghiên cứu",
+   "owner": "Hàn Lập",
+   "first_chapter": 1658
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Ích Tà Thần Lôi",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "kim sắc hồ quang khắc ma khí",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Xuân Lê kiếm trận",
+   "type": "kiếm trận",
+   "levels": "",
+   "effects": "thanh liên huyễn thuật, ảo cảnh thảo nguyên, rừng",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Linh mục thần thông",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "nhìn xuyên ảo ảnh",
+   "owner": "Hàn Lập",
+   "first_chapter": 1659
+  },
+  {
+   "name": "tân kim thân pháp tướng",
+   "type": "pháp tướng",
+   "levels": "ba đầu sáu tay",
+   "effects": "cướp và nuốt bảo vật đối thủ, cầm Huyền Thiên tàn nhận",
+   "owner": "Hàn Lập",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Phá diệt pháp mục",
+   "type": "thần thông",
+   "levels": "đệ tam nhãn",
+   "effects": "phun quang trụ phá hư không",
+   "owner": "Hàn Lập",
+   "first_chapter": 1661
+  },
+  {
+   "name": "Phong Lôi Sí",
+   "type": "độn thuật",
+   "levels": "",
+   "effects": "cánh trong suốt, độn thuật",
+   "owner": "Hàn Lập",
+   "first_chapter": 1659
+  },
+  {
+   "name": "Kinh Chập Thập Nhị Quyết",
+   "type": "công pháp biến thân",
+   "levels": "",
+   "effects": "biến kim mao cự viên",
+   "owner": "Hàn Lập",
+   "first_chapter": 1663
+  },
+  {
+   "name": "biến thân kim mao cự viên",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "cao 5-6 trượng, kháng không gian lực, tiếng rống phá nguyên anh",
+   "owner": "Hàn Lập",
+   "first_chapter": 1662
+  },
+  {
+   "name": "lam sắc pháp tướng của Thục Thử",
+   "type": "pháp tướng",
+   "levels": "",
+   "effects": "cầm chuỳ và gương, huyễn hoá lam nhận",
+   "owner": "Thục Thử",
+   "first_chapter": 1661
+  },
+  {
+   "name": "bí pháp sao chép tinh không đồ",
+   "type": "bí pháp",
+   "levels": "",
+   "effects": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1658
+  }
+ ],
+ "realms": [
+  {
+   "name": "Luyện Hư",
+   "path": "tu tiên",
+   "description": "Thục Thử đỉnh giai, quái thú trung kỳ, Hàn Lập hậu kỳ",
+   "first_chapter": 1660
+  },
+  {
+   "name": "Hợp Thể Kỳ",
+   "path": "tu tiên",
+   "description": "Biến thân cự viên có thể đại chiến",
+   "first_chapter": 1663
+  },
+  {
+   "name": "Nguyên anh",
+   "path": "tu tiên",
+   "description": "Thục Thử chạy ra sau khi thân thể vỡ",
+   "first_chapter": 1663
+  },
+  {
+   "name": "thượng tộc thất giai",
+   "path": "yêu/khôi lỗi",
+   "description": "Tu vi của Oa oa",
+   "first_chapter": 1660
+  },
+  {
+   "name": "thánh giai",
+   "path": "",
+   "description": "Mức tồn tại có thể gặp",
+   "first_chapter": 1663
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Huyền Thiên thánh khí",
+   "category": "thuật ngữ",
+   "definition": "Bảo vật phỏng chế từ Huyền Thiên chi bảo, nhằm phong ấn vật nọ, tự giải thể theo thời gian",
+   "first_chapter": 1659
+  },
+  {
+   "term": "chung Chân Linh",
+   "category": "thuật ngữ",
+   "definition": "Cự chung liên hệ tài liệu với tiểu chung",
+   "first_chapter": 1663
+  },
+  {
+   "term": "thiên địa pháp tắc",
+   "category": "thuật ngữ",
+   "definition": "Pháp tắc chi lực trong tiếng chuông",
+   "first_chapter": 1661
+  }
+ ],
+ "events": [
+  {
+   "name": "Hàn Lập sao chép tinh không đồ",
+   "type": "tu luyện",
+   "chapter_start": 1658,
+   "chapter_end": 1658,
+   "location": "Tu di không gian",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "chủ thể"
+    }
+   ],
+   "cause": "khôi lỗi tự nổ",
+   "outcome": "thu bản sao và mảnh vụn khôi lỗi",
+   "consequences": [
+    "rời Tu di không gian"
+   ],
+   "winner": "",
+   "methods": "quyển trục trắng",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Tu di không gian sụp đổ",
+   "type": "biến cố",
+   "chapter_start": 1658,
+   "chapter_end": 1659,
+   "location": "Tu di không gian",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "thoát"
+    },
+    {
+     "name": "Liễu Thuý Nhi",
+     "role": "thoát"
+    },
+    {
+     "name": "Thạch Côn",
+     "role": "thoát"
+    }
+   ],
+   "cause": "cấm chế mất khống chế",
+   "outcome": "cả ba truyền tống ra ngoài, nơi đó nổ",
+   "consequences": [
+    "Giác Xi Tộc phát hiện ba người"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Chia tay và truy đuổi",
+   "type": "truy sát",
+   "chapter_start": 1659,
+   "chapter_end": 1659,
+   "location": "Nghiễm Hàn Giới",
+   "participants": [
+    {
+     "name": "Thục Thử",
+     "role": "đuổi Hàn Lập"
+    },
+    {
+     "name": "Lãnh Hàn",
+     "role": "truy đuổi"
+    },
+    {
+     "name": "Bạch Quả",
+     "role": "truy đuổi"
+    },
+    {
+     "name": "Thạch Côn",
+     "role": "bị truy"
+    },
+    {
+     "name": "Liễu Thuý Nhi",
+     "role": "bị truy"
+    }
+   ],
+   "cause": "Giác Xi Tộc phát hiện",
+   "outcome": "ba người phân tán",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập đánh chết Thục Thử",
+   "type": "chiến đấu",
+   "chapter_start": 1659,
+   "chapter_end": 1663,
+   "location": "Nghiễm Hàn Giới",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "thắng"
+    },
+    {
+     "name": "Thục Thử",
+     "role": "chết"
+    }
+   ],
+   "cause": "Thục Thử truy sát",
+   "outcome": "Thục Thử và quái thú chết, tiểu chung và nguyên anh bị huỷ",
+   "consequences": [
+    "Giác Xi mất một Huyền Thiên thánh khí",
+    "Hàn Lập cướp ngân thước"
+   ],
+   "winner": "Hàn Lập",
+   "methods": "Xuân Lê kiếm trận, tân kim thân, Oa oa, Huyền Thiên tàn nhận, cự viên biến thân",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Giác Xi bàn kế hoạch phong ấn",
+   "type": "hội nghị",
+   "chapter_start": 1663,
+   "chapter_end": 1663,
+   "location": "lầu các Giác Xi Tộc ở Linh giới",
+   "participants": [
+    {
+     "name": "mỹ phụ Giác Xi Tộc",
+     "role": ""
+    },
+    {
+     "name": "Sĩ Tâm",
+     "role": ""
+    },
+    {
+     "name": "trung niên lam bào Giác Xi Tộc",
+     "role": ""
+    }
+   ],
+   "cause": "mất một Huyền Thiên thánh khí",
+   "outcome": "quyết định đánh trận cuối với Thiên Vân mười ba tộc",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "nửa năm",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập ẩn nấp khôi phục",
+   "type": "nghỉ ngơi",
+   "chapter_start": 1663,
+   "chapter_end": 1663,
+   "location": "rừng nhỏ ở Nghiễm Hàn Giới",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Báo Lân Thú",
+     "role": ""
+    }
+   ],
+   "cause": "khôi phục pháp lực rồi tìm tài liệu cho Thạch Kiến Tộc",
+   "outcome": "thả Báo Lân Thú ra",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "gần nửa ngày sau",
+   "open_at_start": false,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Thục Thử",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "chết, nguyên anh tiêu tan",
+   "chapter": 1662,
+   "note": "bị Hàn Lập cự viên giết",
+   "quote": "đầu của tên thanh niên kia như một quả dưa hấu nổ tung ra",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Thục Thử",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "nguyên anh thoát",
+   "new_value": "nguyên anh bị huỷ",
+   "chapter": 1663,
+   "note": "",
+   "quote": "hư ảnh chị kịp hét thảm một tiếng liền biến thành tro bụi",
+   "kind": "explicit"
+  },
+  {
+   "entity": "ngân sắc đoản thước Đàm Hương Thiên Chủ",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "Thục Thử",
+   "new_value": "Hàn Lập (tân kim thân nuốt)",
+   "chapter": 1660,
+   "note": "",
+   "quote": "sau đó nuốt vào bụng",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "other",
+   "old_value": "người",
+   "new_value": "kim mao cự viên",
+   "chapter": 1662,
+   "note": "biến thân tạm thời",
+   "quote": "trong nháy mắt hắn đã biên thành một đầu kim mao cự viên",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Luyện Hư hậu kỳ",
+   "chapter": 1663,
+   "note": "tu vi được nhắc rõ",
+   "quote": "dưới tu vi Luyện Hư hậu kỳ thì uy lực chính thức mới bày ra",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Thục Thử",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Luyện Hư đỉnh giai",
+   "chapter": 1662,
+   "note": "",
+   "quote": "cho dù hắn có tu vi Luyện Hư đỉnh giai",
+   "kind": "explicit"
+  },
+  {
+   "entity": "tiểu chung trắng (Huyền Thiên thánh khí)",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "bị huỷ (bản thể về Linh giới)",
+   "chapter": 1663,
+   "note": "",
+   "quote": "cũng bạo liệt mà hoá thành một đoàn bạch quang",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Xuân Lê kiếm trận",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "đang vận",
+   "new_value": "bị tiếng chuông phá",
+   "chapter": 1661,
+   "note": "phi kiếm hiện bản thể",
+   "quote": "Xuân Lê kiếm trận thế vậy mà bị phá giải hoàn toàn",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Thanh Trúc Phong Vân Kiếm",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "bảy mươi hai khẩu",
+   "new_value": "bị huỷ",
+   "chapter": 1661,
+   "note": "",
+   "quote": "tất cả phi kiếm liền tấc tấc vỡ vụn ra",
+   "kind": "explicit"
+  },
+  {
+   "entity": "rắn mối sáu chân của Thục Thử",
+   "entity_type": "creature",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "chết",
+   "chapter": 1663,
+   "note": "tinh hồn bị Oa oa nuốt",
+   "quote": "đã biến thành bánh thịt",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Tu di không gian",
+   "entity_type": "location",
+   "attribute": "status",
+   "old_value": "tồn tại",
+   "new_value": "sụp đổ nổ tung",
+   "chapter": 1658,
+   "note": "",
+   "quote": "một tiếng nổ kinh thiên động địa từ phía sau",
+   "kind": "explicit"
+  },
+  {
+   "entity": "mảnh vụn khôi lỗi",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "",
+   "new_value": "Hàn Lập",
+   "chapter": 1658,
+   "note": "",
+   "quote": "đống mảnh vụn khôi lỗi trên mặt đất đều bị thu hết",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Báo Lân Thú",
+   "start_chapter": 1663,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Đúng là Báo Lân Thú!",
+   "kind": "inferred"
+  },
+  {
+   "source": "Thục Thử",
+   "relation": "kẻ thù",
+   "target": "Hàn Lập",
+   "start_chapter": 1659,
+   "end_chapter": 1662,
+   "note": "",
+   "quote": "chỉ có thể nhận lấy cái chết mà thôi",
+   "kind": "explicit"
+  },
+  {
+   "source": "Lãnh Hàn",
+   "relation": "thành viên",
+   "target": "Giác Xi Tộc",
+   "start_chapter": 1659,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Một nam một nữ Giác Xi Tộc",
+   "kind": "explicit"
+  },
+  {
+   "source": "Thục Thử",
+   "relation": "thành viên",
+   "target": "Giác Xi Tộc",
+   "start_chapter": 1659,
+   "end_chapter": null,
+   "note": "",
+   "quote": "tên Giác Xi Tộc này",
+   "kind": "explicit"
+  },
+  {
+   "source": "Thục Thử",
+   "relation": "chủ sở hữu",
+   "target": "rắn mối sáu chân của Thục Thử",
+   "start_chapter": 1659,
+   "end_chapter": 1663,
+   "note": "",
+   "quote": "bay lên đứng lên phía trên cái đầu rắn mối",
+   "kind": "inferred"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Kế hoạch phong ấn của Giác Xi Tộc",
+   "type": "bí ẩn",
+   "description": "Năm phần Huyền Thiên thánh khí nhằm phong ấn vật nọ; một phần mất, họ chuẩn bị đánh Thiên Vân mười ba tộc",
+   "opened_chapter": 1663,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Hẹn gặp Liễu Thuý Nhi ở Vân thành",
+   "type": "lời hứa",
+   "description": "Mấy tháng sau",
+   "opened_chapter": 1659,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Yêu cầu tài liệu của Thạch Kiến Tộc",
+   "type": "mục tiêu",
+   "description": "Hàn Lập đi lấy tài liệu luyện khí để mượn truyền tống trận",
+   "opened_chapter": null,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Biến đổi của Báo Lân Thú",
+   "type": "bí ẩn",
+   "description": "Sau khi nuốt yêu đan thêm hắc văn, hơi thở nguy hiểm",
+   "opened_chapter": 1663,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Hai truy binh Giác Xi đuổi Thạch Côn và Liễu Thuý Nhi",
+   "type": "khác",
+   "description": "Hai đội theo hai hướng",
+   "opened_chapter": 1659,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
 }

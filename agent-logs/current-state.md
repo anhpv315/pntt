@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-17
 branch: main
-task: Pha 1 – trích xuất tri thức theo lô (schema v3, subagent Sonnet) — đã xong 404/404
-state: DONE
-stopped_at: Xong Pha 1: 404/404 lô, 0 lỗi nghiêm trọng; 13 lô cuối 0 quote lệch (xem G-035)
-next: -
-blocker: -
-changelog: agent-logs/changelogs/2026-12-17-extract-2371-2439.md
+task: Rà soát toàn bộ kết quả Pha 1 trước Pha 2 (lỗi từng lô, liên kết lô kề, đối chiếu nguồn)
+state: IN_PROGRESS
+stopped_at: Rà soát Pha 1 + bổ sung state_changes seq 1-799 xong; thử 6 lô phần sau (x2.6, G-039)
+next: User quyết bổ sung 267 lô phần sau (G-039); rồi pntt-audit chế độ B và Pha 2
+blocker: chờ user quyết G-039
+changelog: agent-logs/changelogs/2026-12-17-review-phase1.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-17 — Rà soát toàn bộ Pha 1
+- Xong: kiểm máy móc, kiểm liên kết, sửa 365 mục, chạy lại 2105-2109/2348-2353/2354-2359, phát hiện và loại khối lặp seq 1808-1870 (G-036).
+- Xong G-037: bổ sung state_changes 119 lô seq 1-799 (829→3104 mục).
+- Thử bổ sung 6 lô phần sau truyện: mật độ x2.6 (G-039).
+- Còn: G-038 (để Pha 2), G-039 (chờ quyết).
 
 ### ✅ 2026-12-17 — Pha 1 trích xuất (404/404 lô)
 - Bước kế (chờ user chốt): bổ sung 2411-2416 (mật độ 8.3); chạy lại G-031/G-032 nếu cần; rồi `pntt-audit` chế độ A → B → Pha 2.

@@ -1,0 +1,3379 @@
+[
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 0,
+  "field": "continues_from_previous",
+  "old": false,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 0,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 1,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 1,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 2,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 2,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 3,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 3,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 4,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 4,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 5,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 5,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 6,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 6,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 7,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 7,
+  "field": "continues_next",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 8,
+  "field": "continues_from_previous",
+  "old": true,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "chapters",
+  "idx": 8,
+  "field": "continues_next",
+  "old": false,
+  "new": null,
+  "reason": "khoá cũ, boundary đã thay"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 0,
+  "field": "open_at_start",
+  "old": false,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 0,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 1,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 1,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 2,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 2,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 3,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 3,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 4,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 4,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 5,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 5,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 6,
+  "field": "open_at_start",
+  "old": true,
+  "new": false,
+  "reason": "continues_from_previous -> open_at_start (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0001-0009",
+  "sec": "events",
+  "idx": 6,
+  "field": "open_at_end",
+  "old": false,
+  "new": false,
+  "reason": "continues_next -> open_at_end (chỉ ở mép lô)"
+ },
+ {
+  "lot": "0020-0029",
+  "sec": "plot_threads",
+  "idx": 1,
+  "field": "resolved_chapter",
+  "old": 29,
+  "new": null,
+  "reason": "mạch open không được có resolved_chapter"
+ },
+ {
+  "lot": "0030-0039",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "đột phá tầng thứ tư, đạt đến tầng thứ năm",
+  "new": "đột phá tầng thứ tư của Trường Xuân công, đạt đến tầng thứ năm",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.93, seq 33)"
+ },
+ {
+  "lot": "0050-0058",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 54,
+  "new": 53,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0050-0058",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "ngư ông đắc lợi chiếm thân thể",
+  "new": "ngư ông đắc lợi chiếm tiện nghi, nhân cơ hội chiếm thân thể",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 58)"
+ },
+ {
+  "lot": "0050-0058",
+  "sec": "relations",
+  "idx": 7,
+  "field": "quote",
+  "old": "hai người liền nảy sinh tranh chấp",
+  "new": "hai người liền nảy sinh ra tranh chấp",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 57)"
+ },
+ {
+  "lot": "0059-0068",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "vẻ mặt tràn ngập sắc mặt qui thuận",
+  "new": "vẻ mặt hắn tràn ngập sắc mặt qui thuận",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 62)"
+ },
+ {
+  "lot": "0059-0068",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "bổng lộc hàng tháng vẫn dựa theo cung phụng",
+  "new": "bổng lộc hàng tháng của hắn vẫn dựa theo cung phụng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 64)"
+ },
+ {
+  "lot": "0069-0078",
+  "sec": "relations",
+  "idx": 7,
+  "field": "quote",
+  "old": "tối nay có việc dùng đến ngươi",
+  "new": "tối nay có việc dung đến ngươi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 77)"
+ },
+ {
+  "lot": "0089-0098",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "tay phải bị chặt cụt",
+  "new": "tay phải của hắn không biết từ khi nào đã bị chặt cụt",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 89)"
+ },
+ {
+  "lot": "0089-0098",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.68)"
+ },
+ {
+  "lot": "0099-0108",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "mũi kiếm sáng như tuyết từ trong yết hầu lòi ra",
+  "new": "mũi kiếm sáng như tuyết từ trong yết hầu của hắn lòi ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 102)"
+ },
+ {
+  "lot": "0099-0108",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "đi đến bước thế này, rất thông minh mà tiến vào làm thủ hạ",
+  "new": "đi đến bước thế này, cũng rất thông minh mà tiến vào làm thủ hạ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.94, seq 102)"
+ },
+ {
+  "lot": "0119-0125",
+  "sec": "relations",
+  "idx": 4,
+  "field": "start_chapter",
+  "old": 120,
+  "new": 119,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0133-0140",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "chapter",
+  "old": 138,
+  "new": 137,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0133-0140",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "chapter",
+  "old": 136,
+  "new": 135,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0133-0140",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "chapter",
+  "old": 138,
+  "new": 137,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0133-0140",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 137,
+  "new": 136,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0133-0140",
+  "sec": "relations",
+  "idx": 3,
+  "field": "start_chapter",
+  "old": 137,
+  "new": 136,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0141-0148",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "vai và chân trái đều bị một cây băng trùy xuyên qua",
+  "new": "vai và chân trái là không thể tránh khỏi, đều bị một cây băng trùy",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.74, seq 141)"
+ },
+ {
+  "lot": "0141-0148",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "cái đầu tên đại hán đó liền dễ dàng lăn",
+  "new": "tên đại hán, cái đầu tên đại hán đó liên dễ dàng lăn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.96, seq 142)"
+ },
+ {
+  "lot": "0141-0148",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 146,
+  "new": 144,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0149-0155",
+  "sec": "relations",
+  "idx": 1,
+  "field": "quote",
+  "old": "Hợp khí đan khi xuất lò phân cho ngươi một nửa",
+  "new": "Hợp khí đan này khi xuất lò sẽ phân cho ngươi một nửa",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 149)"
+ },
+ {
+  "lot": "0168-0175",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 170,
+  "new": 169,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0168-0175",
+  "sec": "relations",
+  "idx": 0,
+  "field": "start_chapter",
+  "old": 171,
+  "new": 170,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0176-0183",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "bị na di trận pháp đưa đến một góc",
+  "new": "bị na di trận pháp ở bên trong đó trong khoảnh khắc đưa đến một",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.73, seq 177)"
+ },
+ {
+  "lot": "0191-0197",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "đem Tử Hầu hoa khoét lên",
+  "new": "đem “Tử Hầu hoa",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 195)"
+ },
+ {
+  "lot": "0198-0203",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "học được bộ châm pháp từ di vật Mặc đại phu",
+  "new": "từ trong di vật của Mặc đại phu học được bộ châm pháp",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.81, seq 200)"
+ },
+ {
+  "lot": "0204-0209",
+  "sec": "relations",
+  "idx": 0,
+  "field": "start_chapter",
+  "old": 209,
+  "new": 208,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0216-0222",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "chapter",
+  "old": 216,
+  "new": 217,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0229-0234",
+  "sec": "relations",
+  "idx": 0,
+  "field": "start_chapter",
+  "old": 233,
+  "new": 232,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0229-0234",
+  "sec": "relations",
+  "idx": 5,
+  "field": "start_chapter",
+  "old": 230,
+  "new": 229,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0235-0240",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "bộ pháp quyết đầy đủ từ tầng thứ nhất đến mười ba",
+  "new": "bộ pháp quyết đầy đủ một mạch từ tầng thứ nhất cho đến tầng thứ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.77, seq 238)"
+ },
+ {
+  "lot": "0247-0253",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "đã chết trong khi phá vây",
+  "new": "trong khi phá vây đã chết",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 248)"
+ },
+ {
+  "lot": "0265-0271",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "đầu hắn trực tiếp bị thanh nguyên kiếm quang chém",
+  "new": "đầu hắn trực tiếp bị thanh nguyên kiếm quang trực tiếp chém",
+  "reason": "F: thay bằng câu nguyên văn (điểm 1.00, seq 266)"
+ },
+ {
+  "lot": "0272-0278",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "để Hàn Lập ở lại lâu dài trong Tần phủ",
+  "new": "để cho Hàn Lập ở lại lâu dài trong Tần phủ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.92, seq 277)"
+ },
+ {
+  "lot": "0272-0278",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "cho ta thì thu thập đi",
+  "new": "thì thu thập đi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 273)"
+ },
+ {
+  "lot": "0272-0278",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "lấy ngọc giản ra, giao cho đối phương",
+  "new": "lấy ngọc giản từ trong túi trữ vật ra, giao cho đối phương",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.83, seq 274)"
+ },
+ {
+  "lot": "0279-0285",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "quái bệnh của Thanh nhi đã khỏi hẳn",
+  "new": "quái bệnh của ái cơ Thanh nhi đã khỏi hẳn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 283)"
+ },
+ {
+  "lot": "0279-0285",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "tôn tử, tôn nữ của huynh",
+  "new": "tôn tử, tôn nữ (cháu trai, cháu gái) của huynh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 282)"
+ },
+ {
+  "lot": "0279-0285",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "tôn tử, tôn nữ của huynh",
+  "new": "tôn tử, tôn nữ (cháu trai, cháu gái) của huynh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 282)"
+ },
+ {
+  "lot": "0293-0299",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "chân nguyên bị phong tỏa",
+  "new": "chân nguyên trên người bị phong tỏa",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 294)"
+ },
+ {
+  "lot": "0293-0299",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "thành công đem huyết chú giải trừ",
+  "new": "thành công đem huyết chú của bốn người giải trừ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 298)"
+ },
+ {
+  "lot": "0293-0299",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 298,
+  "new": 299,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0300-0306",
+  "sec": "relations",
+  "idx": 3,
+  "field": "start_chapter",
+  "old": 303,
+  "new": 301,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0307-0313",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "đến ở trong một khách điếm",
+  "new": "đến ở trong một khách",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 310)"
+ },
+ {
+  "lot": "0321-0327",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "chapter",
+  "old": 325,
+  "new": 326,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0328-0334",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "nhét vào lòng nữ hài",
+  "new": "nhét vào lòng của nữ hài. Sau đó liền đem nữ hài",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 332)"
+ },
+ {
+  "lot": "0328-0334",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "Bang chủ Tứ Bình bang",
+  "new": "Tứ Bình bang ngày càng có tiền, cuộc sống của Tôn bang chủ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 329)"
+ },
+ {
+  "lot": "0328-0334",
+  "sec": "relations",
+  "idx": 5,
+  "field": "start_chapter",
+  "old": 334,
+  "new": 333,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0335-0341",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "chapter",
+  "old": 335,
+  "new": 336,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0335-0341",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.69)"
+ },
+ {
+  "lot": "0335-0341",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "chapter",
+  "old": 340,
+  "new": 341,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0335-0341",
+  "sec": "relations",
+  "idx": 2,
+  "field": "quote",
+  "old": "có quan hệ rất sâu xa với Hợp Hoan tông",
+  "new": "có quan hệ rất sau xa với Hợp Hoan tông",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 335)"
+ },
+ {
+  "lot": "0342-0348",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "vẫy một cái khiến cho nó bay vào trong tay hắn",
+  "new": "vẫy một cái khiến cho nó từ trên mặt đất bay vào trong tay hắn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 346)"
+ },
+ {
+  "lot": "0356-0362",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.67)"
+ },
+ {
+  "lot": "0356-0362",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "Nam Cung Uyển? Ngươi biết đường tỷ của ta?",
+  "new": "Nam Cung Uyển? Ngươi biết đường tỷ (chị họ) của ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 357)"
+ },
+ {
+  "lot": "0363-0368",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "nơi đây đã là nơi tu luyện của ta",
+  "new": "đã là nơi tu luyện của ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 367)"
+ },
+ {
+  "lot": "0375-0381",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "đem cái kén cho vào bên trong ngọc hạp",
+  "new": "ngọc, đem cái kén mền nhũn kia cho vào bên trong ngọc hạp",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 381)"
+ },
+ {
+  "lot": "0389-0395",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "quản giáo không nghiêm, Liên nhi",
+  "new": "quản giáo không nghiêm, vừa rồi Liên nhi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 393)"
+ },
+ {
+  "lot": "0402-0408",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "Hàn Lập cẩn thận cầm lấy Thiên Lôi Trúc bỏ vào hộp",
+  "new": "Hàn Lập hoàn toàn biến mất. cẩn thận cầm lấy Thiên Lôi Trúc bỏ vào",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 404)"
+ },
+ {
+  "lot": "0402-0408",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "đạo màu vàng lôi điện đột nhiên phóng ra",
+  "new": "đạo màu vàng lôi điện đột nhiên từ trên thân trúc phóng ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 404)"
+ },
+ {
+  "lot": "0402-0408",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "bảy mươi hai thanh bị hút vào trong cơ thể",
+  "new": "bảy mươi hai thanh “Thanh Trúc Phong Vân kiếm” bị hút vào trong cơ thể",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 408)"
+ },
+ {
+  "lot": "0402-0408",
+  "sec": "relations",
+  "idx": 3,
+  "field": "start_chapter",
+  "old": 404,
+  "new": 403,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0409-0415",
+  "sec": "boundary",
+  "idx": null,
+  "field": "ending_note_extra",
+  "old": "",
+  "new": null,
+  "reason": "khoá lạ"
+ },
+ {
+  "lot": "0416-0422",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng"
+ },
+ {
+  "lot": "0416-0422",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "chapter",
+  "old": 420,
+  "new": 419,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0416-0422",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "quote",
+  "old": "trên tay hắn xuất hiện một khăn gấm cũ kỹ",
+  "new": "trên tay hắn xuất hiện một khăn gấm gấm cũ kỹ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 1.00, seq 422)"
+ },
+ {
+  "lot": "0416-0422",
+  "sec": "relations",
+  "idx": 1,
+  "field": "quote",
+  "old": "bắt cho được nghịch đồ lóc thịt bẻ xương",
+  "new": "bắt cho được nghịch đồ lúc trước để lóc thịt bẻ xương",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 419)"
+ },
+ {
+  "lot": "0423-0428",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "thân thể và pháp khí biến thành quang mang",
+  "new": "thân thể và pháp khí của chúng trong chớp mắt đều biến thành quang mang",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 423)"
+ },
+ {
+  "lot": "0423-0428",
+  "sec": "relations",
+  "idx": 4,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.62)"
+ },
+ {
+  "lot": "0423-0428",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "tạm thời kết thành minh hữu",
+  "new": "tạm thời cùng Huyền Cốt kết thành minh hữu",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 425)"
+ },
+ {
+  "lot": "0429-0430",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "kiện Ích Hỏa Bảo Y bay đến trong tay",
+  "new": "kiện “Ích Hỏa Bảo Y” xoạt một tiếng bay đến trong tay",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 430)"
+ },
+ {
+  "lot": "0431-0437",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.54)"
+ },
+ {
+  "lot": "0431-0437",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "nguyên khí pháp bảo đã bị tổn thất nặng",
+  "new": "nguyên khí pháp bảo của ta đã bị tổn thất nặng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 433)"
+ },
+ {
+  "lot": "0431-0437",
+  "sec": "relations",
+  "idx": 3,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.69)"
+ },
+ {
+  "lot": "0438-0444",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "viên châu biến thành bột phấn",
+  "new": "viên châu dưới sự công kích của điện hồ đã biến thành bột phấn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 439)"
+ },
+ {
+  "lot": "0473-0478",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.64)"
+ },
+ {
+  "lot": "0473-0478",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "chộp hào quang ngũ sắc vào trong tay",
+  "new": "hào quang ngũ sắc chộp vào trong tay",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 475)"
+ },
+ {
+  "lot": "0479-0485",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "ái tôn của mình gặp phải điều bất trắc",
+  "new": "ái tôn (cháu yêu) của mình gặp phải điều bất trắc",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 485)"
+ },
+ {
+  "lot": "0486-0492",
+  "sec": "creatures",
+  "idx": 0,
+  "field": "type",
+  "old": "khí linh",
+  "new": "khác",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "0505-0511",
+  "sec": "relations",
+  "idx": 2,
+  "field": "quote",
+  "old": "Bích Vân Môn bị tổn thất gần một phần ba",
+  "new": "bị tổn thất gần một phần ba",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 511)"
+ },
+ {
+  "lot": "0568-0573",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "chapter",
+  "old": 568,
+  "new": 569,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0568-0573",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "tìm huynh trưởng ta",
+  "new": "tìm được huynh trưởng ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.78, seq 572)"
+ },
+ {
+  "lot": "0574-0580",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "Thi thể Ôn Thiên Nhân ngã xuống",
+  "new": "Thi thể Ôn Thiên Nhân mang theo một luồng máu tươi, ngã xuống",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 579)"
+ },
+ {
+  "lot": "0581-0584",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.68)"
+ },
+ {
+  "lot": "0585-0591",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "phân cấp cho Thiên Tuyền Phong",
+  "new": "phân chia cấp cho Thiên Tuyền Phong",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 585)"
+ },
+ {
+  "lot": "0585-0591",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "bái nhập môn hạ đệ tử",
+  "new": "bái nhập vào môn hạ đệ tử",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 585)"
+ },
+ {
+  "lot": "0592-0598",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "ta là khí linh của Cổ Bảo",
+  "new": "là khí linh của Cổ Bảo",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 598)"
+ },
+ {
+  "lot": "0599-0605",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "trưởng bối hai nhà đều đã đồng ý hôn sự",
+  "new": "trưởng bối hai nhà chúng ta đều đã đồng ý hôn sự",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 603)"
+ },
+ {
+  "lot": "0606-0611",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "lông mao từ màu trắng bạc biến thành đen nhánh",
+  "new": "lông mao trên thân từ màu trắng bạc biến thành đen nhánh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 608)"
+ },
+ {
+  "lot": "0619-0623",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "nhìn trúng một ngọn núi phía đông",
+  "new": "nhìn trúng một ngọn núi không cao không thấp phía đông",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.83, seq 622)"
+ },
+ {
+  "lot": "0624-0630",
+  "sec": "relations",
+  "idx": 0,
+  "field": "start_chapter",
+  "old": 625,
+  "new": 624,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0631-0636",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "chapter",
+  "old": 633,
+  "new": 634,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0637-0642",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "đưa hai kiện đồ vật",
+  "new": "đưa hai kiện đồ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 642)"
+ },
+ {
+  "lot": "0643-0649",
+  "sec": "relations",
+  "idx": 3,
+  "field": "start_chapter",
+  "old": 647,
+  "new": 643,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0670-0676",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "liếc mắt nhìn lại Ngự Phong Xa, cũng thu hồi luôn",
+  "new": "liếc mắt nhìn lại Ngự Phong Xa một cái, cũng thu hồi luôn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 674)"
+ },
+ {
+  "lot": "0670-0676",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "bảo châu đã bị Nguyên Anh lão gia thu vào trong áo",
+  "new": "bảo chây đã bị Nguyên Anh lão gia thu vào trong áo",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 673)"
+ },
+ {
+  "lot": "0684-0690",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.68)"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "events",
+  "idx": 0,
+  "field": "methods",
+  "old": "phấn mê hương, huyễn thuật, Mộng Dẫn thuật",
+  "new": "phấn mê hương, huyễn thuật, Mộng Dẫn thuật",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "events",
+  "idx": 1,
+  "field": "methods",
+  "old": "Hoán Hình Quyết, lệnh bài quản sự",
+  "new": "Hoán Hình Quyết, lệnh bài quản sự",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "events",
+  "idx": 2,
+  "field": "methods",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "events",
+  "idx": 3,
+  "field": "methods",
+  "old": "trận kỳ, Phệ Kim Trùng, cấm chế bí ẩn",
+  "new": "trận kỳ, Phệ Kim Trùng, cấm chế bí ẩn",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "events",
+  "idx": 4,
+  "field": "methods",
+  "old": "kiếm trận, ngân chung, Thiên Trọng Phong, Chu Tước Hoàn, Phệ Kim Trùng, Luân Hồi Thần Quang vs Ngưng Quang Bảo Kính, Huyết Ma Kiếm",
+  "new": "kiếm trận, ngân chung, Thiên Trọng Phong, Chu Tước Hoàn, Phệ Kim Trùng, Luân Hồi Thần Quang vs Ngưng Quang Bảo Kính, Huyết Ma Kiếm",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "chế trụ ba người ném vào thân cây khô",
+  "new": "chế trụ ba người ném vào bên trong một thân cây khô",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 691)"
+ },
+ {
+  "lot": "0691-0697",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "Nam Cung sư tổ nói người đó đích xác là bạn cũ",
+  "new": "Nam Cung sư tổ nói rằng người đó đích xác là bạn cũ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.94, seq 692)"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "kim hồ co rút lại, bao bọc túi trữ vật",
+  "new": "kim hồ co rút lại, bao bọc lấy một cái Túi trữ vật",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 714)"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "chapter",
+  "old": 712,
+  "new": 713,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "chapter",
+  "old": 714,
+  "new": 715,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "nguyên anh xà quái hóa thành khói xanh",
+  "new": "nguyên anh xà quái trong kim mang hóa thành một đám khói xanh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 717)"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "Cửu Quốc Minh để đạo hữu trấn tại một phương",
+  "new": "Cửu Quốc Minh lại để đạo hữu một mình trấn tại một phương",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 714)"
+ },
+ {
+  "lot": "0712-0717",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "trải qua trăm năm bồi dưỡng của ta",
+  "new": "trải qua trăm năm bồi dưỡng tỉ mỉ của ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 715)"
+ },
+ {
+  "lot": "0719-0724",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "Hôn ước cùng Ngụy Ly Thần đã được giải trừ",
+  "new": "Hôn ước cùng Ngụy Ly Thần của Hóa Ý Môn đã được giải trừ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 721)"
+ },
+ {
+  "lot": "0725-0730",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "chapter",
+  "old": 728,
+  "new": 727,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0725-0730",
+  "sec": "relations",
+  "idx": 2,
+  "field": "quote",
+  "old": "hiền khang lệ Long huynh",
+  "new": "hiền khang lệ (vợ chồng ) Long huynh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 729)"
+ },
+ {
+  "lot": "0737-0738",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.62)"
+ },
+ {
+  "lot": "0739-0739",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "mới tiến vào hậu kỳ không được mấy năm",
+  "new": "mới tiến vào hậu kỳ không được mấy",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 739)"
+ },
+ {
+  "lot": "0740-0744",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "tu vi tăng lên đến đỉnh của Nguyên Anh Sơ Kỳ",
+  "new": "tu vi của bản thân lại tăng lên đến đỉnh của Nguyên Anh Sơ Kỳ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 741)"
+ },
+ {
+  "lot": "0740-0744",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "cái huyết tráo bị bạo liệt vỡ ra",
+  "new": "cái huyết tráo ở gần đó bị bạo liệt vỡ ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 741)"
+ },
+ {
+  "lot": "0740-0744",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 742,
+  "new": 741,
+  "reason": "F: chương theo câu nguyên văn"
+ },
+ {
+  "lot": "0740-0744",
+  "sec": "relations",
+  "idx": 2,
+  "field": "quote",
+  "old": "Ta là bạn lữ của Âm La Tông tông chủ",
+  "new": "ta. Ta là bạn lữ của Tấn quốc ma đạo Âm La Tông tông chủ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 744)"
+ },
+ {
+  "lot": "0745-0750",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "quote",
+  "old": "thu nhỏ bay vào túi linh thú",
+  "new": "thu nhỏ lại, hóa thành một đạo ô hồng bay vụt vào túi linh thú",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.70, seq 747)"
+ },
+ {
+  "lot": "0745-0750",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "bị Thiên Nam tu sĩ giết",
+  "new": "bị bên Thiên Nam tu sĩ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 747)"
+ },
+ {
+  "lot": "0757-0761",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.69)"
+ },
+ {
+  "lot": "0757-0761",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "chủ nhân bị thu làm khí linh",
+  "new": "bị chủ nhân thu làm khí linh tới nay, chủ nhân",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 758)"
+ },
+ {
+  "lot": "0757-0761",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "vỗ túi linh thú",
+  "new": "vỗ vào túi linh thú",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.78, seq 759)"
+ },
+ {
+  "lot": "0762-0767",
+  "sec": "relations",
+  "idx": 1,
+  "field": "quote",
+  "old": "hai chúng ta đã làm một cuộc giao dịch",
+  "new": "hai chúng ta trong lúc đó đã làm một cuộc giao dịch",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 764)"
+ },
+ {
+  "lot": "0768-0773",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "sư phụ hắn, Lỗ Vệ Anh",
+  "new": "sư phụ hắn, vị Thiên Cực Môn Lỗ Vệ Anh",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 768)"
+ },
+ {
+  "lot": "0774-0779",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "đem hai kiện bảo vật nuốt vào bụng",
+  "new": "đem hai kiện bảo vật nuốt vào trong bụng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 777)"
+ },
+ {
+  "lot": "0774-0779",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "quote",
+  "old": "hai Khôi Lỗi bạo liệt",
+  "new": "hai cái Khôi Lỗi bạo liệt",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.83, seq 778)"
+ },
+ {
+  "lot": "0774-0779",
+  "sec": "relations",
+  "idx": 7,
+  "field": "quote",
+  "old": "trong đầu Hàn Lập vang lên thanh âm",
+  "new": "trong đầu Hàn Lập đột nhiên vang lên thanh âm",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 779)"
+ },
+ {
+  "lot": "0780-0785",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "đám cự viên bóp nát tiểu bình chứa độc dịch",
+  "new": "đám cự viên cũng bóp nát tiểu bình chứa độc dịch",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.92, seq 782)"
+ },
+ {
+  "lot": "0780-0785",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "chapter",
+  "old": 783,
+  "new": 782,
+  "reason": "F: chương theo câu nguyên văn"
+ },
+ {
+  "lot": "0786-0791",
+  "sec": "creatures",
+  "idx": 1,
+  "field": "type",
+  "old": "linh cầm",
+  "new": "linh thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "0786-0791",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "thạch môn bị chém thành một đống đá vụn",
+  "new": "thạch môn đã bị phi kiếm chém thành một đống đá vụn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.81, seq 791)"
+ },
+ {
+  "lot": "0792-0797",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "hai cánh của điểu thú ầm ầm sụp xuống",
+  "new": "hai cánh của điểu thú trên đỉnh núi ầm ầm sụp xuống",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 796)"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "locations",
+  "idx": 4,
+  "field": "first_chapter",
+  "old": 810,
+  "new": 803,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "locations",
+  "idx": 5,
+  "field": "first_chapter",
+  "old": 810,
+  "new": 803,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "locations",
+  "idx": 7,
+  "field": "first_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "factions",
+  "idx": 1,
+  "field": "first_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "items",
+  "idx": 5,
+  "field": "first_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "items",
+  "idx": 6,
+  "field": "first_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "items",
+  "idx": 7,
+  "field": "first_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "concepts",
+  "idx": 2,
+  "field": "first_chapter",
+  "old": 810,
+  "new": 803,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "plot_threads",
+  "idx": 1,
+  "field": "opened_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "plot_threads",
+  "idx": 2,
+  "field": "opened_chapter",
+  "old": 807,
+  "new": 800,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "hóa thành ba đạo kim vân bay vào ba túi linh thú",
+  "new": "hóa thành ba đạo kim vân bay vào trong ba cái túi linh thú",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 800)"
+ },
+ {
+  "lot": "0798-0803",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "trưởng lão họ Chung sắc mặt xanh mét",
+  "new": "trưởng lão họ Chung thì sắc mặt xanh mét",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 800)"
+ },
+ {
+  "lot": "0810-0815",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 811,
+  "new": 810,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "nguyên anh vừa được tự do đã bị cuốn vào mồm",
+  "new": "nguyên anh của thiên tinh chân nhân vừa được tự do đã bị cuốn vào",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.79, seq 817)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "tàn chi của hỏa hồ dính đầy máu rơi xuống",
+  "new": "tàn chi của hỏa hồ dính đầy máu tiếp tục rơi xuống",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 816)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "tu vi trong nháy mắt tiến vào Nguyên Anh Sơ Kỳ đỉnh cấp",
+  "new": "tu vi trong nháy mắt tiên vào Nguyên Anh Sơ Kỳ đỉnh cấp",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 819)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "quote",
+  "old": "hai khẩu kim quang bị ma trảo chụp vào tay",
+  "new": "hai khẩu kim quang tránh né không được, bị ma trảo chụp vào trong tay",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.81, seq 819)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "state_changes",
+  "idx": 8,
+  "field": "quote",
+  "old": "nhiều lắm cũng có thể dùng lại thêm một lần",
+  "new": "nhiều lắm cũng có thể dùng lại Hàng Linh Phù này thêm một lần",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 820)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "relations",
+  "idx": 1,
+  "field": "start_chapter",
+  "old": 820,
+  "new": 816,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "relations",
+  "idx": 2,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.61)"
+ },
+ {
+  "lot": "0816-0821",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "ba người phối hợp cực kỳ ăn ý",
+  "new": "ba người tựa hồ phối hợp cực kỳ ăn ý",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 816)"
+ },
+ {
+  "lot": "0822-0827",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "một nhân ảnh bị ngũ sắc thải hà ném ra",
+  "new": "nhân ảnh bị một mảnh ngũ sắc thải hà ném ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.87, seq 823)"
+ },
+ {
+  "lot": "0822-0827",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "một đôi pháp khí đoản qua này cấp cho ba vị",
+  "new": "một đôi pháp khí đoản qua (giáo ngắn) này cấp cho ba vị",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 825)"
+ },
+ {
+  "lot": "0822-0827",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "Yêu Đan bay vào trong miệng",
+  "new": "Yêu Đan nhân cơ hội này trong nháy mắt bay vào trong miệng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.78, seq 827)"
+ },
+ {
+  "lot": "0828-0833",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "tu vi tăng nhanh lên Nguyên Anh Trung Kỳ",
+  "new": "tu vi tăng tiến nhanh lên Nguyên Anh Trung Kỳ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 828)"
+ },
+ {
+  "lot": "0828-0833",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "tiếp nhận Túi trữ vật ấy",
+  "new": "Túi trữ vật ấy nhận",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 830)"
+ },
+ {
+  "lot": "0834-0839",
+  "sec": "relations",
+  "idx": 2,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.53)"
+ },
+ {
+  "lot": "0840-0845",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "Hàn trưởng lão đột nhiên rời Vân Mộng Sơn viễn du",
+  "new": "đột nhiên rời Vân Mộng Sơn viễn du",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.78, seq 844)"
+ },
+ {
+  "lot": "0846-0851",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "muốn ngươi đi giúp ta luyện chế Khôi Lỗi",
+  "new": "muốn ngươi đi giúp ta luyện chê Khôi Lỗi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 846)"
+ },
+ {
+  "lot": "0852-0857",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "tóc đen dần dần biến thành tóc bạc",
+  "new": "tóc đen cũng dần dần biến thành tóc bạc",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 857)"
+ },
+ {
+  "lot": "0858-0862",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.61)"
+ },
+ {
+  "lot": "0858-0862",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "chapter",
+  "old": 862,
+  "new": 861,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0874-0879",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "thuộc về đạo hữu số hai trăm bốn mươi ba",
+  "new": "thuộc về đập hữu số hai trăm bốn mươi ba. Thỉnh vị đạo hữu",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 875)"
+ },
+ {
+  "lot": "0874-0879",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "quote",
+  "old": "đại hán lập tức ngã xuống không dậy nổi",
+  "new": "đại hán lập tức ngã xuống không dậy",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 877)"
+ },
+ {
+  "lot": "0874-0879",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "Đường muội của tại hạ",
+  "new": "Đường muội (em họ) của tại hạ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 875)"
+ },
+ {
+  "lot": "0880-0885",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "nguyên anh tiêu thất trong hư không",
+  "new": "tiêu thất trong hư không",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 883)"
+ },
+ {
+  "lot": "0898-0903",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "quote",
+  "old": "bỏ vào hộp ngọc",
+  "new": "hộp ngọc bỏ vào",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.83, seq 898)"
+ },
+ {
+  "lot": "0898-0903",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "bị hàn khí phun ra bao trùm biến thành khối băng",
+  "new": "bị hàn khí phun ra bao trùm biến thành một khối băng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.93, seq 898)"
+ },
+ {
+  "lot": "0898-0903",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "con Thổ Giáp Long kia thì tiện nghi cho gã kia",
+  "new": "con Thổ Gíap long kia thì tiện nghi cho gã kia",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 899)"
+ },
+ {
+  "lot": "0904-0909",
+  "sec": "relations",
+  "idx": 4,
+  "field": "start_chapter",
+  "old": 908,
+  "new": 906,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0940-0945",
+  "sec": "relations",
+  "idx": 10,
+  "field": "quote",
+  "old": "Chất nhi vừa rồi thất lễ",
+  "new": "Chất nhi (cháu) vừa rồi thất lễ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 942)"
+ },
+ {
+  "lot": "0963-0968",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "quote",
+  "old": "nhiều lắm năm sáu ngày sau sẽ tiêu trừ",
+  "new": "nhiều lắm năm sáu ngày sau",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.73, seq 968)"
+ },
+ {
+  "lot": "0982-0987",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "chapter",
+  "old": 986,
+  "new": 987,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0982-0987",
+  "sec": "relations",
+  "idx": 7,
+  "field": "start_chapter",
+  "old": 983,
+  "new": 982,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0988-0993",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "chapter",
+  "old": 990,
+  "new": 991,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0994-0998",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "chapter",
+  "old": 996,
+  "new": 997,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "0994-0998",
+  "sec": "state_changes",
+  "idx": 12,
+  "field": "quote",
+  "old": "cũng chỉ có thể tạm thời nghe lệnh ta",
+  "new": "cũng chỉ có thể tẠthời nghe lệnh ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.73, seq 998)"
+ },
+ {
+  "lot": "1004-1009",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "chapter",
+  "old": 1004,
+  "new": 1005,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1004-1009",
+  "sec": "relations",
+  "idx": 16,
+  "field": "start_chapter",
+  "old": 1008,
+  "new": 1007,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1049-1053",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "chapter",
+  "old": 1053,
+  "new": 1052,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1089-1094",
+  "sec": "relations",
+  "idx": 7,
+  "field": "start_chapter",
+  "old": 1093,
+  "new": 1090,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1101-1106",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "chapter",
+  "old": 1105,
+  "new": 1106,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1120-1124",
+  "sec": "relations",
+  "idx": 8,
+  "field": "quote",
+  "old": "Có phải là con trai trưởng của Cố gia? Đúng vậy",
+  "new": "Có phải là con trai trưởng của Cố gia",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 1123)"
+ },
+ {
+  "lot": "1142-1147",
+  "sec": "relations",
+  "idx": 6,
+  "field": "start_chapter",
+  "old": 1147,
+  "new": 1146,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1160-1160",
+  "sec": "relations",
+  "idx": 4,
+  "field": "start_chapter",
+  "old": null,
+  "new": 1160,
+  "reason": "lô 1 chương, start_chapter rỗng"
+ },
+ {
+  "lot": "1160-1160",
+  "sec": "relations",
+  "idx": 5,
+  "field": "start_chapter",
+  "old": null,
+  "new": 1160,
+  "reason": "lô 1 chương, start_chapter rỗng"
+ },
+ {
+  "lot": "1160-1160",
+  "sec": "relations",
+  "idx": 21,
+  "field": "start_chapter",
+  "old": null,
+  "new": 1160,
+  "reason": "lô 1 chương, start_chapter rỗng"
+ },
+ {
+  "lot": "1160-1160",
+  "sec": "relations",
+  "idx": 22,
+  "field": "start_chapter",
+  "old": null,
+  "new": 1160,
+  "reason": "lô 1 chương, start_chapter rỗng"
+ },
+ {
+  "lot": "1167-1172",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "chapter",
+  "old": 1168,
+  "new": 1167,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1173-1178",
+  "sec": "state_changes",
+  "idx": 11,
+  "field": "chapter",
+  "old": 1178,
+  "new": 1177,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1179-1184",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "chapter",
+  "old": 1181,
+  "new": 1182,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1179-1184",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 1182,
+  "new": 1183,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1247-1252",
+  "sec": "state_changes",
+  "idx": 13,
+  "field": "chapter",
+  "old": 1250,
+  "new": 1251,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1259-1264",
+  "sec": "relations",
+  "idx": 6,
+  "field": "quote",
+  "old": "Hàn Lập đã động sát tâm",
+  "new": "Hàn Lập không kịp thu tay về, mà rõ ràng hắn đã động sát tâm",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.75, seq 1262)"
+ },
+ {
+  "lot": "1312-1317",
+  "sec": "relations",
+  "idx": 1,
+  "field": "start_chapter",
+  "old": 1314,
+  "new": 1313,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1342-1347",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 1345,
+  "new": 1346,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1431-1436",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "Hàn Lập phất tay triệu hồi ba đầu Phệ Kim Trùng",
+  "new": "phất tay triệu hồi ba đầu Phệ Kim Trùng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 1431)"
+ },
+ {
+  "lot": "1443-1448",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "quote",
+  "old": "tung người đón lấy hai thanh kiếm",
+  "new": "tung người đón lây hai thanh kiếm",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 1446)"
+ },
+ {
+  "lot": "1443-1448",
+  "sec": "state_changes",
+  "idx": 12,
+  "field": "quote",
+  "old": "cuốn Nguyên Dao vào trong đó",
+  "new": "cuốn lấy Nguyên Dao vào trong đó",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.86, seq 1448)"
+ },
+ {
+  "lot": "1455-1460",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "hơn nữa chưa lấy được ma khí",
+  "new": "chưa lấy được ma khí",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 1456)"
+ },
+ {
+  "lot": "1461-1466",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "tay áo thu lấy tiểu hầu",
+  "new": "thu lấy tiểu hầu",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.72, seq 1462)"
+ },
+ {
+  "lot": "1491-1496",
+  "sec": "locations",
+  "idx": 2,
+  "field": "first_chapter",
+  "old": 1499,
+  "new": 1493,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1491-1496",
+  "sec": "relations",
+  "idx": 0,
+  "field": "quote",
+  "old": "linh thú của Ngân Sa cư sĩ",
+  "new": "thú của Ngân Sa cư sĩ. hiện tại linh thú này cùng Ngân Sa cư",
+  "reason": "F: thay bằng câu nguyên văn (điểm 1.10, seq 1491)"
+ },
+ {
+  "lot": "1497-1502",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "Hàn Lập đồng dạng cũng sẽ nhận phó thác",
+  "new": "cũng sẽ nhận phó thác này”. Hàn Lập",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.73, seq 1497)"
+ },
+ {
+  "lot": "1497-1502",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "bị đè xuống, đã hóa thành một đống thịt vụn",
+  "new": "bị đè bên dưới, đã hóa thành một đống thịt vụn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 1499)"
+ },
+ {
+  "lot": "1517-1523",
+  "sec": "state_changes",
+  "idx": 11,
+  "field": "quote",
+  "old": "Hàn huynh nguyện ý tặng những khôi lỗ",
+  "new": "Hàn huynh nguyện ý tặng những khôi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 1522)"
+ },
+ {
+  "lot": "1531-1537",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "Kim Lôi Trúc hay đan dược đều có thể tham gia",
+  "new": "Kim Lôi Trúc hay đan dược đó cũng đều có thể tham gia",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 1535)"
+ },
+ {
+  "lot": "1531-1537",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 1534,
+  "new": 1533,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1572-1577",
+  "sec": "relations",
+  "idx": 9,
+  "field": "start_chapter",
+  "old": 1577,
+  "new": 1576,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "1590-1595",
+  "sec": "creatures",
+  "idx": 0,
+  "field": "type",
+  "old": "ma thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "1590-1595",
+  "sec": "creatures",
+  "idx": 1,
+  "field": "type",
+  "old": "ma thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "1590-1595",
+  "sec": "creatures",
+  "idx": 4,
+  "field": "type",
+  "old": "ma thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "1590-1595",
+  "sec": "creatures",
+  "idx": 5,
+  "field": "type",
+  "old": "ma thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "1608-1614",
+  "sec": "state_changes",
+  "idx": 8,
+  "field": "quote",
+  "old": "hiện ra thi thể quái thú màu đen to như ngọn núi",
+  "new": "ra thi thể quái thú màu đen to như ngọn núi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.93, seq 1611)"
+ },
+ {
+  "lot": "1615-1620",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "nhất thời không thể đứng dậy được",
+  "new": "thời không thể đứng dậy được",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 1619)"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "creatures",
+  "idx": 0,
+  "field": "type",
+  "old": "ám thú / yêu thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "creatures",
+  "idx": 6,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 5,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 11,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 14,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 15,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 16,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 17,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 18,
+  "field": "first_chapter",
+  "old": 1631,
+  "new": 1625,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "items",
+  "idx": 26,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "techniques",
+  "idx": 5,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "techniques",
+  "idx": 6,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1621-1627",
+  "sec": "techniques",
+  "idx": 9,
+  "field": "first_chapter",
+  "old": 1629,
+  "new": 1623,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "1658-1663",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "chapter",
+  "old": 1659,
+  "new": 1658,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1687-1691",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "nhờ có đội trưởng ân cần chỉ điểm",
+  "new": "đội trưởng, đại khái cứ nhắc hoài nhờ có đội trưởng ần cần chỉ điểm",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 1688)"
+ },
+ {
+  "lot": "1707-1712",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "hiện ra thân hình một nữ tử xinh đẹp tuyệt luân",
+  "new": "ra thân hình một nữ tử xinh đẹp tuyệt luân xuất hiện",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.93, seq 1709)"
+ },
+ {
+  "lot": "1744-1749",
+  "sec": "state_changes",
+  "idx": 11,
+  "field": "quote",
+  "old": "năm người, tất cả đều nhất nhất tiến nhập vào trong cánh cửa",
+  "new": "tất cả đều nhất nhất tiến nhập vào trong cánh cửa",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 1747)"
+ },
+ {
+  "lot": "1750-1755",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "Hàn Lập đem Quyển trục màu vàng cùng dược bình vừa thu lại",
+  "new": "đem Quyển trục màu vàng cùng dược bình vừa thu lại",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 1755)"
+ },
+ {
+  "lot": "1750-1755",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "quote",
+  "old": "Hàn Lập đem Quyển trục màu vàng cùng dược bình vừa thu lại",
+  "new": "đem Quyển trục màu vàng cùng dược bình vừa thu lại",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 1755)"
+ },
+ {
+  "lot": "1750-1755",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "phi độn về thẳng Cửu Tiên Sơn",
+  "new": "độn về thẳng Cửu Tiên Sơn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 1755)"
+ },
+ {
+  "lot": "1756-1762",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "người đạo hữu đã trao đổi ta với người nọ",
+  "new": "đạo hữu ở trên đại hội đã trao đổi ta với người nọ",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.79, seq 1756)"
+ },
+ {
+  "lot": "1756-1762",
+  "sec": "state_changes",
+  "idx": 14,
+  "field": "quote",
+  "old": "Hai kiện bảo vật chỉ lóe linh quang vài cái",
+  "new": "Hai kiện bảo vật chỉ lóe lên linh quang vài cái",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.92, seq 1760)"
+ },
+ {
+  "lot": "1846-1851",
+  "sec": "state_changes",
+  "idx": 11,
+  "field": "chapter",
+  "old": 1850,
+  "new": 1851,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "1870-1875",
+  "sec": "characters",
+  "idx": 0,
+  "field": "named",
+  "old": "",
+  "new": true,
+  "reason": "named rỗng"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 0,
+  "field": "kind",
+  "old": "",
+  "new": "explicit",
+  "reason": "kind rỗng, winner sai kiểu"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 0,
+  "field": "winner",
+  "old": [],
+  "new": "",
+  "reason": "kind rỗng, winner sai kiểu"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 2,
+  "field": "methods",
+  "old": "",
+  "new": "Phân Giới kính",
+  "reason": "lệch cột: methods nằm ở kind"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 2,
+  "field": "open_at_start",
+  "old": "",
+  "new": false,
+  "reason": "lệch cột: methods nằm ở kind"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 2,
+  "field": "kind",
+  "old": "Phân Giới kính",
+  "new": "explicit",
+  "reason": "lệch cột: methods nằm ở kind"
+ },
+ {
+  "lot": "1918-1923",
+  "sec": "events",
+  "idx": 2,
+  "field": "winner",
+  "old": [],
+  "new": "",
+  "reason": "lệch cột: methods nằm ở kind"
+ },
+ {
+  "lot": "2000-2005",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.67)"
+ },
+ {
+  "lot": "2000-2005",
+  "sec": "state_changes",
+  "idx": 8,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.67)"
+ },
+ {
+  "lot": "2000-2005",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.67)"
+ },
+ {
+  "lot": "2006-2011",
+  "sec": "relations",
+  "idx": 1,
+  "field": "quote",
+  "old": "đám ám bộ các ngươi",
+  "new": "đám ám bộ (bộ phận ngầm) các ngươi",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.81, seq 2011)"
+ },
+ {
+  "lot": "2018-2023",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "quote",
+  "old": "hút khối kim loại trắng đen lẫn lộn vào trong tay",
+  "new": "hút khối kim loại trắng đen lẫn lộn vào",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 2021)"
+ },
+ {
+  "lot": "2018-2023",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "quote",
+  "old": "nằm yên ở đan điền",
+  "new": "nằm yên vị ở đan điền",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.83, seq 2023)"
+ },
+ {
+  "lot": "2030-2035",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.65)"
+ },
+ {
+  "lot": "2030-2035",
+  "sec": "state_changes",
+  "idx": 6,
+  "field": "quote",
+  "old": "hơn mười kiện đỉnh giai ma khí đồng thời bay ra tự bạo",
+  "new": "hơn mười kiện đỉnh giai ma khí đủ màu đủ sắc đồng thời bay ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.77, seq 2032)"
+ },
+ {
+  "lot": "2030-2035",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "biến ảo một chút liên thành một hài đồng",
+  "new": "ảo một chút liên thành một hài đồng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 2032)"
+ },
+ {
+  "lot": "2030-2035",
+  "sec": "state_changes",
+  "idx": 10,
+  "field": "quote",
+  "old": "Hàn Lập liền hướng trên đầu thành Huyết Nha Thành",
+  "new": "hướng trên đầu thành Huyết Nha Thành",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.76, seq 2033)"
+ },
+ {
+  "lot": "2030-2035",
+  "sec": "relations",
+  "idx": 3,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng"
+ },
+ {
+  "lot": "2036-2041",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "linh thú hộ tộc của Trữ gia chúng ta",
+  "new": "hộ tộc linh thú của Trữ gia chúng ta",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.88, seq 2039)"
+ },
+ {
+  "lot": "2072-2076",
+  "sec": "creatures",
+  "idx": 5,
+  "field": "type",
+  "old": "ma thú",
+  "new": "yêu thú",
+  "reason": "enum lạ"
+ },
+ {
+  "lot": "2072-2076",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "Đây là một phần chân huyết của Hàn Lập",
+  "new": "Đây là một phần chân huyết của Hàn",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 2074)"
+ },
+ {
+  "lot": "2077-2081",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "thân hình quỷ dị hiện ra đứng trên thân con tam thủ hắc giao",
+  "new": "quỷ dị hiện ra đứng trên thân con tam thủ hắc giao",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 2078)"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 3,
+  "field": "methods",
+  "old": "",
+  "new": "chữ phong, Tử Ngôn Đỉnh, pháp tướng, Kim Mao Cự Viên",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 3,
+  "field": "time_marker",
+  "old": "chữ phong, Tử Ngôn Đỉnh, pháp tướng, Kim Mao Cự Viên",
+  "new": "",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 3,
+  "field": "kind",
+  "old": "",
+  "new": "explicit",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 4,
+  "field": "methods",
+  "old": "",
+  "new": "độn quang, thuấn di",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 4,
+  "field": "time_marker",
+  "old": "độn quang, thuấn di",
+  "new": "",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 4,
+  "field": "kind",
+  "old": "",
+  "new": "explicit",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2082-2086",
+  "sec": "events",
+  "idx": 5,
+  "field": "kind",
+  "old": "",
+  "new": "explicit",
+  "reason": "lệch cột: methods nằm ở time_marker, kind rỗng"
+ },
+ {
+  "lot": "2087-2092",
+  "sec": "events",
+  "idx": 0,
+  "field": "open_at_start",
+  "old": "",
+  "new": true,
+  "reason": "lệch cột: open_at_end->open_at_start, kind mất"
+ },
+ {
+  "lot": "2087-2092",
+  "sec": "events",
+  "idx": 0,
+  "field": "open_at_end",
+  "old": true,
+  "new": false,
+  "reason": "lệch cột: open_at_end->open_at_start, kind mất"
+ },
+ {
+  "lot": "2087-2092",
+  "sec": "events",
+  "idx": 0,
+  "field": "kind",
+  "old": false,
+  "new": "explicit",
+  "reason": "lệch cột: open_at_end->open_at_start, kind mất"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 0,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 1,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 2,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 3,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 4,
+  "field": "winner",
+  "old": "Hoàng Kim Bàng Giải",
+  "new": "Hoàng Kim Bàng Giải",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 5,
+  "field": "winner",
+  "old": "Hoàng Kim Cự Giải",
+  "new": "Hoàng Kim Cự Giải",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 6,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2099-2104",
+  "sec": "events",
+  "idx": 7,
+  "field": "winner",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá win -> winner"
+ },
+ {
+  "lot": "2176-2181",
+  "sec": "characters",
+  "idx": 0,
+  "field": "named",
+  "old": "Nhân tộc",
+  "new": true,
+  "reason": "lệch cột: race nằm ở named"
+ },
+ {
+  "lot": "2176-2181",
+  "sec": "characters",
+  "idx": 0,
+  "field": "race",
+  "old": "",
+  "new": "Nhân tộc",
+  "reason": "lệch cột: race nằm ở named"
+ },
+ {
+  "lot": "2227-2231",
+  "sec": "locations",
+  "idx": 3,
+  "field": "first_chapter",
+  "old": 2236,
+  "new": 2230,
+  "reason": "số chương in -> seq"
+ },
+ {
+  "lot": "2250-2255",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "quote",
+  "old": "Hàn Lập quát khẽ, thân hình đứa bé quằn quại",
+  "new": "Hàn Lập quát khẽ, thân hình đứa bé",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 2251)"
+ },
+ {
+  "lot": "2250-2255",
+  "sec": "state_changes",
+  "idx": 4,
+  "field": "chapter",
+  "old": 2251,
+  "new": 2252,
+  "reason": "D: quote nằm ở chương khác trong lô"
+ },
+ {
+  "lot": "2250-2255",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "hai vệt máu trồi lên, tuy nông nhạt",
+  "new": "hai vệt máu trồi lên, tuy rằng nông nhạt",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 2251)"
+ },
+ {
+  "lot": "2250-2255",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "muốn giết tên chủ nhân cũ Hàn Lập",
+  "new": "giết tên chủ nhân cũ Hàn Lập",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 2250)"
+ },
+ {
+  "lot": "2256-2261",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "Hàn đạo hữu cùng tộc",
+  "new": "đạo hữu cùng Hàn đạo hữu",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.95, seq 2259)"
+ },
+ {
+  "lot": "2262-2267",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "quote",
+  "old": "cuốn ra từng mảng mây sáng màu vàng",
+  "new": "cuốn ra từng mảng mây sáng màu",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.90, seq 2264)"
+ },
+ {
+  "lot": "2268-2273",
+  "sec": "relations",
+  "idx": 1,
+  "field": "quote",
+  "old": "chúng ta nhất định phải hợp tác cùng nhau",
+  "new": "nhất định phải hợp tác cùng nhau",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 2272)"
+ },
+ {
+  "lot": "2274-2278",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "kind",
+  "old": "explicit",
+  "new": "inferred",
+  "reason": "F: không tìm thấy câu gần đúng (điểm 0.57)"
+ },
+ {
+  "lot": "2274-2278",
+  "sec": "relations",
+  "idx": 5,
+  "field": "quote",
+  "old": "Anh tiên tử vô cùng quan trọng",
+  "new": "Anh tiên tử kia vô cùng quan trọng",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.89, seq 2274)"
+ },
+ {
+  "lot": "2279-2283",
+  "sec": "state_changes",
+  "idx": 8,
+  "field": "quote",
+  "old": "Phù văn màu xanh lóe lên kim quang rồi nổ tung ra",
+  "new": "lên, Phù văn màu xanh lóe lên kim quang chói mắt rồi nổ tung ra",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.92, seq 2282)"
+ },
+ {
+  "lot": "2279-2283",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "vết máu ở mặt ngoài đều đã bị loại trừ hết",
+  "new": "vết máu ở mặt ngoài đều đã bị oại trừ hết",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.85, seq 2281)"
+ },
+ {
+  "lot": "2302-2306",
+  "sec": "relations",
+  "idx": 4,
+  "field": "quote",
+  "old": "hai người các ngươi không cần phải nịnh nhau",
+  "new": "hai người các ngươi không cần phải nịnh nọt nhau",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.91, seq 2306)"
+ },
+ {
+  "lot": "2307-2311",
+  "sec": "relations",
+  "idx": 3,
+  "field": "quote",
+  "old": "Bất Diệt đạo hữu, ngươi không cần ra tay",
+  "new": "Bất Diệt đạo hữu, ngươi không cần",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.82, seq 2307)"
+ },
+ {
+  "lot": "2312-2317",
+  "sec": "state_changes",
+  "idx": 5,
+  "field": "quote",
+  "old": "tay áo phất một cái, thu vào",
+  "new": "tay áo phất một cái, đã đem cả hai tất cả đều thu vào",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.79, seq 2312)"
+ },
+ {
+  "lot": "2312-2317",
+  "sec": "state_changes",
+  "idx": 9,
+  "field": "quote",
+  "old": "đám Huyết Phách theo sát phía sau",
+  "new": "Đám Huyết Phách, Chu Quả Nhi theo sát phía sau",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 2316)"
+ },
+ {
+  "lot": "2312-2317",
+  "sec": "relations",
+  "idx": 5,
+  "field": "start_chapter",
+  "old": 2316,
+  "new": 2315,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "2318-2323",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "quote",
+  "old": "có người hầu của thương minh mang vật đó tới",
+  "new": "có người hầu của thương mình mang vật đó tới",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.84, seq 2321)"
+ },
+ {
+  "lot": "2318-2323",
+  "sec": "relations",
+  "idx": 3,
+  "field": "start_chapter",
+  "old": 2320,
+  "new": 2319,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "2330-2335",
+  "sec": "chapters",
+  "idx": 1,
+  "field": "title",
+  "old": "Lời mời của Hách Liên Thương Minh",
+  "new": "Mười Âm Ti Vương",
+  "reason": "tiêu đề tự đặt, lấy theo dòng đầu file"
+ },
+ {
+  "lot": "2330-2335",
+  "sec": "chapters",
+  "idx": 2,
+  "field": "title",
+  "old": "Rời họa đồ, đi thành Huyết Hạc",
+  "new": "Thành Huyết Hạc",
+  "reason": "tiêu đề tự đặt, lấy theo dòng đầu file"
+ },
+ {
+  "lot": "2330-2335",
+  "sec": "chapters",
+  "idx": 5,
+  "field": "title",
+  "old": "Đại Thừa đấu pháp ở Huyết Hạc Thành",
+  "new": "Thanh Bình đạo nhân cùng Vạn Hoa phu nhân",
+  "reason": "tiêu đề tự đặt, lấy theo dòng đầu file"
+ },
+ {
+  "lot": "2330-2335",
+  "sec": "relations",
+  "idx": 10,
+  "field": "quote",
+  "old": "thành trì quan trọng của Huyết Cốt Môn",
+  "new": "thành trì quan trong của Huyết Cốt Môn. Thành",
+  "reason": "F: thay bằng câu nguyên văn (điểm 0.80, seq 2334)"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 0,
+  "field": "methods",
+  "old": "kiếm bạc, bàn tay tím, hỏa diễm bạc",
+  "new": "kiếm bạc, bàn tay tím, hỏa diễm bạc",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 1,
+  "field": "methods",
+  "old": "Hư Thiên đỉnh, Hư Hoàng đỉnh, pháp tướng",
+  "new": "Hư Thiên đỉnh, Hư Hoàng đỉnh, pháp tướng",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 2,
+  "field": "methods",
+  "old": "Tịch Tà thần lôi",
+  "new": "Tịch Tà thần lôi",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 3,
+  "field": "methods",
+  "old": "Cửu Mục Huyết Thiềm, trận bàn",
+  "new": "Cửu Mục Huyết Thiềm, trận bàn",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 4,
+  "field": "methods",
+  "old": "huyết quang, quang kiếm bạch cốt",
+  "new": "huyết quang, quang kiếm bạch cốt",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 5,
+  "field": "methods",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 6,
+  "field": "methods",
+  "old": "kim ti, kiếm quang, nuốt Huyết Mang Xà",
+  "new": "kim ti, kiếm quang, nuốt Huyết Mang Xà",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 7,
+  "field": "methods",
+  "old": "",
+  "new": "",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2342-2347",
+  "sec": "events",
+  "idx": 8,
+  "field": "methods",
+  "old": "cự chưởng",
+  "new": "cự chưởng",
+  "reason": "đổi khoá meth -> methods"
+ },
+ {
+  "lot": "2388-2392",
+  "sec": "relations",
+  "idx": 2,
+  "field": "start_chapter",
+  "old": 2391,
+  "new": 2389,
+  "reason": "E: quote xuất hiện trước start_chapter"
+ },
+ {
+  "lot": "0606-0611",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "*",
+  "old": {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "Luyện Khí tầng mười",
+   "new_value": "Luyện Khí tầng mười một",
+   "chapter": 610,
+   "note": "",
+   "quote": "Luyện Khí Kỳ mười một tầng",
+   "kind": "explicit"
+  },
+  "new": null,
+  "reason": "G: sai thực thể — câu nói về đệ tử Lạc Vân Tông/Cổ Kiếm Môn trong tỉ thí, không phải Hàn Lập"
+ },
+ {
+  "lot": "1342-1347",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "old_value",
+  "old": "",
+  "new": "",
+  "reason": "G: suy diễn sai, từ seq 1287 đã là trung kỳ"
+ },
+ {
+  "lot": "1342-1347",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "new_value",
+  "old": "Hóa Thần sơ kỳ, chưa đột phá trung kỳ",
+  "new": "Hóa Thần trung kỳ, chưa phá được bình cảnh trung kỳ",
+  "reason": "G: suy diễn sai, từ seq 1287 đã là trung kỳ"
+ },
+ {
+  "lot": "1399-1405",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "note",
+  "old": "lộ cảnh giới",
+  "new": "lộ cảnh giới | nguồn ghi \"Sơ Kỳ\", mâu thuẫn seq 1287-1341 (trung kỳ); có thể lỗi dịch",
+  "reason": "G: ghi chú mâu thuẫn nguồn"
+ },
+ {
+  "lot": "1517-1523",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "old_value",
+  "old": "Hóa thần kỳ",
+  "new": "",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1517-1523",
+  "sec": "state_changes",
+  "idx": 1,
+  "field": "note",
+  "old": "Hàn Lập tự nói",
+  "new": "Hàn Lập tự nói | nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai (Luyện Hư)",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1538-1543",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "old_value",
+  "old": "Hóa Thần Sơ Kỳ",
+  "new": "",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1538-1543",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "note",
+  "old": "tiến trong trăm năm nhờ đan dược",
+  "new": "tiến trong trăm năm nhờ đan dược | nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai (hồi tưởng)",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1687-1691",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "old_value",
+  "old": "Hóa Thần",
+  "new": "",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1687-1691",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "note",
+  "old": "Hàn Lập tự nói; Thiên Vệ đoán Luyện Hư hậu kỳ",
+  "new": "Hàn Lập tự nói; Thiên Vệ đoán Luyện Hư hậu kỳ | nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1696-1701",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "old_value",
+  "old": "Hóa Thần",
+  "new": "",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "1696-1701",
+  "sec": "state_changes",
+  "idx": 0,
+  "field": "note",
+  "old": "đã tiến giai trước lô này",
+  "new": "đã tiến giai trước lô này | nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai; tiến giai Hợp Thể ở seq 1694",
+  "reason": "G: nhắc lại cảnh giới đã đạt từ trước, không phải lần tiến giai"
+ },
+ {
+  "lot": "2116-2121",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "old_value",
+  "old": "Hợp Thể Hậu kỳ",
+  "new": "",
+  "reason": "G: tu vi giả"
+ },
+ {
+  "lot": "2116-2121",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "new_value",
+  "old": "Luyện Hư Hậu kỳ",
+  "new": "Luyện Hư Hậu kỳ (giả, che giấu tu vi Hợp Thể Hậu kỳ)",
+  "reason": "G: tu vi giả"
+ },
+ {
+  "lot": "1306-1311",
+  "sec": "state_changes",
+  "idx": 2,
+  "field": "attribute",
+  "old": "cultivation",
+  "new": "other",
+  "reason": "G: cấp thần niệm, không phải cảnh giới tu vi"
+ },
+ {
+  "lot": "0010-0019",
+  "sec": "state_changes",
+  "idx": 35,
+  "field": "new_value",
+  "old": "đệ tử của một vị cung phụng (giả)",
+  "new": "đệ tử của một vị cung phụng (Mặc đại phu, giấu danh tính)",
+  "reason": "G: không phải lời nói dối — Mặc đại phu đúng là cung phụng"
+ },
+ {
+  "lot": "0286-0292",
+  "sec": "state_changes",
+  "idx": 7,
+  "field": "note",
+  "old": "thần thức mạnh hơn Trúc Cơ thường",
+  "new": "thần thức mạnh hơn Trúc Cơ thường | nhắc lại, đã luyện thành ở seq 267",
+  "reason": "G: nhắc lại, đã luyện thành ở seq 267"
+ },
+ {
+  "lot": "0247-0253",
+  "sec": "state_changes",
+  "idx": 21,
+  "field": "note",
+  "old": "chính thức nhập môn hạ khi đến Trúc cơ kỳ",
+  "new": "chính thức nhập môn hạ khi đến Trúc cơ kỳ | nhắc lại khi tự giới thiệu, không phải lúc bái sư",
+  "reason": "G: nhắc lại khi tự giới thiệu, không phải lúc bái sư"
+ },
+ {
+  "lot": "0272-0278",
+  "sec": "state_changes",
+  "idx": 19,
+  "field": "note",
+  "old": "",
+  "new": "hồi tưởng; việc phá hủy xảy ra trước seq 278",
+  "reason": "G: hồi tưởng; việc phá hủy xảy ra trước seq 278"
+ },
+ {
+  "lot": "0606-0611",
+  "sec": "state_changes",
+  "idx": 3,
+  "field": "*",
+  "old": {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "Luyện Khí kỳ tầng mười",
+   "new_value": "Luyện Khí kỳ tầng mười một",
+   "chapter": 610,
+   "note": "tu vi nhìn từ ngoài",
+   "quote": "một vị là tu sĩ Luyện Khí Kỳ mười một tầng",
+   "kind": "explicit"
+  },
+  "new": null,
+  "reason": "G: sai thực thể (lượt bổ sung thêm lại) — câu nói về đệ tử khác trong tỉ thí"
+ },
+ {
+  "lot": "0725-0730",
+  "sec": "state_changes",
+  "idx": 20,
+  "field": "note",
+  "old": "",
+  "new": "nhắc lại; chết thật ở seq 717",
+  "reason": "G: nhắc lại; chết thật ở seq 717"
+ },
+ {
+  "lot": "0684-0690",
+  "sec": "state_changes",
+  "idx": 32,
+  "field": "note",
+  "old": "",
+  "new": "mới là dự định, chưa đến nơi",
+  "reason": "G: mới là dự định, chưa đến nơi"
+ },
+ {
+  "lot": "0684-0690",
+  "sec": "state_changes",
+  "idx": 32,
+  "field": "new_value",
+  "old": "đang đến Yểm Nguyệt Tông (Linh Lung Sơn, Bắc Lương Quốc)",
+  "new": "dự định đến Yểm Nguyệt Tông (Linh Lung Sơn, Bắc Lương Quốc)",
+  "reason": "G: ý định"
+ }
+]

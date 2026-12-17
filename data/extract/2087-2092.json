@@ -705,9 +705,9 @@
    "winner": "",
    "methods": "",
    "time_marker": "",
-   "open_at_start": "",
-   "open_at_end": true,
-   "kind": false
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
   },
   {
    "name": "Ngụy Tiên Khôi Lỗi tự bạo",

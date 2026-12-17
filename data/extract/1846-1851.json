@@ -1,155 +1,1415 @@
 {
-  "batch": "1846-1851",
-  "chapters": [
-    {"seq": 1846, "title": "Nghịch chuyển", "summary": "Vạn kiếm đồ của Hàn Lập nhốt hóa thân Huyết quang thánh tổ cùng Thải quang tháp trong Cửu cung thiên kiền phù. Hàn Lập hóa Cự viên ba đầu sáu tay, dùng Niệm Kiếm Quyết chém bay một đầu của hóa thân cầm đầu, nhưng hắn mọc lại đầu khác.", "key_points": ["Vạn kiếm đồ vây khốn hóa thân thiếu niên cùng Thải quang tháp", "Linh khu cầm chân một hóa thân khác", "Hàn Lập dùng Niệm Kiếm Quyết đả thương thần thức Cự ma rồi chém bay một đầu"], "time_marker": ""},
-    {"seq": 1847, "title": "Lui địch", "summary": "Hàn Lập và Cự ma giao chiến ngang tài, cự mãng xám bị không gian sụp đổ cuốn. Hóa thân kia phá Cửu cung thiên kiền phù thoát ra, nhưng Thải quang tháp tổn hại linh tính. Hàn Lập lấy ra mảnh huyền thiên tàn nhận khiến địch hoảng sợ bỏ chạy.", "key_points": ["Cửu cung thiên kiền phù bị Thải quang tháp phá vỡ", "Thải quang tháp mất một phần linh tính, không dùng được không gian thần thông", "Cự ma kinh hãi trước huyền thiên tàn bảo trên tay Hàn Lập rồi cùng đồng bọn bỏ chạy"], "time_marker": ""},
-    {"seq": 1848, "title": "Phế thành", "summary": "Ba hóa thân hợp nhất bỏ chạy về Ỷ Thiên thành, để lại lời đe dọa. Hàn Lập dùng huyết văn thu phục Tử ngôn đỉnh, phong ấn trong hộp bạch ngọc, rồi định đi tìm Hoàng tuyền địa hỏa. Nửa tháng sau hắn thấy điều lạ ở một thành hoang của nhân tộc.", "key_points": ["Hàn Lập thu và phong ấn Tử ngôn đỉnh", "Vạn kiếm đồ bị hỏng", "Hàn Lập quyết đi tìm Hoàng tuyền địa hỏa", "Ba hóa thân về Ỷ Thiên thành rồi dùng truyền tống trận rời đi"], "time_marker": "nửa tháng sau"},
-    {"seq": 1849, "title": "Gặp cũ", "summary": "Hàn Lập đuổi năm tu sĩ Hóa Thần đang vây một căn nhà, gặp lại Hứa Thiên Vũ cùng hai nữ tu. Nàng kể Hứa gia dời đến Trấn Hoàng Thành, Huyết Linh bị Ma tộc chặn đường, và tình hình Ma tộc chiếm cứ nhân tộc. Hàn Lập cáo từ rời đi.", "key_points": ["Hứa Thiên Vũ kể Huyết Linh ra ngoài thánh thành rồi chạm trán Ma tộc", "Ma tộc chiếm thành và nô dịch phàm nhân, có ý ở lâu dài", "Hàn Lập là Hợp Thể Trung Kỳ"], "time_marker": "nhiều năm đã không gặp"},
-    {"seq": 1850, "title": "Hư Hoàng Đỉnh", "summary": "Hứa Thiên Vũ giấu ba người đang làm việc quan trọng liên quan Băng Phách tổ tiên. Huyết Linh giết Ma tộc, mở mật thất lấy Hư hoàng đỉnh rồi phá hủy nơi đó. Một tháng sau Hàn Lập ra tay giết hơn trăm Ma tộc tinh nhuệ cứu một đoàn tu sĩ.", "key_points": ["Huyết Linh lấy được Hư hoàng đỉnh", "Huyết Linh dự định đến Lôi minh đại lục sau ma kiếp", "Hàn Lập tiêu diệt hơn trăm Ma tộc cứu môn nhân Thiên Mã môn"], "time_marker": "một tháng sau"},
-    {"seq": 1851, "title": "Hắc Vũ Thượng Nhân", "summary": "Giản Phi Thiên của Thiên Mã môn đoán người cứu họ là Hàn Lập hoặc Hàn Thỉnh. Nửa tháng sau Hàn Lập đến Hoàng tuyền địa hỏa, gặp Thiên Thiền và Hắc Vũ thượng nhân (Vũ Khiếu Thiên) đều Hợp Thể Trung Kỳ, nghe về Thánh đảo và kể tình hình Thiên Uyên thành.", "key_points": ["Hắc Vũ thượng nhân ở Thánh đảo, nói thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo mỗi ngàn năm", "Hàn Lập ở Thiên Uyên thành với thân phận khách khanh", "Hai người đã có mặt sẵn tại Hoàng tuyền địa hỏa"], "time_marker": "nửa tháng sau"}
-  ],
-  "boundary": {"opens_mid_scene": true, "opening_note": "Hàn Lập đang đại chiến với ba hóa thân Huyết quang thánh tổ, Vạn kiếm đồ vừa mở ra nhốt Thải quang tháp", "ends_mid_scene": true, "ending_note": "Hàn Lập đang hỏi Thiên Thiền và Hắc Vũ thượng nhân vì sao có mặt ở Hoàng tuyền địa hỏa"},
-  "characters": [
-    {"name": "Hàn Lập", "aliases": ["Hàn mỗ", "Hàn tiền bối", "Hàn đạo hữu", "Hàn thí chủ"], "gender": "nam", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "cẩn trọng, quyết đoán", "description": "Tu sĩ Hợp Thể Trung Kỳ, biến thân Kim mao Cự viên ba đầu sáu tay, đánh lui ba hóa thân Huyết quang thánh tổ, đang tìm Hoàng tuyền địa hỏa.", "identity_hints": ["Hợp Thể Trung Kỳ", "khách khanh Thiên Uyên thành", "chủ Linh khu, Phệ kim trùng, Vạn kiếm đồ"], "named": true, "first_chapter": 1846},
-    {"name": "Huyết Quang thánh tổ (hóa thân)", "aliases": ["thiếu niên cầm đầu", "Cự ma", "Ma đầu", "Hóa thân huyết quang", "Tên thiếu niên"], "gender": "nam", "race": "Ma tộc", "origin": "", "age_note": "", "appearance": "thiếu niên, biến Cự ma tám đầu quỷ, bốn cánh", "personality": "hung hãn, hận thù", "description": "Ba khối phân niệm hóa thân của Huyết Quang thánh tổ (Đại Thừa) giáng xuống Linh Giới để đoạt lại Trấn Ma Tỏa; thua trận nên rút lui về Ỷ Thiên thành.", "identity_hints": ["Ma tộc Thánh tổ", "ba hóa thân cùng xuất hiện", "đe dọa trừu hồn luyện phách Hàn Lập"], "named": true, "first_chapter": 1846},
-    {"name": "Linh khu", "aliases": ["Linh Khu"], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "da xanh ngắt, mặt không biểu tình", "personality": "", "description": "Khôi lỗi bất tử của Hàn Lập, cầm chân hóa thân Huyết quang, dùng ngân sắc đoản thước, sau nhập vào thân Hàn Lập.", "identity_hints": ["đồng bọn bất tử của Hàn Lập", "da xanh, tiến vào thân thể Hàn Lập"], "named": true, "first_chapter": 1846},
-    {"name": "Xa Kỵ Cung", "aliases": ["Xa Cung Kỵ"], "gender": "", "race": "Ma tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Ma Tộc Thánh Tổ mà Hàn Lập từng thề ước; Hàn Lập dùng bí thuật của y để cướp Tử ngôn đỉnh. (chỉ được nhắc đến)", "identity_hints": ["Ma Tộc Thánh Tổ", "có thệ ngôn với Hàn Lập về Hoàng tuyền địa hỏa/hỗn độn nhị khí"], "named": true, "first_chapter": 1848},
-    {"name": "Hứa Thiên Vũ", "aliases": ["Hứa đạo hữu", "Hứa cô cô", "Thiên vũ"], "gender": "nữ", "race": "nhân tộc", "origin": "Hứa thế gia", "age_note": "", "appearance": "cao gầy, da trắng như tuyết", "personality": "lễ phép, thận trọng", "description": "Nữ tu Hứa gia, từng cộng sự với Hàn Lập ở Thiên Uyên thành, đang làm việc bí mật cho Huyết Linh để Băng Phách tổ tiên có thể trở về.", "identity_hints": ["người Hứa gia", "quen Hàn Lập nhiều năm", "tu vi thấp hơn Hàn Lập"], "named": true, "first_chapter": 1849},
-    {"name": "Tiểu Thanh", "aliases": [], "gender": "nữ", "race": "nhân tộc", "origin": "Hứa gia", "age_note": "trẻ tuổi", "appearance": "mặt tròn", "personality": "hấp tấp", "description": "Cháu gái của Hứa Thiên Vũ, ít ra ngoài lịch duyệt.", "identity_hints": ["nữ tu mặt tròn đi cùng Hứa Thiên Vũ"], "named": true, "first_chapter": 1849},
-    {"name": "nữ tu đầy đặn đi cùng Hứa Thiên Vũ", "aliases": [], "gender": "nữ", "race": "nhân tộc", "origin": "Hứa gia", "age_note": "", "appearance": "sắc mặt tái nhợt, vóc người đầy đặn", "personality": "", "description": "Nữ tu thứ ba trong nhóm ba người của Hứa Thiên Vũ.", "identity_hints": ["đi cùng Hứa Thiên Vũ và Tiểu Thanh"], "named": false, "first_chapter": 1849},
-    {"name": "Huyết Linh", "aliases": ["Huyết Linh đại nhân", "Huyết Linh đạo hữu", "Băng Phách tiên tử huyết hồn", "huyết giáp nữ tử"], "gender": "nữ", "race": "", "origin": "", "age_note": "", "appearance": "kiều mỵ, mặc Huyết sắc chiến giáp, dùng băng nhận", "personality": "", "description": "Hóa thân của huyết hồn Băng Phách tiên tử, từng được Hàn Lập đưa về Hứa gia; giết Ma tộc trong động quật, lấy Hư hoàng đỉnh, định đi Lôi minh đại lục.", "identity_hints": ["Hứa gia", "huyết hồn Băng Phách tiên tử", "chủ Hư thiên đỉnh, Hư hoàng đỉnh"], "named": true, "first_chapter": 1849},
-    {"name": "Băng Phách", "aliases": ["Băng Phách tổ tiên", "Băng Phách tiên tử"], "gender": "nữ", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Tổ tiên Hứa gia; việc Hứa Thiên Vũ làm liên quan đến việc bà có thể trở về hay không. (chỉ được nhắc đến)", "identity_hints": ["tổ tiên Hứa gia", "Huyết Linh là hóa thân huyết hồn"], "named": true, "first_chapter": 1850},
-    {"name": "Mạc Giản Ly", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Nhân vật được nhân tộc tin cậy cùng Thánh Đảo để chống Ma tộc. (chỉ được nhắc đến)", "identity_hints": ["đại nhân, đi cùng Thánh Đảo"], "named": true, "first_chapter": 1849},
-    {"name": "Giản Phi Thiên", "aliases": ["lão giả râu bạc"], "gender": "nam", "race": "nhân tộc", "origin": "Thiên Mã môn", "age_note": "", "appearance": "râu bạc trắng", "personality": "cẩn trọng", "description": "Lão giả Hóa Thần đại thành, chưởng môn Thiên Mã môn, được Hàn Lập cứu.", "identity_hints": ["Hóa Thần đại thành", "dùng ấn bảo vật bạch giao"], "named": true, "first_chapter": 1850},
-    {"name": "nguyên anh kỳ nam tử (đồ đệ Giản Phi Thiên)", "aliases": ["trung niên nam tử"], "gender": "nam", "race": "nhân tộc", "origin": "Thiên Mã môn", "age_note": "", "appearance": "", "personality": "", "description": "Đồ đệ Nguyên Anh kỳ của Giản Phi Thiên.", "identity_hints": ["gọi Giản Phi Thiên là sư phó"], "named": false, "first_chapter": 1851},
-    {"name": "Hàn Thỉnh", "aliases": ["Cửu lệ chân nhân"], "gender": "", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Tu sĩ họ Hàn trên Hợp Thể, mới đầu nhập dưới trướng thánh hoàng. (chỉ được nhắc đến)", "identity_hints": ["Cửu lệ chân nhân", "thuộc Thánh hoàng"], "named": true, "first_chapter": 1851},
-    {"name": "Thánh hoàng", "aliases": [], "gender": "", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Thủ lĩnh trấn thủ Trấn Hoàng Thành, có hai đại thủ hạ trong đó có Thiên Thiền. (chỉ được nhắc đến)", "identity_hints": ["trấn thủ Thánh Hoàng thành"], "named": false, "first_chapter": 1849},
-    {"name": "Thiên Thiền", "aliases": ["Thiên thiền đại sư", "bần tăng", "Đại sư"], "gender": "nam", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "béo trắng, mặc áo cà sa tím", "personality": "hòa nhã", "description": "Tăng nhân Hợp Thể Trung Kỳ, một trong hai đại thủ hạ dưới trướng Thánh hoàng, gặp Hàn Lập ở Hoàng tuyền địa hỏa.", "identity_hints": ["tăng nhân áo cà sa tím", "thuộc hạ Thánh hoàng"], "named": true, "first_chapter": 1851},
-    {"name": "Vũ Khiếu Thiên", "aliases": ["Hắc Vũ thượng nhân", "Vũ huynh"], "gender": "nam", "race": "nhân tộc", "origin": "Thánh đảo", "age_note": "", "appearance": "khô gầy, da ngăm đen, mặt xấu xí, giọng khàn", "personality": "khách khí", "description": "Lão giả Hợp Thể Trung Kỳ, hiện ở Thánh đảo, hay bế quan.", "identity_hints": ["lão giả khô gầy", "ở Thánh đảo"], "named": true, "first_chapter": 1851},
-    {"name": "năm tu sĩ Hóa Thần vây Hứa Thiên Vũ", "aliases": ["tà tu"], "gender": "", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "phục sức khác nhau", "personality": "", "description": "Năm tu sĩ Hóa Thần Kỳ vây Hứa Thiên Vũ, bị Hàn Lập dọa chạy.", "identity_hints": ["năm người", "gọi là tà tu"], "named": false, "first_chapter": 1849},
-    {"name": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)", "aliases": [], "gender": "", "race": "Ma tộc", "origin": "", "age_note": "", "appearance": "cao to, giáp tím, dùng cự kiếm đen", "personality": "", "description": "Hai Ma tộc Hóa Thần trung kỳ cầm đầu hơn trăm Ma tộc, triệu ma cầm, bị Hàn Lập giết.", "identity_hints": ["Hóa Thần trung kỳ", "ma cầm đầu hươu cánh dơi"], "named": false, "first_chapter": 1850},
-    {"name": "kỵ sỹ cầm đầu đội Vạn tượng Ma kỵ", "aliases": [], "gender": "", "race": "Ma tộc", "origin": "Ỷ Thiên thành", "age_note": "", "appearance": "", "personality": "cung kính", "description": "Đón hóa thân Huyết Quang thánh tổ ở Ỷ Thiên thành.", "identity_hints": ["đội Vạn tượng Ma kỵ"], "named": false, "first_chapter": 1848}
-  ],
-  "creatures": [
-    {"name": "Kim mao Cự viên", "type": "khác", "description": "Pháp tướng Sơn nhạc Cự viên ba đầu sáu tay của Hàn Lập.", "abilities": "sáu cánh tay cầm kim nhận, hợp thành cự kiếm", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "Tử văn Phệ kim trùng", "type": "linh trùng", "description": "Linh trùng của Hàn Lập, tụ thành hàng chục đoàn tử quang; có mười ba con.", "abilities": "cắn xé, ăn kim loại", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "hôi sắc cự mãng", "type": "khác", "description": "Cự mãng xám do hóa thân Huyết quang thi pháp biến ra, tâm thần liên hệ với y.", "abilities": "", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1847},
-    {"name": "tám đầu quỷ huyết sắc", "type": "khác", "description": "Tám bóng quỷ hỉ nộ ái ố trên vai Cự ma.", "abilities": "phun hắc khí hóa hắc hoa", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1846},
-    {"name": "ma cầm", "type": "khác", "description": "Hư ảnh ma cầm đầu hươu cánh dơi do hai Ma tộc triệu ra.", "abilities": "", "owner": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)", "first_chapter": 1850},
-    {"name": "bạch giao", "type": "khác", "description": "Hư ảnh giao long trắng hiện từ đại ấn của Giản Phi Thiên, phun lôi hỏa.", "abilities": "lôi hỏa", "owner": "Giản Phi Thiên", "first_chapter": 1850},
-    {"name": "ma thú giáp sĩ", "type": "yêu thú", "description": "Đội ma thú giáp sĩ nghênh đón ở Ỷ Thiên thành.", "abilities": "", "owner": "", "first_chapter": 1848}
-  ],
-  "locations": [
-    {"name": "Ỷ Thiên thành", "type": "thành", "parent": "", "description": "Tường thành chỉ còn một nửa, bị ma khí phủ, nay là cứ điểm Ma tộc có truyền tống trận.", "first_chapter": 1848},
-    {"name": "Thiên Uyên thành", "type": "thành", "parent": "", "description": "Hàn Lập đặt chân với thân phận khách khanh; các cứ điểm lớn khác bị vây hãm.", "first_chapter": 1848},
-    {"name": "Hoàng tuyền địa hỏa", "type": "sơn mạch", "parent": "", "description": "Tiểu sơn mạch gồm bảy ngọn, âm khí cực thịnh; Hàn Lập tìm đến.", "first_chapter": 1848},
-    {"name": "Trấn Hoàng Thành", "type": "thành", "parent": "", "description": "Thành do Thánh hoàng trấn thủ, Hứa gia dời đến; Ma tộc chưa đụng tới. Cũng gọi Thánh hoàng thành, thánh thành.", "first_chapter": 1849},
-    {"name": "Thánh Đảo", "type": "đảo", "parent": "", "description": "Nơi mời tu sĩ mới tiến giai Hợp Thể mỗi ngàn năm; nhân tộc kỳ vọng chống Ma tộc.", "first_chapter": 1849},
-    {"name": "Lôi minh đại lục", "type": "đại lục", "parent": "", "description": "Nơi Huyết Linh định tới sau ma kiếp. (chỉ được nhắc đến)", "first_chapter": 1850},
-    {"name": "Hắc thủy sơn mạch", "type": "sơn mạch", "parent": "", "description": "Nơi có ẩn tông nhất mạch; Giản Phi Thiên cho là không an ổn. (chỉ được nhắc đến)", "first_chapter": 1851},
-    {"name": "Linh Giới", "type": "giới", "parent": "", "description": "Giới mà các hóa thân Ma tộc giáng xuống.", "first_chapter": 1846},
-    {"name": "động quật nơi Huyết Linh giấu Hư hoàng đỉnh", "type": "động quật", "parent": "", "description": "Động quật nhiều tầng có cửa đồng cổ và đại sảnh, bị Huyết Linh phá nổ.", "first_chapter": 1850},
-    {"name": "tòa thành hoang của nhân tộc", "type": "thành", "parent": "", "description": "Thành nhỏ bị bỏ hoang nhiều năm, Hàn Lập bay qua ở chương 1848.", "first_chapter": 1848}
-  ],
-  "factions": [
-    {"name": "Ma tộc", "type": "chủng tộc", "leader": "", "description": "Đại quân xâm lấn Linh Giới, chiếm thành nhân tộc, nô dịch phàm nhân.", "first_chapter": 1846},
-    {"name": "Xa Kỵ Cung", "type": "", "leader": "", "description": "Bí thuật của Xa Kỵ Cung được dùng để cướp Tử ngôn đỉnh.", "first_chapter": 1848},
-    {"name": "Hứa thế gia", "type": "thế gia", "leader": "", "description": "Dời đến Trấn Hoàng Thành trước ma kiếp.", "first_chapter": 1849},
-    {"name": "Thiên Mã môn", "type": "môn phái", "leader": "Giản Phi Thiên", "description": "Môn phái nhân tộc bị Ma tộc vây công, chạy về phía tây.", "first_chapter": 1850},
-    {"name": "nhân tộc", "type": "chủng tộc", "leader": "", "description": "Đang bị Ma tộc xâm lấn.", "first_chapter": 1848},
-    {"name": "yêu tộc", "type": "chủng tộc", "leader": "", "description": "Có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)", "first_chapter": 1849},
-    {"name": "Mộc tộc", "type": "chủng tộc", "leader": "", "description": "Có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)", "first_chapter": 1849},
-    {"name": "Dạ Xoa", "type": "chủng tộc", "leader": "", "description": "Dị tộc có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)", "first_chapter": 1849},
-    {"name": "ẩn tông trong Hắc thủy sơn mạch", "type": "tông môn", "leader": "", "description": "Ẩn tông nhất mạch mà Thiên Mã môn từng định đầu nhập. (chỉ được nhắc đến)", "first_chapter": 1851},
-    {"name": "Vạn tượng Ma kỵ", "type": "quân đội", "leader": "", "description": "Đội kỵ sĩ Ma tộc ở Ỷ Thiên thành.", "first_chapter": 1848}
-  ],
-  "items": [
-    {"name": "Vạn kiếm đồ", "type": "pháp bảo", "grade": "", "effects": "Kiếm đồ chứa vô số kim sắc phi kiếm, nhốt địch, có Niệm Kiếm Quyết; bị hỏng.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "Cửu cung thiên kiền phù", "type": "phù trận", "grade": "", "effects": "Phù bao phủ bằng bạch khí, nhốt Thải quang tháp; bị phá vỡ.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "Thải quang tháp", "type": "pháp bảo", "grade": "huyền thiên tàn bảo", "effects": "Tháp nhỏ bảy màu, phòng ngự mạnh, có không gian thần thông; mất một phần linh tính.", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1846},
-    {"name": "Tử ngôn đỉnh", "type": "bảo đỉnh", "grade": "huyền thiên tàn bảo", "effects": "Đỉnh tím nhỏ phủ hắc khí, còn giữ thần niệm của lão ma; Hàn Lập thu và phong ấn.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "kim sắc tàn nhận (huyền thiên tàn bảo)", "type": "pháp bảo", "grade": "huyền thiên tàn bảo", "effects": "Đoạn tàn nhận Hàn Lập cầm, tỏa vạn đạo hào quang khiến Cự ma hoảng sợ.", "owner": "Hàn Lập", "first_chapter": 1847},
-    {"name": "Trấn Ma Tỏa", "type": "bảo vật", "grade": "", "effects": "Vật Huyết quang thánh tổ muốn đoạt lại. (chỉ được nhắc đến)", "owner": "", "first_chapter": 1847},
-    {"name": "huyết sắc cự côn", "type": "pháp bảo", "grade": "", "effects": "Côn máu mấy trăm trượng Cự ma ngưng từ biển máu, bị chém gãy đôi.", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1847},
-    {"name": "ngân sắc đoản thước", "type": "pháp bảo", "grade": "", "effects": "Thước bạc Linh khu dùng, tuôn đầy trời thước ảnh.", "owner": "Linh khu", "first_chapter": 1846},
-    {"name": "huyết sắc tiểu thuyền", "type": "phi hành bảo vật", "grade": "", "effects": "Thuyền nhỏ cho ba hóa thân chạy về Ỷ Thiên thành.", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1848},
-    {"name": "hộp bạch ngọc", "type": "hộp ngọc", "grade": "", "effects": "Hàn Lập niêm phong Tử ngôn đỉnh trong hộp.", "owner": "Hàn Lập", "first_chapter": 1848},
-    {"name": "huyết văn giữa trán", "type": "ấn ký", "grade": "", "effects": "Dấu huyết tự dùng để liên hệ tâm thần với Tử ngôn đỉnh.", "owner": "Hàn Lập", "first_chapter": 1848},
-    {"name": "Hư thiên đỉnh", "type": "bảo đỉnh", "grade": "", "effects": "Đỉnh xanh nhỏ biến lớn một trượng, hiện hư ảnh chim cá, mở cửa đồng cổ.", "owner": "Huyết Linh", "first_chapter": 1850},
-    {"name": "Hư linh đỉnh", "type": "bảo đỉnh", "grade": "", "effects": "Đỉnh thứ hai trong bộ ba Hư thiên, Hư linh, Hư hoàng. (chỉ được nhắc đến)", "owner": "", "first_chapter": 1850},
-    {"name": "Hư hoàng đỉnh", "type": "bảo đỉnh", "grade": "", "effects": "Đỉnh phỏng chế của Huyết Linh, công hiệu hơn hai đỉnh trước.", "owner": "Huyết Linh", "first_chapter": 1850},
-    {"name": "cái chìa khóa", "type": "vật phẩm", "grade": "", "effects": "Huyết Linh định dùng cùng Hư hoàng đỉnh. (chỉ được nhắc đến)", "owner": "Huyết Linh", "first_chapter": 1850},
-    {"name": "băng nhận", "type": "pháp bảo", "grade": "", "effects": "Lưỡi băng loáng huyết quang của Huyết Linh.", "owner": "Huyết Linh", "first_chapter": 1850},
-    {"name": "đại ấn màu trắng", "type": "pháp bảo", "grade": "", "effects": "Ấn bảo vật hóa bạch giao phun lôi hỏa.", "owner": "Giản Phi Thiên", "first_chapter": 1850},
-    {"name": "cự kiếm đen của hai Ma tộc cầm đầu", "type": "pháp bảo", "grade": "", "effects": "Cự kiếm đen tuyền hai Ma tộc dùng.", "owner": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)", "first_chapter": 1850}
-  ],
-  "techniques": [
-    {"name": "Niệm Kiếm Quyết", "type": "thần thông", "levels": "", "effects": "Kiếm ảnh cách không đả thương thần thức; liên quan công pháp tiên giới, dễ phản phệ.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "Phạm thánh chân ma công", "type": "công pháp", "levels": "", "effects": "Dung hợp với Sơn nhạc Cự viên để chịu phản phệ.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "Sơn nhạc Cự viên (biến thân)", "type": "thần thông", "levels": "", "effects": "Hóa Cự viên ba đầu sáu tay, sáu khẩu kim nhận.", "owner": "Hàn Lập", "first_chapter": 1846},
-    {"name": "bí thuật của Xa Kỵ Cung", "type": "bí thuật", "levels": "", "effects": "Dùng để cướp Tử ngôn đỉnh từ hóa thân Huyết quang.", "owner": "Hàn Lập", "first_chapter": 1848},
-    {"name": "Cự ma biến thân của Huyết Quang thánh tổ", "type": "thần thông", "levels": "", "effects": "Hóa người khổng lồ tám đầu quỷ, bốn cánh, ngưng huyết côn từ huyết hải.", "owner": "Huyết Quang thánh tổ (hóa thân)", "first_chapter": 1846}
-  ],
-  "realms": [
-    {"name": "Đại Thừa", "path": "tu tiên", "description": "Cảnh giới của Huyết Quang thánh tổ bản thể.", "first_chapter": 1846},
-    {"name": "Hợp Thể", "path": "tu tiên", "description": "Hàn Lập đang ở Hợp Thể Trung Kỳ; Thiên Thiền, Vũ Khiếu Thiên cũng Hợp Thể Trung Kỳ.", "first_chapter": 1849},
-    {"name": "Hóa Thần", "path": "tu tiên", "description": "Cảnh giới của năm tu sĩ vây Hứa Thiên Vũ, Giản Phi Thiên (đại thành) và hai Ma tộc cầm đầu (trung kỳ).", "first_chapter": 1849},
-    {"name": "Luyện Hư", "path": "tu tiên", "description": "Giản Phi Thiên cho rằng tu sĩ Luyện Hư không thể giết nhiều Ma tộc như vậy.", "first_chapter": 1851},
-    {"name": "Nguyên Anh", "path": "tu tiên", "description": "Cảnh giới của đồ đệ Giản Phi Thiên và Ma tộc yếu nhất.", "first_chapter": 1850},
-    {"name": "Kết Đan", "path": "tu tiên", "description": "Phần lớn môn nhân Thiên Mã môn.", "first_chapter": 1850},
-    {"name": "Trúc Cơ", "path": "tu tiên", "description": "Cảnh giới của vài thiếu niên Thiên Mã môn.", "first_chapter": 1850}
-  ],
-  "concepts": [
-    {"term": "ma kiếp", "category": "lịch sử", "definition": "Cuộc xâm lấn Linh Giới của Ma tộc, lần này có ý ở lại lâu dài.", "first_chapter": 1849},
-    {"term": "huyền thiên tàn bảo", "category": "thuật ngữ", "definition": "Loại bảo vật tàn khuyết cực mạnh; Thải quang tháp và Tử ngôn đỉnh là hai kiện.", "first_chapter": 1846},
-    {"term": "hóa thân và phân niệm Đại Thừa", "category": "quy tắc", "definition": "Hóa thân giáng xuống Linh Giới pháp lực không bằng bản thể và không mang trọng bảo theo.", "first_chapter": 1846},
-    {"term": "yêu cầu của Thánh đảo với tu sĩ Hợp Thể", "category": "quy tắc", "definition": "Mỗi ngàn năm Thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo, có thể bị giữ lại tu luyện; được giữ bí mật.", "first_chapter": 1851},
-    {"term": "Ma tôn", "category": "thuật ngữ", "definition": "Cấp cao của Ma tộc mà Hàn Lập kiêng kị.", "first_chapter": 1851},
-    {"term": "độn quang", "category": "thuật ngữ", "definition": "Cách phi hành thành luồng sáng của tu sĩ.", "first_chapter": 1848}
-  ],
-  "events": [
-    {"name": "Hàn Lập đánh lui ba hóa thân Huyết Quang thánh tổ", "type": "chiến đấu", "chapter_start": 1846, "chapter_end": 1848, "location": "không trung gần Ỷ Thiên thành", "participants": [{"name": "Hàn Lập", "role": "đối thủ"}, {"name": "Linh khu", "role": "đồng minh"}, {"name": "Huyết Quang thánh tổ (hóa thân)", "role": "đối thủ"}], "cause": "Ma tộc muốn đoạt lại Trấn Ma Tỏa", "outcome": "Ba hóa thân bỏ chạy về Ỷ Thiên thành, Hàn Lập thu Tử ngôn đỉnh", "consequences": ["Tử ngôn đỉnh bị phong ấn", "Vạn kiếm đồ hỏng", "Thải quang tháp mất linh tính"], "winner": "Hàn Lập", "methods": "Vạn kiếm đồ, Niệm Kiếm Quyết, Cự viên ba đầu sáu tay, huyền thiên tàn nhận", "time_marker": "", "open_at_start": true, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập thu phục và phong ấn Tử ngôn đỉnh", "type": "thu bảo", "chapter_start": 1848, "chapter_end": 1848, "location": "", "participants": [{"name": "Hàn Lập", "role": "chủ thể"}], "cause": "Tử ngôn đỉnh chạy xa nhưng bị huyết văn liên hệ", "outcome": "Phong ấn trong hộp bạch ngọc", "consequences": ["Hàn Lập chưa tế luyện do còn thần niệm lão ma"], "winner": "", "methods": "huyết văn, kim sắc phù văn, lưới điện vàng", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập đuổi năm tu sĩ và gặp Hứa Thiên Vũ", "type": "gặp gỡ", "chapter_start": 1849, "chapter_end": 1850, "location": "căn nhà cổ của Hứa gia", "participants": [{"name": "Hàn Lập", "role": ""}, {"name": "Hứa Thiên Vũ", "role": ""}, {"name": "Tiểu Thanh", "role": ""}], "cause": "Hàn Lập tình cờ đi ngang", "outcome": "Hàn Lập biết tình hình Ma tộc và Huyết Linh rồi rời đi", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Huyết Linh lấy Hư hoàng đỉnh", "type": "thu bảo", "chapter_start": 1850, "chapter_end": 1850, "location": "động quật", "participants": [{"name": "Huyết Linh", "role": "chủ thể"}], "cause": "Bản thể để lại di vật từ trước", "outcome": "Lấy được Hư hoàng đỉnh và phá hủy đại sảnh", "consequences": ["Huyết Linh quay về chỗ Hứa Thiên Vũ"], "winner": "", "methods": "Hư thiên đỉnh, băng nhận, huyết sắc lôi hỏa", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập giết hơn trăm Ma tộc cứu Thiên Mã môn", "type": "chiến đấu", "chapter_start": 1850, "chapter_end": 1851, "location": "bầu trời phía trên", "participants": [{"name": "Hàn Lập", "role": "cứu viện"}, {"name": "Giản Phi Thiên", "role": "được cứu"}, {"name": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)", "role": "đối thủ"}], "cause": "Ma tộc vây công môn nhân Thiên Mã môn", "outcome": "Toàn bộ Ma tộc bị kiếm quang giảo nát", "consequences": ["Thiên Mã môn đi về phía tây"], "winner": "Hàn Lập", "methods": "kiếm quang xanh", "time_marker": "một tháng sau", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập gặp Thiên Thiền và Hắc Vũ thượng nhân", "type": "gặp gỡ", "chapter_start": 1851, "chapter_end": 1851, "location": "Hoàng tuyền địa hỏa", "participants": [{"name": "Hàn Lập", "role": ""}, {"name": "Thiên Thiền", "role": ""}, {"name": "Vũ Khiếu Thiên", "role": ""}], "cause": "Hàn Lập đến tìm Hoàng tuyền địa hỏa", "outcome": "Trao đổi về Thánh đảo và Thiên Uyên thành, Hàn Lập đang hỏi lý do họ ở đây", "consequences": [], "winner": "", "methods": "", "time_marker": "nửa tháng sau", "open_at_start": false, "open_at_end": true, "kind": "explicit"}
-  ],
-  "state_changes": [
-    {"entity": "Vạn kiếm đồ", "entity_type": "item", "attribute": "status", "old_value": "nguyên vẹn", "new_value": "bị hỏng", "chapter": 1848, "note": "", "quote": "đối với kiện vạn kiếm đồ bị hỏng cũng hơi đau lòng", "kind": "explicit"},
-    {"entity": "Cửu cung thiên kiền phù", "entity_type": "item", "attribute": "status", "old_value": "nguyên vẹn", "new_value": "vỡ tan", "chapter": 1847, "note": "", "quote": "Chỉ trong chớp mắt bộ Cửu cung thiên kiền phù bị vỡ tan không còn một mảnh.", "kind": "explicit"},
-    {"entity": "Thải quang tháp", "entity_type": "item", "attribute": "status", "old_value": "nguyên vẹn", "new_value": "mất một phần linh tính", "chapter": 1847, "note": "không dùng được không gian thần thông", "quote": "Thải quang tháp đã bị tổn thất một ít linh tính", "kind": "explicit"},
-    {"entity": "Tử ngôn đỉnh", "entity_type": "item", "attribute": "owner", "old_value": "Huyết Quang thánh tổ (hóa thân)", "new_value": "Hàn Lập", "chapter": 1848, "note": "cướp bằng bí thuật Xa Kỵ Cung rồi thu phục bằng huyết văn", "quote": "dùng bí thuật của Xa Kỵ Cung mà cướp đoạt trong tay tên hóa thân Huyết quang thánh tổ", "kind": "explicit"},
-    {"entity": "Tử ngôn đỉnh", "entity_type": "item", "attribute": "status", "old_value": "tự do", "new_value": "bị phong ấn trong hộp bạch ngọc", "chapter": 1848, "note": "", "quote": "Hàn lập vậy mà đem tiểu đỉnh nhất thời phong ấn lại.", "kind": "explicit"},
-    {"entity": "Cự ma (hóa thân Huyết Quang thánh tổ)", "entity_type": "character", "attribute": "status", "old_value": "tám đầu quỷ", "new_value": "bị chém đầu, mọc đầu mới, mất một đầu quỷ", "chapter": 1847, "note": "", "quote": "Ma này thế nhưng bị Hàn Lập đem một kiếm chém bay thủ cấp.", "kind": "explicit"},
-    {"entity": "Linh khu", "entity_type": "character", "attribute": "location", "old_value": "bên ngoài", "new_value": "nhập vào thân thể Hàn Lập", "chapter": 1848, "note": "", "quote": "Linh khu liền hoá thành một đạo xanh mờ tiến nhập vào trong thân thể hắn.", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Hợp Thể Trung Kỳ", "chapter": 1849, "note": "vừa tiến cấp không lâu trước ma kiếp", "quote": "hắn vừa lần nữa lên cấp đã là Hợp Thể Trung Kỳ tồn tại", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "affiliation", "old_value": "", "new_value": "khách khanh Thiên Uyên thành", "chapter": 1851, "note": "", "quote": "xem như là thân phận khách khanh", "kind": "explicit"},
-    {"entity": "Hứa gia", "entity_type": "faction", "attribute": "location", "old_value": "Hứa gia cũ", "new_value": "Trấn Hoàng Thành", "chapter": 1849, "note": "dời trước ma kiếp", "quote": "chúng ta Hứa gia đích xác trước lúc ma cướp đến liền dời đến nơi Thánh Hoàng trấn thủ", "kind": "explicit"},
-    {"entity": "Hư hoàng đỉnh", "entity_type": "item", "attribute": "owner", "old_value": "", "new_value": "Huyết Linh", "chapter": 1850, "note": "lấy từ thạch bàn trong đại sảnh", "quote": "Một đoàn thanh quang bay lên không bay tới, dễ dàng thu vào trong tay.", "kind": "explicit"},
-    {"entity": "hơn trăm Ma tộc tinh nhuệ", "entity_type": "faction", "attribute": "status", "old_value": "sống", "new_value": "bị giết sạch", "chapter": 1850, "note": "", "quote": "Sau khi huyết vụ tan hết tất cả ma tộc cũng đều không còn sót lại chút gì!", "kind": "explicit"},
-    {"entity": "Huyết Quang thánh tổ (hóa thân)", "entity_type": "character", "attribute": "location", "old_value": "chiến trường", "new_value": "Ỷ Thiên thành, rời đi bằng truyền tống trận", "chapter": 1848, "note": "", "quote": "Lập tức đem chỗ truyền tống trận đến thánh tộc đại quân gần nhất mở ra", "kind": "explicit"},
-    {"entity": "Hứa Thiên Vũ", "entity_type": "character", "attribute": "status", "old_value": "bị truy đuổi", "new_value": "được Hàn Lập giải vây", "chapter": 1849, "note": "", "quote": "Đa tạ tiền bối xuất thủ tương trợ", "kind": "explicit"}
-  ],
-  "relations": [
-    {"source": "Hàn Lập", "relation": "chủ sở hữu", "target": "Linh khu", "start_chapter": 1846, "end_chapter": null, "note": "", "quote": "Hàn lập đụng cảnh này liền không do dự đem thần niệm hướng Linh khu", "kind": "inferred"},
-    {"source": "Hàn Lập", "relation": "chủ sở hữu", "target": "Tử ngôn đỉnh", "start_chapter": 1848, "end_chapter": null, "note": "", "quote": "Hàn lập vậy mà đem tiểu đỉnh nhất thời phong ấn lại.", "kind": "explicit"},
-    {"source": "Huyết Linh", "relation": "chủ sở hữu", "target": "Hư hoàng đỉnh", "start_chapter": 1850, "end_chapter": null, "note": "", "quote": "Hư hoàng đỉnh này công hiệu còn hơn xa hai đỉnh trước", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "kẻ thù", "target": "Huyết Quang thánh tổ (hóa thân)", "start_chapter": 1846, "end_chapter": null, "note": "", "quote": "lão phu nhất định phải đem ngươi trừu hồn luyện phách để báo thù này", "kind": "explicit"},
-    {"source": "Hứa Thiên Vũ", "relation": "khác", "target": "Tiểu Thanh", "start_chapter": 1849, "end_chapter": null, "note": "cô cháu", "quote": "Tiểu Thanh là một đứa cháu gái của tại hạ", "kind": "explicit"},
-    {"source": "Hứa Thiên Vũ", "relation": "thành viên", "target": "Hứa thế gia", "start_chapter": 1849, "end_chapter": null, "note": "", "quote": "rõ ràng là người của Hứa thế gia, Hứa thiên vũ", "kind": "explicit"},
-    {"source": "Giản Phi Thiên", "relation": "thành viên", "target": "Thiên Mã môn", "start_chapter": 1851, "end_chapter": null, "note": "", "quote": "vãn bối thiên mã môn Giản Phi Thiên", "kind": "explicit"},
-    {"source": "Giản Phi Thiên", "relation": "sư phụ", "target": "nguyên anh kỳ nam tử (đồ đệ Giản Phi Thiên)", "start_chapter": 1851, "end_chapter": null, "note": "", "quote": "Sư phó, lão nhân gia người đã biết là vị tiền bối nào", "kind": "explicit"},
-    {"source": "Thiên Thiền", "relation": "thành viên", "target": "Thánh hoàng", "start_chapter": 1851, "end_chapter": null, "note": "một trong hai đại thủ hạ", "quote": "một trong hai đại thủ hạ dưới trướng thánh hoàng thiên thiền đại sư", "kind": "explicit"},
-    {"source": "Huyết Linh", "relation": "khác", "target": "Băng Phách", "start_chapter": 1850, "end_chapter": null, "note": "huyết hồn hóa thân", "quote": "băng phách tiên tử huyết hồn biến thành huyết linh hóa thân", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "đồng minh", "target": "Huyết Linh", "start_chapter": 1849, "end_chapter": null, "note": "gọi đạo hữu, từng đưa về Hứa gia", "quote": "Huyết Linh đạo hữu sau khi gặp phải ma tộc, hẳn là không có sao chứ!", "kind": "inferred"}
-  ],
-  "plot_threads": [
-    {"title": "Hàn Lập tìm Hoàng tuyền địa hỏa", "type": "mục tiêu", "description": "Hàn Lập muốn lấy Hoàng tuyền địa hỏa nhân hỗn độn nhị khí, tuân theo lời Xa Kỵ Cung nhưng có phòng bị; đến nơi gặp Thiên Thiền và Hắc Vũ.", "opened_chapter": 1848, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Huyết Quang thánh tổ thề báo thù", "type": "mối thù", "description": "Hóa thân hứa sẽ trừu hồn luyện phách Hàn Lập lần sau; có thể hợp cùng đại quân Ma tộc.", "opened_chapter": 1848, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Tử ngôn đỉnh còn thần niệm lão ma", "type": "bí ẩn", "description": "Hàn Lập chưa tế luyện Tử ngôn đỉnh vì còn thần niệm của Huyết Quang thánh tổ.", "opened_chapter": 1848, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Việc bí mật của Hứa gia và Băng Phách tổ tiên trở về", "type": "bí ẩn", "description": "Huyết Linh và nhóm Hứa Thiên Vũ làm việc liên quan đến việc Băng Phách tổ tiên có thể trở về; Huyết Linh định tới Lôi minh đại lục.", "opened_chapter": 1850, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Ma tộc muốn chiếm lâu dài Linh Giới", "type": "khác", "description": "Ma tộc chiếm thành, nô dịch phàm nhân, có thể nhắm cả yêu tộc, Mộc tộc, Dạ Xoa.", "opened_chapter": 1849, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Lời mời lên Thánh đảo", "type": "phục bút", "description": "Hàn Lập nghe thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo, bị hoãn do ma kiếp.", "opened_chapter": 1851, "resolved_chapter": null, "resolution": "", "status": "open"}
-  ]
+ "batch": "1846-1851",
+ "chapters": [
+  {
+   "seq": 1846,
+   "title": "Nghịch chuyển",
+   "summary": "Vạn kiếm đồ của Hàn Lập nhốt hóa thân Huyết quang thánh tổ cùng Thải quang tháp trong Cửu cung thiên kiền phù. Hàn Lập hóa Cự viên ba đầu sáu tay, dùng Niệm Kiếm Quyết chém bay một đầu của hóa thân cầm đầu, nhưng hắn mọc lại đầu khác.",
+   "key_points": [
+    "Vạn kiếm đồ vây khốn hóa thân thiếu niên cùng Thải quang tháp",
+    "Linh khu cầm chân một hóa thân khác",
+    "Hàn Lập dùng Niệm Kiếm Quyết đả thương thần thức Cự ma rồi chém bay một đầu"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1847,
+   "title": "Lui địch",
+   "summary": "Hàn Lập và Cự ma giao chiến ngang tài, cự mãng xám bị không gian sụp đổ cuốn. Hóa thân kia phá Cửu cung thiên kiền phù thoát ra, nhưng Thải quang tháp tổn hại linh tính. Hàn Lập lấy ra mảnh huyền thiên tàn nhận khiến địch hoảng sợ bỏ chạy.",
+   "key_points": [
+    "Cửu cung thiên kiền phù bị Thải quang tháp phá vỡ",
+    "Thải quang tháp mất một phần linh tính, không dùng được không gian thần thông",
+    "Cự ma kinh hãi trước huyền thiên tàn bảo trên tay Hàn Lập rồi cùng đồng bọn bỏ chạy"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1848,
+   "title": "Phế thành",
+   "summary": "Ba hóa thân hợp nhất bỏ chạy về Ỷ Thiên thành, để lại lời đe dọa. Hàn Lập dùng huyết văn thu phục Tử ngôn đỉnh, phong ấn trong hộp bạch ngọc, rồi định đi tìm Hoàng tuyền địa hỏa. Nửa tháng sau hắn thấy điều lạ ở một thành hoang của nhân tộc.",
+   "key_points": [
+    "Hàn Lập thu và phong ấn Tử ngôn đỉnh",
+    "Vạn kiếm đồ bị hỏng",
+    "Hàn Lập quyết đi tìm Hoàng tuyền địa hỏa",
+    "Ba hóa thân về Ỷ Thiên thành rồi dùng truyền tống trận rời đi"
+   ],
+   "time_marker": "nửa tháng sau"
+  },
+  {
+   "seq": 1849,
+   "title": "Gặp cũ",
+   "summary": "Hàn Lập đuổi năm tu sĩ Hóa Thần đang vây một căn nhà, gặp lại Hứa Thiên Vũ cùng hai nữ tu. Nàng kể Hứa gia dời đến Trấn Hoàng Thành, Huyết Linh bị Ma tộc chặn đường, và tình hình Ma tộc chiếm cứ nhân tộc. Hàn Lập cáo từ rời đi.",
+   "key_points": [
+    "Hứa Thiên Vũ kể Huyết Linh ra ngoài thánh thành rồi chạm trán Ma tộc",
+    "Ma tộc chiếm thành và nô dịch phàm nhân, có ý ở lâu dài",
+    "Hàn Lập là Hợp Thể Trung Kỳ"
+   ],
+   "time_marker": "nhiều năm đã không gặp"
+  },
+  {
+   "seq": 1850,
+   "title": "Hư Hoàng Đỉnh",
+   "summary": "Hứa Thiên Vũ giấu ba người đang làm việc quan trọng liên quan Băng Phách tổ tiên. Huyết Linh giết Ma tộc, mở mật thất lấy Hư hoàng đỉnh rồi phá hủy nơi đó. Một tháng sau Hàn Lập ra tay giết hơn trăm Ma tộc tinh nhuệ cứu một đoàn tu sĩ.",
+   "key_points": [
+    "Huyết Linh lấy được Hư hoàng đỉnh",
+    "Huyết Linh dự định đến Lôi minh đại lục sau ma kiếp",
+    "Hàn Lập tiêu diệt hơn trăm Ma tộc cứu môn nhân Thiên Mã môn"
+   ],
+   "time_marker": "một tháng sau"
+  },
+  {
+   "seq": 1851,
+   "title": "Hắc Vũ Thượng Nhân",
+   "summary": "Giản Phi Thiên của Thiên Mã môn đoán người cứu họ là Hàn Lập hoặc Hàn Thỉnh. Nửa tháng sau Hàn Lập đến Hoàng tuyền địa hỏa, gặp Thiên Thiền và Hắc Vũ thượng nhân (Vũ Khiếu Thiên) đều Hợp Thể Trung Kỳ, nghe về Thánh đảo và kể tình hình Thiên Uyên thành.",
+   "key_points": [
+    "Hắc Vũ thượng nhân ở Thánh đảo, nói thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo mỗi ngàn năm",
+    "Hàn Lập ở Thiên Uyên thành với thân phận khách khanh",
+    "Hai người đã có mặt sẵn tại Hoàng tuyền địa hỏa"
+   ],
+   "time_marker": "nửa tháng sau"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Hàn Lập đang đại chiến với ba hóa thân Huyết quang thánh tổ, Vạn kiếm đồ vừa mở ra nhốt Thải quang tháp",
+  "ends_mid_scene": true,
+  "ending_note": "Hàn Lập đang hỏi Thiên Thiền và Hắc Vũ thượng nhân vì sao có mặt ở Hoàng tuyền địa hỏa"
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn mỗ",
+    "Hàn tiền bối",
+    "Hàn đạo hữu",
+    "Hàn thí chủ"
+   ],
+   "gender": "nam",
+   "race": "nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "cẩn trọng, quyết đoán",
+   "description": "Tu sĩ Hợp Thể Trung Kỳ, biến thân Kim mao Cự viên ba đầu sáu tay, đánh lui ba hóa thân Huyết quang thánh tổ, đang tìm Hoàng tuyền địa hỏa.",
+   "identity_hints": [
+    "Hợp Thể Trung Kỳ",
+    "khách khanh Thiên Uyên thành",
+    "chủ Linh khu, Phệ kim trùng, Vạn kiếm đồ"
+   ],
+   "named": true,
+   "first_chapter": 1846
+  },
+  {
+   "name": "Huyết Quang thánh tổ (hóa thân)",
+   "aliases": [
+    "thiếu niên cầm đầu",
+    "Cự ma",
+    "Ma đầu",
+    "Hóa thân huyết quang",
+    "Tên thiếu niên"
+   ],
+   "gender": "nam",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "thiếu niên, biến Cự ma tám đầu quỷ, bốn cánh",
+   "personality": "hung hãn, hận thù",
+   "description": "Ba khối phân niệm hóa thân của Huyết Quang thánh tổ (Đại Thừa) giáng xuống Linh Giới để đoạt lại Trấn Ma Tỏa; thua trận nên rút lui về Ỷ Thiên thành.",
+   "identity_hints": [
+    "Ma tộc Thánh tổ",
+    "ba hóa thân cùng xuất hiện",
+    "đe dọa trừu hồn luyện phách Hàn Lập"
+   ],
+   "named": true,
+   "first_chapter": 1846
+  },
+  {
+   "name": "Linh khu",
+   "aliases": [
+    "Linh Khu"
+   ],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "da xanh ngắt, mặt không biểu tình",
+   "personality": "",
+   "description": "Khôi lỗi bất tử của Hàn Lập, cầm chân hóa thân Huyết quang, dùng ngân sắc đoản thước, sau nhập vào thân Hàn Lập.",
+   "identity_hints": [
+    "đồng bọn bất tử của Hàn Lập",
+    "da xanh, tiến vào thân thể Hàn Lập"
+   ],
+   "named": true,
+   "first_chapter": 1846
+  },
+  {
+   "name": "Xa Kỵ Cung",
+   "aliases": [
+    "Xa Cung Kỵ"
+   ],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Ma Tộc Thánh Tổ mà Hàn Lập từng thề ước; Hàn Lập dùng bí thuật của y để cướp Tử ngôn đỉnh. (chỉ được nhắc đến)",
+   "identity_hints": [
+    "Ma Tộc Thánh Tổ",
+    "có thệ ngôn với Hàn Lập về Hoàng tuyền địa hỏa/hỗn độn nhị khí"
+   ],
+   "named": true,
+   "first_chapter": 1848
+  },
+  {
+   "name": "Hứa Thiên Vũ",
+   "aliases": [
+    "Hứa đạo hữu",
+    "Hứa cô cô",
+    "Thiên vũ"
+   ],
+   "gender": "nữ",
+   "race": "nhân tộc",
+   "origin": "Hứa thế gia",
+   "age_note": "",
+   "appearance": "cao gầy, da trắng như tuyết",
+   "personality": "lễ phép, thận trọng",
+   "description": "Nữ tu Hứa gia, từng cộng sự với Hàn Lập ở Thiên Uyên thành, đang làm việc bí mật cho Huyết Linh để Băng Phách tổ tiên có thể trở về.",
+   "identity_hints": [
+    "người Hứa gia",
+    "quen Hàn Lập nhiều năm",
+    "tu vi thấp hơn Hàn Lập"
+   ],
+   "named": true,
+   "first_chapter": 1849
+  },
+  {
+   "name": "Tiểu Thanh",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "nhân tộc",
+   "origin": "Hứa gia",
+   "age_note": "trẻ tuổi",
+   "appearance": "mặt tròn",
+   "personality": "hấp tấp",
+   "description": "Cháu gái của Hứa Thiên Vũ, ít ra ngoài lịch duyệt.",
+   "identity_hints": [
+    "nữ tu mặt tròn đi cùng Hứa Thiên Vũ"
+   ],
+   "named": true,
+   "first_chapter": 1849
+  },
+  {
+   "name": "nữ tu đầy đặn đi cùng Hứa Thiên Vũ",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "nhân tộc",
+   "origin": "Hứa gia",
+   "age_note": "",
+   "appearance": "sắc mặt tái nhợt, vóc người đầy đặn",
+   "personality": "",
+   "description": "Nữ tu thứ ba trong nhóm ba người của Hứa Thiên Vũ.",
+   "identity_hints": [
+    "đi cùng Hứa Thiên Vũ và Tiểu Thanh"
+   ],
+   "named": false,
+   "first_chapter": 1849
+  },
+  {
+   "name": "Huyết Linh",
+   "aliases": [
+    "Huyết Linh đại nhân",
+    "Huyết Linh đạo hữu",
+    "Băng Phách tiên tử huyết hồn",
+    "huyết giáp nữ tử"
+   ],
+   "gender": "nữ",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "kiều mỵ, mặc Huyết sắc chiến giáp, dùng băng nhận",
+   "personality": "",
+   "description": "Hóa thân của huyết hồn Băng Phách tiên tử, từng được Hàn Lập đưa về Hứa gia; giết Ma tộc trong động quật, lấy Hư hoàng đỉnh, định đi Lôi minh đại lục.",
+   "identity_hints": [
+    "Hứa gia",
+    "huyết hồn Băng Phách tiên tử",
+    "chủ Hư thiên đỉnh, Hư hoàng đỉnh"
+   ],
+   "named": true,
+   "first_chapter": 1849
+  },
+  {
+   "name": "Băng Phách",
+   "aliases": [
+    "Băng Phách tổ tiên",
+    "Băng Phách tiên tử"
+   ],
+   "gender": "nữ",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tổ tiên Hứa gia; việc Hứa Thiên Vũ làm liên quan đến việc bà có thể trở về hay không. (chỉ được nhắc đến)",
+   "identity_hints": [
+    "tổ tiên Hứa gia",
+    "Huyết Linh là hóa thân huyết hồn"
+   ],
+   "named": true,
+   "first_chapter": 1850
+  },
+  {
+   "name": "Mạc Giản Ly",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nhân vật được nhân tộc tin cậy cùng Thánh Đảo để chống Ma tộc. (chỉ được nhắc đến)",
+   "identity_hints": [
+    "đại nhân, đi cùng Thánh Đảo"
+   ],
+   "named": true,
+   "first_chapter": 1849
+  },
+  {
+   "name": "Giản Phi Thiên",
+   "aliases": [
+    "lão giả râu bạc"
+   ],
+   "gender": "nam",
+   "race": "nhân tộc",
+   "origin": "Thiên Mã môn",
+   "age_note": "",
+   "appearance": "râu bạc trắng",
+   "personality": "cẩn trọng",
+   "description": "Lão giả Hóa Thần đại thành, chưởng môn Thiên Mã môn, được Hàn Lập cứu.",
+   "identity_hints": [
+    "Hóa Thần đại thành",
+    "dùng ấn bảo vật bạch giao"
+   ],
+   "named": true,
+   "first_chapter": 1850
+  },
+  {
+   "name": "nguyên anh kỳ nam tử (đồ đệ Giản Phi Thiên)",
+   "aliases": [
+    "trung niên nam tử"
+   ],
+   "gender": "nam",
+   "race": "nhân tộc",
+   "origin": "Thiên Mã môn",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Đồ đệ Nguyên Anh kỳ của Giản Phi Thiên.",
+   "identity_hints": [
+    "gọi Giản Phi Thiên là sư phó"
+   ],
+   "named": false,
+   "first_chapter": 1851
+  },
+  {
+   "name": "Hàn Thỉnh",
+   "aliases": [
+    "Cửu lệ chân nhân"
+   ],
+   "gender": "",
+   "race": "nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ họ Hàn trên Hợp Thể, mới đầu nhập dưới trướng thánh hoàng. (chỉ được nhắc đến)",
+   "identity_hints": [
+    "Cửu lệ chân nhân",
+    "thuộc Thánh hoàng"
+   ],
+   "named": true,
+   "first_chapter": 1851
+  },
+  {
+   "name": "Thánh hoàng",
+   "aliases": [],
+   "gender": "",
+   "race": "nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thủ lĩnh trấn thủ Trấn Hoàng Thành, có hai đại thủ hạ trong đó có Thiên Thiền. (chỉ được nhắc đến)",
+   "identity_hints": [
+    "trấn thủ Thánh Hoàng thành"
+   ],
+   "named": false,
+   "first_chapter": 1849
+  },
+  {
+   "name": "Thiên Thiền",
+   "aliases": [
+    "Thiên thiền đại sư",
+    "bần tăng",
+    "Đại sư"
+   ],
+   "gender": "nam",
+   "race": "nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "béo trắng, mặc áo cà sa tím",
+   "personality": "hòa nhã",
+   "description": "Tăng nhân Hợp Thể Trung Kỳ, một trong hai đại thủ hạ dưới trướng Thánh hoàng, gặp Hàn Lập ở Hoàng tuyền địa hỏa.",
+   "identity_hints": [
+    "tăng nhân áo cà sa tím",
+    "thuộc hạ Thánh hoàng"
+   ],
+   "named": true,
+   "first_chapter": 1851
+  },
+  {
+   "name": "Vũ Khiếu Thiên",
+   "aliases": [
+    "Hắc Vũ thượng nhân",
+    "Vũ huynh"
+   ],
+   "gender": "nam",
+   "race": "nhân tộc",
+   "origin": "Thánh đảo",
+   "age_note": "",
+   "appearance": "khô gầy, da ngăm đen, mặt xấu xí, giọng khàn",
+   "personality": "khách khí",
+   "description": "Lão giả Hợp Thể Trung Kỳ, hiện ở Thánh đảo, hay bế quan.",
+   "identity_hints": [
+    "lão giả khô gầy",
+    "ở Thánh đảo"
+   ],
+   "named": true,
+   "first_chapter": 1851
+  },
+  {
+   "name": "năm tu sĩ Hóa Thần vây Hứa Thiên Vũ",
+   "aliases": [
+    "tà tu"
+   ],
+   "gender": "",
+   "race": "nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "phục sức khác nhau",
+   "personality": "",
+   "description": "Năm tu sĩ Hóa Thần Kỳ vây Hứa Thiên Vũ, bị Hàn Lập dọa chạy.",
+   "identity_hints": [
+    "năm người",
+    "gọi là tà tu"
+   ],
+   "named": false,
+   "first_chapter": 1849
+  },
+  {
+   "name": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "cao to, giáp tím, dùng cự kiếm đen",
+   "personality": "",
+   "description": "Hai Ma tộc Hóa Thần trung kỳ cầm đầu hơn trăm Ma tộc, triệu ma cầm, bị Hàn Lập giết.",
+   "identity_hints": [
+    "Hóa Thần trung kỳ",
+    "ma cầm đầu hươu cánh dơi"
+   ],
+   "named": false,
+   "first_chapter": 1850
+  },
+  {
+   "name": "kỵ sỹ cầm đầu đội Vạn tượng Ma kỵ",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "Ỷ Thiên thành",
+   "age_note": "",
+   "appearance": "",
+   "personality": "cung kính",
+   "description": "Đón hóa thân Huyết Quang thánh tổ ở Ỷ Thiên thành.",
+   "identity_hints": [
+    "đội Vạn tượng Ma kỵ"
+   ],
+   "named": false,
+   "first_chapter": 1848
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Kim mao Cự viên",
+   "type": "khác",
+   "description": "Pháp tướng Sơn nhạc Cự viên ba đầu sáu tay của Hàn Lập.",
+   "abilities": "sáu cánh tay cầm kim nhận, hợp thành cự kiếm",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Tử văn Phệ kim trùng",
+   "type": "linh trùng",
+   "description": "Linh trùng của Hàn Lập, tụ thành hàng chục đoàn tử quang; có mười ba con.",
+   "abilities": "cắn xé, ăn kim loại",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "hôi sắc cự mãng",
+   "type": "khác",
+   "description": "Cự mãng xám do hóa thân Huyết quang thi pháp biến ra, tâm thần liên hệ với y.",
+   "abilities": "",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1847
+  },
+  {
+   "name": "tám đầu quỷ huyết sắc",
+   "type": "khác",
+   "description": "Tám bóng quỷ hỉ nộ ái ố trên vai Cự ma.",
+   "abilities": "phun hắc khí hóa hắc hoa",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1846
+  },
+  {
+   "name": "ma cầm",
+   "type": "khác",
+   "description": "Hư ảnh ma cầm đầu hươu cánh dơi do hai Ma tộc triệu ra.",
+   "abilities": "",
+   "owner": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)",
+   "first_chapter": 1850
+  },
+  {
+   "name": "bạch giao",
+   "type": "khác",
+   "description": "Hư ảnh giao long trắng hiện từ đại ấn của Giản Phi Thiên, phun lôi hỏa.",
+   "abilities": "lôi hỏa",
+   "owner": "Giản Phi Thiên",
+   "first_chapter": 1850
+  },
+  {
+   "name": "ma thú giáp sĩ",
+   "type": "yêu thú",
+   "description": "Đội ma thú giáp sĩ nghênh đón ở Ỷ Thiên thành.",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 1848
+  }
+ ],
+ "locations": [
+  {
+   "name": "Ỷ Thiên thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Tường thành chỉ còn một nửa, bị ma khí phủ, nay là cứ điểm Ma tộc có truyền tống trận.",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Thiên Uyên thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Hàn Lập đặt chân với thân phận khách khanh; các cứ điểm lớn khác bị vây hãm.",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Hoàng tuyền địa hỏa",
+   "type": "sơn mạch",
+   "parent": "",
+   "description": "Tiểu sơn mạch gồm bảy ngọn, âm khí cực thịnh; Hàn Lập tìm đến.",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Trấn Hoàng Thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Thành do Thánh hoàng trấn thủ, Hứa gia dời đến; Ma tộc chưa đụng tới. Cũng gọi Thánh hoàng thành, thánh thành.",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Thánh Đảo",
+   "type": "đảo",
+   "parent": "",
+   "description": "Nơi mời tu sĩ mới tiến giai Hợp Thể mỗi ngàn năm; nhân tộc kỳ vọng chống Ma tộc.",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Lôi minh đại lục",
+   "type": "đại lục",
+   "parent": "",
+   "description": "Nơi Huyết Linh định tới sau ma kiếp. (chỉ được nhắc đến)",
+   "first_chapter": 1850
+  },
+  {
+   "name": "Hắc thủy sơn mạch",
+   "type": "sơn mạch",
+   "parent": "",
+   "description": "Nơi có ẩn tông nhất mạch; Giản Phi Thiên cho là không an ổn. (chỉ được nhắc đến)",
+   "first_chapter": 1851
+  },
+  {
+   "name": "Linh Giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Giới mà các hóa thân Ma tộc giáng xuống.",
+   "first_chapter": 1846
+  },
+  {
+   "name": "động quật nơi Huyết Linh giấu Hư hoàng đỉnh",
+   "type": "động quật",
+   "parent": "",
+   "description": "Động quật nhiều tầng có cửa đồng cổ và đại sảnh, bị Huyết Linh phá nổ.",
+   "first_chapter": 1850
+  },
+  {
+   "name": "tòa thành hoang của nhân tộc",
+   "type": "thành",
+   "parent": "",
+   "description": "Thành nhỏ bị bỏ hoang nhiều năm, Hàn Lập bay qua ở chương 1848.",
+   "first_chapter": 1848
+  }
+ ],
+ "factions": [
+  {
+   "name": "Ma tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Đại quân xâm lấn Linh Giới, chiếm thành nhân tộc, nô dịch phàm nhân.",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Xa Kỵ Cung",
+   "type": "",
+   "leader": "",
+   "description": "Bí thuật của Xa Kỵ Cung được dùng để cướp Tử ngôn đỉnh.",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Hứa thế gia",
+   "type": "thế gia",
+   "leader": "",
+   "description": "Dời đến Trấn Hoàng Thành trước ma kiếp.",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Thiên Mã môn",
+   "type": "môn phái",
+   "leader": "Giản Phi Thiên",
+   "description": "Môn phái nhân tộc bị Ma tộc vây công, chạy về phía tây.",
+   "first_chapter": 1850
+  },
+  {
+   "name": "nhân tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Đang bị Ma tộc xâm lấn.",
+   "first_chapter": 1848
+  },
+  {
+   "name": "yêu tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Mộc tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Dạ Xoa",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Dị tộc có thể là mục tiêu của Ma tộc. (chỉ được nhắc đến)",
+   "first_chapter": 1849
+  },
+  {
+   "name": "ẩn tông trong Hắc thủy sơn mạch",
+   "type": "tông môn",
+   "leader": "",
+   "description": "Ẩn tông nhất mạch mà Thiên Mã môn từng định đầu nhập. (chỉ được nhắc đến)",
+   "first_chapter": 1851
+  },
+  {
+   "name": "Vạn tượng Ma kỵ",
+   "type": "quân đội",
+   "leader": "",
+   "description": "Đội kỵ sĩ Ma tộc ở Ỷ Thiên thành.",
+   "first_chapter": 1848
+  }
+ ],
+ "items": [
+  {
+   "name": "Vạn kiếm đồ",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Kiếm đồ chứa vô số kim sắc phi kiếm, nhốt địch, có Niệm Kiếm Quyết; bị hỏng.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Cửu cung thiên kiền phù",
+   "type": "phù trận",
+   "grade": "",
+   "effects": "Phù bao phủ bằng bạch khí, nhốt Thải quang tháp; bị phá vỡ.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Thải quang tháp",
+   "type": "pháp bảo",
+   "grade": "huyền thiên tàn bảo",
+   "effects": "Tháp nhỏ bảy màu, phòng ngự mạnh, có không gian thần thông; mất một phần linh tính.",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Tử ngôn đỉnh",
+   "type": "bảo đỉnh",
+   "grade": "huyền thiên tàn bảo",
+   "effects": "Đỉnh tím nhỏ phủ hắc khí, còn giữ thần niệm của lão ma; Hàn Lập thu và phong ấn.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "kim sắc tàn nhận (huyền thiên tàn bảo)",
+   "type": "pháp bảo",
+   "grade": "huyền thiên tàn bảo",
+   "effects": "Đoạn tàn nhận Hàn Lập cầm, tỏa vạn đạo hào quang khiến Cự ma hoảng sợ.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1847
+  },
+  {
+   "name": "Trấn Ma Tỏa",
+   "type": "bảo vật",
+   "grade": "",
+   "effects": "Vật Huyết quang thánh tổ muốn đoạt lại. (chỉ được nhắc đến)",
+   "owner": "",
+   "first_chapter": 1847
+  },
+  {
+   "name": "huyết sắc cự côn",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Côn máu mấy trăm trượng Cự ma ngưng từ biển máu, bị chém gãy đôi.",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1847
+  },
+  {
+   "name": "ngân sắc đoản thước",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Thước bạc Linh khu dùng, tuôn đầy trời thước ảnh.",
+   "owner": "Linh khu",
+   "first_chapter": 1846
+  },
+  {
+   "name": "huyết sắc tiểu thuyền",
+   "type": "phi hành bảo vật",
+   "grade": "",
+   "effects": "Thuyền nhỏ cho ba hóa thân chạy về Ỷ Thiên thành.",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1848
+  },
+  {
+   "name": "hộp bạch ngọc",
+   "type": "hộp ngọc",
+   "grade": "",
+   "effects": "Hàn Lập niêm phong Tử ngôn đỉnh trong hộp.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1848
+  },
+  {
+   "name": "huyết văn giữa trán",
+   "type": "ấn ký",
+   "grade": "",
+   "effects": "Dấu huyết tự dùng để liên hệ tâm thần với Tử ngôn đỉnh.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Hư thiên đỉnh",
+   "type": "bảo đỉnh",
+   "grade": "",
+   "effects": "Đỉnh xanh nhỏ biến lớn một trượng, hiện hư ảnh chim cá, mở cửa đồng cổ.",
+   "owner": "Huyết Linh",
+   "first_chapter": 1850
+  },
+  {
+   "name": "Hư linh đỉnh",
+   "type": "bảo đỉnh",
+   "grade": "",
+   "effects": "Đỉnh thứ hai trong bộ ba Hư thiên, Hư linh, Hư hoàng. (chỉ được nhắc đến)",
+   "owner": "",
+   "first_chapter": 1850
+  },
+  {
+   "name": "Hư hoàng đỉnh",
+   "type": "bảo đỉnh",
+   "grade": "",
+   "effects": "Đỉnh phỏng chế của Huyết Linh, công hiệu hơn hai đỉnh trước.",
+   "owner": "Huyết Linh",
+   "first_chapter": 1850
+  },
+  {
+   "name": "cái chìa khóa",
+   "type": "vật phẩm",
+   "grade": "",
+   "effects": "Huyết Linh định dùng cùng Hư hoàng đỉnh. (chỉ được nhắc đến)",
+   "owner": "Huyết Linh",
+   "first_chapter": 1850
+  },
+  {
+   "name": "băng nhận",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Lưỡi băng loáng huyết quang của Huyết Linh.",
+   "owner": "Huyết Linh",
+   "first_chapter": 1850
+  },
+  {
+   "name": "đại ấn màu trắng",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Ấn bảo vật hóa bạch giao phun lôi hỏa.",
+   "owner": "Giản Phi Thiên",
+   "first_chapter": 1850
+  },
+  {
+   "name": "cự kiếm đen của hai Ma tộc cầm đầu",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Cự kiếm đen tuyền hai Ma tộc dùng.",
+   "owner": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)",
+   "first_chapter": 1850
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Niệm Kiếm Quyết",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Kiếm ảnh cách không đả thương thần thức; liên quan công pháp tiên giới, dễ phản phệ.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Phạm thánh chân ma công",
+   "type": "công pháp",
+   "levels": "",
+   "effects": "Dung hợp với Sơn nhạc Cự viên để chịu phản phệ.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Sơn nhạc Cự viên (biến thân)",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Hóa Cự viên ba đầu sáu tay, sáu khẩu kim nhận.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1846
+  },
+  {
+   "name": "bí thuật của Xa Kỵ Cung",
+   "type": "bí thuật",
+   "levels": "",
+   "effects": "Dùng để cướp Tử ngôn đỉnh từ hóa thân Huyết quang.",
+   "owner": "Hàn Lập",
+   "first_chapter": 1848
+  },
+  {
+   "name": "Cự ma biến thân của Huyết Quang thánh tổ",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Hóa người khổng lồ tám đầu quỷ, bốn cánh, ngưng huyết côn từ huyết hải.",
+   "owner": "Huyết Quang thánh tổ (hóa thân)",
+   "first_chapter": 1846
+  }
+ ],
+ "realms": [
+  {
+   "name": "Đại Thừa",
+   "path": "tu tiên",
+   "description": "Cảnh giới của Huyết Quang thánh tổ bản thể.",
+   "first_chapter": 1846
+  },
+  {
+   "name": "Hợp Thể",
+   "path": "tu tiên",
+   "description": "Hàn Lập đang ở Hợp Thể Trung Kỳ; Thiên Thiền, Vũ Khiếu Thiên cũng Hợp Thể Trung Kỳ.",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Hóa Thần",
+   "path": "tu tiên",
+   "description": "Cảnh giới của năm tu sĩ vây Hứa Thiên Vũ, Giản Phi Thiên (đại thành) và hai Ma tộc cầm đầu (trung kỳ).",
+   "first_chapter": 1849
+  },
+  {
+   "name": "Luyện Hư",
+   "path": "tu tiên",
+   "description": "Giản Phi Thiên cho rằng tu sĩ Luyện Hư không thể giết nhiều Ma tộc như vậy.",
+   "first_chapter": 1851
+  },
+  {
+   "name": "Nguyên Anh",
+   "path": "tu tiên",
+   "description": "Cảnh giới của đồ đệ Giản Phi Thiên và Ma tộc yếu nhất.",
+   "first_chapter": 1850
+  },
+  {
+   "name": "Kết Đan",
+   "path": "tu tiên",
+   "description": "Phần lớn môn nhân Thiên Mã môn.",
+   "first_chapter": 1850
+  },
+  {
+   "name": "Trúc Cơ",
+   "path": "tu tiên",
+   "description": "Cảnh giới của vài thiếu niên Thiên Mã môn.",
+   "first_chapter": 1850
+  }
+ ],
+ "concepts": [
+  {
+   "term": "ma kiếp",
+   "category": "lịch sử",
+   "definition": "Cuộc xâm lấn Linh Giới của Ma tộc, lần này có ý ở lại lâu dài.",
+   "first_chapter": 1849
+  },
+  {
+   "term": "huyền thiên tàn bảo",
+   "category": "thuật ngữ",
+   "definition": "Loại bảo vật tàn khuyết cực mạnh; Thải quang tháp và Tử ngôn đỉnh là hai kiện.",
+   "first_chapter": 1846
+  },
+  {
+   "term": "hóa thân và phân niệm Đại Thừa",
+   "category": "quy tắc",
+   "definition": "Hóa thân giáng xuống Linh Giới pháp lực không bằng bản thể và không mang trọng bảo theo.",
+   "first_chapter": 1846
+  },
+  {
+   "term": "yêu cầu của Thánh đảo với tu sĩ Hợp Thể",
+   "category": "quy tắc",
+   "definition": "Mỗi ngàn năm Thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo, có thể bị giữ lại tu luyện; được giữ bí mật.",
+   "first_chapter": 1851
+  },
+  {
+   "term": "Ma tôn",
+   "category": "thuật ngữ",
+   "definition": "Cấp cao của Ma tộc mà Hàn Lập kiêng kị.",
+   "first_chapter": 1851
+  },
+  {
+   "term": "độn quang",
+   "category": "thuật ngữ",
+   "definition": "Cách phi hành thành luồng sáng của tu sĩ.",
+   "first_chapter": 1848
+  }
+ ],
+ "events": [
+  {
+   "name": "Hàn Lập đánh lui ba hóa thân Huyết Quang thánh tổ",
+   "type": "chiến đấu",
+   "chapter_start": 1846,
+   "chapter_end": 1848,
+   "location": "không trung gần Ỷ Thiên thành",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "đối thủ"
+    },
+    {
+     "name": "Linh khu",
+     "role": "đồng minh"
+    },
+    {
+     "name": "Huyết Quang thánh tổ (hóa thân)",
+     "role": "đối thủ"
+    }
+   ],
+   "cause": "Ma tộc muốn đoạt lại Trấn Ma Tỏa",
+   "outcome": "Ba hóa thân bỏ chạy về Ỷ Thiên thành, Hàn Lập thu Tử ngôn đỉnh",
+   "consequences": [
+    "Tử ngôn đỉnh bị phong ấn",
+    "Vạn kiếm đồ hỏng",
+    "Thải quang tháp mất linh tính"
+   ],
+   "winner": "Hàn Lập",
+   "methods": "Vạn kiếm đồ, Niệm Kiếm Quyết, Cự viên ba đầu sáu tay, huyền thiên tàn nhận",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập thu phục và phong ấn Tử ngôn đỉnh",
+   "type": "thu bảo",
+   "chapter_start": 1848,
+   "chapter_end": 1848,
+   "location": "",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "chủ thể"
+    }
+   ],
+   "cause": "Tử ngôn đỉnh chạy xa nhưng bị huyết văn liên hệ",
+   "outcome": "Phong ấn trong hộp bạch ngọc",
+   "consequences": [
+    "Hàn Lập chưa tế luyện do còn thần niệm lão ma"
+   ],
+   "winner": "",
+   "methods": "huyết văn, kim sắc phù văn, lưới điện vàng",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập đuổi năm tu sĩ và gặp Hứa Thiên Vũ",
+   "type": "gặp gỡ",
+   "chapter_start": 1849,
+   "chapter_end": 1850,
+   "location": "căn nhà cổ của Hứa gia",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Hứa Thiên Vũ",
+     "role": ""
+    },
+    {
+     "name": "Tiểu Thanh",
+     "role": ""
+    }
+   ],
+   "cause": "Hàn Lập tình cờ đi ngang",
+   "outcome": "Hàn Lập biết tình hình Ma tộc và Huyết Linh rồi rời đi",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Huyết Linh lấy Hư hoàng đỉnh",
+   "type": "thu bảo",
+   "chapter_start": 1850,
+   "chapter_end": 1850,
+   "location": "động quật",
+   "participants": [
+    {
+     "name": "Huyết Linh",
+     "role": "chủ thể"
+    }
+   ],
+   "cause": "Bản thể để lại di vật từ trước",
+   "outcome": "Lấy được Hư hoàng đỉnh và phá hủy đại sảnh",
+   "consequences": [
+    "Huyết Linh quay về chỗ Hứa Thiên Vũ"
+   ],
+   "winner": "",
+   "methods": "Hư thiên đỉnh, băng nhận, huyết sắc lôi hỏa",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập giết hơn trăm Ma tộc cứu Thiên Mã môn",
+   "type": "chiến đấu",
+   "chapter_start": 1850,
+   "chapter_end": 1851,
+   "location": "bầu trời phía trên",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "cứu viện"
+    },
+    {
+     "name": "Giản Phi Thiên",
+     "role": "được cứu"
+    },
+    {
+     "name": "hai ma tộc cầm đầu (Hóa Thần trung kỳ)",
+     "role": "đối thủ"
+    }
+   ],
+   "cause": "Ma tộc vây công môn nhân Thiên Mã môn",
+   "outcome": "Toàn bộ Ma tộc bị kiếm quang giảo nát",
+   "consequences": [
+    "Thiên Mã môn đi về phía tây"
+   ],
+   "winner": "Hàn Lập",
+   "methods": "kiếm quang xanh",
+   "time_marker": "một tháng sau",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập gặp Thiên Thiền và Hắc Vũ thượng nhân",
+   "type": "gặp gỡ",
+   "chapter_start": 1851,
+   "chapter_end": 1851,
+   "location": "Hoàng tuyền địa hỏa",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Thiên Thiền",
+     "role": ""
+    },
+    {
+     "name": "Vũ Khiếu Thiên",
+     "role": ""
+    }
+   ],
+   "cause": "Hàn Lập đến tìm Hoàng tuyền địa hỏa",
+   "outcome": "Trao đổi về Thánh đảo và Thiên Uyên thành, Hàn Lập đang hỏi lý do họ ở đây",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "nửa tháng sau",
+   "open_at_start": false,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Vạn kiếm đồ",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "bị hỏng",
+   "chapter": 1848,
+   "note": "",
+   "quote": "đối với kiện vạn kiếm đồ bị hỏng cũng hơi đau lòng",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Cửu cung thiên kiền phù",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "vỡ tan",
+   "chapter": 1847,
+   "note": "",
+   "quote": "Chỉ trong chớp mắt bộ Cửu cung thiên kiền phù bị vỡ tan không còn một mảnh.",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Thải quang tháp",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "nguyên vẹn",
+   "new_value": "mất một phần linh tính",
+   "chapter": 1847,
+   "note": "không dùng được không gian thần thông",
+   "quote": "Thải quang tháp đã bị tổn thất một ít linh tính",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Tử ngôn đỉnh",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "Huyết Quang thánh tổ (hóa thân)",
+   "new_value": "Hàn Lập",
+   "chapter": 1848,
+   "note": "cướp bằng bí thuật Xa Kỵ Cung rồi thu phục bằng huyết văn",
+   "quote": "dùng bí thuật của Xa Kỵ Cung mà cướp đoạt trong tay tên hóa thân Huyết quang thánh tổ",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Tử ngôn đỉnh",
+   "entity_type": "item",
+   "attribute": "status",
+   "old_value": "tự do",
+   "new_value": "bị phong ấn trong hộp bạch ngọc",
+   "chapter": 1848,
+   "note": "",
+   "quote": "Hàn lập vậy mà đem tiểu đỉnh nhất thời phong ấn lại.",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Cự ma (hóa thân Huyết Quang thánh tổ)",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "tám đầu quỷ",
+   "new_value": "bị chém đầu, mọc đầu mới, mất một đầu quỷ",
+   "chapter": 1847,
+   "note": "",
+   "quote": "Ma này thế nhưng bị Hàn Lập đem một kiếm chém bay thủ cấp.",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Linh khu",
+   "entity_type": "character",
+   "attribute": "location",
+   "old_value": "bên ngoài",
+   "new_value": "nhập vào thân thể Hàn Lập",
+   "chapter": 1848,
+   "note": "",
+   "quote": "Linh khu liền hoá thành một đạo xanh mờ tiến nhập vào trong thân thể hắn.",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Hợp Thể Trung Kỳ",
+   "chapter": 1849,
+   "note": "vừa tiến cấp không lâu trước ma kiếp",
+   "quote": "hắn vừa lần nữa lên cấp đã là Hợp Thể Trung Kỳ tồn tại",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "affiliation",
+   "old_value": "",
+   "new_value": "khách khanh Thiên Uyên thành",
+   "chapter": 1851,
+   "note": "",
+   "quote": "xem như là thân phận khách khanh",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hứa gia",
+   "entity_type": "faction",
+   "attribute": "location",
+   "old_value": "Hứa gia cũ",
+   "new_value": "Trấn Hoàng Thành",
+   "chapter": 1849,
+   "note": "dời trước ma kiếp",
+   "quote": "chúng ta Hứa gia đích xác trước lúc ma cướp đến liền dời đến nơi Thánh Hoàng trấn thủ",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hư hoàng đỉnh",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "",
+   "new_value": "Huyết Linh",
+   "chapter": 1850,
+   "note": "lấy từ thạch bàn trong đại sảnh",
+   "quote": "Một đoàn thanh quang bay lên không bay tới, dễ dàng thu vào trong tay.",
+   "kind": "explicit"
+  },
+  {
+   "entity": "hơn trăm Ma tộc tinh nhuệ",
+   "entity_type": "faction",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "bị giết sạch",
+   "chapter": 1851,
+   "note": "",
+   "quote": "Sau khi huyết vụ tan hết tất cả ma tộc cũng đều không còn sót lại chút gì!",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Huyết Quang thánh tổ (hóa thân)",
+   "entity_type": "character",
+   "attribute": "location",
+   "old_value": "chiến trường",
+   "new_value": "Ỷ Thiên thành, rời đi bằng truyền tống trận",
+   "chapter": 1848,
+   "note": "",
+   "quote": "Lập tức đem chỗ truyền tống trận đến thánh tộc đại quân gần nhất mở ra",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hứa Thiên Vũ",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "bị truy đuổi",
+   "new_value": "được Hàn Lập giải vây",
+   "chapter": 1849,
+   "note": "",
+   "quote": "Đa tạ tiền bối xuất thủ tương trợ",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Linh khu",
+   "start_chapter": 1846,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Hàn lập đụng cảnh này liền không do dự đem thần niệm hướng Linh khu",
+   "kind": "inferred"
+  },
+  {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Tử ngôn đỉnh",
+   "start_chapter": 1848,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Hàn lập vậy mà đem tiểu đỉnh nhất thời phong ấn lại.",
+   "kind": "explicit"
+  },
+  {
+   "source": "Huyết Linh",
+   "relation": "chủ sở hữu",
+   "target": "Hư hoàng đỉnh",
+   "start_chapter": 1850,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Hư hoàng đỉnh này công hiệu còn hơn xa hai đỉnh trước",
+   "kind": "explicit"
+  },
+  {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "Huyết Quang thánh tổ (hóa thân)",
+   "start_chapter": 1846,
+   "end_chapter": null,
+   "note": "",
+   "quote": "lão phu nhất định phải đem ngươi trừu hồn luyện phách để báo thù này",
+   "kind": "explicit"
+  },
+  {
+   "source": "Hứa Thiên Vũ",
+   "relation": "khác",
+   "target": "Tiểu Thanh",
+   "start_chapter": 1849,
+   "end_chapter": null,
+   "note": "cô cháu",
+   "quote": "Tiểu Thanh là một đứa cháu gái của tại hạ",
+   "kind": "explicit"
+  },
+  {
+   "source": "Hứa Thiên Vũ",
+   "relation": "thành viên",
+   "target": "Hứa thế gia",
+   "start_chapter": 1849,
+   "end_chapter": null,
+   "note": "",
+   "quote": "rõ ràng là người của Hứa thế gia, Hứa thiên vũ",
+   "kind": "explicit"
+  },
+  {
+   "source": "Giản Phi Thiên",
+   "relation": "thành viên",
+   "target": "Thiên Mã môn",
+   "start_chapter": 1851,
+   "end_chapter": null,
+   "note": "",
+   "quote": "vãn bối thiên mã môn Giản Phi Thiên",
+   "kind": "explicit"
+  },
+  {
+   "source": "Giản Phi Thiên",
+   "relation": "sư phụ",
+   "target": "nguyên anh kỳ nam tử (đồ đệ Giản Phi Thiên)",
+   "start_chapter": 1851,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Sư phó, lão nhân gia người đã biết là vị tiền bối nào",
+   "kind": "explicit"
+  },
+  {
+   "source": "Thiên Thiền",
+   "relation": "thành viên",
+   "target": "Thánh hoàng",
+   "start_chapter": 1851,
+   "end_chapter": null,
+   "note": "một trong hai đại thủ hạ",
+   "quote": "một trong hai đại thủ hạ dưới trướng thánh hoàng thiên thiền đại sư",
+   "kind": "explicit"
+  },
+  {
+   "source": "Huyết Linh",
+   "relation": "khác",
+   "target": "Băng Phách",
+   "start_chapter": 1850,
+   "end_chapter": null,
+   "note": "huyết hồn hóa thân",
+   "quote": "băng phách tiên tử huyết hồn biến thành huyết linh hóa thân",
+   "kind": "explicit"
+  },
+  {
+   "source": "Hàn Lập",
+   "relation": "đồng minh",
+   "target": "Huyết Linh",
+   "start_chapter": 1849,
+   "end_chapter": null,
+   "note": "gọi đạo hữu, từng đưa về Hứa gia",
+   "quote": "Huyết Linh đạo hữu sau khi gặp phải ma tộc, hẳn là không có sao chứ!",
+   "kind": "inferred"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Hàn Lập tìm Hoàng tuyền địa hỏa",
+   "type": "mục tiêu",
+   "description": "Hàn Lập muốn lấy Hoàng tuyền địa hỏa nhân hỗn độn nhị khí, tuân theo lời Xa Kỵ Cung nhưng có phòng bị; đến nơi gặp Thiên Thiền và Hắc Vũ.",
+   "opened_chapter": 1848,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Huyết Quang thánh tổ thề báo thù",
+   "type": "mối thù",
+   "description": "Hóa thân hứa sẽ trừu hồn luyện phách Hàn Lập lần sau; có thể hợp cùng đại quân Ma tộc.",
+   "opened_chapter": 1848,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Tử ngôn đỉnh còn thần niệm lão ma",
+   "type": "bí ẩn",
+   "description": "Hàn Lập chưa tế luyện Tử ngôn đỉnh vì còn thần niệm của Huyết Quang thánh tổ.",
+   "opened_chapter": 1848,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Việc bí mật của Hứa gia và Băng Phách tổ tiên trở về",
+   "type": "bí ẩn",
+   "description": "Huyết Linh và nhóm Hứa Thiên Vũ làm việc liên quan đến việc Băng Phách tổ tiên có thể trở về; Huyết Linh định tới Lôi minh đại lục.",
+   "opened_chapter": 1850,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Ma tộc muốn chiếm lâu dài Linh Giới",
+   "type": "khác",
+   "description": "Ma tộc chiếm thành, nô dịch phàm nhân, có thể nhắm cả yêu tộc, Mộc tộc, Dạ Xoa.",
+   "opened_chapter": 1849,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Lời mời lên Thánh đảo",
+   "type": "phục bút",
+   "description": "Hàn Lập nghe thánh đảo mời tu sĩ mới tiến giai Hợp Thể lên đảo, bị hoãn do ma kiếp.",
+   "opened_chapter": 1851,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
 }

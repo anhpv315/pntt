@@ -842,11 +842,11 @@
     "mọi người vào không gian bên trong"
    ],
    "winner": "",
-   "meth": "kiếm bạc, bàn tay tím, hỏa diễm bạc",
    "time_marker": "",
    "open_at_start": true,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "kiếm bạc, bàn tay tím, hỏa diễm bạc"
   },
   {
    "name": "Giải phong ấn bằng hai đỉnh",
@@ -870,11 +870,11 @@
     "Huyết Phách bị phản phệ"
    ],
    "winner": "",
-   "meth": "Hư Thiên đỉnh, Hư Hoàng đỉnh, pháp tướng",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "Hư Thiên đỉnh, Hư Hoàng đỉnh, pháp tướng"
   },
   {
    "name": "Hàn Lập phá rừng và vườn hoa",
@@ -894,11 +894,11 @@
     "Tới hồ đỏ thẫm"
    ],
    "winner": "Hàn Lập",
-   "meth": "Tịch Tà thần lôi",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "Tịch Tà thần lôi"
   },
   {
    "name": "Tiêu Minh phá mắt trận",
@@ -926,11 +926,11 @@
     "Ba người đi tiếp"
    ],
    "winner": "",
-   "meth": "Cửu Mục Huyết Thiềm, trận bàn",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "Cửu Mục Huyết Thiềm, trận bàn"
   },
   {
    "name": "Huyết Ảnh đánh Huyết Hợp ngũ tử",
@@ -952,11 +952,11 @@
    "outcome": "Giao chiến ngang tài",
    "consequences": [],
    "winner": "",
-   "meth": "huyết quang, quang kiếm bạch cốt",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "huyết quang, quang kiếm bạch cốt"
   },
   {
    "name": "Xích Lôi lão tổ vào Thiên Đỉnh cung",
@@ -976,11 +976,11 @@
     "Mọi người nhận ra là Xích Lôi"
    ],
    "winner": "",
-   "meth": "",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": ""
   },
   {
    "name": "Xích Lôi lão tổ cướp Huyết Phách",
@@ -1008,11 +1008,11 @@
     "Kim Nhi lấy túi trữ vật"
    ],
    "winner": "Kim Nhi",
-   "meth": "kim ti, kiếm quang, nuốt Huyết Mang Xà",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "kim ti, kiếm quang, nuốt Huyết Mang Xà"
   },
   {
    "name": "Huyết Cốt môn bày pháp trận",
@@ -1034,11 +1034,11 @@
    "outcome": "Trận đã bày",
    "consequences": [],
    "winner": "",
-   "meth": "",
    "time_marker": "mười ngày sau",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": ""
   },
   {
    "name": "Hàn Lập hóa cự viên đánh ba lão giả",
@@ -1060,11 +1060,11 @@
    "outcome": "Chưa phân thắng thua",
    "consequences": [],
    "winner": "",
-   "meth": "cự chưởng",
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": true,
-   "kind": "explicit"
+   "kind": "explicit",
+   "methods": "cự chưởng"
   }
  ],
  "state_changes": [

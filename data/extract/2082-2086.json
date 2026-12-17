@@ -803,11 +803,11 @@
    "outcome": "Tử Ngôn Đỉnh vỡ nhưng Hàn Lập thoát",
    "consequences": "Tử Ngôn Đỉnh vỡ",
    "winner": "",
-   "methods": "",
-   "time_marker": "chữ phong, Tử Ngôn Đỉnh, pháp tướng, Kim Mao Cự Viên",
+   "methods": "chữ phong, Tử Ngôn Đỉnh, pháp tướng, Kim Mao Cự Viên",
+   "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": ""
+   "kind": "explicit"
   },
   {
    "name": "Ba người cố thoát khỏi Khốn Linh Cốc",
@@ -829,11 +829,11 @@
    "outcome": "Cấm chế quang mạc xanh chặn đường",
    "consequences": "Bị kẹt lại",
    "winner": "",
-   "methods": "",
-   "time_marker": "độn quang, thuấn di",
+   "methods": "độn quang, thuấn di",
+   "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": ""
+   "kind": "explicit"
   },
   {
    "name": "Linh Vương hiện hư ảnh đàm phán",
@@ -863,7 +863,7 @@
    "time_marker": "",
    "open_at_start": false,
    "open_at_end": false,
-   "kind": ""
+   "kind": "explicit"
   },
   {
    "name": "Nguyên Yểm giết Bạch Thích và hư ảnh Linh Vương",
