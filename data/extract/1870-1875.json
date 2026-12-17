@@ -1,1751 +1,1996 @@
 {
- "batch": "1870-1875",
- "chapters": [
-  {
-   "seq": 1870,
-   "title": "Hoa thụ tái hiện",
-   "summary": "Hàn Lập gặp Lôi Vân Tử, cả hai bị Đại Thừa/ma đuổi giết, bàn Song Trọng Lôi Trận. Hoa thụ phá lôi trận, hai kẻ truy đuổi hiện thân.",
-   "key_points": [
-    "Lôi Vân Tử Hợp Thể Sơ Kỳ",
-    "Hàn Lập Hợp Thể Trung Kỳ",
-    "lôi trận bị hoa thụ phá"
-   ],
-   "time_marker": "mấy trăm năm không gặp"
-  },
-  {
-   "seq": 1871,
-   "title": "Ma Dơi",
-   "summary": "Hàn Lập đổi Kình Thiên Cự Thuyền với Lũng gia lão tổ, về Thiên Uyên Thành giao cho đệ tử. Ma chướng bạo mở, Ma Dơi xuất hiện.",
-   "key_points": [
-    "Kình Thiên Cự Thuyền",
-    "Lũng gia mười ba thế gia",
-    "ma chướng bạo mở"
-   ],
-   "time_marker": "hơn hai tháng sau"
-  },
-  {
-   "seq": 1872,
-   "title": "Thiếu niên cùng cự hán",
-   "summary": "Bức Liệt giết Thiên Vệ Kim đạo hữu, Trần huynh thoát. Gặp Mông Man của Lôi Ngưu tộc, đặt cược ba ngày.",
-   "key_points": [
-    "Bức Liệt",
-    "Mông Man",
-    "ba ngày"
-   ],
-   "time_marker": "ba ngày sau (cược)"
-  },
-  {
-   "seq": 1873,
-   "title": "Quần ma sơ hiện",
-   "summary": "Ma thú Huyết Bức, Lôi Ngưu, Tam Nhãn Ma Mãng, ma trùng tràn ra; cự tháp Ma tộc giáng xuống.",
-   "key_points": [
-    "Vệ huynh",
-    "Hồn Châu",
-    "cự tháp tam giác"
-   ],
-   "time_marker": ""
-  },
-  {
-   "seq": 1874,
-   "title": "Ma triều mãnh liệt",
-   "summary": "Thạch Ma xây thành, Huyết Quang Thánh Tổ hiện thân trên tế đàn, ra lệnh; cảnh chiến ở các nơi khác.",
-   "key_points": [
-    "Huyết Quang Thánh Tổ",
-    "Thạch Ma",
-    "bảy ngày"
-   ],
-   "time_marker": "ba ngày, bảy ngày sau"
-  },
-  {
-   "seq": 1875,
-   "title": "Ma tới dưới thành",
-   "summary": "Thú biển nuốt ma thú; Hàn Lập tế luyện Kim Hồ Lô, Vạn Kiếm Đồ; Hải Đại Thiếu báo Ma tộc tới thành, Hàn Lập tới tường thành.",
-   "key_points": [
-    "phi kiếm ngũ hành",
-    "Vạn Kiếm Đồ",
-    "Quan Thiên Thai"
-   ],
-   "time_marker": ""
-  }
- ],
- "boundary": {
-  "opens_mid_scene": true,
-  "opening_note": "Hàn Lập đã bị đuổi giết, vừa gặp Lôi Vân Tử",
-  "ends_mid_scene": true,
-  "ending_note": "Hàn Lập tới Thiên Uyên Thành, Ma tộc tấn công sắp bắt đầu"
- },
- "characters": [
-  {
-   "name": "Hàn Lập",
-   "aliases": [],
-   "gender": "nam",
-   "race": "Nhân tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Tu sĩ nhân tộc, Hợp Thể Trung Kỳ, bị cổ ma đuổi giết, pháp lực khô kiệt; sau về Thiên Uyên Thành bế quan, tế luyện Vạn Kiếm Đồ và bộ phi kiếm ngũ hành.",
-   "identity_hints": [
-    "gọi Lôi Vân Tử là Lôi huynh",
-    "sư tôn của Hải Đại Thiếu",
-    "có Phá Diệt Pháp Mục"
-   ],
-   "named": true,
-   "first_chapter": 1870
-  },
-  {
-   "name": "Lôi Vân Tử",
-   "aliases": [
-    "Lôi huynh",
-    "đại hán tóc đỏ"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đại hán tóc đỏ, Hợp Thể Sơ Kỳ, thiếu chủ một tộc, có ngũ lôi chi thể, từng gặp Hàn Lập ở dị tộc; đang bị hai kẻ đuổi giết.",
-   "identity_hints": [
-    "trung niên tóc đỏ râu quai nón, cánh đỏ lôi điện",
-    "thông thạo lôi trận"
-   ],
-   "named": true,
-   "first_chapter": 1870
-  },
-  {
-   "name": "nữ tử váy trắng (truy binh của Lôi Vân Tử)",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Nữ tử dung mạo vô song, đứng trên đóa cự hoa hồng nhạt, hiện ra từ hư ảnh hoa thụ; Hàn Lập cho rằng là Đại Thừa Kỳ hoặc hóa thân của Đại Thừa Kỳ.",
-   "identity_hints": [
-    "hoa thụ hồng trăm trượng, hương thơm, khắc chế lôi điện"
-   ],
-   "named": false,
-   "first_chapter": 1870
-  },
-  {
-   "name": "nam tử xấu xí mặc trường bào",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Kẻ đuổi giết Lôi Vân Tử, hiện ra gần hoa thụ, ánh mắt hung dữ.",
-   "identity_hints": [
-    "đi cùng nữ tử váy trắng"
-   ],
-   "named": false,
-   "first_chapter": 1870
-  },
-  {
-   "name": "Thánh tổ cổ ma",
-   "aliases": [],
-   "gender": "",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thánh tổ ma tộc; Hàn Lập nói các hóa thân của họ đang đuổi giết mình (chỉ được nhắc đến).",
-   "identity_hints": [
-    "hóa thân có thần thông Hợp Thể Hậu Kỳ"
-   ],
-   "named": false,
-   "first_chapter": 1870
-  },
-  {
-   "name": "Lũng gia lão tổ",
-   "aliases": [
-    "Lũng huynh"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Lão tổ Lũng gia, tu sĩ Hợp Thể, thu nạp mười ba thế gia lập cứ điểm, hẹn cùng Hàn Lập vào Ma giới.",
-   "identity_hints": [
-    "nhận linh nhũ và vòng tay trữ vật của Hàn Lập",
-    "đang luyện một lò đan dược"
-   ],
-   "named": true,
-   "first_chapter": 1871
-  },
-  {
-   "name": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
-   "aliases": [
-    "Hắc bào nam tử"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thái Thượng Trưởng Lão khác của Lũng gia, mới luyện thần thông ẩn thân, hợp tác với Lũng gia lão tổ.",
-   "identity_hints": [
-    "bị Hàn Lập phát hiện dù ẩn thân"
-   ],
-   "named": false,
-   "first_chapter": 1871
-  },
-  {
-   "name": "Hải Đại Thiếu",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử của Hàn Lập, trông coi môn hạ ở tòa tháp tại Thiên Uyên Thành, Nguyên Anh kỳ (cùng đám đệ tử).",
-   "identity_hints": [
-    "gọi Hàn Lập là sư tôn"
-   ],
-   "named": true,
-   "first_chapter": 1871
-  },
-  {
-   "name": "Trần huynh",
-   "aliases": [
-    "lão giả thấp bé"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Lão giả thấp bé, tu sĩ Luyện Hư kỳ, Thiên Vệ giáp vàng canh gác ma chướng; chạy thoát bằng truyền tống.",
-   "identity_hints": [
-    "đồng đội của Kim đạo hữu"
-   ],
-   "named": true,
-   "first_chapter": 1871
-  },
-  {
-   "name": "Kim đạo hữu",
-   "aliases": [
-    "kim giáp đại hán"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đại hán kim giáp Thiên Vệ, Luyện Hư kỳ, bị Bức Liệt giết.",
-   "identity_hints": [
-    "dùng hơn mười tiểu kiếm bạc làm bổn mạng pháp bảo"
-   ],
-   "named": true,
-   "first_chapter": 1871
-  },
-  {
-   "name": "Bức Liệt",
-   "aliases": [
-    "Bức tôn giả",
-    "thiếu niên xấu xí",
-    "Đại thống lĩnh"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc (Huyết Bức nhất tộc)",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thiếu niên Ma tộc Huyết Bức, cánh dơi, tự xưng bản tôn giả, Đại thống lĩnh của năm Cự Bức; giết kim giáp đại hán nhưng để lão giả thoát.",
-   "identity_hints": [
-    "mắt xanh biếc, cánh dơi lớn hơn thân"
-   ],
-   "named": true,
-   "first_chapter": 1872
-  },
-  {
-   "name": "Mông Man",
-   "aliases": [
-    "Ngưu đầu cự hán",
-    "Mông mỗ"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc (Lôi Ngưu tộc)",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Cự hán đầu trâu cao năm sáu trượng của Lôi Ngưu tộc, da xanh, đặt cược với Bức Liệt xem tộc nào giết nhiều nhân tộc hơn.",
-   "identity_hints": [
-    "thổi tù và vàng, hóa thành cây đại thụ"
-   ],
-   "named": true,
-   "first_chapter": 1872
-  },
-  {
-   "name": "Vệ huynh (thanh giáp Ma tộc)",
-   "aliases": [
-    "thanh giáp Ma tộc"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Ma tộc cao cấp mang mặt nạ đen, mặc thanh giáp, chủ nhân bổn mạng thần mãng và đàn Tam Nhãn Ma Mãng.",
-   "identity_hints": [
-    "được Hồn Châu gọi là Vệ huynh"
-   ],
-   "named": true,
-   "first_chapter": 1873
-  },
-  {
-   "name": "Hồn Châu",
-   "aliases": [
-    "Ấu đồng",
-    "tiểu nhân ba tấc"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Ấu đồng ba tấc tự xưng bổn vương, cưỡi quái trùng bọ ngựa tím, chỉ huy bảy tám chục vạn ma trùng.",
-   "identity_hints": [
-    "bím tóc, đạo bào lục nhạt, ba tiểu kiếm vàng trên vai"
-   ],
-   "named": true,
-   "first_chapter": 1873
-  },
-  {
-   "name": "Sa huynh",
-   "aliases": [
-    "lão giả tóc đỏ mũi ưng"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc (phi thăng từ Nhân giới)",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Lão giả tóc đỏ mũi ưng, tu sĩ phi thăng từ Nhân giới lên Chân Ma giới, thuộc Ma tộc.",
-   "identity_hints": [
-    "nói chuyện với Tam Dương"
-   ],
-   "named": true,
-   "first_chapter": 1874
-  },
-  {
-   "name": "Tam Dương",
-   "aliases": [
-    "lão giả áo ma bào đen"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Lão giả áo ma bào đen, đai vàng, đồng bạn của Sa huynh, cũng phi thăng từ Nhân giới.",
-   "identity_hints": [
-    "lưng đeo đai kim sắc"
-   ],
-   "named": true,
-   "first_chapter": 1874
-  },
-  {
-   "name": "Huyết Quang Thánh Tổ",
-   "aliases": [
-    "Huyết ảnh",
-    "Huyết quang lão tổ"
-   ],
-   "gender": "nam",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thánh tổ Ma tộc hiện trên tế đàn, ra lệnh xây ba Thánh thành khác và tiến đánh cứ điểm nhân loại lớn nhất, gần nhất sau bảy ngày.",
-   "identity_hints": [
-    "cầm Ô trượng đầu quỷ"
-   ],
-   "named": true,
-   "first_chapter": 1874
-  },
-  {
-   "name": "đạo sĩ ngoài Thiên Nguyên Thánh thành",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đạo sĩ thao túng gương đồng, cùng tăng nhân chạy về Thiên Nguyên Hoàng Thành trước cao giai Ma tộc.",
-   "identity_hints": [
-    "đi cùng một tăng nhân"
-   ],
-   "named": false,
-   "first_chapter": 1874
-  },
-  {
-   "name": "tăng nhân ngoài Thiên Nguyên Thánh thành",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Tăng nhân thao túng bát tròn cùng đạo sĩ.",
-   "identity_hints": [
-    "đi cùng đạo sĩ"
-   ],
-   "named": false,
-   "first_chapter": 1874
-  },
-  {
-   "name": "Linh Hoàng mới nhậm chức",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Linh Hoàng mới nhậm chức, gần địa phận có vùng ma chướng cực lớn (chỉ được nhắc đến).",
-   "identity_hints": [
-    "nghe nói"
-   ],
-   "named": false,
-   "first_chapter": 1871
-  },
-  {
-   "name": "người nhân tộc đang canh vùng thú chiến (Hóa Hình Yêu tộc)",
-   "aliases": [],
-   "gender": "",
-   "race": "Yêu tộc/Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Một số Yêu tộc Hóa Hình cùng cao giai Ma tộc đứng xem đại chiến, kiềm chế lẫn nhau.",
-   "identity_hints": [
-    "cách chiến đoàn hơn nghìn dặm"
-   ],
-   "named": false,
-   "first_chapter": 1875
-  },
-  {
-   "name": "bóng người cao lớn trên tháp cự đảo",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Bóng người lạnh lùng quan sát thủy thú nuốt ma thú.",
-   "identity_hints": [
-    "trên tòa tháp ở cự đảo ngoài biển"
-   ],
-   "named": false,
-   "first_chapter": 1875
-  }
- ],
- "creatures": [
-  {
-   "name": "Ma Dơi",
-   "type": "khác",
-   "description": "Dơi ma dài hơn trượng, lông đỏ như máu, một sừng đen trên đầu; ma thú xuất hiện từ ma chướng.",
-   "abilities": "Gào sóng âm làm hư không dao động",
-   "owner": "",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Huyết Ma Dơi (Ngũ Bức)",
-   "type": "khác",
-   "description": "Năm Cự Bức hình thể to lớn, cánh dài hơn mười trượng, tuân lệnh Bức Liệt.",
-   "abilities": "Tốc độ cao",
-   "owner": "Bức Liệt",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Huyết Bức",
-   "type": "khác",
-   "description": "Ma thú dơi của Huyết Bức nhất tộc, số lượng rất lớn, chia hơn mười đội mỗi đội trên vạn con.",
-   "abilities": "Bay nhanh, quét sạch tu sĩ",
-   "owner": "Bức Liệt",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Lôi Ngưu",
-   "type": "khác",
-   "description": "Cự ngưu xanh có hoa văn bạc, số lượng hàng nghìn, theo Mông Man; có con dài tới mười trượng.",
-   "abilities": "",
-   "owner": "Mông Man",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Tam Nhãn Ma Mãng",
-   "type": "khác",
-   "description": "Đàn mãng xà đen có mắt đỏ giữa trán, dài hai ba chục tới trăm trượng, năm sáu ngàn con.",
-   "abilities": "Độn thổ",
-   "owner": "Vệ huynh (thanh giáp Ma tộc)",
-   "first_chapter": 1873
-  },
-  {
-   "name": "bổn mạng thần mãng của Vệ huynh",
-   "type": "linh thú",
-   "description": "Ma mãng lớn nhất hơn ba trăm trượng, tiến giai ngang thánh giai sơ kỳ, mọc hai sừng đỏ và cánh xanh.",
-   "abilities": "Biến hình mọc sừng và cánh",
-   "owner": "Vệ huynh (thanh giáp Ma tộc)",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Quái trùng bọ ngựa tím (thú cưỡi của Hồn Châu)",
-   "type": "linh trùng",
-   "description": "Quái trùng hơn hai trượng, phủ gai tua tím, chân trước như lưỡi dao.",
-   "abilities": "",
-   "owner": "Hồn Châu",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Ma trùng",
-   "type": "linh trùng",
-   "description": "Đàn ma trùng giống bọ ngựa nhỏ hơn, cánh tím ngắn, khoảng bảy tám chục vạn.",
-   "abilities": "",
-   "owner": "Hồn Châu",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Thạch Ma",
-   "type": "khác",
-   "description": "Ma vật da xám trắng như đá, bốn tay, cao hơn mười trượng, mỗi tháp hàng ngàn con.",
-   "abilities": "Hóa đất thành đá, độn thổ, xây tường thành",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "quỷ ảnh",
-   "type": "khác",
-   "description": "Bóng ma vô hình bị hắc khí bao phủ, dán vào tường thành khắc pháp trận.",
-   "abilities": "Khắc pháp trận giống nhau lên tường",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "ma vật đầu rắn thân ngựa",
-   "type": "khác",
-   "description": "Ma vật bị đạo sĩ và tăng nhân đánh chết ngoài Thiên Nguyên Thánh thành.",
-   "abilities": "",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Sói u âm",
-   "type": "yêu thú",
-   "description": "Bầy cự lang mười vạn con, yêu thú cấp thấp, mắt xanh, thân dài mấy trượng.",
-   "abilities": "",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Ma sư lam",
-   "type": "khác",
-   "description": "Đàn ma sư xanh nhạt khoảng vạn con, sừng ngắn đen.",
-   "abilities": "Phun hỏa cầu, nhũ băng",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Bạch ưng",
-   "type": "yêu thú",
-   "description": "Mấy ngàn ưng trắng khổng lồ chiến đấu trên không.",
-   "abilities": "Cương trảo, ngân hồ lôi minh",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Song đầu phi xà",
-   "type": "yêu thú",
-   "description": "Rắn bay hai đầu.",
-   "abilities": "Phun nọc độc",
-   "owner": "",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Thú khổng lồ xanh dưới đáy biển",
-   "type": "yêu thú",
-   "description": "Thú vạn trượng phủ rong biển và đá vụn, hút nuốt hàng nghìn ma thú.",
-   "abilities": "Hút lam sắc quang hà thành lốc",
-   "owner": "",
-   "first_chapter": 1875
-  }
- ],
- "locations": [
-  {
-   "name": "Thiên Uyên Thành",
-   "type": "thành",
-   "parent": "",
-   "description": "Thành nhân tộc có truyền tống pháp trận; có tháp cao Hàn Lập bế quan, Trưởng Lão Hội, Quan Thiên Thai, tường thành tế đàn.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "man hoang",
-   "type": "vùng đất",
-   "parent": "",
-   "description": "Vùng Hàn Lập chạy lạc tới khi bị đuổi giết.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Ma giới",
-   "type": "giới",
-   "parent": "",
-   "description": "Nơi Hàn Lập và Lũng gia lão tổ hẹn cùng tiến vào.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Linh Giới",
-   "type": "giới",
-   "parent": "",
-   "description": "Giới bị Ma tộc phá giới xâm nhập.",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Chân Ma giới",
-   "type": "giới",
-   "parent": "",
-   "description": "Nơi tu sĩ Nhân giới phi thăng thành Ma tộc.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "tòa đại thành của Lũng gia",
-   "type": "thành",
-   "parent": "",
-   "description": "Cứ điểm do Lũng gia lão tổ kiến tạo từ lực lượng mười ba thế gia, không kém Hoàng Thành.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Hoàng Thành",
-   "type": "thành",
-   "parent": "",
-   "description": "Thành được so sánh về phòng thủ.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Thiên Nguyên Thánh thành",
-   "type": "thành",
-   "parent": "",
-   "description": "Thành nhân tộc; ngoài ngàn dặm có tăng đạo chiến đấu.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Thiên Nguyên Hoàng Thành",
-   "type": "thành",
-   "parent": "",
-   "description": "Nơi tăng đạo chạy về.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Quảng Hàn Giới",
-   "type": "cấm địa",
-   "parent": "",
-   "description": "Cấm địa nơi Hàn Lập thu được Kim Hồ Lô.",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Quan Thiên Thai",
-   "type": "đài",
-   "parent": "Thiên Uyên Thành",
-   "description": "Nơi Trưởng Lão Hội mời Hàn Lập đến.",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Chân tiên giới",
-   "type": "giới",
-   "parent": "",
-   "description": "Nguồn gốc kiếm khí trong Vạn Kiếm Đồ.",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Nhân giới",
-   "type": "giới",
-   "parent": "",
-   "description": "Nơi tu sĩ phi thăng từ đó.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Thánh thành của Ma tộc",
-   "type": "thành",
-   "parent": "",
-   "description": "Đại thành Ma tộc dựng dưới ma hải quanh trăm cự tháp, sẽ xây thêm ba Thánh thành.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "tòa thành trì nhân tộc dựa cây đại thụ",
-   "type": "thành",
-   "parent": "",
-   "description": "Thành gần ma chướng lớn nhất, dựng lên theo đại thụ.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "cự đảo ngoài biển",
-   "type": "đảo",
-   "parent": "",
-   "description": "Đảo có thành thị cô độc, bị ma khí bao vây.",
-   "first_chapter": 1875
-  },
-  {
-   "name": "bình nguyên khô vàng của Yêu tộc",
-   "type": "đồng bằng",
-   "parent": "",
-   "description": "Nơi hai đại quân thú chiến.",
-   "first_chapter": 1874
-  }
- ],
- "factions": [
-  {
-   "name": "Nhân tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Đang gặp ma kiếp.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Ma tộc",
-   "type": "chủng tộc",
-   "leader": "Huyết Quang Thánh Tổ",
-   "description": "Ma tộc xâm nhập Linh Giới; còn gọi thánh tộc, Chân Ma tộc.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Linh tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Có Thánh giai.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Yêu tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Cũng có ma chướng.",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Lũng gia",
-   "type": "thế gia",
-   "leader": "Lũng gia lão tổ",
-   "description": "Thế gia thống lĩnh mười ba thế gia.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Trưởng Lão Hội",
-   "type": "tổ chức",
-   "leader": "",
-   "description": "Ban đan dược cho Thiên Vệ, mời Hàn Lập đến Quan Thiên Thai.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Thiên Vệ",
-   "type": "quân đội",
-   "leader": "",
-   "description": "Vệ sĩ giáp vàng canh ma chướng.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Lôi Ngưu nhất tộc",
-   "type": "ma tộc",
-   "leader": "Mông Man",
-   "description": "Nhóm đầu tiên vào Linh Giới cùng Ma Bức tộc theo lệnh thánh tổ.",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Huyết Bức nhất tộc",
-   "type": "ma tộc",
-   "leader": "Bức Liệt",
-   "description": "Ma Bức tộc, tốc độ cao.",
-   "first_chapter": 1872
-  },
-  {
-   "name": "môn hạ đệ tử của Hàn Lập",
-   "type": "môn phái",
-   "leader": "Hàn Lập",
-   "description": "Hải Đại Thiếu và mấy trăm môn nhân Nguyên Anh kỳ.",
-   "first_chapter": 1871
-  }
- ],
- "items": [
-  {
-   "name": "Thông linh khôi lỗi",
-   "type": "khôi lỗi",
-   "grade": "",
-   "effects": "Khôi lỗi hình bạch bào nữ tử, được Hàn Lập thu vào tay áo.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1870
-  },
-  {
-   "name": "phi xa của Hàn Lập",
-   "type": "phi hành",
-   "grade": "",
-   "effects": "Xe bay độn tốc cao, thu vào người.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Kình Thiên Cự Thuyền",
-   "type": "chiến thuyền",
-   "grade": "",
-   "effects": "Chiến thuyền khổng lồ ba cột buồm, cần mấy trăm người điều khiển, nguyên liệu trên một ức linh thạch.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1871
-  },
-  {
-   "name": "linh nhũ",
-   "type": "tài liệu",
-   "grade": "",
-   "effects": "Dùng trao đổi lấy Kình Thiên Cự Thuyền.",
-   "owner": "Lũng gia lão tổ",
-   "first_chapter": 1871
-  },
-  {
-   "name": "vòng tay trữ vật",
-   "type": "trữ vật",
-   "grade": "",
-   "effects": "Lũng gia lão tổ thu lấy trong giao dịch.",
-   "owner": "Lũng gia lão tổ",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Tù Và vàng kim",
-   "type": "nhạc khí",
-   "grade": "",
-   "effects": "Thổi để triệu tập Lôi Ngưu.",
-   "owner": "Mông Man",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Ô trượng đầu quỷ thân giao",
-   "type": "pháp khí",
-   "grade": "",
-   "effects": "Trượng quỷ đầu mắt bạc, tạo ma khí bao phủ thành khôi phục pháp lực.",
-   "owner": "Huyết Quang Thánh Tổ",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Kim Hồ Lô",
-   "type": "pháp khí tiên nhân",
-   "grade": "",
-   "effects": "Chứa năm phi kiếm ngũ hành, thu được ở cấm địa Quảng Hàn Giới.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Vạn Kiếm Đồ",
-   "type": "kiếm đồ",
-   "grade": "",
-   "effects": "Chứa kiếm khí Chân tiên giới, tế luyện mới được nửa, kiếm khí tiêu hao.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Phi kiếm ngũ hành (kim, hoàng, thanh, hồng, lam)",
-   "type": "phi kiếm",
-   "grade": "",
-   "effects": "Năm phi kiếm trong Kim Hồ Lô; hỏa xà, mây mù, thạch kiếm; không dưới Linh bảo bình thường.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "gương đồng và bát tròn của tăng đạo",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Bắn hàng vạn đạo sáng.",
-   "owner": "đạo sĩ và tăng nhân",
-   "first_chapter": 1874
-  },
-  {
-   "name": "tiểu kiếm bạc của kim giáp đại hán",
-   "type": "bổn mạng pháp bảo",
-   "grade": "",
-   "effects": "Hơn mười thanh, bị âm ba phá mất.",
-   "owner": "Kim đạo hữu",
-   "first_chapter": 1872
-  },
-  {
-   "name": "vòng ngũ sắc của lão giả thấp bé",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Hóa ảnh hoàn phòng ngự.",
-   "owner": "Trần huynh",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Kim Chu (Phi Chu kim sắc)",
-   "type": "phi thuyền",
-   "grade": "",
-   "effects": "Thuyền vàng truyền tống trở về thành.",
-   "owner": "Thiên Vệ",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Quang trận ba cột ngũ sắc của Kình Thiên Cự Thuyền",
-   "type": "bộ phận",
-   "grade": "",
-   "effects": "Ba trụ ngũ sắc dài trăm trượng.",
-   "owner": "",
-   "first_chapter": 1871
-  },
-  {
-   "name": "gương kim sắc mười trượng trên bảo tháp",
-   "type": "pháp khí trận",
-   "grade": "",
-   "effects": "Chiếu kim quang như thái dương, tăng tinh thần cho nhân tộc.",
-   "owner": "Thiên Uyên Thành",
-   "first_chapter": 1875
-  },
-  {
-   "name": "tế đàn đỏ thẫm",
-   "type": "tế đàn",
-   "grade": "",
-   "effects": "Tế đàn tưới máu, nơi Huyết Quang Thánh Tổ xuất hiện.",
-   "owner": "Ma tộc",
-   "first_chapter": 1874
-  },
-  {
-   "name": "Chiến chu một cột của Ma tộc",
-   "type": "chiến thuyền",
-   "grade": "",
-   "effects": "Dài hơn mười trượng, hình ma thần, dao dài.",
-   "owner": "Ma tộc",
-   "first_chapter": 1873
-  },
-  {
-   "name": "Cự tháp tam giác của Ma tộc",
-   "type": "ma vật",
-   "grade": "",
-   "effects": "Tháp đáy trăm dặm, phù văn bạc, chở quân.",
-   "owner": "Ma tộc",
-   "first_chapter": 1873
-  }
- ],
- "techniques": [
-  {
-   "name": "Song Trọng Lôi Trận",
-   "type": "trận pháp",
-   "levels": "",
-   "effects": "Lôi trận Hàn Lập nói với Lôi Vân Tử, hai người liên thủ.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1870
-  },
-  {
-   "name": "ngũ lôi chi thể",
-   "type": "thể chất",
-   "levels": "",
-   "effects": "Thể chất của Lôi Vân Tử, bị công pháp của một kẻ truy đuổi khắc chế.",
-   "owner": "Lôi Vân Tử",
-   "first_chapter": 1870
-  },
-  {
-   "name": "thần thông lôi trận của Lôi Vân Tử",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Cánh và thân tạo lôi trận, truyền tống lôi trận.",
-   "owner": "Lôi Vân Tử",
-   "first_chapter": 1870
-  },
-  {
-   "name": "thần thông ẩn thân",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Thái Thượng Trưởng Lão Lũng gia vừa luyện thành.",
-   "owner": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Phá Diệt Pháp Mục",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Mắt thứ ba hắc quang trên trán Hàn Lập, bạo phát thần niệm.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Kim Triện văn",
-   "type": "văn tự",
-   "levels": "",
-   "effects": "Hàn Lập nắm giữ để hiểu phép luyện Kim Hồ Lô.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "Ngân Khoa văn",
-   "type": "văn tự",
-   "levels": "",
-   "effects": "Hàn Lập nắm giữ để hiểu phép luyện Kim Hồ Lô.",
-   "owner": "Hàn Lập",
-   "first_chapter": 1875
-  },
-  {
-   "name": "âm ba kim sắc của Bức Liệt",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Làm kiếm quang mất linh tính.",
-   "owner": "Bức Liệt",
-   "first_chapter": 1872
-  },
-  {
-   "name": "thần thông hóa đất thành đá",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Thạch Ma dùng.",
-   "owner": "Thạch Ma",
-   "first_chapter": 1874
-  }
- ],
- "realms": [
-  {
-   "name": "Hợp Thể Sơ Kỳ",
-   "path": "tu tiên",
-   "description": "Cảnh giới của Lôi Vân Tử.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Hợp Thể Trung Kỳ",
-   "path": "tu tiên",
-   "description": "Cảnh giới Hàn Lập tiến giai.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Hợp Thể Hậu Kỳ",
-   "path": "tu tiên",
-   "description": "Thần thông hóa thân Thánh tổ ma tộc.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Đại Thừa Kỳ",
-   "path": "tu tiên",
-   "description": "Tồn tại đuổi giết Hàn Lập và Lôi Vân Tử.",
-   "first_chapter": 1870
-  },
-  {
-   "name": "Hợp Thể kỳ",
-   "path": "tu tiên",
-   "description": "Cảnh giới tu sĩ như Lũng gia lão tổ.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Nguyên Anh kỳ",
-   "path": "tu tiên",
-   "description": "Cảnh giới đám đệ tử.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Luyện Hư kỳ",
-   "path": "tu tiên",
-   "description": "Cảnh giới hai Thiên Vệ.",
-   "first_chapter": 1872
-  },
-  {
-   "name": "Thánh giai",
-   "path": "tu tiên",
-   "description": "Cấp bậc của Linh tộc và ma mãng.",
-   "first_chapter": 1871
-  },
-  {
-   "name": "Hóa Hình",
-   "path": "tu tiên",
-   "description": "Cấp bậc Yêu tộc.",
-   "first_chapter": 1875
-  }
- ],
- "concepts": [
-  {
-   "term": "ma kiếp / Ma tai đại kiếp",
-   "category": "lịch sử",
-   "definition": "Đại kiếp Ma tộc xâm nhập Linh Giới.",
-   "first_chapter": 1870
-  },
-  {
-   "term": "ma chướng",
-   "category": "địa lý",
-   "definition": "Vùng ma khí mù mịt nơi Ma tộc phá giới.",
-   "first_chapter": 1871
-  },
-  {
-   "term": "Ma hải",
-   "category": "địa lý",
-   "definition": "Biển ma khí tạo bởi ma chướng vỡ.",
-   "first_chapter": 1872
-  },
-  {
-   "term": "thánh tế",
-   "category": "xã hội",
-   "definition": "Cuộc tế chiến của Ma tộc; lần này có thể chiếm Linh Giới.",
-   "first_chapter": 1874
-  },
-  {
-   "term": "Thánh tổ",
-   "category": "thuật ngữ",
-   "definition": "Thủ lĩnh tối cao Ma tộc.",
-   "first_chapter": 1870
-  },
-  {
-   "term": "Thánh thành",
-   "category": "thuật ngữ",
-   "definition": "Thành do Ma tộc xây ở Linh Giới.",
-   "first_chapter": 1874
-  },
-  {
-   "term": "Quyển 10: MA GIỚI CHI CHIẾN",
-   "category": "khác",
-   "definition": "Tên quyển truyện.",
-   "first_chapter": 1870
-  }
- ],
- "events": [
-  {
-   "name": "Hàn Lập gặp Lôi Vân Tử và bị hai kẻ đuổi kịp",
-   "type": "gặp gỡ",
-   "chapter_start": 1870,
-   "chapter_end": 1870,
-   "location": "man hoang",
-   "participants": [
+  "batch": "1870-1875",
+  "chapters": [
     {
-     "name": "Hàn Lập",
-     "role": "nhân vật chính"
+      "seq": 1870,
+      "title": "Hoa thụ tái hiện",
+      "summary": "Hàn Lập gặp Lôi Vân Tử, cả hai bị Đại Thừa/ma đuổi giết, bàn Song Trọng Lôi Trận. Hoa thụ phá lôi trận, hai kẻ truy đuổi hiện thân.",
+      "key_points": [
+        "Lôi Vân Tử Hợp Thể Sơ Kỳ",
+        "Hàn Lập Hợp Thể Trung Kỳ",
+        "lôi trận bị hoa thụ phá"
+      ],
+      "time_marker": "mấy trăm năm không gặp"
     },
     {
-     "name": "Lôi Vân Tử",
-     "role": "đồng minh"
+      "seq": 1871,
+      "title": "Ma Dơi",
+      "summary": "Hàn Lập đổi Kình Thiên Cự Thuyền với Lũng gia lão tổ, về Thiên Uyên Thành giao cho đệ tử. Ma chướng bạo mở, Ma Dơi xuất hiện.",
+      "key_points": [
+        "Kình Thiên Cự Thuyền",
+        "Lũng gia mười ba thế gia",
+        "ma chướng bạo mở"
+      ],
+      "time_marker": "hơn hai tháng sau"
     },
     {
-     "name": "nữ tử váy trắng (truy binh của Lôi Vân Tử)",
-     "role": "truy binh"
+      "seq": 1872,
+      "title": "Thiếu niên cùng cự hán",
+      "summary": "Bức Liệt giết Thiên Vệ Kim đạo hữu, Trần huynh thoát. Gặp Mông Man của Lôi Ngưu tộc, đặt cược ba ngày.",
+      "key_points": [
+        "Bức Liệt",
+        "Mông Man",
+        "ba ngày"
+      ],
+      "time_marker": "ba ngày sau (cược)"
     },
     {
-     "name": "nam tử xấu xí mặc trường bào",
-     "role": "truy binh"
+      "seq": 1873,
+      "title": "Quần ma sơ hiện",
+      "summary": "Ma thú Huyết Bức, Lôi Ngưu, Tam Nhãn Ma Mãng, ma trùng tràn ra; cự tháp Ma tộc giáng xuống.",
+      "key_points": [
+        "Vệ huynh",
+        "Hồn Châu",
+        "cự tháp tam giác"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1874,
+      "title": "Ma triều mãnh liệt",
+      "summary": "Thạch Ma xây thành, Huyết Quang Thánh Tổ hiện thân trên tế đàn, ra lệnh; cảnh chiến ở các nơi khác.",
+      "key_points": [
+        "Huyết Quang Thánh Tổ",
+        "Thạch Ma",
+        "bảy ngày"
+      ],
+      "time_marker": "ba ngày, bảy ngày sau"
+    },
+    {
+      "seq": 1875,
+      "title": "Ma tới dưới thành",
+      "summary": "Thú biển nuốt ma thú; Hàn Lập tế luyện Kim Hồ Lô, Vạn Kiếm Đồ; Hải Đại Thiếu báo Ma tộc tới thành, Hàn Lập tới tường thành.",
+      "key_points": [
+        "phi kiếm ngũ hành",
+        "Vạn Kiếm Đồ",
+        "Quan Thiên Thai"
+      ],
+      "time_marker": ""
     }
-   ],
-   "cause": "Cả hai bị Đại Thừa/ma đuổi giết",
-   "outcome": "Lôi trận bị hoa thụ phá tan, hai kẻ truy đuổi hiện thân",
-   "consequences": "Chưa phân",
-   "winner": null,
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": true,
-   "open_at_end": true,
-   "kind": "explicit"
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Hàn Lập đã bị đuổi giết, vừa gặp Lôi Vân Tử",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập tới Thiên Uyên Thành, Ma tộc tấn công sắp bắt đầu"
   },
-  {
-   "name": "Giao dịch Kình Thiên Cự Thuyền",
-   "type": "giao dịch",
-   "chapter_start": 1871,
-   "chapter_end": 1871,
-   "location": "",
-   "participants": [
+  "characters": [
     {
-     "name": "Hàn Lập",
-     "role": "bên mua"
+      "name": "Hàn Lập",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tu sĩ nhân tộc, Hợp Thể Trung Kỳ, bị cổ ma đuổi giết, pháp lực khô kiệt; sau về Thiên Uyên Thành bế quan, tế luyện Vạn Kiếm Đồ và bộ phi kiếm ngũ hành.",
+      "identity_hints": [
+        "gọi Lôi Vân Tử là Lôi huynh",
+        "sư tôn của Hải Đại Thiếu",
+        "có Phá Diệt Pháp Mục"
+      ],
+      "named": true,
+      "first_chapter": 1870
     },
     {
-     "name": "Lũng gia lão tổ",
-     "role": "bên bán"
-    }
-   ],
-   "cause": "Hàn Lập đổi linh nhũ, tài liệu",
-   "outcome": "Hàn Lập nhận thuyền, hẹn vào Ma giới",
-   "consequences": "Lũng gia hẹn báo trước chuyến vào Ma giới",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": true,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập giao thuyền cho đệ tử tại Thiên Uyên Thành",
-   "type": "sắp xếp",
-   "chapter_start": 1871,
-   "chapter_end": 1871,
-   "location": "Thiên Uyên Thành",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": ""
+      "name": "Lôi Vân Tử",
+      "aliases": [
+        "Lôi huynh",
+        "đại hán tóc đỏ"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại hán tóc đỏ, Hợp Thể Sơ Kỳ, thiếu chủ một tộc, có ngũ lôi chi thể, từng gặp Hàn Lập ở dị tộc; đang bị hai kẻ đuổi giết.",
+      "identity_hints": [
+        "trung niên tóc đỏ râu quai nón, cánh đỏ lôi điện",
+        "thông thạo lôi trận"
+      ],
+      "named": true,
+      "first_chapter": 1870
     },
     {
-     "name": "Hải Đại Thiếu",
-     "role": "người nhận"
-    }
-   ],
-   "cause": "Ma kiếp sắp tới",
-   "outcome": "Đệ tử luyện quen cự thuyền",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "hơn hai tháng sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Ma chướng bạo mở, Ma Dơi xuất hiện",
-   "type": "xâm nhập",
-   "chapter_start": 1871,
-   "chapter_end": 1872,
-   "location": "gần Thiên Uyên Thành",
-   "participants": [
-    {
-     "name": "Ma Dơi",
-     "role": ""
+      "name": "nữ tử váy trắng (truy binh của Lôi Vân Tử)",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nữ tử dung mạo vô song, đứng trên đóa cự hoa hồng nhạt, hiện ra từ hư ảnh hoa thụ; Hàn Lập cho rằng là Đại Thừa Kỳ hoặc hóa thân của Đại Thừa Kỳ.",
+      "identity_hints": [
+        "hoa thụ hồng trăm trượng, hương thơm, khắc chế lôi điện"
+      ],
+      "named": false,
+      "first_chapter": 1870
     },
     {
-     "name": "Thiên Vệ",
-     "role": "canh giữ"
-    }
-   ],
-   "cause": "Ma chướng vỡ",
-   "outcome": "Ma tộc xâm nhập Linh Giới",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "một ngày kia",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Bức Liệt tập kích hai Thiên Vệ",
-   "type": "chiến đấu",
-   "chapter_start": 1872,
-   "chapter_end": 1872,
-   "location": "cánh rừng gần ma chướng",
-   "participants": [
-    {
-     "name": "Bức Liệt",
-     "role": "kẻ tấn công"
+      "name": "nam tử xấu xí mặc trường bào",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Kẻ đuổi giết Lôi Vân Tử, hiện ra gần hoa thụ, ánh mắt hung dữ.",
+      "identity_hints": [
+        "đi cùng nữ tử váy trắng"
+      ],
+      "named": false,
+      "first_chapter": 1870
     },
     {
-     "name": "Kim đạo hữu",
-     "role": "nạn nhân"
+      "name": "Thánh tổ cổ ma",
+      "aliases": [],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh tổ ma tộc; Hàn Lập nói các hóa thân của họ đang đuổi giết mình (chỉ được nhắc đến).",
+      "identity_hints": [
+        "hóa thân có thần thông Hợp Thể Hậu Kỳ"
+      ],
+      "named": false,
+      "first_chapter": 1870
     },
     {
-     "name": "Trần huynh",
-     "role": "thoát bằng truyền tống"
-    }
-   ],
-   "cause": "Phát hiện hai tu sĩ Luyện Hư kỳ",
-   "outcome": "Kim đạo hữu và hắc giáp vệ sĩ chết, Trần huynh thoát",
-   "consequences": "",
-   "winner": "Bức Liệt",
-   "methods": "âm ba kim sắc, huyết quang quyền, quang nhận hắc",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Cược Bức Liệt và Mông Man",
-   "type": "giao ước",
-   "chapter_start": 1872,
-   "chapter_end": 1872,
-   "location": "",
-   "participants": [
-    {
-     "name": "Bức Liệt",
-     "role": ""
+      "name": "Lũng gia lão tổ",
+      "aliases": [
+        "Lũng huynh"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão tổ Lũng gia, tu sĩ Hợp Thể, thu nạp mười ba thế gia lập cứ điểm, hẹn cùng Hàn Lập vào Ma giới.",
+      "identity_hints": [
+        "nhận linh nhũ và vòng tay trữ vật của Hàn Lập",
+        "đang luyện một lò đan dược"
+      ],
+      "named": true,
+      "first_chapter": 1871
     },
     {
-     "name": "Mông Man",
-     "role": ""
-    }
-   ],
-   "cause": "Tranh giành",
-   "outcome": "Hẹn ba ngày xem tộc nào giết nhiều nhân tộc hơn",
-   "consequences": "Thua phải nhường thu hoạch tam thành Linh Giới",
-   "winner": "",
-   "methods": "",
-   "time_marker": "ba ngày sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Các ma thú tràn ra từ ma chướng",
-   "type": "xâm nhập",
-   "chapter_start": 1873,
-   "chapter_end": 1873,
-   "location": "",
-   "participants": [
-    {
-     "name": "Huyết Bức",
-     "role": ""
+      "name": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
+      "aliases": [
+        "Hắc bào nam tử"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thái Thượng Trưởng Lão khác của Lũng gia, mới luyện thần thông ẩn thân, hợp tác với Lũng gia lão tổ.",
+      "identity_hints": [
+        "bị Hàn Lập phát hiện dù ẩn thân"
+      ],
+      "named": false,
+      "first_chapter": 1871
     },
     {
-     "name": "Lôi Ngưu",
-     "role": ""
+      "name": "Hải Đại Thiếu",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử của Hàn Lập, trông coi môn hạ ở tòa tháp tại Thiên Uyên Thành, Nguyên Anh kỳ (cùng đám đệ tử).",
+      "identity_hints": [
+        "gọi Hàn Lập là sư tôn"
+      ],
+      "named": true,
+      "first_chapter": 1871
     },
     {
-     "name": "Tam Nhãn Ma Mãng",
-     "role": ""
+      "name": "Trần huynh",
+      "aliases": [
+        "lão giả thấp bé"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão giả thấp bé, tu sĩ Luyện Hư kỳ, Thiên Vệ giáp vàng canh gác ma chướng; chạy thoát bằng truyền tống.",
+      "identity_hints": [
+        "đồng đội của Kim đạo hữu"
+      ],
+      "named": true,
+      "first_chapter": 1871
     },
     {
-     "name": "Ma trùng",
-     "role": ""
-    }
-   ],
-   "cause": "Lệnh thánh tổ",
-   "outcome": "Mười mấy đợt ma thú triều bay đi",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Cự tháp Ma tộc giáng xuống",
-   "type": "xâm nhập",
-   "chapter_start": 1873,
-   "chapter_end": 1874,
-   "location": "",
-   "participants": [
-    {
-     "name": "Ma tộc",
-     "role": ""
-    }
-   ],
-   "cause": "Phá giới",
-   "outcome": "Dựng thành, tế đàn Thánh tổ",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Huyết Quang Thánh Tổ hiện thân",
-   "type": "nghi lễ",
-   "chapter_start": 1874,
-   "chapter_end": 1874,
-   "location": "Thánh thành của Ma tộc",
-   "participants": [
-    {
-     "name": "Huyết Quang Thánh Tổ",
-     "role": ""
-    }
-   ],
-   "cause": "",
-   "outcome": "Lệnh xây ba Thánh thành, bảy ngày sau tiến đánh",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập tế luyện Kim Hồ Lô và Vạn Kiếm Đồ",
-   "type": "luyện bảo",
-   "chapter_start": 1875,
-   "chapter_end": 1875,
-   "location": "Thiên Uyên Thành",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": ""
-    }
-   ],
-   "cause": "Chuẩn bị chiến",
-   "outcome": "Điều khiển Vạn Kiếm Đồ thất bại",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Ma tộc tới dưới thành Thiên Uyên",
-   "type": "phòng thủ",
-   "chapter_start": 1875,
-   "chapter_end": 1875,
-   "location": "Thiên Uyên Thành",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": ""
+      "name": "Kim đạo hữu",
+      "aliases": [
+        "kim giáp đại hán"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại hán kim giáp Thiên Vệ, Luyện Hư kỳ, bị Bức Liệt giết.",
+      "identity_hints": [
+        "dùng hơn mười tiểu kiếm bạc làm bổn mạng pháp bảo"
+      ],
+      "named": true,
+      "first_chapter": 1871
     },
     {
-     "name": "Hải Đại Thiếu",
-     "role": ""
+      "name": "Bức Liệt",
+      "aliases": [
+        "Bức tôn giả",
+        "thiếu niên xấu xí",
+        "Đại thống lĩnh"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc (Huyết Bức nhất tộc)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thiếu niên Ma tộc Huyết Bức, cánh dơi, tự xưng bản tôn giả, Đại thống lĩnh của năm Cự Bức; giết kim giáp đại hán nhưng để lão giả thoát.",
+      "identity_hints": [
+        "mắt xanh biếc, cánh dơi lớn hơn thân"
+      ],
+      "named": true,
+      "first_chapter": 1872
+    },
+    {
+      "name": "Mông Man",
+      "aliases": [
+        "Ngưu đầu cự hán",
+        "Mông mỗ"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc (Lôi Ngưu tộc)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cự hán đầu trâu cao năm sáu trượng của Lôi Ngưu tộc, da xanh, đặt cược với Bức Liệt xem tộc nào giết nhiều nhân tộc hơn.",
+      "identity_hints": [
+        "thổi tù và vàng, hóa thành cây đại thụ"
+      ],
+      "named": true,
+      "first_chapter": 1872
+    },
+    {
+      "name": "Vệ huynh (thanh giáp Ma tộc)",
+      "aliases": [
+        "thanh giáp Ma tộc"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Ma tộc cao cấp mang mặt nạ đen, mặc thanh giáp, chủ nhân bổn mạng thần mãng và đàn Tam Nhãn Ma Mãng.",
+      "identity_hints": [
+        "được Hồn Châu gọi là Vệ huynh"
+      ],
+      "named": true,
+      "first_chapter": 1873
+    },
+    {
+      "name": "Hồn Châu",
+      "aliases": [
+        "Ấu đồng",
+        "tiểu nhân ba tấc"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Ấu đồng ba tấc tự xưng bổn vương, cưỡi quái trùng bọ ngựa tím, chỉ huy bảy tám chục vạn ma trùng.",
+      "identity_hints": [
+        "bím tóc, đạo bào lục nhạt, ba tiểu kiếm vàng trên vai"
+      ],
+      "named": true,
+      "first_chapter": 1873
+    },
+    {
+      "name": "Sa huynh",
+      "aliases": [
+        "lão giả tóc đỏ mũi ưng"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc (phi thăng từ Nhân giới)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão giả tóc đỏ mũi ưng, tu sĩ phi thăng từ Nhân giới lên Chân Ma giới, thuộc Ma tộc.",
+      "identity_hints": [
+        "nói chuyện với Tam Dương"
+      ],
+      "named": true,
+      "first_chapter": 1874
+    },
+    {
+      "name": "Tam Dương",
+      "aliases": [
+        "lão giả áo ma bào đen"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão giả áo ma bào đen, đai vàng, đồng bạn của Sa huynh, cũng phi thăng từ Nhân giới.",
+      "identity_hints": [
+        "lưng đeo đai kim sắc"
+      ],
+      "named": true,
+      "first_chapter": 1874
+    },
+    {
+      "name": "Huyết Quang Thánh Tổ",
+      "aliases": [
+        "Huyết ảnh",
+        "Huyết quang lão tổ"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh tổ Ma tộc hiện trên tế đàn, ra lệnh xây ba Thánh thành khác và tiến đánh cứ điểm nhân loại lớn nhất, gần nhất sau bảy ngày.",
+      "identity_hints": [
+        "cầm Ô trượng đầu quỷ"
+      ],
+      "named": true,
+      "first_chapter": 1874
+    },
+    {
+      "name": "đạo sĩ ngoài Thiên Nguyên Thánh thành",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đạo sĩ thao túng gương đồng, cùng tăng nhân chạy về Thiên Nguyên Hoàng Thành trước cao giai Ma tộc.",
+      "identity_hints": [
+        "đi cùng một tăng nhân"
+      ],
+      "named": false,
+      "first_chapter": 1874
+    },
+    {
+      "name": "tăng nhân ngoài Thiên Nguyên Thánh thành",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tăng nhân thao túng bát tròn cùng đạo sĩ.",
+      "identity_hints": [
+        "đi cùng đạo sĩ"
+      ],
+      "named": false,
+      "first_chapter": 1874
+    },
+    {
+      "name": "Linh Hoàng mới nhậm chức",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Linh Hoàng mới nhậm chức, gần địa phận có vùng ma chướng cực lớn (chỉ được nhắc đến).",
+      "identity_hints": [
+        "nghe nói"
+      ],
+      "named": false,
+      "first_chapter": 1871
+    },
+    {
+      "name": "người nhân tộc đang canh vùng thú chiến (Hóa Hình Yêu tộc)",
+      "aliases": [],
+      "gender": "",
+      "race": "Yêu tộc/Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một số Yêu tộc Hóa Hình cùng cao giai Ma tộc đứng xem đại chiến, kiềm chế lẫn nhau.",
+      "identity_hints": [
+        "cách chiến đoàn hơn nghìn dặm"
+      ],
+      "named": false,
+      "first_chapter": 1875
+    },
+    {
+      "name": "bóng người cao lớn trên tháp cự đảo",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Bóng người lạnh lùng quan sát thủy thú nuốt ma thú.",
+      "identity_hints": [
+        "trên tòa tháp ở cự đảo ngoài biển"
+      ],
+      "named": false,
+      "first_chapter": 1875
+    },
+    {
+      "name": "hắc giáp vệ sĩ trên Kim chu",
+      "aliases": [],
+      "gender": "",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhóm vệ sĩ hắc giáp đi cùng hai Thiên Vệ canh ma chướng, bị Bức Liệt giết.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 1872
     }
-   ],
-   "cause": "Ma tộc tới thành",
-   "outcome": "Hàn Lập tới Thiên Uyên Thành",
-   "consequences": "",
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": true,
-   "kind": "explicit"
-  }
- ],
- "state_changes": [
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hợp Thể Trung Kỳ",
-   "chapter": 1870,
-   "note": "",
-   "quote": "tiến giai đến cảnh giới Hợp Thể Trung Kỳ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Lôi Vân Tử",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hợp Thể Sơ Kỳ",
-   "chapter": 1870,
-   "note": "",
-   "quote": "Đại hán này đúng là một tu sĩ Hợp Thể Sơ Kỳ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Thông linh khôi lỗi",
-   "entity_type": "item",
-   "attribute": "status",
-   "old_value": "hiện hình",
-   "new_value": "thu vào tay áo",
-   "chapter": 1870,
-   "note": "",
-   "quote": "bị hắn thu vào trong tay áo",
-   "kind": "explicit"
-  },
-  {
-   "entity": "phi xa của Hàn Lập",
-   "entity_type": "item",
-   "attribute": "status",
-   "old_value": "đang dùng",
-   "new_value": "thu vào người",
-   "chapter": 1870,
-   "note": "",
-   "quote": "phi xa liền hóa thành một đoàn linh quang nhập vào trong người",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kình Thiên Cự Thuyền",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Lũng gia lão tổ",
-   "new_value": "Hàn Lập",
-   "chapter": 1871,
-   "note": "giao dịch",
-   "quote": "Hàn Lập cười khẽ nói",
-   "kind": "explicit"
-  },
-  {
-   "entity": "linh nhũ",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "Lũng gia lão tổ",
-   "chapter": 1871,
-   "note": "",
-   "quote": "thu lấy linh nhũ cùng vòng tay trữ vật",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kình Thiên Cự Thuyền",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "môn hạ đệ tử của Hàn Lập",
-   "chapter": 1871,
-   "note": "giao đệ tử sử dụng",
-   "quote": "đem Kình Thiên Cự Thuyền giao cho mấy tên đệ tử",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "",
-   "new_value": "Thiên Uyên Thành",
-   "chapter": 1871,
-   "note": "về lại",
-   "quote": "quay về Thiên Uyên Thành",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kim đạo hữu",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "chết",
-   "chapter": 1872,
-   "note": "bị xuyên thủng lưng",
-   "quote": "tay thoáng mơ hồ, liền quỷ dị xuyên thủng qua lưng đối phương",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kim đạo hữu",
-   "entity_type": "character",
-   "attribute": "other",
-   "old_value": "hơn mười bổn mạng pháp bảo",
-   "new_value": "mất",
-   "chapter": 1872,
-   "note": "",
-   "quote": "hơn mười kiện bổn mạng pháp bảo khổ tu mấy ngàn năm đã mất",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Trần huynh",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "rừng gần ma chướng",
-   "new_value": "truyền tống về thành",
-   "chapter": 1872,
-   "note": "",
-   "quote": "Chiếc Kim chu trong sát na đã được truyền tống đi",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Mông Man",
-   "entity_type": "character",
-   "attribute": "other",
-   "old_value": "cây đại thụ",
-   "new_value": "cự hán đầu trâu",
-   "chapter": 1872,
-   "note": "hiện nguyên hình",
-   "quote": "biến thành một cự hán thân cao năm sáu trượng",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Lôi Ngưu",
-   "entity_type": "creature",
-   "attribute": "location",
-   "old_value": "Ma giới",
-   "new_value": "Linh Giới",
-   "chapter": 1872,
-   "note": "phá giới",
-   "quote": "tộc nhân cũng đã phá giới mà vào",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Tam Nhãn Ma Mãng",
-   "entity_type": "creature",
-   "attribute": "location",
-   "old_value": "Ma giới",
-   "new_value": "Linh Giới",
-   "chapter": 1873,
-   "note": "",
-   "quote": "Đám Tam Nhãn Ma Mãng thấy thế",
-   "kind": "explicit"
-  },
-  {
-   "entity": "bổn mạng thần mãng của Vệ huynh",
-   "entity_type": "creature",
-   "attribute": "other",
-   "old_value": "trước",
-   "new_value": "tiến giai ngang thánh giai sơ kỳ",
-   "chapter": 1873,
-   "note": "tiến giai",
-   "quote": "chỉ sợ hiện giờ đã ngang với một tồn tại thánh giai sơ kỳ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Ô trượng đầu quỷ thân giao",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "",
-   "new_value": "Huyết Quang Thánh Tổ",
-   "chapter": 1874,
-   "note": "triệu từ ma hải",
-   "quote": "hạ vào trong tay Huyết Quang Thánh Tổ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kim Hồ Lô",
-   "entity_type": "item",
-   "attribute": "status",
-   "old_value": "phi kiếm kim thuộc tính chưa hoàn chỉnh",
-   "new_value": "phi kiếm ngũ hành đã luyện",
-   "chapter": 1875,
-   "note": "",
-   "quote": "luyện chế ra một bộ phi kiếm ngũ hành",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Vạn Kiếm Đồ",
-   "entity_type": "item",
-   "attribute": "status",
-   "old_value": "chưa tế luyện",
-   "new_value": "tế luyện được một nửa",
-   "chapter": 1875,
-   "note": "",
-   "quote": "đến giờ mới tế luyện xong có một nửa",
-   "kind": "explicit"
-  }
- ],
- "relations": [
-  {
-   "source": "Hàn Lập",
-   "relation": "sư phụ",
-   "target": "Hải Đại Thiếu",
-   "start_chapter": 1875,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Sư tôn, vừa rồi Trưởng lão hội",
-   "kind": "explicit"
-  },
-  {
-   "source": "Hàn Lập",
-   "relation": "đồng minh",
-   "target": "Lôi Vân Tử",
-   "start_chapter": 1870,
-   "end_chapter": null,
-   "note": "quen từ dị tộc",
-   "quote": "Lôi huynh, Hàn mỗ cũng định hỏi",
-   "kind": "explicit"
-  },
-  {
-   "source": "Lũng gia lão tổ",
-   "relation": "đồng minh",
-   "target": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
-   "start_chapter": 1871,
-   "end_chapter": null,
-   "note": "",
-   "quote": "nếu không cũng chẳng tìm tới hợp tác với Lũng huynh",
-   "kind": "explicit"
-  },
-  {
-   "source": "Bức Liệt",
-   "relation": "khác",
-   "target": "Mông Man",
-   "start_chapter": 1872,
-   "end_chapter": null,
-   "note": "đối thủ cạnh tranh, cùng nhóm đầu vào Linh Giới",
-   "quote": "Mông Man, là ngươi!",
-   "kind": "explicit"
-  },
-  {
-   "source": "Vệ huynh (thanh giáp Ma tộc)",
-   "relation": "đồng minh",
-   "target": "Hồn Châu",
-   "start_chapter": 1873,
-   "end_chapter": null,
-   "note": "hợp tác liên thủ hai tộc",
-   "quote": "cùng hành sự chăng",
-   "kind": "explicit"
-  },
-  {
-   "source": "Sa huynh",
-   "relation": "đồng minh",
-   "target": "Tam Dương",
-   "start_chapter": 1874,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Sa huynh, sao ngươi lại bi quan như thế",
-   "kind": "explicit"
-  },
-  {
-   "source": "Bức Liệt",
-   "relation": "chủ sở hữu",
-   "target": "Huyết Ma Dơi (Ngũ Bức)",
-   "start_chapter": 1872,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Tham kiến Đại thống lĩnh!",
-   "kind": "explicit"
-  },
-  {
-   "source": "Bức Liệt",
-   "relation": "thành viên",
-   "target": "Huyết Bức nhất tộc",
-   "start_chapter": 1872,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Với tốc độ của Huyết Bức nhất tộc chúng ta",
-   "kind": "explicit"
-  },
-  {
-   "source": "Mông Man",
-   "relation": "thành viên",
-   "target": "Lôi Ngưu nhất tộc",
-   "start_chapter": 1872,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Lôi Ngưu tộc chúng ta đã nhận được lệnh",
-   "kind": "explicit"
-  }
- ],
- "plot_threads": [
-  {
-   "title": "Kẻ đuổi giết Lôi Vân Tử",
-   "type": "bí ẩn",
-   "description": "Hai kẻ truy đuổi (nữ tử váy trắng, nam tử xấu xí) muốn Lôi Vân Tử giao 'thứ đó'; danh tính chưa rõ.",
-   "opened_chapter": 1870,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Chuyến đi Ma giới cùng Lũng gia",
-   "type": "lời hứa",
-   "description": "Hàn Lập hẹn phó ước khi Lũng gia lão tổ báo.",
-   "opened_chapter": 1871,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Cược Bức Liệt và Mông Man",
-   "type": "mục tiêu",
-   "description": "Ba ngày xem tộc nào giết nhiều nhân tộc hơn.",
-   "opened_chapter": 1872,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Ma tộc tiến đánh cứ điểm lớn nhất nhân loại",
-   "type": "mục tiêu",
-   "description": "Bảy ngày sau tiến tới cứ điểm gần nhất.",
-   "opened_chapter": 1874,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Tế luyện Vạn Kiếm Đồ",
-   "type": "mục tiêu",
-   "description": "Hàn Lập mới tế luyện xong một nửa, thử điều khiển thất bại.",
-   "opened_chapter": 1875,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  }
- ]
+  ],
+  "creatures": [
+    {
+      "name": "Ma Dơi",
+      "type": "khác",
+      "description": "Dơi ma dài hơn trượng, lông đỏ như máu, một sừng đen trên đầu; ma thú xuất hiện từ ma chướng.",
+      "abilities": "Gào sóng âm làm hư không dao động",
+      "owner": "",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Huyết Ma Dơi (Ngũ Bức)",
+      "type": "khác",
+      "description": "Năm Cự Bức hình thể to lớn, cánh dài hơn mười trượng, tuân lệnh Bức Liệt.",
+      "abilities": "Tốc độ cao",
+      "owner": "Bức Liệt",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Huyết Bức",
+      "type": "khác",
+      "description": "Ma thú dơi của Huyết Bức nhất tộc, số lượng rất lớn, chia hơn mười đội mỗi đội trên vạn con.",
+      "abilities": "Bay nhanh, quét sạch tu sĩ",
+      "owner": "Bức Liệt",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Lôi Ngưu",
+      "type": "khác",
+      "description": "Cự ngưu xanh có hoa văn bạc, số lượng hàng nghìn, theo Mông Man; có con dài tới mười trượng.",
+      "abilities": "",
+      "owner": "Mông Man",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Tam Nhãn Ma Mãng",
+      "type": "khác",
+      "description": "Đàn mãng xà đen có mắt đỏ giữa trán, dài hai ba chục tới trăm trượng, năm sáu ngàn con.",
+      "abilities": "Độn thổ",
+      "owner": "Vệ huynh (thanh giáp Ma tộc)",
+      "first_chapter": 1873
+    },
+    {
+      "name": "bổn mạng thần mãng của Vệ huynh",
+      "type": "linh thú",
+      "description": "Ma mãng lớn nhất hơn ba trăm trượng, tiến giai ngang thánh giai sơ kỳ, mọc hai sừng đỏ và cánh xanh.",
+      "abilities": "Biến hình mọc sừng và cánh",
+      "owner": "Vệ huynh (thanh giáp Ma tộc)",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Quái trùng bọ ngựa tím (thú cưỡi của Hồn Châu)",
+      "type": "linh trùng",
+      "description": "Quái trùng hơn hai trượng, phủ gai tua tím, chân trước như lưỡi dao.",
+      "abilities": "",
+      "owner": "Hồn Châu",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Ma trùng",
+      "type": "linh trùng",
+      "description": "Đàn ma trùng giống bọ ngựa nhỏ hơn, cánh tím ngắn, khoảng bảy tám chục vạn.",
+      "abilities": "",
+      "owner": "Hồn Châu",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Thạch Ma",
+      "type": "khác",
+      "description": "Ma vật da xám trắng như đá, bốn tay, cao hơn mười trượng, mỗi tháp hàng ngàn con.",
+      "abilities": "Hóa đất thành đá, độn thổ, xây tường thành",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "quỷ ảnh",
+      "type": "khác",
+      "description": "Bóng ma vô hình bị hắc khí bao phủ, dán vào tường thành khắc pháp trận.",
+      "abilities": "Khắc pháp trận giống nhau lên tường",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "ma vật đầu rắn thân ngựa",
+      "type": "khác",
+      "description": "Ma vật bị đạo sĩ và tăng nhân đánh chết ngoài Thiên Nguyên Thánh thành.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Sói u âm",
+      "type": "yêu thú",
+      "description": "Bầy cự lang mười vạn con, yêu thú cấp thấp, mắt xanh, thân dài mấy trượng.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Ma sư lam",
+      "type": "khác",
+      "description": "Đàn ma sư xanh nhạt khoảng vạn con, sừng ngắn đen.",
+      "abilities": "Phun hỏa cầu, nhũ băng",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Bạch ưng",
+      "type": "yêu thú",
+      "description": "Mấy ngàn ưng trắng khổng lồ chiến đấu trên không.",
+      "abilities": "Cương trảo, ngân hồ lôi minh",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Song đầu phi xà",
+      "type": "yêu thú",
+      "description": "Rắn bay hai đầu.",
+      "abilities": "Phun nọc độc",
+      "owner": "",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Thú khổng lồ xanh dưới đáy biển",
+      "type": "yêu thú",
+      "description": "Thú vạn trượng phủ rong biển và đá vụn, hút nuốt hàng nghìn ma thú.",
+      "abilities": "Hút lam sắc quang hà thành lốc",
+      "owner": "",
+      "first_chapter": 1875
+    }
+  ],
+  "locations": [
+    {
+      "name": "Thiên Uyên Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành nhân tộc có truyền tống pháp trận; có tháp cao Hàn Lập bế quan, Trưởng Lão Hội, Quan Thiên Thai, tường thành tế đàn.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "man hoang",
+      "type": "vùng đất",
+      "parent": "",
+      "description": "Vùng Hàn Lập chạy lạc tới khi bị đuổi giết.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Ma giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi Hàn Lập và Lũng gia lão tổ hẹn cùng tiến vào.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Linh Giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Giới bị Ma tộc phá giới xâm nhập.",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Chân Ma giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi tu sĩ Nhân giới phi thăng thành Ma tộc.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "tòa đại thành của Lũng gia",
+      "type": "thành",
+      "parent": "",
+      "description": "Cứ điểm do Lũng gia lão tổ kiến tạo từ lực lượng mười ba thế gia, không kém Hoàng Thành.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Hoàng Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành được so sánh về phòng thủ.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Thiên Nguyên Thánh thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành nhân tộc; ngoài ngàn dặm có tăng đạo chiến đấu.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Thiên Nguyên Hoàng Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Nơi tăng đạo chạy về.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Quảng Hàn Giới",
+      "type": "cấm địa",
+      "parent": "",
+      "description": "Cấm địa nơi Hàn Lập thu được Kim Hồ Lô.",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Quan Thiên Thai",
+      "type": "đài",
+      "parent": "Thiên Uyên Thành",
+      "description": "Nơi Trưởng Lão Hội mời Hàn Lập đến.",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Chân tiên giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nguồn gốc kiếm khí trong Vạn Kiếm Đồ.",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Nhân giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi tu sĩ phi thăng từ đó.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Thánh thành của Ma tộc",
+      "type": "thành",
+      "parent": "",
+      "description": "Đại thành Ma tộc dựng dưới ma hải quanh trăm cự tháp, sẽ xây thêm ba Thánh thành.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "tòa thành trì nhân tộc dựa cây đại thụ",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành gần ma chướng lớn nhất, dựng lên theo đại thụ.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "cự đảo ngoài biển",
+      "type": "đảo",
+      "parent": "",
+      "description": "Đảo có thành thị cô độc, bị ma khí bao vây.",
+      "first_chapter": 1875
+    },
+    {
+      "name": "bình nguyên khô vàng của Yêu tộc",
+      "type": "đồng bằng",
+      "parent": "",
+      "description": "Nơi hai đại quân thú chiến.",
+      "first_chapter": 1874
+    }
+  ],
+  "factions": [
+    {
+      "name": "Nhân tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Đang gặp ma kiếp.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "Huyết Quang Thánh Tổ",
+      "description": "Ma tộc xâm nhập Linh Giới; còn gọi thánh tộc, Chân Ma tộc.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Linh tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Có Thánh giai.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Yêu tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Cũng có ma chướng.",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Lũng gia",
+      "type": "thế gia",
+      "leader": "Lũng gia lão tổ",
+      "description": "Thế gia thống lĩnh mười ba thế gia.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Trưởng Lão Hội",
+      "type": "tổ chức",
+      "leader": "",
+      "description": "Ban đan dược cho Thiên Vệ, mời Hàn Lập đến Quan Thiên Thai.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Thiên Vệ",
+      "type": "quân đội",
+      "leader": "",
+      "description": "Vệ sĩ giáp vàng canh ma chướng.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Lôi Ngưu nhất tộc",
+      "type": "ma tộc",
+      "leader": "Mông Man",
+      "description": "Nhóm đầu tiên vào Linh Giới cùng Ma Bức tộc theo lệnh thánh tổ.",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Huyết Bức nhất tộc",
+      "type": "ma tộc",
+      "leader": "Bức Liệt",
+      "description": "Ma Bức tộc, tốc độ cao.",
+      "first_chapter": 1872
+    },
+    {
+      "name": "môn hạ đệ tử của Hàn Lập",
+      "type": "môn phái",
+      "leader": "Hàn Lập",
+      "description": "Hải Đại Thiếu và mấy trăm môn nhân Nguyên Anh kỳ.",
+      "first_chapter": 1871
+    }
+  ],
+  "items": [
+    {
+      "name": "Thông linh khôi lỗi",
+      "type": "khôi lỗi",
+      "grade": "",
+      "effects": "Khôi lỗi hình bạch bào nữ tử, được Hàn Lập thu vào tay áo.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1870
+    },
+    {
+      "name": "phi xa của Hàn Lập",
+      "type": "phi hành",
+      "grade": "",
+      "effects": "Xe bay độn tốc cao, thu vào người.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Kình Thiên Cự Thuyền",
+      "type": "chiến thuyền",
+      "grade": "",
+      "effects": "Chiến thuyền khổng lồ ba cột buồm, cần mấy trăm người điều khiển, nguyên liệu trên một ức linh thạch.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1871
+    },
+    {
+      "name": "linh nhũ",
+      "type": "tài liệu",
+      "grade": "",
+      "effects": "Dùng trao đổi lấy Kình Thiên Cự Thuyền.",
+      "owner": "Lũng gia lão tổ",
+      "first_chapter": 1871
+    },
+    {
+      "name": "vòng tay trữ vật",
+      "type": "trữ vật",
+      "grade": "",
+      "effects": "Lũng gia lão tổ thu lấy trong giao dịch.",
+      "owner": "Lũng gia lão tổ",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Tù Và vàng kim",
+      "type": "nhạc khí",
+      "grade": "",
+      "effects": "Thổi để triệu tập Lôi Ngưu.",
+      "owner": "Mông Man",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Ô trượng đầu quỷ thân giao",
+      "type": "pháp khí",
+      "grade": "",
+      "effects": "Trượng quỷ đầu mắt bạc, tạo ma khí bao phủ thành khôi phục pháp lực.",
+      "owner": "Huyết Quang Thánh Tổ",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Kim Hồ Lô",
+      "type": "pháp khí tiên nhân",
+      "grade": "",
+      "effects": "Chứa năm phi kiếm ngũ hành, thu được ở cấm địa Quảng Hàn Giới.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Vạn Kiếm Đồ",
+      "type": "kiếm đồ",
+      "grade": "",
+      "effects": "Chứa kiếm khí Chân tiên giới, tế luyện mới được nửa, kiếm khí tiêu hao.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Phi kiếm ngũ hành (kim, hoàng, thanh, hồng, lam)",
+      "type": "phi kiếm",
+      "grade": "",
+      "effects": "Năm phi kiếm trong Kim Hồ Lô; hỏa xà, mây mù, thạch kiếm; không dưới Linh bảo bình thường.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "gương đồng và bát tròn của tăng đạo",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Bắn hàng vạn đạo sáng.",
+      "owner": "đạo sĩ và tăng nhân",
+      "first_chapter": 1874
+    },
+    {
+      "name": "tiểu kiếm bạc của kim giáp đại hán",
+      "type": "bổn mạng pháp bảo",
+      "grade": "",
+      "effects": "Hơn mười thanh, bị âm ba phá mất.",
+      "owner": "Kim đạo hữu",
+      "first_chapter": 1872
+    },
+    {
+      "name": "vòng ngũ sắc của lão giả thấp bé",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Hóa ảnh hoàn phòng ngự.",
+      "owner": "Trần huynh",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Kim Chu (Phi Chu kim sắc)",
+      "type": "phi thuyền",
+      "grade": "",
+      "effects": "Thuyền vàng truyền tống trở về thành.",
+      "owner": "Thiên Vệ",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Quang trận ba cột ngũ sắc của Kình Thiên Cự Thuyền",
+      "type": "bộ phận",
+      "grade": "",
+      "effects": "Ba trụ ngũ sắc dài trăm trượng.",
+      "owner": "",
+      "first_chapter": 1871
+    },
+    {
+      "name": "gương kim sắc mười trượng trên bảo tháp",
+      "type": "pháp khí trận",
+      "grade": "",
+      "effects": "Chiếu kim quang như thái dương, tăng tinh thần cho nhân tộc.",
+      "owner": "Thiên Uyên Thành",
+      "first_chapter": 1875
+    },
+    {
+      "name": "tế đàn đỏ thẫm",
+      "type": "tế đàn",
+      "grade": "",
+      "effects": "Tế đàn tưới máu, nơi Huyết Quang Thánh Tổ xuất hiện.",
+      "owner": "Ma tộc",
+      "first_chapter": 1874
+    },
+    {
+      "name": "Chiến chu một cột của Ma tộc",
+      "type": "chiến thuyền",
+      "grade": "",
+      "effects": "Dài hơn mười trượng, hình ma thần, dao dài.",
+      "owner": "Ma tộc",
+      "first_chapter": 1873
+    },
+    {
+      "name": "Cự tháp tam giác của Ma tộc",
+      "type": "ma vật",
+      "grade": "",
+      "effects": "Tháp đáy trăm dặm, phù văn bạc, chở quân.",
+      "owner": "Ma tộc",
+      "first_chapter": 1873
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Song Trọng Lôi Trận",
+      "type": "trận pháp",
+      "levels": "",
+      "effects": "Lôi trận Hàn Lập nói với Lôi Vân Tử, hai người liên thủ.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1870
+    },
+    {
+      "name": "ngũ lôi chi thể",
+      "type": "thể chất",
+      "levels": "",
+      "effects": "Thể chất của Lôi Vân Tử, bị công pháp của một kẻ truy đuổi khắc chế.",
+      "owner": "Lôi Vân Tử",
+      "first_chapter": 1870
+    },
+    {
+      "name": "thần thông lôi trận của Lôi Vân Tử",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Cánh và thân tạo lôi trận, truyền tống lôi trận.",
+      "owner": "Lôi Vân Tử",
+      "first_chapter": 1870
+    },
+    {
+      "name": "thần thông ẩn thân",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Thái Thượng Trưởng Lão Lũng gia vừa luyện thành.",
+      "owner": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Phá Diệt Pháp Mục",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Mắt thứ ba hắc quang trên trán Hàn Lập, bạo phát thần niệm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Kim Triện văn",
+      "type": "văn tự",
+      "levels": "",
+      "effects": "Hàn Lập nắm giữ để hiểu phép luyện Kim Hồ Lô.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "Ngân Khoa văn",
+      "type": "văn tự",
+      "levels": "",
+      "effects": "Hàn Lập nắm giữ để hiểu phép luyện Kim Hồ Lô.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1875
+    },
+    {
+      "name": "âm ba kim sắc của Bức Liệt",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Làm kiếm quang mất linh tính.",
+      "owner": "Bức Liệt",
+      "first_chapter": 1872
+    },
+    {
+      "name": "thần thông hóa đất thành đá",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Thạch Ma dùng.",
+      "owner": "Thạch Ma",
+      "first_chapter": 1874
+    }
+  ],
+  "realms": [
+    {
+      "name": "Hợp Thể Sơ Kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới của Lôi Vân Tử.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Hợp Thể Trung Kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới Hàn Lập tiến giai.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Hợp Thể Hậu Kỳ",
+      "path": "tu tiên",
+      "description": "Thần thông hóa thân Thánh tổ ma tộc.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Đại Thừa Kỳ",
+      "path": "tu tiên",
+      "description": "Tồn tại đuổi giết Hàn Lập và Lôi Vân Tử.",
+      "first_chapter": 1870
+    },
+    {
+      "name": "Hợp Thể kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới tu sĩ như Lũng gia lão tổ.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Nguyên Anh kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới đám đệ tử.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Luyện Hư kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới hai Thiên Vệ.",
+      "first_chapter": 1872
+    },
+    {
+      "name": "Thánh giai",
+      "path": "tu tiên",
+      "description": "Cấp bậc của Linh tộc và ma mãng.",
+      "first_chapter": 1871
+    },
+    {
+      "name": "Hóa Hình",
+      "path": "tu tiên",
+      "description": "Cấp bậc Yêu tộc.",
+      "first_chapter": 1875
+    }
+  ],
+  "concepts": [
+    {
+      "term": "ma kiếp / Ma tai đại kiếp",
+      "category": "lịch sử",
+      "definition": "Đại kiếp Ma tộc xâm nhập Linh Giới.",
+      "first_chapter": 1870
+    },
+    {
+      "term": "ma chướng",
+      "category": "địa lý",
+      "definition": "Vùng ma khí mù mịt nơi Ma tộc phá giới.",
+      "first_chapter": 1871
+    },
+    {
+      "term": "Ma hải",
+      "category": "địa lý",
+      "definition": "Biển ma khí tạo bởi ma chướng vỡ.",
+      "first_chapter": 1872
+    },
+    {
+      "term": "thánh tế",
+      "category": "xã hội",
+      "definition": "Cuộc tế chiến của Ma tộc; lần này có thể chiếm Linh Giới.",
+      "first_chapter": 1874
+    },
+    {
+      "term": "Thánh tổ",
+      "category": "thuật ngữ",
+      "definition": "Thủ lĩnh tối cao Ma tộc.",
+      "first_chapter": 1870
+    },
+    {
+      "term": "Thánh thành",
+      "category": "thuật ngữ",
+      "definition": "Thành do Ma tộc xây ở Linh Giới.",
+      "first_chapter": 1874
+    },
+    {
+      "term": "Quyển 10: MA GIỚI CHI CHIẾN",
+      "category": "khác",
+      "definition": "Tên quyển truyện.",
+      "first_chapter": 1870
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập gặp Lôi Vân Tử và bị hai kẻ đuổi kịp",
+      "type": "gặp gỡ",
+      "chapter_start": 1870,
+      "chapter_end": 1870,
+      "location": "man hoang",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "nhân vật chính"
+        },
+        {
+          "name": "Lôi Vân Tử",
+          "role": "đồng minh"
+        },
+        {
+          "name": "nữ tử váy trắng (truy binh của Lôi Vân Tử)",
+          "role": "truy binh"
+        },
+        {
+          "name": "nam tử xấu xí mặc trường bào",
+          "role": "truy binh"
+        }
+      ],
+      "cause": "Cả hai bị Đại Thừa/ma đuổi giết",
+      "outcome": "Lôi trận bị hoa thụ phá tan, hai kẻ truy đuổi hiện thân",
+      "consequences": "Chưa phân",
+      "winner": null,
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": true,
+      "kind": "explicit"
+    },
+    {
+      "name": "Giao dịch Kình Thiên Cự Thuyền",
+      "type": "giao dịch",
+      "chapter_start": 1871,
+      "chapter_end": 1871,
+      "location": "",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "bên mua"
+        },
+        {
+          "name": "Lũng gia lão tổ",
+          "role": "bên bán"
+        }
+      ],
+      "cause": "Hàn Lập đổi linh nhũ, tài liệu",
+      "outcome": "Hàn Lập nhận thuyền, hẹn vào Ma giới",
+      "consequences": "Lũng gia hẹn báo trước chuyến vào Ma giới",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập giao thuyền cho đệ tử tại Thiên Uyên Thành",
+      "type": "sắp xếp",
+      "chapter_start": 1871,
+      "chapter_end": 1871,
+      "location": "Thiên Uyên Thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": "người nhận"
+        }
+      ],
+      "cause": "Ma kiếp sắp tới",
+      "outcome": "Đệ tử luyện quen cự thuyền",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "hơn hai tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Ma chướng bạo mở, Ma Dơi xuất hiện",
+      "type": "xâm nhập",
+      "chapter_start": 1871,
+      "chapter_end": 1872,
+      "location": "gần Thiên Uyên Thành",
+      "participants": [
+        {
+          "name": "Ma Dơi",
+          "role": ""
+        },
+        {
+          "name": "Thiên Vệ",
+          "role": "canh giữ"
+        }
+      ],
+      "cause": "Ma chướng vỡ",
+      "outcome": "Ma tộc xâm nhập Linh Giới",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "một ngày kia",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Bức Liệt tập kích hai Thiên Vệ",
+      "type": "chiến đấu",
+      "chapter_start": 1872,
+      "chapter_end": 1872,
+      "location": "cánh rừng gần ma chướng",
+      "participants": [
+        {
+          "name": "Bức Liệt",
+          "role": "kẻ tấn công"
+        },
+        {
+          "name": "Kim đạo hữu",
+          "role": "nạn nhân"
+        },
+        {
+          "name": "Trần huynh",
+          "role": "thoát bằng truyền tống"
+        }
+      ],
+      "cause": "Phát hiện hai tu sĩ Luyện Hư kỳ",
+      "outcome": "Kim đạo hữu và hắc giáp vệ sĩ chết, Trần huynh thoát",
+      "consequences": "",
+      "winner": "Bức Liệt",
+      "methods": "âm ba kim sắc, huyết quang quyền, quang nhận hắc",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Cược Bức Liệt và Mông Man",
+      "type": "giao ước",
+      "chapter_start": 1872,
+      "chapter_end": 1872,
+      "location": "",
+      "participants": [
+        {
+          "name": "Bức Liệt",
+          "role": ""
+        },
+        {
+          "name": "Mông Man",
+          "role": ""
+        }
+      ],
+      "cause": "Tranh giành",
+      "outcome": "Hẹn ba ngày xem tộc nào giết nhiều nhân tộc hơn",
+      "consequences": "Thua phải nhường thu hoạch tam thành Linh Giới",
+      "winner": "",
+      "methods": "",
+      "time_marker": "ba ngày sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Các ma thú tràn ra từ ma chướng",
+      "type": "xâm nhập",
+      "chapter_start": 1873,
+      "chapter_end": 1873,
+      "location": "",
+      "participants": [
+        {
+          "name": "Huyết Bức",
+          "role": ""
+        },
+        {
+          "name": "Lôi Ngưu",
+          "role": ""
+        },
+        {
+          "name": "Tam Nhãn Ma Mãng",
+          "role": ""
+        },
+        {
+          "name": "Ma trùng",
+          "role": ""
+        }
+      ],
+      "cause": "Lệnh thánh tổ",
+      "outcome": "Mười mấy đợt ma thú triều bay đi",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Cự tháp Ma tộc giáng xuống",
+      "type": "xâm nhập",
+      "chapter_start": 1873,
+      "chapter_end": 1874,
+      "location": "",
+      "participants": [
+        {
+          "name": "Ma tộc",
+          "role": ""
+        }
+      ],
+      "cause": "Phá giới",
+      "outcome": "Dựng thành, tế đàn Thánh tổ",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Huyết Quang Thánh Tổ hiện thân",
+      "type": "nghi lễ",
+      "chapter_start": 1874,
+      "chapter_end": 1874,
+      "location": "Thánh thành của Ma tộc",
+      "participants": [
+        {
+          "name": "Huyết Quang Thánh Tổ",
+          "role": ""
+        }
+      ],
+      "cause": "",
+      "outcome": "Lệnh xây ba Thánh thành, bảy ngày sau tiến đánh",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập tế luyện Kim Hồ Lô và Vạn Kiếm Đồ",
+      "type": "luyện bảo",
+      "chapter_start": 1875,
+      "chapter_end": 1875,
+      "location": "Thiên Uyên Thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        }
+      ],
+      "cause": "Chuẩn bị chiến",
+      "outcome": "Điều khiển Vạn Kiếm Đồ thất bại",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Ma tộc tới dưới thành Thiên Uyên",
+      "type": "phòng thủ",
+      "chapter_start": 1875,
+      "chapter_end": 1875,
+      "location": "Thiên Uyên Thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": ""
+        }
+      ],
+      "cause": "Ma tộc tới thành",
+      "outcome": "Hàn Lập tới Thiên Uyên Thành",
+      "consequences": "",
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể Trung Kỳ",
+      "chapter": 1870,
+      "note": "",
+      "quote": "tiến giai đến cảnh giới Hợp Thể Trung Kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lôi Vân Tử",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể Sơ Kỳ",
+      "chapter": 1870,
+      "note": "",
+      "quote": "Đại hán này đúng là một tu sĩ Hợp Thể Sơ Kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thông linh khôi lỗi",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "hiện hình",
+      "new_value": "thu vào tay áo",
+      "chapter": 1870,
+      "note": "",
+      "quote": "bị hắn thu vào trong tay áo",
+      "kind": "explicit"
+    },
+    {
+      "entity": "phi xa của Hàn Lập",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "đang dùng",
+      "new_value": "thu vào người",
+      "chapter": 1870,
+      "note": "",
+      "quote": "phi xa liền hóa thành một đoàn linh quang nhập vào trong người",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kình Thiên Cự Thuyền",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Lũng gia lão tổ",
+      "new_value": "Hàn Lập",
+      "chapter": 1871,
+      "note": "giao dịch",
+      "quote": "Hàn Lập cười khẽ nói",
+      "kind": "explicit"
+    },
+    {
+      "entity": "linh nhũ",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Lũng gia lão tổ",
+      "chapter": 1871,
+      "note": "",
+      "quote": "thu lấy linh nhũ cùng vòng tay trữ vật",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kình Thiên Cự Thuyền",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "môn hạ đệ tử của Hàn Lập",
+      "chapter": 1871,
+      "note": "giao đệ tử sử dụng",
+      "quote": "đem Kình Thiên Cự Thuyền giao cho mấy tên đệ tử",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "Thiên Uyên Thành",
+      "chapter": 1871,
+      "note": "về lại",
+      "quote": "quay về Thiên Uyên Thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim đạo hữu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết",
+      "chapter": 1872,
+      "note": "bị xuyên thủng lưng",
+      "quote": "tay thoáng mơ hồ, liền quỷ dị xuyên thủng qua lưng đối phương",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim đạo hữu",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "hơn mười bổn mạng pháp bảo",
+      "new_value": "mất",
+      "chapter": 1872,
+      "note": "",
+      "quote": "hơn mười kiện bổn mạng pháp bảo khổ tu mấy ngàn năm đã mất",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Trần huynh",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "rừng gần ma chướng",
+      "new_value": "truyền tống về thành",
+      "chapter": 1872,
+      "note": "",
+      "quote": "Chiếc Kim chu trong sát na đã được truyền tống đi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Mông Man",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "cây đại thụ",
+      "new_value": "cự hán đầu trâu",
+      "chapter": 1872,
+      "note": "hiện nguyên hình",
+      "quote": "biến thành một cự hán thân cao năm sáu trượng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lôi Ngưu",
+      "entity_type": "creature",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1872,
+      "note": "phá giới",
+      "quote": "tộc nhân cũng đã phá giới mà vào",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tam Nhãn Ma Mãng",
+      "entity_type": "creature",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1873,
+      "note": "",
+      "quote": "Đám Tam Nhãn Ma Mãng thấy thế",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bổn mạng thần mãng của Vệ huynh",
+      "entity_type": "creature",
+      "attribute": "other",
+      "old_value": "trước",
+      "new_value": "tiến giai ngang thánh giai sơ kỳ",
+      "chapter": 1873,
+      "note": "tiến giai",
+      "quote": "chỉ sợ hiện giờ đã ngang với một tồn tại thánh giai sơ kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ô trượng đầu quỷ thân giao",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Huyết Quang Thánh Tổ",
+      "chapter": 1874,
+      "note": "triệu từ ma hải",
+      "quote": "hạ vào trong tay Huyết Quang Thánh Tổ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Hồ Lô",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "phi kiếm kim thuộc tính chưa hoàn chỉnh",
+      "new_value": "phi kiếm ngũ hành đã luyện",
+      "chapter": 1875,
+      "note": "",
+      "quote": "luyện chế ra một bộ phi kiếm ngũ hành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Vạn Kiếm Đồ",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "chưa tế luyện",
+      "new_value": "tế luyện được một nửa",
+      "chapter": 1875,
+      "note": "",
+      "quote": "đến giờ mới tế luyện xong có một nửa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "vòng tay trữ vật",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Lũng gia lão tổ",
+      "chapter": 1871,
+      "note": "giao dịch",
+      "quote": "thu lấy linh nhũ cùng vòng tay trữ vật",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kình Thiên Cự Thuyền",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "phóng to",
+      "new_value": "thu nhỏ vài tấc, cất vào tay áo",
+      "chapter": 1871,
+      "note": "",
+      "quote": "thu luôn vào tay áo",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thiên Uyên Thành",
+      "new_value": "tầng cao nhất tòa tháp, bế quan",
+      "chapter": 1871,
+      "note": "bế quan tu luyện",
+      "quote": "tiếp tục bế quan tu luyện",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "Thiên Uyên Thành (qua truyền tống pháp trận)",
+      "chapter": 1871,
+      "note": "",
+      "quote": "truyền tống pháp trận mà quay về Thiên Uyên Thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "tiểu kiếm bạc của kim giáp đại hán",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "bổn mạng pháp bảo",
+      "new_value": "bị âm ba phá, mất liên hệ, rơi xuống",
+      "chapter": 1872,
+      "note": "",
+      "quote": "hơn mười kiện bổn mạng pháp bảo khổ tu mấy ngàn năm đã mất",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hắc giáp vệ sĩ trên Kim chu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết, Nguyên Anh bị trảm diệt",
+      "chapter": 1872,
+      "note": "bị Bức Liệt giết",
+      "quote": "ngay cả Nguyên Anh cũng bị trảm diệt",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Trần huynh",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Kim chu canh ma chướng",
+      "new_value": "truyền tống trốn về thành",
+      "chapter": 1872,
+      "note": "lão giả thấp bé",
+      "quote": "Chiếc Kim chu trong sát na đã được truyền tống đi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bức Liệt",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1872,
+      "note": "",
+      "quote": "vừa tiến vào Linh Giới đã phát hiện hai tu sĩ Luyện Hư kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Huyết Bức",
+      "entity_type": "creature",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới (các hướng)",
+      "chapter": 1873,
+      "note": "",
+      "quote": "hóa thành hơn mười đám huyết vân",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hồn Châu",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1873,
+      "note": "",
+      "quote": "hành trình lần này tới Linh Giới",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Quái trùng bọ ngựa tím (thú cưỡi của Hồn Châu)",
+      "entity_type": "creature",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Hồn Châu",
+      "chapter": 1873,
+      "note": "",
+      "quote": "một con Quái trùng dài tới hơn hai trượng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ma trùng",
+      "entity_type": "creature",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1873,
+      "note": "",
+      "quote": "Hằng hà sa số ma trùng chi chít từ trong hắc khí tuôn ra",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Cự tháp tam giác của Ma tộc",
+      "entity_type": "item",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "hạ xuống Linh Giới, thành trung tâm Thánh thành",
+      "chapter": 1873,
+      "note": "",
+      "quote": "Kịch liệt dao động phá giới mà đến",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Sa huynh",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh Giới",
+      "chapter": 1874,
+      "note": "phi thăng từ Nhân giới lên Ma giới, nay đến Linh Giới",
+      "quote": "lại một lần nữa được thấy những thứ này",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Huyết Quang Thánh Tổ",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "tế đàn trong Thánh thành Ma tộc ở Linh Giới",
+      "chapter": 1874,
+      "note": "",
+      "quote": "Bái kiến Huyết Quang Thánh Tổ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thạch Ma",
+      "entity_type": "creature",
+      "attribute": "location",
+      "old_value": "cự tháp",
+      "new_value": "tường thành đất đá quanh Thánh thành",
+      "chapter": 1874,
+      "note": "",
+      "quote": "Hoàng quang chớp động trong tiếng tiêm minh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thú khổng lồ xanh dưới đáy biển",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "ẩn dưới đáy biển",
+      "new_value": "nuốt ma thú, chìm lại xuống đáy biển",
+      "chapter": 1875,
+      "note": "",
+      "quote": "chậm rãi chìm xuống đáy biển",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Hồ Lô",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "tiên nhân (Quảng Hàn Giới)",
+      "new_value": "Hàn Lập",
+      "chapter": 1875,
+      "note": "thu được từ cấm địa",
+      "quote": "hắn thu được trong cấm địa Quảng Hàn Giới",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Hồ Lô",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Hàn Lập (thu lại vào tay áo)",
+      "chapter": 1875,
+      "note": "",
+      "quote": "đem Kim Hồ Lô cùng Vạn Kiếm Đồ thu lại",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "tầng tháp cao nhất",
+      "new_value": "Thiên Uyên thành (tường thành)",
+      "chapter": 1875,
+      "note": "được Trưởng lão hội mời đến Quan Thiên Thai",
+      "quote": "liền hướng Thiên Uyên thành bên cạnh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "báo tin Ma tộc đến thành, truyền âm cho Hàn Lập",
+      "chapter": 1875,
+      "note": "",
+      "quote": "Tựa hồ Ma tộc đã tới thành",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Hải Đại Thiếu",
+      "start_chapter": 1875,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Sư tôn, vừa rồi Trưởng lão hội",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "đồng minh",
+      "target": "Lôi Vân Tử",
+      "start_chapter": 1870,
+      "end_chapter": null,
+      "note": "quen từ dị tộc",
+      "quote": "Lôi huynh, Hàn mỗ cũng định hỏi",
+      "kind": "explicit"
+    },
+    {
+      "source": "Lũng gia lão tổ",
+      "relation": "đồng minh",
+      "target": "Thái Thượng Trưởng Lão áo bào đen của Lũng gia",
+      "start_chapter": 1871,
+      "end_chapter": null,
+      "note": "",
+      "quote": "nếu không cũng chẳng tìm tới hợp tác với Lũng huynh",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bức Liệt",
+      "relation": "khác",
+      "target": "Mông Man",
+      "start_chapter": 1872,
+      "end_chapter": null,
+      "note": "đối thủ cạnh tranh, cùng nhóm đầu vào Linh Giới",
+      "quote": "Mông Man, là ngươi!",
+      "kind": "explicit"
+    },
+    {
+      "source": "Vệ huynh (thanh giáp Ma tộc)",
+      "relation": "đồng minh",
+      "target": "Hồn Châu",
+      "start_chapter": 1873,
+      "end_chapter": null,
+      "note": "hợp tác liên thủ hai tộc",
+      "quote": "cùng hành sự chăng",
+      "kind": "explicit"
+    },
+    {
+      "source": "Sa huynh",
+      "relation": "đồng minh",
+      "target": "Tam Dương",
+      "start_chapter": 1874,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Sa huynh, sao ngươi lại bi quan như thế",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bức Liệt",
+      "relation": "chủ sở hữu",
+      "target": "Huyết Ma Dơi (Ngũ Bức)",
+      "start_chapter": 1872,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Tham kiến Đại thống lĩnh!",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bức Liệt",
+      "relation": "thành viên",
+      "target": "Huyết Bức nhất tộc",
+      "start_chapter": 1872,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Với tốc độ của Huyết Bức nhất tộc chúng ta",
+      "kind": "explicit"
+    },
+    {
+      "source": "Mông Man",
+      "relation": "thành viên",
+      "target": "Lôi Ngưu nhất tộc",
+      "start_chapter": 1872,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Lôi Ngưu tộc chúng ta đã nhận được lệnh",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Kẻ đuổi giết Lôi Vân Tử",
+      "type": "bí ẩn",
+      "description": "Hai kẻ truy đuổi (nữ tử váy trắng, nam tử xấu xí) muốn Lôi Vân Tử giao 'thứ đó'; danh tính chưa rõ.",
+      "opened_chapter": 1870,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Chuyến đi Ma giới cùng Lũng gia",
+      "type": "lời hứa",
+      "description": "Hàn Lập hẹn phó ước khi Lũng gia lão tổ báo.",
+      "opened_chapter": 1871,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Cược Bức Liệt và Mông Man",
+      "type": "mục tiêu",
+      "description": "Ba ngày xem tộc nào giết nhiều nhân tộc hơn.",
+      "opened_chapter": 1872,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Ma tộc tiến đánh cứ điểm lớn nhất nhân loại",
+      "type": "mục tiêu",
+      "description": "Bảy ngày sau tiến tới cứ điểm gần nhất.",
+      "opened_chapter": 1874,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Tế luyện Vạn Kiếm Đồ",
+      "type": "mục tiêu",
+      "description": "Hàn Lập mới tế luyện xong một nửa, thử điều khiển thất bại.",
+      "opened_chapter": 1875,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
 }

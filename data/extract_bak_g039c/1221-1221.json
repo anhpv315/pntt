@@ -1,0 +1,130 @@
+{
+  "batch": "1221-1221",
+  "chapters": [
+    {"seq": 1221, "title": "Chương 1228: Thanh Lang, Xích Mãng, Báo Cầm",
+     "summary": "Tần tiên sư thuyết phục phu nhân đồng ý dùng Hàn Lập làm người phụ trợ để đoạt một kiện vật do yêu thú hộ bảo canh giữ, hứa sau khi kết đan sẽ nâng đỡ Phan Thanh. Hàn Lập được bổ nhiệm làm Phó Đội, có phòng riêng và nghiền ngẫm đệ ngũ tầng Kim Cương quyết. Ngày thứ bảy chuông báo thú triều vang khắp An Viễn Thành; Thành chủ nhận báo cáo thú triều chia ba đợt và phân công phòng thủ. Hàn Lập theo Trương Khuê lên tường thành quan sát đàn Thanh Lang thú vô số kể.",
+     "key_points": [
+       "Tần tiên sư muốn lợi dụng Hàn Lập (tu thành Kim Cương quyết tầng ba, sức lực lớn) để đoạt vật giúp mình kết đan; phu nhân miễn cưỡng đồng ý vì tương lai kết đan của Phan Thanh.",
+       "Hàn Lập là tu sĩ Hóa Thần Kỳ mới từ Nhân giới tới, pháp lực hiện vô lực, chưa biết mình bị tính kế.",
+       "Hàn Lập được bổ nhiệm Phó Đội, lộ chút thần lực khiến người bất phục im lặng.",
+       "Hàn Lập nghiên cứu đệ ngũ tầng Kim Cương quyết; khác Minh Vương quyết, phải nhờ linh khí rót vào thân thể để tu luyện.",
+       "Ngày thứ ba Hàn Lập lặng lẽ rời khách điếm nửa ngày, không rõ đi đâu.",
+       "Thú triều bộc phát, toàn thành giới nghiêm; luyện thể sĩ và vệ binh tự tiện xuất thành sẽ bị giết.",
+       "Thú triều gồm ba đợt: Thanh Lang thú, Xích Mãng thú và phi cầm; Thành chủ giao tu sĩ đối phó phi cầm, luyện thể sĩ và vệ binh đối phó Thanh Lang và Xích Mãng.",
+       "Thành chủ đã đặt mua Bạo Tinh Tiễn từ Thiên Đông Thương Hành để phòng không.",
+       "Trương Khuê nhắc đến Ngân Lang thú khiến Hàn Lập biến sắc."
+     ],
+     "time_marker": "mấy hôm sau; ngày thứ ba; ngày thứ bảy"}
+  ],
+  "boundary": {"opens_mid_scene": true, "opening_note": "Mở giữa cuộc bàn bạc của Tần tiên sư với phu nhân và Phan Thanh về việc lợi dụng Hàn Lập.", "ends_mid_scene": true, "ending_note": "Kết thúc khi Hàn Lập và Trương Khuê đứng trên tường thành quan sát đàn Thanh Lang thú, thú triều chưa giao chiến."},
+  "characters": [
+    {"name": "Hàn Lập", "aliases": ["Hàn huynh đệ", "Hàn mỗ"], "gender": "nam", "race": "nhân tộc", "origin": "Nhân giới", "age_note": "", "appearance": "", "personality": "bình tĩnh, tò mò",
+     "description": "Tu sĩ Hóa Thần Kỳ mới từ Nhân giới tới, pháp lực hiện hoàn toàn vô lực; làm hộ vệ trong Thiên Đông Thương Hành, được bổ nhiệm Phó Đội; tu luyện Kim Cương quyết.",
+     "identity_hints": ["Hóa Thần Kỳ tu sĩ từ Nhân giới", "Phó Đội đội hộ vệ Thiên Đông Thương Hành", "tu luyện Kim Cương quyết đệ ngũ tầng", "từng tu Minh Vương quyết", "biến sắc khi nghe tới Ngân Lang"],
+     "named": true, "first_chapter": 1221},
+    {"name": "Tần tiên sư", "aliases": ["cẩm bào nam tử", "cẩm bào thanh niên", "Tần mỗ"], "gender": "nam", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "mặc cẩm bào", "personality": "mưu tính, khéo léo",
+     "description": "Tu sĩ (thuộc nhóm Trúc Cơ Kỳ) muốn đoạt một kiện vật do yêu thú hộ bảo canh giữ để kết đan; mưu dùng Hàn Lập làm người phụ trợ; là sư huynh của Phan Thanh.",
+     "identity_hints": ["sư huynh của Phan Thanh", "muốn kết đan", "lợi dụng thú triều để đoạt bảo vật", "tính kế Hàn Lập"],
+     "named": true, "first_chapter": 1221},
+    {"name": "phu nhân", "aliases": ["phụ nhân"], "gender": "nữ", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "biết cân nhắc nặng nhẹ, vì con",
+     "description": "Mẹ của Phan Thanh; có Trương đầu lĩnh và Liễu thị huynh đệ theo bên; miễn cưỡng đồng ý để Tần tiên sư dùng Hàn Lập.",
+     "identity_hints": ["mẹ Phan Thanh", "liên quan đội hộ vệ Thiên Đông Thương Hành", "từng ví Hàn Lập có thể thành Hỏa Lão thứ hai"],
+     "named": false, "first_chapter": 1221},
+    {"name": "Phan Thanh", "aliases": ["Thanh nhi", "lam bào thanh niên", "Phan sư đệ", "Phan hiền đệ"], "gender": "nam", "race": "nhân tộc", "origin": "", "age_note": "trẻ tuổi", "appearance": "mặc lam bào", "personality": "",
+     "description": "Con trai của phu nhân, sư đệ của Tần tiên sư, tư chất tốt, hi vọng kết đan sau này.",
+     "identity_hints": ["con trai phu nhân", "sư đệ Tần tiên sư"],
+     "named": true, "first_chapter": 1221},
+    {"name": "Trương Khuê", "aliases": ["Trương đội trưởng", "hán tử mặt sẹo", "Trương huynh"], "gender": "nam", "race": "nhân tộc", "origin": "", "age_note": "", "appearance": "mặt có sẹo", "personality": "có uy, nghiêm khắc",
+     "description": "Đội trưởng đội hộ vệ hơn mười năm, uy tín lớn; dẫn Hàn Lập lên tường thành quan sát thú triều; từng thấy Ngân Lang thú trong một lần thú triều trước.",
+     "identity_hints": ["đội trưởng hộ vệ Thiên Đông Thương Hành", "mặt sẹo", "từng thấy Ngân Lang thú"],
+     "named": true, "first_chapter": 1221},
+    {"name": "Trương đầu lĩnh", "aliases": [], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "",
+     "description": "Người luôn bên cạnh phu nhân, được Tần tiên sư nhắc như lựa chọn thay thế (chỉ được nhắc đến). Văn bản không nói rõ có phải Trương Khuê hay không.",
+     "identity_hints": ["luôn bên cạnh phu nhân", "không tinh thông Kim Cương quyết"],
+     "named": true, "first_chapter": 1221},
+    {"name": "Liễu thị huynh đệ", "aliases": [], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "",
+     "description": "Hai huynh đệ họ Liễu luôn bên cạnh phu nhân (chỉ được nhắc đến).",
+     "identity_hints": ["thủ hạ phu nhân"],
+     "named": true, "first_chapter": 1221},
+    {"name": "Hỏa Lão", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "",
+     "description": "Nhân vật được phu nhân dùng để so sánh tiềm lực Hàn Lập (chỉ được nhắc đến).",
+     "identity_hints": ["Hàn Lập được ví có thể thành Hỏa Lão thứ hai"],
+     "named": true, "first_chapter": 1221},
+    {"name": "tử bào đại hán", "aliases": ["Thành Chủ An Viễn Thành", "tôn chủ", "Đại nhân"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "mặc tử bào", "personality": "lo âu, âm trầm",
+     "description": "Thành chủ An Viễn Thành, chỉ huy phòng thủ thú triều; đã đặt mua Bạo Tinh Tiễn từ Thiên Đông Thương Hành.",
+     "identity_hints": ["Thành chủ An Viễn Thành", "đứng trên tháp cao tường thành phía Nam"],
+     "named": false, "first_chapter": 1221},
+    {"name": "thanh cốt giáp sĩ", "aliases": [], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "mặc giáp thanh cốt", "personality": "",
+     "description": "Thuộc hạ báo cáo tình hình thú triều cho Thành chủ An Viễn Thành và nhận lệnh sắp xếp phòng thủ.",
+     "identity_hints": ["thuộc hạ Thành chủ An Viễn Thành"],
+     "named": false, "first_chapter": 1221}
+  ],
+  "creatures": [
+    {"name": "Thanh Lang thú", "type": "yêu thú", "description": "Lang thú toàn thân xanh nhạt, mắt bích lục; ở Hắc Lang Sơn Mạch; hơn ba trăm năm chưa bộc phát thú triều nên số lượng cực lớn.", "abilities": "", "owner": "", "first_chapter": 1221},
+    {"name": "Xích Mãng thú", "type": "yêu thú", "description": "Một trong ba đàn thú tấn công An Viễn Thành, hơn ba trăm năm chưa bộc phát thú triều.", "abilities": "", "owner": "", "first_chapter": 1221},
+    {"name": "Phi Cầm thú", "type": "yêu thú", "description": "Đàn phi cầm trong thú triều, khó đối phó vì An Viễn Thành yếu về lực lượng đối không.", "abilities": "bay lượn", "owner": "", "first_chapter": 1221},
+    {"name": "Độc Giác Cự Lang", "type": "khác", "description": "Thú cưỡi, được vệ binh và hộ vệ dùng để cưỡi chạy.", "abilities": "", "owner": "", "first_chapter": 1221},
+    {"name": "Ngân Lang thú", "type": "yêu thú", "description": "Loài khó đối phó nhất trong lang thú, hiếm thấy; một con bằng khoảng mười con Thanh Lang thú.", "abilities": "", "owner": "", "first_chapter": 1221},
+    {"name": "Hồng Lang", "type": "yêu thú", "description": "Một loại lang thú mạnh hơn Thanh Lang thú (chỉ được nhắc đến).", "abilities": "", "owner": "", "first_chapter": 1221},
+    {"name": "Hoàng Lang", "type": "yêu thú", "description": "Một loại lang thú mạnh hơn Thanh Lang thú (chỉ được nhắc đến).", "abilities": "", "owner": "", "first_chapter": 1221}
+  ],
+  "locations": [
+    {"name": "An Viễn Thành", "type": "thành thị", "parent": "", "description": "Thành bị thú triều tấn công; có tháp cao ở tường thành phía Nam; lực lượng đối không yếu.", "first_chapter": 1221},
+    {"name": "Phỉ Thúy Thảo Nguyên", "type": "thảo nguyên", "parent": "", "description": "Được nhắc trong báo cáo về nguồn gốc đàn thú xâm phạm.", "first_chapter": 1221},
+    {"name": "Hắc Lang Sơn Mạch", "type": "sơn mạch", "parent": "", "description": "Nơi đàn Thanh Lang thú sinh sống.", "first_chapter": 1221},
+    {"name": "Nhân giới", "type": "giới diện", "parent": "", "description": "Nơi Hàn Lập vừa từ đó tới (chỉ được nhắc đến).", "first_chapter": 1221}
+  ],
+  "factions": [
+    {"name": "Thiên Đông Thương Hành", "type": "thương hội", "leader": "", "description": "Thương hành có đội hộ vệ mà Hàn Lập tham gia; có xe thú; bán Bạo Tinh Tiễn cho Thành chủ An Viễn Thành.", "first_chapter": 1221}
+  ],
+  "items": [
+    {"name": "Bạo Tinh Tiễn", "type": "tên nỏ", "grade": "", "effects": "Có đặc tính giúp bảo vệ tầng không trung chống phi cầm.", "owner": "Thành chủ An Viễn Thành (đặt hàng từ Thiên Đông Thương Hành)", "first_chapter": 1221}
+  ],
+  "techniques": [
+    {"name": "Kim Cương quyết", "type": "luyện thể công pháp", "levels": "đệ tam tầng; đệ ngũ tầng", "effects": "Tu thành đệ tam tầng thì không sợ linh khí trung và thấp giai công kích; tu luyện phải nhờ linh khí rót vào thân thể.", "owner": "Hàn Lập", "first_chapter": 1221},
+    {"name": "Minh Vương quyết", "type": "công pháp", "levels": "", "effects": "Tu luyện bằng pháp lực trong cơ thể hiệp lực, rất tiện lợi.", "owner": "Hàn Lập", "first_chapter": 1221}
+  ],
+  "realms": [
+    {"name": "Trúc Cơ Kỳ", "path": "tu tiên", "description": "Cảnh giới của vài tu sĩ trong nhóm Tần tiên sư.", "first_chapter": 1221},
+    {"name": "Kết Đan", "path": "tu tiên", "description": "Mục tiêu của Tần tiên sư và Phan Thanh.", "first_chapter": 1221},
+    {"name": "Hóa Thần Kỳ", "path": "tu tiên", "description": "Cảnh giới của Hàn Lập.", "first_chapter": 1221}
+  ],
+  "concepts": [
+    {"term": "thú triều", "category": "thuật ngữ", "definition": "Đợt đàn thú/yêu thú lớn tấn công thành thị; có lớn nhỏ, chủng loại mạnh yếu khác nhau; thường chia nhiều đợt.", "first_chapter": 1221},
+    {"term": "luyện thể sĩ", "category": "xã hội", "definition": "Người tu luyện thân thể; trong thú triều cùng vệ binh đối phó thú trên mặt đất và bị cấm tự tiện xuất thành.", "first_chapter": 1221},
+    {"term": "yêu thú hộ bảo", "category": "thuật ngữ", "definition": "Yêu thú canh giữ bảo vật; nếu kinh động sẽ không có cơ hội hạ thủ lần hai.", "first_chapter": 1221}
+  ],
+  "events": [
+    {"name": "Tần tiên sư mưu dùng Hàn Lập đoạt bảo vật", "type": "âm mưu", "chapter_start": 1221, "chapter_end": 1221, "location": "",
+     "participants": [{"name": "Tần tiên sư", "role": "chủ mưu"}, {"name": "phu nhân", "role": "đồng ý"}, {"name": "Phan Thanh", "role": "người hưởng lợi"}, {"name": "Hàn Lập", "role": "bị tính kế"}],
+     "cause": "Tần tiên sư cần người tu Kim Cương quyết tầng ba, sức lớn làm phụ trợ đoạt vật do yêu thú hộ bảo canh giữ.", "outcome": "Phu nhân đồng ý; Tần tiên sư hứa sau khi kết đan sẽ nâng đỡ Phan Thanh.", "consequences": ["Hàn Lập sẽ bị đưa vào việc đoạt bảo trong thú triều"],
+     "winner": "", "methods": "", "time_marker": "",
+     "open_at_start": true, "open_at_end": true, "kind": "explicit"},
+    {"name": "Hàn Lập được bổ nhiệm Phó Đội", "type": "bổ nhiệm", "chapter_start": 1221, "chapter_end": 1221, "location": "Thiên Đông Thương Hành",
+     "participants": [{"name": "Hàn Lập", "role": "được bổ nhiệm"}],
+     "cause": "Có mệnh lệnh từ trên.", "outcome": "Hàn Lập lộ chút thần lực khiến người bất phục im lặng, được phân phòng riêng.", "consequences": [],
+     "winner": "", "methods": "", "time_marker": "sau đó không lâu",
+     "open_at_start": false, "open_at_end": false, "kind": "explicit"},
+    {"name": "Thú triều tấn công An Viễn Thành", "type": "chiến tranh", "chapter_start": 1221, "chapter_end": 1221, "location": "An Viễn Thành",
+     "participants": [{"name": "tử bào đại hán", "role": "chỉ huy phòng thủ"}, {"name": "Thanh Lang thú", "role": "tấn công"}, {"name": "Xích Mãng thú", "role": "tấn công"}, {"name": "Phi Cầm thú", "role": "tấn công"}, {"name": "Hàn Lập", "role": "quan sát"}, {"name": "Trương Khuê", "role": "quan sát"}],
+     "cause": "Thú triều bộc phát.", "outcome": "Toàn thành giới nghiêm; phân công tu sĩ chống phi cầm, luyện thể sĩ và vệ binh chống Thanh Lang, Xích Mãng; đàn Thanh Lang đã áp sát cách tường thành hơn mười dặm.", "consequences": ["luyện thể sĩ và vệ binh tự tiện xuất thành bị giết không tha"],
+     "winner": "", "methods": "Bạo Tinh Tiễn, cung mạnh nỏ cứng, tu sĩ phi hành phòng không", "time_marker": "ngày thứ bảy",
+     "open_at_start": false, "open_at_end": true, "kind": "explicit"}
+  ],
+  "state_changes": [
+    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "affiliation", "old_value": "hộ vệ", "new_value": "Phó Đội", "chapter": 1221, "note": "", "quote": "Hàn Lập được bổ nhiệm làm Phó Đội", "kind": "explicit"},
+    {"entity": "Bạo Tinh Tiễn", "entity_type": "item", "attribute": "owner", "old_value": "Thiên Đông Thương Hành", "new_value": "Thành chủ An Viễn Thành", "chapter": 1221, "note": "Thành chủ đặt hàng.", "quote": "đã tốn kém đặt hàng Bạo Tinh Tiễn từ Thiên Đông Thương Hành", "kind": "explicit"}
+  ],
+  "relations": [
+    {"source": "Tần tiên sư", "relation": "huynh đệ", "target": "Phan Thanh", "start_chapter": 1221, "end_chapter": null, "note": "sư huynh - sư đệ", "quote": "hướng đến vị sư huynh mình thi lễ", "kind": "explicit"},
+    {"source": "phu nhân", "relation": "cha mẹ", "target": "Phan Thanh", "start_chapter": 1221, "end_chapter": null, "note": "", "quote": "đề cập đến nhi tử của mình", "kind": "explicit"},
+    {"source": "tử bào đại hán", "relation": "thành viên", "target": "An Viễn Thành", "start_chapter": 1221, "end_chapter": null, "note": "Thành chủ", "quote": "đích xác là Thành Chủ của An Viễn Thành", "kind": "explicit"},
+    {"source": "Trương Khuê", "relation": "đồng minh", "target": "Hàn Lập", "start_chapter": 1221, "end_chapter": null, "note": "đội trưởng và phó đội", "quote": "Hàn huynh đệ, ngươi theo sát ta", "kind": "inferred"},
+    {"source": "Hàn Lập", "relation": "thành viên", "target": "Thiên Đông Thương Hành", "start_chapter": 1221, "end_chapter": null, "note": "đội hộ vệ", "quote": "vẫn còn muốn ở lại Thiên Đông Thương Hành", "kind": "explicit"}
+  ],
+  "plot_threads": [
+    {"title": "Âm mưu lợi dụng Hàn Lập đoạt bảo vật giúp kết đan", "type": "khác", "description": "Tần tiên sư và phu nhân định dùng Hàn Lập làm phụ trợ đoạt kiện vật do yêu thú hộ bảo canh giữ trong thú triều.", "opened_chapter": null, "resolved_chapter": null, "resolution": "", "status": "open"},
+    {"title": "Hàn Lập rời khách điếm bí mật nửa ngày", "type": "bí ẩn", "description": "Ngày thứ ba Hàn Lập lặng lẽ rời đi nửa ngày, không rõ đi đâu.", "opened_chapter": 1221, "resolved_chapter": null, "resolution": "", "status": "open"},
+    {"title": "Phản ứng của Hàn Lập với Ngân Lang", "type": "phục bút", "description": "Hàn Lập biến sắc khi nghe nhắc đến Ngân Lang thú.", "opened_chapter": 1221, "resolved_chapter": null, "resolution": "", "status": "open"}
+  ]
+}

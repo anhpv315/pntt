@@ -1,1483 +1,1670 @@
 {
- "batch": "2244-2249",
- "chapters": [
-  {
-   "seq": 2244,
-   "title": "Con Rối Khổng Lồ",
-   "summary": "Hàn Lập giải thích âm khí cho Ngân Nguyệt, phá cổng Hỏa Nguyên Tinh bằng hỏa điểu. Gặp con rối Ma tinh khổng lồ cầm lưỡi hái.",
-   "key_points": [
-    "âm khí vô hình",
-    "cổng Hỏa Nguyên Tinh",
-    "con rối Ma tinh"
-   ],
-   "time_marker": ""
-  },
-  {
-   "seq": 2245,
-   "title": "Đại quân con rối",
-   "summary": "Hàn Lập diệt con rối, thu lõi cầu vàng, hút biển lửa; hai người thu gần mười vạn con rối rồi vào bảo tàng Khấp Linh thấy ba bảo vật.",
-   "key_points": [
-    "thu đại quân con rối",
-    "bảo tàng Khấp Linh"
-   ],
-   "time_marker": ""
-  },
-  {
-   "seq": 2246,
-   "title": "Trở Về",
-   "summary": "Hàn Lập chia bảo vật, điều khiển Ma Linh Thánh Chu về Linh giới, nửa năm sau gặp Ngao Khiếu và Mạc Giản Ly ở Thánh Đảo.",
-   "key_points": [
-    "tặng thương cho Ngân Nguyệt",
-    "về Linh giới",
-    "giấu chuyện Chân Tiên"
-   ],
-   "time_marker": "Hai tháng sau; nửa năm sau"
-  },
-  {
-   "seq": 2247,
-   "title": "Tam Thanh Lôi Tiêu Phù",
-   "summary": "Ngao Khiếu sắp độ kiếp với cơ hội rất thấp. Mạc Giản Ly tiết lộ Tam Thanh Lôi Tiêu Phù ở Linh Vương, Linh tộc.",
-   "key_points": [
-    "thiên kiếp Ngao Khiếu",
-    "Linh Vương hơn trăm vạn năm"
-   ],
-   "time_marker": ""
-  },
-  {
-   "seq": 2248,
-   "title": "Nhắm Về Linh Tộc",
-   "summary": "Hàn Lập tặng Hồi Phần Đan và đan chữa hồn, hẹn một năm sau cùng Mạc Giản Ly đi Linh tộc. Gặp các đệ tử, thấy Bạch Quả Nhi tiến bộ.",
-   "key_points": [
-    "đi Linh tộc sau một năm",
-    "tặng đan dược"
-   ],
-   "time_marker": "một năm nữa"
-  },
-  {
-   "seq": 2249,
-   "title": "Cố Nhân Ở Man Hoang",
-   "summary": "Hàn Lập cho Khí Linh Tử và Bạch Quả Nhi đi hoang dã, ban vòng bảo vật, giữ Hải Đại Thiếu lại. Cảnh thanh niên áo trắng giết đàn sư tử lửa ở Thiên Nguyên.",
-   "key_points": [
-    "đệ tử đi hoang dã",
-    "Băng Phượng chưa về",
-    "thanh niên giống Hàn Lập"
-   ],
-   "time_marker": "trưa ngày mai"
-  }
- ],
- "boundary": {
-  "opens_mid_scene": true,
-  "opening_note": "Mở giữa lúc Hàn Lập và Ngân Nguyệt đi trong mê cung Khấp Linh",
-  "ends_mid_scene": true,
-  "ending_note": "Thanh niên áo trắng phóng cột sáng vào đàn sư tử lửa đang chạy"
- },
- "characters": [
-  {
-   "name": "Hàn Lập",
-   "aliases": [
-    "Hàn huynh",
-    "Hàn đạo hữu",
-    "Hàn tiểu tử",
-    "Hàn tiền bối",
-    "Hàn mỗ"
-   ],
-   "gender": "nam",
-   "race": "Nhân tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Nhân vật chính, tu sĩ Đại Thừa, tu luyện Phệ Linh Chân Hỏa; cùng Ngân Nguyệt xông bảo tàng Khấp Linh rồi về Linh giới.",
-   "identity_hints": [
-    "sư phụ của Khí Linh Tử, Hải Đại Thiếu, Bạch Quả Nhi",
-    "có bạn lữ song tu ở Nhân giới",
-    "mặc áo bào xanh"
-   ],
-   "named": true,
-   "first_chapter": 2244
-  },
-  {
-   "name": "Ngân Nguyệt",
-   "aliases": [
-    "Nguyệt nhi",
-    "Linh nhi"
-   ],
-   "gender": "nữ",
-   "race": "Yêu tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "thiếu nữ, quyến rũ",
-   "personality": "",
-   "description": "Nữ tu Hợp Thể kỳ, cháu gái Ngao Khiếu, gọi Hàn Lập là Hàn huynh, tự xưng Nguyệt nhi.",
-   "identity_hints": [
-    "cháu ruột của lão tổ Ngao Khiếu",
-    "đi cùng Hàn Lập vào Ma giới"
-   ],
-   "named": true,
-   "first_chapter": 2244
-  },
-  {
-   "name": "Khấp Linh",
-   "aliases": [
-    "Khấp Linh thánh tổ",
-    "Khấp Linh lão tổ",
-    "lão Khấp Linh"
-   ],
-   "gender": "",
-   "race": "Ma tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thánh tổ hàng đầu của Ma tộc, ngang thủy tổ, để lại bảo tàng, mê cung và đại quân con rối Ma tinh (chỉ được nhắc đến).",
-   "identity_hints": [
-    "chủ bảo tàng ở Ma giới",
-    "đại tông sư luyện chế con rối Ma tinh"
-   ],
-   "named": true,
-   "first_chapter": 2244
-  },
-  {
-   "name": "Ngao Khiếu",
-   "aliases": [
-    "Ngao Khiếu lão tổ",
-    "Ngao đạo hữu",
-    "Ngao huynh"
-   ],
-   "gender": "nam",
-   "race": "Yêu tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "thanh niên tóc bạc trắng",
-   "personality": "",
-   "description": "Lão tổ Yêu tộc, tu sĩ Đại Thừa, tổ phụ Ngân Nguyệt, thiên kiếp sắp đến; hồn bị thương trong phong ấn.",
-   "identity_hints": [
-    "tổ phụ Ngân Nguyệt",
-    "ở Thánh Đảo"
-   ],
-   "named": true,
-   "first_chapter": 2246
-  },
-  {
-   "name": "Mạc Giản Ly",
-   "aliases": [
-    "Mạc huynh",
-    "Mạc tiền bối"
-   ],
-   "gender": "nam",
-   "race": "Nhân tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Lão tổ Nhân tộc, tu sĩ Đại Thừa, dáng ông lão có râu; muốn cùng Hàn Lập đi Linh tộc đoạt Tam Thanh Lôi Tiêu Phù.",
-   "identity_hints": [
-    "ở Thánh Đảo",
-    "bạn cũ của Ngao Khiếu"
-   ],
-   "named": true,
-   "first_chapter": 2246
-  },
-  {
-   "name": "Minh Trùng Mẫu",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Kẻ địch ở Ma giới, bị Hàn Lập chém chết; Hàn Lập đổ cho Bảo Hoa và phong ấn thượng cổ (chỉ được nhắc đến).",
-   "identity_hints": [
-    "bị Hàn Lập giết ở Ma giới"
-   ],
-   "named": true,
-   "first_chapter": 2246
-  },
-  {
-   "name": "Bảo Hoa",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Bị Hàn Lập đổ trách nhiệm việc Minh Trùng Mẫu chết (chỉ được nhắc đến).",
-   "identity_hints": [
-    "liên quan phong ấn thượng cổ"
-   ],
-   "named": true,
-   "first_chapter": 2246
-  },
-  {
-   "name": "Hải Đại Thiếu",
-   "aliases": [
-    "tên đệ tử có Ẩn Lôi linh căn"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "bồng bột nông nổi",
-   "description": "Đệ tử của Hàn Lập, có Ẩn Lôi linh căn, tu vi Hóa Thần Sơ kỳ, bồng bột, từng lỡ miệng.",
-   "identity_hints": [
-    "đệ tử thứ hai của Hàn Lập",
-    "Ẩn Lôi linh căn"
-   ],
-   "named": true,
-   "first_chapter": 2247
-  },
-  {
-   "name": "Thạch Tâm lão tổ",
-   "aliases": [
-    "lão Thạch Tâm"
-   ],
-   "gender": "",
-   "race": "tộc Vân Cương",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đại Thừa tộc Vân Cương, đã chết trong phong ấn thượng cổ; từng giao dịch với Linh Vương về Tam Thanh Lôi Tiêu Phù (chỉ được nhắc đến).",
-   "identity_hints": [
-    "tin tức về phù xuất phát từ hắn"
-   ],
-   "named": true,
-   "first_chapter": 2247
-  },
-  {
-   "name": "Linh Vương",
-   "aliases": [
-    "lão Linh Vương",
-    "lão quái vật Linh tộc"
-   ],
-   "gender": "",
-   "race": "Linh tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Chủ Linh tộc, Đại Thừa, có thể sống hơn trăm vạn năm, giữ Tam Thanh Lôi Tiêu Phù; từng hiện thân qua Phân Linh Phù mượn cơ thể Bạch Thích.",
-   "identity_hints": [
-    "diện mạo như người thường hàng trăm vạn năm",
-    "hiếm ra tay"
-   ],
-   "named": true,
-   "first_chapter": 2247
-  },
-  {
-   "name": "Bạch Thích",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người bị Linh Vương mượn cơ thể bằng Phân Linh Phù ở Ma giới (chỉ được nhắc đến).",
-   "identity_hints": [
-    "thân xác dùng để Linh Vương hiện thân"
-   ],
-   "named": true,
-   "first_chapter": 2247
-  },
-  {
-   "name": "Khí Linh Tử",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử Hàn Lập, tu vi Hóa Thần Hậu Kỳ gần đại thành, sắp ra khu hoang dã rèn luyện.",
-   "identity_hints": [
-    "sư huynh của Bạch Quả Nhi, Hải Đại Thiếu"
-   ],
-   "named": true,
-   "first_chapter": 2248
-  },
-  {
-   "name": "Bạch Quả Nhi",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử ít tuổi nhất của Hàn Lập, thân thể Băng Tủy, tiến lên Hóa Thần Hậu Kỳ.",
-   "identity_hints": [
-    "đệ tử út của Hàn Lập",
-    "thân thể Băng Tủy"
-   ],
-   "named": true,
-   "first_chapter": 2248
-  },
-  {
-   "name": "Chu Quả Nhi",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người được Hàn Lập gọi lên phòng hỏi chuyện, xưng 'vãn bối'.",
-   "identity_hints": [
-    "ở Thánh Đảo"
-   ],
-   "named": true,
-   "first_chapter": 2249
-  },
-  {
-   "name": "Băng Phượng",
-   "aliases": [
-    "sư cô Băng Phượng",
-    "Băng Phương"
-   ],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Sư cô của các đệ tử, tu sĩ Luyện Hư cao cấp, thân thể Băng Phượng, đang du ngoạn khu hoang dã; để lại thẻ bài linh hồn.",
-   "identity_hints": [
-    "sư cô của Khí Linh Tử"
-   ],
-   "named": true,
-   "first_chapter": 2249
-  },
-  {
-   "name": "thanh niên áo trắng sáu cánh ve",
-   "aliases": [
-    "người thanh niên khoác áo trắng"
-   ],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thanh niên mặt thường, hơi giống Hàn Lập, mặt có Ngân Khoa Văn vàng bạc; giết đàn sư tử lửa ở Thiên Nguyên.",
-   "identity_hints": [
-    "mặt thường, nét hao hao Hàn Lập",
-    "sáu cánh ve, nhiều cánh tay"
-   ],
-   "named": false,
-   "first_chapter": 2249
-  },
-  {
-   "name": "thiếu nữ áo bạc",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Thiếu nữ áo bào bạc, mặt lạnh như băng, hiện ảo ảnh phượng hoàng trắng, đứng cạnh thanh niên áo trắng.",
-   "identity_hints": [
-    "ảo ảnh phượng trắng",
-    "đi cùng thanh niên áo trắng"
-   ],
-   "named": false,
-   "first_chapter": 2249
-  },
-  {
-   "name": "bạn lữ song tu của Hàn Lập",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Bạn lữ của Hàn Lập từ Nhân giới (chỉ được nhắc đến).",
-   "identity_hints": [
-    "ở Nhân giới"
-   ],
-   "named": false,
-   "first_chapter": 2246
-  },
-  {
-   "name": "gã Chân Tiên ẩn nấp ở phong ấn thượng cổ",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Chân Tiên ẩn trong phong ấn thượng cổ, Hàn Lập giấu không kể (chỉ được nhắc đến).",
-   "identity_hints": [],
-   "named": false,
-   "first_chapter": 2246
-  }
- ],
- "creatures": [
-  {
-   "name": "Phệ Linh hỏa điểu",
-   "type": "linh thú",
-   "description": "Chim lửa bạc do Hàn Lập dưỡng từ một tia chân hỏa có linh tính, không phải thật thể.",
-   "abilities": "Hút lửa, phình lớn tới trăm trượng, tự hợp lại khi bị chém",
-   "owner": "Hàn Lập",
-   "first_chapter": 2244
-  },
-  {
-   "name": "Con rối Ma tinh",
-   "type": "khác",
-   "description": "Con rối ở Ma giới, mắt gắn tinh thạch đỏ; con khổng lồ tu vi Hợp Thể Hậu Kỳ đại thành, đại quân gần mười vạn.",
-   "abilities": "Lưỡi hái hàn quang, tay lửa, tự hồi phục",
-   "owner": "Khấp Linh (kho); Hàn Lập và Ngân Nguyệt thu",
-   "first_chapter": 2244
-  },
-  {
-   "name": "sư tử lửa",
-   "type": "yêu thú",
-   "description": "Đàn cổ thú giống sư tử, tu vi cỡ Hóa Thần, bị thanh niên áo trắng giết ở Thiên Nguyên.",
-   "abilities": "Phun cầu lửa",
-   "owner": "",
-   "first_chapter": 2249
-  }
- ],
- "locations": [
-  {
-   "name": "Ma giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Giới của Ma tộc; nơi có bảo tàng Khấp Linh.",
-   "first_chapter": 2244
-  },
-  {
-   "name": "mê cung của Khấp Linh",
-   "type": "mê cung",
-   "parent": "Ma giới",
-   "description": "Mê cung có ảo ảnh thú và âm khí, dẫn tới bảo tàng.",
-   "first_chapter": 2244
-  },
-  {
-   "name": "Tàng Bảo Các",
-   "type": "kiến trúc",
-   "parent": "Ma giới",
-   "description": "Hai cái Tàng Bảo Các trước đó chỉ đánh lừa Ma tộc thường (nhắc lại).",
-   "first_chapter": 2244
-  },
-  {
-   "name": "biển lửa Hỏa Nguyên Tinh",
-   "type": "khu vực",
-   "parent": "Ma giới",
-   "description": "Vòm cổng đỏ luyện bằng Hỏa Nguyên Tinh, sau là biển lửa và đài cao con rối.",
-   "first_chapter": 2244
-  },
-  {
-   "name": "bảo tàng của Khấp Linh",
-   "type": "kho báu",
-   "parent": "Ma giới",
-   "description": "Đại điện sau cửa đá xanh với nhiều bệ đá chứa bảo vật.",
-   "first_chapter": 2245
-  },
-  {
-   "name": "Linh giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Giới Hàn Lập trở về sau chuyến Ma giới.",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Thánh Đảo",
-   "type": "đảo",
-   "parent": "Linh giới",
-   "description": "Đảo của hai tộc Nhân và Yêu, nơi Ngao Khiếu, Mạc Giản Ly ở.",
-   "first_chapter": 2246
-  },
-  {
-   "name": "phong ấn thượng cổ",
-   "type": "phong ấn",
-   "parent": "Ma giới",
-   "description": "Nơi Ngao Khiếu, Mạc Giản Ly từng bị nhốt, Thạch Tâm chết.",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Nhân giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Nơi Hàn Lập có bạn lữ song tu (nhắc đến).",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Tẩy Linh Trì",
-   "type": "ao",
-   "parent": "Ma giới",
-   "description": "Nơi Hàn Lập từng vào; trước đó Linh Vương hiện thân.",
-   "first_chapter": 2247
-  },
-  {
-   "name": "Tiên giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Nơi chân tiên luyện Tam Thanh Lôi Tiêu Phù (nhắc đến).",
-   "first_chapter": 2247
-  },
-  {
-   "name": "Linh tộc",
-   "type": "lãnh thổ",
-   "parent": "Linh giới",
-   "description": "Lãnh thổ nhỏ của Linh tộc, nơi Linh Vương ở.",
-   "first_chapter": 2248
-  },
-  {
-   "name": "thành Thiên Uyên",
-   "type": "thành",
-   "parent": "Linh giới",
-   "description": "Nơi Khí Linh Tử định quay về chuẩn bị.",
-   "first_chapter": 2249
-  },
-  {
-   "name": "khu hoang dã",
-   "type": "vùng",
-   "parent": "Linh giới",
-   "description": "Vùng hoang dã nguy hiểm để rèn luyện; chương nhan đề 'Man Hoang'.",
-   "first_chapter": 2249
-  },
-  {
-   "name": "đại lục Thiên Nguyên",
-   "type": "đại lục",
-   "parent": "",
-   "description": "Có mặt nước mênh mông nơi thanh niên áo trắng chiến đấu.",
-   "first_chapter": 2249
-  }
- ],
- "factions": [
-  {
-   "name": "Ma tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Tộc ở Ma giới; Khấp Linh là thánh tổ.",
-   "first_chapter": 2244
-  },
-  {
-   "name": "Nhân tộc",
-   "type": "chủng tộc",
-   "leader": "Mạc Giản Ly",
-   "description": "Một trong hai tộc ở Thánh Đảo.",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Yêu tộc",
-   "type": "chủng tộc",
-   "leader": "Ngao Khiếu",
-   "description": "Một trong hai tộc ở Thánh Đảo.",
-   "first_chapter": 2246
-  },
-  {
-   "name": "tộc Vân Cương",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Tộc của Thạch Tâm lão tổ.",
-   "first_chapter": 2247
-  },
-  {
-   "name": "Linh tộc",
-   "type": "chủng tộc",
-   "leader": "Linh Vương",
-   "description": "Tộc nhỏ, yếu hơn Nhân Yêu, nhưng có Linh Vương cổ xưa.",
-   "first_chapter": 2247
-  }
- ],
- "items": [
-  {
-   "name": "Hỏa Nguyên Tinh",
-   "type": "vật liệu",
-   "grade": "",
-   "effects": "Vật liệu luyện cánh cổng đỏ của kho Khấp Linh.",
-   "owner": "",
-   "first_chapter": 2244
-  },
-  {
-   "name": "quả cầu vàng của con rối",
-   "type": "lõi con rối",
-   "grade": "",
-   "effects": "Quả cầu vàng khắc phù văn, bên trong rỗng, là lõi con rối khổng lồ.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2245
-  },
-  {
-   "name": "vòng trữ vật",
-   "type": "túi trữ vật",
-   "grade": "",
-   "effects": "Dùng thu đại quân con rối.",
-   "owner": "Ngân Nguyệt; Hàn Lập",
-   "first_chapter": 2245
-  },
-  {
-   "name": "ngọn thương xanh cổ kính",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Có dung nhập một mảnh Huyền Thiên Thánh Khí.",
-   "owner": "Ngân Nguyệt",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Huyền Thiên Thánh Khí",
-   "type": "thánh khí",
-   "grade": "",
-   "effects": "Mảnh được dung nhập vào ngọn thương xanh.",
-   "owner": "",
-   "first_chapter": 2246
-  },
-  {
-   "name": "hồ lô vàng nhạt",
-   "type": "bảo vật",
-   "grade": "",
-   "effects": "Hàn Lập ngạc nhiên rồi cất đi.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Ma Linh Thánh Chu",
-   "type": "phi chu",
-   "grade": "thánh khí",
-   "effects": "Thuyền đen dài hơn ngàn trượng, có thần thông không gian, chở được con rối.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2246
-  },
-  {
-   "name": "Tam Thanh Lôi Tiêu Phù",
-   "type": "bí phù",
-   "grade": "vô thượng",
-   "effects": "Vô thượng bí phù Đạo gia, chặn lôi kiếp Đại Thừa; dùng một lần; Linh Vương giữ hơn một lá.",
-   "owner": "Linh Vương",
-   "first_chapter": 2247
-  },
-  {
-   "name": "Phân Linh Phù",
-   "type": "phù",
-   "grade": "",
-   "effects": "Linh Vương dùng để hiện thân qua cơ thể Bạch Thích.",
-   "owner": "Linh Vương",
-   "first_chapter": 2247
-  },
-  {
-   "name": "ba ngọn cực sơn",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Của Hàn Lập, ngăn lôi kiếp hiệu quả, chỉ hắn dùng được.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2247
-  },
-  {
-   "name": "Hồi Phần Đan",
-   "type": "đan dược",
-   "grade": "",
-   "effects": "Bổ sung nguyên khí hao tổn; Hàn Lập đưa Mạc Giản Ly một bình.",
-   "owner": "Mạc Giản Ly",
-   "first_chapter": 2248
-  },
-  {
-   "name": "bình đan chữa tổn thương linh hồn",
-   "type": "đan dược",
-   "grade": "",
-   "effects": "Mấy bình màu khác nhau chữa hồn cho Ngao Khiếu.",
-   "owner": "Ngao Khiếu",
-   "first_chapter": 2248
-  },
-  {
-   "name": "vòng bảo vật ban cho đệ tử",
-   "type": "vòng trữ vật",
-   "grade": "",
-   "effects": "Hai vòng chứa bảo vật hộ mệnh cho chuyến hoang dã.",
-   "owner": "Khí Linh Tử; Bạch Quả Nhi",
-   "first_chapter": 2249
-  },
-  {
-   "name": "thẻ bài linh hồn của Băng Phượng",
-   "type": "thẻ bài",
-   "grade": "",
-   "effects": "Thẻ để lại, còn nguyên thì Băng Phượng còn sống.",
-   "owner": "Hàn Lập/đệ tử giữ",
-   "first_chapter": 2249
-  }
- ],
- "techniques": [
-  {
-   "name": "Phệ Linh Chân Hỏa",
-   "type": "hỏa công",
-   "levels": "",
-   "effects": "Hỏa diễm Hàn Lập tu luyện; miễn nhiễm lửa Ma giới; hóa chim lửa.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2244
-  },
-  {
-   "name": "ánh sáng đông lạnh tiên thiên",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Hàn quang trên lưỡi hái con rối, đánh tan hỏa điểu.",
-   "owner": "con rối Ma tinh",
-   "first_chapter": 2244
-  },
-  {
-   "name": "sáu cánh ve",
-   "type": "thân pháp",
-   "levels": "",
-   "effects": "Dịch chuyển tức thời, phân thân, hơn mười cánh tay phóng cột sáng.",
-   "owner": "thanh niên áo trắng",
-   "first_chapter": 2249
-  }
- ],
- "realms": [
-  {
-   "name": "Kết Đan",
-   "path": "tu tiên",
-   "description": "Cảnh giới của đa số con rối cấp thấp",
-   "first_chapter": 2245
-  },
-  {
-   "name": "Nguyên Anh",
-   "path": "tu tiên",
-   "description": "Cảnh giới con rối",
-   "first_chapter": 2245
-  },
-  {
-   "name": "Hóa Thần",
-   "path": "tu tiên",
-   "description": "Cảnh giới; Hải Đại Thiếu Sơ kỳ, hai đệ tử Hậu kỳ",
-   "first_chapter": 2245
-  },
-  {
-   "name": "Luyện Hư",
-   "path": "tu tiên",
-   "description": "Cảnh giới; Băng Phượng Luyện Hư cao cấp",
-   "first_chapter": 2244
-  },
-  {
-   "name": "Hợp Thể",
-   "path": "tu tiên",
-   "description": "Cảnh giới; Ngân Nguyệt ở đó",
-   "first_chapter": 2244
-  },
-  {
-   "name": "Đại Thừa",
-   "path": "tu tiên",
-   "description": "Cảnh giới Hàn Lập, Ngao Khiếu, Mạc Giản Ly; có thiên kiếp",
-   "first_chapter": 2245
-  },
-  {
-   "name": "Chân Tiên",
-   "path": "tu tiên",
-   "description": "Cảnh giới Tiên giới",
-   "first_chapter": 2246
-  }
- ],
- "concepts": [
-  {
-   "term": "âm khí dơ bẩn",
-   "category": "thuật ngữ",
-   "definition": "Vật vô hình xâm nhập cơ thể, ngăn bằng thần niệm",
-   "first_chapter": 2244
-  },
-  {
-   "term": "thiên kiếp",
-   "category": "quy tắc",
-   "definition": "Lôi kiếp của Đại Thừa; Ngao Khiếu dùng bí thuật trì hoãn hơn ngàn năm làm kiếp mạnh hơn",
-   "first_chapter": 2247
-  },
-  {
-   "term": "Ẩn Lôi linh căn",
-   "category": "thuật ngữ",
-   "definition": "Linh căn của Hải Đại Thiếu; nếu là Đại Thừa có thể giúp độ kiếp",
-   "first_chapter": 2247
-  },
-  {
-   "term": "thân thể Băng Tủy",
-   "category": "thuật ngữ",
-   "definition": "Thể chất của Bạch Quả Nhi",
-   "first_chapter": 2248
-  },
-  {
-   "term": "thân thể Băng Phượng",
-   "category": "thuật ngữ",
-   "definition": "Thể chất của Băng Phượng",
-   "first_chapter": 2249
-  },
-  {
-   "term": "Ngân Khoa Văn",
-   "category": "thuật ngữ",
-   "definition": "Ký tự vàng bạc hiện trên mặt thanh niên áo trắng",
-   "first_chapter": 2249
-  },
-  {
-   "term": "Ma Linh Thánh Chu",
-   "category": "khác",
-   "definition": "Thánh khí, đồn thổi trong truyền thuyết",
-   "first_chapter": 2246
-  }
- ],
- "events": [
-  {
-   "name": "Hàn Lập vạch âm khí và vượt mê cung",
-   "type": "khám phá",
-   "chapter_start": 2244,
-   "chapter_end": 2244,
-   "location": "mê cung của Khấp Linh",
-   "participants": [
+  "batch": "2244-2249",
+  "chapters": [
     {
-     "name": "Hàn Lập",
-     "role": "chủ"
+      "seq": 2244,
+      "title": "Con Rối Khổng Lồ",
+      "summary": "Hàn Lập giải thích âm khí cho Ngân Nguyệt, phá cổng Hỏa Nguyên Tinh bằng hỏa điểu. Gặp con rối Ma tinh khổng lồ cầm lưỡi hái.",
+      "key_points": [
+        "âm khí vô hình",
+        "cổng Hỏa Nguyên Tinh",
+        "con rối Ma tinh"
+      ],
+      "time_marker": ""
     },
     {
-     "name": "Ngân Nguyệt",
-     "role": "đồng hành"
+      "seq": 2245,
+      "title": "Đại quân con rối",
+      "summary": "Hàn Lập diệt con rối, thu lõi cầu vàng, hút biển lửa; hai người thu gần mười vạn con rối rồi vào bảo tàng Khấp Linh thấy ba bảo vật.",
+      "key_points": [
+        "thu đại quân con rối",
+        "bảo tàng Khấp Linh"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2246,
+      "title": "Trở Về",
+      "summary": "Hàn Lập chia bảo vật, điều khiển Ma Linh Thánh Chu về Linh giới, nửa năm sau gặp Ngao Khiếu và Mạc Giản Ly ở Thánh Đảo.",
+      "key_points": [
+        "tặng thương cho Ngân Nguyệt",
+        "về Linh giới",
+        "giấu chuyện Chân Tiên"
+      ],
+      "time_marker": "Hai tháng sau; nửa năm sau"
+    },
+    {
+      "seq": 2247,
+      "title": "Tam Thanh Lôi Tiêu Phù",
+      "summary": "Ngao Khiếu sắp độ kiếp với cơ hội rất thấp. Mạc Giản Ly tiết lộ Tam Thanh Lôi Tiêu Phù ở Linh Vương, Linh tộc.",
+      "key_points": [
+        "thiên kiếp Ngao Khiếu",
+        "Linh Vương hơn trăm vạn năm"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2248,
+      "title": "Nhắm Về Linh Tộc",
+      "summary": "Hàn Lập tặng Hồi Phần Đan và đan chữa hồn, hẹn một năm sau cùng Mạc Giản Ly đi Linh tộc. Gặp các đệ tử, thấy Bạch Quả Nhi tiến bộ.",
+      "key_points": [
+        "đi Linh tộc sau một năm",
+        "tặng đan dược"
+      ],
+      "time_marker": "một năm nữa"
+    },
+    {
+      "seq": 2249,
+      "title": "Cố Nhân Ở Man Hoang",
+      "summary": "Hàn Lập cho Khí Linh Tử và Bạch Quả Nhi đi hoang dã, ban vòng bảo vật, giữ Hải Đại Thiếu lại. Cảnh thanh niên áo trắng giết đàn sư tử lửa ở Thiên Nguyên.",
+      "key_points": [
+        "đệ tử đi hoang dã",
+        "Băng Phượng chưa về",
+        "thanh niên giống Hàn Lập"
+      ],
+      "time_marker": "trưa ngày mai"
     }
-   ],
-   "cause": "Đi qua mê cung",
-   "outcome": "Tới vòm cổng Hỏa Nguyên Tinh",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": true,
-   "open_at_end": false,
-   "kind": "explicit"
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Mở giữa lúc Hàn Lập và Ngân Nguyệt đi trong mê cung Khấp Linh",
+    "ends_mid_scene": true,
+    "ending_note": "Thanh niên áo trắng phóng cột sáng vào đàn sư tử lửa đang chạy"
   },
-  {
-   "name": "Phá biển lửa và đánh con rối Ma tinh khổng lồ",
-   "type": "chiến đấu",
-   "chapter_start": 2244,
-   "chapter_end": 2245,
-   "location": "biển lửa Hỏa Nguyên Tinh",
-   "participants": [
+  "characters": [
     {
-     "name": "Hàn Lập",
-     "role": "đánh bại"
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn huynh",
+        "Hàn đạo hữu",
+        "Hàn tiểu tử",
+        "Hàn tiền bối",
+        "Hàn mỗ"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhân vật chính, tu sĩ Đại Thừa, tu luyện Phệ Linh Chân Hỏa; cùng Ngân Nguyệt xông bảo tàng Khấp Linh rồi về Linh giới.",
+      "identity_hints": [
+        "sư phụ của Khí Linh Tử, Hải Đại Thiếu, Bạch Quả Nhi",
+        "có bạn lữ song tu ở Nhân giới",
+        "mặc áo bào xanh"
+      ],
+      "named": true,
+      "first_chapter": 2244
     },
     {
-     "name": "Ngân Nguyệt",
-     "role": "quan sát"
+      "name": "Ngân Nguyệt",
+      "aliases": [
+        "Nguyệt nhi",
+        "Linh nhi"
+      ],
+      "gender": "nữ",
+      "race": "Yêu tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "thiếu nữ, quyến rũ",
+      "personality": "",
+      "description": "Nữ tu Hợp Thể kỳ, cháu gái Ngao Khiếu, gọi Hàn Lập là Hàn huynh, tự xưng Nguyệt nhi.",
+      "identity_hints": [
+        "cháu ruột của lão tổ Ngao Khiếu",
+        "đi cùng Hàn Lập vào Ma giới"
+      ],
+      "named": true,
+      "first_chapter": 2244
     },
     {
-     "name": "con rối Ma tinh",
-     "role": "địch"
+      "name": "Khấp Linh",
+      "aliases": [
+        "Khấp Linh thánh tổ",
+        "Khấp Linh lão tổ",
+        "lão Khấp Linh"
+      ],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh tổ hàng đầu của Ma tộc, ngang thủy tổ, để lại bảo tàng, mê cung và đại quân con rối Ma tinh (chỉ được nhắc đến).",
+      "identity_hints": [
+        "chủ bảo tàng ở Ma giới",
+        "đại tông sư luyện chế con rối Ma tinh"
+      ],
+      "named": true,
+      "first_chapter": 2244
+    },
+    {
+      "name": "Ngao Khiếu",
+      "aliases": [
+        "Ngao Khiếu lão tổ",
+        "Ngao đạo hữu",
+        "Ngao huynh"
+      ],
+      "gender": "nam",
+      "race": "Yêu tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "thanh niên tóc bạc trắng",
+      "personality": "",
+      "description": "Lão tổ Yêu tộc, tu sĩ Đại Thừa, tổ phụ Ngân Nguyệt, thiên kiếp sắp đến; hồn bị thương trong phong ấn.",
+      "identity_hints": [
+        "tổ phụ Ngân Nguyệt",
+        "ở Thánh Đảo"
+      ],
+      "named": true,
+      "first_chapter": 2246
+    },
+    {
+      "name": "Mạc Giản Ly",
+      "aliases": [
+        "Mạc huynh",
+        "Mạc tiền bối"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão tổ Nhân tộc, tu sĩ Đại Thừa, dáng ông lão có râu; muốn cùng Hàn Lập đi Linh tộc đoạt Tam Thanh Lôi Tiêu Phù.",
+      "identity_hints": [
+        "ở Thánh Đảo",
+        "bạn cũ của Ngao Khiếu"
+      ],
+      "named": true,
+      "first_chapter": 2246
+    },
+    {
+      "name": "Minh Trùng Mẫu",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Kẻ địch ở Ma giới, bị Hàn Lập chém chết; Hàn Lập đổ cho Bảo Hoa và phong ấn thượng cổ (chỉ được nhắc đến).",
+      "identity_hints": [
+        "bị Hàn Lập giết ở Ma giới"
+      ],
+      "named": true,
+      "first_chapter": 2246
+    },
+    {
+      "name": "Bảo Hoa",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Bị Hàn Lập đổ trách nhiệm việc Minh Trùng Mẫu chết (chỉ được nhắc đến).",
+      "identity_hints": [
+        "liên quan phong ấn thượng cổ"
+      ],
+      "named": true,
+      "first_chapter": 2246
+    },
+    {
+      "name": "Hải Đại Thiếu",
+      "aliases": [
+        "tên đệ tử có Ẩn Lôi linh căn"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "bồng bột nông nổi",
+      "description": "Đệ tử của Hàn Lập, có Ẩn Lôi linh căn, tu vi Hóa Thần Sơ kỳ, bồng bột, từng lỡ miệng.",
+      "identity_hints": [
+        "đệ tử thứ hai của Hàn Lập",
+        "Ẩn Lôi linh căn"
+      ],
+      "named": true,
+      "first_chapter": 2247
+    },
+    {
+      "name": "Thạch Tâm lão tổ",
+      "aliases": [
+        "lão Thạch Tâm"
+      ],
+      "gender": "",
+      "race": "tộc Vân Cương",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại Thừa tộc Vân Cương, đã chết trong phong ấn thượng cổ; từng giao dịch với Linh Vương về Tam Thanh Lôi Tiêu Phù (chỉ được nhắc đến).",
+      "identity_hints": [
+        "tin tức về phù xuất phát từ hắn"
+      ],
+      "named": true,
+      "first_chapter": 2247
+    },
+    {
+      "name": "Linh Vương",
+      "aliases": [
+        "lão Linh Vương",
+        "lão quái vật Linh tộc"
+      ],
+      "gender": "",
+      "race": "Linh tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chủ Linh tộc, Đại Thừa, có thể sống hơn trăm vạn năm, giữ Tam Thanh Lôi Tiêu Phù; từng hiện thân qua Phân Linh Phù mượn cơ thể Bạch Thích.",
+      "identity_hints": [
+        "diện mạo như người thường hàng trăm vạn năm",
+        "hiếm ra tay"
+      ],
+      "named": true,
+      "first_chapter": 2247
+    },
+    {
+      "name": "Bạch Thích",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người bị Linh Vương mượn cơ thể bằng Phân Linh Phù ở Ma giới (chỉ được nhắc đến).",
+      "identity_hints": [
+        "thân xác dùng để Linh Vương hiện thân"
+      ],
+      "named": true,
+      "first_chapter": 2247
+    },
+    {
+      "name": "Khí Linh Tử",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử Hàn Lập, tu vi Hóa Thần Hậu Kỳ gần đại thành, sắp ra khu hoang dã rèn luyện.",
+      "identity_hints": [
+        "sư huynh của Bạch Quả Nhi, Hải Đại Thiếu"
+      ],
+      "named": true,
+      "first_chapter": 2248
+    },
+    {
+      "name": "Bạch Quả Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử ít tuổi nhất của Hàn Lập, thân thể Băng Tủy, tiến lên Hóa Thần Hậu Kỳ.",
+      "identity_hints": [
+        "đệ tử út của Hàn Lập",
+        "thân thể Băng Tủy"
+      ],
+      "named": true,
+      "first_chapter": 2248
+    },
+    {
+      "name": "Chu Quả Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người được Hàn Lập gọi lên phòng hỏi chuyện, xưng 'vãn bối'.",
+      "identity_hints": [
+        "ở Thánh Đảo"
+      ],
+      "named": true,
+      "first_chapter": 2249
+    },
+    {
+      "name": "Băng Phượng",
+      "aliases": [
+        "sư cô Băng Phượng",
+        "Băng Phương"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Sư cô của các đệ tử, tu sĩ Luyện Hư cao cấp, thân thể Băng Phượng, đang du ngoạn khu hoang dã; để lại thẻ bài linh hồn.",
+      "identity_hints": [
+        "sư cô của Khí Linh Tử"
+      ],
+      "named": true,
+      "first_chapter": 2249
+    },
+    {
+      "name": "thanh niên áo trắng sáu cánh ve",
+      "aliases": [
+        "người thanh niên khoác áo trắng"
+      ],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thanh niên mặt thường, hơi giống Hàn Lập, mặt có Ngân Khoa Văn vàng bạc; giết đàn sư tử lửa ở Thiên Nguyên.",
+      "identity_hints": [
+        "mặt thường, nét hao hao Hàn Lập",
+        "sáu cánh ve, nhiều cánh tay"
+      ],
+      "named": false,
+      "first_chapter": 2249
+    },
+    {
+      "name": "thiếu nữ áo bạc",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thiếu nữ áo bào bạc, mặt lạnh như băng, hiện ảo ảnh phượng hoàng trắng, đứng cạnh thanh niên áo trắng.",
+      "identity_hints": [
+        "ảo ảnh phượng trắng",
+        "đi cùng thanh niên áo trắng"
+      ],
+      "named": false,
+      "first_chapter": 2249
+    },
+    {
+      "name": "bạn lữ song tu của Hàn Lập",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Bạn lữ của Hàn Lập từ Nhân giới (chỉ được nhắc đến).",
+      "identity_hints": [
+        "ở Nhân giới"
+      ],
+      "named": false,
+      "first_chapter": 2246
+    },
+    {
+      "name": "gã Chân Tiên ẩn nấp ở phong ấn thượng cổ",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chân Tiên ẩn trong phong ấn thượng cổ, Hàn Lập giấu không kể (chỉ được nhắc đến).",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 2246
     }
-   ],
-   "cause": "Đài cao có con rối canh giữ",
-   "outcome": "Hàn Lập chém, ép nát, bắt lấy lõi cầu vàng",
-   "consequences": [],
-   "winner": "Hàn Lập",
-   "methods": "Phệ Linh hỏa điểu, kiếm quang xanh, bàn tay vàng",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Thu toàn bộ đại quân con rối",
-   "type": "thu hoạch",
-   "chapter_start": 2245,
-   "chapter_end": 2245,
-   "location": "đài cao",
-   "participants": [
+  ],
+  "creatures": [
     {
-     "name": "Hàn Lập",
-     "role": "thu"
+      "name": "Phệ Linh hỏa điểu",
+      "type": "linh thú",
+      "description": "Chim lửa bạc do Hàn Lập dưỡng từ một tia chân hỏa có linh tính, không phải thật thể.",
+      "abilities": "Hút lửa, phình lớn tới trăm trượng, tự hợp lại khi bị chém",
+      "owner": "Hàn Lập",
+      "first_chapter": 2244
     },
     {
-     "name": "Ngân Nguyệt",
-     "role": "thu"
+      "name": "Con rối Ma tinh",
+      "type": "khác",
+      "description": "Con rối ở Ma giới, mắt gắn tinh thạch đỏ; con khổng lồ tu vi Hợp Thể Hậu Kỳ đại thành, đại quân gần mười vạn.",
+      "abilities": "Lưỡi hái hàn quang, tay lửa, tự hồi phục",
+      "owner": "Khấp Linh (kho); Hàn Lập và Ngân Nguyệt thu",
+      "first_chapter": 2244
+    },
+    {
+      "name": "sư tử lửa",
+      "type": "yêu thú",
+      "description": "Đàn cổ thú giống sư tử, tu vi cỡ Hóa Thần, bị thanh niên áo trắng giết ở Thiên Nguyên.",
+      "abilities": "Phun cầu lửa",
+      "owner": "",
+      "first_chapter": 2249
     }
-   ],
-   "cause": "Muốn mang đi hết",
-   "outcome": "Thu gần mười vạn con rối vào vòng trữ vật",
-   "consequences": [],
-   "winner": "",
-   "methods": "vòng trữ vật, pháp quyết",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Khám phá bảo tàng Khấp Linh",
-   "type": "khám phá",
-   "chapter_start": 2245,
-   "chapter_end": 2246,
-   "location": "bảo tàng của Khấp Linh",
-   "participants": [
+  ],
+  "locations": [
     {
-     "name": "Hàn Lập",
-     "role": "khám phá"
+      "name": "Ma giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Giới của Ma tộc; nơi có bảo tàng Khấp Linh.",
+      "first_chapter": 2244
     },
     {
-     "name": "Ngân Nguyệt",
-     "role": "khám phá"
+      "name": "mê cung của Khấp Linh",
+      "type": "mê cung",
+      "parent": "Ma giới",
+      "description": "Mê cung có ảo ảnh thú và âm khí, dẫn tới bảo tàng.",
+      "first_chapter": 2244
+    },
+    {
+      "name": "Tàng Bảo Các",
+      "type": "kiến trúc",
+      "parent": "Ma giới",
+      "description": "Hai cái Tàng Bảo Các trước đó chỉ đánh lừa Ma tộc thường (nhắc lại).",
+      "first_chapter": 2244
+    },
+    {
+      "name": "biển lửa Hỏa Nguyên Tinh",
+      "type": "khu vực",
+      "parent": "Ma giới",
+      "description": "Vòm cổng đỏ luyện bằng Hỏa Nguyên Tinh, sau là biển lửa và đài cao con rối.",
+      "first_chapter": 2244
+    },
+    {
+      "name": "bảo tàng của Khấp Linh",
+      "type": "kho báu",
+      "parent": "Ma giới",
+      "description": "Đại điện sau cửa đá xanh với nhiều bệ đá chứa bảo vật.",
+      "first_chapter": 2245
+    },
+    {
+      "name": "Linh giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Giới Hàn Lập trở về sau chuyến Ma giới.",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Thánh Đảo",
+      "type": "đảo",
+      "parent": "Linh giới",
+      "description": "Đảo của hai tộc Nhân và Yêu, nơi Ngao Khiếu, Mạc Giản Ly ở.",
+      "first_chapter": 2246
+    },
+    {
+      "name": "phong ấn thượng cổ",
+      "type": "phong ấn",
+      "parent": "Ma giới",
+      "description": "Nơi Ngao Khiếu, Mạc Giản Ly từng bị nhốt, Thạch Tâm chết.",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Nhân giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Nơi Hàn Lập có bạn lữ song tu (nhắc đến).",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Tẩy Linh Trì",
+      "type": "ao",
+      "parent": "Ma giới",
+      "description": "Nơi Hàn Lập từng vào; trước đó Linh Vương hiện thân.",
+      "first_chapter": 2247
+    },
+    {
+      "name": "Tiên giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Nơi chân tiên luyện Tam Thanh Lôi Tiêu Phù (nhắc đến).",
+      "first_chapter": 2247
+    },
+    {
+      "name": "Linh tộc",
+      "type": "lãnh thổ",
+      "parent": "Linh giới",
+      "description": "Lãnh thổ nhỏ của Linh tộc, nơi Linh Vương ở.",
+      "first_chapter": 2248
+    },
+    {
+      "name": "thành Thiên Uyên",
+      "type": "thành",
+      "parent": "Linh giới",
+      "description": "Nơi Khí Linh Tử định quay về chuẩn bị.",
+      "first_chapter": 2249
+    },
+    {
+      "name": "khu hoang dã",
+      "type": "vùng",
+      "parent": "Linh giới",
+      "description": "Vùng hoang dã nguy hiểm để rèn luyện; chương nhan đề 'Man Hoang'.",
+      "first_chapter": 2249
+    },
+    {
+      "name": "đại lục Thiên Nguyên",
+      "type": "đại lục",
+      "parent": "",
+      "description": "Có mặt nước mênh mông nơi thanh niên áo trắng chiến đấu.",
+      "first_chapter": 2249
     }
-   ],
-   "cause": "Cửa đá xanh mở",
-   "outcome": "Lấy ba bảo vật",
-   "consequences": [
-    "Hàn Lập có Ma Linh Thánh Chu"
-   ],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Rời Ma giới về Linh giới",
-   "type": "di chuyển",
-   "chapter_start": 2246,
-   "chapter_end": 2246,
-   "location": "Linh giới",
-   "participants": [
+  ],
+  "factions": [
     {
-     "name": "Hàn Lập",
-     "role": "điều khiển thuyền"
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc ở Ma giới; Khấp Linh là thánh tổ.",
+      "first_chapter": 2244
     },
     {
-     "name": "Ngân Nguyệt",
-     "role": "đồng hành"
+      "name": "Nhân tộc",
+      "type": "chủng tộc",
+      "leader": "Mạc Giản Ly",
+      "description": "Một trong hai tộc ở Thánh Đảo.",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Yêu tộc",
+      "type": "chủng tộc",
+      "leader": "Ngao Khiếu",
+      "description": "Một trong hai tộc ở Thánh Đảo.",
+      "first_chapter": 2246
+    },
+    {
+      "name": "tộc Vân Cương",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc của Thạch Tâm lão tổ.",
+      "first_chapter": 2247
+    },
+    {
+      "name": "Linh tộc",
+      "type": "chủng tộc",
+      "leader": "Linh Vương",
+      "description": "Tộc nhỏ, yếu hơn Nhân Yêu, nhưng có Linh Vương cổ xưa.",
+      "first_chapter": 2247
     }
-   ],
-   "cause": "Dùng Ma Linh Thánh Chu",
-   "outcome": "Về Linh giới sau hai tháng, vòng xoáy",
-   "consequences": [
-    "H",
-    "a",
-    "i",
-    " ",
-    "t",
-    "h",
-    "á",
-    "n",
-    "g",
-    " ",
-    "s",
-    "a",
-    "u"
-   ],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Trở lại Thánh Đảo, hàn huyên với hai lão tổ",
-   "type": "gặp gỡ",
-   "chapter_start": 2246,
-   "chapter_end": 2246,
-   "location": "Thánh Đảo",
-   "participants": [
+  ],
+  "items": [
     {
-     "name": "Hàn Lập",
-     "role": "khách"
+      "name": "Hỏa Nguyên Tinh",
+      "type": "vật liệu",
+      "grade": "",
+      "effects": "Vật liệu luyện cánh cổng đỏ của kho Khấp Linh.",
+      "owner": "",
+      "first_chapter": 2244
     },
     {
-     "name": "Ngao Khiếu",
-     "role": "chủ"
+      "name": "quả cầu vàng của con rối",
+      "type": "lõi con rối",
+      "grade": "",
+      "effects": "Quả cầu vàng khắc phù văn, bên trong rỗng, là lõi con rối khổng lồ.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2245
     },
     {
-     "name": "Mạc Giản Ly",
-     "role": "chủ"
+      "name": "vòng trữ vật",
+      "type": "túi trữ vật",
+      "grade": "",
+      "effects": "Dùng thu đại quân con rối.",
+      "owner": "Ngân Nguyệt; Hàn Lập",
+      "first_chapter": 2245
+    },
+    {
+      "name": "ngọn thương xanh cổ kính",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Có dung nhập một mảnh Huyền Thiên Thánh Khí.",
+      "owner": "Ngân Nguyệt",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Huyền Thiên Thánh Khí",
+      "type": "thánh khí",
+      "grade": "",
+      "effects": "Mảnh được dung nhập vào ngọn thương xanh.",
+      "owner": "",
+      "first_chapter": 2246
+    },
+    {
+      "name": "hồ lô vàng nhạt",
+      "type": "bảo vật",
+      "grade": "",
+      "effects": "Hàn Lập ngạc nhiên rồi cất đi.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Ma Linh Thánh Chu",
+      "type": "phi chu",
+      "grade": "thánh khí",
+      "effects": "Thuyền đen dài hơn ngàn trượng, có thần thông không gian, chở được con rối.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2246
+    },
+    {
+      "name": "Tam Thanh Lôi Tiêu Phù",
+      "type": "bí phù",
+      "grade": "vô thượng",
+      "effects": "Vô thượng bí phù Đạo gia, chặn lôi kiếp Đại Thừa; dùng một lần; Linh Vương giữ hơn một lá.",
+      "owner": "Linh Vương",
+      "first_chapter": 2247
+    },
+    {
+      "name": "Phân Linh Phù",
+      "type": "phù",
+      "grade": "",
+      "effects": "Linh Vương dùng để hiện thân qua cơ thể Bạch Thích.",
+      "owner": "Linh Vương",
+      "first_chapter": 2247
+    },
+    {
+      "name": "ba ngọn cực sơn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Của Hàn Lập, ngăn lôi kiếp hiệu quả, chỉ hắn dùng được.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2247
+    },
+    {
+      "name": "Hồi Phần Đan",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Bổ sung nguyên khí hao tổn; Hàn Lập đưa Mạc Giản Ly một bình.",
+      "owner": "Mạc Giản Ly",
+      "first_chapter": 2248
+    },
+    {
+      "name": "bình đan chữa tổn thương linh hồn",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Mấy bình màu khác nhau chữa hồn cho Ngao Khiếu.",
+      "owner": "Ngao Khiếu",
+      "first_chapter": 2248
+    },
+    {
+      "name": "vòng bảo vật ban cho đệ tử",
+      "type": "vòng trữ vật",
+      "grade": "",
+      "effects": "Hai vòng chứa bảo vật hộ mệnh cho chuyến hoang dã.",
+      "owner": "Khí Linh Tử; Bạch Quả Nhi",
+      "first_chapter": 2249
+    },
+    {
+      "name": "thẻ bài linh hồn của Băng Phượng",
+      "type": "thẻ bài",
+      "grade": "",
+      "effects": "Thẻ để lại, còn nguyên thì Băng Phượng còn sống.",
+      "owner": "Hàn Lập/đệ tử giữ",
+      "first_chapter": 2249
     }
-   ],
-   "cause": "Hàn Lập quay về",
-   "outcome": "Hai lão tổ cảm ơn ơn cứu mạng; Hàn Lập giấu Chân Tiên và đổ Minh Trùng Mẫu cho Bảo Hoa",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "Nửa năm sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Bàn về thiên kiếp Ngao Khiếu và Tam Thanh Lôi Tiêu Phù",
-   "type": "thảo luận",
-   "chapter_start": 2247,
-   "chapter_end": 2247,
-   "location": "Thánh Đảo",
-   "participants": [
+  ],
+  "techniques": [
     {
-     "name": "Ngao Khiếu",
-     "role": "độ kiếp"
+      "name": "Phệ Linh Chân Hỏa",
+      "type": "hỏa công",
+      "levels": "",
+      "effects": "Hỏa diễm Hàn Lập tu luyện; miễn nhiễm lửa Ma giới; hóa chim lửa.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2244
     },
     {
-     "name": "Mạc Giản Ly",
-     "role": "đưa tin phù"
+      "name": "ánh sáng đông lạnh tiên thiên",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Hàn quang trên lưỡi hái con rối, đánh tan hỏa điểu.",
+      "owner": "con rối Ma tinh",
+      "first_chapter": 2244
     },
     {
-     "name": "Hàn Lập",
-     "role": "nghe"
-    },
-    {
-     "name": "Ngân Nguyệt",
-     "role": "nghe"
+      "name": "sáu cánh ve",
+      "type": "thân pháp",
+      "levels": "",
+      "effects": "Dịch chuyển tức thời, phân thân, hơn mười cánh tay phóng cột sáng.",
+      "owner": "thanh niên áo trắng",
+      "first_chapter": 2249
     }
-   ],
-   "cause": "Thiên kiếp sắp tới",
-   "outcome": "Biết phù ở Linh Vương; kiếp còn dưới nửa phần thành công",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Quyết định cùng đi Linh tộc, Hàn Lập tặng đan dược",
-   "type": "thỏa thuận",
-   "chapter_start": 2248,
-   "chapter_end": 2248,
-   "location": "Thánh Đảo",
-   "participants": [
+  ],
+  "realms": [
     {
-     "name": "Hàn Lập",
-     "role": "tặng đan"
+      "name": "Kết Đan",
+      "path": "tu tiên",
+      "description": "Cảnh giới của đa số con rối cấp thấp",
+      "first_chapter": 2245
     },
     {
-     "name": "Mạc Giản Ly",
-     "role": "nhận"
+      "name": "Nguyên Anh",
+      "path": "tu tiên",
+      "description": "Cảnh giới con rối",
+      "first_chapter": 2245
     },
     {
-     "name": "Ngao Khiếu",
-     "role": "nhận"
+      "name": "Hóa Thần",
+      "path": "tu tiên",
+      "description": "Cảnh giới; Hải Đại Thiếu Sơ kỳ, hai đệ tử Hậu kỳ",
+      "first_chapter": 2245
+    },
+    {
+      "name": "Luyện Hư",
+      "path": "tu tiên",
+      "description": "Cảnh giới; Băng Phượng Luyện Hư cao cấp",
+      "first_chapter": 2244
+    },
+    {
+      "name": "Hợp Thể",
+      "path": "tu tiên",
+      "description": "Cảnh giới; Ngân Nguyệt ở đó",
+      "first_chapter": 2244
+    },
+    {
+      "name": "Đại Thừa",
+      "path": "tu tiên",
+      "description": "Cảnh giới Hàn Lập, Ngao Khiếu, Mạc Giản Ly; có thiên kiếp",
+      "first_chapter": 2245
+    },
+    {
+      "name": "Chân Tiên",
+      "path": "tu tiên",
+      "description": "Cảnh giới Tiên giới",
+      "first_chapter": 2246
     }
-   ],
-   "cause": "Muốn có phù",
-   "outcome": "Hẹn một năm sau đi Linh tộc; Ngao Khiếu trì hoãn kiếp tối đa mười năm",
-   "consequences": [
-    "Mạc Giản Ly bế quan một năm"
-   ],
-   "winner": "",
-   "methods": "",
-   "time_marker": "Một năm nữa",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập dặn dò đệ tử, cho đi hoang dã",
-   "type": "dạy dỗ",
-   "chapter_start": 2248,
-   "chapter_end": 2249,
-   "location": "Thánh Đảo",
-   "participants": [
+  ],
+  "concepts": [
     {
-     "name": "Hàn Lập",
-     "role": "sư phụ"
+      "term": "âm khí dơ bẩn",
+      "category": "thuật ngữ",
+      "definition": "Vật vô hình xâm nhập cơ thể, ngăn bằng thần niệm",
+      "first_chapter": 2244
     },
     {
-     "name": "Khí Linh Tử",
-     "role": "đệ tử"
+      "term": "thiên kiếp",
+      "category": "quy tắc",
+      "definition": "Lôi kiếp của Đại Thừa; Ngao Khiếu dùng bí thuật trì hoãn hơn ngàn năm làm kiếp mạnh hơn",
+      "first_chapter": 2247
     },
     {
-     "name": "Bạch Quả Nhi",
-     "role": "đệ tử"
+      "term": "Ẩn Lôi linh căn",
+      "category": "thuật ngữ",
+      "definition": "Linh căn của Hải Đại Thiếu; nếu là Đại Thừa có thể giúp độ kiếp",
+      "first_chapter": 2247
     },
     {
-     "name": "Hải Đại Thiếu",
-     "role": "đệ tử"
+      "term": "thân thể Băng Tủy",
+      "category": "thuật ngữ",
+      "definition": "Thể chất của Bạch Quả Nhi",
+      "first_chapter": 2248
     },
     {
-     "name": "Chu Quả Nhi",
-     "role": "được gọi"
+      "term": "thân thể Băng Phượng",
+      "category": "thuật ngữ",
+      "definition": "Thể chất của Băng Phượng",
+      "first_chapter": 2249
+    },
+    {
+      "term": "Ngân Khoa Văn",
+      "category": "thuật ngữ",
+      "definition": "Ký tự vàng bạc hiện trên mặt thanh niên áo trắng",
+      "first_chapter": 2249
+    },
+    {
+      "term": "Ma Linh Thánh Chu",
+      "category": "khác",
+      "definition": "Thánh khí, đồn thổi trong truyền thuyết",
+      "first_chapter": 2246
     }
-   ],
-   "cause": "Cần rèn luyện",
-   "outcome": "Ban vòng bảo vật; Hải Đại Thiếu bị giữ lại",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "Đến trưa ngày mai",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Thanh niên áo trắng giết đàn sư tử lửa",
-   "type": "chiến đấu",
-   "chapter_start": 2249,
-   "chapter_end": 2249,
-   "location": "đại lục Thiên Nguyên",
-   "participants": [
+  ],
+  "events": [
     {
-     "name": "thanh niên áo trắng sáu cánh ve",
-     "role": "chiến"
+      "name": "Hàn Lập vạch âm khí và vượt mê cung",
+      "type": "khám phá",
+      "chapter_start": 2244,
+      "chapter_end": 2244,
+      "location": "mê cung của Khấp Linh",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chủ"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "đồng hành"
+        }
+      ],
+      "cause": "Đi qua mê cung",
+      "outcome": "Tới vòm cổng Hỏa Nguyên Tinh",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
     },
     {
-     "name": "thiếu nữ áo bạc",
-     "role": "quan sát"
+      "name": "Phá biển lửa và đánh con rối Ma tinh khổng lồ",
+      "type": "chiến đấu",
+      "chapter_start": 2244,
+      "chapter_end": 2245,
+      "location": "biển lửa Hỏa Nguyên Tinh",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "đánh bại"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "quan sát"
+        },
+        {
+          "name": "con rối Ma tinh",
+          "role": "địch"
+        }
+      ],
+      "cause": "Đài cao có con rối canh giữ",
+      "outcome": "Hàn Lập chém, ép nát, bắt lấy lõi cầu vàng",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "Phệ Linh hỏa điểu, kiếm quang xanh, bàn tay vàng",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
     },
     {
-     "name": "sư tử lửa",
-     "role": "địch"
+      "name": "Thu toàn bộ đại quân con rối",
+      "type": "thu hoạch",
+      "chapter_start": 2245,
+      "chapter_end": 2245,
+      "location": "đài cao",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "thu"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "thu"
+        }
+      ],
+      "cause": "Muốn mang đi hết",
+      "outcome": "Thu gần mười vạn con rối vào vòng trữ vật",
+      "consequences": [],
+      "winner": "",
+      "methods": "vòng trữ vật, pháp quyết",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Khám phá bảo tàng Khấp Linh",
+      "type": "khám phá",
+      "chapter_start": 2245,
+      "chapter_end": 2246,
+      "location": "bảo tàng của Khấp Linh",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "khám phá"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "khám phá"
+        }
+      ],
+      "cause": "Cửa đá xanh mở",
+      "outcome": "Lấy ba bảo vật",
+      "consequences": [
+        "Hàn Lập có Ma Linh Thánh Chu"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Rời Ma giới về Linh giới",
+      "type": "di chuyển",
+      "chapter_start": 2246,
+      "chapter_end": 2246,
+      "location": "Linh giới",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "điều khiển thuyền"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "đồng hành"
+        }
+      ],
+      "cause": "Dùng Ma Linh Thánh Chu",
+      "outcome": "Về Linh giới sau hai tháng, vòng xoáy",
+      "consequences": [
+        "H",
+        "a",
+        "i",
+        " ",
+        "t",
+        "h",
+        "á",
+        "n",
+        "g",
+        " ",
+        "s",
+        "a",
+        "u"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Trở lại Thánh Đảo, hàn huyên với hai lão tổ",
+      "type": "gặp gỡ",
+      "chapter_start": 2246,
+      "chapter_end": 2246,
+      "location": "Thánh Đảo",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "khách"
+        },
+        {
+          "name": "Ngao Khiếu",
+          "role": "chủ"
+        },
+        {
+          "name": "Mạc Giản Ly",
+          "role": "chủ"
+        }
+      ],
+      "cause": "Hàn Lập quay về",
+      "outcome": "Hai lão tổ cảm ơn ơn cứu mạng; Hàn Lập giấu Chân Tiên và đổ Minh Trùng Mẫu cho Bảo Hoa",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "Nửa năm sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Bàn về thiên kiếp Ngao Khiếu và Tam Thanh Lôi Tiêu Phù",
+      "type": "thảo luận",
+      "chapter_start": 2247,
+      "chapter_end": 2247,
+      "location": "Thánh Đảo",
+      "participants": [
+        {
+          "name": "Ngao Khiếu",
+          "role": "độ kiếp"
+        },
+        {
+          "name": "Mạc Giản Ly",
+          "role": "đưa tin phù"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "nghe"
+        },
+        {
+          "name": "Ngân Nguyệt",
+          "role": "nghe"
+        }
+      ],
+      "cause": "Thiên kiếp sắp tới",
+      "outcome": "Biết phù ở Linh Vương; kiếp còn dưới nửa phần thành công",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Quyết định cùng đi Linh tộc, Hàn Lập tặng đan dược",
+      "type": "thỏa thuận",
+      "chapter_start": 2248,
+      "chapter_end": 2248,
+      "location": "Thánh Đảo",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "tặng đan"
+        },
+        {
+          "name": "Mạc Giản Ly",
+          "role": "nhận"
+        },
+        {
+          "name": "Ngao Khiếu",
+          "role": "nhận"
+        }
+      ],
+      "cause": "Muốn có phù",
+      "outcome": "Hẹn một năm sau đi Linh tộc; Ngao Khiếu trì hoãn kiếp tối đa mười năm",
+      "consequences": [
+        "Mạc Giản Ly bế quan một năm"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "Một năm nữa",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập dặn dò đệ tử, cho đi hoang dã",
+      "type": "dạy dỗ",
+      "chapter_start": 2248,
+      "chapter_end": 2249,
+      "location": "Thánh Đảo",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "sư phụ"
+        },
+        {
+          "name": "Khí Linh Tử",
+          "role": "đệ tử"
+        },
+        {
+          "name": "Bạch Quả Nhi",
+          "role": "đệ tử"
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": "đệ tử"
+        },
+        {
+          "name": "Chu Quả Nhi",
+          "role": "được gọi"
+        }
+      ],
+      "cause": "Cần rèn luyện",
+      "outcome": "Ban vòng bảo vật; Hải Đại Thiếu bị giữ lại",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "Đến trưa ngày mai",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Thanh niên áo trắng giết đàn sư tử lửa",
+      "type": "chiến đấu",
+      "chapter_start": 2249,
+      "chapter_end": 2249,
+      "location": "đại lục Thiên Nguyên",
+      "participants": [
+        {
+          "name": "thanh niên áo trắng sáu cánh ve",
+          "role": "chiến"
+        },
+        {
+          "name": "thiếu nữ áo bạc",
+          "role": "quan sát"
+        },
+        {
+          "name": "sư tử lửa",
+          "role": "địch"
+        }
+      ],
+      "cause": "Đàn sư tử tấn công",
+      "outcome": "Giết hơn nửa, đuổi bằng cột sáng",
+      "consequences": [],
+      "winner": "thanh niên áo trắng sáu cánh ve",
+      "methods": "sáu cánh ve, đóng băng",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
     }
-   ],
-   "cause": "Đàn sư tử tấn công",
-   "outcome": "Giết hơn nửa, đuổi bằng cột sáng",
-   "consequences": [],
-   "winner": "thanh niên áo trắng sáu cánh ve",
-   "methods": "sáu cánh ve, đóng băng",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": true,
-   "kind": "explicit"
-  }
- ],
- "state_changes": [
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Đại Thừa",
-   "chapter": 2245,
-   "note": "Nhắc tiến giai",
-   "quote": "sau khi Hàn Lập tiến giai Đại Thừa",
-   "kind": "explicit"
-  },
-  {
-   "entity": "quả cầu vàng của con rối",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "con rối Ma tinh",
-   "new_value": "Hàn Lập",
-   "chapter": 2245,
-   "note": "",
-   "quote": "bị Hàn Lập tóm gọn trong lòng bàn tay",
-   "kind": "explicit"
-  },
-  {
-   "entity": "con rối Ma tinh",
-   "entity_type": "creature",
-   "attribute": "owner",
-   "old_value": "Khấp Linh",
-   "new_value": "Hàn Lập và Ngân Nguyệt",
-   "chapter": 2245,
-   "note": "Thu gần mười vạn",
-   "quote": "tất cả con rối đều nhanh chóng bị thu lại",
-   "kind": "explicit"
-  },
-  {
-   "entity": "ngọn thương xanh cổ kính",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "bệ đá Khấp Linh",
-   "new_value": "Ngân Nguyệt",
-   "chapter": 2246,
-   "note": "",
-   "quote": "đưa ngọn thương cho Ngân Nguyệt",
-   "kind": "explicit"
-  },
-  {
-   "entity": "hồ lô vàng nhạt",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "bệ đá Khấp Linh",
-   "new_value": "Hàn Lập",
-   "chapter": 2246,
-   "note": "",
-   "quote": "đảo bàn tay cất nó đi không một tiếng động",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Ma Linh Thánh Chu",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "bệ đá Khấp Linh",
-   "new_value": "Hàn Lập",
-   "chapter": 2246,
-   "note": "",
-   "quote": "bấm một đạo pháp quyết lên thân chiếc thuyền",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Ma giới",
-   "new_value": "Linh giới",
-   "chapter": 2246,
-   "note": "Hai tháng sau",
-   "quote": "Cuối cùng cũng về đến Linh giới rồi",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Ngân Nguyệt",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Ma giới",
-   "new_value": "Linh giới",
-   "chapter": 2246,
-   "note": "Về cùng Hàn Lập",
-   "quote": "Cuối cùng cũng về đến Linh giới rồi",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Linh giới (dải núi)",
-   "new_value": "Thánh Đảo",
-   "chapter": 2246,
-   "note": "Nửa năm sau",
-   "quote": "chiếc Ma Linh Thánh Chu ở dưới chân run lên",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Thạch Tâm lão tổ",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "chết",
-   "chapter": 2247,
-   "note": "Chết trong phong ấn thượng cổ",
-   "quote": "hắn đã chết bên trong phong ấn thượng cổ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Minh Trùng Mẫu",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "bị Hàn Lập chém chết",
-   "chapter": 2246,
-   "note": "Nhắc lại",
-   "quote": "việc chém chết Minh Trùng Mẫu",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hồi Phần Đan",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "Mạc Giản Ly",
-   "chapter": 2248,
-   "note": "Một bình",
-   "quote": "một bình Hồi Phần Đan rất hữu dụng",
-   "kind": "explicit"
-  },
-  {
-   "entity": "bình đan chữa tổn thương linh hồn",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "Ngao Khiếu",
-   "chapter": 2248,
-   "note": "",
-   "quote": "đưa tất cả cho Ngao Khiếu",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Ngao Khiếu",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "",
-   "new_value": "linh hồn bị tổn thương",
-   "chapter": 2248,
-   "note": "Bị côn trùng ma đánh lén thần niệm",
-   "quote": "linh hồn của ta lúc này thực sự có vấn đề",
-   "kind": "explicit"
-  },
-  {
-   "entity": "vòng bảo vật ban cho đệ tử",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "Khí Linh Tử; Bạch Quả Nhi",
-   "chapter": 2249,
-   "note": "",
-   "quote": "rơi vào lòng bàn tay của hai tên đệ tử",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Bạch Quả Nhi",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hóa Thần Hậu Kỳ",
-   "chapter": 2249,
-   "note": "",
-   "quote": "tu luyện đến Hóa Thần Hậu Kỳ",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Khí Linh Tử",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hóa Thần Hậu Kỳ (gần đại thành)",
-   "chapter": 2249,
-   "note": "Gặp chướng ngại",
-   "quote": "chỉ còn một bước nữa thôi sẽ tiến đến cảnh giới đại thành",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hải Đại Thiếu",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hóa Thần Sơ kỳ",
-   "chapter": 2249,
-   "note": "",
-   "quote": "tu vi Hóa Thần Sơ kỳ của ngươi",
-   "kind": "explicit"
-  }
- ],
- "relations": [
-  {
-   "source": "Hàn Lập",
-   "relation": "sư phụ",
-   "target": "Khí Linh Tử",
-   "start_chapter": 2249,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Thưa sư phụ, đúng là đệ tử",
-   "kind": "explicit"
-  },
-  {
-   "source": "Hàn Lập",
-   "relation": "sư phụ",
-   "target": "Bạch Quả Nhi",
-   "start_chapter": 2249,
-   "end_chapter": null,
-   "note": "",
-   "quote": "có sư phụ chỉ bảo",
-   "kind": "explicit"
-  },
-  {
-   "source": "Hàn Lập",
-   "relation": "sư phụ",
-   "target": "Hải Đại Thiếu",
-   "start_chapter": 2249,
-   "end_chapter": null,
-   "note": "",
-   "quote": "Vâng thưa thầy",
-   "kind": "explicit"
-  },
-  {
-   "source": "Ngao Khiếu",
-   "relation": "khác",
-   "target": "Ngân Nguyệt",
-   "start_chapter": 2246,
-   "end_chapter": null,
-   "note": "Tổ phụ - cháu",
-   "quote": "cháu gái ruột của mình",
-   "kind": "explicit"
-  },
-  {
-   "source": "Ngao Khiếu",
-   "relation": "đồng minh",
-   "target": "Mạc Giản Ly",
-   "start_chapter": 2246,
-   "end_chapter": null,
-   "note": "Bạn cũ",
-   "quote": "Chúng ta đã quen biết nhau cả vạn năm",
-   "kind": "explicit"
-  },
-  {
-   "source": "Hàn Lập",
-   "relation": "đồng minh",
-   "target": "Ngân Nguyệt",
-   "start_chapter": 2244,
-   "end_chapter": null,
-   "note": "Đồng hành",
-   "quote": "Hàn huynh, không phải là huynh đang cố ý trêu",
-   "kind": "explicit"
-  },
-  {
-   "source": "Băng Phượng",
-   "relation": "khác",
-   "target": "Khí Linh Tử",
-   "start_chapter": 2249,
-   "end_chapter": null,
-   "note": "Sư cô",
-   "quote": "sư cô Băng Phượng của các ngươi",
-   "kind": "explicit"
-  },
-  {
-   "source": "Linh Vương",
-   "relation": "khác",
-   "target": "Thạch Tâm lão tổ",
-   "start_chapter": 2247,
-   "end_chapter": null,
-   "note": "Giao dịch",
-   "quote": "đã cùng chủ nhân của loại phù này đã đạt thành giao dịch",
-   "kind": "explicit"
-  },
-  {
-   "source": "Tam Thanh Lôi Tiêu Phù",
-   "relation": "chủ sở hữu",
-   "target": "Linh Vương",
-   "start_chapter": 2247,
-   "end_chapter": null,
-   "note": "",
-   "quote": "hiện nay chính là đang ở trong tay hắn",
-   "kind": "explicit"
-  }
- ],
- "plot_threads": [
-  {
-   "title": "Tam Thanh Lôi Tiêu Phù ở Linh Vương",
-   "type": "mục tiêu",
-   "description": "Hàn Lập và Mạc Giản Ly định đến Linh tộc lấy phù giúp Ngao Khiếu độ kiếp.",
-   "opened_chapter": 2247,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Giao dịch Linh Vương và Thạch Tâm",
-   "type": "bí ẩn",
-   "description": "Linh Vương muốn Thạch Tâm làm việc nguy hiểm chưa rõ.",
-   "opened_chapter": 2248,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Thiên kiếp của Ngao Khiếu",
-   "type": "mục tiêu",
-   "description": "Kiếp sắp tới, tỷ lệ dưới nửa phần, có thể trì hoãn tối đa mười năm.",
-   "opened_chapter": 2247,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Băng Phượng chưa về",
-   "type": "phục bút",
-   "description": "Băng Phượng quá hạn, thẻ bài hồn vẫn nguyên.",
-   "opened_chapter": 2249,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Thanh niên áo trắng giống Hàn Lập",
-   "type": "bí ẩn",
-   "description": "Thanh niên mặt hao hao Hàn Lập cùng thiếu nữ áo bạc ở Thiên Nguyên.",
-   "opened_chapter": 2249,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Linh Vương sống hơn trăm vạn năm",
-   "type": "bí ẩn",
-   "description": "Không rõ Linh Vương độ kiếp thế nào.",
-   "opened_chapter": 2247,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  }
- ]
+  ],
+  "state_changes": [
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa",
+      "chapter": 2245,
+      "note": "Nhắc tiến giai",
+      "quote": "sau khi Hàn Lập tiến giai Đại Thừa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "quả cầu vàng của con rối",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "con rối Ma tinh",
+      "new_value": "Hàn Lập",
+      "chapter": 2245,
+      "note": "",
+      "quote": "bị Hàn Lập tóm gọn trong lòng bàn tay",
+      "kind": "explicit"
+    },
+    {
+      "entity": "con rối Ma tinh",
+      "entity_type": "creature",
+      "attribute": "owner",
+      "old_value": "Khấp Linh",
+      "new_value": "Hàn Lập và Ngân Nguyệt",
+      "chapter": 2245,
+      "note": "Thu gần mười vạn",
+      "quote": "tất cả con rối đều nhanh chóng bị thu lại",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọn thương xanh cổ kính",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "bệ đá Khấp Linh",
+      "new_value": "Ngân Nguyệt",
+      "chapter": 2246,
+      "note": "",
+      "quote": "đưa ngọn thương cho Ngân Nguyệt",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hồ lô vàng nhạt",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "bệ đá Khấp Linh",
+      "new_value": "Hàn Lập",
+      "chapter": 2246,
+      "note": "",
+      "quote": "đảo bàn tay cất nó đi không một tiếng động",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ma Linh Thánh Chu",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "bệ đá Khấp Linh",
+      "new_value": "Hàn Lập",
+      "chapter": 2246,
+      "note": "",
+      "quote": "bấm một đạo pháp quyết lên thân chiếc thuyền",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh giới",
+      "chapter": 2246,
+      "note": "Hai tháng sau",
+      "quote": "Cuối cùng cũng về đến Linh giới rồi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngân Nguyệt",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Ma giới",
+      "new_value": "Linh giới",
+      "chapter": 2246,
+      "note": "Về cùng Hàn Lập",
+      "quote": "Cuối cùng cũng về đến Linh giới rồi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Linh giới (dải núi)",
+      "new_value": "Thánh Đảo",
+      "chapter": 2246,
+      "note": "Nửa năm sau",
+      "quote": "chiếc Ma Linh Thánh Chu ở dưới chân run lên",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Thạch Tâm lão tổ",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết",
+      "chapter": 2247,
+      "note": "Chết trong phong ấn thượng cổ",
+      "quote": "hắn đã chết bên trong phong ấn thượng cổ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Minh Trùng Mẫu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "bị Hàn Lập chém chết",
+      "chapter": 2246,
+      "note": "Nhắc lại",
+      "quote": "việc chém chết Minh Trùng Mẫu",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hồi Phần Đan",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Mạc Giản Ly",
+      "chapter": 2248,
+      "note": "Một bình",
+      "quote": "một bình Hồi Phần Đan rất hữu dụng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bình đan chữa tổn thương linh hồn",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Ngao Khiếu",
+      "chapter": 2248,
+      "note": "",
+      "quote": "đưa tất cả cho Ngao Khiếu",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngao Khiếu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "linh hồn bị tổn thương",
+      "chapter": 2248,
+      "note": "Bị côn trùng ma đánh lén thần niệm",
+      "quote": "linh hồn của ta lúc này thực sự có vấn đề",
+      "kind": "explicit"
+    },
+    {
+      "entity": "vòng bảo vật ban cho đệ tử",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Khí Linh Tử; Bạch Quả Nhi",
+      "chapter": 2249,
+      "note": "",
+      "quote": "rơi vào lòng bàn tay của hai tên đệ tử",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hóa Thần Hậu Kỳ",
+      "chapter": 2249,
+      "note": "",
+      "quote": "tu luyện đến Hóa Thần Hậu Kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hóa Thần Hậu Kỳ (gần đại thành)",
+      "chapter": 2249,
+      "note": "Gặp chướng ngại",
+      "quote": "chỉ còn một bước nữa thôi sẽ tiến đến cảnh giới đại thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hóa Thần Sơ kỳ",
+      "chapter": 2249,
+      "note": "",
+      "quote": "tu vi Hóa Thần Sơ kỳ của ngươi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngân Nguyệt",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể",
+      "chapter": 2244,
+      "note": "",
+      "quote": "Ngân Nguyệt vốn là tu sĩ Hợp Thể kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "con rối Ma tinh khổng lồ",
+      "entity_type": "creature",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể Hậu Kỳ đại thành",
+      "chapter": 2244,
+      "note": "Rối canh biển lửa",
+      "quote": "con rối trước mắt chúng ta có tu vi Hợp Thể Hậu Kỳ đại thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "con rối Ma tinh khổng lồ",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "hoạt động",
+      "new_value": "bị Hàn Lập phá hủy",
+      "chapter": 2245,
+      "note": "Chỉ còn lõi quả cầu vàng",
+      "quote": "nó liền hoàn toàn hóa thành những luồng sáng đỏ rồi nổ tung",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngao Khiếu",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa",
+      "chapter": 2246,
+      "note": "",
+      "quote": "hai tu sỹ Đại Thừa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Mạc Giản Ly",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa",
+      "chapter": 2246,
+      "note": "",
+      "quote": "hai tu sỹ Đại Thừa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngao Khiếu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "thiên kiếp sắp đến, tỷ lệ vượt qua chưa tới nửa phần",
+      "chapter": 2247,
+      "note": "",
+      "quote": "Thiên kiếp lần tới của Ngao huynh chỉ e không đến vài năm",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tam Thanh Lôi Tiêu Phù",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Linh Vương",
+      "chapter": 2247,
+      "note": "Không chỉ một lá",
+      "quote": "Tam Thanh Lôi Tiêu Phù hiện nay chính là đang ở trong tay",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Linh Vương",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa",
+      "chapter": 2247,
+      "note": "Có thể sống hơn trăm vạn năm",
+      "quote": "một vị Đại Thừa của Linh tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thạch Tâm lão tổ",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "tộc Vân Cương",
+      "chapter": 2247,
+      "note": "",
+      "quote": "gã Đại Thừa của tộc Vân Cương",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Mạc Giản Ly",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "tổn thương nguyên khí",
+      "chapter": 2248,
+      "note": "Sau Ma giới, cần một năm bế quan",
+      "quote": "đã bị tổn thương nguyên khí khá nhiều",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thánh Đảo",
+      "new_value": "Linh tộc (dự định, sau một năm cùng Mạc Giản Ly)",
+      "chapter": 2248,
+      "note": "Đi đoạt Tam Thanh Lôi Tiêu Phù",
+      "quote": "hai chúng ta sẽ liền đi Linh Tộc tranh thủ lấy",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thánh Đảo",
+      "new_value": "thành Thiên Uyên",
+      "chapter": 2249,
+      "note": "Cùng Bạch Quả Nhi đi rèn luyện hoang dã",
+      "quote": "rời khỏi Thánh Đảo, quay lại thành Thiên Uyên",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thánh Đảo",
+      "new_value": "thành Thiên Uyên (đi khu hoang dã rèn luyện)",
+      "chapter": 2249,
+      "note": "Đi cùng sư huynh",
+      "quote": "",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "bị Hàn Lập cấm rời Thánh Đảo, phạt coi sóc sư đệ muội",
+      "chapter": 2249,
+      "note": "",
+      "quote": "ngươi cứ ở trên Thánh Đảo mà tu luyện cho thật tốt",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Băng Phượng",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Luyện Hư cao cấp",
+      "chapter": 2249,
+      "note": "",
+      "quote": "một tu sỹ Luyện Hư cao cấp",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Băng Phượng",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "khu hoang dã",
+      "chapter": 2249,
+      "note": "Thẻ bài linh hồn vẫn bình yên",
+      "quote": "vẫn còn đang du ngoạn ở khu hoang dã",
+      "kind": "explicit"
+    },
+    {
+      "entity": "thanh niên áo trắng sáu cánh ve",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "đại lục Thiên Nguyên",
+      "chapter": 2249,
+      "note": "Đi cùng thiếu nữ áo bạc",
+      "quote": "",
+      "kind": "inferred"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Khí Linh Tử",
+      "start_chapter": 2249,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Thưa sư phụ, đúng là đệ tử",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Bạch Quả Nhi",
+      "start_chapter": 2249,
+      "end_chapter": null,
+      "note": "",
+      "quote": "có sư phụ chỉ bảo",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Hải Đại Thiếu",
+      "start_chapter": 2249,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Vâng thưa thầy",
+      "kind": "explicit"
+    },
+    {
+      "source": "Ngao Khiếu",
+      "relation": "khác",
+      "target": "Ngân Nguyệt",
+      "start_chapter": 2246,
+      "end_chapter": null,
+      "note": "Tổ phụ - cháu",
+      "quote": "cháu gái ruột của mình",
+      "kind": "explicit"
+    },
+    {
+      "source": "Ngao Khiếu",
+      "relation": "đồng minh",
+      "target": "Mạc Giản Ly",
+      "start_chapter": 2246,
+      "end_chapter": null,
+      "note": "Bạn cũ",
+      "quote": "Chúng ta đã quen biết nhau cả vạn năm",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "đồng minh",
+      "target": "Ngân Nguyệt",
+      "start_chapter": 2244,
+      "end_chapter": null,
+      "note": "Đồng hành",
+      "quote": "Hàn huynh, không phải là huynh đang cố ý trêu",
+      "kind": "explicit"
+    },
+    {
+      "source": "Băng Phượng",
+      "relation": "khác",
+      "target": "Khí Linh Tử",
+      "start_chapter": 2249,
+      "end_chapter": null,
+      "note": "Sư cô",
+      "quote": "sư cô Băng Phượng của các ngươi",
+      "kind": "explicit"
+    },
+    {
+      "source": "Linh Vương",
+      "relation": "khác",
+      "target": "Thạch Tâm lão tổ",
+      "start_chapter": 2247,
+      "end_chapter": null,
+      "note": "Giao dịch",
+      "quote": "đã cùng chủ nhân của loại phù này đã đạt thành giao dịch",
+      "kind": "explicit"
+    },
+    {
+      "source": "Tam Thanh Lôi Tiêu Phù",
+      "relation": "chủ sở hữu",
+      "target": "Linh Vương",
+      "start_chapter": 2247,
+      "end_chapter": null,
+      "note": "",
+      "quote": "hiện nay chính là đang ở trong tay hắn",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Tam Thanh Lôi Tiêu Phù ở Linh Vương",
+      "type": "mục tiêu",
+      "description": "Hàn Lập và Mạc Giản Ly định đến Linh tộc lấy phù giúp Ngao Khiếu độ kiếp.",
+      "opened_chapter": 2247,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Giao dịch Linh Vương và Thạch Tâm",
+      "type": "bí ẩn",
+      "description": "Linh Vương muốn Thạch Tâm làm việc nguy hiểm chưa rõ.",
+      "opened_chapter": 2248,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Thiên kiếp của Ngao Khiếu",
+      "type": "mục tiêu",
+      "description": "Kiếp sắp tới, tỷ lệ dưới nửa phần, có thể trì hoãn tối đa mười năm.",
+      "opened_chapter": 2247,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Băng Phượng chưa về",
+      "type": "phục bút",
+      "description": "Băng Phượng quá hạn, thẻ bài hồn vẫn nguyên.",
+      "opened_chapter": 2249,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Thanh niên áo trắng giống Hàn Lập",
+      "type": "bí ẩn",
+      "description": "Thanh niên mặt hao hao Hàn Lập cùng thiếu nữ áo bạc ở Thiên Nguyên.",
+      "opened_chapter": 2249,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Linh Vương sống hơn trăm vạn năm",
+      "type": "bí ẩn",
+      "description": "Không rõ Linh Vương độ kiếp thế nào.",
+      "opened_chapter": 2247,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
 }

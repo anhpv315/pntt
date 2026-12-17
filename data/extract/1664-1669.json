@@ -1,146 +1,1515 @@
 {
   "batch": "1664-1669",
   "chapters": [
-    {"seq": 1664, "title": "Phi hồng ngư", "summary": "Hàn Lập hồi phục pháp lực ở Nghiễm Hàn Giới, thấy Ám thú vương bị một dị thú đầu trư đuổi qua rồi lên đường. Một tháng sau tới hồ lớn, tìm thấy đảo có khoáng thạch Thạch Kiến Tộc cần, bị đàn Phi hồng ngư tấn công.", "key_points": ["Hàn Lập mất bảy ngày khôi phục chín thành pháp lực", "Thấy Ám thú vương bị dị thú đầu trư đuổi", "Đến hồ lớn không thấy linh thú cao giai", "Đảo giống địa đồ, khoáng thạch ở ngọn núi cao", "Nhận ra Phi hồng ngư, nội đan là chủ liệu của Thất Thải đan"], "time_marker": "bảy ngày, rồi một tháng sau"},
-    {"seq": 1665, "title": "Linh hỏa khắc địch", "summary": "Hàn Lập dùng Thanh Trúc Phong Vân Kiếm và Phệ linh thiên hỏa diệt bốn năm vạn Phi hồng ngư. Khúc nhi được sai thu nội đan, còn Hàn Lập dùng kim bàn dò khoáng thạch trên núi.", "key_points": ["Độc dịch Phi hồng ngư xuyên thủng kiếm mạc và làm tan ngũ sắc hàn diễm", "Phệ linh hỏa điểu phun Kim ô chân hỏa phá độc mãng", "Diệt bốn năm vạn quái ngư trong một chén trà", "Khúc nhi thu nội đan", "Kim bàn của Thạch Kiến Tộc dò đường vào lòng núi"], "time_marker": "một chén trà nhỏ"},
-    {"seq": 1666, "title": "Hỗn Nguyên Xích", "summary": "Hàn Lập tìm thấy khoáng thạch, dùng khôi lỗi đào mỏ, bố cấm chế, rồi luyện Thông bảo quyết của Hỗn nguyên xích trong ba ngày. Khúc nhi đi tìm linh dược thì bị chiến xa Nhung tộc truy đuổi cùng Nguyệt tiên tử và Tư lão.", "key_points": ["Khoáng thạch tím đen trong lòng núi", "Đệ nhị Nguyên anh điều khiển khôi lỗi đào mỏ", "Ngân xích là Hỗn nguyên xích, Thông thiên linh bảo", "Ba ngày tham ngộ trọn Thông bảo quyết", "Khúc nhi bị truy đuổi, Nguyệt tiên tử đòi giữ Cửu diễm thảo"], "time_marker": "ba ngày; nửa ngày sau khi tham ngộ xong"},
-    {"seq": 1667, "title": "Nhung tộc", "summary": "Bốn chiến xa Nhung tộc hợp thành một và tấn công. Hàn Lập dùng Phong lôi sí cứu Khúc nhi, rồi giao chiến với bốn tên Nhung Tộc bằng Hỗn nguyên xích và Nguyên từ thần sơn.", "key_points": ["Bốn chiến xa hợp nhất, mọc cánh", "Hàn Lập dùng Phong lôi sí xuyên hư không cứu Khúc nhi", "Hàn Lập nhận ra Nguyệt tiên tử", "Hỗn nguyên xích áp chế hắc phiên và lục kính", "Hồng châu của một tên Nhung Tộc bị Nguyên từ thần sơn đập vỡ"], "time_marker": ""},
-    {"seq": 1668, "title": "Động tuyền kim quang", "summary": "Hàn Lập diệt hết bốn tên Nhung Tộc: hai tên chết bởi Hỗn nguyên xích, một chết bởi Thanh Trúc Phong Vân Kiếm, tên cuối bị Phạm thánh kim thân dùng Động tuyền kim quang hút giết.", "key_points": ["Tên dùng hắc phiên bị xích đập vỡ đầu, Nguyên anh bị diệt", "Tên dùng lục kính hóa tro, Nguyên anh không kịp thoát", "Tên thứ ba bị kiếm ti chém cả Nguyên anh", "Phạm thánh kim thân dùng Động tuyền kim quang giết tên to lớn"], "time_marker": ""},
-    {"seq": 1669, "title": "Cửu diễm thảo", "summary": "Hàn Lập thu kim thân, nhận Cửu diễm thảo từ Nguyệt tiên tử và tặng lại hai bình đan dược cho Nguyệt tiên tử và Tư lão. Nguyệt tiên tử bắt đầu kể về nơi bị Nhung Tộc chiếm, có Kim triện văn công pháp.", "key_points": ["Đệ nhị Nguyên anh chỉ thao túng kim thân bằng thần niệm", "Nguyệt tiên tử tặng Cửu diễm thảo", "Hàn Lập đáp lễ hai bình đan cho thượng tộc cửu giai", "Hàn Lập nói đã cùng hai vị khác phân tán", "Nguyệt tiên tử nhắc địa phương bị Nhung Tộc chiếm và Kim triện văn"], "time_marker": ""}
+    {
+      "seq": 1664,
+      "title": "Phi hồng ngư",
+      "summary": "Hàn Lập hồi phục pháp lực ở Nghiễm Hàn Giới, thấy Ám thú vương bị một dị thú đầu trư đuổi qua rồi lên đường. Một tháng sau tới hồ lớn, tìm thấy đảo có khoáng thạch Thạch Kiến Tộc cần, bị đàn Phi hồng ngư tấn công.",
+      "key_points": [
+        "Hàn Lập mất bảy ngày khôi phục chín thành pháp lực",
+        "Thấy Ám thú vương bị dị thú đầu trư đuổi",
+        "Đến hồ lớn không thấy linh thú cao giai",
+        "Đảo giống địa đồ, khoáng thạch ở ngọn núi cao",
+        "Nhận ra Phi hồng ngư, nội đan là chủ liệu của Thất Thải đan"
+      ],
+      "time_marker": "bảy ngày, rồi một tháng sau"
+    },
+    {
+      "seq": 1665,
+      "title": "Linh hỏa khắc địch",
+      "summary": "Hàn Lập dùng Thanh Trúc Phong Vân Kiếm và Phệ linh thiên hỏa diệt bốn năm vạn Phi hồng ngư. Khúc nhi được sai thu nội đan, còn Hàn Lập dùng kim bàn dò khoáng thạch trên núi.",
+      "key_points": [
+        "Độc dịch Phi hồng ngư xuyên thủng kiếm mạc và làm tan ngũ sắc hàn diễm",
+        "Phệ linh hỏa điểu phun Kim ô chân hỏa phá độc mãng",
+        "Diệt bốn năm vạn quái ngư trong một chén trà",
+        "Khúc nhi thu nội đan",
+        "Kim bàn của Thạch Kiến Tộc dò đường vào lòng núi"
+      ],
+      "time_marker": "một chén trà nhỏ"
+    },
+    {
+      "seq": 1666,
+      "title": "Hỗn Nguyên Xích",
+      "summary": "Hàn Lập tìm thấy khoáng thạch, dùng khôi lỗi đào mỏ, bố cấm chế, rồi luyện Thông bảo quyết của Hỗn nguyên xích trong ba ngày. Khúc nhi đi tìm linh dược thì bị chiến xa Nhung tộc truy đuổi cùng Nguyệt tiên tử và Tư lão.",
+      "key_points": [
+        "Khoáng thạch tím đen trong lòng núi",
+        "Đệ nhị Nguyên anh điều khiển khôi lỗi đào mỏ",
+        "Ngân xích là Hỗn nguyên xích, Thông thiên linh bảo",
+        "Ba ngày tham ngộ trọn Thông bảo quyết",
+        "Khúc nhi bị truy đuổi, Nguyệt tiên tử đòi giữ Cửu diễm thảo"
+      ],
+      "time_marker": "ba ngày; nửa ngày sau khi tham ngộ xong"
+    },
+    {
+      "seq": 1667,
+      "title": "Nhung tộc",
+      "summary": "Bốn chiến xa Nhung tộc hợp thành một và tấn công. Hàn Lập dùng Phong lôi sí cứu Khúc nhi, rồi giao chiến với bốn tên Nhung Tộc bằng Hỗn nguyên xích và Nguyên từ thần sơn.",
+      "key_points": [
+        "Bốn chiến xa hợp nhất, mọc cánh",
+        "Hàn Lập dùng Phong lôi sí xuyên hư không cứu Khúc nhi",
+        "Hàn Lập nhận ra Nguyệt tiên tử",
+        "Hỗn nguyên xích áp chế hắc phiên và lục kính",
+        "Hồng châu của một tên Nhung Tộc bị Nguyên từ thần sơn đập vỡ"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1668,
+      "title": "Động tuyền kim quang",
+      "summary": "Hàn Lập diệt hết bốn tên Nhung Tộc: hai tên chết bởi Hỗn nguyên xích, một chết bởi Thanh Trúc Phong Vân Kiếm, tên cuối bị Phạm thánh kim thân dùng Động tuyền kim quang hút giết.",
+      "key_points": [
+        "Tên dùng hắc phiên bị xích đập vỡ đầu, Nguyên anh bị diệt",
+        "Tên dùng lục kính hóa tro, Nguyên anh không kịp thoát",
+        "Tên thứ ba bị kiếm ti chém cả Nguyên anh",
+        "Phạm thánh kim thân dùng Động tuyền kim quang giết tên to lớn"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1669,
+      "title": "Cửu diễm thảo",
+      "summary": "Hàn Lập thu kim thân, nhận Cửu diễm thảo từ Nguyệt tiên tử và tặng lại hai bình đan dược cho Nguyệt tiên tử và Tư lão. Nguyệt tiên tử bắt đầu kể về nơi bị Nhung Tộc chiếm, có Kim triện văn công pháp.",
+      "key_points": [
+        "Đệ nhị Nguyên anh chỉ thao túng kim thân bằng thần niệm",
+        "Nguyệt tiên tử tặng Cửu diễm thảo",
+        "Hàn Lập đáp lễ hai bình đan cho thượng tộc cửu giai",
+        "Hàn Lập nói đã cùng hai vị khác phân tán",
+        "Nguyệt tiên tử nhắc địa phương bị Nhung Tộc chiếm và Kim triện văn"
+      ],
+      "time_marker": ""
+    }
   ],
-  "boundary": {"opens_mid_scene": true, "opening_note": "Lô mở khi Hàn Lập vừa hồi phục pháp lực sau trận đánh với kim giác thanh niên ở Tu di động thiên, đang ở Nghiễm Hàn Giới", "ends_mid_scene": true, "ending_note": "Nguyệt tiên tử đang kể cho Hàn Lập và Tư lão về địa phương bị Nhung Tộc chiếm, nơi có Kim triện văn công pháp"},
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Lô mở khi Hàn Lập vừa hồi phục pháp lực sau trận đánh với kim giác thanh niên ở Tu di động thiên, đang ở Nghiễm Hàn Giới",
+    "ends_mid_scene": true,
+    "ending_note": "Nguyệt tiên tử đang kể cho Hàn Lập và Tư lão về địa phương bị Nhung Tộc chiếm, nơi có Kim triện văn công pháp"
+  },
   "characters": [
-    {"name": "Hàn Lập", "aliases": ["Hàn huynh", "Hàn đạo hữu", "Hàn mỗ"], "gender": "nam", "race": "người", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Tu sĩ Luyện Hư đỉnh giai, đang ở Nghiễm Hàn Giới làm việc cho Thạch Kiến Tộc.", "identity_hints": ["Chủ nhân Báo Lân Thú, Khúc nhi, Thanh Trúc Phong Vân Kiếm", "Từng xem điển tịch ở thánh thành Thiên Bằng Tộc", "Vào Nghiễm Hàn Giới từ Vân thành"], "named": true, "first_chapter": 1664},
-    {"name": "Khúc nhi", "aliases": ["nữ đồng", "tiểu nha đầu"], "gender": "nữ", "race": "thiên địa linh vật hóa hình", "origin": "", "age_note": "", "appearance": "tiểu nữ đồng", "personality": "", "description": "Thiên địa linh vật tu thành hình người, gọi Hàn Lập là công tử/chủ nhân, giỏi độn thuật, cảm ứng được linh dược.", "identity_hints": ["Theo hầu Hàn Lập", "Phi nhận hàn quang", "Độn quang bạch sắc"], "named": true, "first_chapter": 1665},
-    {"name": "Nguyệt tiên tử", "aliases": ["Nguyệt đạo hữu"], "gender": "nữ", "race": "Linh giới tu sĩ (thượng tộc)", "origin": "", "age_note": "", "appearance": "khuôn mặt tĩnh như mặt nước hồ thu", "personality": "bình tĩnh", "description": "Nữ tử dẫn đội khác cùng Hàn Lập vào Nghiễm Hàn Giới; bị Nhung Tộc truy sát vì Cửu diễm thảo, sau tặng thảo cho Hàn Lập.", "identity_hints": ["Độn quang màu lam", "Đi cùng lão giả họ Tư", "Dẫn đội khác vào Nghiễm Hàn Giới"], "named": true, "first_chapter": 1666},
-    {"name": "Tư lão", "aliases": ["Tử lão", "Tư đạo hữu", "lão giả họ Tư", "Tư mỗ"], "gender": "nam", "race": "Linh giới tu sĩ (thượng tộc)", "origin": "", "age_note": "", "appearance": "lão giả", "personality": "khéo ứng xử, hay cười", "description": "Lão giả họ Tư, đồng hành với Nguyệt tiên tử, độn quang màu xám, nhận ra Hàn Lập là người dẫn đội khác.", "identity_hints": ["Độn quang xám", "Cảm ứng có Thiên Vân tộc nhân của bổn tộc gần đó", "Gọi Hàn Lập là Hàn huynh"], "named": true, "first_chapter": 1666},
-    {"name": "Đoạn Thiên Nhận", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "(chỉ được nhắc đến) Bảo đảm cho Hàn Lập mượn dùng truyền tống trận của Thạch Kiến Tộc một lần.", "identity_hints": ["Gắn với Thạch Kiến Tộc, truyền tống trận"], "named": true, "first_chapter": 1664},
-    {"name": "kim giác thanh niên", "aliases": ["tên thanh niên kia"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "sừng vàng, trẻ", "personality": "", "description": "(chỉ được nhắc đến) Bị Hàn Lập giết ở Tu di động thiên, Hàn Lập lấy được ngân xích (Hỗn nguyên xích) từ hắn.", "identity_hints": ["Giao chiến với Hàn Lập ở Tu di động thiên", "Chủ cũ của Hỗn nguyên xích"], "named": false, "first_chapter": 1664},
-    {"name": "Nhung Tộc dùng hắc phiên", "aliases": ["tên dùng phiên kỳ đen"], "gender": "nam", "race": "Nhung Tộc", "origin": "", "age_note": "", "appearance": "lông bích lục, đầu giống lang sói", "personality": "", "description": "Một trong bốn Nhung Tộc, dùng phiên kỳ đen; bị Hỗn nguyên xích đập vỡ đầu và diệt Nguyên anh.", "identity_hints": ["Hắc phiên", "Chết đầu tiên"], "named": false, "first_chapter": 1667},
-    {"name": "Nhung Tộc dùng lục kính", "aliases": ["tên dùng lục kính"], "gender": "nam", "race": "Nhung Tộc", "origin": "", "age_note": "", "appearance": "lông bích lục, đầu giống lang sói", "personality": "", "description": "Một trong bốn Nhung Tộc, dùng gương đồng lục kính; bị ngân xích hóa tro cùng Nguyên anh.", "identity_hints": ["Lục kính phun lục diễm", "Được đồng bọn gọi là lão huynh"], "named": false, "first_chapter": 1667},
-    {"name": "Nhung Tộc dùng hồng châu", "aliases": ["tên dùng châu đỏ"], "gender": "nam", "race": "Nhung Tộc", "origin": "", "age_note": "", "appearance": "lông bích lục, đầu giống lang sói", "personality": "", "description": "Nhung Tộc thả hồng châu và phi đao đỏ, hóa lục diễm cự giao; bị Thanh Trúc Phong Vân Kiếm chém chết cùng Nguyên anh.", "identity_hints": ["Hồng châu hóa cự điểu", "Phi đao đỏ", "Hắc khiên"], "named": false, "first_chapter": 1667},
-    {"name": "Nhung Tộc hình thể to lớn", "aliases": ["tên Nhung Tộc còn lại", "tên hình thể quá khổ"], "gender": "nam", "race": "Nhung Tộc", "origin": "", "age_note": "", "appearance": "thân hình to lớn gấp đôi khi biến thân, tay vuốt sắc", "personality": "", "description": "Tên Nhung Tộc cuối cùng, dùng trường nhận đen và cự trảo, độn thuật xuyên không gian; bị Phạm thánh kim thân hút giết bằng Động tuyền kim quang.", "identity_hints": ["Hắc sắc trường nhận", "Cự trảo", "Độn thuật qua hư không"], "named": false, "first_chapter": 1667}
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn huynh",
+        "Hàn đạo hữu",
+        "Hàn mỗ"
+      ],
+      "gender": "nam",
+      "race": "người",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tu sĩ Luyện Hư đỉnh giai, đang ở Nghiễm Hàn Giới làm việc cho Thạch Kiến Tộc.",
+      "identity_hints": [
+        "Chủ nhân Báo Lân Thú, Khúc nhi, Thanh Trúc Phong Vân Kiếm",
+        "Từng xem điển tịch ở thánh thành Thiên Bằng Tộc",
+        "Vào Nghiễm Hàn Giới từ Vân thành"
+      ],
+      "named": true,
+      "first_chapter": 1664
+    },
+    {
+      "name": "Khúc nhi",
+      "aliases": [
+        "nữ đồng",
+        "tiểu nha đầu"
+      ],
+      "gender": "nữ",
+      "race": "thiên địa linh vật hóa hình",
+      "origin": "",
+      "age_note": "",
+      "appearance": "tiểu nữ đồng",
+      "personality": "",
+      "description": "Thiên địa linh vật tu thành hình người, gọi Hàn Lập là công tử/chủ nhân, giỏi độn thuật, cảm ứng được linh dược.",
+      "identity_hints": [
+        "Theo hầu Hàn Lập",
+        "Phi nhận hàn quang",
+        "Độn quang bạch sắc"
+      ],
+      "named": true,
+      "first_chapter": 1665
+    },
+    {
+      "name": "Nguyệt tiên tử",
+      "aliases": [
+        "Nguyệt đạo hữu"
+      ],
+      "gender": "nữ",
+      "race": "Linh giới tu sĩ (thượng tộc)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "khuôn mặt tĩnh như mặt nước hồ thu",
+      "personality": "bình tĩnh",
+      "description": "Nữ tử dẫn đội khác cùng Hàn Lập vào Nghiễm Hàn Giới; bị Nhung Tộc truy sát vì Cửu diễm thảo, sau tặng thảo cho Hàn Lập.",
+      "identity_hints": [
+        "Độn quang màu lam",
+        "Đi cùng lão giả họ Tư",
+        "Dẫn đội khác vào Nghiễm Hàn Giới"
+      ],
+      "named": true,
+      "first_chapter": 1666
+    },
+    {
+      "name": "Tư lão",
+      "aliases": [
+        "Tử lão",
+        "Tư đạo hữu",
+        "lão giả họ Tư",
+        "Tư mỗ"
+      ],
+      "gender": "nam",
+      "race": "Linh giới tu sĩ (thượng tộc)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "lão giả",
+      "personality": "khéo ứng xử, hay cười",
+      "description": "Lão giả họ Tư, đồng hành với Nguyệt tiên tử, độn quang màu xám, nhận ra Hàn Lập là người dẫn đội khác.",
+      "identity_hints": [
+        "Độn quang xám",
+        "Cảm ứng có Thiên Vân tộc nhân của bổn tộc gần đó",
+        "Gọi Hàn Lập là Hàn huynh"
+      ],
+      "named": true,
+      "first_chapter": 1666
+    },
+    {
+      "name": "Đoạn Thiên Nhận",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Bảo đảm cho Hàn Lập mượn dùng truyền tống trận của Thạch Kiến Tộc một lần.",
+      "identity_hints": [
+        "Gắn với Thạch Kiến Tộc, truyền tống trận"
+      ],
+      "named": true,
+      "first_chapter": 1664
+    },
+    {
+      "name": "kim giác thanh niên",
+      "aliases": [
+        "tên thanh niên kia"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "sừng vàng, trẻ",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Bị Hàn Lập giết ở Tu di động thiên, Hàn Lập lấy được ngân xích (Hỗn nguyên xích) từ hắn.",
+      "identity_hints": [
+        "Giao chiến với Hàn Lập ở Tu di động thiên",
+        "Chủ cũ của Hỗn nguyên xích"
+      ],
+      "named": false,
+      "first_chapter": 1664
+    },
+    {
+      "name": "Nhung Tộc dùng hắc phiên",
+      "aliases": [
+        "tên dùng phiên kỳ đen"
+      ],
+      "gender": "nam",
+      "race": "Nhung Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "lông bích lục, đầu giống lang sói",
+      "personality": "",
+      "description": "Một trong bốn Nhung Tộc, dùng phiên kỳ đen; bị Hỗn nguyên xích đập vỡ đầu và diệt Nguyên anh.",
+      "identity_hints": [
+        "Hắc phiên",
+        "Chết đầu tiên"
+      ],
+      "named": false,
+      "first_chapter": 1667
+    },
+    {
+      "name": "Nhung Tộc dùng lục kính",
+      "aliases": [
+        "tên dùng lục kính"
+      ],
+      "gender": "nam",
+      "race": "Nhung Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "lông bích lục, đầu giống lang sói",
+      "personality": "",
+      "description": "Một trong bốn Nhung Tộc, dùng gương đồng lục kính; bị ngân xích hóa tro cùng Nguyên anh.",
+      "identity_hints": [
+        "Lục kính phun lục diễm",
+        "Được đồng bọn gọi là lão huynh"
+      ],
+      "named": false,
+      "first_chapter": 1667
+    },
+    {
+      "name": "Nhung Tộc dùng hồng châu",
+      "aliases": [
+        "tên dùng châu đỏ"
+      ],
+      "gender": "nam",
+      "race": "Nhung Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "lông bích lục, đầu giống lang sói",
+      "personality": "",
+      "description": "Nhung Tộc thả hồng châu và phi đao đỏ, hóa lục diễm cự giao; bị Thanh Trúc Phong Vân Kiếm chém chết cùng Nguyên anh.",
+      "identity_hints": [
+        "Hồng châu hóa cự điểu",
+        "Phi đao đỏ",
+        "Hắc khiên"
+      ],
+      "named": false,
+      "first_chapter": 1667
+    },
+    {
+      "name": "Nhung Tộc hình thể to lớn",
+      "aliases": [
+        "tên Nhung Tộc còn lại",
+        "tên hình thể quá khổ"
+      ],
+      "gender": "nam",
+      "race": "Nhung Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "thân hình to lớn gấp đôi khi biến thân, tay vuốt sắc",
+      "personality": "",
+      "description": "Tên Nhung Tộc cuối cùng, dùng trường nhận đen và cự trảo, độn thuật xuyên không gian; bị Phạm thánh kim thân hút giết bằng Động tuyền kim quang.",
+      "identity_hints": [
+        "Hắc sắc trường nhận",
+        "Cự trảo",
+        "Độn thuật qua hư không"
+      ],
+      "named": false,
+      "first_chapter": 1667
+    }
   ],
   "creatures": [
-    {"name": "Báo Lân Thú", "type": "linh thú", "description": "Bề ngoài không đổi nhưng Hàn Lập cảm nhận khí tức nguy hiểm; được thu vào linh thú trạc.", "abilities": "", "owner": "Hàn Lập", "first_chapter": 1664},
-    {"name": "Ám thú vương", "type": "yêu thú", "description": "Dị thú thân dài một trượng, kim quang, mắt đen; từng gặp ở Ám Thú sâm lâm, bị thương cháy đen và ngắn đuôi, bị dị thú khác đuổi.", "abilities": "Kim sắc phong nhận", "owner": "", "first_chapter": 1664},
-    {"name": "dị thú đầu trư thân lam", "type": "yêu thú", "description": "Dài trên mười trượng, đầu trắng như tuyết, thân xanh lam, khí tức mạnh hơn Ám thú vương; chưa có tên riêng.", "abilities": "Thần thông phòng ngự mạnh, dội ngược phong nhận", "owner": "", "first_chapter": 1664},
-    {"name": "Phi hồng ngư", "type": "khác", "description": "Quái ngư dài nửa thước, đầu như độc xà, lưng hai cánh, bụng có móng trong suốt, sống thành đàn vài ngàn đến vạn; đã tuyệt diệt ở Linh giới; nội đan là chủ liệu Thất Thải đan.", "abilities": "Phun độc dịch lục sắc xuyên thủng phòng ngự, thân mang kỳ độc", "owner": "", "first_chapter": 1664},
-    {"name": "Phệ kim trùng", "type": "linh trùng", "description": "Linh trùng của Hàn Lập; Thất thải đan được cho là rất hữu dụng với nó. Dùng nó hao tổn thần niệm và có di chứng.", "abilities": "", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "Phệ linh hỏa điểu", "type": "khác", "description": "Hỏa điểu bạc hóa từ Phệ linh thiên hỏa, đã thôn phệ Kim ô chân hỏa ở Ma kim sơn mạch.", "abilities": "Phun Kim ô chân hỏa, hỏa ti, phá độc dịch", "owner": "Hàn Lập", "first_chapter": 1665}
+    {
+      "name": "Báo Lân Thú",
+      "type": "linh thú",
+      "description": "Bề ngoài không đổi nhưng Hàn Lập cảm nhận khí tức nguy hiểm; được thu vào linh thú trạc.",
+      "abilities": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Ám thú vương",
+      "type": "yêu thú",
+      "description": "Dị thú thân dài một trượng, kim quang, mắt đen; từng gặp ở Ám Thú sâm lâm, bị thương cháy đen và ngắn đuôi, bị dị thú khác đuổi.",
+      "abilities": "Kim sắc phong nhận",
+      "owner": "",
+      "first_chapter": 1664
+    },
+    {
+      "name": "dị thú đầu trư thân lam",
+      "type": "yêu thú",
+      "description": "Dài trên mười trượng, đầu trắng như tuyết, thân xanh lam, khí tức mạnh hơn Ám thú vương; chưa có tên riêng.",
+      "abilities": "Thần thông phòng ngự mạnh, dội ngược phong nhận",
+      "owner": "",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Phi hồng ngư",
+      "type": "khác",
+      "description": "Quái ngư dài nửa thước, đầu như độc xà, lưng hai cánh, bụng có móng trong suốt, sống thành đàn vài ngàn đến vạn; đã tuyệt diệt ở Linh giới; nội đan là chủ liệu Thất Thải đan.",
+      "abilities": "Phun độc dịch lục sắc xuyên thủng phòng ngự, thân mang kỳ độc",
+      "owner": "",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Phệ kim trùng",
+      "type": "linh trùng",
+      "description": "Linh trùng của Hàn Lập; Thất thải đan được cho là rất hữu dụng với nó. Dùng nó hao tổn thần niệm và có di chứng.",
+      "abilities": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "Phệ linh hỏa điểu",
+      "type": "khác",
+      "description": "Hỏa điểu bạc hóa từ Phệ linh thiên hỏa, đã thôn phệ Kim ô chân hỏa ở Ma kim sơn mạch.",
+      "abilities": "Phun Kim ô chân hỏa, hỏa ti, phá độc dịch",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    }
   ],
   "locations": [
-    {"name": "Nghiễm Hàn Giới", "type": "giới diện", "parent": "", "description": "Nơi Hàn Lập đang ở; sản sinh loại khoáng thạch Thạch Kiến Tộc cần.", "first_chapter": 1664},
-    {"name": "Tu di động thiên", "type": "động thiên", "parent": "Nghiễm Hàn Giới", "description": "(chỉ được nhắc đến) Nơi Hàn Lập đã đại chiến với kim giác thanh niên.", "first_chapter": 1664},
-    {"name": "Ám Thú sâm lâm", "type": "rừng", "parent": "", "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng gặp Ám thú vương.", "first_chapter": 1664},
-    {"name": "hồ lớn xanh thẳm", "type": "hồ", "parent": "Nghiễm Hàn Giới", "description": "Hồ rộng như đại dương, không đảo, ẩn đàn Phi hồng ngư; chưa có tên riêng.", "first_chapter": 1664},
-    {"name": "hải đảo khoáng thạch", "type": "đảo", "parent": "hồ lớn xanh thẳm", "description": "Đảo ngàn dặm, hai ngọn núi: một cao hơn vạn trượng xám xịt chứa khoáng thạch, một thấp xanh biếc nhiều linh dược; chưa có tên riêng.", "first_chapter": 1664},
-    {"name": "Thiên Bằng Tộc thánh thành", "type": "thành", "parent": "", "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng đọc điển tịch cổ ghi về Phi hồng ngư.", "first_chapter": 1664},
-    {"name": "Linh giới", "type": "giới diện", "parent": "", "description": "Phi hồng ngư và Cửu diễm thảo đã tuyệt tích ở đây.", "first_chapter": 1664},
-    {"name": "Nhân giới", "type": "giới diện", "parent": "", "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng luyện chế khôi lỗi.", "first_chapter": 1666},
-    {"name": "Ma kim sơn mạch", "type": "sơn mạch", "parent": "", "description": "(chỉ được nhắc đến) Nơi Phệ linh hỏa điểu thôn phệ Kim ô chân hỏa.", "first_chapter": 1665},
-    {"name": "Vân thành", "type": "thành", "parent": "", "description": "(chỉ được nhắc đến) Nơi Hàn Lập cùng Nguyệt tiên tử và Tư lão vào Nghiễm Hàn Giới.", "first_chapter": 1669}
+    {
+      "name": "Nghiễm Hàn Giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Nơi Hàn Lập đang ở; sản sinh loại khoáng thạch Thạch Kiến Tộc cần.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Tu di động thiên",
+      "type": "động thiên",
+      "parent": "Nghiễm Hàn Giới",
+      "description": "(chỉ được nhắc đến) Nơi Hàn Lập đã đại chiến với kim giác thanh niên.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Ám Thú sâm lâm",
+      "type": "rừng",
+      "parent": "",
+      "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng gặp Ám thú vương.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "hồ lớn xanh thẳm",
+      "type": "hồ",
+      "parent": "Nghiễm Hàn Giới",
+      "description": "Hồ rộng như đại dương, không đảo, ẩn đàn Phi hồng ngư; chưa có tên riêng.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "hải đảo khoáng thạch",
+      "type": "đảo",
+      "parent": "hồ lớn xanh thẳm",
+      "description": "Đảo ngàn dặm, hai ngọn núi: một cao hơn vạn trượng xám xịt chứa khoáng thạch, một thấp xanh biếc nhiều linh dược; chưa có tên riêng.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Thiên Bằng Tộc thánh thành",
+      "type": "thành",
+      "parent": "",
+      "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng đọc điển tịch cổ ghi về Phi hồng ngư.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Linh giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Phi hồng ngư và Cửu diễm thảo đã tuyệt tích ở đây.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Nhân giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "(chỉ được nhắc đến) Nơi Hàn Lập từng luyện chế khôi lỗi.",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Ma kim sơn mạch",
+      "type": "sơn mạch",
+      "parent": "",
+      "description": "(chỉ được nhắc đến) Nơi Phệ linh hỏa điểu thôn phệ Kim ô chân hỏa.",
+      "first_chapter": 1665
+    },
+    {
+      "name": "Vân thành",
+      "type": "thành",
+      "parent": "",
+      "description": "(chỉ được nhắc đến) Nơi Hàn Lập cùng Nguyệt tiên tử và Tư lão vào Nghiễm Hàn Giới.",
+      "first_chapter": 1669
+    }
   ],
   "factions": [
-    {"name": "Thạch Kiến Tộc", "type": "chủng tộc", "leader": "", "description": "Yêu cầu Hàn Lập tìm khoáng thạch, đưa kim bàn và địa đồ, cho mượn truyền tống trận.", "first_chapter": 1664},
-    {"name": "Nhung Tộc", "type": "dị tộc", "leader": "", "description": "Dị tộc người phủ lông bích lục, đầu giống sói, dùng chiến xa; truy sát Nguyệt tiên tử và Tư lão vì Cửu diễm thảo, chiếm địa phương có Kim triện văn.", "first_chapter": 1667},
-    {"name": "Thiên Vân tộc", "type": "chủng tộc", "leader": "", "description": "Tộc của lão giả họ Tư (bổn tộc), ông cảm ứng có tộc nhân ở gần.", "first_chapter": 1666},
-    {"name": "Thiên Bằng Tộc", "type": "chủng tộc", "leader": "", "description": "(chỉ được nhắc đến) Có thánh thành lưu điển tịch cổ.", "first_chapter": 1664}
+    {
+      "name": "Thạch Kiến Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Yêu cầu Hàn Lập tìm khoáng thạch, đưa kim bàn và địa đồ, cho mượn truyền tống trận.",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Nhung Tộc",
+      "type": "dị tộc",
+      "leader": "",
+      "description": "Dị tộc người phủ lông bích lục, đầu giống sói, dùng chiến xa; truy sát Nguyệt tiên tử và Tư lão vì Cửu diễm thảo, chiếm địa phương có Kim triện văn.",
+      "first_chapter": 1667
+    },
+    {
+      "name": "Thiên Vân tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc của lão giả họ Tư (bổn tộc), ông cảm ứng có tộc nhân ở gần.",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Thiên Bằng Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "(chỉ được nhắc đến) Có thánh thành lưu điển tịch cổ.",
+      "first_chapter": 1664
+    }
   ],
   "items": [
-    {"name": "linh thú trạc", "type": "vòng linh thú", "grade": "", "effects": "Chứa linh thú", "owner": "Hàn Lập", "first_chapter": 1664},
-    {"name": "Thanh Trúc Phong Vân Kiếm", "type": "phi kiếm", "grade": "", "effects": "Mấy chục khẩu phi kiếm xanh, hóa thanh liên phòng ngự, kiếm ti, tự khôi phục; độc Phi hồng ngư làm thủng được", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "ngũ sắc hàn diễm", "type": "hàn diễm", "grade": "", "effects": "Che chắn, hóa phong toàn, bị độc dịch Phi hồng ngư tiêu hao", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "hôi sắc quang mạc", "type": "phòng ngự", "grade": "", "effects": "Tầng quang hà xám bảo hộ", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "Phệ linh thiên hỏa", "type": "linh hỏa", "grade": "", "effects": "Ngân diễm hóa hỏa điểu, hỏa ti đốt độc", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "Kim ô chân hỏa", "type": "linh hỏa", "grade": "", "effects": "Nhũ bạch hỏa diễm, càng cháy càng to", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "Huyền Thiên tàn nhận", "type": "pháp bảo", "grade": "", "effects": "Có di chứng nặng, chỉ dùng lúc cuối", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "kim bàn của Thạch Kiến Tộc", "type": "pháp khí dò khoáng", "grade": "", "effects": "Phóng phù văn bạc vào núi để dò khoáng thạch", "owner": "Hàn Lập", "first_chapter": 1665},
-    {"name": "trữ vật thủ trạc", "type": "vòng trữ vật", "grade": "", "effects": "Khúc nhi dùng đựng nội đan Phi hồng ngư", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "túi trữ vật", "type": "trữ vật", "grade": "", "effects": "Chứa khôi lỗi", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "nội đan Phi hồng ngư", "type": "nội đan", "grade": "", "effects": "Chủ liệu luyện Thất Thải đan; mấy vạn viên", "owner": "Hàn Lập", "first_chapter": 1664},
-    {"name": "Thất Thải đan", "type": "đan dược", "grade": "hi hữu thượng cổ", "effects": "Nuôi dưỡng thượng cổ linh trùng, thúc sinh trưởng, tăng tỉ lệ biến dị và tiến giai", "owner": "", "first_chapter": 1664},
-    {"name": "khoáng thạch tím đen", "type": "khoáng thạch", "grade": "", "effects": "Tài liệu chỉ có ở Nghiễm Hàn Giới, Thạch Kiến Tộc cần; chưa rõ tên", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "dạ quang tinh thạch", "type": "đá chiếu sáng", "grade": "", "effects": "Chiếu sáng thông đạo", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "khôi lỗi của Hàn Lập", "type": "khôi lỗi", "grade": "cấp thấp", "effects": "Đào khoáng thạch, luyện ở Nhân giới", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "trận kỳ", "type": "trận kỳ", "grade": "", "effects": "Bố ngũ sắc quang tráo ẩn cả ngọn núi", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Hỗn nguyên xích", "type": "Thông thiên linh bảo", "grade": "Thông thiên linh bảo", "effects": "Ngân xích, hóa vô số xích ảnh, tập kích xuyên hư không, lôi quang", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Thông bảo quyết của Hỗn nguyên xích", "type": "khẩu quyết", "grade": "", "effects": "Cho phép khu sử Hỗn nguyên xích", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Hư thiên đỉnh", "type": "Thông thiên linh bảo", "grade": "", "effects": "(chỉ được nhắc đến) Hàn Lập từng tu Thông bảo quyết của nó", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Cửu diễm thảo", "type": "linh dược", "grade": "tuyệt tích ở Linh giới", "effects": "Hình ngọn lửa chín màu, nung chảy kim loại, tài liệu luyện đan cao cấp, hợp tu sĩ hỏa thuộc tính", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "chiến xa Nhung Tộc", "type": "chiến xa", "grade": "", "effects": "Bốn chiếc hợp thành chiến xa hình thoi mười trượng có cánh và đầu phi mãng, độn tốc cao", "owner": "Nhung Tộc", "first_chapter": 1666},
-    {"name": "hắc phiên", "type": "phiên kỳ", "grade": "", "effects": "Quạt hắc khí, kết hắc võng", "owner": "Nhung Tộc dùng hắc phiên", "first_chapter": 1667},
-    {"name": "lục kính", "type": "gương đồng", "grade": "", "effects": "Phun lục diễm, quang trụ lục sắc", "owner": "Nhung Tộc dùng lục kính", "first_chapter": 1667},
-    {"name": "hồng châu", "type": "châu", "grade": "", "effects": "Hóa cự điểu, hỏa vân, mười châu ảnh; bị Nguyên từ thần sơn đập vỡ", "owner": "Nhung Tộc dùng hồng châu", "first_chapter": 1667},
-    {"name": "phi đao đỏ", "type": "phi đao", "grade": "", "effects": "Hơn mười đạo xích mang", "owner": "Nhung Tộc dùng hồng châu", "first_chapter": 1667},
-    {"name": "hắc khiên", "type": "khiên", "grade": "", "effects": "Hóa hắc vân phòng ngự", "owner": "Nhung Tộc", "first_chapter": 1668},
-    {"name": "hắc sắc trường nhận", "type": "trường đao", "grade": "", "effects": "Phóng hơn mười ảnh nhận", "owner": "Nhung Tộc hình thể to lớn", "first_chapter": 1668},
-    {"name": "Nguyên từ thần sơn", "type": "bảo vật", "grade": "", "effects": "Hắc sơn từ trăm trượng đến tiểu sơn, xuyên hư không đè xuống đầu địch", "owner": "Hàn Lập", "first_chapter": 1667},
-    {"name": "Phong lôi sí", "type": "bảo vật", "grade": "", "effects": "Cánh xanh trong suốt, độn thuật xuyên hư không", "owner": "Hàn Lập", "first_chapter": 1667},
-    {"name": "ngọc hạp của Nguyệt tiên tử", "type": "hộp ngọc", "grade": "", "effects": "Dán phù triện, chứa Cửu diễm thảo", "owner": "Hàn Lập", "first_chapter": 1669},
-    {"name": "hai bình đan dược thượng tộc cửu giai", "type": "đan dược", "grade": "", "effects": "Tăng pháp lực và tu vi cho tu sĩ thượng tộc cửu giai, giúp đột phá bình cảnh", "owner": "Nguyệt tiên tử và Tư lão", "first_chapter": 1669},
-    {"name": "đỉnh giai linh thạch", "type": "linh thạch", "grade": "đỉnh giai", "effects": "Hàn Lập hấp thu khi phi hành", "owner": "Hàn Lập", "first_chapter": 1664}
+    {
+      "name": "linh thú trạc",
+      "type": "vòng linh thú",
+      "grade": "",
+      "effects": "Chứa linh thú",
+      "owner": "Hàn Lập",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Thanh Trúc Phong Vân Kiếm",
+      "type": "phi kiếm",
+      "grade": "",
+      "effects": "Mấy chục khẩu phi kiếm xanh, hóa thanh liên phòng ngự, kiếm ti, tự khôi phục; độc Phi hồng ngư làm thủng được",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "ngũ sắc hàn diễm",
+      "type": "hàn diễm",
+      "grade": "",
+      "effects": "Che chắn, hóa phong toàn, bị độc dịch Phi hồng ngư tiêu hao",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "hôi sắc quang mạc",
+      "type": "phòng ngự",
+      "grade": "",
+      "effects": "Tầng quang hà xám bảo hộ",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "Phệ linh thiên hỏa",
+      "type": "linh hỏa",
+      "grade": "",
+      "effects": "Ngân diễm hóa hỏa điểu, hỏa ti đốt độc",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "Kim ô chân hỏa",
+      "type": "linh hỏa",
+      "grade": "",
+      "effects": "Nhũ bạch hỏa diễm, càng cháy càng to",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "Huyền Thiên tàn nhận",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Có di chứng nặng, chỉ dùng lúc cuối",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "kim bàn của Thạch Kiến Tộc",
+      "type": "pháp khí dò khoáng",
+      "grade": "",
+      "effects": "Phóng phù văn bạc vào núi để dò khoáng thạch",
+      "owner": "Hàn Lập",
+      "first_chapter": 1665
+    },
+    {
+      "name": "trữ vật thủ trạc",
+      "type": "vòng trữ vật",
+      "grade": "",
+      "effects": "Khúc nhi dùng đựng nội đan Phi hồng ngư",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "túi trữ vật",
+      "type": "trữ vật",
+      "grade": "",
+      "effects": "Chứa khôi lỗi",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "nội đan Phi hồng ngư",
+      "type": "nội đan",
+      "grade": "",
+      "effects": "Chủ liệu luyện Thất Thải đan; mấy vạn viên",
+      "owner": "Hàn Lập",
+      "first_chapter": 1664
+    },
+    {
+      "name": "Thất Thải đan",
+      "type": "đan dược",
+      "grade": "hi hữu thượng cổ",
+      "effects": "Nuôi dưỡng thượng cổ linh trùng, thúc sinh trưởng, tăng tỉ lệ biến dị và tiến giai",
+      "owner": "",
+      "first_chapter": 1664
+    },
+    {
+      "name": "khoáng thạch tím đen",
+      "type": "khoáng thạch",
+      "grade": "",
+      "effects": "Tài liệu chỉ có ở Nghiễm Hàn Giới, Thạch Kiến Tộc cần; chưa rõ tên",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "dạ quang tinh thạch",
+      "type": "đá chiếu sáng",
+      "grade": "",
+      "effects": "Chiếu sáng thông đạo",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "khôi lỗi của Hàn Lập",
+      "type": "khôi lỗi",
+      "grade": "cấp thấp",
+      "effects": "Đào khoáng thạch, luyện ở Nhân giới",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "trận kỳ",
+      "type": "trận kỳ",
+      "grade": "",
+      "effects": "Bố ngũ sắc quang tráo ẩn cả ngọn núi",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Hỗn nguyên xích",
+      "type": "Thông thiên linh bảo",
+      "grade": "Thông thiên linh bảo",
+      "effects": "Ngân xích, hóa vô số xích ảnh, tập kích xuyên hư không, lôi quang",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Thông bảo quyết của Hỗn nguyên xích",
+      "type": "khẩu quyết",
+      "grade": "",
+      "effects": "Cho phép khu sử Hỗn nguyên xích",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Hư thiên đỉnh",
+      "type": "Thông thiên linh bảo",
+      "grade": "",
+      "effects": "(chỉ được nhắc đến) Hàn Lập từng tu Thông bảo quyết của nó",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Cửu diễm thảo",
+      "type": "linh dược",
+      "grade": "tuyệt tích ở Linh giới",
+      "effects": "Hình ngọn lửa chín màu, nung chảy kim loại, tài liệu luyện đan cao cấp, hợp tu sĩ hỏa thuộc tính",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "chiến xa Nhung Tộc",
+      "type": "chiến xa",
+      "grade": "",
+      "effects": "Bốn chiếc hợp thành chiến xa hình thoi mười trượng có cánh và đầu phi mãng, độn tốc cao",
+      "owner": "Nhung Tộc",
+      "first_chapter": 1666
+    },
+    {
+      "name": "hắc phiên",
+      "type": "phiên kỳ",
+      "grade": "",
+      "effects": "Quạt hắc khí, kết hắc võng",
+      "owner": "Nhung Tộc dùng hắc phiên",
+      "first_chapter": 1667
+    },
+    {
+      "name": "lục kính",
+      "type": "gương đồng",
+      "grade": "",
+      "effects": "Phun lục diễm, quang trụ lục sắc",
+      "owner": "Nhung Tộc dùng lục kính",
+      "first_chapter": 1667
+    },
+    {
+      "name": "hồng châu",
+      "type": "châu",
+      "grade": "",
+      "effects": "Hóa cự điểu, hỏa vân, mười châu ảnh; bị Nguyên từ thần sơn đập vỡ",
+      "owner": "Nhung Tộc dùng hồng châu",
+      "first_chapter": 1667
+    },
+    {
+      "name": "phi đao đỏ",
+      "type": "phi đao",
+      "grade": "",
+      "effects": "Hơn mười đạo xích mang",
+      "owner": "Nhung Tộc dùng hồng châu",
+      "first_chapter": 1667
+    },
+    {
+      "name": "hắc khiên",
+      "type": "khiên",
+      "grade": "",
+      "effects": "Hóa hắc vân phòng ngự",
+      "owner": "Nhung Tộc",
+      "first_chapter": 1668
+    },
+    {
+      "name": "hắc sắc trường nhận",
+      "type": "trường đao",
+      "grade": "",
+      "effects": "Phóng hơn mười ảnh nhận",
+      "owner": "Nhung Tộc hình thể to lớn",
+      "first_chapter": 1668
+    },
+    {
+      "name": "Nguyên từ thần sơn",
+      "type": "bảo vật",
+      "grade": "",
+      "effects": "Hắc sơn từ trăm trượng đến tiểu sơn, xuyên hư không đè xuống đầu địch",
+      "owner": "Hàn Lập",
+      "first_chapter": 1667
+    },
+    {
+      "name": "Phong lôi sí",
+      "type": "bảo vật",
+      "grade": "",
+      "effects": "Cánh xanh trong suốt, độn thuật xuyên hư không",
+      "owner": "Hàn Lập",
+      "first_chapter": 1667
+    },
+    {
+      "name": "ngọc hạp của Nguyệt tiên tử",
+      "type": "hộp ngọc",
+      "grade": "",
+      "effects": "Dán phù triện, chứa Cửu diễm thảo",
+      "owner": "Hàn Lập",
+      "first_chapter": 1669
+    },
+    {
+      "name": "hai bình đan dược thượng tộc cửu giai",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Tăng pháp lực và tu vi cho tu sĩ thượng tộc cửu giai, giúp đột phá bình cảnh",
+      "owner": "Nguyệt tiên tử và Tư lão",
+      "first_chapter": 1669
+    },
+    {
+      "name": "đỉnh giai linh thạch",
+      "type": "linh thạch",
+      "grade": "đỉnh giai",
+      "effects": "Hàn Lập hấp thu khi phi hành",
+      "owner": "Hàn Lập",
+      "first_chapter": 1664
+    }
   ],
   "techniques": [
-    {"name": "Phạm thánh pháp tướng", "type": "pháp tướng", "levels": "", "effects": "Ba đầu, hóa Phạm thánh kim thân", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Phạm thánh kim thân", "type": "kim thân", "levels": "", "effects": "Ba đầu sáu tay, kim nhận, quyền ảnh, Động tuyền kim quang; đệ nhị Nguyên anh điều khiển bằng thần niệm", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Động tuyền kim quang", "type": "thần thông", "levels": "", "effects": "Kim sắc tuyền qua, hút và nghiền giết địch, hợp thể kỳ cũng khó thoát nếu bị bất ngờ", "owner": "Phạm thánh kim thân", "first_chapter": 1668},
-    {"name": "thổ độn thuật", "type": "độn thuật", "levels": "", "effects": "Hàn Lập chui vào lòng núi", "owner": "Hàn Lập", "first_chapter": 1666},
-    {"name": "Kim triện văn", "type": "công pháp", "levels": "", "effects": "(chỉ được nhắc đến) Công pháp mà Nguyệt tiên tử muốn sao chép một bản", "owner": "", "first_chapter": 1669}
+    {
+      "name": "Phạm thánh pháp tướng",
+      "type": "pháp tướng",
+      "levels": "",
+      "effects": "Ba đầu, hóa Phạm thánh kim thân",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Phạm thánh kim thân",
+      "type": "kim thân",
+      "levels": "",
+      "effects": "Ba đầu sáu tay, kim nhận, quyền ảnh, Động tuyền kim quang; đệ nhị Nguyên anh điều khiển bằng thần niệm",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Động tuyền kim quang",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Kim sắc tuyền qua, hút và nghiền giết địch, hợp thể kỳ cũng khó thoát nếu bị bất ngờ",
+      "owner": "Phạm thánh kim thân",
+      "first_chapter": 1668
+    },
+    {
+      "name": "thổ độn thuật",
+      "type": "độn thuật",
+      "levels": "",
+      "effects": "Hàn Lập chui vào lòng núi",
+      "owner": "Hàn Lập",
+      "first_chapter": 1666
+    },
+    {
+      "name": "Kim triện văn",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "(chỉ được nhắc đến) Công pháp mà Nguyệt tiên tử muốn sao chép một bản",
+      "owner": "",
+      "first_chapter": 1669
+    }
   ],
   "realms": [
-    {"name": "Luyện Hư đỉnh giai", "path": "tu tiên", "description": "Cảnh giới hiện tại của Hàn Lập.", "first_chapter": 1669},
-    {"name": "Hợp Thể Kỳ", "path": "tu tiên", "description": "Tồn tại ở cảnh này cũng khó thoát Động tuyền kim quang nếu bị bất ngờ.", "first_chapter": 1669},
-    {"name": "Nguyên anh", "path": "tu tiên", "description": "Nguyên anh của Nhung Tộc cũng bị diệt cùng thân thể.", "first_chapter": 1668},
-    {"name": "thượng tộc cửu giai", "path": "tu tiên", "description": "Cấp bậc mà đan dược của Hàn Lập hỗ trợ tăng tu vi.", "first_chapter": 1669}
+    {
+      "name": "Luyện Hư đỉnh giai",
+      "path": "tu tiên",
+      "description": "Cảnh giới hiện tại của Hàn Lập.",
+      "first_chapter": 1669
+    },
+    {
+      "name": "Hợp Thể Kỳ",
+      "path": "tu tiên",
+      "description": "Tồn tại ở cảnh này cũng khó thoát Động tuyền kim quang nếu bị bất ngờ.",
+      "first_chapter": 1669
+    },
+    {
+      "name": "Nguyên anh",
+      "path": "tu tiên",
+      "description": "Nguyên anh của Nhung Tộc cũng bị diệt cùng thân thể.",
+      "first_chapter": 1668
+    },
+    {
+      "name": "thượng tộc cửu giai",
+      "path": "tu tiên",
+      "description": "Cấp bậc mà đan dược của Hàn Lập hỗ trợ tăng tu vi.",
+      "first_chapter": 1669
+    }
   ],
   "concepts": [
-    {"term": "Thông thiên linh bảo", "category": "thuật ngữ", "definition": "Cấp bảo vật cao hơn Huyền Thiên chi bảo ở đây được nêu; Hỗn nguyên xích thuộc cấp này.", "first_chapter": 1666},
-    {"term": "Thông bảo quyết", "category": "thuật ngữ", "definition": "Khẩu quyết ẩn trong Thông thiên linh bảo, cần tham ngộ để khu sử bảo vật.", "first_chapter": 1666},
-    {"term": "đệ nhị Nguyên anh", "category": "thuật ngữ", "definition": "Nguyên anh thứ hai của Hàn Lập, chưa củng cố, chỉ thao túng kim thân bằng thần niệm.", "first_chapter": 1666},
-    {"term": "Nguyên anh", "category": "thuật ngữ", "definition": "Có thể bị diệt cùng thân thể khi bị đánh trúng.", "first_chapter": 1668}
+    {
+      "term": "Thông thiên linh bảo",
+      "category": "thuật ngữ",
+      "definition": "Cấp bảo vật cao hơn Huyền Thiên chi bảo ở đây được nêu; Hỗn nguyên xích thuộc cấp này.",
+      "first_chapter": 1666
+    },
+    {
+      "term": "Thông bảo quyết",
+      "category": "thuật ngữ",
+      "definition": "Khẩu quyết ẩn trong Thông thiên linh bảo, cần tham ngộ để khu sử bảo vật.",
+      "first_chapter": 1666
+    },
+    {
+      "term": "đệ nhị Nguyên anh",
+      "category": "thuật ngữ",
+      "definition": "Nguyên anh thứ hai của Hàn Lập, chưa củng cố, chỉ thao túng kim thân bằng thần niệm.",
+      "first_chapter": 1666
+    },
+    {
+      "term": "Nguyên anh",
+      "category": "thuật ngữ",
+      "definition": "Có thể bị diệt cùng thân thể khi bị đánh trúng.",
+      "first_chapter": 1668
+    }
   ],
   "events": [
-    {"name": "Hàn Lập hồi phục pháp lực và thấy hai dị thú truy đuổi", "type": "sinh hoạt", "chapter_start": 1664, "chapter_end": 1664, "location": "Nghiễm Hàn Giới", "participants": [{"name": "Hàn Lập", "role": "quan sát"}, {"name": "Ám thú vương", "role": "bị đuổi"}, {"name": "dị thú đầu trư thân lam", "role": "truy đuổi"}], "cause": "", "outcome": "Hàn Lập ẩn nấp, rồi rời huyệt động", "consequences": [], "winner": "", "methods": "", "time_marker": "bảy ngày, đến giữa trưa ngày thứ tám", "open_at_start": true, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập đến hồ và đảo khoáng thạch", "type": "hành trình", "chapter_start": 1664, "chapter_end": 1664, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Hàn Lập", "role": "chủ thể"}], "cause": "Thạch Kiến Tộc yêu cầu tài liệu", "outcome": "Tìm thấy đảo giống địa đồ", "consequences": [], "winner": "", "methods": "", "time_marker": "một tháng sau", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập diệt đàn Phi hồng ngư", "type": "chiến đấu", "chapter_start": 1664, "chapter_end": 1665, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Hàn Lập", "role": "tấn công/phòng ngự"}, {"name": "Phi hồng ngư", "role": "bị diệt"}, {"name": "Khúc nhi", "role": "thu nội đan"}], "cause": "Hàn Lập muốn nội đan làm Thất Thải đan", "outcome": "Bốn năm vạn quái ngư bị diệt, mấy vạn nội đan thu về", "consequences": ["Nhiều cá khác trong hồ chết vì độc dịch"], "winner": "Hàn Lập", "methods": "Thanh Trúc Phong Vân Kiếm, ngũ sắc hàn diễm, Phệ linh thiên hỏa", "time_marker": "một chén trà nhỏ", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập dò và khai thác khoáng thạch trên đảo", "type": "khai thác", "chapter_start": 1665, "chapter_end": 1666, "location": "hải đảo khoáng thạch", "participants": [{"name": "Hàn Lập", "role": "chủ trì"}, {"name": "Khúc nhi", "role": "thu nội đan, tìm linh dược"}], "cause": "Yêu cầu của Thạch Kiến Tộc", "outcome": "Khôi lỗi gần như thu hết khoáng thạch, Khúc nhi thu được nhiều linh dược", "consequences": ["Hàn Lập bố cấm chế ẩn cả núi"], "winner": "", "methods": "kim bàn, khôi lỗi, đệ nhị Nguyên anh", "time_marker": "vài ngày", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập tu luyện Thông bảo quyết Hỗn nguyên xích", "type": "tu luyện", "chapter_start": 1666, "chapter_end": 1666, "location": "hải đảo khoáng thạch", "participants": [{"name": "Hàn Lập", "role": "chủ thể"}], "cause": "", "outcome": "Tham ngộ hoàn chỉnh", "consequences": ["Có thể tùy ý khu sử Hỗn nguyên xích"], "winner": "", "methods": "", "time_marker": "ba ngày", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Nhung Tộc truy sát Nguyệt tiên tử, Tư lão và Khúc nhi", "type": "truy đuổi", "chapter_start": 1666, "chapter_end": 1667, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Nguyệt tiên tử", "role": "bị truy"}, {"name": "Tư lão", "role": "bị truy"}, {"name": "Khúc nhi", "role": "bị liên lụy"}, {"name": "Nhung Tộc dùng hắc phiên", "role": "truy sát"}], "cause": "Nhung Tộc muốn Cửu diễm thảo", "outcome": "Hàn Lập tới cứu", "consequences": [], "winner": "", "methods": "bốn chiến xa hợp nhất, cự trảo", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập diệt bốn Nhung Tộc", "type": "chiến đấu", "chapter_start": 1667, "chapter_end": 1668, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Hàn Lập", "role": "đối thủ"}, {"name": "Nhung Tộc dùng hắc phiên", "role": "chết"}, {"name": "Nhung Tộc dùng lục kính", "role": "chết"}, {"name": "Nhung Tộc dùng hồng châu", "role": "chết"}, {"name": "Nhung Tộc hình thể to lớn", "role": "chết"}], "cause": "Nhung Tộc ra tay giết Khúc nhi", "outcome": "Bốn Nhung Tộc đều chết", "consequences": ["Nguyệt tiên tử và Tư lão thoát nạn"], "winner": "Hàn Lập", "methods": "Hỗn nguyên xích, Nguyên từ thần sơn, Phong lôi sí, Thanh Trúc Phong Vân Kiếm, Phạm thánh kim thân với Động tuyền kim quang", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Nguyệt tiên tử tặng Cửu diễm thảo, Hàn Lập đáp lễ đan dược", "type": "trao đổi", "chapter_start": 1669, "chapter_end": 1669, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Nguyệt tiên tử", "role": "tặng"}, {"name": "Hàn Lập", "role": "nhận, đáp lễ"}, {"name": "Tư lão", "role": "nhận đan"}], "cause": "Báo ơn cứu mạng", "outcome": "Hàn Lập nhận Cửu diễm thảo, tặng hai bình đan", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Nguyệt tiên tử đề nghị chiếm lại nơi bị Nhung Tộc chiếm", "type": "đàm phán", "chapter_start": 1669, "chapter_end": 1669, "location": "hồ lớn xanh thẳm", "participants": [{"name": "Nguyệt tiên tử", "role": "đề xuất"}, {"name": "Tư lão", "role": "tham dự"}, {"name": "Hàn Lập", "role": "được mời"}], "cause": "Cần người có thần thông; mục tiêu là chép Kim triện văn", "outcome": "Chưa xong, lô kết thúc giữa lời kể", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": true, "kind": "explicit"}
+    {
+      "name": "Hàn Lập hồi phục pháp lực và thấy hai dị thú truy đuổi",
+      "type": "sinh hoạt",
+      "chapter_start": 1664,
+      "chapter_end": 1664,
+      "location": "Nghiễm Hàn Giới",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "quan sát"
+        },
+        {
+          "name": "Ám thú vương",
+          "role": "bị đuổi"
+        },
+        {
+          "name": "dị thú đầu trư thân lam",
+          "role": "truy đuổi"
+        }
+      ],
+      "cause": "",
+      "outcome": "Hàn Lập ẩn nấp, rồi rời huyệt động",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "bảy ngày, đến giữa trưa ngày thứ tám",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đến hồ và đảo khoáng thạch",
+      "type": "hành trình",
+      "chapter_start": 1664,
+      "chapter_end": 1664,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chủ thể"
+        }
+      ],
+      "cause": "Thạch Kiến Tộc yêu cầu tài liệu",
+      "outcome": "Tìm thấy đảo giống địa đồ",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "một tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập diệt đàn Phi hồng ngư",
+      "type": "chiến đấu",
+      "chapter_start": 1664,
+      "chapter_end": 1665,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "tấn công/phòng ngự"
+        },
+        {
+          "name": "Phi hồng ngư",
+          "role": "bị diệt"
+        },
+        {
+          "name": "Khúc nhi",
+          "role": "thu nội đan"
+        }
+      ],
+      "cause": "Hàn Lập muốn nội đan làm Thất Thải đan",
+      "outcome": "Bốn năm vạn quái ngư bị diệt, mấy vạn nội đan thu về",
+      "consequences": [
+        "Nhiều cá khác trong hồ chết vì độc dịch"
+      ],
+      "winner": "Hàn Lập",
+      "methods": "Thanh Trúc Phong Vân Kiếm, ngũ sắc hàn diễm, Phệ linh thiên hỏa",
+      "time_marker": "một chén trà nhỏ",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập dò và khai thác khoáng thạch trên đảo",
+      "type": "khai thác",
+      "chapter_start": 1665,
+      "chapter_end": 1666,
+      "location": "hải đảo khoáng thạch",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chủ trì"
+        },
+        {
+          "name": "Khúc nhi",
+          "role": "thu nội đan, tìm linh dược"
+        }
+      ],
+      "cause": "Yêu cầu của Thạch Kiến Tộc",
+      "outcome": "Khôi lỗi gần như thu hết khoáng thạch, Khúc nhi thu được nhiều linh dược",
+      "consequences": [
+        "Hàn Lập bố cấm chế ẩn cả núi"
+      ],
+      "winner": "",
+      "methods": "kim bàn, khôi lỗi, đệ nhị Nguyên anh",
+      "time_marker": "vài ngày",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập tu luyện Thông bảo quyết Hỗn nguyên xích",
+      "type": "tu luyện",
+      "chapter_start": 1666,
+      "chapter_end": 1666,
+      "location": "hải đảo khoáng thạch",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chủ thể"
+        }
+      ],
+      "cause": "",
+      "outcome": "Tham ngộ hoàn chỉnh",
+      "consequences": [
+        "Có thể tùy ý khu sử Hỗn nguyên xích"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "ba ngày",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Nhung Tộc truy sát Nguyệt tiên tử, Tư lão và Khúc nhi",
+      "type": "truy đuổi",
+      "chapter_start": 1666,
+      "chapter_end": 1667,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Nguyệt tiên tử",
+          "role": "bị truy"
+        },
+        {
+          "name": "Tư lão",
+          "role": "bị truy"
+        },
+        {
+          "name": "Khúc nhi",
+          "role": "bị liên lụy"
+        },
+        {
+          "name": "Nhung Tộc dùng hắc phiên",
+          "role": "truy sát"
+        }
+      ],
+      "cause": "Nhung Tộc muốn Cửu diễm thảo",
+      "outcome": "Hàn Lập tới cứu",
+      "consequences": [],
+      "winner": "",
+      "methods": "bốn chiến xa hợp nhất, cự trảo",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập diệt bốn Nhung Tộc",
+      "type": "chiến đấu",
+      "chapter_start": 1667,
+      "chapter_end": 1668,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "đối thủ"
+        },
+        {
+          "name": "Nhung Tộc dùng hắc phiên",
+          "role": "chết"
+        },
+        {
+          "name": "Nhung Tộc dùng lục kính",
+          "role": "chết"
+        },
+        {
+          "name": "Nhung Tộc dùng hồng châu",
+          "role": "chết"
+        },
+        {
+          "name": "Nhung Tộc hình thể to lớn",
+          "role": "chết"
+        }
+      ],
+      "cause": "Nhung Tộc ra tay giết Khúc nhi",
+      "outcome": "Bốn Nhung Tộc đều chết",
+      "consequences": [
+        "Nguyệt tiên tử và Tư lão thoát nạn"
+      ],
+      "winner": "Hàn Lập",
+      "methods": "Hỗn nguyên xích, Nguyên từ thần sơn, Phong lôi sí, Thanh Trúc Phong Vân Kiếm, Phạm thánh kim thân với Động tuyền kim quang",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Nguyệt tiên tử tặng Cửu diễm thảo, Hàn Lập đáp lễ đan dược",
+      "type": "trao đổi",
+      "chapter_start": 1669,
+      "chapter_end": 1669,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Nguyệt tiên tử",
+          "role": "tặng"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "nhận, đáp lễ"
+        },
+        {
+          "name": "Tư lão",
+          "role": "nhận đan"
+        }
+      ],
+      "cause": "Báo ơn cứu mạng",
+      "outcome": "Hàn Lập nhận Cửu diễm thảo, tặng hai bình đan",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Nguyệt tiên tử đề nghị chiếm lại nơi bị Nhung Tộc chiếm",
+      "type": "đàm phán",
+      "chapter_start": 1669,
+      "chapter_end": 1669,
+      "location": "hồ lớn xanh thẳm",
+      "participants": [
+        {
+          "name": "Nguyệt tiên tử",
+          "role": "đề xuất"
+        },
+        {
+          "name": "Tư lão",
+          "role": "tham dự"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "được mời"
+        }
+      ],
+      "cause": "Cần người có thần thông; mục tiêu là chép Kim triện văn",
+      "outcome": "Chưa xong, lô kết thúc giữa lời kể",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
   ],
   "state_changes": [
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "other", "old_value": "pháp lực còn không nhiều", "new_value": "khôi phục chín thành", "chapter": 1664, "note": "", "quote": "mất tới bảy ngày mới đem pháp lực toàn thân khôi phục được chín thành", "kind": "explicit"},
-    {"entity": "Hỗn nguyên xích", "entity_type": "item", "attribute": "other", "old_value": "chưa rõ tên và cấp", "new_value": "xác định là Thông thiên linh bảo", "chapter": 1666, "note": "Hàn Lập từng lấy từ kim giác thanh niên", "quote": "Hỗn nguyên xích! Không ngờ lại là Thông thiên linh bảo", "kind": "explicit"},
-    {"entity": "Phi hồng ngư nội đan", "entity_type": "item", "attribute": "owner", "old_value": "Phi hồng ngư", "new_value": "Hàn Lập", "chapter": 1666, "note": "Khúc nhi đưa mấy vạn nội đan", "quote": "mang theo mấy vạn khỏa nội đan của Phi hồng ngư", "kind": "explicit"},
-    {"entity": "Cửu diễm thảo", "entity_type": "item", "attribute": "owner", "old_value": "Nguyệt tiên tử", "new_value": "Hàn Lập", "chapter": 1669, "note": "Tặng báo ơn cứu mạng", "quote": "nay tặng cho đạo hữu coi như là báo đáp ơn cứu mạng", "kind": "explicit"},
-    {"entity": "hai bình đan dược thượng tộc cửu giai", "entity_type": "item", "attribute": "owner", "old_value": "Hàn Lập", "new_value": "Nguyệt tiên tử và Tư lão", "chapter": 1669, "note": "", "quote": "Tại hạ dùng hai bình đan dược này coi như là chút bồi thường", "kind": "explicit"},
-    {"entity": "Nhung Tộc dùng hắc phiên", "entity_type": "character", "attribute": "status", "old_value": "sống", "new_value": "chết, Nguyên anh bị diệt", "chapter": 1668, "note": "", "quote": "đầu hắn giống như quả dưa hấu nổ tung ra", "kind": "explicit"},
-    {"entity": "Nhung Tộc dùng lục kính", "entity_type": "character", "attribute": "status", "old_value": "sống", "new_value": "chết, hóa tro", "chapter": 1668, "note": "", "quote": "cả người hắn liền biến thành một đoàn tro bụi", "kind": "explicit"},
-    {"entity": "Nhung Tộc dùng hồng châu", "entity_type": "character", "attribute": "status", "old_value": "sống", "new_value": "chết, Nguyên anh bị chém", "chapter": 1668, "note": "", "quote": "chém thành vô số mảnh", "kind": "explicit"},
-    {"entity": "Nhung Tộc hình thể to lớn", "entity_type": "character", "attribute": "status", "old_value": "sống", "new_value": "chết, bị hút vào tuyền qua", "chapter": 1668, "note": "", "quote": "trực tiếp bị hút vào bên trong kim sắc tuyền qua", "kind": "explicit"},
-    {"entity": "hồng châu", "entity_type": "item", "attribute": "status", "old_value": "nguyên vẹn", "new_value": "vỡ vụn", "chapter": 1667, "note": "", "quote": "dưới công kích của tiểu sơn lập tức vỡ vụn", "kind": "explicit"},
-    {"entity": "chiến xa Nhung Tộc", "entity_type": "item", "attribute": "status", "old_value": "bốn chiếc hợp một", "new_value": "vỡ thành ngũ sắc linh quang", "chapter": 1668, "note": "", "quote": "hoá thành một đoàn ngũ sắc linh quang bạo liệt", "kind": "explicit"},
-    {"entity": "Phi hồng ngư", "entity_type": "creature", "attribute": "status", "old_value": "đàn mấy vạn", "new_value": "bị diệt gần như hết", "chapter": 1665, "note": "", "quote": "bốn năm vạn đầu quái ngư đã bị diệt sát không còn một mảnh", "kind": "explicit"},
-    {"entity": "ngọn núi xám", "entity_type": "location", "attribute": "status", "old_value": "hiện hữu", "new_value": "ẩn bởi cấm chế", "chapter": 1666, "note": "Hàn Lập bố trận", "quote": "hoàn toàn trở thành hư vô, không thấy bóng dáng", "kind": "explicit"}
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "pháp lực còn không nhiều",
+      "new_value": "khôi phục chín thành",
+      "chapter": 1664,
+      "note": "",
+      "quote": "mất tới bảy ngày mới đem pháp lực toàn thân khôi phục được chín thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hỗn nguyên xích",
+      "entity_type": "item",
+      "attribute": "other",
+      "old_value": "chưa rõ tên và cấp",
+      "new_value": "xác định là Thông thiên linh bảo",
+      "chapter": 1666,
+      "note": "Hàn Lập từng lấy từ kim giác thanh niên",
+      "quote": "Hỗn nguyên xích! Không ngờ lại là Thông thiên linh bảo",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Phi hồng ngư nội đan",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Phi hồng ngư",
+      "new_value": "Hàn Lập",
+      "chapter": 1666,
+      "note": "Khúc nhi đưa mấy vạn nội đan",
+      "quote": "mang theo mấy vạn khỏa nội đan của Phi hồng ngư",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Cửu diễm thảo",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Nguyệt tiên tử",
+      "new_value": "Hàn Lập",
+      "chapter": 1669,
+      "note": "Tặng báo ơn cứu mạng",
+      "quote": "nay tặng cho đạo hữu coi như là báo đáp ơn cứu mạng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hai bình đan dược thượng tộc cửu giai",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Nguyệt tiên tử và Tư lão",
+      "chapter": 1669,
+      "note": "",
+      "quote": "Tại hạ dùng hai bình đan dược này coi như là chút bồi thường",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nhung Tộc dùng hắc phiên",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết, Nguyên anh bị diệt",
+      "chapter": 1668,
+      "note": "",
+      "quote": "đầu hắn giống như quả dưa hấu nổ tung ra",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nhung Tộc dùng lục kính",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết, hóa tro",
+      "chapter": 1668,
+      "note": "",
+      "quote": "cả người hắn liền biến thành một đoàn tro bụi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nhung Tộc dùng hồng châu",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết, Nguyên anh bị chém",
+      "chapter": 1668,
+      "note": "",
+      "quote": "chém thành vô số mảnh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nhung Tộc hình thể to lớn",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết, bị hút vào tuyền qua",
+      "chapter": 1668,
+      "note": "",
+      "quote": "trực tiếp bị hút vào bên trong kim sắc tuyền qua",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hồng châu",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "nguyên vẹn",
+      "new_value": "vỡ vụn",
+      "chapter": 1667,
+      "note": "",
+      "quote": "dưới công kích của tiểu sơn lập tức vỡ vụn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "chiến xa Nhung Tộc",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "bốn chiếc hợp một",
+      "new_value": "vỡ thành ngũ sắc linh quang",
+      "chapter": 1668,
+      "note": "",
+      "quote": "hoá thành một đoàn ngũ sắc linh quang bạo liệt",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Phi hồng ngư",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "đàn mấy vạn",
+      "new_value": "bị diệt gần như hết",
+      "chapter": 1665,
+      "note": "",
+      "quote": "bốn năm vạn đầu quái ngư đã bị diệt sát không còn một mảnh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọn núi xám",
+      "entity_type": "location",
+      "attribute": "status",
+      "old_value": "hiện hữu",
+      "new_value": "ẩn bởi cấm chế",
+      "chapter": 1666,
+      "note": "Hàn Lập bố trận",
+      "quote": "hoàn toàn trở thành hư vô, không thấy bóng dáng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Nghiễm Hàn Giới (huyệt động trong rừng)",
+      "new_value": "hồ lớn xanh thẳm, hải đảo khoáng thạch",
+      "chapter": 1664,
+      "note": "Đi một tháng tới hồ lớn",
+      "quote": "phía trước xuất hiện một hồ cực kỳ lớn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "trên không hồ",
+      "new_value": "ngọn núi xám trên hải đảo",
+      "chapter": 1665,
+      "note": "",
+      "quote": "hiện ra thân hình ở phía trên tòa sơn phong xám xịt",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "chưa tu Thông bảo quyết Hỗn nguyên xích",
+      "new_value": "tham ngộ trọn vẹn Thông bảo quyết, khu sử được Hỗn nguyên xích",
+      "chapter": 1666,
+      "note": "",
+      "quote": "đã đem toàn bộ Thông bảo quyết này triệt để tham ngộ hoàn chỉnh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hỗn nguyên xích",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "kim giác thanh niên",
+      "new_value": "Hàn Lập (nay khu sử được)",
+      "chapter": 1666,
+      "note": "",
+      "quote": "có thể tùy tâm sở dục mà khu sử được bảo vật này",
+      "kind": "explicit"
+    },
+    {
+      "entity": "khoáng thạch tím đen",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "trong lòng núi",
+      "new_value": "Hàn Lập (khôi lỗi khai thác)",
+      "chapter": 1666,
+      "note": "Khôi lỗi đào mỏ dưới sự điều khiển của đệ nhị Nguyên anh",
+      "quote": "gần như toàn bộ khoáng thạch bên trong lòng núi thu hoạch hoàn toàn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nguyệt tiên tử",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bình thường",
+      "new_value": "hao tổn nguyên khí, bị Nhung Tộc truy sát",
+      "chapter": 1666,
+      "note": "",
+      "quote": "ngươi đã hao tổn nguyên khí nhiều",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tư lão",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bình thường",
+      "new_value": "bị Nhung Tộc truy sát, pháp lực hao tổn",
+      "chapter": 1666,
+      "note": "Cùng Nguyệt tiên tử",
+      "quote": "Tử lão yên tâm, trải qua chuyện lúc nãy",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khúc nhi",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bình thường",
+      "new_value": "bị Nhung Tộc truy sát lầm, bị cự trảo công kích",
+      "chapter": 1667,
+      "note": "",
+      "quote": "thà giết lầm còn hơn bỏ sót",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khúc nhi",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "nguy hiểm",
+      "new_value": "được Hàn Lập cứu",
+      "chapter": 1667,
+      "note": "",
+      "quote": "Đa tạ chủ nhân cứu giúp",
+      "kind": "explicit"
+    },
+    {
+      "entity": "chiến xa Nhung Tộc",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "bốn chiếc riêng",
+      "new_value": "hợp thành một chiếc hình thoi",
+      "chapter": 1667,
+      "note": "",
+      "quote": "bốn chiếc hợp lại hóa thành một chiếc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nhung Tộc dùng hắc phiên",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "có Nguyên anh",
+      "new_value": "Nguyên anh bị đánh tan",
+      "chapter": 1668,
+      "note": "Nguyên anh cầu cứu rồi bị thước ảnh diệt",
+      "quote": "nhân ảnh nhỏ xíu kia tan thành mây khói",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "đệ nhị Nguyên anh và kim thân bên ngoài",
+      "new_value": "thu hồi đệ nhị Nguyên anh vào thiên linh cái, thu kim thân",
+      "chapter": 1669,
+      "note": "",
+      "quote": "liền tiến vào thiên linh cái của hắn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Luyện Hư",
+      "new_value": "Luyện Hư đỉnh giai",
+      "chapter": 1669,
+      "note": "Truyện nhắc trong lời kể",
+      "quote": "Hàn Lập tiến giai lên Luyện Hư đỉnh giai",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khúc nhi",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "bên cạnh Hàn Lập",
+      "new_value": "trong tay áo Hàn Lập",
+      "chapter": 1669,
+      "note": "",
+      "quote": "liền bay vào trong tay áo Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Cửu diễm thảo",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "tự do trong ngọc hạp",
+      "new_value": "bị Hàn Lập niêm phong lại trong ngọc hạp và cất đi",
+      "chapter": 1669,
+      "note": "",
+      "quote": "ngọc hạp trong tay liền biến mất không thấy bóng dáng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọc hạp của Nguyệt tiên tử",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Nguyệt tiên tử",
+      "new_value": "Hàn Lập",
+      "chapter": 1669,
+      "note": "",
+      "quote": "đem ngọc hạp hướng về phía Hàn Lập ném tới",
+      "kind": "explicit"
+    }
   ],
   "relations": [
-    {"source": "Khúc nhi", "relation": "khác", "target": "Hàn Lập", "start_chapter": 1665, "end_chapter": null, "note": "người hầu gọi chủ nhân/công tử", "quote": "Bái kiến công tử!", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "chủ sở hữu", "target": "Báo Lân Thú", "start_chapter": 1664, "end_chapter": null, "note": "", "quote": "Hàn Lập đem Báo Lân Thú thu lại vào trong linh thú trạc", "kind": "inferred"},
-    {"source": "Hàn Lập", "relation": "chủ sở hữu", "target": "Hỗn nguyên xích", "start_chapter": 1666, "end_chapter": null, "note": "", "quote": "Hỗn nguyên xích! Không ngờ lại là Thông thiên linh bảo", "kind": "explicit"},
-    {"source": "Nguyệt tiên tử", "relation": "đồng minh", "target": "Tư lão", "start_chapter": 1666, "end_chapter": null, "note": "cùng bị Nhung Tộc truy sát", "quote": "Tư lão, phương hướng này không sai chứ?", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "đồng minh", "target": "Nguyệt tiên tử", "start_chapter": 1667, "end_chapter": null, "note": "cùng vào Nghiễm Hàn Giới từ Vân thành", "quote": "Hàn mỗ cũng cùng nhị vị từ Vân thành tiến vào giới này", "kind": "explicit"},
-    {"source": "Nhung Tộc", "relation": "kẻ thù", "target": "Hàn Lập", "start_chapter": 1667, "end_chapter": null, "note": "bốn Nhung Tộc bị Hàn Lập giết", "quote": "Ngươi dám hủy bảo vật của ta!", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "khác", "target": "Thạch Kiến Tộc", "start_chapter": 1664, "end_chapter": null, "note": "nhận việc tìm khoáng thạch đổi quyền mượn truyền tống trận", "quote": "loại tài liệu mà Thạch Kiến Tộc yêu cầu", "kind": "explicit"}
+    {
+      "source": "Khúc nhi",
+      "relation": "khác",
+      "target": "Hàn Lập",
+      "start_chapter": 1665,
+      "end_chapter": null,
+      "note": "người hầu gọi chủ nhân/công tử",
+      "quote": "Bái kiến công tử!",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "chủ sở hữu",
+      "target": "Báo Lân Thú",
+      "start_chapter": 1664,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Hàn Lập đem Báo Lân Thú thu lại vào trong linh thú trạc",
+      "kind": "inferred"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "chủ sở hữu",
+      "target": "Hỗn nguyên xích",
+      "start_chapter": 1666,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Hỗn nguyên xích! Không ngờ lại là Thông thiên linh bảo",
+      "kind": "explicit"
+    },
+    {
+      "source": "Nguyệt tiên tử",
+      "relation": "đồng minh",
+      "target": "Tư lão",
+      "start_chapter": 1666,
+      "end_chapter": null,
+      "note": "cùng bị Nhung Tộc truy sát",
+      "quote": "Tư lão, phương hướng này không sai chứ?",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "đồng minh",
+      "target": "Nguyệt tiên tử",
+      "start_chapter": 1667,
+      "end_chapter": null,
+      "note": "cùng vào Nghiễm Hàn Giới từ Vân thành",
+      "quote": "Hàn mỗ cũng cùng nhị vị từ Vân thành tiến vào giới này",
+      "kind": "explicit"
+    },
+    {
+      "source": "Nhung Tộc",
+      "relation": "kẻ thù",
+      "target": "Hàn Lập",
+      "start_chapter": 1667,
+      "end_chapter": null,
+      "note": "bốn Nhung Tộc bị Hàn Lập giết",
+      "quote": "Ngươi dám hủy bảo vật của ta!",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "khác",
+      "target": "Thạch Kiến Tộc",
+      "start_chapter": 1664,
+      "end_chapter": null,
+      "note": "nhận việc tìm khoáng thạch đổi quyền mượn truyền tống trận",
+      "quote": "loại tài liệu mà Thạch Kiến Tộc yêu cầu",
+      "kind": "explicit"
+    }
   ],
   "plot_threads": [
-    {"title": "Hàn Lập làm nhiệm vụ lấy khoáng thạch cho Thạch Kiến Tộc để mượn truyền tống trận", "type": "mục tiêu", "description": "Đã thu khoáng thạch trên đảo; còn phải trở về giao cho Thạch Kiến Tộc.", "opened_chapter": 1664, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Báo Lân Thú có khí tức nguy hiểm khác thường", "type": "bí ẩn", "description": "Hàn Lập chờ ra khỏi Nghiễm Hàn Giới để nghiên cứu.", "opened_chapter": 1664, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Ám thú vương xuất hiện bất thường ở đây", "type": "bí ẩn", "description": "Hàn Lập thắc mắc nhưng bỏ qua.", "opened_chapter": 1664, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Thất Thải đan cho Phệ kim trùng", "type": "mục tiêu", "description": "Hàn Lập có nội đan Phi hồng ngư để luyện đan nâng uy năng Phệ kim trùng.", "opened_chapter": 1664, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Địa phương bị Nhung Tộc chiếm, có Kim triện văn", "type": "mục tiêu", "description": "Nguyệt tiên tử muốn nhờ Hàn Lập cướp lại nơi đó để chép Kim triện văn công pháp.", "opened_chapter": 1669, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Hai Nhung Tộc đầu tiên truy sát Hàn Lập và Nhung Tộc trốn thoát", "type": "mối thù", "description": "Cả bốn Nhung Tộc đều chết trong lô; mối thù với Nhung Tộc nói chung còn.", "opened_chapter": 1667, "resolved_chapter": null, "resolution": "", "status": "open"}
+    {
+      "title": "Hàn Lập làm nhiệm vụ lấy khoáng thạch cho Thạch Kiến Tộc để mượn truyền tống trận",
+      "type": "mục tiêu",
+      "description": "Đã thu khoáng thạch trên đảo; còn phải trở về giao cho Thạch Kiến Tộc.",
+      "opened_chapter": 1664,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Báo Lân Thú có khí tức nguy hiểm khác thường",
+      "type": "bí ẩn",
+      "description": "Hàn Lập chờ ra khỏi Nghiễm Hàn Giới để nghiên cứu.",
+      "opened_chapter": 1664,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Ám thú vương xuất hiện bất thường ở đây",
+      "type": "bí ẩn",
+      "description": "Hàn Lập thắc mắc nhưng bỏ qua.",
+      "opened_chapter": 1664,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Thất Thải đan cho Phệ kim trùng",
+      "type": "mục tiêu",
+      "description": "Hàn Lập có nội đan Phi hồng ngư để luyện đan nâng uy năng Phệ kim trùng.",
+      "opened_chapter": 1664,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Địa phương bị Nhung Tộc chiếm, có Kim triện văn",
+      "type": "mục tiêu",
+      "description": "Nguyệt tiên tử muốn nhờ Hàn Lập cướp lại nơi đó để chép Kim triện văn công pháp.",
+      "opened_chapter": 1669,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Hai Nhung Tộc đầu tiên truy sát Hàn Lập và Nhung Tộc trốn thoát",
+      "type": "mối thù",
+      "description": "Cả bốn Nhung Tộc đều chết trong lô; mối thù với Nhung Tộc nói chung còn.",
+      "opened_chapter": 1667,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
   ]
 }

@@ -1,1876 +1,2008 @@
 {
- "batch": "2432-2436",
- "chapters": [
-  {
-   "seq": 2432,
-   "title": "Chương 2439: Trao đổi,hội nghị",
-   "summary": "Hàn Lập đổi Chân Hồn Đan lấy Lân phiến cùng Kim Tang Dịch vạn năm với Kim trưởng lão Chân Long tộc. Phàn Bào Tử trò chuyện, rồi Hàn Lập đọc tin cường giả Đại Thừa. Ba tháng sau Đạo Quả Đại Hội bắt đầu và Hàn Lập bị cự nhân cây phục kích.",
-   "key_points": [
-    "Lân phiến ghi độ kiếp, dùng ba lần",
-    "Đổi lấy Chân Hồn Đan",
-    "Đạo Quả Đại Hội bắt đầu"
-   ],
-   "time_marker": "ba tháng sau"
-  },
-  {
-   "seq": 2433,
-   "title": "Chương 2440: Đắc quả",
-   "summary": "Hàn Lập chế phục Thiên Tượng Tôn Giả, thu ngân bài, đối đầu hai tu sĩ trên biển. Một tháng sau tới đạo đài nộp 108 đạo bài, nhận Quảng Linh Đạo Quả và ăn ngay trước mặt các trưởng lão Long tộc.",
-   "key_points": [
-    "Thiên Tượng Tôn Giả nhận thua",
-    "Nộp 108 đạo bài",
-    "Ăn Quảng Linh Đạo Quả"
-   ],
-   "time_marker": "một tháng sau"
-  },
-  {
-   "seq": 2434,
-   "title": "Chương 2441: Nhân tộc chi biến",
-   "summary": "Kim trưởng lão nhận xét thần thức Hàn Lập có tai họa ngầm; Hiên Viên Kiệt xuất hiện. Hàn Lập bế quan hai trăm năm, Nhân tộc và Yêu tộc cường thịnh; hắn vào Ma giới nhận Luyện Thần Thuật tầng ba và ngọc phù, ba trăm năm sau Bạch Quả Nhi dâng Hạo Âm Chi Thạch.",
-   "key_points": [
-    "Thần thức tai họa ngầm",
-    "Nhân tộc thay đổi",
-    "Thỏa thuận ở Ma giới"
-   ],
-   "time_marker": "hai trăm năm; ba trăm năm sau"
-  },
-  {
-   "seq": 2435,
-   "title": "Chương 2442: Trở về nhân giới",
-   "summary": "Hàn Lập luyện thành Hạo Âm Hàn Phách Sơn, dùng phân hồn phá giới trở về nhân giới ở Đại Tấn, giết hắc bào đạo sĩ ở biên giới và biết Đại Tấn nội loạn.",
-   "key_points": [
-    "Luyện thành Hạo Âm Hàn Phách Sơn",
-    "Phân hồn về nhân giới",
-    "Giết hắc bào đạo sĩ"
-   ],
-   "time_marker": "một năm sau"
-  },
-  {
-   "seq": 2436,
-   "title": "Chương 2443: Nhân giới chúng tượng",
-   "summary": "Hàn Lập thu Côn Ngô Sơn, đến Thiên Tinh Thành gặp Lăng Ngọc Linh, hỏi tin cũ nhân; biết Điền Cầm Nhi, Thạch Kiên đã mất, Hoàng Phong Cốc hưng thịnh, Lạc Vân Tông sa sút.",
-   "key_points": [
-    "Thu Côn Ngô Sơn",
-    "Gặp Lăng Ngọc Linh",
-    "Tin các tông môn cũ"
-   ],
-   "time_marker": "mấy ngàn năm sau"
-  }
- ],
- "boundary": {
-  "opens_mid_scene": true,
-  "opening_note": "Cuộc trao đổi Lân phiến lấy Chân Hồn Đan đã bắt đầu",
-  "ends_mid_scene": true,
-  "ending_note": "Hàn Lập đang nghe tin cũ từ Lăng Ngọc Linh"
- },
- "characters": [
-  {
-   "name": "Hàn Lập",
-   "aliases": [],
-   "gender": "nam",
-   "race": "Nhân tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Cường giả từng chém giết Chân Tiên; dự Đạo Quả Đại Hội ở Long Đảo, đổi Lân phiến lấy Chân Hồn Đan; sau phân hồn trở về nhân giới.",
-   "identity_hints": [
-    "nhân vật chính",
-    "từng chém Minh Trùng Mẫu và Chân Tiên Mã Lương",
-    "ở Thanh Nguyên Cung, Vô Nhai Hải"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Phàn Bào Tử",
-   "aliases": [
-    "Phiền Bào Tử"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người đã gửi thiệp mời Đạo Quả Đại Hội cho Hàn Lập, từ Kim Sắc cự thuyền; làm trung gian cuộc trao đổi.",
-   "identity_hints": [
-    "tặng thiếp mời Đạo Quả Đại Hội",
-    "ở Kim Sắc cự thuyền"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Kim trưởng lão",
-   "aliases": [
-    "lão giả áo bào màu vàng",
-    "Đại trưởng lão Chân Long tộc",
-    "Kim bào lão giả",
-    "Kim tiền bối"
-   ],
-   "gender": "nam",
-   "race": "Chân Long tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đại trưởng lão Chân Long tộc, biết thuật sao chép Chân Lân Lưu Ảnh Thuật; đổi Lân phiến và Kim Tang Dịch lấy Chân Hồn Đan.",
-   "identity_hints": [
-    "Đại trưởng lão Chân Long tộc",
-    "vân vê chòm râu"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Điền Phi Nhi",
-   "aliases": [
-    "Điền tiên tử"
-   ],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Một trong các chấp sự của Đạo Quả Đại Hội; từng nhận nhân tình của Hàn Lập; Hàn Lập mới gặp hai lần.",
-   "identity_hints": [
-    "chấp sự đại hội"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Mã Lương",
-   "aliases": [],
-   "gender": "nam",
-   "race": "Chân Tiên",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Chân Tiên giáng thế bị Hàn Lập chém chết (được nhắc đến).",
-   "identity_hints": [
-    "Chân Tiên giáng thế"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Phong Nguyệt Chân Quân",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Cường giả trong ngọc giản: tiến giai Đại Thừa năm vạn năm, người Diêm Đô Giới, am hiểu Ngũ Nhạc Huyền Công.",
-   "identity_hints": [
-    "Đại Thừa, Diêm Đô Giới"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Thiên Tước Tử",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Cường giả Đại Thừa ba vạn năm, người Huyền Vị Giới, tinh tu ba mươi sáu loại độc công.",
-   "identity_hints": [
-    "Huyền Vị Giới",
-    "độc công"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Bát Nhã tán nhân",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Cường giả Đại Thừa sáu vạn năm, người Linh La Giới, tu ba đại thần thông Phật môn, La Hán Kim Thân gần đại thành.",
-   "identity_hints": [
-    "Linh La Giới",
-    "Phật môn"
-   ],
-   "named": true,
-   "first_chapter": 2432
-  },
-  {
-   "name": "lão giả hộ pháp Chân Long tộc (lão hữu)",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người bạn cũ mà Kim trưởng lão muốn trả công đạo bằng Chân Hồn Đan (được nhắc đến).",
-   "identity_hints": [
-    "tên lão hữu kia"
-   ],
-   "named": false,
-   "first_chapter": 2432
-  },
-  {
-   "name": "kẻ ẩn trên cây đại thụ",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Kẻ đối thủ trong khu rừng ở Đạo Quả Đại Hội, hóa cây thành cự nhân tấn công Hàn Lập; thanh âm 'Di!' vang từ xa vài dặm.",
-   "identity_hints": [
-    "Thiên Tượng Tôn Giả, Hóa Mộc Vi Linh"
-   ],
-   "named": false,
-   "first_chapter": 2432
-  },
-  {
-   "name": "Thiên Tượng Tôn Giả",
-   "aliases": [
-    "trung niên tăng nhân",
-    "đại sư"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Tăng nhân trung niên mặc cà sa trắng, có Hóa Mộc Vi Linh, hóa cự tượng; bị Hàn Lập chế phục, giao 3 đạo bài rồi dịch chuyển bỏ chạy.",
-   "identity_hints": [
-    "tăng nhân áo cà sa trắng",
-    "hóa cự tượng trắng"
-   ],
-   "named": true,
-   "first_chapter": 2433
-  },
-  {
-   "name": "hoàng bào lão giả",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người dùng cự kiếm đen và bảo tháp xanh, cùng hồng bào phụ nhân vây Hàn Lập trên biển.",
-   "identity_hints": [
-    "cự kiếm màu đen",
-    "bảo tháp màu xanh"
-   ],
-   "named": false,
-   "first_chapter": 2433
-  },
-  {
-   "name": "hồng bào phụ nhân",
-   "aliases": [
-    "mặt mày phu nhân"
-   ],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Phụ nhân áo đỏ hóa phượng hỏa, cùng lão giả áo vàng đối đầu Hàn Lập.",
-   "identity_hints": [
-    "hóa phượng lửa đỏ"
-   ],
-   "named": false,
-   "first_chapter": 2433
-  },
-  {
-   "name": "Phong trưởng lão",
-   "aliases": [
-    "áo bào trắng trung niên nam tử"
-   ],
-   "gender": "nam",
-   "race": "Long tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Trưởng lão Long tộc, lấy hộp ngọc chứa Quảng Linh Đạo Quả trao cho Hàn Lập.",
-   "identity_hints": [
-    "áo bào trắng"
-   ],
-   "named": true,
-   "first_chapter": 2433
-  },
-  {
-   "name": "Hiên Viên Kiệt",
-   "aliases": [
-    "Hiên Viên kiệt"
-   ],
-   "gender": "nam",
-   "race": "Hiên Viên tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Mỹ thiếu niên áo trắng đai ngọc đầu đội kim quan, người thượng Cổ Hiên Viên nhất tộc, đến Long Đảo.",
-   "identity_hints": [
-    "thượng Cổ Hiên Viên tộc"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Nữ trưởng lão áo lục bào",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "Long tộc",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Trưởng lão Long tộc mặc lục bào, ngạc nhiên về lời của Kim trưởng lão.",
-   "identity_hints": [
-    "lục bào"
-   ],
-   "named": false,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Nam Cung Uyển",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
-   "identity_hints": [
-    "Thanh Nguyên Cung"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Băng Phượng",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
-   "identity_hints": [
-    "Thanh Nguyên Cung"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Băng phách tiên tử",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Quay về Nhân tộc với thân phận Đại Thừa lão tổ sau mấy năm.",
-   "identity_hints": [
-    "Đại Thừa lão tổ"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "ma quang",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Nhân vật bó tay với Luyện Thần Thuật (chỉ được nhắc đến).",
-   "identity_hints": [
-    "thúc thủ vô sách với Luyện Thần Thuật"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Hỏa Tu Tử",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Nhân vật bó tay với Luyện Thần Thuật (chỉ được nhắc đến).",
-   "identity_hints": [
-    "thúc thủ vô sách với Luyện Thần Thuật"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "nam tử trong bát vu",
-   "aliases": [
-    "bần đạo",
-    "tiền bối"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Giọng nam trong bát vu đen trên huyết sắc tế đàn ở phong ấn Ma giới; giao tu luyện Luyện Thần Thuật tầng ba và ngọc phù nối thẳng Tiên giới.",
-   "identity_hints": [
-    "bát vu đen",
-    "phong ấn Ma giới"
-   ],
-   "named": false,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Bạch Quả Nhi",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử của Hàn Lập, mặc áo trắng, tu Hàn Phách Thần Thông, tìm được Hạo Âm Chi Thạch.",
-   "identity_hints": [
-    "đệ tử Hàn Lập",
-    "Hàn Phách Thần Thông"
-   ],
-   "named": true,
-   "first_chapter": 2434
-  },
-  {
-   "name": "Lệ Phi Vũ",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người quen cũ của Hàn Lập (chỉ được nhắc đến).",
-   "identity_hints": [
-    "nhân giới"
-   ],
-   "named": true,
-   "first_chapter": 2435
-  },
-  {
-   "name": "Đại Diễn Thần Quân",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người quen cũ của Hàn Lập (chỉ được nhắc đến).",
-   "identity_hints": [
-    "nhân giới"
-   ],
-   "named": true,
-   "first_chapter": 2435
-  },
-  {
-   "name": "cha mẹ và tiểu muội của Hàn Lập",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Người thân của Hàn Lập ở nhân giới (chỉ được nhắc đến).",
-   "identity_hints": [
-    "người thân"
-   ],
-   "named": false,
-   "first_chapter": 2435
-  },
-  {
-   "name": "nhóm cường đạo (tóc tai bù xù)",
-   "aliases": [],
-   "gender": "",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Nhóm nam tử hung ác bên đống lửa, trói thư sinh lam bào; bị yêu đạo giết.",
-   "identity_hints": [
-    "biên giới Đại Tấn và Man Tộc"
-   ],
-   "named": false,
-   "first_chapter": 2435
-  },
-  {
-   "name": "hắc bào đạo sĩ",
-   "aliases": [
-    "yêu đạo",
-    "hắc bào đạo nhân"
-   ],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Ma đạo tu sĩ tu vi Trúc Cơ, thu tinh hồn để tế luyện bảo vật; bị Hàn Lập giết.",
-   "identity_hints": [
-    "mắt tam giác",
-    "tinh cầu xám trắng"
-   ],
-   "named": false,
-   "first_chapter": 2435
-  },
-  {
-   "name": "Lăng Ngọc Linh",
-   "aliases": [
-    "Lăng Cung Chủ",
-    "Lăng lão tổ",
-    "Lăng tiên tử",
-    "Lăng đạo hữu"
-   ],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Tinh Cung đứng đầu ở Thiên Tinh Thành, Hóa Thần sơ kỳ duy nhất ở Bạo Loạn Tinh Hải; quen cũ của Hàn Lập.",
-   "identity_hints": [
-    "Tinh Cung, Bạo Loạn Tinh Hải",
-    "Hóa Thần sơ kỳ"
-   ],
-   "named": true,
-   "first_chapter": 2436
-  },
-  {
-   "name": "Điền Cầm Nhi",
-   "aliases": [],
-   "gender": "nữ",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử cũ của Hàn Lập; hơn hai nghìn năm trước độ kiếp Hóa Thần thất bại, thân tan thành tro.",
-   "identity_hints": [
-    "đệ tử Hàn Lập"
-   ],
-   "named": true,
-   "first_chapter": 2436
-  },
-  {
-   "name": "Thạch Kiên",
-   "aliases": [],
-   "gender": "nam",
-   "race": "",
-   "origin": "",
-   "age_note": "",
-   "appearance": "",
-   "personality": "",
-   "description": "Đệ tử kế thừa Đại Diễn Thần Quân, làm Giáo chủ Thiên Trúc Giáo; chết đồng quy vu tận ở Nguyên Anh kỳ.",
-   "identity_hints": [
-    "Thiên Trúc Giáo"
-   ],
-   "named": true,
-   "first_chapter": 2436
-  }
- ],
- "creatures": [
-  {
-   "name": "Ma thần ba đầu sáu tay",
-   "type": "khác",
-   "description": "Pháp tướng cao ngàn trượng của Hàn Lập, tiêu diệt quyền ảnh.",
-   "abilities": "sáu tay xoay như bánh xe, vòng sáng vàng",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "cự tượng trắng (pháp tướng của Thiên Tượng Tôn Giả)",
-   "type": "khác",
-   "description": "Voi trắng trong suốt cao nghìn trượng, có cặp cánh lửa tử hồng.",
-   "abilities": "Lôi Hỏa tím",
-   "owner": "Thiên Tượng Tôn Giả",
-   "first_chapter": 2433
-  },
-  {
-   "name": "cự trùng",
-   "type": "yêu thú",
-   "description": "Con trùng dài trăm trượng ở sa mạc đỏ, trong bụng có ngân bài; bị Hàn Lập đánh nát.",
-   "abilities": "",
-   "owner": "",
-   "first_chapter": 2433
-  },
-  {
-   "name": "kim sắc cự kình",
-   "type": "khác",
-   "description": "Huyễn thú cá voi vàng dài ngàn trượng, hấp hối, trong người có đạo bài.",
-   "abilities": "",
-   "owner": "",
-   "first_chapter": 2433
-  },
-  {
-   "name": "hỏa phượng (pháp tướng hồng bào phụ nhân)",
-   "type": "khác",
-   "description": "Phượng lửa đỏ đậm lớn do hồng bào phụ nhân hóa thành.",
-   "abilities": "biển lửa",
-   "owner": "hồng bào phụ nhân",
-   "first_chapter": 2433
-  },
-  {
-   "name": "ma lang song thủ",
-   "type": "yêu thú",
-   "description": "Sói hai tay kéo xe đen của vệ sĩ Ma tộc tuần tra phong ấn.",
-   "abilities": "",
-   "owner": "Ma tộc vệ sĩ",
-   "first_chapter": 2434
-  }
- ],
- "locations": [
-  {
-   "name": "Long Đảo",
-   "type": "đảo",
-   "parent": "",
-   "description": "Nơi Chân Long tộc tổ chức Đạo Quả Đại Hội.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Kim Sắc cự thuyền",
-   "type": "thuyền",
-   "parent": "Long Đảo",
-   "description": "Cự thuyền nơi Phàn Bào Tử và Kim trưởng lão gặp Hàn Lập.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Diêm Đô Giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Quê của Phong Nguyệt Chân Quân.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Huyền Vị Giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Quê của Thiên Tước Tử.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Linh La Giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Quê của Bát Nhã tán nhân.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "thần bí không gian trung tâm (đạo đài)",
-   "type": "không gian",
-   "parent": "Long Đảo",
-   "description": "Nơi long tộc trưởng lão ở trên đài cao nhận đạo bài.",
-   "first_chapter": 2433
-  },
-  {
-   "name": "Vô Nhai Hải",
-   "type": "biển",
-   "parent": "Phong Nguyên đại lục",
-   "description": "Nơi Nhân tộc cư ngụ.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Thanh Nguyên Cung",
-   "type": "cung điện",
-   "parent": "Vô Nhai Hải",
-   "description": "Nơi Hàn Lập bế quan, nguồn công pháp bảo vật lan ra.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Phong Nguyên đại lục",
-   "type": "đại lục",
-   "parent": "",
-   "description": "Đại lục của Nhân tộc, Yêu tộc.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Ma giới",
-   "type": "giới diện",
-   "parent": "",
-   "description": "Có phong ấn nơi Hàn Lập đến gặp nam tử trong bát vu.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "huyết sắc tế đàn",
-   "type": "tế đàn",
-   "parent": "Ma giới",
-   "description": "Tế đàn đỏ cao lớn với bát vu đen và tám cột đồng xanh.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "lôi đình đại lục",
-   "type": "đại lục",
-   "parent": "",
-   "description": "Nơi Bạch Quả Nhi du lịch ở tây xuyên Chi Địa.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Huyền Ngọc quặng mỏ",
-   "type": "mỏ",
-   "parent": "lôi đình đại lục",
-   "description": "Mỏ ẩn nơi Bạch Quả Nhi tìm Hạo Âm Chi Thạch.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Thất Huyền môn",
-   "type": "tông môn",
-   "parent": "",
-   "description": "Tông môn cũ nơi Hàn Lập nhớ lại (chỉ được nhắc).",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Hoàng Phong Cốc",
-   "type": "tông môn",
-   "parent": "",
-   "description": "Tông môn cũ của Hàn Lập.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Lạc Vân Tông",
-   "type": "tông môn",
-   "parent": "",
-   "description": "Tông môn cũ của Hàn Lập.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Trụy Ma Cốc",
-   "type": "thung lũng",
-   "parent": "nhân giới",
-   "description": "Nơi có nhiều Bắc Cực nguyên quang.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Đại Tấn",
-   "type": "quốc gia",
-   "parent": "nhân giới",
-   "description": "Quốc gia nội loạn; biên giới giáp Man Tộc.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Nam Cương (Đại Tấn)",
-   "type": "vùng",
-   "parent": "Đại Tấn",
-   "description": "Nơi có cấm địa với ngọn núi Côn Ngô Sơn.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Côn Ngô Sơn",
-   "type": "núi",
-   "parent": "Nam Cương Đại Tấn",
-   "description": "Cự sơn đen nhánh bị Hàn Lập thu đi.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Bạo Loạn Tinh Hải",
-   "type": "biển",
-   "parent": "nhân giới",
-   "description": "Biển sao, có Thiên Tinh Thành.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Thiên Tinh Thành",
-   "type": "thành",
-   "parent": "Bạo Loạn Tinh Hải",
-   "description": "Thánh địa trên cự đảo, có Tinh Cung.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Tinh Cung",
-   "type": "cung điện",
-   "parent": "Thiên Tinh Thành",
-   "description": "Cung ở đỉnh cao nhất, do Lăng Ngọc Linh đứng đầu.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Thiên Nam",
-   "type": "vùng",
-   "parent": "nhân giới",
-   "description": "Khu vực có Hoàng Phong Cốc, Lạc Vân Tông.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Vân Mộng Sơn Mạch",
-   "type": "núi",
-   "parent": "Thiên Nam",
-   "description": "Nơi Lạc Vân Tông.",
-   "first_chapter": 2436
-  }
- ],
- "factions": [
-  {
-   "name": "Chân Long tộc",
-   "type": "chủng tộc",
-   "leader": "Kim trưởng lão",
-   "description": "Long tộc tổ chức Đạo Quả Đại Hội.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Hiên Viên tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Thượng Cổ nhất tộc.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Nhân tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Chủng tộc ở Phong Nguyên đại lục, bùng nổ sức mạnh.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Mộc Tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Dựa vào Nhân tộc.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Dạ Xoa tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Bỏ khu vực vào man hoang.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Yêu tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Đồng minh Nhân tộc.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Ma tộc",
-   "type": "chủng tộc",
-   "leader": "",
-   "description": "Ma tộc vệ sĩ canh phong ấn ở Ma giới.",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Tinh Cung",
-   "type": "thế lực",
-   "leader": "Lăng Ngọc Linh",
-   "description": "Thế lực đứng đầu Bạo Loạn Tinh Hải.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Thiên Trúc Giáo",
-   "type": "giáo phái",
-   "leader": "Thạch Kiên",
-   "description": "Ở cực tây, kế thừa Đại Diễn Thần Quân.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Cổ Kiếm Môn",
-   "type": "tông môn",
-   "leader": "",
-   "description": "Đại tông môn cũ bị thay thế.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Bách Xảo Viện",
-   "type": "tông môn",
-   "leader": "",
-   "description": "Đại tông môn cũ bị thay thế.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Thất Huyền môn",
-   "type": "tông môn",
-   "leader": "",
-   "description": "Tông môn cũ (chỉ được nhắc).",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Hoàng Phong Cốc",
-   "type": "tông môn",
-   "leader": "",
-   "description": "Trở thành đại tông môn Thiên Nam.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Lạc Vân Tông",
-   "type": "tông môn",
-   "leader": "",
-   "description": "Sa sút thành tam lưu tông môn.",
-   "first_chapter": 2436
-  }
- ],
- "items": [
-  {
-   "name": "Lân phiến",
-   "type": "vảy ghi lưu ảnh",
-   "grade": "",
-   "effects": "Ghi lại quá trình độ kiếp phi thăng của Long tộc; mỗi miếng dùng ba lần.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Chân Hồn Đan",
-   "type": "đan dược",
-   "grade": "",
-   "effects": "Làm lớn mạnh lực lượng tinh thần.",
-   "owner": "Kim trưởng lão",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Kim Tang Dịch vạn năm",
-   "type": "linh dịch",
-   "grade": "",
-   "effects": "Linh dịch chủ liệu luyện nhiều loại đan dược.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "hộp ngọc đỏ đựng Lân phiến",
-   "type": "hộp ngọc",
-   "grade": "",
-   "effects": "",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "ngọc giản trắng",
-   "type": "ngọc giản",
-   "grade": "",
-   "effects": "Chứa tin tức các cường giả Đại Thừa.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "bình nhỏ xanh",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Bình xanh hóa bình lớn phun ký hiệu, hút cây đất, trói xiềng xích.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2432
-  },
-  {
-   "name": "đạo bài (ngân bài)",
-   "type": "thẻ bạc",
-   "grade": "",
-   "effects": "Thẻ bạc đổi Quảng Linh Đạo Quả khi đủ 108.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2433
-  },
-  {
-   "name": "Quảng Linh Đạo Quả",
-   "type": "linh quả",
-   "grade": "đệ nhất linh quả Thiên giới",
-   "effects": "Dùng một lần trong đời; Hàn Lập ăn ngay.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2433
-  },
-  {
-   "name": "quái nhận đỏ",
-   "type": "phi đao",
-   "grade": "",
-   "effects": "Lưỡi nhỏ dài đỏ tạo huyết hoa; bị phá.",
-   "owner": "Thiên Tượng Tôn Giả",
-   "first_chapter": 2433
-  },
-  {
-   "name": "cự kiếm đen",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Gây bão cát đen.",
-   "owner": "hoàng bào lão giả",
-   "first_chapter": 2433
-  },
-  {
-   "name": "bảo tháp xanh",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Hóa cự sơn trấn áp.",
-   "owner": "hoàng bào lão giả",
-   "first_chapter": 2433
-  },
-  {
-   "name": "bát vu đen",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Chứa nam tử truyền thoại.",
-   "owner": "nam tử trong bát vu",
-   "first_chapter": 2434
-  },
-  {
-   "name": "ngọc phù nối thẳng tiên giới",
-   "type": "ngọc phù",
-   "grade": "",
-   "effects": "Bảo phù nối thẳng Tiên giới.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2434
-  },
-  {
-   "name": "trữ vật vòng tay trắng",
-   "type": "trữ vật",
-   "grade": "",
-   "effects": "Chứa Hạo Âm Chi Thạch.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Hạo Âm Chi Thạch",
-   "type": "tài liệu",
-   "grade": "",
-   "effects": "Tài liệu luyện Hạo Âm Hàn Phách Sơn.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Hạo Âm Hàn Phách Sơn",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Một trong Nguyên Hợp Ngũ Cực Sơn, luyện thành.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Bắc Cực nguyên sơn",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Núi cuối cùng cần tài liệu Bắc Cực nguyên tinh.",
-   "owner": "",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Nguyên Hợp Ngũ Cực Sơn",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Bộ năm núi Hàn Lập luyện.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Bắc Cực nguyên tinh",
-   "type": "tài liệu",
-   "grade": "",
-   "effects": "Tài liệu cho Bắc Cực nguyên sơn.",
-   "owner": "",
-   "first_chapter": 2435
-  },
-  {
-   "name": "phá giới tinh bàn",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Giúp phân hồn phá giới trở về nhân giới.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2435
-  },
-  {
-   "name": "nguyên hồn đăng",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Nơi Hàn Lập bồi dưỡng phân hồn.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2435
-  },
-  {
-   "name": "tinh cầu xám trắng",
-   "type": "pháp bảo",
-   "grade": "",
-   "effects": "Thu tinh hồn tế luyện.",
-   "owner": "hắc bào đạo sĩ",
-   "first_chapter": 2435
-  },
-  {
-   "name": "ngọc giản (Lăng Ngọc Linh)",
-   "type": "ngọc giản",
-   "grade": "",
-   "effects": "",
-   "owner": "Lăng Ngọc Linh",
-   "first_chapter": 2436
-  }
- ],
- "techniques": [
-  {
-   "name": "Chân Lân Lưu Ảnh Thuật",
-   "type": "thiên phú thần thông",
-   "levels": "",
-   "effects": "Ghi lại cảnh độ kiếp vào Lân phiến.",
-   "owner": "Long tộc",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Ngũ Nhạc Huyền Công",
-   "type": "công pháp",
-   "levels": "",
-   "effects": "",
-   "owner": "Phong Nguyệt Chân Quân",
-   "first_chapter": 2432
-  },
-  {
-   "name": "La Hán Kim Thân",
-   "type": "thần thông Phật môn",
-   "levels": "gần đại thành",
-   "effects": "",
-   "owner": "Bát Nhã tán nhân",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Hóa Mộc Vi Linh",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "Biến cây thành cự nhân.",
-   "owner": "Thiên Tượng Tôn Giả",
-   "first_chapter": 2433
-  },
-  {
-   "name": "Luyện Thần Thuật",
-   "type": "công pháp",
-   "levels": "tầng thứ ba",
-   "effects": "Pháp tăng thần thức, có tai họa ngầm.",
-   "owner": "Hàn Lập",
-   "first_chapter": 2434
-  },
-  {
-   "name": "Hàn Phách Thần Thông",
-   "type": "thần thông",
-   "levels": "",
-   "effects": "",
-   "owner": "Bạch Quả Nhi",
-   "first_chapter": 2435
-  }
- ],
- "realms": [
-  {
-   "name": "Đại Thừa",
-   "path": "tu tiên",
-   "description": "Cảnh giới của các cường giả ở Linh giới.",
-   "first_chapter": 2432
-  },
-  {
-   "name": "Hóa Thần",
-   "path": "tu tiên",
-   "description": "Cảnh giới của Lăng Ngọc Linh sơ kỳ.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Nguyên Anh",
-   "path": "tu tiên",
-   "description": "Cao nhất nhân giới.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Trúc Cơ",
-   "path": "tu tiên",
-   "description": "Cảnh giới của hắc bào đạo sĩ.",
-   "first_chapter": 2435
-  },
-  {
-   "name": "Kết Đan",
-   "path": "tu tiên",
-   "description": "Cảnh giới tu sĩ ở Thiên Tinh Thành.",
-   "first_chapter": 2436
-  },
-  {
-   "name": "Chân Tiên",
-   "path": "tu tiên",
-   "description": "Cấp tiên giáng thế bị Hàn Lập chém.",
-   "first_chapter": 2432
-  }
- ],
- "concepts": [
-  {
-   "term": "Đạo Quả Đại Hội",
-   "category": "xã hội",
-   "definition": "Đại hội Long tộc, tranh đoạt đạo bài đổi Quảng Linh Đạo Quả.",
-   "first_chapter": 2432
-  },
-  {
-   "term": "thiên kiếp phi thăng",
-   "category": "thuật ngữ",
-   "definition": "Kiếp nạn khi độ kiếp phi thăng.",
-   "first_chapter": 2432
-  },
-  {
-   "term": "Bạo Loạn Tinh Hải Thánh Địa",
-   "category": "địa lý",
-   "definition": "Thiên Tinh Thành.",
-   "first_chapter": 2436
-  }
- ],
- "events": [
-  {
-   "name": "Hàn Lập đổi Lân phiến và Kim Tang Dịch lấy Chân Hồn Đan",
-   "type": "trao đổi",
-   "chapter_start": 2432,
-   "chapter_end": 2432,
-   "location": "Kim Sắc cự thuyền",
-   "participants": [
+  "batch": "2432-2436",
+  "chapters": [
     {
-     "name": "Hàn Lập",
-     "role": "bên trao đổi"
+      "seq": 2432,
+      "title": "Chương 2439: Trao đổi,hội nghị",
+      "summary": "Hàn Lập đổi Chân Hồn Đan lấy Lân phiến cùng Kim Tang Dịch vạn năm với Kim trưởng lão Chân Long tộc. Phàn Bào Tử trò chuyện, rồi Hàn Lập đọc tin cường giả Đại Thừa. Ba tháng sau Đạo Quả Đại Hội bắt đầu và Hàn Lập bị cự nhân cây phục kích.",
+      "key_points": [
+        "Lân phiến ghi độ kiếp, dùng ba lần",
+        "Đổi lấy Chân Hồn Đan",
+        "Đạo Quả Đại Hội bắt đầu"
+      ],
+      "time_marker": "ba tháng sau"
     },
     {
-     "name": "Kim trưởng lão",
-     "role": "bên trao đổi"
+      "seq": 2433,
+      "title": "Chương 2440: Đắc quả",
+      "summary": "Hàn Lập chế phục Thiên Tượng Tôn Giả, thu ngân bài, đối đầu hai tu sĩ trên biển. Một tháng sau tới đạo đài nộp 108 đạo bài, nhận Quảng Linh Đạo Quả và ăn ngay trước mặt các trưởng lão Long tộc.",
+      "key_points": [
+        "Thiên Tượng Tôn Giả nhận thua",
+        "Nộp 108 đạo bài",
+        "Ăn Quảng Linh Đạo Quả"
+      ],
+      "time_marker": "một tháng sau"
     },
     {
-     "name": "Phàn Bào Tử",
-     "role": "trung gian"
-    }
-   ],
-   "cause": "Long tộc cần Chân Hồn Đan",
-   "outcome": "Hàn Lập nhận Lân phiến và Kim Tang Dịch, đưa Chân Hồn Đan",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": true,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập xem thông tin cường giả Đại Thừa",
-   "type": "chuẩn bị",
-   "chapter_start": 2432,
-   "chapter_end": 2432,
-   "location": "sơn động",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "đọc ngọc giản"
-    }
-   ],
-   "cause": "Chuẩn bị Đạo Quả Đại Hội",
-   "outcome": "Nắm tin về Phong Nguyệt, Thiên Tước Tử, Bát Nhã",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "nửa tháng sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập bị cự nhân cây phục kích",
-   "type": "chiến đấu",
-   "chapter_start": 2432,
-   "chapter_end": 2433,
-   "location": "rừng rậm",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "bị tấn công"
-    }
-   ],
-   "cause": "Đạo Quả Đại Hội bắt đầu",
-   "outcome": "Hàn Lập phá, tiếp tục trận với Thiên Tượng Tôn Giả",
-   "consequences": [],
-   "winner": "Hàn Lập",
-   "methods": "kiếm khí xanh, Ma thần ba đầu sáu tay",
-   "time_marker": "ba tháng sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập chế phục Thiên Tượng Tôn Giả",
-   "type": "chiến đấu",
-   "chapter_start": 2433,
-   "chapter_end": 2433,
-   "location": "rừng rậm",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "thắng"
+      "seq": 2434,
+      "title": "Chương 2441: Nhân tộc chi biến",
+      "summary": "Kim trưởng lão nhận xét thần thức Hàn Lập có tai họa ngầm; Hiên Viên Kiệt xuất hiện. Hàn Lập bế quan hai trăm năm, Nhân tộc và Yêu tộc cường thịnh; hắn vào Ma giới nhận Luyện Thần Thuật tầng ba và ngọc phù, ba trăm năm sau Bạch Quả Nhi dâng Hạo Âm Chi Thạch.",
+      "key_points": [
+        "Thần thức tai họa ngầm",
+        "Nhân tộc thay đổi",
+        "Thỏa thuận ở Ma giới"
+      ],
+      "time_marker": "hai trăm năm; ba trăm năm sau"
     },
     {
-     "name": "Thiên Tượng Tôn Giả",
-     "role": "thua"
-    }
-   ],
-   "cause": "Tranh đoạt đạo bài",
-   "outcome": "Tăng nhân giao ba ngân bài rồi rút lui",
-   "consequences": [],
-   "winner": "Hàn Lập",
-   "methods": "bình nhỏ xanh, xiềng xích, thanh nhận",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập giết cự trùng lấy ngân bài",
-   "type": "chiến đấu",
-   "chapter_start": 2433,
-   "chapter_end": 2433,
-   "location": "sa mạc đỏ",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "đánh"
-    }
-   ],
-   "cause": "Lấy ngân bài",
-   "outcome": "Lấy một ngân bài",
-   "consequences": [],
-   "winner": "Hàn Lập",
-   "methods": "Ma thần ba đầu sáu tay",
-   "time_marker": "mấy ngày sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập đối đầu hai tu sĩ trên biển",
-   "type": "chiến đấu",
-   "chapter_start": 2433,
-   "chapter_end": 2433,
-   "location": "biển",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "bên chính"
+      "seq": 2435,
+      "title": "Chương 2442: Trở về nhân giới",
+      "summary": "Hàn Lập luyện thành Hạo Âm Hàn Phách Sơn, dùng phân hồn phá giới trở về nhân giới ở Đại Tấn, giết hắc bào đạo sĩ ở biên giới và biết Đại Tấn nội loạn.",
+      "key_points": [
+        "Luyện thành Hạo Âm Hàn Phách Sơn",
+        "Phân hồn về nhân giới",
+        "Giết hắc bào đạo sĩ"
+      ],
+      "time_marker": "một năm sau"
     },
     {
-     "name": "hoàng bào lão giả",
-     "role": "đối thủ"
+      "seq": 2436,
+      "title": "Chương 2443: Nhân giới chúng tượng",
+      "summary": "Hàn Lập thu Côn Ngô Sơn, đến Thiên Tinh Thành gặp Lăng Ngọc Linh, hỏi tin cũ nhân; biết Điền Cầm Nhi, Thạch Kiên đã mất, Hoàng Phong Cốc hưng thịnh, Lạc Vân Tông sa sút.",
+      "key_points": [
+        "Thu Côn Ngô Sơn",
+        "Gặp Lăng Ngọc Linh",
+        "Tin các tông môn cũ"
+      ],
+      "time_marker": "mấy ngàn năm sau"
+    }
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Cuộc trao đổi Lân phiến lấy Chân Hồn Đan đã bắt đầu",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập đang nghe tin cũ từ Lăng Ngọc Linh"
+  },
+  "characters": [
+    {
+      "name": "Hàn Lập",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cường giả từng chém giết Chân Tiên; dự Đạo Quả Đại Hội ở Long Đảo, đổi Lân phiến lấy Chân Hồn Đan; sau phân hồn trở về nhân giới.",
+      "identity_hints": [
+        "nhân vật chính",
+        "từng chém Minh Trùng Mẫu và Chân Tiên Mã Lương",
+        "ở Thanh Nguyên Cung, Vô Nhai Hải"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "hồng bào phụ nhân",
-     "role": "đối thủ"
-    }
-   ],
-   "cause": "Tranh đoạt đạo bài từ kim kình",
-   "outcome": "Trận bắt đầu, chưa phân thắng thua",
-   "consequences": [],
-   "winner": "",
-   "methods": "ba ngọn núi, bình nhỏ xanh",
-   "time_marker": "nửa tháng sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập nhận và ăn Quảng Linh Đạo Quả",
-   "type": "nhận thưởng",
-   "chapter_start": 2433,
-   "chapter_end": 2433,
-   "location": "đạo đài",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "nhận"
+      "name": "Phàn Bào Tử",
+      "aliases": [
+        "Phiền Bào Tử"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người đã gửi thiệp mời Đạo Quả Đại Hội cho Hàn Lập, từ Kim Sắc cự thuyền; làm trung gian cuộc trao đổi.",
+      "identity_hints": [
+        "tặng thiếp mời Đạo Quả Đại Hội",
+        "ở Kim Sắc cự thuyền"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "Kim trưởng lão",
-     "role": "trao"
+      "name": "Kim trưởng lão",
+      "aliases": [
+        "lão giả áo bào màu vàng",
+        "Đại trưởng lão Chân Long tộc",
+        "Kim bào lão giả",
+        "Kim tiền bối"
+      ],
+      "gender": "nam",
+      "race": "Chân Long tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại trưởng lão Chân Long tộc, biết thuật sao chép Chân Lân Lưu Ảnh Thuật; đổi Lân phiến và Kim Tang Dịch lấy Chân Hồn Đan.",
+      "identity_hints": [
+        "Đại trưởng lão Chân Long tộc",
+        "vân vê chòm râu"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "Phong trưởng lão",
-     "role": "trao hộp"
-    }
-   ],
-   "cause": "Nộp 108 đạo bài",
-   "outcome": "Hàn Lập ăn Quảng Linh Đạo Quả",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "một tháng sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hiên Viên Kiệt đến Long Đảo",
-   "type": "xuất hiện",
-   "chapter_start": 2434,
-   "chapter_end": 2434,
-   "location": "đài cao",
-   "participants": [
-    {
-     "name": "Hiên Viên Kiệt",
-     "role": "khách"
-    }
-   ],
-   "cause": "",
-   "outcome": "Long tộc kinh ngạc",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Nhân tộc đổi thay trong 200 năm Hàn Lập bế quan",
-   "type": "biến cố",
-   "chapter_start": 2434,
-   "chapter_end": 2434,
-   "location": "Phong Nguyên đại lục",
-   "participants": [
-    {
-     "name": "Nhân tộc",
-     "role": "bên chính"
+      "name": "Điền Phi Nhi",
+      "aliases": [
+        "Điền tiên tử"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một trong các chấp sự của Đạo Quả Đại Hội; từng nhận nhân tình của Hàn Lập; Hàn Lập mới gặp hai lần.",
+      "identity_hints": [
+        "chấp sự đại hội"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "Băng phách tiên tử",
-     "role": "trở về"
-    }
-   ],
-   "cause": "Hàn Lập đưa công pháp bảo vật từ Thanh Nguyên Cung",
-   "outcome": "Nhân tộc và Yêu tộc cường thịnh",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "hai trăm năm",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập gặp nam tử trong bát vu",
-   "type": "thỏa thuận",
-   "chapter_start": 2434,
-   "chapter_end": 2434,
-   "location": "Ma giới phong ấn",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "đồng ý"
+      "name": "Mã Lương",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Chân Tiên",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chân Tiên giáng thế bị Hàn Lập chém chết (được nhắc đến).",
+      "identity_hints": [
+        "Chân Tiên giáng thế"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "nam tử trong bát vu",
-     "role": "trao"
-    }
-   ],
-   "cause": "Hàn Lập phát hiện thần thức hải có vấn đề",
-   "outcome": "Hàn Lập nhận Luyện Thần Thuật tầng ba và ngọc phù",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "hai trăm năm sau nữa",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Bạch Quả Nhi dâng Hạo Âm Chi Thạch",
-   "type": "báo cáo",
-   "chapter_start": 2434,
-   "chapter_end": 2435,
-   "location": "Thanh Nguyên Cung",
-   "participants": [
-    {
-     "name": "Bạch Quả Nhi",
-     "role": "dâng"
+      "name": "Phong Nguyệt Chân Quân",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cường giả trong ngọc giản: tiến giai Đại Thừa năm vạn năm, người Diêm Đô Giới, am hiểu Ngũ Nhạc Huyền Công.",
+      "identity_hints": [
+        "Đại Thừa, Diêm Đô Giới"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "Hàn Lập",
-     "role": "nhận"
-    }
-   ],
-   "cause": "Du lịch tìm tài liệu",
-   "outcome": "Hàn Lập luyện thành Hạo Âm Hàn Phách Sơn",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "ba trăm năm sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập giết hắc bào đạo sĩ",
-   "type": "chiến đấu",
-   "chapter_start": 2435,
-   "chapter_end": 2435,
-   "location": "biên giới Đại Tấn",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "thắng"
+      "name": "Thiên Tước Tử",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cường giả Đại Thừa ba vạn năm, người Huyền Vị Giới, tinh tu ba mươi sáu loại độc công.",
+      "identity_hints": [
+        "Huyền Vị Giới",
+        "độc công"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "hắc bào đạo sĩ",
-     "role": "thua"
-    }
-   ],
-   "cause": "Đạo sĩ định thu hồn",
-   "outcome": "Đạo sĩ chết, Hàn Lập sưu hồn",
-   "consequences": [],
-   "winner": "Hàn Lập",
-   "methods": "tia xanh",
-   "time_marker": "một năm sau",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập quan sát Đại Tấn nội loạn",
-   "type": "quan sát",
-   "chapter_start": 2435,
-   "chapter_end": 2436,
-   "location": "Đại Tấn",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "quan sát"
-    }
-   ],
-   "cause": "",
-   "outcome": "Hàn Lập thấy chính tà chiến",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập thu Côn Ngô Sơn",
-   "type": "thu vật",
-   "chapter_start": 2436,
-   "chapter_end": 2436,
-   "location": "Nam Cương Đại Tấn",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "thu Côn Ngô Sơn"
-    }
-   ],
-   "cause": "",
-   "outcome": "Núi biến mất để lại hố lớn",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": false,
-   "kind": "explicit"
-  },
-  {
-   "name": "Hàn Lập gặp Lăng Ngọc Linh",
-   "type": "gặp gỡ",
-   "chapter_start": 2436,
-   "chapter_end": 2436,
-   "location": "Thiên Tinh Thành",
-   "participants": [
-    {
-     "name": "Hàn Lập",
-     "role": "khách"
+      "name": "Bát Nhã tán nhân",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cường giả Đại Thừa sáu vạn năm, người Linh La Giới, tu ba đại thần thông Phật môn, La Hán Kim Thân gần đại thành.",
+      "identity_hints": [
+        "Linh La Giới",
+        "Phật môn"
+      ],
+      "named": true,
+      "first_chapter": 2432
     },
     {
-     "name": "Lăng Ngọc Linh",
-     "role": "chủ"
+      "name": "lão giả hộ pháp Chân Long tộc (lão hữu)",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người bạn cũ mà Kim trưởng lão muốn trả công đạo bằng Chân Hồn Đan (được nhắc đến).",
+      "identity_hints": [
+        "tên lão hữu kia"
+      ],
+      "named": false,
+      "first_chapter": 2432
+    },
+    {
+      "name": "kẻ ẩn trên cây đại thụ",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Kẻ đối thủ trong khu rừng ở Đạo Quả Đại Hội, hóa cây thành cự nhân tấn công Hàn Lập; thanh âm 'Di!' vang từ xa vài dặm.",
+      "identity_hints": [
+        "Thiên Tượng Tôn Giả, Hóa Mộc Vi Linh"
+      ],
+      "named": false,
+      "first_chapter": 2432
+    },
+    {
+      "name": "Thiên Tượng Tôn Giả",
+      "aliases": [
+        "trung niên tăng nhân",
+        "đại sư"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tăng nhân trung niên mặc cà sa trắng, có Hóa Mộc Vi Linh, hóa cự tượng; bị Hàn Lập chế phục, giao 3 đạo bài rồi dịch chuyển bỏ chạy.",
+      "identity_hints": [
+        "tăng nhân áo cà sa trắng",
+        "hóa cự tượng trắng"
+      ],
+      "named": true,
+      "first_chapter": 2433
+    },
+    {
+      "name": "hoàng bào lão giả",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người dùng cự kiếm đen và bảo tháp xanh, cùng hồng bào phụ nhân vây Hàn Lập trên biển.",
+      "identity_hints": [
+        "cự kiếm màu đen",
+        "bảo tháp màu xanh"
+      ],
+      "named": false,
+      "first_chapter": 2433
+    },
+    {
+      "name": "hồng bào phụ nhân",
+      "aliases": [
+        "mặt mày phu nhân"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Phụ nhân áo đỏ hóa phượng hỏa, cùng lão giả áo vàng đối đầu Hàn Lập.",
+      "identity_hints": [
+        "hóa phượng lửa đỏ"
+      ],
+      "named": false,
+      "first_chapter": 2433
+    },
+    {
+      "name": "Phong trưởng lão",
+      "aliases": [
+        "áo bào trắng trung niên nam tử"
+      ],
+      "gender": "nam",
+      "race": "Long tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trưởng lão Long tộc, lấy hộp ngọc chứa Quảng Linh Đạo Quả trao cho Hàn Lập.",
+      "identity_hints": [
+        "áo bào trắng"
+      ],
+      "named": true,
+      "first_chapter": 2433
+    },
+    {
+      "name": "Hiên Viên Kiệt",
+      "aliases": [
+        "Hiên Viên kiệt"
+      ],
+      "gender": "nam",
+      "race": "Hiên Viên tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Mỹ thiếu niên áo trắng đai ngọc đầu đội kim quan, người thượng Cổ Hiên Viên nhất tộc, đến Long Đảo.",
+      "identity_hints": [
+        "thượng Cổ Hiên Viên tộc"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Nữ trưởng lão áo lục bào",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "Long tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trưởng lão Long tộc mặc lục bào, ngạc nhiên về lời của Kim trưởng lão.",
+      "identity_hints": [
+        "lục bào"
+      ],
+      "named": false,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Nam Cung Uyển",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
+      "identity_hints": [
+        "Thanh Nguyên Cung"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Băng Phượng",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
+      "identity_hints": [
+        "Thanh Nguyên Cung"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Băng phách tiên tử",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Quay về Nhân tộc với thân phận Đại Thừa lão tổ sau mấy năm.",
+      "identity_hints": [
+        "Đại Thừa lão tổ"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "ma quang",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhân vật bó tay với Luyện Thần Thuật (chỉ được nhắc đến).",
+      "identity_hints": [
+        "thúc thủ vô sách với Luyện Thần Thuật"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Hỏa Tu Tử",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhân vật bó tay với Luyện Thần Thuật (chỉ được nhắc đến).",
+      "identity_hints": [
+        "thúc thủ vô sách với Luyện Thần Thuật"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "nam tử trong bát vu",
+      "aliases": [
+        "bần đạo",
+        "tiền bối"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Giọng nam trong bát vu đen trên huyết sắc tế đàn ở phong ấn Ma giới; giao tu luyện Luyện Thần Thuật tầng ba và ngọc phù nối thẳng Tiên giới.",
+      "identity_hints": [
+        "bát vu đen",
+        "phong ấn Ma giới"
+      ],
+      "named": false,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Bạch Quả Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử của Hàn Lập, mặc áo trắng, tu Hàn Phách Thần Thông, tìm được Hạo Âm Chi Thạch.",
+      "identity_hints": [
+        "đệ tử Hàn Lập",
+        "Hàn Phách Thần Thông"
+      ],
+      "named": true,
+      "first_chapter": 2434
+    },
+    {
+      "name": "Lệ Phi Vũ",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người quen cũ của Hàn Lập (chỉ được nhắc đến).",
+      "identity_hints": [
+        "nhân giới"
+      ],
+      "named": true,
+      "first_chapter": 2435
+    },
+    {
+      "name": "Đại Diễn Thần Quân",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người quen cũ của Hàn Lập (chỉ được nhắc đến).",
+      "identity_hints": [
+        "nhân giới"
+      ],
+      "named": true,
+      "first_chapter": 2435
+    },
+    {
+      "name": "cha mẹ và tiểu muội của Hàn Lập",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người thân của Hàn Lập ở nhân giới (chỉ được nhắc đến).",
+      "identity_hints": [
+        "người thân"
+      ],
+      "named": false,
+      "first_chapter": 2435
+    },
+    {
+      "name": "nhóm cường đạo (tóc tai bù xù)",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhóm nam tử hung ác bên đống lửa, trói thư sinh lam bào; bị yêu đạo giết.",
+      "identity_hints": [
+        "biên giới Đại Tấn và Man Tộc"
+      ],
+      "named": false,
+      "first_chapter": 2435
+    },
+    {
+      "name": "hắc bào đạo sĩ",
+      "aliases": [
+        "yêu đạo",
+        "hắc bào đạo nhân"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Ma đạo tu sĩ tu vi Trúc Cơ, thu tinh hồn để tế luyện bảo vật; bị Hàn Lập giết.",
+      "identity_hints": [
+        "mắt tam giác",
+        "tinh cầu xám trắng"
+      ],
+      "named": false,
+      "first_chapter": 2435
+    },
+    {
+      "name": "Lăng Ngọc Linh",
+      "aliases": [
+        "Lăng Cung Chủ",
+        "Lăng lão tổ",
+        "Lăng tiên tử",
+        "Lăng đạo hữu"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tinh Cung đứng đầu ở Thiên Tinh Thành, Hóa Thần sơ kỳ duy nhất ở Bạo Loạn Tinh Hải; quen cũ của Hàn Lập.",
+      "identity_hints": [
+        "Tinh Cung, Bạo Loạn Tinh Hải",
+        "Hóa Thần sơ kỳ"
+      ],
+      "named": true,
+      "first_chapter": 2436
+    },
+    {
+      "name": "Điền Cầm Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử cũ của Hàn Lập; hơn hai nghìn năm trước độ kiếp Hóa Thần thất bại, thân tan thành tro.",
+      "identity_hints": [
+        "đệ tử Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 2436
+    },
+    {
+      "name": "Thạch Kiên",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử kế thừa Đại Diễn Thần Quân, làm Giáo chủ Thiên Trúc Giáo; chết đồng quy vu tận ở Nguyên Anh kỳ.",
+      "identity_hints": [
+        "Thiên Trúc Giáo"
+      ],
+      "named": true,
+      "first_chapter": 2436
     }
-   ],
-   "cause": "Hỏi tin cũ nhân",
-   "outcome": "Lăng nói tin Điền Cầm Nhi, Thạch Kiên, tông môn cũ",
-   "consequences": [],
-   "winner": "",
-   "methods": "",
-   "time_marker": "",
-   "open_at_start": false,
-   "open_at_end": true,
-   "kind": "explicit"
-  }
- ],
- "state_changes": [
-  {
-   "entity": "Chân Hồn Đan",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Hàn Lập",
-   "new_value": "Kim trưởng lão",
-   "chapter": 2432,
-   "note": "Trao đổi",
-   "quote": "ngửi một chút, trên mặt liền lộ ra vẻ thỏa mãn",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Lân phiến",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Kim trưởng lão",
-   "new_value": "Hàn Lập",
-   "chapter": 2432,
-   "note": "Trao đổi",
-   "quote": "Bên trong hiện ra bảy cái Lân phiến",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Kim Tang Dịch vạn năm",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Kim trưởng lão",
-   "new_value": "Hàn Lập",
-   "chapter": 2432,
-   "note": "Trao đổi",
-   "quote": "một lọ Kim Tang Dịch vạn năm",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Thiên Tượng Tôn Giả",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "giữ đạo bài",
-   "new_value": "nhận thua giao ba đạo bài, rời tranh đoạt",
-   "chapter": 2433,
-   "note": "",
-   "quote": "Dừng tay, bần tăng nhận thua",
-   "kind": "explicit"
-  },
-  {
-   "entity": "đạo bài",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Thiên Tượng Tôn Giả",
-   "new_value": "Hàn Lập",
-   "chapter": 2433,
-   "note": "Ba đạo bài",
-   "quote": "chỉ để lại tam chích ngân bài",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Quảng Linh Đạo Quả",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "Long tộc",
-   "new_value": "Hàn Lập",
-   "chapter": 2433,
-   "note": "Hàn Lập ăn",
-   "quote": "liền một giọt không dư thừa tất cả đều nuốt vào trong bụng",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "hấp thu Quảng Linh Đạo Quả",
-   "chapter": 2433,
-   "note": "",
-   "quote": "đưa vào trong miệng",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Long Đảo",
-   "new_value": "trở về Vô Nhai Hải",
-   "chapter": 2434,
-   "note": "",
-   "quote": "Hàn Lập thuận lợi quay trở về tới Nhân tộc Vô Nhai Hải",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Băng phách tiên tử",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Đại Thừa lão tổ",
-   "chapter": 2434,
-   "note": "",
-   "quote": "lấy Đại Thừa lão tổ thân phận bỗng nhiên quay trở về Nhân tộc",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Thanh Nguyên Cung",
-   "new_value": "Ma giới",
-   "chapter": 2434,
-   "note": "",
-   "quote": "lại tiến vào Ma giới Hàn Lập",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hạo Âm Hàn Phách Sơn",
-   "entity_type": "item",
-   "attribute": "status",
-   "old_value": "chưa luyện",
-   "new_value": "luyện thành",
-   "chapter": 2435,
-   "note": "",
-   "quote": "Hạo Âm Hàn Phách Sơn rốt cục luyện thành",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Hàn Lập",
-   "entity_type": "character",
-   "attribute": "location",
-   "old_value": "Linh Giới",
-   "new_value": "nhân giới (phân hồn)",
-   "chapter": 2435,
-   "note": "",
-   "quote": "trở về nhân giới Hàn Lập",
-   "kind": "explicit"
-  },
-  {
-   "entity": "hắc bào đạo sĩ",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "chết",
-   "chapter": 2435,
-   "note": "",
-   "quote": "hừ cũng không hừ một tiếng trực tiếp xoay người tài ngã xuống đất",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Côn Ngô Sơn",
-   "entity_type": "item",
-   "attribute": "owner",
-   "old_value": "",
-   "new_value": "Hàn Lập",
-   "chapter": 2436,
-   "note": "Thu đi",
-   "quote": "Cả tòa cự sơn liền một cái mơ hồ trống rỗng không thấy",
-   "kind": "inferred"
-  },
-  {
-   "entity": "Điền Cầm Nhi",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "chết vì độ kiếp thất bại",
-   "chapter": 2436,
-   "note": "",
-   "quote": "mạnh mẽ độ kiếp chưa mà biến thành tro bụi",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Thạch Kiên",
-   "entity_type": "character",
-   "attribute": "status",
-   "old_value": "sống",
-   "new_value": "chết đồng quy vu tận",
-   "chapter": 2436,
-   "note": "",
-   "quote": "đồng quy vu tận mà chết rồi",
-   "kind": "explicit"
-  },
-  {
-   "entity": "Lăng Ngọc Linh",
-   "entity_type": "character",
-   "attribute": "cultivation",
-   "old_value": "",
-   "new_value": "Hóa Thần sơ kỳ",
-   "chapter": 2436,
-   "note": "",
-   "quote": "duy nhất Hóa Thần sơ kỳ tu sĩ",
-   "kind": "explicit"
-  }
- ],
- "relations": [
-  {
-   "source": "Bạch Quả Nhi",
-   "relation": "đệ tử",
-   "target": "Hàn Lập",
-   "start_chapter": 2434,
-   "end_chapter": null,
-   "note": "",
-   "quote": "môn hạ đệ tử",
-   "kind": "explicit"
-  },
-  {
-   "source": "Điền Cầm Nhi",
-   "relation": "đệ tử",
-   "target": "Hàn Lập",
-   "start_chapter": 2436,
-   "end_chapter": null,
-   "note": "",
-   "quote": "hắn năm đó đệ tử Điền Cầm Nhi",
-   "kind": "explicit"
-  },
-  {
-   "source": "Thạch Kiên",
-   "relation": "đệ tử",
-   "target": "Đại Diễn Thần Quân",
-   "start_chapter": 2436,
-   "end_chapter": null,
-   "note": "",
-   "quote": "thừa kế Đại Diễn Thần Quân đạo thống",
-   "kind": "inferred"
-  },
-  {
-   "source": "Kim trưởng lão",
-   "relation": "thành viên",
-   "target": "Chân Long tộc",
-   "start_chapter": 2432,
-   "end_chapter": null,
-   "note": "Đại trưởng lão",
-   "quote": "Đại trưởng lão Chân Long tộc",
-   "kind": "explicit"
-  },
-  {
-   "source": "Lăng Ngọc Linh",
-   "relation": "thành viên",
-   "target": "Tinh Cung",
-   "start_chapter": 2436,
-   "end_chapter": null,
-   "note": "đứng đầu",
-   "quote": "Tinh Cung đứng đầu",
-   "kind": "explicit"
-  }
- ],
- "plot_threads": [
-  {
-   "title": "Tai họa ngầm thần thức của Hàn Lập",
-   "type": "bí ẩn",
-   "description": "Thần niệm vượt cực hạn, căn cơ có tai họa, có thể mất mạng sau vài trăm năm.",
-   "opened_chapter": 2434,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Tìm Bắc Cực nguyên tinh để luyện Bắc Cực nguyên sơn",
-   "type": "mục tiêu",
-   "description": "Còn thiếu tài liệu cuối.",
-   "opened_chapter": 2435,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  },
-  {
-   "title": "Tìm tin Thiên Nam và người cũ ở nhân giới",
-   "type": "mục tiêu",
-   "description": "Hàn Lập muốn biết tin người xưa.",
-   "opened_chapter": 2435,
-   "resolved_chapter": null,
-   "resolution": "",
-   "status": "open"
-  }
- ]
+  ],
+  "creatures": [
+    {
+      "name": "Ma thần ba đầu sáu tay",
+      "type": "khác",
+      "description": "Pháp tướng cao ngàn trượng của Hàn Lập, tiêu diệt quyền ảnh.",
+      "abilities": "sáu tay xoay như bánh xe, vòng sáng vàng",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "cự tượng trắng (pháp tướng của Thiên Tượng Tôn Giả)",
+      "type": "khác",
+      "description": "Voi trắng trong suốt cao nghìn trượng, có cặp cánh lửa tử hồng.",
+      "abilities": "Lôi Hỏa tím",
+      "owner": "Thiên Tượng Tôn Giả",
+      "first_chapter": 2433
+    },
+    {
+      "name": "cự trùng",
+      "type": "yêu thú",
+      "description": "Con trùng dài trăm trượng ở sa mạc đỏ, trong bụng có ngân bài; bị Hàn Lập đánh nát.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2433
+    },
+    {
+      "name": "kim sắc cự kình",
+      "type": "khác",
+      "description": "Huyễn thú cá voi vàng dài ngàn trượng, hấp hối, trong người có đạo bài.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2433
+    },
+    {
+      "name": "hỏa phượng (pháp tướng hồng bào phụ nhân)",
+      "type": "khác",
+      "description": "Phượng lửa đỏ đậm lớn do hồng bào phụ nhân hóa thành.",
+      "abilities": "biển lửa",
+      "owner": "hồng bào phụ nhân",
+      "first_chapter": 2433
+    },
+    {
+      "name": "ma lang song thủ",
+      "type": "yêu thú",
+      "description": "Sói hai tay kéo xe đen của vệ sĩ Ma tộc tuần tra phong ấn.",
+      "abilities": "",
+      "owner": "Ma tộc vệ sĩ",
+      "first_chapter": 2434
+    }
+  ],
+  "locations": [
+    {
+      "name": "Long Đảo",
+      "type": "đảo",
+      "parent": "",
+      "description": "Nơi Chân Long tộc tổ chức Đạo Quả Đại Hội.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Kim Sắc cự thuyền",
+      "type": "thuyền",
+      "parent": "Long Đảo",
+      "description": "Cự thuyền nơi Phàn Bào Tử và Kim trưởng lão gặp Hàn Lập.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Diêm Đô Giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Quê của Phong Nguyệt Chân Quân.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Huyền Vị Giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Quê của Thiên Tước Tử.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Linh La Giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Quê của Bát Nhã tán nhân.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "thần bí không gian trung tâm (đạo đài)",
+      "type": "không gian",
+      "parent": "Long Đảo",
+      "description": "Nơi long tộc trưởng lão ở trên đài cao nhận đạo bài.",
+      "first_chapter": 2433
+    },
+    {
+      "name": "Vô Nhai Hải",
+      "type": "biển",
+      "parent": "Phong Nguyên đại lục",
+      "description": "Nơi Nhân tộc cư ngụ.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Thanh Nguyên Cung",
+      "type": "cung điện",
+      "parent": "Vô Nhai Hải",
+      "description": "Nơi Hàn Lập bế quan, nguồn công pháp bảo vật lan ra.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Phong Nguyên đại lục",
+      "type": "đại lục",
+      "parent": "",
+      "description": "Đại lục của Nhân tộc, Yêu tộc.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Ma giới",
+      "type": "giới diện",
+      "parent": "",
+      "description": "Có phong ấn nơi Hàn Lập đến gặp nam tử trong bát vu.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "huyết sắc tế đàn",
+      "type": "tế đàn",
+      "parent": "Ma giới",
+      "description": "Tế đàn đỏ cao lớn với bát vu đen và tám cột đồng xanh.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "lôi đình đại lục",
+      "type": "đại lục",
+      "parent": "",
+      "description": "Nơi Bạch Quả Nhi du lịch ở tây xuyên Chi Địa.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Huyền Ngọc quặng mỏ",
+      "type": "mỏ",
+      "parent": "lôi đình đại lục",
+      "description": "Mỏ ẩn nơi Bạch Quả Nhi tìm Hạo Âm Chi Thạch.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Thất Huyền môn",
+      "type": "tông môn",
+      "parent": "",
+      "description": "Tông môn cũ nơi Hàn Lập nhớ lại (chỉ được nhắc).",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Hoàng Phong Cốc",
+      "type": "tông môn",
+      "parent": "",
+      "description": "Tông môn cũ của Hàn Lập.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Lạc Vân Tông",
+      "type": "tông môn",
+      "parent": "",
+      "description": "Tông môn cũ của Hàn Lập.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Trụy Ma Cốc",
+      "type": "thung lũng",
+      "parent": "nhân giới",
+      "description": "Nơi có nhiều Bắc Cực nguyên quang.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Đại Tấn",
+      "type": "quốc gia",
+      "parent": "nhân giới",
+      "description": "Quốc gia nội loạn; biên giới giáp Man Tộc.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Nam Cương (Đại Tấn)",
+      "type": "vùng",
+      "parent": "Đại Tấn",
+      "description": "Nơi có cấm địa với ngọn núi Côn Ngô Sơn.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Côn Ngô Sơn",
+      "type": "núi",
+      "parent": "Nam Cương Đại Tấn",
+      "description": "Cự sơn đen nhánh bị Hàn Lập thu đi.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Bạo Loạn Tinh Hải",
+      "type": "biển",
+      "parent": "nhân giới",
+      "description": "Biển sao, có Thiên Tinh Thành.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Thiên Tinh Thành",
+      "type": "thành",
+      "parent": "Bạo Loạn Tinh Hải",
+      "description": "Thánh địa trên cự đảo, có Tinh Cung.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Tinh Cung",
+      "type": "cung điện",
+      "parent": "Thiên Tinh Thành",
+      "description": "Cung ở đỉnh cao nhất, do Lăng Ngọc Linh đứng đầu.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Thiên Nam",
+      "type": "vùng",
+      "parent": "nhân giới",
+      "description": "Khu vực có Hoàng Phong Cốc, Lạc Vân Tông.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Vân Mộng Sơn Mạch",
+      "type": "núi",
+      "parent": "Thiên Nam",
+      "description": "Nơi Lạc Vân Tông.",
+      "first_chapter": 2436
+    }
+  ],
+  "factions": [
+    {
+      "name": "Chân Long tộc",
+      "type": "chủng tộc",
+      "leader": "Kim trưởng lão",
+      "description": "Long tộc tổ chức Đạo Quả Đại Hội.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Hiên Viên tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Thượng Cổ nhất tộc.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Nhân tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Chủng tộc ở Phong Nguyên đại lục, bùng nổ sức mạnh.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Mộc Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Dựa vào Nhân tộc.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Dạ Xoa tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Bỏ khu vực vào man hoang.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Yêu tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Đồng minh Nhân tộc.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Ma tộc vệ sĩ canh phong ấn ở Ma giới.",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Tinh Cung",
+      "type": "thế lực",
+      "leader": "Lăng Ngọc Linh",
+      "description": "Thế lực đứng đầu Bạo Loạn Tinh Hải.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Thiên Trúc Giáo",
+      "type": "giáo phái",
+      "leader": "Thạch Kiên",
+      "description": "Ở cực tây, kế thừa Đại Diễn Thần Quân.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Cổ Kiếm Môn",
+      "type": "tông môn",
+      "leader": "",
+      "description": "Đại tông môn cũ bị thay thế.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Bách Xảo Viện",
+      "type": "tông môn",
+      "leader": "",
+      "description": "Đại tông môn cũ bị thay thế.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Thất Huyền môn",
+      "type": "tông môn",
+      "leader": "",
+      "description": "Tông môn cũ (chỉ được nhắc).",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Hoàng Phong Cốc",
+      "type": "tông môn",
+      "leader": "",
+      "description": "Trở thành đại tông môn Thiên Nam.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Lạc Vân Tông",
+      "type": "tông môn",
+      "leader": "",
+      "description": "Sa sút thành tam lưu tông môn.",
+      "first_chapter": 2436
+    }
+  ],
+  "items": [
+    {
+      "name": "Lân phiến",
+      "type": "vảy ghi lưu ảnh",
+      "grade": "",
+      "effects": "Ghi lại quá trình độ kiếp phi thăng của Long tộc; mỗi miếng dùng ba lần.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Chân Hồn Đan",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Làm lớn mạnh lực lượng tinh thần.",
+      "owner": "Kim trưởng lão",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Kim Tang Dịch vạn năm",
+      "type": "linh dịch",
+      "grade": "",
+      "effects": "Linh dịch chủ liệu luyện nhiều loại đan dược.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "hộp ngọc đỏ đựng Lân phiến",
+      "type": "hộp ngọc",
+      "grade": "",
+      "effects": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "ngọc giản trắng",
+      "type": "ngọc giản",
+      "grade": "",
+      "effects": "Chứa tin tức các cường giả Đại Thừa.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "bình nhỏ xanh",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Bình xanh hóa bình lớn phun ký hiệu, hút cây đất, trói xiềng xích.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2432
+    },
+    {
+      "name": "đạo bài (ngân bài)",
+      "type": "thẻ bạc",
+      "grade": "",
+      "effects": "Thẻ bạc đổi Quảng Linh Đạo Quả khi đủ 108.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2433
+    },
+    {
+      "name": "Quảng Linh Đạo Quả",
+      "type": "linh quả",
+      "grade": "đệ nhất linh quả Thiên giới",
+      "effects": "Dùng một lần trong đời; Hàn Lập ăn ngay.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2433
+    },
+    {
+      "name": "quái nhận đỏ",
+      "type": "phi đao",
+      "grade": "",
+      "effects": "Lưỡi nhỏ dài đỏ tạo huyết hoa; bị phá.",
+      "owner": "Thiên Tượng Tôn Giả",
+      "first_chapter": 2433
+    },
+    {
+      "name": "cự kiếm đen",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Gây bão cát đen.",
+      "owner": "hoàng bào lão giả",
+      "first_chapter": 2433
+    },
+    {
+      "name": "bảo tháp xanh",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Hóa cự sơn trấn áp.",
+      "owner": "hoàng bào lão giả",
+      "first_chapter": 2433
+    },
+    {
+      "name": "bát vu đen",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Chứa nam tử truyền thoại.",
+      "owner": "nam tử trong bát vu",
+      "first_chapter": 2434
+    },
+    {
+      "name": "ngọc phù nối thẳng tiên giới",
+      "type": "ngọc phù",
+      "grade": "",
+      "effects": "Bảo phù nối thẳng Tiên giới.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2434
+    },
+    {
+      "name": "trữ vật vòng tay trắng",
+      "type": "trữ vật",
+      "grade": "",
+      "effects": "Chứa Hạo Âm Chi Thạch.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Hạo Âm Chi Thạch",
+      "type": "tài liệu",
+      "grade": "",
+      "effects": "Tài liệu luyện Hạo Âm Hàn Phách Sơn.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Hạo Âm Hàn Phách Sơn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Một trong Nguyên Hợp Ngũ Cực Sơn, luyện thành.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Bắc Cực nguyên sơn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Núi cuối cùng cần tài liệu Bắc Cực nguyên tinh.",
+      "owner": "",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Nguyên Hợp Ngũ Cực Sơn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Bộ năm núi Hàn Lập luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Bắc Cực nguyên tinh",
+      "type": "tài liệu",
+      "grade": "",
+      "effects": "Tài liệu cho Bắc Cực nguyên sơn.",
+      "owner": "",
+      "first_chapter": 2435
+    },
+    {
+      "name": "phá giới tinh bàn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Giúp phân hồn phá giới trở về nhân giới.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2435
+    },
+    {
+      "name": "nguyên hồn đăng",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Nơi Hàn Lập bồi dưỡng phân hồn.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2435
+    },
+    {
+      "name": "tinh cầu xám trắng",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Thu tinh hồn tế luyện.",
+      "owner": "hắc bào đạo sĩ",
+      "first_chapter": 2435
+    },
+    {
+      "name": "ngọc giản (Lăng Ngọc Linh)",
+      "type": "ngọc giản",
+      "grade": "",
+      "effects": "",
+      "owner": "Lăng Ngọc Linh",
+      "first_chapter": 2436
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Chân Lân Lưu Ảnh Thuật",
+      "type": "thiên phú thần thông",
+      "levels": "",
+      "effects": "Ghi lại cảnh độ kiếp vào Lân phiến.",
+      "owner": "Long tộc",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Ngũ Nhạc Huyền Công",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "",
+      "owner": "Phong Nguyệt Chân Quân",
+      "first_chapter": 2432
+    },
+    {
+      "name": "La Hán Kim Thân",
+      "type": "thần thông Phật môn",
+      "levels": "gần đại thành",
+      "effects": "",
+      "owner": "Bát Nhã tán nhân",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Hóa Mộc Vi Linh",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Biến cây thành cự nhân.",
+      "owner": "Thiên Tượng Tôn Giả",
+      "first_chapter": 2433
+    },
+    {
+      "name": "Luyện Thần Thuật",
+      "type": "công pháp",
+      "levels": "tầng thứ ba",
+      "effects": "Pháp tăng thần thức, có tai họa ngầm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2434
+    },
+    {
+      "name": "Hàn Phách Thần Thông",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "",
+      "owner": "Bạch Quả Nhi",
+      "first_chapter": 2435
+    }
+  ],
+  "realms": [
+    {
+      "name": "Đại Thừa",
+      "path": "tu tiên",
+      "description": "Cảnh giới của các cường giả ở Linh giới.",
+      "first_chapter": 2432
+    },
+    {
+      "name": "Hóa Thần",
+      "path": "tu tiên",
+      "description": "Cảnh giới của Lăng Ngọc Linh sơ kỳ.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Nguyên Anh",
+      "path": "tu tiên",
+      "description": "Cao nhất nhân giới.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Trúc Cơ",
+      "path": "tu tiên",
+      "description": "Cảnh giới của hắc bào đạo sĩ.",
+      "first_chapter": 2435
+    },
+    {
+      "name": "Kết Đan",
+      "path": "tu tiên",
+      "description": "Cảnh giới tu sĩ ở Thiên Tinh Thành.",
+      "first_chapter": 2436
+    },
+    {
+      "name": "Chân Tiên",
+      "path": "tu tiên",
+      "description": "Cấp tiên giáng thế bị Hàn Lập chém.",
+      "first_chapter": 2432
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Đạo Quả Đại Hội",
+      "category": "xã hội",
+      "definition": "Đại hội Long tộc, tranh đoạt đạo bài đổi Quảng Linh Đạo Quả.",
+      "first_chapter": 2432
+    },
+    {
+      "term": "thiên kiếp phi thăng",
+      "category": "thuật ngữ",
+      "definition": "Kiếp nạn khi độ kiếp phi thăng.",
+      "first_chapter": 2432
+    },
+    {
+      "term": "Bạo Loạn Tinh Hải Thánh Địa",
+      "category": "địa lý",
+      "definition": "Thiên Tinh Thành.",
+      "first_chapter": 2436
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập đổi Lân phiến và Kim Tang Dịch lấy Chân Hồn Đan",
+      "type": "trao đổi",
+      "chapter_start": 2432,
+      "chapter_end": 2432,
+      "location": "Kim Sắc cự thuyền",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "bên trao đổi"
+        },
+        {
+          "name": "Kim trưởng lão",
+          "role": "bên trao đổi"
+        },
+        {
+          "name": "Phàn Bào Tử",
+          "role": "trung gian"
+        }
+      ],
+      "cause": "Long tộc cần Chân Hồn Đan",
+      "outcome": "Hàn Lập nhận Lân phiến và Kim Tang Dịch, đưa Chân Hồn Đan",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập xem thông tin cường giả Đại Thừa",
+      "type": "chuẩn bị",
+      "chapter_start": 2432,
+      "chapter_end": 2432,
+      "location": "sơn động",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "đọc ngọc giản"
+        }
+      ],
+      "cause": "Chuẩn bị Đạo Quả Đại Hội",
+      "outcome": "Nắm tin về Phong Nguyệt, Thiên Tước Tử, Bát Nhã",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "nửa tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập bị cự nhân cây phục kích",
+      "type": "chiến đấu",
+      "chapter_start": 2432,
+      "chapter_end": 2433,
+      "location": "rừng rậm",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "bị tấn công"
+        }
+      ],
+      "cause": "Đạo Quả Đại Hội bắt đầu",
+      "outcome": "Hàn Lập phá, tiếp tục trận với Thiên Tượng Tôn Giả",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "kiếm khí xanh, Ma thần ba đầu sáu tay",
+      "time_marker": "ba tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập chế phục Thiên Tượng Tôn Giả",
+      "type": "chiến đấu",
+      "chapter_start": 2433,
+      "chapter_end": 2433,
+      "location": "rừng rậm",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "thắng"
+        },
+        {
+          "name": "Thiên Tượng Tôn Giả",
+          "role": "thua"
+        }
+      ],
+      "cause": "Tranh đoạt đạo bài",
+      "outcome": "Tăng nhân giao ba ngân bài rồi rút lui",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "bình nhỏ xanh, xiềng xích, thanh nhận",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập giết cự trùng lấy ngân bài",
+      "type": "chiến đấu",
+      "chapter_start": 2433,
+      "chapter_end": 2433,
+      "location": "sa mạc đỏ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "đánh"
+        }
+      ],
+      "cause": "Lấy ngân bài",
+      "outcome": "Lấy một ngân bài",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "Ma thần ba đầu sáu tay",
+      "time_marker": "mấy ngày sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đối đầu hai tu sĩ trên biển",
+      "type": "chiến đấu",
+      "chapter_start": 2433,
+      "chapter_end": 2433,
+      "location": "biển",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "bên chính"
+        },
+        {
+          "name": "hoàng bào lão giả",
+          "role": "đối thủ"
+        },
+        {
+          "name": "hồng bào phụ nhân",
+          "role": "đối thủ"
+        }
+      ],
+      "cause": "Tranh đoạt đạo bài từ kim kình",
+      "outcome": "Trận bắt đầu, chưa phân thắng thua",
+      "consequences": [],
+      "winner": "",
+      "methods": "ba ngọn núi, bình nhỏ xanh",
+      "time_marker": "nửa tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập nhận và ăn Quảng Linh Đạo Quả",
+      "type": "nhận thưởng",
+      "chapter_start": 2433,
+      "chapter_end": 2433,
+      "location": "đạo đài",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "nhận"
+        },
+        {
+          "name": "Kim trưởng lão",
+          "role": "trao"
+        },
+        {
+          "name": "Phong trưởng lão",
+          "role": "trao hộp"
+        }
+      ],
+      "cause": "Nộp 108 đạo bài",
+      "outcome": "Hàn Lập ăn Quảng Linh Đạo Quả",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "một tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hiên Viên Kiệt đến Long Đảo",
+      "type": "xuất hiện",
+      "chapter_start": 2434,
+      "chapter_end": 2434,
+      "location": "đài cao",
+      "participants": [
+        {
+          "name": "Hiên Viên Kiệt",
+          "role": "khách"
+        }
+      ],
+      "cause": "",
+      "outcome": "Long tộc kinh ngạc",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Nhân tộc đổi thay trong 200 năm Hàn Lập bế quan",
+      "type": "biến cố",
+      "chapter_start": 2434,
+      "chapter_end": 2434,
+      "location": "Phong Nguyên đại lục",
+      "participants": [
+        {
+          "name": "Nhân tộc",
+          "role": "bên chính"
+        },
+        {
+          "name": "Băng phách tiên tử",
+          "role": "trở về"
+        }
+      ],
+      "cause": "Hàn Lập đưa công pháp bảo vật từ Thanh Nguyên Cung",
+      "outcome": "Nhân tộc và Yêu tộc cường thịnh",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hai trăm năm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập gặp nam tử trong bát vu",
+      "type": "thỏa thuận",
+      "chapter_start": 2434,
+      "chapter_end": 2434,
+      "location": "Ma giới phong ấn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "đồng ý"
+        },
+        {
+          "name": "nam tử trong bát vu",
+          "role": "trao"
+        }
+      ],
+      "cause": "Hàn Lập phát hiện thần thức hải có vấn đề",
+      "outcome": "Hàn Lập nhận Luyện Thần Thuật tầng ba và ngọc phù",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hai trăm năm sau nữa",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Bạch Quả Nhi dâng Hạo Âm Chi Thạch",
+      "type": "báo cáo",
+      "chapter_start": 2434,
+      "chapter_end": 2435,
+      "location": "Thanh Nguyên Cung",
+      "participants": [
+        {
+          "name": "Bạch Quả Nhi",
+          "role": "dâng"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "nhận"
+        }
+      ],
+      "cause": "Du lịch tìm tài liệu",
+      "outcome": "Hàn Lập luyện thành Hạo Âm Hàn Phách Sơn",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "ba trăm năm sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập giết hắc bào đạo sĩ",
+      "type": "chiến đấu",
+      "chapter_start": 2435,
+      "chapter_end": 2435,
+      "location": "biên giới Đại Tấn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "thắng"
+        },
+        {
+          "name": "hắc bào đạo sĩ",
+          "role": "thua"
+        }
+      ],
+      "cause": "Đạo sĩ định thu hồn",
+      "outcome": "Đạo sĩ chết, Hàn Lập sưu hồn",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "tia xanh",
+      "time_marker": "một năm sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập quan sát Đại Tấn nội loạn",
+      "type": "quan sát",
+      "chapter_start": 2435,
+      "chapter_end": 2436,
+      "location": "Đại Tấn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "quan sát"
+        }
+      ],
+      "cause": "",
+      "outcome": "Hàn Lập thấy chính tà chiến",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thu Côn Ngô Sơn",
+      "type": "thu vật",
+      "chapter_start": 2436,
+      "chapter_end": 2436,
+      "location": "Nam Cương Đại Tấn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "thu Côn Ngô Sơn"
+        }
+      ],
+      "cause": "",
+      "outcome": "Núi biến mất để lại hố lớn",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập gặp Lăng Ngọc Linh",
+      "type": "gặp gỡ",
+      "chapter_start": 2436,
+      "chapter_end": 2436,
+      "location": "Thiên Tinh Thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "khách"
+        },
+        {
+          "name": "Lăng Ngọc Linh",
+          "role": "chủ"
+        }
+      ],
+      "cause": "Hỏi tin cũ nhân",
+      "outcome": "Lăng nói tin Điền Cầm Nhi, Thạch Kiên, tông môn cũ",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Chân Hồn Đan",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Kim trưởng lão",
+      "chapter": 2432,
+      "note": "Trao đổi",
+      "quote": "ngửi một chút, trên mặt liền lộ ra vẻ thỏa mãn",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Lân phiến",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Kim trưởng lão",
+      "new_value": "Hàn Lập",
+      "chapter": 2432,
+      "note": "Trao đổi",
+      "quote": "Bên trong hiện ra bảy cái Lân phiến",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Tang Dịch vạn năm",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Kim trưởng lão",
+      "new_value": "Hàn Lập",
+      "chapter": 2432,
+      "note": "Trao đổi",
+      "quote": "một lọ Kim Tang Dịch vạn năm",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thiên Tượng Tôn Giả",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "giữ đạo bài",
+      "new_value": "nhận thua giao ba đạo bài, rời tranh đoạt",
+      "chapter": 2433,
+      "note": "",
+      "quote": "Dừng tay, bần tăng nhận thua",
+      "kind": "explicit"
+    },
+    {
+      "entity": "đạo bài",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Thiên Tượng Tôn Giả",
+      "new_value": "Hàn Lập",
+      "chapter": 2433,
+      "note": "Ba đạo bài",
+      "quote": "chỉ để lại tam chích ngân bài",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Quảng Linh Đạo Quả",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Long tộc",
+      "new_value": "Hàn Lập",
+      "chapter": 2433,
+      "note": "Hàn Lập ăn",
+      "quote": "liền một giọt không dư thừa tất cả đều nuốt vào trong bụng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "hấp thu Quảng Linh Đạo Quả",
+      "chapter": 2433,
+      "note": "",
+      "quote": "đưa vào trong miệng",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Long Đảo",
+      "new_value": "trở về Vô Nhai Hải",
+      "chapter": 2434,
+      "note": "",
+      "quote": "Hàn Lập thuận lợi quay trở về tới Nhân tộc Vô Nhai Hải",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Băng phách tiên tử",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa lão tổ",
+      "chapter": 2434,
+      "note": "",
+      "quote": "lấy Đại Thừa lão tổ thân phận bỗng nhiên quay trở về Nhân tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thanh Nguyên Cung",
+      "new_value": "Ma giới",
+      "chapter": 2434,
+      "note": "",
+      "quote": "lại tiến vào Ma giới Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hạo Âm Hàn Phách Sơn",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "chưa luyện",
+      "new_value": "luyện thành",
+      "chapter": 2435,
+      "note": "",
+      "quote": "Hạo Âm Hàn Phách Sơn rốt cục luyện thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Linh Giới",
+      "new_value": "nhân giới (phân hồn)",
+      "chapter": 2435,
+      "note": "",
+      "quote": "trở về nhân giới Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hắc bào đạo sĩ",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết",
+      "chapter": 2435,
+      "note": "",
+      "quote": "hừ cũng không hừ một tiếng trực tiếp xoay người tài ngã xuống đất",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Côn Ngô Sơn",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Hàn Lập",
+      "chapter": 2436,
+      "note": "Thu đi",
+      "quote": "Cả tòa cự sơn liền một cái mơ hồ trống rỗng không thấy",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Điền Cầm Nhi",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết vì độ kiếp thất bại",
+      "chapter": 2436,
+      "note": "",
+      "quote": "mạnh mẽ độ kiếp chưa mà biến thành tro bụi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thạch Kiên",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "chết đồng quy vu tận",
+      "chapter": 2436,
+      "note": "",
+      "quote": "đồng quy vu tận mà chết rồi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lăng Ngọc Linh",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hóa Thần sơ kỳ",
+      "chapter": 2436,
+      "note": "",
+      "quote": "duy nhất Hóa Thần sơ kỳ tu sĩ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thiên Tượng Tôn Giả",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Phong Nguyên (khu tranh đoạt)",
+      "new_value": "rời khu tranh đoạt bằng quang trận ngũ sắc",
+      "chapter": 2433,
+      "note": "Rời cuộc tranh đoạt",
+      "quote": "một tòa ngũ sắc quang trận trống rỗng hiện lên mà ra",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bình nhỏ xanh",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Hàn Lập (thu lại sau khi bắt Thiên Tượng Tôn Giả)",
+      "chapter": 2433,
+      "note": "Thu bình nhỏ về",
+      "quote": "một cái màu xanh biếc bình nhỏ từ trên cao từ từ rơi xuống xuống",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bình thường",
+      "new_value": "thần thức hải có tai họa ngầm do Luyện Thần Thuật",
+      "chapter": 2434,
+      "note": "Kim trưởng lão phát hiện",
+      "quote": "căn cơ cũng đã tai hoạ ngầm trùng điệp",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Long Đảo",
+      "new_value": "Thanh Nguyên Cung, mật thất bế quan hai trăm năm",
+      "chapter": 2434,
+      "note": "Bế quan",
+      "quote": "tiến vào cấm chế trùng điệp mật thất trung bắt đầu bế quan không ra",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọc phù nối thẳng tiên giới",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "nam tử trong bát vu",
+      "new_value": "Hàn Lập",
+      "chapter": 2434,
+      "note": "Nhận ngọc phù đổi điều kiện",
+      "quote": "Đây là ta kia trương có thể nối thẳng tiên giới bảo phù",
+      "kind": "explicit"
+    },
+    {
+      "entity": "trữ vật vòng tay trắng",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch Quả Nhi",
+      "new_value": "Hàn Lập",
+      "chapter": 2434,
+      "note": "Bạch Quả Nhi dâng lên",
+      "quote": "lại lấy ra một quả trắng mịt mờ trữ vật vòng tay",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hạo Âm Chi Thạch",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch Quả Nhi",
+      "new_value": "Hàn Lập",
+      "chapter": 2434,
+      "note": "Giao qua vòng tay",
+      "quote": "tìm tìm được rồi nhiều như vậy hạo âm chi thạch",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Đại Thừa (bản thể)",
+      "new_value": "phân hồn ở nhân giới gần Nguyên Anh đỉnh phong",
+      "chapter": 2435,
+      "note": "Phân hồn hạ giới",
+      "quote": "gần như Nguyên Anh đỉnh phong vô địch tồn tại",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lăng Ngọc Linh",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "đứng đầu Tinh Cung, Bạo Loạn Tinh Hải",
+      "chapter": 2436,
+      "note": "Cung chủ Tinh Cung",
+      "quote": "Tinh Cung đứng đầu ‘ Lăng lão tổ ’",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Đại Tấn",
+      "new_value": "Thiên Tinh Thành, Bạo Loạn Tinh Hải",
+      "chapter": 2436,
+      "note": "Gặp Lăng Ngọc Linh",
+      "quote": "Hàn mỗ tới đúng lúc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lạc Vân Tông",
+      "entity_type": "faction",
+      "attribute": "status",
+      "old_value": "đại tông môn",
+      "new_value": "suy thành tam lưu tông môn",
+      "chapter": 2436,
+      "note": "Sau nhiều ngàn năm",
+      "quote": "thế nhưng biến thành Vân Mộng Sơn Mạch một cái tam lưu tông môn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hoàng Phong Cốc",
+      "entity_type": "faction",
+      "attribute": "status",
+      "old_value": "suy yếu",
+      "new_value": "hưng thịnh thành đại tông môn Thiên Nam",
+      "chapter": 2436,
+      "note": "Sau nhiều ngàn năm",
+      "quote": "trở thành rồi Thiên Nam không nhỏ một đại tông môn",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Bạch Quả Nhi",
+      "relation": "đệ tử",
+      "target": "Hàn Lập",
+      "start_chapter": 2434,
+      "end_chapter": null,
+      "note": "",
+      "quote": "môn hạ đệ tử",
+      "kind": "explicit"
+    },
+    {
+      "source": "Điền Cầm Nhi",
+      "relation": "đệ tử",
+      "target": "Hàn Lập",
+      "start_chapter": 2436,
+      "end_chapter": null,
+      "note": "",
+      "quote": "hắn năm đó đệ tử Điền Cầm Nhi",
+      "kind": "explicit"
+    },
+    {
+      "source": "Thạch Kiên",
+      "relation": "đệ tử",
+      "target": "Đại Diễn Thần Quân",
+      "start_chapter": 2436,
+      "end_chapter": null,
+      "note": "",
+      "quote": "thừa kế Đại Diễn Thần Quân đạo thống",
+      "kind": "inferred"
+    },
+    {
+      "source": "Kim trưởng lão",
+      "relation": "thành viên",
+      "target": "Chân Long tộc",
+      "start_chapter": 2432,
+      "end_chapter": null,
+      "note": "Đại trưởng lão",
+      "quote": "Đại trưởng lão Chân Long tộc",
+      "kind": "explicit"
+    },
+    {
+      "source": "Lăng Ngọc Linh",
+      "relation": "thành viên",
+      "target": "Tinh Cung",
+      "start_chapter": 2436,
+      "end_chapter": null,
+      "note": "đứng đầu",
+      "quote": "Tinh Cung đứng đầu",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Tai họa ngầm thần thức của Hàn Lập",
+      "type": "bí ẩn",
+      "description": "Thần niệm vượt cực hạn, căn cơ có tai họa, có thể mất mạng sau vài trăm năm.",
+      "opened_chapter": 2434,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Tìm Bắc Cực nguyên tinh để luyện Bắc Cực nguyên sơn",
+      "type": "mục tiêu",
+      "description": "Còn thiếu tài liệu cuối.",
+      "opened_chapter": 2435,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Tìm tin Thiên Nam và người cũ ở nhân giới",
+      "type": "mục tiêu",
+      "description": "Hàn Lập muốn biết tin người xưa.",
+      "opened_chapter": 2435,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
 }

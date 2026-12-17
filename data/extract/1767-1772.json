@@ -1,155 +1,1676 @@
 {
   "batch": "1767-1772",
   "chapters": [
-    {"seq": 1767, "title": "Thương nghị lúc đêm tối", "summary": "Lũng gia lão tổ hẹn Hàn Lập đến Vạn Linh Điện sau đại điển. Hiểu Phong Tiên Tử giao điển tịch Chân Linh chi huyết và lại mời Hàn Lập vào Cốc gia nhưng bị từ chối. Đêm đó Hàn Lập gặp Lũng gia lão tổ, Huy trưởng lão, thiếu nữ Diệp gia, nam tử Lâm gia và Thiên Thu Thánh nữ; Lũng gia lão tổ nói muốn xâm nhập Ma giới khi ma kiếp bộc phát.", "key_points": ["Lũng gia lão tổ nhắc việc liên quan Đại Thừa và Ma Kiếp", "Hiểu Phong Tiên Tử giao điển tịch Chân Linh chi huyết", "Năm tu sĩ Hợp Thể trung kỳ trở lên họp trong thiên điện", "Thiên Thu Thánh nữ là Khí Linh tộc, bản thể là bảo vật của Tham Thiên Chân Nhân"], "time_marker": "buổi tối sau Chân Linh Đại Điển"},
-    {"seq": 1768, "title": "Tẩy Linh Trì cùng Tịnh Linh Liên", "summary": "Thiên Thu Thánh nữ dùng Ngụy Ma Châu biến khí tức thành giống Cổ Ma để chứng minh có thể lén vào Ma giới. Lũng gia lão tổ nêu Tẩy Linh Trì và Tịnh Linh Liên là cơ duyên tiến giai Đại Thừa; Thánh nữ giải thích hai vật này tiến hóa thành Hóa Tiên Trì và Thất Khiếu Nhất Khí Liên.", "key_points": ["Thiên Thu nuốt Ngụy Ma Châu, toát ra chân ma khí giống Cổ Ma", "Lũng gia lão tổ đoán Hàn Lập tu ma công đỉnh giai", "Tẩy Linh Trì và Tịnh Linh Liên nằm trong Ma giới, tin do một vị Linh Vương tiết lộ"], "time_marker": ""},
-    {"seq": 1769, "title": "Ma giới chi ước", "summary": "Ba người Hàn Lập, Lâm gia nam tử, Diệp gia thiếu nữ cân nhắc lời mời; Lâm gia nam tử nhận lời có điều kiện, Diệp tiên tử và Hàn Lập chưa trả lời chắc. Sau khi ba người đi, Thiên Thu và Lũng gia lão tổ bàn riêng về việc mời Hàn Lập.", "key_points": ["Thời cơ vào Ma giới là mấy chục năm sau khi ma kiếp bộc phát", "Phải giữ bí mật và trả lời cuối cùng trước ma kiếp", "Lũng gia lão tổ đã thử và thấy Hàn Lập mạnh hơn Huy trưởng lão", "Hàn Lập nói mấy trăm năm tới có việc trọng yếu"], "time_marker": ""},
-    {"seq": 1770, "title": "Trăm năm trôi qua", "summary": "Hàn Lập tính toán tiến giai Hợp Thể hậu kỳ trước ma kiếp vì mối thù với Nguyên Sát Thánh Tổ. Hắn cùng Bạch Quả Nhi rời đi, du ngoạn Tam Hoàng Thất Yêu tìm một người. Hai trăm năm sau Vạn Bảo đại hội, Linh hoàng mới xuất hiện và có Ngàn năm minh ước.", "key_points": ["Hàn Lập tìm một người (ngụ ý thân nhân) ở Linh giới", "Mối thù với Nguyên Sát Thánh Tổ khiến Hàn Lập do dự đi Ma giới", "Linh hoàng mới là nữ tu Hợp Thể trung kỳ", "Thánh Đảo tuyên bố Ngàn năm minh ước giữa Nhân Yêu và các tộc"], "time_marker": "hai mươi năm, rồi hai trăm năm sau Vạn Bảo đại hội"},
-    {"seq": 1771, "title": "Bạch Quả Nhi cùng giao dịch", "summary": "Tin ma kiếp lan trong giới tu sĩ, các thế lực chuẩn bị luyện thể sĩ và linh cụ. Bạch Quả Nhi, nay Kết Đan trung kỳ, vào Thiên Uyên Thành và giao dịch với Tần Tố Nhi của Thiên Hồ Tộc để lấy tài liệu cho Hàn Lập.", "key_points": ["Phàm nhân và tu sĩ chuẩn bị đối phó ma kiếp", "Bạch Quả Nhi có đặc quyền ra vào Thiên Uyên Thành", "Tần Tố Nhi đích thân mang tài liệu đến giao dịch"], "time_marker": "hơn trăm năm sau, hai trăm năm kể từ Vạn Bảo đại hội"},
-    {"seq": 1772, "title": "Tiểu thế giới trong lòng núi", "summary": "Bạch Quả Nhi về động phủ gặp Hải Đại Thiếu, rồi dâng yêu đan cho Hàn Lập (pháp thân ở tiểu thế giới). Hàn Lập thông báo bế quan sinh tử và phong ấn nơi đây; bản tôn ngồi luyện chế trong lầu các bạch ngọc.", "key_points": ["Hải Đại Thiếu là Kết Đan, Khí Linh Tử Kết Đan đại thành", "Hàn Lập đủ tài liệu Yêu tộc, bế quan mấy chục đến hai ba trăm năm", "Động phủ có tiểu thế giới trong lòng núi bị sương ngũ sắc bao phủ"], "time_marker": "hai tháng sau"}
+    {
+      "seq": 1767,
+      "title": "Thương nghị lúc đêm tối",
+      "summary": "Lũng gia lão tổ hẹn Hàn Lập đến Vạn Linh Điện sau đại điển. Hiểu Phong Tiên Tử giao điển tịch Chân Linh chi huyết và lại mời Hàn Lập vào Cốc gia nhưng bị từ chối. Đêm đó Hàn Lập gặp Lũng gia lão tổ, Huy trưởng lão, thiếu nữ Diệp gia, nam tử Lâm gia và Thiên Thu Thánh nữ; Lũng gia lão tổ nói muốn xâm nhập Ma giới khi ma kiếp bộc phát.",
+      "key_points": [
+        "Lũng gia lão tổ nhắc việc liên quan Đại Thừa và Ma Kiếp",
+        "Hiểu Phong Tiên Tử giao điển tịch Chân Linh chi huyết",
+        "Năm tu sĩ Hợp Thể trung kỳ trở lên họp trong thiên điện",
+        "Thiên Thu Thánh nữ là Khí Linh tộc, bản thể là bảo vật của Tham Thiên Chân Nhân"
+      ],
+      "time_marker": "buổi tối sau Chân Linh Đại Điển"
+    },
+    {
+      "seq": 1768,
+      "title": "Tẩy Linh Trì cùng Tịnh Linh Liên",
+      "summary": "Thiên Thu Thánh nữ dùng Ngụy Ma Châu biến khí tức thành giống Cổ Ma để chứng minh có thể lén vào Ma giới. Lũng gia lão tổ nêu Tẩy Linh Trì và Tịnh Linh Liên là cơ duyên tiến giai Đại Thừa; Thánh nữ giải thích hai vật này tiến hóa thành Hóa Tiên Trì và Thất Khiếu Nhất Khí Liên.",
+      "key_points": [
+        "Thiên Thu nuốt Ngụy Ma Châu, toát ra chân ma khí giống Cổ Ma",
+        "Lũng gia lão tổ đoán Hàn Lập tu ma công đỉnh giai",
+        "Tẩy Linh Trì và Tịnh Linh Liên nằm trong Ma giới, tin do một vị Linh Vương tiết lộ"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1769,
+      "title": "Ma giới chi ước",
+      "summary": "Ba người Hàn Lập, Lâm gia nam tử, Diệp gia thiếu nữ cân nhắc lời mời; Lâm gia nam tử nhận lời có điều kiện, Diệp tiên tử và Hàn Lập chưa trả lời chắc. Sau khi ba người đi, Thiên Thu và Lũng gia lão tổ bàn riêng về việc mời Hàn Lập.",
+      "key_points": [
+        "Thời cơ vào Ma giới là mấy chục năm sau khi ma kiếp bộc phát",
+        "Phải giữ bí mật và trả lời cuối cùng trước ma kiếp",
+        "Lũng gia lão tổ đã thử và thấy Hàn Lập mạnh hơn Huy trưởng lão",
+        "Hàn Lập nói mấy trăm năm tới có việc trọng yếu"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1770,
+      "title": "Trăm năm trôi qua",
+      "summary": "Hàn Lập tính toán tiến giai Hợp Thể hậu kỳ trước ma kiếp vì mối thù với Nguyên Sát Thánh Tổ. Hắn cùng Bạch Quả Nhi rời đi, du ngoạn Tam Hoàng Thất Yêu tìm một người. Hai trăm năm sau Vạn Bảo đại hội, Linh hoàng mới xuất hiện và có Ngàn năm minh ước.",
+      "key_points": [
+        "Hàn Lập tìm một người (ngụ ý thân nhân) ở Linh giới",
+        "Mối thù với Nguyên Sát Thánh Tổ khiến Hàn Lập do dự đi Ma giới",
+        "Linh hoàng mới là nữ tu Hợp Thể trung kỳ",
+        "Thánh Đảo tuyên bố Ngàn năm minh ước giữa Nhân Yêu và các tộc"
+      ],
+      "time_marker": "hai mươi năm, rồi hai trăm năm sau Vạn Bảo đại hội"
+    },
+    {
+      "seq": 1771,
+      "title": "Bạch Quả Nhi cùng giao dịch",
+      "summary": "Tin ma kiếp lan trong giới tu sĩ, các thế lực chuẩn bị luyện thể sĩ và linh cụ. Bạch Quả Nhi, nay Kết Đan trung kỳ, vào Thiên Uyên Thành và giao dịch với Tần Tố Nhi của Thiên Hồ Tộc để lấy tài liệu cho Hàn Lập.",
+      "key_points": [
+        "Phàm nhân và tu sĩ chuẩn bị đối phó ma kiếp",
+        "Bạch Quả Nhi có đặc quyền ra vào Thiên Uyên Thành",
+        "Tần Tố Nhi đích thân mang tài liệu đến giao dịch"
+      ],
+      "time_marker": "hơn trăm năm sau, hai trăm năm kể từ Vạn Bảo đại hội"
+    },
+    {
+      "seq": 1772,
+      "title": "Tiểu thế giới trong lòng núi",
+      "summary": "Bạch Quả Nhi về động phủ gặp Hải Đại Thiếu, rồi dâng yêu đan cho Hàn Lập (pháp thân ở tiểu thế giới). Hàn Lập thông báo bế quan sinh tử và phong ấn nơi đây; bản tôn ngồi luyện chế trong lầu các bạch ngọc.",
+      "key_points": [
+        "Hải Đại Thiếu là Kết Đan, Khí Linh Tử Kết Đan đại thành",
+        "Hàn Lập đủ tài liệu Yêu tộc, bế quan mấy chục đến hai ba trăm năm",
+        "Động phủ có tiểu thế giới trong lòng núi bị sương ngũ sắc bao phủ"
+      ],
+      "time_marker": "hai tháng sau"
+    }
   ],
-  "boundary": {"opens_mid_scene": true, "opening_note": "Mở giữa Chân Linh Đại Điển: Lũng gia lão tổ truyền âm hẹn Hàn Lập đến Vạn Linh Điện sau khi Hàn Lập vừa hỏi về Thánh Đảo.", "ends_mid_scene": true, "ending_note": "Hàn Lập đang ngồi luyện chế một chất lỏng ngũ sắc trong cự đỉnh vàng trong lầu các bạch ngọc, sau khi bắt đầu bế quan."},
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Mở giữa Chân Linh Đại Điển: Lũng gia lão tổ truyền âm hẹn Hàn Lập đến Vạn Linh Điện sau khi Hàn Lập vừa hỏi về Thánh Đảo.",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập đang ngồi luyện chế một chất lỏng ngũ sắc trong cự đỉnh vàng trong lầu các bạch ngọc, sau khi bắt đầu bế quan."
+  },
   "characters": [
-    {"name": "Hàn Lập", "aliases": ["Hàn đạo hữu", "Hàn mỗ", "Hàn tiền bối", "sư tôn"], "gender": "nam", "race": "Nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "trấn định, cẩn thận", "description": "Tu sĩ Hợp Thể sơ kỳ, tán tu, có đệ nhị hóa thân, Pháp Tướng Kim Thân, đệ nhị Nguyên Anh; thầy của Bạch Quả Nhi, Hải Đại Thiếu, Khí Linh Tử.", "identity_hints": ["tán tu Hợp Thể sơ kỳ", "có kim thân pháp tướng giống Cổ Ma", "kết thù với Nguyên Sát Thánh Tổ", "đã tỷ thí với Lũng gia lão tổ"], "named": true, "first_chapter": 1767},
-    {"name": "Lũng gia lão tổ", "aliases": ["Lũng Gia Lão Tổ", "Lũng huynh", "Lũng lão quái", "Lũng mỗ"], "gender": "nam", "race": "Nhân tộc", "origin": "Lũng gia", "age_note": "", "appearance": "", "personality": "", "description": "Lão tổ Lũng gia, tu sĩ Hợp Thể hậu kỳ, khởi xướng kế hoạch xâm nhập Ma giới tìm Tẩy Linh Trì.", "identity_hints": ["lão tổ Lũng gia", "hợp tác với Khí Linh Tộc", "hậu kỳ Hợp Thể"], "named": true, "first_chapter": 1767},
-    {"name": "Huy trưởng lão", "aliases": ["tu sĩ họ Huy", "hắc bào nam tử", "Huy huynh"], "gender": "nam", "race": "Nhân tộc", "origin": "Lũng gia", "age_note": "", "appearance": "áo choàng đen", "personality": "", "description": "Trưởng lão Lũng gia, tu vi Hợp Thể, biết trước kế hoạch, sẽ đi Ma giới cùng Lũng gia lão tổ.", "identity_hints": ["trưởng lão Lũng gia", "áo bào đen"], "named": true, "first_chapter": 1767},
-    {"name": "Diệp tiên tử", "aliases": ["võ y thiếu nữ", "thiếu nữ Diệp gia", "Diệp gia thiếu nữ"], "gender": "nữ", "race": "Nhân tộc", "origin": "Diệp gia", "age_note": "", "appearance": "thiếu nữ mặc võ y", "personality": "", "description": "Tu sĩ Hợp Thể trung kỳ trở lên của Diệp gia, có huyết thống Thiên Phượng, từng là ký danh đệ tử của Mạc Giản Ly.", "identity_hints": ["Diệp gia", "huyết thống Thiên Phượng", "ký danh đệ tử Mạc tiền bối"], "named": false, "first_chapter": 1767},
-    {"name": "Lâm gia nam tử tóc dài", "aliases": ["nam tử tóc dài", "Lâm huynh", "thái thượng trưởng lão Lâm gia"], "gender": "nam", "race": "Nhân tộc", "origin": "Lâm gia", "age_note": "", "appearance": "tóc dài, đầu đội vòng bạc", "personality": "nóng tính, thận trọng", "description": "Thái thượng trưởng lão Lâm gia, tu vi Hợp Thể, từng tham dự Vạn Bảo đại hội, nhận lời đi Ma giới có điều kiện.", "identity_hints": ["Lâm gia", "vòng bạc trên đầu", "tóc dài"], "named": false, "first_chapter": 1767},
-    {"name": "Thiên Thu Thánh nữ", "aliases": ["Thiên Thu", "Thánh nữ Linh Tộc", "hoàng y thiếu nữ", "Thiên Thu đạo hữu"], "gender": "nữ", "race": "Khí Linh Tộc", "origin": "Linh Tộc", "age_note": "", "appearance": "thiếu nữ áo vàng, bản thể là chiếc gương đồng màu vàng", "personality": "", "description": "Thánh nữ Khí Linh Tộc, liên minh sứ giả của Linh Tộc, tồn tại Hợp Thể hậu kỳ, bản thể là bảo vật của Tham Thiên Chân Nhân.", "identity_hints": ["xuất hiện ở Vạn Bảo đại hội", "bản thể gương đồng vàng", "sứ giả liên minh"], "named": true, "first_chapter": 1767},
-    {"name": "Hiểu Phong Tiên Tử", "aliases": ["Hiểu Phong tiên tử"], "gender": "nữ", "race": "Nhân tộc", "origin": "Cốc gia", "age_note": "", "appearance": "", "personality": "", "description": "Chi chủ Cốc gia, giao điển tịch Chân Linh chi huyết cho Hàn Lập và mời hắn gia nhập Cốc gia.", "identity_hints": ["Cốc gia chi chủ"], "named": true, "first_chapter": 1767},
-    {"name": "Tiêu trưởng lão", "aliases": [], "gender": "", "race": "Nhân tộc", "origin": "Cốc gia", "age_note": "", "appearance": "", "personality": "", "description": "Cùng Hiểu Phong tiên tử đến thăm Hàn Lập sáng hôm sau, thấy lầu các trống.", "identity_hints": ["đi cùng Hiểu Phong tiên tử"], "named": true, "first_chapter": 1770},
-    {"name": "Mạc Giản Ly", "aliases": ["Mạc tiền bối"], "gender": "nam", "race": "Nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Tu sĩ Đại Thừa duy nhất của Nhân tộc, từng tiềm nhập Ma giới và bị thương nặng trở về.", "identity_hints": ["Đại Thừa duy nhất của Nhân tộc"], "named": true, "first_chapter": 1768},
-    {"name": "Tham Thiên Chân Nhân", "aliases": [], "gender": "", "race": "Linh Tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Tồn tại Đại Thừa thời thượng cổ bố trí Thâm Uyên Thành, chủ cũ của bản thể Thiên Thu (chỉ được nhắc đến).", "identity_hints": ["Đại Thừa thượng cổ", "bố trí Thâm Uyên Thành"], "named": true, "first_chapter": 1767},
-    {"name": "Thiên Nguyên Thánh Hoàng", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Hậu Kỳ Đại Thừa tu sĩ cùng Thiên Thu thương nghị liên minh trên Thánh đảo (chỉ được nhắc đến).", "identity_hints": ["Đại Thừa hậu kỳ", "Thánh đảo"], "named": true, "first_chapter": 1767},
-    {"name": "Huyền Vũ Bá Hoàng", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Hậu Kỳ Đại Thừa tu sĩ cùng thương nghị liên minh trên Thánh đảo (chỉ được nhắc đến).", "identity_hints": ["Đại Thừa hậu kỳ", "Thánh đảo"], "named": true, "first_chapter": 1767},
-    {"name": "Linh Vương của Linh tộc", "aliases": ["Linh Vương đại nhân"], "gender": "", "race": "Linh Tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Một vị Linh Vương chưa rõ tên, từng thấy Tẩy Linh Trì ở Ma giới nhưng bị thương chạy về (chỉ được nhắc đến).", "identity_hints": ["Linh Vương", "tiết lộ vị trí Linh Trì"], "named": false, "first_chapter": 1768},
-    {"name": "Phong Gia huynh đệ", "aliases": [], "gender": "nam", "race": "Nhân tộc", "origin": "Phong gia", "age_note": "", "appearance": "", "personality": "", "description": "Hai huynh đệ Phong gia, liên thủ thần thông không kém trung giai nhưng bí thuật bị hạn chế; không được mời (chỉ được nhắc đến).", "identity_hints": ["Phong gia", "huynh đệ liên thủ"], "named": true, "first_chapter": 1767},
-    {"name": "Nguyên Sát Thánh Tổ", "aliases": ["Ma Tổ"], "gender": "", "race": "Cổ Ma", "origin": "Ma giới", "age_note": "", "appearance": "", "personality": "", "description": "Thánh Tổ Cổ Ma có đại thù với Hàn Lập, phân niệm bị hủy ở Nhân giới (chỉ được nhắc đến).", "identity_hints": ["Cổ Ma Thánh Tổ", "kết thù với Hàn Lập"], "named": true, "first_chapter": 1770},
-    {"name": "Thanh Nguyên Tử", "aliases": [], "gender": "", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Người có ước định với Hàn Lập liên quan tìm Minh Hà Thần Nhũ (chỉ được nhắc đến).", "identity_hints": ["ước định với Hàn Lập"], "named": true, "first_chapter": 1770},
-    {"name": "Bạch Quả Nhi", "aliases": ["Quả Nhi", "Bạch tiên tử", "ngân cẩm y thiếu nữ"], "gender": "nữ", "race": "Nhân tộc", "origin": "Linh giới", "age_note": "mười sáu mười bảy tuổi khi 200 năm sau", "appearance": "mặt tròn, mắt đen nhánh, da trắng hồng", "personality": "lanh lợi", "description": "Đệ tử ký danh của Hàn Lập, có hàn độc trong người, Trúc Cơ rồi Kết Đan trung kỳ nhờ linh dược của Hàn Lập.", "identity_hints": ["đệ tử ký danh của Hàn Lập", "hàn độc", "tổ mẫu nhắc tổ phụ"], "named": true, "first_chapter": 1770},
-    {"name": "Băng Phượng", "aliases": ["Băng sư cô", "Băng Phượng sư cô"], "gender": "nữ", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Được Hàn Lập để lại trong động phủ chỉ điểm các đệ tử; giữ đan dược linh thạch cho họ.", "identity_hints": ["sư cô của đệ tử Hàn Lập", "ở động phủ"], "named": true, "first_chapter": 1770},
-    {"name": "Hải Đại Thiếu", "aliases": ["Hải sư huynh", "Bổn Đại Thiếu"], "gender": "nam", "race": "Nhân tộc", "origin": "", "age_note": "chừng tam tuần", "appearance": "nho sinh áo vàng, tuấn mỹ", "personality": "hài hước", "description": "Đệ tử của Hàn Lập, Kết Đan, pháp thể song tu, giả làm luyện thể sĩ ở Thiên Uyên Thành.", "identity_hints": ["đệ tử Hàn Lập", "ở Thiên Uyên Thành", "pháp thể song tu"], "named": true, "first_chapter": 1770},
-    {"name": "Khí Linh Tử", "aliases": ["Khí Linh Tử sư huynh", "Khí Linh Tử sư đệ"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Đệ tử của Hàn Lập, Kết Đan đại thành chuẩn bị ngưng Nguyên Anh, tiến giai rất nhanh (không xuất hiện trực tiếp).", "identity_hints": ["đệ tử Hàn Lập", "ở Thiên Uyên Thành"], "named": true, "first_chapter": 1772},
-    {"name": "Tần Tố Nhi", "aliases": ["Tần Tố nhi", "Tần tiền bối"], "gender": "nữ", "race": "Thiên Hồ Tộc", "origin": "Yêu tộc", "age_note": "", "appearance": "ẩn trong hắc khí", "personality": "", "description": "Nữ yêu của Thiên Hồ Tộc, có ước định giao dịch lớn với Hàn Lập, tự mình mang tài liệu đến.", "identity_hints": ["Thiên Hồ Tộc", "giao dịch tài liệu"], "named": true, "first_chapter": 1771},
-    {"name": "Hồ lão đệ", "aliases": ["Hồ huynh đệ", "hắc giáp đại hán"], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "giáp đen", "personality": "", "description": "Giáp sĩ giữ thành mới vào Thiên Uyên Thành, từng mua được Tử Kim Thiết.", "identity_hints": ["giáp sĩ Thiên Uyên Thành"], "named": true, "first_chapter": 1771},
-    {"name": "giáp sĩ cao gầy", "aliases": [], "gender": "nam", "race": "", "origin": "", "age_note": "", "appearance": "cao gầy", "personality": "", "description": "Giáp sĩ giữ thành Thiên Uyên giải thích cho Hồ lão đệ.", "identity_hints": ["giáp sĩ Thiên Uyên Thành"], "named": false, "first_chapter": 1771},
-    {"name": "Linh hoàng mới của Nhân tộc", "aliases": ["Linh hoàng mới"], "gender": "nữ", "race": "Nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Nữ tu thần bí Hợp Thể trung kỳ đoạt Linh hoàng chi vị trong Đại Bỉ, đánh bại mười một tu sĩ.", "identity_hints": ["nữ tu thần bí", "Hợp Thể trung kỳ"], "named": false, "first_chapter": 1770},
-    {"name": "Linh hoàng tiền nhiệm", "aliases": ["Linh hoàng"], "gender": "", "race": "Nhân tộc", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Linh hoàng cũ đã ngã xuống khiến Thiên Linh Cảnh hỗn loạn (chỉ được nhắc đến).", "identity_hints": ["đã ngã xuống"], "named": false, "first_chapter": 1770},
-    {"name": "người Hàn Lập tìm kiếm", "aliases": ["thân nhân của Hàn Lập"], "gender": "nữ", "race": "", "origin": "", "age_note": "", "appearance": "", "personality": "", "description": "Một người (nữ, gọi là nàng) Hàn Lập đi hỏi thăm khắp nhân yêu hai tộc, ngụ ý có thể phi thăng Linh giới (chỉ được nhắc đến).", "identity_hints": ["Hàn Lập tìm trong gần trăm năm", "không tìm thấy"], "named": false, "first_chapter": 1770}
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn đạo hữu",
+        "Hàn mỗ",
+        "Hàn tiền bối",
+        "sư tôn"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "trấn định, cẩn thận",
+      "description": "Tu sĩ Hợp Thể sơ kỳ, tán tu, có đệ nhị hóa thân, Pháp Tướng Kim Thân, đệ nhị Nguyên Anh; thầy của Bạch Quả Nhi, Hải Đại Thiếu, Khí Linh Tử.",
+      "identity_hints": [
+        "tán tu Hợp Thể sơ kỳ",
+        "có kim thân pháp tướng giống Cổ Ma",
+        "kết thù với Nguyên Sát Thánh Tổ",
+        "đã tỷ thí với Lũng gia lão tổ"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Lũng gia lão tổ",
+      "aliases": [
+        "Lũng Gia Lão Tổ",
+        "Lũng huynh",
+        "Lũng lão quái",
+        "Lũng mỗ"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "Lũng gia",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão tổ Lũng gia, tu sĩ Hợp Thể hậu kỳ, khởi xướng kế hoạch xâm nhập Ma giới tìm Tẩy Linh Trì.",
+      "identity_hints": [
+        "lão tổ Lũng gia",
+        "hợp tác với Khí Linh Tộc",
+        "hậu kỳ Hợp Thể"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Huy trưởng lão",
+      "aliases": [
+        "tu sĩ họ Huy",
+        "hắc bào nam tử",
+        "Huy huynh"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "Lũng gia",
+      "age_note": "",
+      "appearance": "áo choàng đen",
+      "personality": "",
+      "description": "Trưởng lão Lũng gia, tu vi Hợp Thể, biết trước kế hoạch, sẽ đi Ma giới cùng Lũng gia lão tổ.",
+      "identity_hints": [
+        "trưởng lão Lũng gia",
+        "áo bào đen"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Diệp tiên tử",
+      "aliases": [
+        "võ y thiếu nữ",
+        "thiếu nữ Diệp gia",
+        "Diệp gia thiếu nữ"
+      ],
+      "gender": "nữ",
+      "race": "Nhân tộc",
+      "origin": "Diệp gia",
+      "age_note": "",
+      "appearance": "thiếu nữ mặc võ y",
+      "personality": "",
+      "description": "Tu sĩ Hợp Thể trung kỳ trở lên của Diệp gia, có huyết thống Thiên Phượng, từng là ký danh đệ tử của Mạc Giản Ly.",
+      "identity_hints": [
+        "Diệp gia",
+        "huyết thống Thiên Phượng",
+        "ký danh đệ tử Mạc tiền bối"
+      ],
+      "named": false,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Lâm gia nam tử tóc dài",
+      "aliases": [
+        "nam tử tóc dài",
+        "Lâm huynh",
+        "thái thượng trưởng lão Lâm gia"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "Lâm gia",
+      "age_note": "",
+      "appearance": "tóc dài, đầu đội vòng bạc",
+      "personality": "nóng tính, thận trọng",
+      "description": "Thái thượng trưởng lão Lâm gia, tu vi Hợp Thể, từng tham dự Vạn Bảo đại hội, nhận lời đi Ma giới có điều kiện.",
+      "identity_hints": [
+        "Lâm gia",
+        "vòng bạc trên đầu",
+        "tóc dài"
+      ],
+      "named": false,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Thiên Thu Thánh nữ",
+      "aliases": [
+        "Thiên Thu",
+        "Thánh nữ Linh Tộc",
+        "hoàng y thiếu nữ",
+        "Thiên Thu đạo hữu"
+      ],
+      "gender": "nữ",
+      "race": "Khí Linh Tộc",
+      "origin": "Linh Tộc",
+      "age_note": "",
+      "appearance": "thiếu nữ áo vàng, bản thể là chiếc gương đồng màu vàng",
+      "personality": "",
+      "description": "Thánh nữ Khí Linh Tộc, liên minh sứ giả của Linh Tộc, tồn tại Hợp Thể hậu kỳ, bản thể là bảo vật của Tham Thiên Chân Nhân.",
+      "identity_hints": [
+        "xuất hiện ở Vạn Bảo đại hội",
+        "bản thể gương đồng vàng",
+        "sứ giả liên minh"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Hiểu Phong Tiên Tử",
+      "aliases": [
+        "Hiểu Phong tiên tử"
+      ],
+      "gender": "nữ",
+      "race": "Nhân tộc",
+      "origin": "Cốc gia",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chi chủ Cốc gia, giao điển tịch Chân Linh chi huyết cho Hàn Lập và mời hắn gia nhập Cốc gia.",
+      "identity_hints": [
+        "Cốc gia chi chủ"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Tiêu trưởng lão",
+      "aliases": [],
+      "gender": "",
+      "race": "Nhân tộc",
+      "origin": "Cốc gia",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cùng Hiểu Phong tiên tử đến thăm Hàn Lập sáng hôm sau, thấy lầu các trống.",
+      "identity_hints": [
+        "đi cùng Hiểu Phong tiên tử"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Mạc Giản Ly",
+      "aliases": [
+        "Mạc tiền bối"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tu sĩ Đại Thừa duy nhất của Nhân tộc, từng tiềm nhập Ma giới và bị thương nặng trở về.",
+      "identity_hints": [
+        "Đại Thừa duy nhất của Nhân tộc"
+      ],
+      "named": true,
+      "first_chapter": 1768
+    },
+    {
+      "name": "Tham Thiên Chân Nhân",
+      "aliases": [],
+      "gender": "",
+      "race": "Linh Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tồn tại Đại Thừa thời thượng cổ bố trí Thâm Uyên Thành, chủ cũ của bản thể Thiên Thu (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Đại Thừa thượng cổ",
+        "bố trí Thâm Uyên Thành"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Thiên Nguyên Thánh Hoàng",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Hậu Kỳ Đại Thừa tu sĩ cùng Thiên Thu thương nghị liên minh trên Thánh đảo (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Đại Thừa hậu kỳ",
+        "Thánh đảo"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Huyền Vũ Bá Hoàng",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Hậu Kỳ Đại Thừa tu sĩ cùng thương nghị liên minh trên Thánh đảo (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Đại Thừa hậu kỳ",
+        "Thánh đảo"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Linh Vương của Linh tộc",
+      "aliases": [
+        "Linh Vương đại nhân"
+      ],
+      "gender": "",
+      "race": "Linh Tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một vị Linh Vương chưa rõ tên, từng thấy Tẩy Linh Trì ở Ma giới nhưng bị thương chạy về (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Linh Vương",
+        "tiết lộ vị trí Linh Trì"
+      ],
+      "named": false,
+      "first_chapter": 1768
+    },
+    {
+      "name": "Phong Gia huynh đệ",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "Phong gia",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Hai huynh đệ Phong gia, liên thủ thần thông không kém trung giai nhưng bí thuật bị hạn chế; không được mời (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Phong gia",
+        "huynh đệ liên thủ"
+      ],
+      "named": true,
+      "first_chapter": 1767
+    },
+    {
+      "name": "Nguyên Sát Thánh Tổ",
+      "aliases": [
+        "Ma Tổ"
+      ],
+      "gender": "",
+      "race": "Cổ Ma",
+      "origin": "Ma giới",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh Tổ Cổ Ma có đại thù với Hàn Lập, phân niệm bị hủy ở Nhân giới (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Cổ Ma Thánh Tổ",
+        "kết thù với Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Thanh Nguyên Tử",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người có ước định với Hàn Lập liên quan tìm Minh Hà Thần Nhũ (chỉ được nhắc đến).",
+      "identity_hints": [
+        "ước định với Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Bạch Quả Nhi",
+      "aliases": [
+        "Quả Nhi",
+        "Bạch tiên tử",
+        "ngân cẩm y thiếu nữ"
+      ],
+      "gender": "nữ",
+      "race": "Nhân tộc",
+      "origin": "Linh giới",
+      "age_note": "mười sáu mười bảy tuổi khi 200 năm sau",
+      "appearance": "mặt tròn, mắt đen nhánh, da trắng hồng",
+      "personality": "lanh lợi",
+      "description": "Đệ tử ký danh của Hàn Lập, có hàn độc trong người, Trúc Cơ rồi Kết Đan trung kỳ nhờ linh dược của Hàn Lập.",
+      "identity_hints": [
+        "đệ tử ký danh của Hàn Lập",
+        "hàn độc",
+        "tổ mẫu nhắc tổ phụ"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Băng Phượng",
+      "aliases": [
+        "Băng sư cô",
+        "Băng Phượng sư cô"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Được Hàn Lập để lại trong động phủ chỉ điểm các đệ tử; giữ đan dược linh thạch cho họ.",
+      "identity_hints": [
+        "sư cô của đệ tử Hàn Lập",
+        "ở động phủ"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Hải Đại Thiếu",
+      "aliases": [
+        "Hải sư huynh",
+        "Bổn Đại Thiếu"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "chừng tam tuần",
+      "appearance": "nho sinh áo vàng, tuấn mỹ",
+      "personality": "hài hước",
+      "description": "Đệ tử của Hàn Lập, Kết Đan, pháp thể song tu, giả làm luyện thể sĩ ở Thiên Uyên Thành.",
+      "identity_hints": [
+        "đệ tử Hàn Lập",
+        "ở Thiên Uyên Thành",
+        "pháp thể song tu"
+      ],
+      "named": true,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Khí Linh Tử",
+      "aliases": [
+        "Khí Linh Tử sư huynh",
+        "Khí Linh Tử sư đệ"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử của Hàn Lập, Kết Đan đại thành chuẩn bị ngưng Nguyên Anh, tiến giai rất nhanh (không xuất hiện trực tiếp).",
+      "identity_hints": [
+        "đệ tử Hàn Lập",
+        "ở Thiên Uyên Thành"
+      ],
+      "named": true,
+      "first_chapter": 1772
+    },
+    {
+      "name": "Tần Tố Nhi",
+      "aliases": [
+        "Tần Tố nhi",
+        "Tần tiền bối"
+      ],
+      "gender": "nữ",
+      "race": "Thiên Hồ Tộc",
+      "origin": "Yêu tộc",
+      "age_note": "",
+      "appearance": "ẩn trong hắc khí",
+      "personality": "",
+      "description": "Nữ yêu của Thiên Hồ Tộc, có ước định giao dịch lớn với Hàn Lập, tự mình mang tài liệu đến.",
+      "identity_hints": [
+        "Thiên Hồ Tộc",
+        "giao dịch tài liệu"
+      ],
+      "named": true,
+      "first_chapter": 1771
+    },
+    {
+      "name": "Hồ lão đệ",
+      "aliases": [
+        "Hồ huynh đệ",
+        "hắc giáp đại hán"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "giáp đen",
+      "personality": "",
+      "description": "Giáp sĩ giữ thành mới vào Thiên Uyên Thành, từng mua được Tử Kim Thiết.",
+      "identity_hints": [
+        "giáp sĩ Thiên Uyên Thành"
+      ],
+      "named": true,
+      "first_chapter": 1771
+    },
+    {
+      "name": "giáp sĩ cao gầy",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "cao gầy",
+      "personality": "",
+      "description": "Giáp sĩ giữ thành Thiên Uyên giải thích cho Hồ lão đệ.",
+      "identity_hints": [
+        "giáp sĩ Thiên Uyên Thành"
+      ],
+      "named": false,
+      "first_chapter": 1771
+    },
+    {
+      "name": "Linh hoàng mới của Nhân tộc",
+      "aliases": [
+        "Linh hoàng mới"
+      ],
+      "gender": "nữ",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nữ tu thần bí Hợp Thể trung kỳ đoạt Linh hoàng chi vị trong Đại Bỉ, đánh bại mười một tu sĩ.",
+      "identity_hints": [
+        "nữ tu thần bí",
+        "Hợp Thể trung kỳ"
+      ],
+      "named": false,
+      "first_chapter": 1770
+    },
+    {
+      "name": "Linh hoàng tiền nhiệm",
+      "aliases": [
+        "Linh hoàng"
+      ],
+      "gender": "",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Linh hoàng cũ đã ngã xuống khiến Thiên Linh Cảnh hỗn loạn (chỉ được nhắc đến).",
+      "identity_hints": [
+        "đã ngã xuống"
+      ],
+      "named": false,
+      "first_chapter": 1770
+    },
+    {
+      "name": "người Hàn Lập tìm kiếm",
+      "aliases": [
+        "thân nhân của Hàn Lập"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một người (nữ, gọi là nàng) Hàn Lập đi hỏi thăm khắp nhân yêu hai tộc, ngụ ý có thể phi thăng Linh giới (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Hàn Lập tìm trong gần trăm năm",
+        "không tìm thấy"
+      ],
+      "named": false,
+      "first_chapter": 1770
+    }
   ],
   "creatures": [],
   "locations": [
-    {"name": "Vạn Linh Cốc", "type": "sơn cốc", "parent": "", "description": "Nơi các Chân linh thế gia cử hành đại điển.", "first_chapter": 1767},
-    {"name": "Vạn Linh Điện", "type": "đại điện", "parent": "Vạn Linh Cốc", "description": "Điện phủ trên vách núi sơn cốc, nơi họp bàn việc Ma giới.", "first_chapter": 1767},
-    {"name": "Thánh Đảo", "type": "thánh địa", "parent": "", "description": "Thánh Địa của Nhân Yêu lưỡng tộc, nơi thương nghị liên minh và công bố Ngàn năm minh ước.", "first_chapter": 1767},
-    {"name": "Ma giới", "type": "giới", "parent": "", "description": "Cổ Ma giới, rộng không nhỏ hơn Linh Giới, nơi có Tẩy Linh Trì ở trung tâm.", "first_chapter": 1767},
-    {"name": "Linh Giới", "type": "giới", "parent": "", "description": "Giới nơi Nhân tộc, Yêu tộc, Linh tộc sinh sống.", "first_chapter": 1768},
-    {"name": "Chân Tiên giới", "type": "giới", "parent": "", "description": "Nơi có Hóa Tiên Trì cho tu sĩ vừa phi thăng.", "first_chapter": 1768},
-    {"name": "Nhân Giới", "type": "giới", "parent": "", "description": "Nơi Hàn Lập từng gặp Cổ Ma và hủy phân niệm của Nguyên Sát Thánh Tổ.", "first_chapter": 1768},
-    {"name": "Thâm Uyên Thành", "type": "thành", "parent": "", "description": "Thành do Tham Thiên Chân Nhân bố trí (được nhắc đến; có thể trùng Thiên Uyên Thành).", "first_chapter": 1767},
-    {"name": "Tẩy Linh Trì", "type": "linh trì", "parent": "Ma giới", "description": "Linh trì ở trung tâm Ma giới, có thể tiến hóa thành Hóa Tiên Trì.", "first_chapter": 1768},
-    {"name": "Hóa Tiên Trì", "type": "tiên trì", "parent": "Chân Tiên giới", "description": "Cho tu sĩ vừa phi thăng hoán thai thành linh tiên chi thể.", "first_chapter": 1768},
-    {"name": "Thiên Linh Cảnh", "type": "cảnh", "parent": "", "description": "Địa bàn Linh hoàng, hỗn loạn sau khi Linh hoàng ngã xuống rồi ổn định lại.", "first_chapter": 1770},
-    {"name": "Huyền Thiên Cảnh", "type": "cảnh", "parent": "", "description": "Nơi Hàn Lập từng dẫn Bạch Quả Nhi đi khắp.", "first_chapter": 1770},
-    {"name": "Tam Hoàng Cảnh", "type": "cảnh", "parent": "", "description": "Lãnh thổ Tam Hoàng của Nhân tộc.", "first_chapter": 1770},
-    {"name": "Thiên Uyên Thành", "type": "thành", "parent": "", "description": "Thành có phường thị Nhân Yêu giao dịch, tường thành cao hơn trước; Hải Đại Thiếu và Khí Linh Tử ở đó.", "first_chapter": 1770},
-    {"name": "động phủ của Hàn Lập", "type": "động phủ", "parent": "", "description": "Động phủ trong sơn mạch linh khí nồng đậm, có tiểu thế giới trong lòng núi với lầu các bạch ngọc ba tầng.", "first_chapter": 1771}
+    {
+      "name": "Vạn Linh Cốc",
+      "type": "sơn cốc",
+      "parent": "",
+      "description": "Nơi các Chân linh thế gia cử hành đại điển.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Vạn Linh Điện",
+      "type": "đại điện",
+      "parent": "Vạn Linh Cốc",
+      "description": "Điện phủ trên vách núi sơn cốc, nơi họp bàn việc Ma giới.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Thánh Đảo",
+      "type": "thánh địa",
+      "parent": "",
+      "description": "Thánh Địa của Nhân Yêu lưỡng tộc, nơi thương nghị liên minh và công bố Ngàn năm minh ước.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Ma giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Cổ Ma giới, rộng không nhỏ hơn Linh Giới, nơi có Tẩy Linh Trì ở trung tâm.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Linh Giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Giới nơi Nhân tộc, Yêu tộc, Linh tộc sinh sống.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Chân Tiên giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi có Hóa Tiên Trì cho tu sĩ vừa phi thăng.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Nhân Giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi Hàn Lập từng gặp Cổ Ma và hủy phân niệm của Nguyên Sát Thánh Tổ.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Thâm Uyên Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành do Tham Thiên Chân Nhân bố trí (được nhắc đến; có thể trùng Thiên Uyên Thành).",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Tẩy Linh Trì",
+      "type": "linh trì",
+      "parent": "Ma giới",
+      "description": "Linh trì ở trung tâm Ma giới, có thể tiến hóa thành Hóa Tiên Trì.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Hóa Tiên Trì",
+      "type": "tiên trì",
+      "parent": "Chân Tiên giới",
+      "description": "Cho tu sĩ vừa phi thăng hoán thai thành linh tiên chi thể.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Thiên Linh Cảnh",
+      "type": "cảnh",
+      "parent": "",
+      "description": "Địa bàn Linh hoàng, hỗn loạn sau khi Linh hoàng ngã xuống rồi ổn định lại.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Huyền Thiên Cảnh",
+      "type": "cảnh",
+      "parent": "",
+      "description": "Nơi Hàn Lập từng dẫn Bạch Quả Nhi đi khắp.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Tam Hoàng Cảnh",
+      "type": "cảnh",
+      "parent": "",
+      "description": "Lãnh thổ Tam Hoàng của Nhân tộc.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Thiên Uyên Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành có phường thị Nhân Yêu giao dịch, tường thành cao hơn trước; Hải Đại Thiếu và Khí Linh Tử ở đó.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "động phủ của Hàn Lập",
+      "type": "động phủ",
+      "parent": "",
+      "description": "Động phủ trong sơn mạch linh khí nồng đậm, có tiểu thế giới trong lòng núi với lầu các bạch ngọc ba tầng.",
+      "first_chapter": 1771
+    }
   ],
   "factions": [
-    {"name": "Cốc gia", "type": "thế gia", "leader": "Hiểu Phong Tiên Tử", "description": "Chân linh thế gia, muốn mời Hàn Lập làm thái thượng trưởng lão.", "first_chapter": 1767},
-    {"name": "Lũng gia", "type": "thế gia", "leader": "Lũng gia lão tổ", "description": "Chân linh thế gia, hợp tác với Khí Linh Tộc.", "first_chapter": 1767},
-    {"name": "Diệp gia", "type": "thế gia", "leader": "", "description": "Chân linh thế gia, tổ tiên từng thu tin về Tẩy Linh Trì từ tàn hồn Cổ Ma.", "first_chapter": 1767},
-    {"name": "Lâm gia", "type": "thế gia", "leader": "", "description": "Chân linh thế gia có thái thượng trưởng lão Hợp Thể.", "first_chapter": 1767},
-    {"name": "Phong gia", "type": "thế gia", "leader": "", "description": "Thế gia có hai huynh đệ liên thủ mạnh (chỉ được nhắc đến).", "first_chapter": 1767},
-    {"name": "Chân linh thế gia", "type": "nhóm thế gia", "leader": "", "description": "Các thế gia dự Chân Linh Đại Điển ở Vạn Linh Cốc.", "first_chapter": 1767},
-    {"name": "Khí Linh Tộc", "type": "chủng tộc", "leader": "", "description": "Một nhánh Linh Tộc, liên minh với Nhân tộc.", "first_chapter": 1767},
-    {"name": "Linh Tộc", "type": "chủng tộc", "leader": "", "description": "Tộc Linh giới, có Linh Vương và Thánh linh.", "first_chapter": 1767},
-    {"name": "Nhân tộc", "type": "chủng tộc", "leader": "", "description": "Có Tam Hoàng, một Đại Thừa là Mạc Giản Ly.", "first_chapter": 1767},
-    {"name": "Yêu tộc", "type": "chủng tộc", "leader": "", "description": "Có Thất Yêu, chuẩn bị ma kiếp tương tự Nhân tộc.", "first_chapter": 1770},
-    {"name": "Thất Yêu", "type": "thế lực lớn", "leader": "", "description": "Thế lực cao nhất của Yêu tộc.", "first_chapter": 1770},
-    {"name": "Tam Hoàng", "type": "thế lực lớn", "leader": "", "description": "Thế lực cao nhất của Nhân tộc, có Linh hoàng.", "first_chapter": 1768},
-    {"name": "Thiên Hồ Tộc", "type": "chủng tộc", "leader": "", "description": "Tộc yêu của Tần Tố Nhi.", "first_chapter": 1771},
-    {"name": "Ma tộc", "type": "chủng tộc", "leader": "Nguyên Sát Thánh Tổ", "description": "Cổ Ma ở Ma giới, gây Ma kiếp.", "first_chapter": 1767},
-    {"name": "Trưởng lão hội Thiên Uyên Thành", "type": "hội đồng", "leader": "", "description": "Ra lệnh miễn kiểm tra cho Bạch Quả Nhi.", "first_chapter": 1771}
+    {
+      "name": "Cốc gia",
+      "type": "thế gia",
+      "leader": "Hiểu Phong Tiên Tử",
+      "description": "Chân linh thế gia, muốn mời Hàn Lập làm thái thượng trưởng lão.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Lũng gia",
+      "type": "thế gia",
+      "leader": "Lũng gia lão tổ",
+      "description": "Chân linh thế gia, hợp tác với Khí Linh Tộc.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Diệp gia",
+      "type": "thế gia",
+      "leader": "",
+      "description": "Chân linh thế gia, tổ tiên từng thu tin về Tẩy Linh Trì từ tàn hồn Cổ Ma.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Lâm gia",
+      "type": "thế gia",
+      "leader": "",
+      "description": "Chân linh thế gia có thái thượng trưởng lão Hợp Thể.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Phong gia",
+      "type": "thế gia",
+      "leader": "",
+      "description": "Thế gia có hai huynh đệ liên thủ mạnh (chỉ được nhắc đến).",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Chân linh thế gia",
+      "type": "nhóm thế gia",
+      "leader": "",
+      "description": "Các thế gia dự Chân Linh Đại Điển ở Vạn Linh Cốc.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Khí Linh Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Một nhánh Linh Tộc, liên minh với Nhân tộc.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Linh Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc Linh giới, có Linh Vương và Thánh linh.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Nhân tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Có Tam Hoàng, một Đại Thừa là Mạc Giản Ly.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Yêu tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Có Thất Yêu, chuẩn bị ma kiếp tương tự Nhân tộc.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Thất Yêu",
+      "type": "thế lực lớn",
+      "leader": "",
+      "description": "Thế lực cao nhất của Yêu tộc.",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Tam Hoàng",
+      "type": "thế lực lớn",
+      "leader": "",
+      "description": "Thế lực cao nhất của Nhân tộc, có Linh hoàng.",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Thiên Hồ Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc yêu của Tần Tố Nhi.",
+      "first_chapter": 1771
+    },
+    {
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "Nguyên Sát Thánh Tổ",
+      "description": "Cổ Ma ở Ma giới, gây Ma kiếp.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Trưởng lão hội Thiên Uyên Thành",
+      "type": "hội đồng",
+      "leader": "",
+      "description": "Ra lệnh miễn kiểm tra cho Bạch Quả Nhi.",
+      "first_chapter": 1771
+    }
   ],
   "items": [
-    {"name": "Ngụy Ma Châu", "type": "pháp bảo", "grade": "", "effects": "Luyện từ Ma hạch Cổ Ma, nuốt vào rồi bức chân ma khí ra thì khí tức giống hệt Cổ Ma.", "owner": "Lũng gia lão tổ", "first_chapter": 1768},
-    {"name": "Tịnh Linh Liên", "type": "linh vật", "grade": "", "effects": "Giúp thoát thai đổi cốt, tăng tuệ căn; tiến hóa thành Thất Khiếu Nhất Khí Liên.", "owner": "", "first_chapter": 1768},
-    {"name": "Thất Khiếu Nhất Khí Liên", "type": "linh vật", "grade": "", "effects": "Phối hợp Hóa Tiên Trì đề thăng linh căn tuệ lực.", "owner": "", "first_chapter": 1768},
-    {"name": "Chân ma khí", "type": "ma khí", "grade": "", "effects": "Khí tức ma tinh thuần của Cổ Ma.", "owner": "", "first_chapter": 1768},
-    {"name": "Điển tịch Chân Linh chi huyết", "type": "điển tịch", "grade": "", "effects": "Tư liệu liên quan Chân Linh chi huyết.", "owner": "Hàn Lập", "first_chapter": 1767},
-    {"name": "Minh Hà Thần Nhũ", "type": "linh dược", "grade": "", "effects": "Giúp tiến giai Hợp Thể hậu kỳ; bốn Đại yêu vương cũng thèm muốn.", "owner": "", "first_chapter": 1770},
-    {"name": "Phi Xa màu xanh", "type": "phi hành pháp khí", "grade": "", "effects": "Xe bay nhanh.", "owner": "Hàn Lập", "first_chapter": 1770},
-    {"name": "Tử Kim Thiết", "type": "quặng", "grade": "", "effects": "", "owner": "Hồ lão đệ", "first_chapter": 1771},
-    {"name": "Linh cụ", "type": "trang bị", "grade": "", "effects": "Phân phát cho thế lực phàm nhân đối phó Ma kiếp.", "owner": "", "first_chapter": 1771},
-    {"name": "ngọc bội ghép nửa", "type": "tín vật", "grade": "", "effects": "Hai nửa ghép thành ngọc bài để nhận ra nhau khi giao dịch.", "owner": "Bạch Quả Nhi", "first_chapter": 1771},
-    {"name": "hắc sắc yêu đan", "type": "yêu đan", "grade": "", "effects": "Tài liệu Yêu tộc yêu cầu, hợp để Hàn Lập tu luyện.", "owner": "Hàn Lập", "first_chapter": 1772},
-    {"name": "cự đỉnh kim sắc", "type": "đỉnh", "grade": "", "effects": "Luyện chế chất lỏng ngũ sắc với ngân sắc hỏa diễm.", "owner": "Hàn Lập", "first_chapter": 1772}
+    {
+      "name": "Ngụy Ma Châu",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Luyện từ Ma hạch Cổ Ma, nuốt vào rồi bức chân ma khí ra thì khí tức giống hệt Cổ Ma.",
+      "owner": "Lũng gia lão tổ",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Tịnh Linh Liên",
+      "type": "linh vật",
+      "grade": "",
+      "effects": "Giúp thoát thai đổi cốt, tăng tuệ căn; tiến hóa thành Thất Khiếu Nhất Khí Liên.",
+      "owner": "",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Thất Khiếu Nhất Khí Liên",
+      "type": "linh vật",
+      "grade": "",
+      "effects": "Phối hợp Hóa Tiên Trì đề thăng linh căn tuệ lực.",
+      "owner": "",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Chân ma khí",
+      "type": "ma khí",
+      "grade": "",
+      "effects": "Khí tức ma tinh thuần của Cổ Ma.",
+      "owner": "",
+      "first_chapter": 1768
+    },
+    {
+      "name": "Điển tịch Chân Linh chi huyết",
+      "type": "điển tịch",
+      "grade": "",
+      "effects": "Tư liệu liên quan Chân Linh chi huyết.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Minh Hà Thần Nhũ",
+      "type": "linh dược",
+      "grade": "",
+      "effects": "Giúp tiến giai Hợp Thể hậu kỳ; bốn Đại yêu vương cũng thèm muốn.",
+      "owner": "",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Phi Xa màu xanh",
+      "type": "phi hành pháp khí",
+      "grade": "",
+      "effects": "Xe bay nhanh.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Tử Kim Thiết",
+      "type": "quặng",
+      "grade": "",
+      "effects": "",
+      "owner": "Hồ lão đệ",
+      "first_chapter": 1771
+    },
+    {
+      "name": "Linh cụ",
+      "type": "trang bị",
+      "grade": "",
+      "effects": "Phân phát cho thế lực phàm nhân đối phó Ma kiếp.",
+      "owner": "",
+      "first_chapter": 1771
+    },
+    {
+      "name": "ngọc bội ghép nửa",
+      "type": "tín vật",
+      "grade": "",
+      "effects": "Hai nửa ghép thành ngọc bài để nhận ra nhau khi giao dịch.",
+      "owner": "Bạch Quả Nhi",
+      "first_chapter": 1771
+    },
+    {
+      "name": "hắc sắc yêu đan",
+      "type": "yêu đan",
+      "grade": "",
+      "effects": "Tài liệu Yêu tộc yêu cầu, hợp để Hàn Lập tu luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1772
+    },
+    {
+      "name": "cự đỉnh kim sắc",
+      "type": "đỉnh",
+      "grade": "",
+      "effects": "Luyện chế chất lỏng ngũ sắc với ngân sắc hỏa diễm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1772
+    },
+    {
+      "name": "khối cầu màu lam",
+      "type": "vật liệu",
+      "grade": "",
+      "effects": "Vật Bạch Quả Nhi đem đổi lấy yêu đan từ Tần Tố Nhi.",
+      "owner": "Tần Tố Nhi",
+      "first_chapter": 1771
+    },
+    {
+      "name": "đan dược linh thạch tu luyện của đệ tử",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Tài nguyên tu luyện Hàn Lập giao Băng Phượng giữ cho ba đệ tử.",
+      "owner": "Băng Phượng",
+      "first_chapter": 1772
+    }
   ],
   "techniques": [
-    {"name": "Pháp Tướng Kim Thân", "type": "thần thông", "levels": "", "effects": "Kim thân pháp tướng giống chân thân Cổ Ma.", "owner": "Hàn Lập", "first_chapter": 1767},
-    {"name": "Luyện Thần Thuật", "type": "công pháp", "levels": "", "effects": "Giúp Hàn Lập có thể tăng tu vi nhanh.", "owner": "Hàn Lập", "first_chapter": 1770},
-    {"name": "bí thuật nuốt Ngụy Ma Châu", "type": "bí thuật", "levels": "", "effects": "Biến khí tức thành giống Cổ Ma.", "owner": "Thiên Thu Thánh nữ", "first_chapter": 1768}
+    {
+      "name": "Pháp Tướng Kim Thân",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Kim thân pháp tướng giống chân thân Cổ Ma.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Luyện Thần Thuật",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "Giúp Hàn Lập có thể tăng tu vi nhanh.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1770
+    },
+    {
+      "name": "bí thuật nuốt Ngụy Ma Châu",
+      "type": "bí thuật",
+      "levels": "",
+      "effects": "Biến khí tức thành giống Cổ Ma.",
+      "owner": "Thiên Thu Thánh nữ",
+      "first_chapter": 1768
+    }
   ],
   "realms": [
-    {"name": "Hợp Thể", "path": "tu tiên", "description": "Gồm sơ kỳ, trung kỳ, hậu kỳ (viên mãn).", "first_chapter": 1767},
-    {"name": "Đại Thừa", "path": "tu tiên", "description": "Cảnh giới cao nhất ở đây, Nhân tộc chỉ có Mạc Giản Ly.", "first_chapter": 1767},
-    {"name": "Kết Đan", "path": "tu tiên", "description": "", "first_chapter": 1771},
-    {"name": "Trúc Cơ", "path": "tu tiên", "description": "", "first_chapter": 1770},
-    {"name": "Hóa Thần", "path": "tu tiên", "description": "", "first_chapter": 1771},
-    {"name": "Nguyên Anh", "path": "tu tiên", "description": "", "first_chapter": 1771},
-    {"name": "Luyện Hư", "path": "tu tiên", "description": "", "first_chapter": 1771},
-    {"name": "linh tiên chi thể", "path": "tiên", "description": "Thể chất sau khi hoán thai ở Hóa Tiên Trì.", "first_chapter": 1768}
+    {
+      "name": "Hợp Thể",
+      "path": "tu tiên",
+      "description": "Gồm sơ kỳ, trung kỳ, hậu kỳ (viên mãn).",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Đại Thừa",
+      "path": "tu tiên",
+      "description": "Cảnh giới cao nhất ở đây, Nhân tộc chỉ có Mạc Giản Ly.",
+      "first_chapter": 1767
+    },
+    {
+      "name": "Kết Đan",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 1771
+    },
+    {
+      "name": "Trúc Cơ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 1770
+    },
+    {
+      "name": "Hóa Thần",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 1771
+    },
+    {
+      "name": "Nguyên Anh",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 1771
+    },
+    {
+      "name": "Luyện Hư",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 1771
+    },
+    {
+      "name": "linh tiên chi thể",
+      "path": "tiên",
+      "description": "Thể chất sau khi hoán thai ở Hóa Tiên Trì.",
+      "first_chapter": 1768
+    }
   ],
   "concepts": [
-    {"term": "Ma kiếp", "category": "lịch sử", "definition": "Tai họa Ma tộc xâm lấn, lần này mạnh hơn trước, Nhân tộc có nguy cơ diệt tộc.", "first_chapter": 1767},
-    {"term": "Chân Linh Đại Điển", "category": "xã hội", "definition": "Đại điển của các Chân linh thế gia chia tài nguyên.", "first_chapter": 1767},
-    {"term": "Ngàn năm minh ước", "category": "xã hội", "definition": "Nhân Yêu và các tộc không khai chiến trong ngàn năm, đồng minh công thủ.", "first_chapter": 1770},
-    {"term": "Linh hoàng Đại Bỉ", "category": "xã hội", "definition": "Cuộc thi chọn Linh hoàng.", "first_chapter": 1770},
-    {"term": "luyện thể sĩ", "category": "thuật ngữ", "definition": "Phàm nhân luyện thể, cao nhất tương đương Nguyên Anh, được huấn luyện đối phó Ma tộc.", "first_chapter": 1771},
-    {"term": "Vạn Bảo đại hội", "category": "xã hội", "definition": "Hội đấu giá nơi Thiên Thu từng xuất hiện; mốc thời gian hai trăm năm.", "first_chapter": 1767}
+    {
+      "term": "Ma kiếp",
+      "category": "lịch sử",
+      "definition": "Tai họa Ma tộc xâm lấn, lần này mạnh hơn trước, Nhân tộc có nguy cơ diệt tộc.",
+      "first_chapter": 1767
+    },
+    {
+      "term": "Chân Linh Đại Điển",
+      "category": "xã hội",
+      "definition": "Đại điển của các Chân linh thế gia chia tài nguyên.",
+      "first_chapter": 1767
+    },
+    {
+      "term": "Ngàn năm minh ước",
+      "category": "xã hội",
+      "definition": "Nhân Yêu và các tộc không khai chiến trong ngàn năm, đồng minh công thủ.",
+      "first_chapter": 1770
+    },
+    {
+      "term": "Linh hoàng Đại Bỉ",
+      "category": "xã hội",
+      "definition": "Cuộc thi chọn Linh hoàng.",
+      "first_chapter": 1770
+    },
+    {
+      "term": "luyện thể sĩ",
+      "category": "thuật ngữ",
+      "definition": "Phàm nhân luyện thể, cao nhất tương đương Nguyên Anh, được huấn luyện đối phó Ma tộc.",
+      "first_chapter": 1771
+    },
+    {
+      "term": "Vạn Bảo đại hội",
+      "category": "xã hội",
+      "definition": "Hội đấu giá nơi Thiên Thu từng xuất hiện; mốc thời gian hai trăm năm.",
+      "first_chapter": 1767
+    }
   ],
   "events": [
-    {"name": "Hẹn Hàn Lập đến Vạn Linh Điện", "type": "đàm thoại", "chapter_start": 1767, "chapter_end": 1767, "location": "Vạn Linh Cốc", "participants": [{"name": "Lũng gia lão tổ", "role": "người hẹn"}, {"name": "Hàn Lập", "role": "nhận lời"}], "cause": "", "outcome": "Hàn Lập nhận lời đến.", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": true, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hiểu Phong Tiên Tử giao điển tịch và mời Hàn Lập", "type": "giao dịch", "chapter_start": 1767, "chapter_end": 1767, "location": "Vạn Linh Cốc", "participants": [{"name": "Hiểu Phong Tiên Tử", "role": "giao vật"}, {"name": "Hàn Lập", "role": "nhận, từ chối"}], "cause": "", "outcome": "Hàn Lập nhận điển tịch, từ chối gia nhập Cốc gia.", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hội nghị bí mật ở Vạn Linh Điện về xâm nhập Ma giới", "type": "hội nghị", "chapter_start": 1767, "chapter_end": 1769, "location": "Vạn Linh Điện", "participants": [{"name": "Lũng gia lão tổ", "role": "chủ trì"}, {"name": "Hàn Lập", "role": "khách mời"}, {"name": "Huy trưởng lão", "role": ""}, {"name": "Diệp tiên tử", "role": ""}, {"name": "Lâm gia nam tử tóc dài", "role": ""}, {"name": "Thiên Thu Thánh nữ", "role": ""}], "cause": "muốn tìm Tẩy Linh Trì và Tịnh Linh Liên để tiến giai Đại Thừa", "outcome": "Lâm gia nhận lời có điều kiện, Hàn Lập và Diệp tiên tử chưa trả lời chắc, phải giữ bí mật.", "consequences": ["Hàn Lập tính tiến giai Hợp Thể hậu kỳ trước ma kiếp"], "winner": "", "methods": "", "time_marker": "đêm", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Thiên Thu thi triển Ngụy Ma Châu", "type": "biểu diễn thần thông", "chapter_start": 1768, "chapter_end": 1768, "location": "Vạn Linh Điện", "participants": [{"name": "Thiên Thu Thánh nữ", "role": "thi pháp"}], "cause": "chứng minh có thể giả khí tức Cổ Ma", "outcome": "Thiên Thu toát ma khí giống Cổ Ma, Hàn Lập nhận ra chân ma khí.", "consequences": ["Lũng gia lão tổ suy đoán Hàn Lập tu ma công"], "winner": "", "methods": "Ngụy Ma Châu", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập và Bạch Quả Nhi du ngoạn tìm người", "type": "du hành", "chapter_start": 1770, "chapter_end": 1770, "location": "Tam Hoàng Cảnh", "participants": [{"name": "Hàn Lập", "role": ""}, {"name": "Bạch Quả Nhi", "role": ""}], "cause": "tìm một người, củng cố cảnh giới", "outcome": "Không tìm thấy; tin tức Hàn Lập biến mất dần.", "consequences": [], "winner": "", "methods": "Phi Xa màu xanh", "time_marker": "hai mươi năm rồi mấy chục năm", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Linh hoàng mới đoạt vị và Ngàn năm minh ước", "type": "sự kiện lớn", "chapter_start": 1770, "chapter_end": 1770, "location": "Thiên Linh Cảnh", "participants": [{"name": "Linh hoàng mới của Nhân tộc", "role": "đoạt vị"}, {"name": "Thánh Đảo", "role": "tuyên bố minh ước"}], "cause": "", "outcome": "Thiên Linh Cảnh ổn định; Nhân Yêu và dị tộc kết minh ước ngàn năm.", "consequences": [], "winner": "", "methods": "", "time_marker": "hơn trăm năm trước thời điểm kể", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Chuẩn bị đối phó Ma kiếp", "type": "xã hội", "chapter_start": 1771, "chapter_end": 1771, "location": "", "participants": [], "cause": "ma kiếp sắp tới", "outcome": "Huấn luyện luyện thể sĩ, phân phát linh cụ, luyện chế pháp khí đan dược.", "consequences": ["tài liệu khan hiếm"], "winner": "", "methods": "", "time_marker": "hơn trăm năm", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Bạch Quả Nhi giao dịch với Tần Tố Nhi", "type": "giao dịch", "chapter_start": 1771, "chapter_end": 1771, "location": "Thiên Uyên Thành", "participants": [{"name": "Bạch Quả Nhi", "role": ""}, {"name": "Tần Tố Nhi", "role": ""}], "cause": "", "outcome": "Bạch Quả Nhi nhận hộp gỗ tím chứa yêu đan, đổi lấy khối cầu màu lam.", "consequences": [], "winner": "", "methods": "", "time_marker": "", "open_at_start": false, "open_at_end": false, "kind": "explicit"},
-    {"name": "Hàn Lập thông báo bế quan sinh tử", "type": "bế quan", "chapter_start": 1772, "chapter_end": 1772, "location": "động phủ của Hàn Lập", "participants": [{"name": "Hàn Lập", "role": ""}, {"name": "Bạch Quả Nhi", "role": ""}], "cause": "đã thu đủ tài liệu Yêu tộc", "outcome": "Phong ấn tiểu thế giới, bế quan mấy chục đến hai ba trăm năm.", "consequences": [], "winner": "", "methods": "", "time_marker": "hai tháng sau", "open_at_start": false, "open_at_end": true, "kind": "explicit"}
+    {
+      "name": "Hẹn Hàn Lập đến Vạn Linh Điện",
+      "type": "đàm thoại",
+      "chapter_start": 1767,
+      "chapter_end": 1767,
+      "location": "Vạn Linh Cốc",
+      "participants": [
+        {
+          "name": "Lũng gia lão tổ",
+          "role": "người hẹn"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "nhận lời"
+        }
+      ],
+      "cause": "",
+      "outcome": "Hàn Lập nhận lời đến.",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hiểu Phong Tiên Tử giao điển tịch và mời Hàn Lập",
+      "type": "giao dịch",
+      "chapter_start": 1767,
+      "chapter_end": 1767,
+      "location": "Vạn Linh Cốc",
+      "participants": [
+        {
+          "name": "Hiểu Phong Tiên Tử",
+          "role": "giao vật"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "nhận, từ chối"
+        }
+      ],
+      "cause": "",
+      "outcome": "Hàn Lập nhận điển tịch, từ chối gia nhập Cốc gia.",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hội nghị bí mật ở Vạn Linh Điện về xâm nhập Ma giới",
+      "type": "hội nghị",
+      "chapter_start": 1767,
+      "chapter_end": 1769,
+      "location": "Vạn Linh Điện",
+      "participants": [
+        {
+          "name": "Lũng gia lão tổ",
+          "role": "chủ trì"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "khách mời"
+        },
+        {
+          "name": "Huy trưởng lão",
+          "role": ""
+        },
+        {
+          "name": "Diệp tiên tử",
+          "role": ""
+        },
+        {
+          "name": "Lâm gia nam tử tóc dài",
+          "role": ""
+        },
+        {
+          "name": "Thiên Thu Thánh nữ",
+          "role": ""
+        }
+      ],
+      "cause": "muốn tìm Tẩy Linh Trì và Tịnh Linh Liên để tiến giai Đại Thừa",
+      "outcome": "Lâm gia nhận lời có điều kiện, Hàn Lập và Diệp tiên tử chưa trả lời chắc, phải giữ bí mật.",
+      "consequences": [
+        "Hàn Lập tính tiến giai Hợp Thể hậu kỳ trước ma kiếp"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "đêm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Thiên Thu thi triển Ngụy Ma Châu",
+      "type": "biểu diễn thần thông",
+      "chapter_start": 1768,
+      "chapter_end": 1768,
+      "location": "Vạn Linh Điện",
+      "participants": [
+        {
+          "name": "Thiên Thu Thánh nữ",
+          "role": "thi pháp"
+        }
+      ],
+      "cause": "chứng minh có thể giả khí tức Cổ Ma",
+      "outcome": "Thiên Thu toát ma khí giống Cổ Ma, Hàn Lập nhận ra chân ma khí.",
+      "consequences": [
+        "Lũng gia lão tổ suy đoán Hàn Lập tu ma công"
+      ],
+      "winner": "",
+      "methods": "Ngụy Ma Châu",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập và Bạch Quả Nhi du ngoạn tìm người",
+      "type": "du hành",
+      "chapter_start": 1770,
+      "chapter_end": 1770,
+      "location": "Tam Hoàng Cảnh",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Bạch Quả Nhi",
+          "role": ""
+        }
+      ],
+      "cause": "tìm một người, củng cố cảnh giới",
+      "outcome": "Không tìm thấy; tin tức Hàn Lập biến mất dần.",
+      "consequences": [],
+      "winner": "",
+      "methods": "Phi Xa màu xanh",
+      "time_marker": "hai mươi năm rồi mấy chục năm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Linh hoàng mới đoạt vị và Ngàn năm minh ước",
+      "type": "sự kiện lớn",
+      "chapter_start": 1770,
+      "chapter_end": 1770,
+      "location": "Thiên Linh Cảnh",
+      "participants": [
+        {
+          "name": "Linh hoàng mới của Nhân tộc",
+          "role": "đoạt vị"
+        },
+        {
+          "name": "Thánh Đảo",
+          "role": "tuyên bố minh ước"
+        }
+      ],
+      "cause": "",
+      "outcome": "Thiên Linh Cảnh ổn định; Nhân Yêu và dị tộc kết minh ước ngàn năm.",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hơn trăm năm trước thời điểm kể",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Chuẩn bị đối phó Ma kiếp",
+      "type": "xã hội",
+      "chapter_start": 1771,
+      "chapter_end": 1771,
+      "location": "",
+      "participants": [],
+      "cause": "ma kiếp sắp tới",
+      "outcome": "Huấn luyện luyện thể sĩ, phân phát linh cụ, luyện chế pháp khí đan dược.",
+      "consequences": [
+        "tài liệu khan hiếm"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hơn trăm năm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Bạch Quả Nhi giao dịch với Tần Tố Nhi",
+      "type": "giao dịch",
+      "chapter_start": 1771,
+      "chapter_end": 1771,
+      "location": "Thiên Uyên Thành",
+      "participants": [
+        {
+          "name": "Bạch Quả Nhi",
+          "role": ""
+        },
+        {
+          "name": "Tần Tố Nhi",
+          "role": ""
+        }
+      ],
+      "cause": "",
+      "outcome": "Bạch Quả Nhi nhận hộp gỗ tím chứa yêu đan, đổi lấy khối cầu màu lam.",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thông báo bế quan sinh tử",
+      "type": "bế quan",
+      "chapter_start": 1772,
+      "chapter_end": 1772,
+      "location": "động phủ của Hàn Lập",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Bạch Quả Nhi",
+          "role": ""
+        }
+      ],
+      "cause": "đã thu đủ tài liệu Yêu tộc",
+      "outcome": "Phong ấn tiểu thế giới, bế quan mấy chục đến hai ba trăm năm.",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hai tháng sau",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
   ],
   "state_changes": [
-    {"entity": "Bạch Quả Nhi", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Trúc Cơ", "chapter": 1770, "note": "nhờ linh dược của Hàn Lập", "quote": "tiểu nha đầu nhờ vào linh dược mạnh mẽ đã Trúc Cơ thành công", "kind": "explicit"},
-    {"entity": "Bạch Quả Nhi", "entity_type": "character", "attribute": "cultivation", "old_value": "Trúc Cơ", "new_value": "Kim Đan trung kỳ", "chapter": 1771, "note": "", "quote": "từ Trúc Cơ tiến cấp tới cảnh giới Kim Đan trung kỳ", "kind": "explicit"},
-    {"entity": "Hải Đại Thiếu", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Kết Đan", "chapter": 1772, "note": "", "quote": "cũng đã là một tu sĩ Kết Đan", "kind": "explicit"},
-    {"entity": "Khí Linh Tử", "entity_type": "character", "attribute": "cultivation", "old_value": "", "new_value": "Kết Đan đại thành", "chapter": 1772, "note": "chuẩn bị ngưng kết Nguyên Anh", "quote": "đã tới cảnh giới Kết Đan đại thành, chuẩn bị ngưng kết Nguyên Anh", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "cultivation", "old_value": "Hợp Thể sơ kỳ", "new_value": "chuẩn bị trùng kích Hợp Thể trung kỳ", "chapter": 1772, "note": "bế quan", "quote": "bế quan chuẩn bị trùng kích cảnh giới Hợp Thể trung kỳ", "kind": "explicit"},
-    {"entity": "Hàn Lập", "entity_type": "character", "attribute": "status", "old_value": "du ngoạn", "new_value": "bế quan sinh tử", "chapter": 1772, "note": "phong ấn tiểu thế giới trong động phủ", "quote": "sư tôn muốn bế quan sinh tử", "kind": "explicit"},
-    {"entity": "Thiên Thu Thánh nữ", "entity_type": "character", "attribute": "other", "old_value": "", "new_value": "khí tức biến thành giống Cổ Ma", "chapter": 1768, "note": "tạm thời bằng Ngụy Ma Châu", "quote": "trên người tỏa ra một cỗ tận trời ma khí kinh người", "kind": "explicit"},
-    {"entity": "Điển tịch Chân Linh chi huyết", "entity_type": "item", "attribute": "owner", "old_value": "Hiểu Phong Tiên Tử", "new_value": "Hàn Lập", "chapter": 1767, "note": "giao theo thỏa thuận ban đầu", "quote": "đem điển tịch có liên quan Chân Linh chi huyết", "kind": "explicit"},
-    {"entity": "Linh hoàng mới của Nhân tộc", "entity_type": "character", "attribute": "other", "old_value": "", "new_value": "đoạt Linh hoàng chi vị", "chapter": 1770, "note": "", "quote": "Linh hoàng chi vị của Nhân tộc đã bị một vị nữ tu thần bí", "kind": "explicit"},
-    {"entity": "hắc sắc yêu đan", "entity_type": "item", "attribute": "owner", "old_value": "Tần Tố Nhi", "new_value": "Hàn Lập", "chapter": 1772, "note": "qua Bạch Quả Nhi", "quote": "Đã vất vả cho ngươi. Quả Nhi!", "kind": "inferred"}
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Trúc Cơ",
+      "chapter": 1770,
+      "note": "nhờ linh dược của Hàn Lập",
+      "quote": "tiểu nha đầu nhờ vào linh dược mạnh mẽ đã Trúc Cơ thành công",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Trúc Cơ",
+      "new_value": "Kim Đan trung kỳ",
+      "chapter": 1771,
+      "note": "",
+      "quote": "từ Trúc Cơ tiến cấp tới cảnh giới Kim Đan trung kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Kết Đan",
+      "chapter": 1772,
+      "note": "",
+      "quote": "cũng đã là một tu sĩ Kết Đan",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Kết Đan đại thành",
+      "chapter": 1772,
+      "note": "chuẩn bị ngưng kết Nguyên Anh",
+      "quote": "đã tới cảnh giới Kết Đan đại thành, chuẩn bị ngưng kết Nguyên Anh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Hợp Thể sơ kỳ",
+      "new_value": "chuẩn bị trùng kích Hợp Thể trung kỳ",
+      "chapter": 1772,
+      "note": "bế quan",
+      "quote": "bế quan chuẩn bị trùng kích cảnh giới Hợp Thể trung kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "du ngoạn",
+      "new_value": "bế quan sinh tử",
+      "chapter": 1772,
+      "note": "phong ấn tiểu thế giới trong động phủ",
+      "quote": "sư tôn muốn bế quan sinh tử",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thiên Thu Thánh nữ",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "",
+      "new_value": "khí tức biến thành giống Cổ Ma",
+      "chapter": 1768,
+      "note": "tạm thời bằng Ngụy Ma Châu",
+      "quote": "trên người tỏa ra một cỗ tận trời ma khí kinh người",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Điển tịch Chân Linh chi huyết",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hiểu Phong Tiên Tử",
+      "new_value": "Hàn Lập",
+      "chapter": 1767,
+      "note": "giao theo thỏa thuận ban đầu",
+      "quote": "đem điển tịch có liên quan Chân Linh chi huyết",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Linh hoàng mới của Nhân tộc",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "",
+      "new_value": "đoạt Linh hoàng chi vị",
+      "chapter": 1770,
+      "note": "",
+      "quote": "Linh hoàng chi vị của Nhân tộc đã bị một vị nữ tu thần bí",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hắc sắc yêu đan",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Tần Tố Nhi",
+      "new_value": "Hàn Lập",
+      "chapter": 1772,
+      "note": "qua Bạch Quả Nhi",
+      "quote": "Đã vất vả cho ngươi. Quả Nhi!",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Ngụy Ma Châu",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Thiên Thu Thánh nữ",
+      "chapter": 1768,
+      "note": "nuốt châu để hóa khí tức Cổ Ma",
+      "quote": "bàn tay vừa lật chuyển, trong tay hiện ra một viên châu màu đen",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Ngụy Ma Châu",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Thiên Thu Thánh nữ",
+      "new_value": "Lũng gia lão tổ",
+      "chapter": 1769,
+      "note": "để lại cho Lũng gia",
+      "quote": "Viên Ma châu này ta lưu lại",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thiên Thu Thánh nữ",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Vạn Linh Cốc",
+      "new_value": "Linh tộc",
+      "chapter": 1769,
+      "note": "rời đi ngay hôm sau",
+      "quote": "Ngày mai liền lập tức xuất phát trở về Linh tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Băng Phượng",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "động phủ của Hàn Lập",
+      "chapter": 1770,
+      "note": "ở lại chỉ điểm hai đệ tử",
+      "quote": "ta để Băng Phượng sư cô của ngươi lưu lại trong động phủ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Linh hoàng tiền nhiệm",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "ngã xuống",
+      "chapter": 1770,
+      "note": "Thiên Linh Cảnh hỗn loạn sau đó",
+      "quote": "kể từ khi Linh hoàng ngã xuống",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Vạn Linh Cốc",
+      "new_value": "Thiên Linh Cảnh (du ngoạn cùng Bạch Quả Nhi)",
+      "chapter": 1770,
+      "note": "lặng lẽ rời đi trong đêm",
+      "quote": "Chẳng biết Hàn Lập cùng Bạch Quả Nhi đã rời đi lúc nào",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hắc sắc yêu đan",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Tần Tố Nhi",
+      "new_value": "Bạch Quả Nhi",
+      "chapter": 1771,
+      "note": "nhận hộp gỗ tím chứa yêu đan trong giao dịch",
+      "quote": "lấy ra một hộp gỗ màu tím, trực tiếp đưa tới",
+      "kind": "explicit"
+    },
+    {
+      "entity": "khối cầu màu lam",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch Quả Nhi",
+      "new_value": "Tần Tố Nhi",
+      "chapter": 1771,
+      "note": "vật đổi trong giao dịch",
+      "quote": "trong tay hiện ra một khối cầu màu lam",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thiên Uyên Thành",
+      "new_value": "động phủ của Hàn Lập",
+      "chapter": 1771,
+      "note": "về lại sơn mạch sau hai tháng",
+      "quote": "từ không trung hạ xuống sơn đỉnh của một tòa đại sơn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thiên Uyên Thành",
+      "new_value": "động phủ của Hàn Lập",
+      "chapter": 1772,
+      "note": "về xem sư tôn xuất quan chưa",
+      "quote": "ta liền trở về động phủ xem sư tôn xuất quan chưa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "lầu các bạch ngọc trong tiểu thế giới phong ấn",
+      "chapter": 1772,
+      "note": "cắt liên hệ ngoại giới",
+      "quote": "kích phát pháp trận phong ấn hoàn toàn nơi đây",
+      "kind": "explicit"
+    },
+    {
+      "entity": "đan dược linh thạch tu luyện của đệ tử",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Băng Phượng",
+      "chapter": 1772,
+      "note": "giao giữ để phát cho đệ tử",
+      "quote": "linh thạch cần cho tu luyện của các ngươi giao cho Băng sư cô",
+      "kind": "explicit"
+    }
   ],
   "relations": [
-    {"source": "Hàn Lập", "relation": "sư phụ", "target": "Bạch Quả Nhi", "start_chapter": 1770, "end_chapter": null, "note": "đệ tử ký danh", "quote": "đệ tử ký danh của Hàn Lập", "kind": "explicit"},
-    {"source": "Hàn Lập", "relation": "sư phụ", "target": "Hải Đại Thiếu", "start_chapter": 1772, "end_chapter": null, "note": "", "quote": "Hải Đại Thiếu hai trăm năm trước đã được Hàn Lập phái đến", "kind": "inferred"},
-    {"source": "Hàn Lập", "relation": "sư phụ", "target": "Khí Linh Tử", "start_chapter": 1772, "end_chapter": null, "note": "", "quote": "Khí Linh Tử sư huynh được kế thừa đạo pháp thần thông", "kind": "inferred"},
-    {"source": "Mạc Giản Ly", "relation": "sư phụ", "target": "Diệp tiên tử", "start_chapter": 1768, "end_chapter": null, "note": "ký danh", "quote": "tiên tử đã từng là ký danh đệ tử Mạc tiền bối", "kind": "explicit"},
-    {"source": "Huy trưởng lão", "relation": "thành viên", "target": "Lũng gia", "start_chapter": 1767, "end_chapter": null, "note": "", "quote": "Người này chính là Huy trưởng lão của Lũng gia", "kind": "explicit"},
-    {"source": "Hiểu Phong Tiên Tử", "relation": "thành viên", "target": "Cốc gia", "start_chapter": 1767, "end_chapter": null, "note": "chi chủ", "quote": "vị Cốc gia chi chủ này", "kind": "explicit"},
-    {"source": "Nguyên Sát Thánh Tổ", "relation": "kẻ thù", "target": "Hàn Lập", "start_chapter": 1770, "end_chapter": null, "note": "", "quote": "Hắn đã kết đại thù với vị Ma Tổ này", "kind": "explicit"},
-    {"source": "Lũng gia lão tổ", "relation": "đồng minh", "target": "Thiên Thu Thánh nữ", "start_chapter": 1769, "end_chapter": null, "note": "hợp tác", "quote": "hai ta hợp tác đều có lợi", "kind": "explicit"},
-    {"source": "Tần Tố Nhi", "relation": "đồng minh", "target": "Hàn Lập", "start_chapter": 1771, "end_chapter": null, "note": "ước định giao dịch", "quote": "có ước định cùng Hàn Lập tiến hành những cuộc giao dịch lớn", "kind": "explicit"},
-    {"source": "Tần Tố Nhi", "relation": "thành viên", "target": "Thiên Hồ Tộc", "start_chapter": 1771, "end_chapter": null, "note": "", "quote": "Tần Tố Nhi của Thiên Hồ Tộc", "kind": "explicit"},
-    {"source": "Băng Phượng", "relation": "khác", "target": "Hải Đại Thiếu", "start_chapter": 1772, "end_chapter": null, "note": "chỉ điểm tu luyện (sư cô)", "quote": "do đệ nhị Nguyên Anh cùng Băng sư cô chỉ điểm", "kind": "explicit"}
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Bạch Quả Nhi",
+      "start_chapter": 1770,
+      "end_chapter": null,
+      "note": "đệ tử ký danh",
+      "quote": "đệ tử ký danh của Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Hải Đại Thiếu",
+      "start_chapter": 1772,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Hải Đại Thiếu hai trăm năm trước đã được Hàn Lập phái đến",
+      "kind": "inferred"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Khí Linh Tử",
+      "start_chapter": 1772,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Khí Linh Tử sư huynh được kế thừa đạo pháp thần thông",
+      "kind": "inferred"
+    },
+    {
+      "source": "Mạc Giản Ly",
+      "relation": "sư phụ",
+      "target": "Diệp tiên tử",
+      "start_chapter": 1768,
+      "end_chapter": null,
+      "note": "ký danh",
+      "quote": "tiên tử đã từng là ký danh đệ tử Mạc tiền bối",
+      "kind": "explicit"
+    },
+    {
+      "source": "Huy trưởng lão",
+      "relation": "thành viên",
+      "target": "Lũng gia",
+      "start_chapter": 1767,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Người này chính là Huy trưởng lão của Lũng gia",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hiểu Phong Tiên Tử",
+      "relation": "thành viên",
+      "target": "Cốc gia",
+      "start_chapter": 1767,
+      "end_chapter": null,
+      "note": "chi chủ",
+      "quote": "vị Cốc gia chi chủ này",
+      "kind": "explicit"
+    },
+    {
+      "source": "Nguyên Sát Thánh Tổ",
+      "relation": "kẻ thù",
+      "target": "Hàn Lập",
+      "start_chapter": 1770,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Hắn đã kết đại thù với vị Ma Tổ này",
+      "kind": "explicit"
+    },
+    {
+      "source": "Lũng gia lão tổ",
+      "relation": "đồng minh",
+      "target": "Thiên Thu Thánh nữ",
+      "start_chapter": 1769,
+      "end_chapter": null,
+      "note": "hợp tác",
+      "quote": "hai ta hợp tác đều có lợi",
+      "kind": "explicit"
+    },
+    {
+      "source": "Tần Tố Nhi",
+      "relation": "đồng minh",
+      "target": "Hàn Lập",
+      "start_chapter": 1771,
+      "end_chapter": null,
+      "note": "ước định giao dịch",
+      "quote": "có ước định cùng Hàn Lập tiến hành những cuộc giao dịch lớn",
+      "kind": "explicit"
+    },
+    {
+      "source": "Tần Tố Nhi",
+      "relation": "thành viên",
+      "target": "Thiên Hồ Tộc",
+      "start_chapter": 1771,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Tần Tố Nhi của Thiên Hồ Tộc",
+      "kind": "explicit"
+    },
+    {
+      "source": "Băng Phượng",
+      "relation": "khác",
+      "target": "Hải Đại Thiếu",
+      "start_chapter": 1772,
+      "end_chapter": null,
+      "note": "chỉ điểm tu luyện (sư cô)",
+      "quote": "do đệ nhị Nguyên Anh cùng Băng sư cô chỉ điểm",
+      "kind": "explicit"
+    }
   ],
   "plot_threads": [
-    {"title": "Kế hoạch xâm nhập Ma giới tìm Tẩy Linh Trì", "type": "mục tiêu", "description": "Lũng gia lão tổ rủ Hàn Lập, Diệp tiên tử, Lâm gia đi Ma giới mấy chục năm sau ma kiếp để tìm cơ duyên Đại Thừa.", "opened_chapter": 1767, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Hàn Lập cần tiến Hợp Thể hậu kỳ trước ma kiếp", "type": "mục tiêu", "description": "Vì thù Nguyên Sát Thánh Tổ, Hàn Lập muốn tăng tu vi, cần Minh Hà Thần Nhũ theo ước định với Thanh Nguyên Tử.", "opened_chapter": 1770, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Hàn Lập tìm một người", "type": "bí ẩn", "description": "Hàn Lập đi khắp nhân yêu hai tộc hỏi thăm một người (nàng), không có kết quả.", "opened_chapter": 1770, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Mối thù Hàn Lập và Nguyên Sát Thánh Tổ", "type": "mối thù", "description": "Phân niệm của Thánh Tổ bị hủy ở Nhân giới.", "opened_chapter": null, "resolved_chapter": null, "resolution": "", "status": "open"},
-    {"title": "Linh hoàng mới thần bí", "type": "bí ẩn", "description": "Nữ tu Hợp Thể trung kỳ chưa rõ lai lịch.", "opened_chapter": 1770, "resolved_chapter": null, "resolution": "", "status": "open"}
+    {
+      "title": "Kế hoạch xâm nhập Ma giới tìm Tẩy Linh Trì",
+      "type": "mục tiêu",
+      "description": "Lũng gia lão tổ rủ Hàn Lập, Diệp tiên tử, Lâm gia đi Ma giới mấy chục năm sau ma kiếp để tìm cơ duyên Đại Thừa.",
+      "opened_chapter": 1767,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Hàn Lập cần tiến Hợp Thể hậu kỳ trước ma kiếp",
+      "type": "mục tiêu",
+      "description": "Vì thù Nguyên Sát Thánh Tổ, Hàn Lập muốn tăng tu vi, cần Minh Hà Thần Nhũ theo ước định với Thanh Nguyên Tử.",
+      "opened_chapter": 1770,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Hàn Lập tìm một người",
+      "type": "bí ẩn",
+      "description": "Hàn Lập đi khắp nhân yêu hai tộc hỏi thăm một người (nàng), không có kết quả.",
+      "opened_chapter": 1770,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Mối thù Hàn Lập và Nguyên Sát Thánh Tổ",
+      "type": "mối thù",
+      "description": "Phân niệm của Thánh Tổ bị hủy ở Nhân giới.",
+      "opened_chapter": null,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Linh hoàng mới thần bí",
+      "type": "bí ẩn",
+      "description": "Nữ tu Hợp Thể trung kỳ chưa rõ lai lịch.",
+      "opened_chapter": 1770,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
   ]
 }
