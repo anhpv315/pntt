@@ -1,0 +1,1490 @@
+{
+  "batch": "2036-2041",
+  "chapters": [
+    {
+      "seq": 2036,
+      "title": "Trùng Tu linh quyết",
+      "summary": "Hàn Lập vượt nội hải diệt quái ngư, nghỉ ở tiểu đảo. Xem lại bốn thánh chuyên và bản đồ Khấp Linh bí tàng, rồi bày pháp trận tu luyện.",
+      "key_points": [
+        "Phong Viêm tinh",
+        "bản đồ Khấp Linh bí tàng"
+      ],
+      "time_marker": "nửa ngày sau; hôm sau"
+    },
+    {
+      "seq": 2037,
+      "title": "Huyễn Dạ Bạch gia",
+      "summary": "Hàn Lập tu Bách Mạch Luyện Bảo Quyết và Luyện Thần Thuật, bay qua sơn mạc. Gặp Ma tộc Bạch gia bị dơi ma vây, ra tay giúp.",
+      "key_points": [
+        "Kim Triện Văn",
+        "Tử Quang Thụ"
+      ],
+      "time_marker": "hơn mười ngày bay qua sơn mạc"
+    },
+    {
+      "seq": 2038,
+      "title": "Bạch Vân Hinh",
+      "summary": "Hàn Lập giết dơi ma, cự bức bị thương chạy. Bạch Vân Hinh giới thiệu, đổi nửa Tử Linh quả lấy ma thạch, mời Hàn Lập về Huyễn Dạ thành.",
+      "key_points": [
+        "Huyết Ảnh độn",
+        "đổi Tử Linh quả"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2039,
+      "title": "Kim Hi Thử",
+      "summary": "Hàn Lập đồng ý theo Bạch gia, nghe về Phúc Thiên Cư Sĩ. Trên đường gặp Bạch gia và Trữ gia tranh Kim Hi Thử, Bạch Vân Hinh dọa Trữ gia chạy.",
+      "key_points": [
+        "Phúc Thiên Cư Sĩ",
+        "Dạ Yểm Sư"
+      ],
+      "time_marker": "năm ngày sau; mấy tháng sau"
+    },
+    {
+      "seq": 2040,
+      "title": "Huyễn Dạ Thành",
+      "summary": "Đến Huyễn Dạ thành, Hàn Lập từ chối gia nhập Bạch gia, hỏi Bát Túc ma tích, nhận ngọc bài rồi dạo thành một mình, thấy Vạn nô tháp.",
+      "key_points": [
+        "ngọc bài",
+        "Bát Túc ma tích"
+      ],
+      "time_marker": "năm sáu ngày; một tháng sau"
+    },
+    {
+      "seq": 2041,
+      "title": "Vạn nô tháp",
+      "summary": "Hàn Lập vào Vạn nô tháp, thấy khôi lỗi ma tinh, nô lệ thổ âm tộc bị Trữ gia mua. Hàn Lập không mua nô lệ, muốn xem khôi lỗi.",
+      "key_points": [
+        "ma tinh khôi lỗi",
+        "thổ âm tộc"
+      ],
+      "time_marker": ""
+    }
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Mở đầu Hàn Lập đang chạy từ hạp cốc sau khi lấy Phong Viêm tinh",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập đang ở Vạn nô tháp, sắp xem nơi bán ma tinh khôi lỗi"
+  },
+  "characters": [
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn huynh",
+        "Hàn mỗ",
+        "đạo hữu"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nhân vật chính, đang ở Ma giới, tu Phạn Thánh Chân Ma công, Bách Mạch Luyện Bảo Quyết, Luyện Thần Thuật; thật sự Hợp Thể hậu kỳ nhưng giả vờ Luyện Hư hậu kỳ, xưng tán tu họ Hàn.",
+      "identity_hints": [
+        "nhân vật chính",
+        "đang đi tìm Khấp Linh bí tàng và Linh Trì, Linh Liên ở Ma giới",
+        "có bốn khối thánh chuyên lấy từ Huyết Nha thành chủ"
+      ],
+      "named": true,
+      "first_chapter": 2036
+    },
+    {
+      "name": "Bạch Vân Hinh",
+      "aliases": [
+        "Bạch tiên tử",
+        "thiếu phụ",
+        "mỹ phụ",
+        "phu nhân",
+        "thập tam cô tổ"
+      ],
+      "gender": "nữ",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thiếu phụ Ma tộc Luyện Hư kỳ của Huyễn Dạ Bạch gia, đệ tử chân truyền, dẫn đầu nhóm đi hoang địa tìm Tử Linh quả; ngoại hình như hai mươi tuổi, váy dài xanh biếc; được gọi 'phu nhân', 'thập tam cô tổ'; tặng ngọc bài cho Hàn Lập.",
+      "identity_hints": [
+        "Bạch gia Huyễn Dạ thành",
+        "Luyện Hư kỳ"
+      ],
+      "named": true,
+      "first_chapter": 2037
+    },
+    {
+      "name": "Bạch Ẩn",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tộc huynh của Bạch Vân Hinh, nam tử trung niên khuôn mặt bình phàm, Luyện Hư kỳ.",
+      "identity_hints": [
+        "Bạch gia",
+        "Luyện Hư kỳ"
+      ],
+      "named": true,
+      "first_chapter": 2038
+    },
+    {
+      "name": "Bạch Anh",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tộc huynh của Bạch Vân Hinh, nho sinh trung niên mặc nho sam, Luyện Hư kỳ; khuyên Hàn Lập đến Bạch gia.",
+      "identity_hints": [
+        "Bạch gia",
+        "Luyện Hư kỳ",
+        "nho sinh"
+      ],
+      "named": true,
+      "first_chapter": 2038
+    },
+    {
+      "name": "Phúc Thiên Cư Sĩ",
+      "aliases": [
+        "Phúc Thiên tiền bối",
+        "Phúc Thiên gia tổ",
+        "Bạch gia lão tổ"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão tổ Bạch gia tu luyện thể thuật, Thiên Ma công đến cực hạn, chỉ kém một bước đến Thánh Tổ (chỉ được nhắc đến).",
+      "identity_hints": [
+        "lão tổ Bạch gia",
+        "luyện thể"
+      ],
+      "named": true,
+      "first_chapter": 2039
+    },
+    {
+      "name": "Bạch Binh",
+      "aliases": [
+        "lão giả râu dài",
+        "đại ca"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Lão giả râu dài Nguyên Anh hậu kỳ của Bạch gia, bị kẹt mấy trăm năm, muốn lấy nội đan Kim Hi Thử để tiến Hóa Thần; xưng chất tôn với Bạch Vân Hinh.",
+      "identity_hints": [
+        "Bạch gia",
+        "Tây Bạch Minh tam huynh đệ",
+        "Nguyên Anh hậu kỳ"
+      ],
+      "named": true,
+      "first_chapter": 2039
+    },
+    {
+      "name": "hoàng bào Ma tộc nam tử buộc tóc",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một trong hai huynh đệ của Bạch Binh, áo vàng buộc tóc, Nguyên Anh kỳ, hộ pháp cho Bạch Binh.",
+      "identity_hints": [
+        "Bạch gia",
+        "Tây Bạch Minh tam huynh đệ"
+      ],
+      "named": false,
+      "first_chapter": 2039
+    },
+    {
+      "name": "hoàng bào Ma tộc nam tử gầy yếu",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một trong hai huynh đệ của Bạch Binh, khuôn mặt gầy yếu, áo vàng, Nguyên Anh kỳ.",
+      "identity_hints": [
+        "Bạch gia",
+        "Tây Bạch Minh tam huynh đệ"
+      ],
+      "named": false,
+      "first_chapter": 2039
+    },
+    {
+      "name": "thanh niên Trữ gia áo bào trắng",
+      "aliases": [
+        "Trữ tiểu tặc"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thanh niên Trữ gia Nguyên Anh kỳ, thả Dạ Yểm Sư, xưng 'bổn thiếu gia', muốn cướp Kim Hi Thử, bị đồng bạn kéo chạy.",
+      "identity_hints": [
+        "Trữ gia",
+        "túi da bên hông"
+      ],
+      "named": false,
+      "first_chapter": 2039
+    },
+    {
+      "name": "ba đồng bạn Trữ gia áo bào trắng",
+      "aliases": [],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Ba Ma tộc Trữ gia khác (cùng thanh niên tạo thành bốn người) dùng bốn phi kiếm trắng trong suốt.",
+      "identity_hints": [
+        "Trữ gia",
+        "bốn phi kiếm trắng"
+      ],
+      "named": false,
+      "first_chapter": 2039
+    },
+    {
+      "name": "chưởng quầy Vạn nô tháp",
+      "aliases": [
+        "trung niên nam tử"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trung niên nam tử áo đen, Ma tộc Hóa Thần, chưởng quầy Vạn nô tháp, dẫn Hàn Lập đi xem nô lệ.",
+      "identity_hints": [
+        "Vạn nô tháp",
+        "Huyễn Dạ thành"
+      ],
+      "named": false,
+      "first_chapter": 2041
+    },
+    {
+      "name": "ba khách nhân Trữ gia ở Vạn nô tháp",
+      "aliases": [],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Hai nam một nữ Ma tộc Nguyên Anh kỳ, hơn hai mươi tuổi, tay áo thêu chữ 'Trữ' bạc, mua nô lệ thổ âm tộc.",
+      "identity_hints": [
+        "Trữ gia",
+        "Vạn nô tháp"
+      ],
+      "named": false,
+      "first_chapter": 2041
+    },
+    {
+      "name": "đại hán đón phu nhân",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại hán da đen dẫn đoàn thú xe Bạch gia đến đón Bạch Vân Hinh theo lệnh 'lão gia'.",
+      "identity_hints": [
+        "Bạch gia",
+        "thú xe"
+      ],
+      "named": false,
+      "first_chapter": 2040
+    },
+    {
+      "name": "lão gia (chồng Bạch Vân Hinh)",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người được đại hán gọi là 'lão gia', sai đón Bạch Vân Hinh (chỉ được nhắc đến); suy ra là chồng nàng.",
+      "identity_hints": [
+        "Bạch gia"
+      ],
+      "named": false,
+      "first_chapter": 2040
+    },
+    {
+      "name": "Huyết Nha thành chủ",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thành chủ Huyết Nha thành, trước kia giữ bốn khối thánh chuyên (chỉ được nhắc đến).",
+      "identity_hints": [
+        "Huyết Nha thành"
+      ],
+      "named": true,
+      "first_chapter": 2036
+    },
+    {
+      "name": "Khấp Linh Thánh Tổ",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh tổ danh tiếng ở Ma giới, người để lại bốn khối thánh chuyên và Khấp Linh bí tàng (chỉ được nhắc đến).",
+      "identity_hints": [
+        "thánh chuyên",
+        "Khấp Linh bí tàng"
+      ],
+      "named": true,
+      "first_chapter": 2036
+    }
+  ],
+  "creatures": [
+    {
+      "name": "Huyết Tuyến dơi ma",
+      "type": "yêu thú",
+      "description": "Bầy dơi hai cánh đỏ như máu, to nửa trượng, ma văn đen, phun lục diễm; da dày như sắt đá.",
+      "abilities": "Phun lửa xanh, ma phong, Huyết Ảnh độn",
+      "owner": "",
+      "first_chapter": 2037
+    },
+    {
+      "name": "cự bức đầu lĩnh",
+      "type": "yêu thú",
+      "description": "Dơi ma cực lớn đầu có cặp sừng tím nhạt phóng hồ quang bạc, thủ lĩnh bầy dơi; bị chặt một cánh, dùng Huyết Ảnh độn chạy thoát.",
+      "abilities": "Hồ quang bạc, lục diễm, huyết vụ, Huyết Ảnh độn",
+      "owner": "",
+      "first_chapter": 2038
+    },
+    {
+      "name": "quái ngư lam mang",
+      "type": "yêu thú",
+      "description": "Cá nhỏ cỡ ngón cái, không vảy, đầu dài nhọn như đao, bắn ra từ biển; bị Hàn Lập giết hàng vạn con.",
+      "abilities": "Bắn như mũi tên",
+      "owner": "",
+      "first_chapter": 2036
+    },
+    {
+      "name": "ma cầm",
+      "type": "yêu thú",
+      "description": "Đàn ma cầm không rõ tên ở hạp cốc đã dây dưa với Hàn Lập; cũng có ma cầm thân dê đầu ưng ở sơn mạc.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2036
+    },
+    {
+      "name": "ma thú mặc giáp thú",
+      "type": "yêu thú",
+      "description": "Ma thú cổ quái trong thạch động bị tiểu kiếm xanh chém hai nửa rồi bị Hàn Lập thiêu.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2036
+    },
+    {
+      "name": "muỗi hút máu",
+      "type": "linh trùng",
+      "description": "Đàn muỗi hút máu lớn gấp trăm lần bình thường tập kích Hàn Lập ở sơn mạc.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Kim Hi Thử",
+      "type": "yêu thú",
+      "description": "Ma thú chuột lớn hơn mười trượng, lông ánh vàng, cực hiếm; nội đan giúp đột phá bình cảnh; đã chết, bị Bạch gia và Trữ gia tranh.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2039
+    },
+    {
+      "name": "Dạ Yểm Sư",
+      "type": "linh thú",
+      "description": "Sư tử ma hai đầu, đen, cao năm sáu trượng, linh thú hộ tộc của Trữ gia.",
+      "abilities": "Phun phong nhận đen",
+      "owner": "thanh niên Trữ gia áo bào trắng",
+      "first_chapter": 2039
+    },
+    {
+      "name": "ma mãng",
+      "type": "khác",
+      "description": "Hai con trăn ma do hai phi đao đen của Bạch gia hóa ra.",
+      "abilities": "",
+      "owner": "hai hoàng bào Ma tộc Bạch gia",
+      "first_chapter": 2039
+    },
+    {
+      "name": "Bát Túc ma tích",
+      "type": "yêu thú",
+      "description": "Ma thú dùng làm vật cưỡi xuyên Huyễn Khiếu sa mạc; các đại gia tộc Huyễn Dạ thành không bán cho người ngoài (chỉ được nhắc đến).",
+      "abilities": "",
+      "owner": "đại gia tộc Huyễn Dạ thành",
+      "first_chapter": 2040
+    },
+    {
+      "name": "ma thú kéo xe (như lộc như mã)",
+      "type": "yêu thú",
+      "description": "Ma thú tựa lộc tựa mã kéo thú xe Bạch gia.",
+      "abilities": "",
+      "owner": "Bạch gia",
+      "first_chapter": 2040
+    }
+  ],
+  "locations": [
+    {
+      "name": "nội hải",
+      "type": "biển",
+      "parent": "",
+      "description": "Vùng biển cạnh rừng rậm biên giới, ít hải thú hơn ngoại hải.",
+      "first_chapter": 2036
+    },
+    {
+      "name": "tiểu đảo (thạch động)",
+      "type": "đảo",
+      "parent": "nội hải",
+      "description": "Đảo chừng mười dặm, núi cao hơn ngàn trượng, hơi nước bao phủ; Hàn Lập nghỉ tu luyện trong thạch động.",
+      "first_chapter": 2036
+    },
+    {
+      "name": "hạp cốc",
+      "type": "hạp cốc",
+      "parent": "",
+      "description": "Nơi Hàn Lập lấy Phong Viêm tinh (chỉ nhắc lại).",
+      "first_chapter": 2036
+    },
+    {
+      "name": "sơn mạc",
+      "type": "vùng núi",
+      "parent": "",
+      "description": "Dãy núi ẩm ướt, sương mù đủ màu, rộng cực lớn; Hàn Lập bay hơn mười ngày mới hết.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Thiên Uyên Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Nơi từng diễn ra chiến sự mà Hàn Lập tham gia (chỉ được nhắc đến).",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Huyết Nha thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Thành nơi Hàn Lập lấy thánh chuyên và mua bản đồ.",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Hấp Ma Nghĩ Hải",
+      "type": "vùng",
+      "parent": "",
+      "description": "Nơi Hàn Lập từng bị vây khốn (chỉ nhắc đến).",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Huyễn Dạ thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Cự thành đá vàng ngàn dặm, lơ lửng có đại cấm chế, cấm thần niệm; hơn mười ma tôn, tứ đại gia tộc; ở giữa Huyễn Khiếu sa mạc và hoang địa; có ma quán, Vạn nô tháp.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "hoang địa",
+      "type": "vùng",
+      "parent": "",
+      "description": "Vùng hoang vu rộng lớn có Tử Quang thụ, Kim Hi Thử, ma cầm; ngoài rìa là đồi núi dẫn đến Huyễn Dạ thành.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Huyễn Khiếu sa mạc",
+      "type": "sa mạc",
+      "parent": "",
+      "description": "Một trong các cấm địa danh tiếng ở Thánh giới, rất nguy hiểm; quê thổ âm tộc.",
+      "first_chapter": 2039
+    },
+    {
+      "name": "Thánh Giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Ma giới/Thánh giới nơi Hàn Lập đang ở.",
+      "first_chapter": 2039
+    },
+    {
+      "name": "khách khanh lầu của Bạch gia",
+      "type": "kiến trúc",
+      "parent": "Huyễn Dạ thành",
+      "description": "Nơi ở dành cho khách khanh Bạch gia, Bạch Vân Hinh mời Hàn Lập.",
+      "first_chapter": 2040
+    },
+    {
+      "name": "Vạn nô tháp",
+      "type": "cửa hàng/tháp",
+      "parent": "Huyễn Dạ thành",
+      "description": "Tháp buôn nô lệ và ma thú, có truyền tống trận, khôi lỗi gác cửa.",
+      "first_chapter": 2041
+    },
+    {
+      "name": "Ma quán",
+      "type": "cơ sở dạy",
+      "parent": "Huyễn Dạ thành",
+      "description": "Nơi dạy ma công cơ bản như đạo quán ở linh giới.",
+      "first_chapter": 2040
+    }
+  ],
+  "factions": [
+    {
+      "name": "Huyễn Dạ Bạch gia",
+      "type": "gia tộc Ma tộc",
+      "leader": "Phúc Thiên Cư Sĩ (lão tổ)",
+      "description": "Một trong tứ đại gia tộc Huyễn Dạ thành, nổi tiếng với cỏ Thuyên và trà định thần; muốn mời chào Hàn Lập.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Trữ gia",
+      "type": "gia tộc Ma tộc",
+      "leader": "",
+      "description": "Gia tộc có linh thú hộ tộc Dạ Yểm Sư, tranh Kim Hi Thử với Bạch gia; áo thêu chữ Trữ.",
+      "first_chapter": 2039
+    },
+    {
+      "name": "Tứ đại gia tộc Huyễn Dạ thành",
+      "type": "nhóm gia tộc",
+      "leader": "",
+      "description": "Bốn gia tộc độc chiếm nơi này nhờ Bát Túc ma tích.",
+      "first_chapter": 2040
+    },
+    {
+      "name": "Vạn nô tháp (thế lực)",
+      "type": "thương hội",
+      "leader": "",
+      "description": "Cửa hiệu buôn nô lệ, có bí thuật luyện ma tinh khôi lỗi độc môn.",
+      "first_chapter": 2041
+    },
+    {
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Chủng tộc chính ở Ma giới.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "thổ âm tộc",
+      "type": "tộc",
+      "leader": "",
+      "description": "Tộc ở chỗ sâu Huyễn Khiếu sa mạc, thiên phú ma công thổ thuộc tính; bị bán làm nô lệ.",
+      "first_chapter": 2041
+    }
+  ],
+  "items": [
+    {
+      "name": "Phong Viêm tinh",
+      "type": "vật liệu",
+      "grade": "",
+      "effects": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "bốn khối thánh chuyên",
+      "type": "tài liệu/bản đồ",
+      "grade": "",
+      "effects": "Ghi ma công bí thuật của Khấp Linh Thánh Tổ; ghép bốn khối chiếu bản đồ Khấp Linh bí tàng.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "bản đồ Khấp Linh bí tàng",
+      "type": "bản đồ",
+      "grade": "",
+      "effects": "Ký hiệu hắc long một sừng ở trung tâm, không chú giải vị trí.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "tiểu kiếm màu xanh",
+      "type": "phi kiếm",
+      "grade": "",
+      "effects": "Chém ma thú trong thạch động.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "vòng tay trữ vật của Hàn Lập",
+      "type": "trữ vật",
+      "grade": "",
+      "effects": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "trận bàn",
+      "type": "pháp trận",
+      "grade": "",
+      "effects": "Năm sáu trận bàn bày pháp trận ngũ sắc để tu luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "cực phẩm linh thạch",
+      "type": "linh thạch",
+      "grade": "cực phẩm",
+      "effects": "Tiêu hao để vận pháp trận tu luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Tử Linh quả",
+      "type": "linh quả",
+      "grade": "",
+      "effects": "Chủ dược luyện đan của Bạch gia; chỉ có tác dụng với cảnh giới Hợp Thể trở xuống.",
+      "owner": "Bạch gia",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Tử Quang Thụ",
+      "type": "linh thụ",
+      "grade": "",
+      "effects": "Cây đỏ tím cao hơn ba ngàn trượng, kết Tử Linh quả.",
+      "owner": "",
+      "first_chapter": 2037
+    },
+    {
+      "name": "vòng trữ vật chứa ma thạch",
+      "type": "trữ vật",
+      "grade": "",
+      "effects": "Trả cho Hàn Lập đổi nửa Tử Linh quả.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2038
+    },
+    {
+      "name": "ma thạch",
+      "type": "tiền tệ",
+      "grade": "",
+      "effects": "Tiền tệ Ma giới.",
+      "owner": "",
+      "first_chapter": 2038
+    },
+    {
+      "name": "cỏ Thuyên",
+      "type": "linh thảo",
+      "grade": "",
+      "effects": "Đặc sản vang danh của Bạch gia.",
+      "owner": "Bạch gia",
+      "first_chapter": 2037
+    },
+    {
+      "name": "hương trà Bạch gia",
+      "type": "trà",
+      "grade": "",
+      "effects": "Định thần trừ tà.",
+      "owner": "Bạch gia",
+      "first_chapter": 2038
+    },
+    {
+      "name": "Phệ Linh Thiên Hỏa",
+      "type": "linh hỏa",
+      "grade": "",
+      "effects": "Thiêu ma cầm thành tro.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "hắc sắc ma giáp",
+      "type": "giáp",
+      "grade": "",
+      "effects": "Hiện từ thân Hàn Lập chặn lục diễm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2038
+    },
+    {
+      "name": "Bát Hoang Hoàng Mộc Chu",
+      "type": "phi thuyền",
+      "grade": "",
+      "effects": "Phi thuyền vàng dài vài chục trượng của Bạch gia; thu nhỏ thành hoàng quang một thước.",
+      "owner": "Bạch Vân Hinh",
+      "first_chapter": 2039
+    },
+    {
+      "name": "ba phi đao đen",
+      "type": "phi đao",
+      "grade": "",
+      "effects": "Ma diễm đen; hóa ma mãng.",
+      "owner": "hoàng bào Ma tộc Bạch gia",
+      "first_chapter": 2039
+    },
+    {
+      "name": "bốn phi kiếm trắng trong suốt",
+      "type": "phi kiếm",
+      "grade": "",
+      "effects": "Tỏa bông tuyết hàn khí.",
+      "owner": "Trữ gia",
+      "first_chapter": 2039
+    },
+    {
+      "name": "túi da bên hông (Trữ gia)",
+      "type": "linh thú đại",
+      "grade": "",
+      "effects": "Chứa Dạ Yểm Sư.",
+      "owner": "thanh niên Trữ gia áo bào trắng",
+      "first_chapter": 2039
+    },
+    {
+      "name": "ngọc bài của Bạch Vân Hinh",
+      "type": "ngọc bài",
+      "grade": "",
+      "effects": "Xanh thẳm, vân máu, khắc cung nữ Phi Thiên giống Bạch Vân Hinh; giúp vào Bạch gia không bị cản.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2040
+    },
+    {
+      "name": "thiết bài của chưởng quầy Vạn nô tháp",
+      "type": "lệnh bài",
+      "grade": "",
+      "effects": "Điều khiển khôi lỗi và mở cửa vàng.",
+      "owner": "chưởng quầy Vạn nô tháp",
+      "first_chapter": 2041
+    },
+    {
+      "name": "ma tinh khôi lỗi",
+      "type": "khôi lỗi",
+      "grade": "",
+      "effects": "Bí thuật độc môn Vạn nô tháp; không bị nguyên thần ký phụ thúc dục, dùng pháp khí pháp quyết; Nguyên Anh bình thường khó thắng.",
+      "owner": "Vạn nô tháp",
+      "first_chapter": 2041
+    },
+    {
+      "name": "nội đan Kim Hi Thử",
+      "type": "nội đan",
+      "grade": "",
+      "effects": "Giúp Bạch Binh đột phá bình cảnh.",
+      "owner": "",
+      "first_chapter": 2039
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Phạn Thánh Chân Ma công",
+      "type": "ma công",
+      "levels": "Hàn Lập tu đến cực điểm",
+      "effects": "Chủ tu công pháp.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Chân Ma pháp tướng",
+      "type": "pháp tướng",
+      "levels": "",
+      "effects": "Ba đầu sáu tay phủ vảy lân, hỗ trợ tu luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Kim Thân Pháp Tướng",
+      "type": "pháp tướng",
+      "levels": "",
+      "effects": "Ba đầu sáu tay màu vàng.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Bách Mạch Luyện Bảo Quyết",
+      "type": "luyện thể tiên giới",
+      "levels": "",
+      "effects": "Hình thành Kim Triện Văn trên xương, thân có thể so Chân Linh; tu rất đau, mỗi ngày chỉ tu một chút.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Kim Triện Văn",
+      "type": "linh văn tiên giới",
+      "levels": "",
+      "effects": "Phù văn vàng trên xương cốt.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Luyện Thần Thuật",
+      "type": "thần thức tiên giới",
+      "levels": "tầng hai mới chạm ranh giới",
+      "effects": "Tăng thần niệm nhiều lần, hy vọng tiến Đại Thừa.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Hắc Ma trảo",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Biến thân cao thêm ba bốn trượng, vảy đen, hai trảo.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Huyết Ảnh độn",
+      "type": "độn thuật",
+      "levels": "",
+      "effects": "Độn thuật thoát thân của cự bức.",
+      "owner": "cự bức đầu lĩnh",
+      "first_chapter": 2038
+    },
+    {
+      "name": "Thiên Ma công",
+      "type": "ma công",
+      "levels": "",
+      "effects": "Luyện thể ma công Phúc Thiên Cư Sĩ tu đến cực hạn.",
+      "owner": "Phúc Thiên Cư Sĩ",
+      "first_chapter": 2039
+    },
+    {
+      "name": "tơ bụi xám",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Tro bụi thành tơ xám xuyên thủng quái ngư.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2036
+    }
+  ],
+  "realms": [
+    {
+      "name": "Luyện Hư kỳ",
+      "path": "tu tiên/ma",
+      "description": "Cảnh giới Ma tộc/Hàn Lập giả vờ.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Hợp Thể hậu kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới thật của Hàn Lập.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Hóa Thần kỳ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Nguyên Anh kỳ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 2039
+    },
+    {
+      "name": "Đại Thừa Kỳ",
+      "path": "tu tiên",
+      "description": "Cảnh giới Hàn Lập hướng tới.",
+      "first_chapter": 2037
+    },
+    {
+      "name": "Ma tôn",
+      "path": "ma",
+      "description": "Cấp cường giả Ma giới; Hàn Lập bịa tìm cơ hội tiến giai.",
+      "first_chapter": 2040
+    },
+    {
+      "name": "Thánh Tổ",
+      "path": "ma",
+      "description": "Cấp cao hơn ma tôn.",
+      "first_chapter": 2036
+    },
+    {
+      "name": "Kết đan kỳ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 2041
+    },
+    {
+      "name": "Trúc Cơ kỳ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 2041
+    },
+    {
+      "name": "Luyện Khí kỳ",
+      "path": "tu tiên",
+      "description": "",
+      "first_chapter": 2041
+    },
+    {
+      "name": "Chân Linh",
+      "path": "",
+      "description": "Tồn tại để so độ cứng thân thể.",
+      "first_chapter": 2037
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Khấp Linh bí tàng",
+      "category": "khác",
+      "definition": "Bí tàng của Khấp Linh Thánh Tổ, bản đồ trên thánh chuyên, chưa biết vị trí.",
+      "first_chapter": 2036
+    },
+    {
+      "term": "Thánh Giới",
+      "category": "địa lý",
+      "definition": "Cách gọi Ma giới.",
+      "first_chapter": 2039
+    },
+    {
+      "term": "Linh Trì và Linh Liên",
+      "category": "khác",
+      "definition": "Vật Hàn Lập hy vọng tìm ở Ma giới để tiến Đại Thừa.",
+      "first_chapter": 2037
+    },
+    {
+      "term": "thề tâm ma",
+      "category": "quy tắc",
+      "definition": "Lời thề dùng tâm ma ràng buộc.",
+      "first_chapter": 2037
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập diệt đàn quái ngư",
+      "type": "chiến đấu",
+      "chapter_start": 2036,
+      "chapter_end": 2036,
+      "location": "nội hải",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "tấn công"
+        },
+        {
+          "name": "quái ngư lam mang",
+          "role": "đối phương"
+        }
+      ],
+      "cause": "Quái ngư tập kích khi Hàn Lập bay qua biển",
+      "outcome": "Hàng vạn quái ngư bị diệt, số còn lại bỏ chạy",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "tơ bụi xám",
+      "time_marker": "nửa ngày sau",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập tu luyện ở tiểu đảo",
+      "type": "tu luyện",
+      "chapter_start": 2036,
+      "chapter_end": 2037,
+      "location": "tiểu đảo (thạch động)",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        }
+      ],
+      "cause": "Nghiên cứu thánh chuyên rồi tu luyện trong pháp trận",
+      "outcome": "Xem thánh chuyên, hiện bản đồ Khấp Linh bí tàng, tu Bách Mạch Luyện Bảo Quyết, Luyện Thần Thuật",
+      "consequences": [
+        "Xương cốt hiện Kim Triện Văn"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "ban đêm rồi sáng hôm sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập cứu nhóm Bạch gia",
+      "type": "chiến đấu",
+      "chapter_start": 2037,
+      "chapter_end": 2038,
+      "location": "cây Tử Quang Thụ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "trợ chiến"
+        },
+        {
+          "name": "Bạch Vân Hinh",
+          "role": ""
+        },
+        {
+          "name": "Bạch Ẩn",
+          "role": ""
+        },
+        {
+          "name": "Bạch Anh",
+          "role": ""
+        },
+        {
+          "name": "Huyết Tuyến dơi ma",
+          "role": "đối phương"
+        }
+      ],
+      "cause": "Bạch gia bị bầy dơi vây trên Tử Quang Thụ",
+      "outcome": "Giết hơn mười dơi, cự bức đầu lĩnh bị thương chạy; Ma tộc thoát vây",
+      "consequences": [
+        "Hàn Lập đổi nửa Tử Linh quả lấy ma thạch",
+        "Bạch Vân Hinh mời về Huyễn Dạ thành"
+      ],
+      "winner": "Hàn Lập",
+      "methods": "Hắc Ma trảo, thân pháp ẩn hiện, ma giáp",
+      "time_marker": "hơn mười ngày bay qua sơn mạc",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Giao dịch Tử Linh quả",
+      "type": "giao dịch",
+      "chapter_start": 2038,
+      "chapter_end": 2038,
+      "location": "cây Tử Quang Thụ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Bạch Vân Hinh",
+          "role": ""
+        }
+      ],
+      "cause": "Bạch gia cần Tử Linh quả",
+      "outcome": "Hàn Lập nhường nửa, nhận vòng trữ vật ma thạch",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Bạch gia và Trữ gia tranh Kim Hi Thử",
+      "type": "tranh chấp",
+      "chapter_start": 2039,
+      "chapter_end": 2039,
+      "location": "rìa hoang địa",
+      "participants": [
+        {
+          "name": "Bạch Binh",
+          "role": ""
+        },
+        {
+          "name": "thanh niên Trữ gia áo bào trắng",
+          "role": ""
+        },
+        {
+          "name": "Bạch Vân Hinh",
+          "role": "giải vây"
+        }
+      ],
+      "cause": "Tranh thi thể Kim Hi Thử",
+      "outcome": "Bạch Vân Hinh đến, Trữ gia bỏ chạy, Bạch gia chia thi thể",
+      "consequences": [],
+      "winner": "Bạch gia",
+      "methods": "phi đao, phi kiếm, Dạ Yểm Sư",
+      "time_marker": "mấy tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đến Huyễn Dạ thành",
+      "type": "di chuyển",
+      "chapter_start": 2039,
+      "chapter_end": 2040,
+      "location": "Huyễn Dạ thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Bạch Vân Hinh",
+          "role": ""
+        }
+      ],
+      "cause": "Đi cùng Bạch gia",
+      "outcome": "Bạch Vân Hinh tặng ngọc bài, Hàn Lập từ chối gia nhập và vào thành một mình",
+      "consequences": [
+        "Hàn Lập hỏi Bát Túc ma tích, bị từ chối"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hơn một tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thăm Vạn nô tháp",
+      "type": "thăm viếng",
+      "chapter_start": 2041,
+      "chapter_end": 2041,
+      "location": "Vạn nô tháp",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "chưởng quầy Vạn nô tháp",
+          "role": ""
+        },
+        {
+          "name": "ba khách nhân Trữ gia ở Vạn nô tháp",
+          "role": ""
+        }
+      ],
+      "cause": "Hàn Lập tò mò",
+      "outcome": "Xem nô lệ, không mua; muốn xem ma tinh khôi lỗi",
+      "consequences": [
+        "Trữ gia mua nô lệ thổ âm tộc"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "Hợp Thể hậu kỳ (thật)",
+      "new_value": "giả làm Luyện Hư hậu kỳ trước Bạch gia",
+      "chapter": 2037,
+      "note": "Che giấu tu vi",
+      "quote": "đang che dấu tu vi chỉ ở mức Luyện Hư hậu kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "Luyện Thần Thuật tầng một",
+      "new_value": "chạm ranh giới tầng hai",
+      "chapter": 2037,
+      "note": "Tiến độ công pháp",
+      "quote": "chỉ mới vừa chạm ranh giới tầng thứ hai",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể hậu kỳ",
+      "chapter": 2037,
+      "note": "Đã tiến giai trước đó",
+      "quote": "vì tiến giai lên Hợp Thể hậu kỳ mới dám tu luyện",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tử Linh quả",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch gia (chưa chia)",
+      "new_value": "Bạch gia mua lại nửa phần của Hàn Lập",
+      "chapter": 2038,
+      "note": "Đổi lấy ma thạch",
+      "quote": "nguyện đem ma thạch tương đương giá trị để trao đổi một nửa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "vòng trữ vật chứa ma thạch",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch Vân Hinh",
+      "new_value": "Hàn Lập",
+      "chapter": 2038,
+      "note": "",
+      "quote": "lấy ra một vòng trữ vật chứa đầy ma thạch giao cho Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọc bài của Bạch Vân Hinh",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Bạch Vân Hinh",
+      "new_value": "Hàn Lập",
+      "chapter": 2040,
+      "note": "",
+      "quote": "Hàn Lập không khách khí nhận lấy ngọc bội",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Hi Thử",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "đã chết, thi thể Bạch gia giành",
+      "chapter": 2039,
+      "note": "Không rõ ai giết",
+      "quote": "phân chia thi thể con Kim Hi Thử kia",
+      "kind": "explicit"
+    },
+    {
+      "entity": "cự bức đầu lĩnh",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "bị chặt một cánh, độn thoát",
+      "chapter": 2038,
+      "note": "",
+      "quote": "Cái cánh bị chém phăng thành mấy mảnh",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "tiểu đảo",
+      "new_value": "Huyễn Dạ thành",
+      "chapter": 2040,
+      "note": "",
+      "quote": "đây chính là Huyễn Dạ thành của Bạch gia ta",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "tán tu",
+      "new_value": "vẫn tán tu, từ chối gia nhập Bạch gia",
+      "chapter": 2040,
+      "note": "Không gia nhập vài trăm năm",
+      "quote": "trong khoảng mấy trăm năm nữa sẽ không gia nhập bất cứ thế lực nào",
+      "kind": "explicit"
+    },
+    {
+      "entity": "thổ âm tộc nô lệ",
+      "entity_type": "faction",
+      "attribute": "owner",
+      "old_value": "Vạn nô tháp",
+      "new_value": "ba khách Trữ gia",
+      "chapter": 2041,
+      "note": "Bán nô lệ",
+      "quote": "giao ra ma thạch đem đám nô lệ thổ âm tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "quái ngư lam mang",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "hàng vạn con bị Hàn Lập diệt sát",
+      "chapter": 2036,
+      "note": "",
+      "quote": "Hàn Lập chỉ một kích liền diệt sát mấy trăm con quái ngư",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ma thú mặc giáp thú",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "bị phi kiếm xanh trảm đôi, thi thể bị thiêu thành tro",
+      "chapter": 2036,
+      "note": "",
+      "quote": "đã bị trảm thành hai nửa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "biển rộng",
+      "new_value": "tiểu đảo (thạch động), nghỉ lại tu luyện",
+      "chapter": 2036,
+      "note": "",
+      "quote": "trước mặt bất ngờ hiện ra lối vào một thạch động",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Huyết Tuyến dơi ma",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "nhiều con bị Hàn Lập giết, bầy tan chạy",
+      "chapter": 2038,
+      "note": "",
+      "quote": "đã có hơn mười con dơi ma chết trong tay Hàn Lập",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Hợp Thể hậu kỳ",
+      "new_value": "Luyện Hư hậu kỳ (giả)",
+      "chapter": 2040,
+      "note": "Bạch Vân Hinh tin lời che giấu",
+      "quote": "Đạo hữu tu vi đã đến cảnh giới Luyện Hư hậu kỳ đại thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Huyễn Dạ thành",
+      "new_value": "Vạn nô tháp",
+      "chapter": 2041,
+      "note": "",
+      "quote": "Vừa tiến vào cửa cự tháp",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Bạch Vân Hinh",
+      "relation": "thành viên",
+      "target": "Huyễn Dạ Bạch gia",
+      "start_chapter": 2037,
+      "end_chapter": null,
+      "note": "",
+      "quote": "chúng ta là người của Huyễn Dạ Bạch gia",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bạch Ẩn",
+      "relation": "huynh đệ",
+      "target": "Bạch Vân Hinh",
+      "start_chapter": 2038,
+      "end_chapter": null,
+      "note": "tộc huynh",
+      "quote": "hai vị tộc huynh của thiếp thân",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bạch Anh",
+      "relation": "huynh đệ",
+      "target": "Bạch Vân Hinh",
+      "start_chapter": 2038,
+      "end_chapter": null,
+      "note": "tộc huynh",
+      "quote": "hai vị tộc huynh của thiếp thân",
+      "kind": "explicit"
+    },
+    {
+      "source": "Phúc Thiên Cư Sĩ",
+      "relation": "khác",
+      "target": "Huyễn Dạ Bạch gia",
+      "start_chapter": 2039,
+      "end_chapter": null,
+      "note": "lão tổ",
+      "quote": "Vị Bạch gia lão tổ này",
+      "kind": "explicit"
+    },
+    {
+      "source": "Bạch Binh",
+      "relation": "khác",
+      "target": "Bạch Vân Hinh",
+      "start_chapter": 2039,
+      "end_chapter": null,
+      "note": "chất tôn của cô tổ",
+      "quote": "chất tôn Bạch Binh xin khấu đầu bái kiến",
+      "kind": "explicit"
+    },
+    {
+      "source": "Dạ Yểm Sư",
+      "relation": "chủ sở hữu",
+      "target": "Trữ gia",
+      "start_chapter": 2039,
+      "end_chapter": null,
+      "note": "linh thú hộ tộc",
+      "quote": "hộ tộc linh thú của Trữ gia chúng ta",
+      "kind": "explicit"
+    },
+    {
+      "source": "Trữ gia",
+      "relation": "kẻ thù",
+      "target": "Huyễn Dạ Bạch gia",
+      "start_chapter": 2039,
+      "end_chapter": null,
+      "note": "tranh Kim Hi Thử",
+      "quote": "Con Kim Hi Thử này bổn thiếu gia muốn có",
+      "kind": "explicit"
+    },
+    {
+      "source": "lão gia (chồng Bạch Vân Hinh)",
+      "relation": "đạo lữ",
+      "target": "Bạch Vân Hinh",
+      "start_chapter": 2040,
+      "end_chapter": null,
+      "note": "suy ra từ xưng hô phu nhân",
+      "quote": "tiểu nhân phụng mệnh lão gia tới đón phu nhân",
+      "kind": "inferred"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Tìm vị trí Khấp Linh bí tàng",
+      "type": "mục tiêu",
+      "description": "Hàn Lập có bản đồ nhưng không biết khu vực; định mua thêm bản đồ.",
+      "opened_chapter": 2036,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Gặp Phúc Thiên Cư Sĩ",
+      "type": "mục tiêu",
+      "description": "Hàn Lập muốn gặp lão tổ luyện thể Bạch gia và hỏi về Bát Túc ma tích.",
+      "opened_chapter": 2039,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Bát Túc ma tích và Huyễn Khiếu sa mạc",
+      "type": "bí ẩn",
+      "description": "Vì sao Bát Túc ma tích là căn bản độc vị của các đại gia tộc; Hàn Lập muốn vào sa mạc.",
+      "opened_chapter": 2040,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Linh Trì, Linh Liên và tiến Đại Thừa",
+      "type": "mục tiêu",
+      "description": "Hàn Lập tìm Linh Trì, Linh Liên hoặc tu Luyện Thần Thuật tầng hai.",
+      "opened_chapter": 2037,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Ma tinh khôi lỗi của Vạn nô tháp",
+      "type": "phục bút",
+      "description": "Hàn Lập muốn xem/mua ma tinh khôi lỗi có thủ pháp lạ.",
+      "opened_chapter": 2041,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
+}

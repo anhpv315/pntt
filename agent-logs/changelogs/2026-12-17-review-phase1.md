@@ -79,3 +79,6 @@ Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa c
 
 ## pntt-audit chế độ B2 (G-045)
 - 5 agent Sonnet xác minh 173 cảnh báo (cảnh giới, chuỗi đổi chủ, chết rồi xuất hiện); `data/audit/conflicts.json`: 59 mục cần xử lý, còn lại báo động giả. Chưa sửa dữ liệu gốc.
+
+## Sửa dữ liệu theo B2 (G-045)
+- Sửa trực tiếp ~15 mục trong `data/extract/` (xoá/sửa mục sai), agent đọc chương thêm 4 owner và sửa/xoá 9 mục; sao lưu `data/extract_bak_b2/`; 0 quote lệch, 0 lỗi nghiêm trọng. Trùng tên/tách thực thể để Pha 2.

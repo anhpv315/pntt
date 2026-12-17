@@ -1,0 +1,959 @@
+{
+ "batch": "1830-1832",
+ "chapters": [
+  {
+   "seq": 1830,
+   "title": "Xa Kỵ Cung",
+   "summary": "Hàn Lập và lão giả áo xanh trao đổi hỏi đáp. Lão giả xưng là Xa Kỵ Cung, Thánh Tổ bị nhốt trong Trấn Ma Tỏa, cho biết nó là Huyền Thiên Chi Bảo bán thành phẩm và cách tế luyện nhờ Âm Dương Minh Trì hoặc Hoàng Tuyền Địa Hỏa.",
+   "key_points": [
+    "Xa Kỵ Cung xưng là Thánh Tổ",
+    "Trấn Ma Tỏa là Huyền Thiên Chi Bảo chưa thành, 13 tầng cấm chế",
+    "Rút hỗn độn khí cần Âm Dương Minh Trì/Hoàng Tuyền Địa Hỏa"
+   ],
+   "time_marker": ""
+  },
+  {
+   "seq": 1831,
+   "title": "Hỗn Độn nhị khí",
+   "summary": "Xa Kỵ Cung muốn giao dịch, Hàn Lập rút thần niệm. Hàn Lập phong ấn hộp gỗ bằng phù lục và lôi điện, cất vào vòng trữ vật, tính cách đối phó Huyết Quang. Hơn một tháng sau hai ma tộc cao giai đến sơn cốc.",
+   "key_points": [
+    "Hàn Lập rút thần niệm khỏi Trấn Ma Tỏa",
+    "Phong ấn hộp gỗ",
+    "Hai ma tộc cao giai đến đại quân Ma tộc"
+   ],
+   "time_marker": "hơn một tháng sau"
+  },
+  {
+   "seq": 1832,
+   "title": "Đại chiến tái khởi",
+   "summary": "Đôi ma tộc gặp Tàng lão quái bàn công Ỷ Thiên thành. Hơn mười ngày sau bảy vầng thái dương hóa xám, Ngũ Dương Hóa Nguyệt bắt đầu, Hàn Lập đến đại điện gặp Ngân Quang tiên tử, Thanh Long thượng nhân.",
+   "key_points": [
+    "Liên thủ Ma tộc nhắm Ỷ Thiên thành",
+    "Ngũ Dương Hóa Nguyệt bắt đầu",
+    "Hội nghị trong đại điện"
+   ],
+   "time_marker": "hơn mười ngày sau"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Mở giữa cuộc hỏi đáp giữa Hàn Lập (hóa thân thần niệm) và lão giả áo xanh trong Trấn Ma Tỏa",
+  "ends_mid_scene": true,
+  "ending_note": "Chương 1832 kết ở đại điện Ỷ Thiên thành (dòng 101) đang bàn đại sự trước khi Ma tộc kéo đến. Không thấy điểm nghi gộp chương: 3 chương đều ngắn (~100 dòng), mỗi chương có tiêu đề riêng ở dòng 1."
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn mỗ",
+    "tại hạ",
+    "vãn bối"
+   ],
+   "gender": "nam",
+   "race": "Nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ Hợp Thể kỳ, dùng hóa thân thần niệm gặp Xa Kỵ Cung trong Trấn Ma Tỏa, sau đó trấn phong hộp gỗ ở Ỷ Thiên Thành.",
+   "identity_hints": [
+    "tu sĩ Nhân tộc diệt sát ba Tôn giả của Huyết Quang",
+    "ở Ỷ Thiên Thành"
+   ],
+   "named": true,
+   "first_chapter": 1830
+  },
+  {
+   "name": "Xa Kỵ Cung",
+   "aliases": [
+    "lão giả áo xanh",
+    "bản tọa",
+    "lão phu"
+   ],
+   "gender": "nam",
+   "race": "Cổ Ma tộc (Thánh Tộc)",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "thất thường, dễ nổi giận, mắt có ngân quang",
+   "description": "Thánh Tổ của Thánh Giới, một trong những Thánh Tổ tồn tại lâu nhất, bị nhốt nhiều năm trong Trấn Ma Tỏa, đã phá giải còn ba tầng cấm chế cuối.",
+   "identity_hints": [
+    "lão giả áo xanh trong Trấn Ma Tỏa",
+    "Thánh Tổ Cổ Ma giới"
+   ],
+   "named": true,
+   "first_chapter": 1830
+  },
+  {
+   "name": "Huyết Quang",
+   "aliases": [
+    "Huyết Quang Thánh Tổ",
+    "Huyết Quang thượng nhân",
+    "Huyết Quang đại nhân"
+   ],
+   "gender": "nam",
+   "race": "Cổ Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thánh Tổ Ma tộc, chủ cũ của Trấn Ma Tỏa, thứ hạng trong các Thánh Tổ không cao; ở Linh Giới chỉ là một hóa thân. Chân thân chưa hàng lâm.",
+   "identity_hints": [
+    "thủ lĩnh Ma tộc hàng lâm vùng này",
+    "chủ của ba Tôn giả bị Hàn Lập giết"
+   ],
+   "named": true,
+   "first_chapter": 1830
+  },
+  {
+   "name": "Tàng lão quái",
+   "aliases": [
+    "Tàng lão quái",
+    "hắc giáp nam tử"
+   ],
+   "gender": "nam",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tôn giả được tạm điều tới, kiệt ngạo, Hợp Thể hậu kỳ đại thành, chỉ một bước nữa thành thánh tổ; cầm đầu công Ỷ Thiên thành. Nhận dạng 'hắc giáp nam tử' là suy ra từ cảnh hắn dẫn đầu ra đón.",
+   "identity_hints": [
+    "tôn giả công Ỷ Thiên thành"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Lãnh Nhận",
+   "aliases": [],
+   "gender": "nam",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thiếu niên băng lãnh, hậu nhân chính thống của Tuyết Thiên thánh tổ, thần thông hàn lãnh; đi cùng Tàng lão quái.",
+   "identity_hints": [
+    "hậu nhân Tuyết Thiên thánh tổ"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Vũ nha đầu",
+   "aliases": [
+    "nữ tử Ma tộc nhỏ xinh"
+   ],
+   "gender": "nữ",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Nữ tôn giả nhỏ xinh, có huyết mạch của Minh La thánh tổ. Nhận là nữ tử nhỏ xinh là suy ra.",
+   "identity_hints": [
+    "huyết mạch Minh La thánh tổ"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Yên tôn giả",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "Hỏa Nguyên Thành",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tôn giả yếu nhất trong nhóm công Ỷ Thiên thành (chỉ được nhắc đến).",
+   "identity_hints": [
+    "xuất thân Hỏa Nguyên Thành"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Lực tôn giả",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tôn giả đã bị tu sĩ Nhân tộc đánh chết cùng hai người nữa (chỉ được nhắc đến).",
+   "identity_hints": [
+    "một trong ba tôn giả bị diệt"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Mỹ phụ vận y phục màu hồng phấn",
+   "aliases": [
+    "mỹ phụ"
+   ],
+   "gender": "nữ",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Cao giai ma tộc đi phi xa, sư muội của nam tử trung niên, được Huyết Quang phái đi tìm vật bị mất.",
+   "identity_hints": [
+    "Âm Dương nhị sát (suy ra)"
+   ],
+   "named": false,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Nam tử trung niên áo bạc",
+   "aliases": [
+    "trung niên nam tử",
+    "sư huynh"
+   ],
+   "gender": "nam",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Cao giai ma tộc áo bào bạc, đi cùng mỹ phụ; biết rõ thực lực nhóm Tàng lão quái.",
+   "identity_hints": [
+    "Âm Dương nhị sát (suy ra)"
+   ],
+   "named": false,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Ngân Quang tiên tử",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "Nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "đeo mặt nạ bạc",
+   "personality": "",
+   "description": "Nữ tu gọi Hàn Lập là Hàn huynh, nhắc hắn là chiến lực lớn nhất.",
+   "identity_hints": [
+    "đeo mặt na bạc ở đại điện Ỷ Thiên thành"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Lâm Loan tiên tử",
+   "aliases": [
+    "Lâm tiên tử",
+    "Lâm tỷ tỷ"
+   ],
+   "gender": "nữ",
+   "race": "Nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ Hợp Thể nhiều năm, Thái thượng trưởng lão tứ đại tông môn, lo việc trật tự trong thành.",
+   "identity_hints": [
+    "Hợp Thể, Thái thượng trưởng lão"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Thanh Long thượng nhân",
+   "aliases": [
+    "Thanh Long đạo hữu"
+   ],
+   "gender": "nam",
+   "race": "Nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tu sĩ Hợp Thể, Thái thượng trưởng lão tứ đại tông môn, giọng nôn nóng trong điện.",
+   "identity_hints": [
+    "Hợp Thể, Thái thượng trưởng lão"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Tuyết Thiên thánh tổ",
+   "aliases": [
+    "Tuyết Thiên đại nhân"
+   ],
+   "gender": "",
+   "race": "Cổ Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thánh tổ (chỉ được nhắc đến), tổ tiên của Lãnh Nhận.",
+   "identity_hints": [
+    "thánh tổ Ma tộc"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Minh La thánh tổ",
+   "aliases": [],
+   "gender": "",
+   "race": "Cổ Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thánh tổ (chỉ được nhắc đến), huyết mạch truyền cho Vũ nha đầu.",
+   "identity_hints": [
+    "thánh tổ Ma tộc"
+   ],
+   "named": true,
+   "first_chapter": 1832
+  },
+  {
+   "name": "Ma Tôn có thân thể cực mạnh",
+   "aliases": [],
+   "gender": "nam",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Một trong ba Tôn giả bị Hàn Lập giết, sức mạnh và thân thể tựa Thánh Tổ (chỉ được nhắc đến).",
+   "identity_hints": [
+    "Tôn giả thứ nhất"
+   ],
+   "named": false,
+   "first_chapter": 1831
+  },
+  {
+   "name": "Ma Tôn triệu Thiên Quỷ",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tôn giả dùng dị bảo triệu hồi Thiên Quỷ từ Minh giới (chỉ được nhắc đến).",
+   "identity_hints": [
+    "Tôn giả thứ hai"
+   ],
+   "named": false,
+   "first_chapter": 1831
+  },
+  {
+   "name": "Ma Tôn luyện Tử Mẫu Chân Ma",
+   "aliases": [],
+   "gender": "",
+   "race": "Ma tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Tôn giả biết luyện chế Tử Mẫu Chân Ma, Xa Kỵ Cung chỉ nghe nói về một trong ba (chỉ được nhắc đến).",
+   "identity_hints": [
+    "Tôn giả thứ ba"
+   ],
+   "named": false,
+   "first_chapter": 1831
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Thiên Quỷ",
+   "type": "khác",
+   "description": "Triệu từ Minh giới (chỉ được nhắc đến)",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Cầm điểu hai đầu màu đen",
+   "type": "linh thú",
+   "description": "Kéo phi xa ma tộc",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Nguyên Anh màu vàng kim của Hàn Lập",
+   "type": "khác",
+   "description": "Nguyên Anh đứng trên đầu Hàn Lập",
+   "abilities": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1831
+  }
+ ],
+ "locations": [
+  {
+   "name": "Trấn Ma Tỏa",
+   "type": "không gian trong pháp bảo",
+   "parent": "",
+   "description": "Không gian 13 tầng cấm chế bên trong Huyền Thiên Chi Bảo, nơi Xa Kỵ Cung bị nhốt",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Thánh Giới",
+   "type": "giới",
+   "parent": "Cổ Ma Giới",
+   "description": "Thế giới của Cổ Ma tộc, tràn ngập Chân Ma khí",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Cổ Ma Giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Giới của Ma tộc (Thánh Giới)",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Linh Giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Giới của Nhân tộc, bị Cổ Ma giới xâm nhập",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Minh giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi Thiên Quỷ được triệu hồi (chỉ được nhắc đến)",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Ỷ Thiên Thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Thành lớn của Nhân tộc, nơi Hàn Lập ở, khó đánh",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Thiên Uyên Thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Địa phận Hàn Lập tính rời khỏi",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Thánh đảo",
+   "type": "đảo",
+   "parent": "",
+   "description": "Nơi nhân yêu hai tộc có thần thông (chỉ được nhắc đến)",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Hỏa Nguyên Thành",
+   "type": "thành",
+   "parent": "",
+   "description": "Nơi xuất thân của Yên tôn giả (chỉ được nhắc đến)",
+   "first_chapter": 1832
+  },
+  {
+   "name": "Âm Dương Minh Trì",
+   "type": "linh địa",
+   "parent": "",
+   "description": "Linh địa thiên địa diễn biến dùng tế luyện Trấn Ma Tỏa",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Hoàng Tuyền Địa Hỏa",
+   "type": "linh địa",
+   "parent": "",
+   "description": "Địa hỏa dưới khe sâu, dùng luyện bảo vật âm hỏa, tế luyện Trấn Ma Tỏa",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Sơn cốc đại quân Ma tộc",
+   "type": "sơn cốc",
+   "parent": "",
+   "description": "Nơi Ma tộc đóng quân, có đại điện",
+   "first_chapter": 1831
+  }
+ ],
+ "factions": [
+  {
+   "name": "Cổ Ma tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Còn gọi Thánh Tộc, Ma tộc",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Nhân Tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Tộc của Hàn Lập",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Thánh Tộc",
+   "type": "chủng tộc",
+   "leader": "",
+   "description": "Tên khác của Cổ Ma tộc",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Tứ đại tông môn",
+   "type": "tông môn",
+   "leader": "",
+   "description": "Các tông môn Nhân tộc ở Ỷ Thiên thành",
+   "first_chapter": 1832
+  },
+  {
+   "name": "Âm Dương nhị sát",
+   "type": "nhóm",
+   "leader": "",
+   "description": "Đôi trung niên nam nữ ma tộc",
+   "first_chapter": 1832
+  },
+  {
+   "name": "Đại quân thông linh của ma tộc",
+   "type": "quân đội",
+   "leader": "",
+   "description": "Đại quân Ma tộc đóng quân",
+   "first_chapter": 1831
+  }
+ ],
+ "items": [
+  {
+   "name": "Trấn Ma Tỏa",
+   "type": "pháp bảo",
+   "grade": "Huyền Thiên Chi Bảo (bán thành phẩm)",
+   "effects": "Có không gian 13 tầng cấm chế, chứa lưỡng khí âm dương hỗn độn; chỉ Thánh Tổ mới khu sử",
+   "owner": "Hàn Lập",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Hộp gỗ chứa Trấn Ma Tỏa",
+   "type": "hộp",
+   "grade": "",
+   "effects": "Đựng Trấn Ma Tỏa, bị phù lục và lôi điện phong thành hộp vàng",
+   "owner": "Hàn Lập",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Hỗn độn nhị khí",
+   "type": "linh khí",
+   "grade": "",
+   "effects": "Lưỡng khí âm dương hỗn độn rút từ Trấn Ma Tỏa, giúp tăng tu vi, luyện bảo",
+   "owner": "",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Huyền Thiên Chi Bảo",
+   "type": "phân loại",
+   "grade": "",
+   "effects": "",
+   "owner": "",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Lục dịch thần bí",
+   "type": "linh dịch",
+   "grade": "",
+   "effects": "Hàn Lập nghĩ có thể có hiệu dụng với Trấn Ma Tỏa",
+   "owner": "Hàn Lập",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Vòng tay trữ vật",
+   "type": "trữ vật",
+   "grade": "",
+   "effects": "",
+   "owner": "Hàn Lập",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Phi xa ma tộc",
+   "type": "phương tiện",
+   "grade": "",
+   "effects": "Do cầm điểu hai đầu kéo",
+   "owner": "",
+   "first_chapter": 1831
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Tử Mẫu Chân Ma",
+   "type": "phương pháp luyện chế",
+   "levels": "",
+   "effects": "Ma vật; một Ma Tôn biết luyện",
+   "owner": "",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Chân Ma khí",
+   "type": "ma công",
+   "levels": "",
+   "effects": "",
+   "owner": "",
+   "first_chapter": 1830
+  }
+ ],
+ "realms": [
+  {
+   "name": "Hợp Thể kỳ",
+   "path": "tu tiên",
+   "description": "Cảnh giới Hàn Lập",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Đại Thừa Kỳ",
+   "path": "tu tiên",
+   "description": "Cảnh giới cao hơn Hợp Thể",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Hợp Thể hậu kỳ",
+   "path": "tu tiên",
+   "description": "",
+   "first_chapter": 1831
+  },
+  {
+   "name": "Luyện Hư",
+   "path": "tu tiên",
+   "description": "",
+   "first_chapter": 1832
+  },
+  {
+   "name": "Chân Tiên",
+   "path": "tiên",
+   "description": "",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Thánh Tổ",
+   "path": "ma",
+   "description": "Cấp bậc tối cao của Cổ Ma tộc, ngang Đại Thừa",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Tôn giả",
+   "path": "ma",
+   "description": "",
+   "first_chapter": 1830
+  },
+  {
+   "name": "Ma tôn",
+   "path": "ma",
+   "description": "",
+   "first_chapter": 1831
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Thánh tế",
+   "category": "thuật ngữ",
+   "definition": "Thời điểm Ma kiếp, các Thánh Tổ hàng lâm",
+   "first_chapter": 1830
+  },
+  {
+   "term": "Ma kiếp",
+   "category": "thuật ngữ",
+   "definition": "Cuộc xâm nhập Linh giới của Ma tộc",
+   "first_chapter": 1830
+  },
+  {
+   "term": "Lưỡng khí hỗn độn",
+   "category": "thuật ngữ",
+   "definition": "Hai khí âm dương hỗn độn trong Trấn Ma Tỏa; Chân Tiên bị vây cũng khó thoát nếu thành phẩm",
+   "first_chapter": 1830
+  },
+  {
+   "term": "Ngũ Dương Hóa Nguyệt",
+   "category": "thuật ngữ",
+   "definition": "Thiên tượng bảy vầng thái dương hóa xám",
+   "first_chapter": 1832
+  },
+  {
+   "term": "Thần niệm hóa thân",
+   "category": "thuật ngữ",
+   "definition": "Hóa thân thần niệm Hàn Lập đưa vào Trấn Ma Tỏa",
+   "first_chapter": 1830
+  }
+ ],
+ "events": [
+  {
+   "name": "Hàn Lập hỏi đáp với Xa Kỵ Cung trong Trấn Ma Tỏa",
+   "type": "đàm phán",
+   "chapter_start": 1830,
+   "chapter_end": 1831,
+   "location": "Trấn Ma Tỏa",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "hóa thân thần niệm"
+    },
+    {
+     "name": "Xa Kỵ Cung",
+     "role": "Thánh Tổ bị nhốt"
+    }
+   ],
+   "cause": "Hàn Lập đưa thần niệm vào Trấn Ma Tỏa",
+   "outcome": "Xa Kỵ Cung đề nghị giao dịch, Hàn Lập rút thần niệm",
+   "consequences": [
+    "Hàn Lập phong ấn hộp"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập phong ấn hộp gỗ Trấn Ma Tỏa",
+   "type": "khác",
+   "chapter_start": 1831,
+   "chapter_end": 1831,
+   "location": "Ỷ Thiên Thành",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "thi pháp"
+    }
+   ],
+   "cause": "Đề phòng Huyết Quang",
+   "outcome": "Hộp thành hộp vàng cất vào vòng trữ vật",
+   "consequences": [],
+   "winner": "",
+   "methods": "phù lục kim ngân, lưới điện kim sắc",
+   "time_marker": "",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Ma tộc bàn kế công Ỷ Thiên thành",
+   "type": "hội nghị",
+   "chapter_start": 1831,
+   "chapter_end": 1832,
+   "location": "Sơn cốc đại quân Ma tộc",
+   "participants": [
+    {
+     "name": "Tàng lão quái",
+     "role": ""
+    },
+    {
+     "name": "Lãnh Nhận",
+     "role": ""
+    },
+    {
+     "name": "Vũ nha đầu",
+     "role": ""
+    },
+    {
+     "name": "Âm Dương nhị sát",
+     "role": ""
+    }
+   ],
+   "cause": "Tìm vật Huyết Quang bị mất",
+   "outcome": "Các bên thỏa mãn sau thương thảo",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "hơn một tháng sau",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Ngũ Dương Hóa Nguyệt bắt đầu, hội nghị tại Ỷ Thiên thành",
+   "type": "thiên tượng/hội nghị",
+   "chapter_start": 1832,
+   "chapter_end": 1832,
+   "location": "Ỷ Thiên Thành",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Ngân Quang tiên tử",
+     "role": ""
+    },
+    {
+     "name": "Thanh Long thượng nhân",
+     "role": ""
+    },
+    {
+     "name": "Lâm Loan tiên tử",
+     "role": ""
+    }
+   ],
+   "cause": "",
+   "outcome": "Ma tộc đại quân sắp đến; hội nghị trong điện",
+   "consequences": [],
+   "winner": "",
+   "methods": "",
+   "time_marker": "hơn mười ngày sau",
+   "open_at_start": false,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Trấn Ma Tỏa",
+   "entity_type": "item",
+   "attribute": "location",
+   "old_value": "trong tay Hàn Lập",
+   "new_value": "bị phong trong hộp gỗ rồi cất vào vòng trữ vật của Hàn Lập",
+   "chapter": 1831,
+   "note": "Hàn Lập trấn phong hộp",
+   "quote": "Hộp vàng chợt lóe rồi biến mất trong vòng tay trữ vật của hắn",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Trấn Ma Tỏa",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "Huyết Quang",
+   "new_value": "Hàn Lập",
+   "chapter": 1831,
+   "note": "Hàn Lập cướp được từ ba Tôn giả của Huyết Quang",
+   "quote": "ngươi đã cướp được Trấn Ma Tỏa lại đánh chết vài tên Tôn Giả",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Xa Kỵ Cung",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "",
+   "new_value": "bị vây trong Trấn Ma Tỏa nhiều năm, đã phá còn ba tầng cấm chế",
+   "chapter": 1831,
+   "note": "",
+   "quote": "đã phá giải chỉ còn ba tầng cấm chế cuối cùng",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Hợp Thể kỳ",
+   "chapter": 1830,
+   "note": "Xa Kỵ Cung gọi hắn là tồn tại Hợp Thể kỳ",
+   "quote": "với tu vi của một gã tồn tại Hợp Thể kỳ",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "location",
+   "old_value": "",
+   "new_value": "tầng cao nhất Ỷ Thiên Thành",
+   "chapter": 1831,
+   "note": "",
+   "quote": "trong tầng cao nhất của Ỷ Thiên Thành có một Nguyên Anh màu vàng kim",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Lực tôn giả",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "bị tu sĩ Nhân tộc đánh chết",
+   "chapter": 1832,
+   "note": "cùng hai tôn giả khác",
+   "quote": "tu sĩ Nhân tộc diệt sát Lực tôn giả",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Xa Kỵ Cung",
+   "relation": "khác",
+   "target": "Trấn Ma Tỏa",
+   "start_chapter": 1830,
+   "end_chapter": null,
+   "note": "bị vây khốn trong",
+   "quote": "Trấn Ma Tỏa mà không có cách nào rời đi",
+   "kind": "inferred"
+  },
+  {
+   "source": "Huyết Quang",
+   "relation": "khác",
+   "target": "Tàng lão quái",
+   "start_chapter": 1832,
+   "end_chapter": null,
+   "note": "Tàng lão quái là tôn giả được tạm điều; Huyết Quang đại nhân phân phó",
+   "quote": "Lần này chính là do Huyết Quang đại nhân tự mình phân phó",
+   "kind": "inferred"
+  },
+  {
+   "source": "Lãnh Nhận",
+   "relation": "con",
+   "target": "Tuyết Thiên thánh tổ",
+   "start_chapter": 1832,
+   "end_chapter": null,
+   "note": "hậu nhân chính thống",
+   "quote": "hậu nhân chính thống của Tuyết Thiên thánh tổ",
+   "kind": "explicit"
+  },
+  {
+   "source": "Vũ nha đầu",
+   "relation": "con",
+   "target": "Minh La thánh tổ",
+   "start_chapter": 1832,
+   "end_chapter": null,
+   "note": "có huyết mạch",
+   "quote": "cũng có huyết mạch của Minh La thánh tổ",
+   "kind": "explicit"
+  },
+  {
+   "source": "Lâm Loan tiên tử",
+   "relation": "đồng minh",
+   "target": "Hàn Lập",
+   "start_chapter": 1832,
+   "end_chapter": null,
+   "note": "cùng giữ Ỷ Thiên thành",
+   "quote": "",
+   "kind": "inferred"
+  },
+  {
+   "source": "Thanh Long thượng nhân",
+   "relation": "đồng minh",
+   "target": "Hàn Lập",
+   "start_chapter": 1832,
+   "end_chapter": null,
+   "note": "cùng giữ Ỷ Thiên thành",
+   "quote": "",
+   "kind": "inferred"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Hạn chế trí mạng của Trấn Ma Tỏa",
+   "type": "bí ẩn",
+   "description": "Xa Kỵ Cung nói còn một hạn chế nhưng không chịu tiết lộ",
+   "opened_chapter": 1830,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Giao dịch với Xa Kỵ Cung",
+   "type": "mục tiêu",
+   "description": "Xa Kỵ Cung muốn Hàn Lập đáp ứng điều kiện để chỉ phương pháp tế luyện",
+   "opened_chapter": 1831,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Huyết Quang truy tìm Trấn Ma Tỏa",
+   "type": "mối thù",
+   "description": "Ma tộc tìm vật bị mất, nhắm Ỷ Thiên thành",
+   "opened_chapter": 1831,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
+}

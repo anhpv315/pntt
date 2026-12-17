@@ -1,0 +1,1588 @@
+{
+  "batch": "2110-2115",
+  "chapters": [
+    {
+      "seq": 2110,
+      "title": "Chương 2116: Hắc Sa Nữ Tử.",
+      "summary": "Hàn Lập vào Lam Bộc thành, nghe Quan Ương mách đi Nghiễm Nguyên trai, thoáng nhầm bóng lưng nữ tử với người quen. Hắc sa nữ tử xử tử Liêu chưởng quầy vì tham ô. Hàn Lập đến Thiên Hải các.",
+      "key_points": [
+        "Quan Ương mách Nghiễm Nguyên trai",
+        "Hắc sa nữ tử giết Liêu chưởng quầy",
+        "Thiên Hải các"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2111,
+      "title": "Chương 2117: Thu Mua.",
+      "summary": "Hàn Lập thu mua Dị Ma Kim ở các cửa hàng Lam Bộc thành, gặp Hiếu Nhan ở Thải Hiên Các, biết Huyết Nha Mễ do thành chủ kiểm soát. Ngày thứ tám có nam tử râu cá trê dẫn đến gặp nhóm bán Dị Ma kim.",
+      "key_points": [
+        "Thải Hiên Các",
+        "Huyết Nha Mễ bị kiểm soát",
+        "nam tử râu cá trê dẫn đi"
+      ],
+      "time_marker": "bảy ngày, ngày thứ tám"
+    },
+    {
+      "seq": 2112,
+      "title": "Chương 2118: Vô Ưu",
+      "summary": "Hàn Lập gặp Vô Ưu, bàn giao dịch hai ngàn miếng Dị Ma kim và chốt giá bằng một nửa giá ngoài, hẹn giao dịch ngày mai. Sau đó Vô Ưu nói với đồng bọn về tình thế nguy hiểm sau khai mỏ trộm.",
+      "key_points": [
+        "Vô Ưu",
+        "giá một nửa",
+        "nhóm khai mỏ trộm"
+      ],
+      "time_marker": "ngày mai"
+    },
+    {
+      "seq": 2113,
+      "title": "Chương 2119: Quảng Nguyên Trai",
+      "summary": "Vô Ưu giải thích mỏ họ khai đã chạm mạch cực phẩm của thành chủ. Hàn Lập đến Quảng Nguyên Trai, nhìn ra Tứ Tượng Đồ, gặp Hi Nhi, Chu Di (Ma Tôn hậu kỳ đại thành) rồi lên các tầng.",
+      "key_points": [
+        "mạch khoáng thành chủ",
+        "Tứ Tượng Đồ",
+        "Chu Di"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2114,
+      "title": "Chương 2120: Thiếu Nữ Áo Gai",
+      "summary": "Hàn Lập lên tầng ba rồi bốn, gặp Lam Dĩnh áo gai chủ nhân Quảng Nguyên Trai. Nàng nêu quy củ, Hàn Lập hỏi cách mua Huyết Nha Mễ thượng phẩm số lượng lớn.",
+      "key_points": [
+        "Lam Dĩnh",
+        "quy củ trai",
+        "mua tin Huyết Nha Mễ"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 2115,
+      "title": "Chương 2121: Gặp Lại Hồng Nhan",
+      "summary": "Hàn Lập mua tin về người bán Huyết Nha Mễ trong phủ thành chủ, hỏi Lam Dĩnh về đoàn lục khí và phá guồng quay tơ. Tử Linh đến, Hàn Lập lộ chân diện và gọi tên nàng.",
+      "key_points": [
+        "mua tin",
+        "đoàn lục khí",
+        "Tử Linh"
+      ],
+      "time_marker": ""
+    }
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Mở giữa cảnh Hàn Lập đã đến cổng Lam Bộc thành cùng Quan Ương.",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập vừa lộ chân diện cho Tử Linh, chưa nói tiếp."
+  },
+  "characters": [
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn huynh",
+        "Hàn đạo hữu",
+        "Hàn mỗ",
+        "tiền bối"
+      ],
+      "gender": "nam",
+      "race": "người",
+      "origin": "",
+      "age_note": "",
+      "appearance": "khôi phục chân diện nam tử hơn hai mươi tuổi (2115)",
+      "personality": "",
+      "description": "Nhân vật chính, đang ở Ma giới, giả làm tu sĩ Luyện Hư hậu kỳ đi thu mua Dị Ma Kim và tìm Huyết Nha Mễ.",
+      "identity_hints": [
+        "họ Hàn",
+        "đến Lam Bộc thành từ bên ngoài",
+        "từ Nhân giới phi thăng",
+        "mang đoàn lục khí trong người"
+      ],
+      "named": true,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Quan Ương",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nam tử Ma tộc chèo thuyền đưa khách tới Lam Bộc thành, gợi ý Hàn Lập đến Nghiễm Nguyên trai.",
+      "identity_hints": [
+        "người chèo thuyền ở bờ gần đại môn Lam Bộc thành"
+      ],
+      "named": true,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Liêu chưởng quầy",
+      "aliases": [
+        "Liêu chưởng quần"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chưởng quầy tu vi Kết Đan kỳ của một cửa hàng ở Lam Bộc thành, tham ô sổ sách và bị Hắc sa nữ tử giết.",
+      "identity_hints": [
+        "lão giả chưởng quầy, hai trăm năm phụ trách cửa hàng"
+      ],
+      "named": true,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Thạch Hoả",
+      "aliases": [
+        "Thi Hoả"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại hán Ma tộc đầu mọc một sừng, thuộc hạ của Hắc sa nữ tử, ra tay bắt Liêu chưởng quầy và thiêu xác.",
+      "identity_hints": [
+        "đại hán Ma tộc một sừng, gọi nữ tử là Thất tiểu thư"
+      ],
+      "named": true,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Mộ Tịch",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tiểu nhị trẻ khoảng mười sáu mười bảy tuổi, dâng sổ sách tố cáo Liêu chưởng quầy, được cất nhắc làm chưởng quản cửa hàng.",
+      "identity_hints": [
+        "tiểu nhị lấy cuốn sổ đen từ tay áo"
+      ],
+      "named": true,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Hắc sa nữ tử",
+      "aliases": [
+        "Thất tiểu thư",
+        "Thất tiểu thư",
+        "sứ giả đại nhân"
+      ],
+      "gender": "nữ",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "che mặt bằng khăn đen, có hắc khí mỏng quanh người",
+      "personality": "lạnh lùng, quả quyết",
+      "description": "Nữ tử Ma tộc che mặt bằng khăn đen, được gọi là sứ giả đại nhân, Thất tiểu thư; đi kiểm tra các cửa hàng, giết Liêu chưởng quầy. Hàn Lập thoáng nhầm bóng lưng nàng với một người quen.",
+      "identity_hints": [
+        "giọng như hoàng anh",
+        "có Thạch Hoả theo hầu"
+      ],
+      "named": false,
+      "first_chapter": 2110
+    },
+    {
+      "name": "xa phu trung niên",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người đánh thú xa chở Hàn Lập đến Thiên Hải các.",
+      "identity_hints": [
+        "phu xe ở Lam Bộc thành"
+      ],
+      "named": false,
+      "first_chapter": 2110
+    },
+    {
+      "name": "Hiếu Nhan",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại trưởng quầy của Thải Hiên Các, nữ tu Hoá Thần cao giai Ma tộc, khoảng hai ba hai bốn tuổi.",
+      "identity_hints": [
+        "mặc cẩm bào",
+        "đại trưởng quầy Thải Hiên Các"
+      ],
+      "named": true,
+      "first_chapter": 2111
+    },
+    {
+      "name": "nam tử Ma tộc râu cá trê",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tu sĩ Nguyên Anh kỳ Ma tộc, dẫn Hàn Lập đến gặp Vô Ưu ở Tiên Cư Lâu.",
+      "identity_hints": [
+        "râu dài như râu cá trê"
+      ],
+      "named": false,
+      "first_chapter": 2111
+    },
+    {
+      "name": "Vô Ưu",
+      "aliases": [
+        "đại ca",
+        "lão đại"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "giữa hai lông mày có ấn khắc ma văn đỏ tươi",
+      "personality": "",
+      "description": "Thanh niên Ma tộc Luyện Hư hậu kỳ đại thành, cầm đầu nhóm khai thác trộm mỏ, có ấn ma văn đỏ giữa hai lông mày; bán hai ngàn miếng Dị Ma kim cho Hàn Lập.",
+      "identity_hints": [
+        "thủ lĩnh nhóm khai mỏ trộm",
+        "có tam đệ và Thiết Hổ dưới trướng"
+      ],
+      "named": true,
+      "first_chapter": 2112
+    },
+    {
+      "name": "tam đệ của Vô Ưu",
+      "aliases": [
+        "Tam đệ"
+      ],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nam tử Ma tộc gương mặt hơi giống Vô Ưu, gọi Vô Ưu là đại ca.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 2112
+    },
+    {
+      "name": "Thiết Hổ",
+      "aliases": [],
+      "gender": "nam",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nam trung niên Ma tộc thuộc nhóm Vô Ưu, đã giết sạch thợ mỏ biết nội tình và phong kín mỏ.",
+      "identity_hints": [],
+      "named": true,
+      "first_chapter": 2112
+    },
+    {
+      "name": "nữ tử Ma tộc thanh tú",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nữ thủ hạ của Vô Ưu, đề nghị mang khoáng thạch đi bán ở thành khác.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 2112
+    },
+    {
+      "name": "thành chủ Lam Bộc thành",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Chủ thế lực lớn nhất Lam Bộc hồ, có Lam Bộc Thánh Tổ chống lưng, nắm mạch khoáng cực phẩm và kiểm soát Huyết Nha Mễ.",
+      "identity_hints": [
+        "kiểm soát Huyết Nha Mễ",
+        "có mạch khoáng cực phẩm"
+      ],
+      "named": false,
+      "first_chapter": 2113
+    },
+    {
+      "name": "Lam Bộc Thánh Tổ",
+      "aliases": [],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thánh Tổ Ma tộc làm chỗ dựa phía sau thành chủ (chỉ được nhắc đến).",
+      "identity_hints": [],
+      "named": true,
+      "first_chapter": 2113
+    },
+    {
+      "name": "lão giả áo tro",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "mặt đỏ như lửa, mắt nhỏ dài, thân cao lớn",
+      "personality": "",
+      "description": "Tu sĩ Hoá Thần mặt đỏ rực, mắt nhỏ dài, canh giữ lối vào rừng, đọc sách cổ bọc da bạc, báo tin cho người của Quảng Nguyên Trai không cần chặn Hàn Lập.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 2113
+    },
+    {
+      "name": "Hi Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nha hoàn áo lục khoảng mười lăm mười sáu tuổi, dẫn Hàn Lập vào Quảng Nguyên Trai.",
+      "identity_hints": [
+        "nha hoàn của tiểu thư Quảng Nguyên Trai"
+      ],
+      "named": true,
+      "first_chapter": 2113
+    },
+    {
+      "name": "Chu Di",
+      "aliases": [
+        "Chu di",
+        "thiếu phụ",
+        "Ma tộc phụ nhân"
+      ],
+      "gender": "nữ",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "tóc màu hoa râm, khuôn mặt mềm mại",
+      "personality": "",
+      "description": "Thiếu phụ Ma tộc tu vi Ma Tôn hậu kỳ đại thành, tóc hoa râm, làm người hầu thân tín của Lam Dĩnh, tự xưng lão nô.",
+      "identity_hints": [],
+      "named": true,
+      "first_chapter": 2113
+    },
+    {
+      "name": "Lam Dĩnh",
+      "aliases": [
+        "thiếu nữ áo gai",
+        "Lam tiên tử",
+        "Lam đạo hữu",
+        "Lam muội muội",
+        "Dĩnh nhi",
+        "tiểu thư"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "khuôn mặt hơi thô, dung nhan bình thường, vầng trán rộng, mặc áo gai",
+      "personality": "",
+      "description": "Thiếu nữ áo gai, chủ nhân Quảng Nguyên Trai, tu vi vừa vào Hoá Thần kỳ, mang bảo vật hộ thân chống thần niệm, thạo bói toán; gọi Tử Linh là Tử tỷ tỷ.",
+      "identity_hints": [
+        "chủ nhân Quảng Nguyên Trai",
+        "dệt vải trên guồng quay tơ"
+      ],
+      "named": true,
+      "first_chapter": 2114
+    },
+    {
+      "name": "thiếu nữ áo vàng (thế thân)",
+      "aliases": [
+        "người thế thân",
+        "tỳ nữ dưới tầng ba"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Người thế thân của tiểu thư Quảng Nguyên Trai ở tầng ba, rất xinh đẹp, tiếp khách thường.",
+      "identity_hints": [
+        "ngồi sau bàn thờ bạch ngọc tầng ba"
+      ],
+      "named": false,
+      "first_chapter": 2114
+    },
+    {
+      "name": "Tử Linh",
+      "aliases": [
+        "Tử tiểu thư",
+        "Tử tỷ tỷ",
+        "tử y thiếu nữ"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "mặc tử y, đôi mắt sáng đẹp, bao phủ bởi sương mù đen",
+      "personality": "",
+      "description": "Tử y thiếu nữ che trong sương đen, bạn thân của Lam Dĩnh, từng quen biết Hàn Lập; hai người nhận ra nhau khi gặp ở lầu bốn.",
+      "identity_hints": [
+        "nghe họ Hàn thì chấn động",
+        "đã lâu không gặp Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 2115
+    },
+    {
+      "name": "thợ mỏ biết nội tình",
+      "aliases": [],
+      "gender": "",
+      "race": "Ma tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Các thợ mỏ của nhóm Vô Ưu biết nội tình mỏ trộm, bị Thiết Hổ giết diệt khẩu.",
+      "identity_hints": [
+        "thợ mỏ của nhóm Vô Ưu"
+      ],
+      "named": false,
+      "first_chapter": 2112
+    }
+  ],
+  "creatures": [
+    {
+      "name": "ma thú kéo xe",
+      "type": "khác",
+      "description": "Ma thú kéo thú xa ở Lam Bộc thành (không có tên riêng).",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 2110
+    }
+  ],
+  "locations": [
+    {
+      "name": "Lam Bộc thành",
+      "type": "thành",
+      "parent": "Lam Bộc hồ",
+      "description": "Đại thành của Ma tộc, náo nhiệt, có cấm chế cấm không, nhiều tu sĩ Hoá Thần, Luyện Hư, Ma tôn; nơi bán Huyết Nha Mễ.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Lam Bộc hồ",
+      "type": "hồ/khu vực",
+      "parent": "Thánh Giới",
+      "description": "Khu vực quanh Lam Bộc thành, thế lực thành chủ lớn nhất; đặc sản Ma Dụ Trà.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Thiên Hải các",
+      "type": "cửa hàng",
+      "parent": "Lam Bộc thành",
+      "description": "Cửa hàng được xa phu coi là đệ nhất bổn thành, bên trong là tiểu Tu Di không gian dùng không gian ma khí.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Thải Hiên Các",
+      "type": "cửa hàng",
+      "parent": "Lam Bộc thành",
+      "description": "Cửa hàng lớn ở Lam Bộc thành, đại trưởng quầy Hiếu Nhan; hàng đa dạng nhất, có hơn trăm khối Dị Ma Kim.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Tiên Cư Lâu",
+      "type": "tửu lâu/nơi nghỉ",
+      "parent": "Lam Bộc thành",
+      "description": "Nơi nổi tiếng nhất trong thành, nơi Hàn Lập gặp nhóm Vô Ưu.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Quảng Nguyên Trai",
+      "type": "lầu các/tổ chức tình báo",
+      "parent": "Lam Bộc hồ",
+      "description": "Lầu năm tầng bằng gỗ trắng trong rừng ngoài cửa đông Lam Bộc thành, có cấm chế và Tứ Tượng Trận; bán tin tức, bói toán.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Linh giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi Hàn Lập tạm nghĩ nữ tử phi thăng từ Nhân giới sẽ đến; nơi hắn có thể trở về tìm cách khác.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Nhân giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Giới mà người quen của Hàn Lập từng sống rồi phi thăng.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Ma giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Nơi Hàn Lập đang ở, Ma tộc cư ngụ.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Thánh Giới",
+      "type": "giới",
+      "parent": "",
+      "description": "Tên gọi bao quát nơi Lam Bộc thành nổi danh.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "phủ thành chủ",
+      "type": "dinh thự",
+      "parent": "Lam Bộc thành",
+      "description": "Nơi có người địa vị không thấp âm thầm bán Huyết Nha Mễ.",
+      "first_chapter": 2115
+    },
+    {
+      "name": "mỏ quặng bí mật của nhóm Vô Ưu",
+      "type": "mỏ",
+      "parent": "Lam Bộc hồ",
+      "description": "Mỏ khai thác trộm giáp ranh mạch khoáng cực phẩm của thành chủ.",
+      "first_chapter": 2112
+    }
+  ],
+  "factions": [
+    {
+      "name": "Ma tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Chủng tộc cư trú ở Ma giới, nhân vật chủ yếu của các chương.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Quảng Nguyên Trai",
+      "type": "tổ chức tình báo",
+      "leader": "Lam Dĩnh",
+      "description": "Bán thông tin, bói toán; giữ bí mật khách, đưa vào danh sách không tiếp đón nếu tiết lộ.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Thải Hiên Các",
+      "type": "cửa hàng",
+      "leader": "Hiếu Nhan",
+      "description": "Cửa hàng lớn Lam Bộc thành.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "thế lực thành chủ Lam Bộc thành",
+      "type": "thế lực",
+      "leader": "thành chủ Lam Bộc thành",
+      "description": "Thế lực lớn nhất Lam Bộc hồ, được Lam Bộc Thánh Tổ chống lưng.",
+      "first_chapter": 2113
+    },
+    {
+      "name": "nhóm khai mỏ của Vô Ưu",
+      "type": "nhóm tu sĩ",
+      "leader": "Vô Ưu",
+      "description": "Nhóm Ma tộc khai thác trộm mỏ và bán Dị Ma kim để chạy trốn.",
+      "first_chapter": 2112
+    }
+  ],
+  "items": [
+    {
+      "name": "Dị Ma Kim",
+      "type": "khoáng thạch/tài liệu",
+      "grade": "",
+      "effects": "Tài liệu Hàn Lập thu mua số lượng lớn; trong đó có thể chứa năng lượng thần bí.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Huyết Nha Mễ",
+      "type": "linh vật/đặc sản",
+      "grade": "thượng phẩm",
+      "effects": "Đặc sản Lam Bộc thành do thành chủ kiểm soát, mỗi năm chỉ bán vài khỏa.",
+      "owner": "",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Ma Dụ Trà",
+      "type": "linh trà",
+      "grade": "",
+      "effects": "Đặc sản Lam Bộc hồ, dưỡng thần, mỗi năm chỉ hơn mười cân.",
+      "owner": "",
+      "first_chapter": 2111
+    },
+    {
+      "name": "ma thạch",
+      "type": "tiền tệ",
+      "grade": "trung giai",
+      "effects": "Tiền tệ của Ma tộc.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Tiêu Ma Mộc",
+      "type": "tài liệu",
+      "grade": "",
+      "effects": "Vật liệu quý ở Ma giới, làm guồng quay tơ.",
+      "owner": "",
+      "first_chapter": 2115
+    },
+    {
+      "name": "Tứ Tượng Đồ",
+      "type": "tranh/trận",
+      "grade": "",
+      "effects": "Bốn bức tranh gương đồng, trường kiếm xanh, trường thương vàng và lệnh bài tam giác ở tầng một Quảng Nguyên Trai; che một trận pháp thứ hai.",
+      "owner": "Quảng Nguyên Trai",
+      "first_chapter": 2113
+    },
+    {
+      "name": "Tứ Tượng Trận",
+      "type": "trận pháp",
+      "grade": "",
+      "effects": "Cấm chế ở tầng một Quảng Nguyên Trai.",
+      "owner": "Quảng Nguyên Trai",
+      "first_chapter": 2113
+    },
+    {
+      "name": "tinh cầu năng lượng trong Dị Ma Kim",
+      "type": "năng lượng",
+      "grade": "",
+      "effects": "Hàn Lập từng hấp thu, giúp tăng đột biến tu vi và sinh ra đoàn lục khí.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2115
+    },
+    {
+      "name": "đoàn lục khí",
+      "type": "khí lạ",
+      "grade": "",
+      "effects": "Thứ bám trong người Hàn Lập, phá hủy guồng quay tơ trong một kích; hiện phong ấn trong Ma Anh.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2115
+    },
+    {
+      "name": "Ma Anh",
+      "type": "cơ quan/thể",
+      "grade": "",
+      "effects": "Nơi Hàn Lập tạm phong ấn đoàn lục khí.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2115
+    },
+    {
+      "name": "sổ đen ghi nhập hàng cửa hàng",
+      "type": "sổ sách",
+      "grade": "",
+      "effects": "Ghi số lượng hàng, giá và đối tượng giao dịch nhiều chục năm, chứng cứ Liêu chưởng quầy tham ô.",
+      "owner": "Hắc sa nữ tử",
+      "first_chapter": 2110
+    },
+    {
+      "name": "bảo vật hộ thân của Lam Dĩnh",
+      "type": "bảo vật",
+      "grade": "",
+      "effects": "Tự động bài xích thần niệm dò xét.",
+      "owner": "Lam Dĩnh",
+      "first_chapter": 2114
+    },
+    {
+      "name": "thạch giản chứa tin tức Huyết Nha Mễ",
+      "type": "thạch giản",
+      "grade": "",
+      "effects": "Tin về người trong phủ thành chủ bán Huyết Nha Mễ; có hai khối, khối sau chứa cách liên lạc.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2115
+    },
+    {
+      "name": "hộp ngọc trắng chứa thù lao mua tin",
+      "type": "hộp ngọc",
+      "grade": "",
+      "effects": "Hàn Lập trả cho Quảng Nguyên Trai để mua tin.",
+      "owner": "Lam Dĩnh",
+      "first_chapter": 2115
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Luyện Thần quyết",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "Hàn Lập niệm lại để điều tức khi tâm tình bất ổn.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Sưu Hồn thuật",
+      "type": "bí thuật",
+      "levels": "",
+      "effects": "Hắc sa nữ tử định dùng để kiểm tra Liêu chưởng quầy.",
+      "owner": "Hắc sa nữ tử",
+      "first_chapter": 2110
+    }
+  ],
+  "realms": [
+    {
+      "name": "Luyện Khí",
+      "path": "tu tiên",
+      "description": "Cảnh giới thấp của phần lớn ma nhân Lam Bộc thành.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Trúc Cơ",
+      "path": "tu tiên",
+      "description": "Cảnh giới phổ biến của ma nhân trong thành.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Kết Đan",
+      "path": "tu tiên",
+      "description": "Cảnh giới của Liêu chưởng quầy.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Nguyên Anh",
+      "path": "tu tiên",
+      "description": "Cảnh giới của nam tử râu cá trê.",
+      "first_chapter": 2111
+    },
+    {
+      "name": "Hoá Thần",
+      "path": "tu tiên",
+      "description": "Cảnh giới của Hiếu Nhan, lão giả áo tro, Lam Dĩnh.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Luyện Hư",
+      "path": "tu tiên",
+      "description": "Cảnh giới Hàn Lập giả lộ; chia sơ/hậu kỳ.",
+      "first_chapter": 2110
+    },
+    {
+      "name": "Luyện Hư hậu kỳ đại thành",
+      "path": "tu tiên",
+      "description": "Tu vi của Vô Ưu.",
+      "first_chapter": 2112
+    },
+    {
+      "name": "Ma tôn",
+      "path": "tu tiên (Ma tộc)",
+      "description": "Cảnh giới cao của Ma tộc; Chu Di là Ma Tôn hậu kỳ đại thành.",
+      "first_chapter": 2110
+    }
+  ],
+  "concepts": [
+    {
+      "term": "tâm ma huyết thệ",
+      "category": "quy tắc",
+      "definition": "Lời thề tâm ma máu; Vô Ưu đòi Hàn Lập thề không liên can nhóm họ.",
+      "first_chapter": 2112
+    },
+    {
+      "term": "hắc sa",
+      "category": "thuật ngữ",
+      "definition": "Khăn đen che mặt của nữ tử Ma tộc được gọi là sứ giả.",
+      "first_chapter": 2110
+    },
+    {
+      "term": "Tiểu Tu Di không gian",
+      "category": "thuật ngữ",
+      "definition": "Không gian nhỏ mở bằng không gian ma khí, thấy ở Thiên Hải các.",
+      "first_chapter": 2110
+    },
+    {
+      "term": "bói toán tổn thọ nguyên",
+      "category": "quy tắc",
+      "definition": "Bói toán của Quảng Nguyên Trai làm hao thọ nguyên nên giá rất cao.",
+      "first_chapter": 2114
+    },
+    {
+      "term": "quy củ Quảng Nguyên Trai",
+      "category": "quy tắc",
+      "definition": "Khách không được tiết lộ thông tin nếu không bị đưa vào danh sách không tiếp đón.",
+      "first_chapter": 2114
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập vào Lam Bộc thành và nghe gợi ý về Nghiễm Nguyên trai",
+      "type": "di chuyển",
+      "chapter_start": 2110,
+      "chapter_end": 2110,
+      "location": "Lam Bộc thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "Quan Ương",
+          "role": "người dẫn"
+        }
+      ],
+      "cause": "Hàn Lập thưởng ma thạch cho Quan Ương",
+      "outcome": "Quan Ương mách đi Nghiễm Nguyên trai",
+      "consequences": [
+        "Hàn Lập quyết định ghé xem"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thoáng nhầm bóng lưng nữ tử với người quen",
+      "type": "tình tiết",
+      "chapter_start": 2110,
+      "chapter_end": 2110,
+      "location": "Lam Bộc thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "Hắc sa nữ tử",
+          "role": "bị nhầm"
+        }
+      ],
+      "cause": "Bóng lưng quen thuộc",
+      "outcome": "Hàn Lập phủ nhận, niệm Luyện Thần quyết điều tức",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hắc sa nữ tử xử Liêu chưởng quầy",
+      "type": "xử tội",
+      "chapter_start": 2110,
+      "chapter_end": 2110,
+      "location": "cửa hàng ở Lam Bộc thành",
+      "participants": [
+        {
+          "name": "Hắc sa nữ tử",
+          "role": "xử"
+        },
+        {
+          "name": "Thạch Hoả",
+          "role": "thủ hạ"
+        },
+        {
+          "name": "Liêu chưởng quầy",
+          "role": "bị giết"
+        },
+        {
+          "name": "Mộ Tịch",
+          "role": "tố cáo, thay thế"
+        }
+      ],
+      "cause": "Liêu chưởng quầy tham ô sổ sách",
+      "outcome": "Liêu chưởng quầy bị giết, Mộ Tịch lên thay",
+      "consequences": [
+        "xác bị thiêu thành tro"
+      ],
+      "winner": "Hắc sa nữ tử",
+      "methods": "Thạch Hoả dùng cự lực khống chế, nữ tử bắn hắc mang xuyên mi tâm, thiêu bằng ma hoả",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đến Thiên Hải các",
+      "type": "di chuyển",
+      "chapter_start": 2110,
+      "chapter_end": 2110,
+      "location": "Thiên Hải các",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "xa phu trung niên",
+          "role": "chở"
+        }
+      ],
+      "cause": "Hàn Lập muốn đến cửa hàng lớn nhất",
+      "outcome": "Thấy tiểu Tu Di không gian trong đại sảnh",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thu mua Dị Ma Kim ở Lam Bộc thành",
+      "type": "giao dịch",
+      "chapter_start": 2111,
+      "chapter_end": 2111,
+      "location": "Lam Bộc thành",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "người mua"
+        },
+        {
+          "name": "Hiếu Nhan",
+          "role": "đại trưởng quầy Thải Hiên Các"
+        }
+      ],
+      "cause": "Hàn Lập cần Dị Ma Kim và Huyết Nha Mễ",
+      "outcome": "Thu sạch Dị Ma Kim ở các cửa hàng trong 7 ngày nhưng không mua được Huyết Nha Mễ",
+      "consequences": [
+        "tin đồn có ngoại nhân thu mua"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "bảy ngày, sang ngày thứ tám",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập gặp Vô Ưu và thương lượng hai ngàn miếng Dị Ma kim",
+      "type": "giao dịch",
+      "chapter_start": 2112,
+      "chapter_end": 2112,
+      "location": "Tiên Cư Lâu",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "người mua"
+        },
+        {
+          "name": "Vô Ưu",
+          "role": "người bán"
+        }
+      ],
+      "cause": "Vô Ưu muốn bán nhanh số Dị Ma kim",
+      "outcome": "Chốt giá một nửa giá ngoài, hẹn giao dịch ngày mai",
+      "consequences": [
+        "Vô Ưu đòi tâm ma huyết thệ"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Nhóm Vô Ưu bàn kế sau giao dịch",
+      "type": "họp bàn",
+      "chapter_start": 2112,
+      "chapter_end": 2113,
+      "location": "Lam Bộc thành",
+      "participants": [
+        {
+          "name": "Vô Ưu",
+          "role": "chủ trì"
+        },
+        {
+          "name": "Thiết Hổ",
+          "role": "báo cáo"
+        },
+        {
+          "name": "tam đệ của Vô Ưu",
+          "role": "tham gia"
+        }
+      ],
+      "cause": "Mỏ bị khai trộm, có nguy cơ bị thành chủ truy sát",
+      "outcome": "Quyết định bán nhanh rồi viễn độn",
+      "consequences": [
+        "phát hiện mạch cực phẩm thuộc thành chủ"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "ngày mai giao dịch",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập vào Quảng Nguyên Trai và nhìn ra Tứ Tượng Đồ",
+      "type": "thử thách",
+      "chapter_start": 2113,
+      "chapter_end": 2113,
+      "location": "Quảng Nguyên Trai",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "Hi Nhi",
+          "role": "dẫn đường"
+        },
+        {
+          "name": "Chu Di",
+          "role": "tầng hai"
+        }
+      ],
+      "cause": "Hàn Lập muốn gặp chủ nhân",
+      "outcome": "Nhìn ra trận pháp ẩn, được lên thẳng tầng ba/bốn; Chu Di nhận ra hắn giấu tu vi",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập gặp Lam Dĩnh, hỏi mua tin về Huyết Nha Mễ",
+      "type": "giao dịch",
+      "chapter_start": 2114,
+      "chapter_end": 2115,
+      "location": "Quảng Nguyên Trai tầng bốn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "khách"
+        },
+        {
+          "name": "Lam Dĩnh",
+          "role": "chủ"
+        },
+        {
+          "name": "Chu Di",
+          "role": "hầu"
+        }
+      ],
+      "cause": "Hàn Lập cần Huyết Nha Mễ",
+      "outcome": "Mua được thông tin người trong phủ thành chủ bán Huyết Nha Mễ cùng cách liên lạc",
+      "consequences": [
+        "hỏi thêm về đoàn lục khí"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập phá hủy guồng quay tơ bằng đoàn lục khí",
+      "type": "thử nghiệm",
+      "chapter_start": 2115,
+      "chapter_end": 2115,
+      "location": "Quảng Nguyên Trai tầng bốn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "Lam Dĩnh",
+          "role": "quan sát"
+        }
+      ],
+      "cause": "Hàn Lập muốn Lam Dĩnh nhận ra lai lịch đoàn lục khí",
+      "outcome": "Guồng quay tơ làm từ Tiêu Ma Mộc thành tro; Lam Dĩnh chưa kết luận",
+      "consequences": [],
+      "winner": "",
+      "methods": "đoàn lục khí",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập gặp lại Tử Linh",
+      "type": "gặp gỡ",
+      "chapter_start": 2115,
+      "chapter_end": 2115,
+      "location": "Quảng Nguyên Trai tầng bốn",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "chính"
+        },
+        {
+          "name": "Tử Linh",
+          "role": "được gặp"
+        },
+        {
+          "name": "Lam Dĩnh",
+          "role": "chủ nhà"
+        }
+      ],
+      "cause": "Tử Linh đến hỏi Lam Dĩnh về quẻ bói",
+      "outcome": "Hàn Lập lộ chân diện, gọi tên Tử Linh",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Luyện Hư hậu kỳ (giả lộ)",
+      "chapter": 2111,
+      "note": "chỉ để lộ một phần tu vi",
+      "quote": "Tuy chỉ để lộ ra tu vi Luyện Hư Hậu kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Liêu chưởng quầy",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "bị giết",
+      "chapter": 2110,
+      "note": "bị Hắc sa nữ tử bắn hắc mang",
+      "quote": "một đạo hắc mang lập tức loé lên rồi từ ngay chỗ mi tâm lão giả xuyên thủng mà qua",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Liêu chưởng quầy",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "chưởng quầy cửa hàng",
+      "new_value": "bị thay bởi Mộ Tịch",
+      "chapter": 2110,
+      "note": "Mộ Tịch lên chưởng quản",
+      "quote": "từ hôm nay ngươi chính là chưởng quản nơi này",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Mộ Tịch",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "tiểu nhị",
+      "new_value": "chưởng quản cửa hàng",
+      "chapter": 2110,
+      "note": "được cất nhắc",
+      "quote": "từ hôm nay ngươi chính là chưởng quản nơi này",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Dị Ma Kim",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "các cửa hàng Lam Bộc thành",
+      "new_value": "Hàn Lập",
+      "chapter": 2111,
+      "note": "Hàn Lập thu gom",
+      "quote": "Mỗi lần như vậy đều đem tất cả Dị Ma Kim của họ thu gom sạch sẽ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Vô Ưu",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Luyện Hư hậu kỳ đại thành",
+      "chapter": 2112,
+      "note": "Hàn Lập dò xét",
+      "quote": "Luyện Hư hậu kỳ đại thành!",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Chu Di",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Ma Tôn hậu kỳ đại thành",
+      "chapter": 2113,
+      "note": "Hàn Lập nhận ra",
+      "quote": "lại còn là Ma Tôn hậu kỳ đại thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lam Dĩnh",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hoá Thần kỳ (vừa tiến vào)",
+      "chapter": 2114,
+      "note": "Hàn Lập dò xét",
+      "quote": "nàng chỉ vừa tiến vào Hóa Thần kỳ mà thôi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "guồng quay tơ",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "nguyên vẹn",
+      "new_value": "hoá tro",
+      "chapter": 2115,
+      "note": "bị đoàn lục khí phá",
+      "quote": "thình lình hóa thành một đám tàn tro bay tán loạn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "dùng ngụy trang",
+      "new_value": "khôi phục chân diện",
+      "chapter": 2115,
+      "note": "lộ mặt trước Tử Linh",
+      "quote": "khôi phục lại chân diện của mình",
+      "kind": "explicit"
+    },
+    {
+      "entity": "đoàn lục khí",
+      "entity_type": "item",
+      "attribute": "location",
+      "old_value": "phong ấn trong Ma Anh",
+      "new_value": "đưa ra khỏi ngón tay rồi thu lại",
+      "chapter": 2115,
+      "note": "cho Lam Dĩnh xem",
+      "quote": "đoàn lục khí phát ra một tiếng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "bên ngoài thành",
+      "new_value": "vào Lam Bộc thành",
+      "chapter": 2110,
+      "note": "Quan Ương dẫn qua cổng thành",
+      "quote": "không chút kiểm tra nào đem Hàn Lập dẫn vào trong thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Lam Bộc thành",
+      "new_value": "Thiên Hải các",
+      "chapter": 2110,
+      "note": "đến cửa hàng lớn nhất",
+      "quote": "treo một tấm bảng hiệu, Thiên Hải các",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Liêu chưởng quầy",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Kết Đan kỳ",
+      "chapter": 2110,
+      "note": "Hắc sa nữ tử nói",
+      "quote": "Chỉ là Kết Đan kỳ mà cũng dám dùng chút tiểu đạo",
+      "kind": "explicit"
+    },
+    {
+      "entity": "sổ đen ghi nhập hàng cửa hàng",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Mộ Tịch",
+      "new_value": "Hắc sa nữ tử",
+      "chapter": 2110,
+      "note": "nhiếp lấy làm chứng cứ tham ô",
+      "quote": "cuốn sổ đã bị nhiếp vào trong tay",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hiếu Nhan",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hoá Thần kỳ cao giai",
+      "chapter": 2111,
+      "note": "Hàn Lập nhận ra",
+      "quote": "một tu sỹ Hóa Thần Kỳ cao giai Ma tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "nam tử Ma tộc râu cá trê",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Nguyên Anh kỳ",
+      "chapter": 2111,
+      "note": "Hàn Lập dò xét",
+      "quote": "chỉ là một tên Nguyên Anh kỳ Ma tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "khách sạn",
+      "new_value": "Tiên Cư Lâu",
+      "chapter": 2111,
+      "note": "theo nam tử râu cá trê đến gặp nhóm Vô Ưu",
+      "quote": "hiện đang ở Tiên Cư Lâu nổi tiếng nhất trong thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "thợ mỏ biết nội tình",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "sống",
+      "new_value": "bị giết sạch",
+      "chapter": 2112,
+      "note": "Thiết Hổ diệt khẩu",
+      "quote": "đều không lưu lại một người sống",
+      "kind": "explicit"
+    },
+    {
+      "entity": "mỏ quặng bí mật của nhóm Vô Ưu",
+      "entity_type": "location",
+      "attribute": "status",
+      "old_value": "mở",
+      "new_value": "bị phong kín hoàn toàn",
+      "chapter": 2112,
+      "note": "Thiết Hổ phong mỏ",
+      "quote": "ta còn đem cả toà mỏ quặng phong kín hoàn toàn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "lão giả áo tro",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hoá Thần kỳ",
+      "chapter": 2113,
+      "note": "Hàn Lập dò xét",
+      "quote": "đây chỉ là một gã Hóa Thần tu sỹ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Luyện Hư (giả)",
+      "chapter": 2113,
+      "note": "chỉ để lộ chút tu vi khi đi qua lão giả",
+      "quote": "chỉ hơi để lộ ra tu vi Luyện Hư một chút",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Lam Bộc thành",
+      "new_value": "Quảng Nguyên Trai",
+      "chapter": 2113,
+      "note": "đến rừng ngoài thành, vào trai",
+      "quote": "Quảng Nguyên Trai",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Luyện Hư (giả)",
+      "new_value": "bị Chu Di phát hiện có che giấu tu vi",
+      "chapter": 2113,
+      "note": "Chu Di nhận ra",
+      "quote": "các hạ đã đem một phần tu vi dấu đi rồi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lam Dĩnh",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "chủ nhân Quảng Nguyên Trai",
+      "chapter": 2114,
+      "note": "tự nhận chủ trì trai",
+      "quote": "từ khi tại hạ chủ trì Quảng Nguyên Trai đến nay",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Chu Di",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "hạ nhân của Lam Dĩnh",
+      "chapter": 2114,
+      "note": "tự xem mình là hạ nhân dù tu vi cao hơn",
+      "quote": "tự xem mình là bậc hạ nhân của thiếu nữ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bảo vật hộ thân của Lam Dĩnh",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "",
+      "new_value": "Lam Dĩnh",
+      "chapter": 2114,
+      "note": "bài xích thần niệm dò xét",
+      "quote": "mang theo loại bảo vật hộ thân nào đó",
+      "kind": "explicit"
+    },
+    {
+      "entity": "thạch giản chứa tin tức Huyết Nha Mễ",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Lam Dĩnh",
+      "new_value": "Hàn Lập",
+      "chapter": 2115,
+      "note": "bán tin cho Hàn Lập",
+      "quote": "ném về phía hắn một vật màu đen tuyền",
+      "kind": "explicit"
+    },
+    {
+      "entity": "thạch giản chứa tin tức Huyết Nha Mễ",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "nguyên vẹn",
+      "new_value": "bị Hàn Lập bóp nát thành bột",
+      "chapter": 2115,
+      "note": "sau khi ghi nhớ cách liên lạc",
+      "quote": "Thạch giản trên tay hoàn toàn biến thành bột phấn",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hộp ngọc trắng chứa thù lao mua tin",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Lam Dĩnh",
+      "chapter": 2115,
+      "note": "trả tiền mua tin",
+      "quote": "Cô gái đưa bàn tay mềm mại ra bắt lấy hộp ngọc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tử Linh",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "Quảng Nguyên Trai (tầng bốn)",
+      "chapter": 2115,
+      "note": "đến bái phỏng Lam Dĩnh",
+      "quote": "là Tử tiểu thư tới bái phỏng",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Hắc sa nữ tử",
+      "relation": "khác",
+      "target": "Thạch Hoả",
+      "start_chapter": 2110,
+      "end_chapter": null,
+      "note": "chủ - thuộc hạ",
+      "quote": "Vâng, thất tiểu thư!",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hắc sa nữ tử",
+      "relation": "khác",
+      "target": "Mộ Tịch",
+      "start_chapter": 2110,
+      "end_chapter": null,
+      "note": "chủ - người được cất nhắc",
+      "quote": "Mộ Tịch, từ hôm nay ngươi chính là chưởng quản nơi này",
+      "kind": "explicit"
+    },
+    {
+      "source": "Vô Ưu",
+      "relation": "huynh đệ",
+      "target": "tam đệ của Vô Ưu",
+      "start_chapter": 2112,
+      "end_chapter": null,
+      "note": "gọi đại ca / tam đệ",
+      "quote": "Đại ca, sự tình có thành không?",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hi Nhi",
+      "relation": "khác",
+      "target": "Lam Dĩnh",
+      "start_chapter": 2113,
+      "end_chapter": null,
+      "note": "nha hoàn - tiểu thư",
+      "quote": "tiểu thư nhà ta đang ở trên lầu đợi người đại giá",
+      "kind": "explicit"
+    },
+    {
+      "source": "Chu Di",
+      "relation": "khác",
+      "target": "Lam Dĩnh",
+      "start_chapter": 2114,
+      "end_chapter": null,
+      "note": "hạ nhân - chủ",
+      "quote": "tự xem mình là bậc hạ nhân của thiếu nữ",
+      "kind": "explicit"
+    },
+    {
+      "source": "Lam Dĩnh",
+      "relation": "khác",
+      "target": "Tử Linh",
+      "start_chapter": 2115,
+      "end_chapter": null,
+      "note": "bạn thân, gọi Tử tỷ tỷ",
+      "quote": "Đây là một người bạn tốt của tiểu muội",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "khác",
+      "target": "Tử Linh",
+      "start_chapter": 2115,
+      "end_chapter": null,
+      "note": "người quen cũ lâu không gặp",
+      "quote": "Tử Linh, đã lâu không gặp.",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Tìm Huyết Nha Mễ số lượng lớn",
+      "type": "mục tiêu",
+      "description": "Hàn Lập mua được tin có người trong phủ thành chủ bán Huyết Nha Mễ và cách liên lạc.",
+      "opened_chapter": 2111,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Đoàn lục khí trong người Hàn Lập",
+      "type": "bí ẩn",
+      "description": "Lam Dĩnh nói nó giống một thứ nhưng chưa kết luận, hỏi thêm đặc tính.",
+      "opened_chapter": 2115,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Nhóm Vô Ưu bán Dị Ma kim và bỏ trốn",
+      "type": "khác",
+      "description": "Giao dịch dự kiến ngày hôm sau, Vô Ưu lo thành chủ truy sát.",
+      "opened_chapter": 2112,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Hàn Lập và Tử Linh gặp lại",
+      "type": "khác",
+      "description": "Hàn Lập lộ chân diện cho Tử Linh.",
+      "opened_chapter": 2115,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
+}

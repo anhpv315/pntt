@@ -1,0 +1,1837 @@
+{
+  "batch": "1773-1778",
+  "chapters": [
+    {
+      "seq": 1773,
+      "title": "Vạn Độc Hỗn Nguyên Thân",
+      "summary": "Hàn Lập ngâm mình tu luyện tầng bảy và tiến Hợp Thể trung kỳ sau hơn 120 năm; đệ tử cũng tiến cảnh giới.",
+      "key_points": [
+        "tầng 7 Vạn Độc Hỗn Nguyên Thân",
+        "Hợp Thể trung kỳ"
+      ],
+      "time_marker": "hơn một trăm hai mươi năm"
+    },
+    {
+      "seq": 1774,
+      "title": "Tân Phệ Kim Trùng biến dị",
+      "summary": "Hàn Lập dặn dò đệ tử rồi rời đi; luyện Phệ Kim Trùng biến dị.",
+      "key_points": [
+        "rời động phủ",
+        "Phệ Kim Trùng biến dị"
+      ],
+      "time_marker": "ba năm"
+    },
+    {
+      "seq": 1775,
+      "title": "Ma ảnh tới gần",
+      "summary": "Cảnh Hàn Lập chém Cự tằm, Lục Chi tộc bị cướp thánh hoa, Phi Linh nhân gặp Ngân triều.",
+      "key_points": [
+        "Thánh Tinh Chi Hoa bị cướp",
+        "Ngân triều"
+      ],
+      "time_marker": "tám mươi năm sau"
+    },
+    {
+      "seq": 1776,
+      "title": "Lại trở về Phi Linh",
+      "summary": "Hàn Lập cứu Phi Linh nhân khỏi Ngân triều và nghe chuyện Địa Uyên.",
+      "key_points": [
+        "Địa Uyên bị chiếm"
+      ],
+      "time_marker": ""
+    },
+    {
+      "seq": 1777,
+      "title": "Giật mình",
+      "summary": "Hàn Lập biến thân Thanh Bằng tới Thánh Thành Thiên Bằng, gặp Kim Duyệt.",
+      "key_points": [
+        "biến thân Thiên Bằng"
+      ],
+      "time_marker": "năm tháng sau"
+    },
+    {
+      "seq": 1778,
+      "title": "Nửa bộ pháp quyết",
+      "summary": "Hàn Lập đưa nửa bộ pháp quyết và đề nghị đổi lấy đường vào Địa Uyên.",
+      "key_points": [
+        "đàm phán"
+      ],
+      "time_marker": ""
+    }
+  ],
+  "boundary": {
+    "opens_mid_scene": false,
+    "opening_note": "",
+    "ends_mid_scene": true,
+    "ending_note": "Hàn Lập và Kim Duyệt đang đàm phán riêng trong Thánh Thành"
+  },
+  "characters": [
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "Hàn mỗ",
+        "Hàn huynh",
+        "Hàn đạo hữu"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tu sĩ Nhân tộc, tu luyện Vạn Độc Hỗn Nguyên Thân tầng 7, tiến giai Hợp Thể trung kỳ, đi Man Hoang thế giới rồi tới Phi Linh/Thiên Bằng tộc để đàm phán vào Địa Uyên.",
+      "identity_hints": [
+        "sư tôn của Bạch Quả Nhi, Khí Linh Tử, Hải Đại Thiếu",
+        "từng giả thánh tử Thiên Bằng tộc",
+        "luyện Kinh Trập Quyết"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "Bạch Quả Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tam đệ tử ký danh của Hàn Lập, tiến Kim Đan hậu kỳ.",
+      "identity_hints": [
+        "đệ tử Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "Khí Linh Tử",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử của Hàn Lập, ngưng kết Nguyên Anh, làm cao cấp vệ sĩ Thiên Uyên Thành.",
+      "identity_hints": [
+        "đệ tử Hàn Lập"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hải Đại Thiếu",
+      "aliases": [
+        "Nguyệt Thiên"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đệ tử của Hàn Lập, tu pháp thể song tu, Kết Đan trung kỳ.",
+      "identity_hints": [
+        "đệ tử Hàn Lập",
+        "dùng thuyền độc mộc"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "Băng Phượng",
+      "aliases": [
+        "Phượng Tiên tử",
+        "Phượng đạo hữu",
+        "Băng sư cô",
+        "tiên tử Thiên Phượng"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nữ tu ở trong động phủ của Hàn Lập, Hóa Thần, vừa khôi phục pháp lực; sẽ chỉ điểm ba đệ tử của Hàn Lập.",
+      "identity_hints": [
+        "gọi Hàn Lập là Hàn huynh",
+        "có nguyên âm khí"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "Tần Tố Nhi",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Người của yêu tộc, giúp Hàn Lập thu thập kịch độc, tìm yêu đan Hàn Đàm Mặc Chu hơn mười năm.",
+      "identity_hints": [
+        "liên lạc yêu tộc"
+      ],
+      "named": true,
+      "first_chapter": 1773
+    },
+    {
+      "name": "bạch y nữ tử (Thánh tổ)",
+      "aliases": [
+        "Thánh tổ",
+        "đại nhân",
+        "Bổn tọa"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tồn tại Đại Thừa kỳ ở Linh giới, cùng hắc bào đại hán cướp Thánh Tinh Chi Hoa của Lục Chi tộc để tìm một linh hoa khác; hoa lớn màu hồng dưới chân.",
+      "identity_hints": [
+        "Phong Nguyên đại lục",
+        "tìm một loại linh hoa"
+      ],
+      "named": false,
+      "first_chapter": 1773
+    },
+    {
+      "name": "hắc bào đại hán",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại hán áo đen xấu xí, mặt phủ vảy đen, hai tay hóa mười đoản nhận; thuộc hạ gọi bạch y nữ tử là Thánh tổ.",
+      "identity_hints": [
+        "đi cùng bạch y nữ tử"
+      ],
+      "named": false,
+      "first_chapter": 1775
+    },
+    {
+      "name": "đại trưởng lão Lục Chi tộc",
+      "aliases": [],
+      "gender": "",
+      "race": "Lục Chi tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đại trưởng lão dị tộc hình bọ ngựa, giao Thánh Tinh Chi Hoa để cứu tộc.",
+      "identity_hints": [
+        "Lục Chi tộc"
+      ],
+      "named": false,
+      "first_chapter": 1775
+    },
+    {
+      "name": "Hợp Thể trung kỳ Lục Chi tộc",
+      "aliases": [],
+      "gender": "",
+      "race": "Lục Chi tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Một trong những kẻ pháp lực cao nhất của Lục Chi tộc, bị trấn nhiếp.",
+      "identity_hints": [
+        "Lục Chi tộc"
+      ],
+      "named": false,
+      "first_chapter": 1775
+    },
+    {
+      "name": "Miện",
+      "aliases": [
+        "Miện huynh",
+        "Miện sư huynh"
+      ],
+      "gender": "nam",
+      "race": "Phi Linh nhân",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nguyên Anh hậu kỳ Phi Linh, dẫn đầu nhóm thí luyện, nghi ngờ Hàn Lập không phải người trong tộc.",
+      "identity_hints": [
+        "Phi Linh thí luyện Ngân triều"
+      ],
+      "named": true,
+      "first_chapter": 1776
+    },
+    {
+      "name": "Hiên",
+      "aliases": [
+        "Hiên sư muội",
+        "Hiên sư tỷ"
+      ],
+      "gender": "nữ",
+      "race": "Phi Linh nhân",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Nữ Nguyên Anh hậu kỳ tộc Ngũ Sắc, kể cho Hàn Lập chuyện Địa Uyên.",
+      "identity_hints": [
+        "hai cánh ngũ sắc"
+      ],
+      "named": true,
+      "first_chapter": 1776
+    },
+    {
+      "name": "Kim Duyệt",
+      "aliases": [
+        "Đại trưởng lão",
+        "Kim đạo hữu"
+      ],
+      "gender": "nữ",
+      "race": "Thiên Bằng tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "bạch y thiếu nữ, cánh kim sắc",
+      "personality": "",
+      "description": "Đại trưởng lão Thiên Bằng tộc, Hợp Thể đại thành, tiếp đón Hàn Lập ở Thánh Thành.",
+      "identity_hints": [
+        "Thiên Bằng tộc",
+        "nhận Hàn Lập từng giúp tộc"
+      ],
+      "named": true,
+      "first_chapter": 1777
+    },
+    {
+      "name": "Tư trưởng lão",
+      "aliases": [
+        "lão giả râu đỏ"
+      ],
+      "gender": "nam",
+      "race": "Thiên Bằng tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trưởng lão Hợp Thể sơ kỳ Thiên Bằng tộc, biết Hàn Lập từng giả thánh tử.",
+      "identity_hints": [
+        "râu đỏ"
+      ],
+      "named": true,
+      "first_chapter": 1777
+    },
+    {
+      "name": "mỹ phụ trưởng lão",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "Thiên Bằng tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trưởng lão Thiên Bằng tộc, từng biết Hàn Lập.",
+      "identity_hints": [
+        "cùng Tư trưởng lão"
+      ],
+      "named": false,
+      "first_chapter": 1777
+    },
+    {
+      "name": "Thanh trưởng lão",
+      "aliases": [],
+      "gender": "",
+      "race": "Thiên Bằng tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Trưởng lão Thiên Bằng tộc bị Kim Duyệt cho lui ra.",
+      "identity_hints": [
+        "Thiên Bằng tộc"
+      ],
+      "named": true,
+      "first_chapter": 1778
+    },
+    {
+      "name": "thị nữ Thiên Bằng tộc",
+      "aliases": [],
+      "gender": "nữ",
+      "race": "Thiên Bằng tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Thị nữ được sai đi lấy Hương Nữ Trà.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 1778
+    },
+    {
+      "name": "Bạch Bích",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cùng Lôi Lan vượt thí luyện, thành thánh chủ Thiên Bằng tộc (chỉ được nhắc đến).",
+      "identity_hints": [
+        "thánh chủ Thiên Bằng tộc"
+      ],
+      "named": true,
+      "first_chapter": 1777
+    },
+    {
+      "name": "Lôi Lan",
+      "aliases": [
+        "Lan nhi"
+      ],
+      "gender": "nữ",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Cùng Bạch Bích vượt thí luyện, thành thánh chủ Thiên Bằng tộc (chỉ được nhắc đến).",
+      "identity_hints": [],
+      "named": true,
+      "first_chapter": 1777
+    },
+    {
+      "name": "Thanh Nguyên Tử",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Tọa trấn Minh Hà Chi Địa, hẹn tiếp dẫn Hàn Lập.",
+      "identity_hints": [
+        "Minh Hà Chi Địa"
+      ],
+      "named": true,
+      "first_chapter": 1777
+    },
+    {
+      "name": "tứ đại yêu vương Địa Uyên",
+      "aliases": [
+        "Tứ Đại yêu vương"
+      ],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Bốn yêu vương Địa Uyên cùng Hàn Lập vào Minh Hà Chi Địa, chưa trở về.",
+      "identity_hints": [
+        "Địa Uyên"
+      ],
+      "named": false,
+      "first_chapter": 1777
+    },
+    {
+      "name": "Kim Việt thiền sư",
+      "aliases": [],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Ở Thiên Uyên Thành, Hàn Lập dặn Băng Phượng có thể nhờ.",
+      "identity_hints": [
+        "Thiên Uyên Thành"
+      ],
+      "named": true,
+      "first_chapter": 1774
+    },
+    {
+      "name": "lực sĩ gõ Tề Thiên La",
+      "aliases": [],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "(chỉ được nhắc đến) Lực sĩ luyện thể ở Hắc Vực trao đổi hội, chỉ luyện hai tầng Vạn Độc Hỗn Nguyên Thân.",
+      "identity_hints": [],
+      "named": false,
+      "first_chapter": 1773
+    }
+  ],
+  "creatures": [
+    {
+      "name": "Hàn Đàm Ma Chu",
+      "type": "yêu thú",
+      "description": "Yêu thú; yêu đan (Độc Đan) dùng cho tầng cuối Vạn Độc Hỗn Nguyên Thân; cũng viết Hàn Đàm Mặc Chu.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Phệ Kim Trùng biến dị",
+      "type": "linh trùng",
+      "description": "Phệ Kim Trùng trưởng thành tiến giai nhờ Thất Thải Đan, to bằng nắm tay, cánh vằn ngũ sắc.",
+      "abilities": "ẩn nặc thân hình, phi độn nhanh hơn, hung ác hơn ba phần",
+      "owner": "Hàn Lập",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Phệ Kim Trùng",
+      "type": "linh trùng",
+      "description": "Linh trùng của Hàn Lập; thể thành thục có thể tiến giai biến dị.",
+      "abilities": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Hỏa Điểu ngân sắc",
+      "type": "khác",
+      "description": "Chim lửa dài hơn thước do ngân sắc hỏa diễm tạo thành quanh Hỏa Đỉnh.",
+      "abilities": "phun ngân diễm",
+      "owner": "",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Cự tằm",
+      "type": "yêu thú",
+      "description": "Cổ thú dài hơn trăm trượng dưới cát sa mạc, bị kiếm khí của Hàn Lập chém.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Thanh Bằng",
+      "type": "khác",
+      "description": "Dạng biến thân Thiên Bằng của Hàn Lập, dài mười trượng rồi hóa mấy trăm trượng.",
+      "abilities": "cuồng phong lôi điện",
+      "owner": "Hàn Lập",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Thiên Bằng chân linh",
+      "type": "khác",
+      "description": "Chân linh trong truyền thuyết, thần linh Thiên Bằng tộc tôn sùng.",
+      "abilities": "",
+      "owner": "",
+      "first_chapter": 1777
+    },
+    {
+      "name": "ưng khổng lồ hai đầu màu bạc",
+      "type": "linh thú",
+      "description": "Kéo chiến xa đồng cổ chở Hàn Lập.",
+      "abilities": "",
+      "owner": "Hàn Lập",
+      "first_chapter": 1775
+    }
+  ],
+  "locations": [
+    {
+      "name": "Thiên Uyên Thành",
+      "type": "thành",
+      "parent": "",
+      "description": "Nơi Khí Linh Tử làm vệ sĩ; Hàn Lập bay về hướng này.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hắc Vực",
+      "type": "khác",
+      "parent": "",
+      "description": "Nơi có trao đổi hội, Hàn Lập đổi được Tề Thiên La.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Vạn Bảo đại hội",
+      "type": "khác",
+      "parent": "",
+      "description": "Nơi Hàn Lập từng nhận Tề Thiên La.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Quảng Hàn giới",
+      "type": "giới vực",
+      "parent": "",
+      "description": "Nơi Hàn Lập mang về mầm linh dược.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Man Hoang thế giới",
+      "type": "giới vực",
+      "parent": "",
+      "description": "Nơi Hàn Lập sắp đi; có Phi Linh tộc, Thiên Bằng tộc.",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Phong Nguyên đại lục",
+      "type": "đại lục",
+      "parent": "Linh giới",
+      "description": "Đại lục nơi Lục Chi tộc sống.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Lôi Minh đại lục",
+      "type": "đại lục",
+      "parent": "Linh giới",
+      "description": "Được so sánh về diện tích với Phong Nguyên.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Linh giới",
+      "type": "giới vực",
+      "parent": "",
+      "description": "Nơi bạch y nữ tử tìm linh hoa.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Địa Uyên",
+      "type": "hiểm địa",
+      "parent": "Man Hoang thế giới",
+      "description": "Bị các tộc Phi Linh liên thủ phá, yêu vật bị diệt.",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Minh Hà Chi Địa",
+      "type": "khác",
+      "parent": "",
+      "description": "Nơi Hàn Lập cùng tứ đại yêu vương từng vào; Thanh Nguyên Tử tọa trấn.",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Thánh Thành Thiên Bằng",
+      "type": "thành",
+      "parent": "Man Hoang thế giới",
+      "description": "Thánh Thành của Thiên Bằng tộc.",
+      "first_chapter": 1777
+    },
+    {
+      "name": "hạp cốc Lục Chi tộc",
+      "type": "hạp cốc",
+      "parent": "Phong Nguyên đại lục",
+      "description": "Nơi Lục Chi tộc bị cướp thánh hoa.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "sa mạc cát vàng",
+      "type": "sa mạc",
+      "parent": "",
+      "description": "Nơi Hàn Lập chém Cự tằm.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "biển sương mù động phủ Hàn Lập",
+      "type": "động phủ",
+      "parent": "",
+      "description": "Nơi Hàn Lập bế quan.",
+      "first_chapter": 1773
+    }
+  ],
+  "factions": [
+    {
+      "name": "Thiên Bằng tộc",
+      "type": "Phi Linh tộc",
+      "leader": "Kim Duyệt (đại trưởng lão)",
+      "description": "Tộc có thần thông lôi điện; thánh chủ Bạch Bích và Lôi Lan.",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Phi Linh tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Tộc có cánh; gồm Ngũ Sắc, Bạch Ngọc, Thiên Bằng.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Ngũ Sắc tộc",
+      "type": "Phi Linh tộc",
+      "leader": "",
+      "description": "Cánh ngũ sắc.",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Bạch Ngọc tộc",
+      "type": "Phi Linh tộc",
+      "leader": "",
+      "description": "Chỉ được nhắc đến.",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Lục Chi tộc",
+      "type": "dị tộc",
+      "leader": "",
+      "description": "Dị tộc hình bọ ngựa giữ Thánh Tinh Chi Hoa, bị cướp.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Phù Du Tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Có liên quan Minh Hà Chi Địa (chỉ được nhắc đến).",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Nhân tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Có trên trăm Hợp Thể tu sĩ, hậu kỳ chỉ đếm trên đầu ngón tay.",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Yêu tộc",
+      "type": "chủng tộc",
+      "leader": "",
+      "description": "Hợp tác với Nhân tộc.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Cốc gia",
+      "type": "gia tộc",
+      "leader": "",
+      "description": "Ở Thiên Uyên Thành, có thể nhờ cậy.",
+      "first_chapter": 1774
+    }
+  ],
+  "items": [
+    {
+      "name": "hộp gỗ màu tím",
+      "type": "hộp",
+      "grade": "",
+      "effects": "Chứa yêu đan Hàn Đàm Ma Chu do Bạch Quả Nhi mang đến.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Độc Đan của Hàn Đàm Ma Chu",
+      "type": "yêu đan",
+      "grade": "",
+      "effects": "Cho tầng cuối Vạn Độc Hỗn Nguyên Thân.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hỏa Đỉnh",
+      "type": "lò đỉnh",
+      "grade": "",
+      "effects": "Cự đỉnh chứa dịch kỳ độc, đun bằng ngân sắc hỏa diễm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Tề Thiên La",
+      "type": "khác",
+      "grade": "",
+      "effects": "Ít hữu dụng, đi kèm phương pháp luyện thể.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Tinh Nguyệt Dịch",
+      "type": "linh dịch",
+      "grade": "",
+      "effects": "Bôi toàn thân, củng cố căn cơ.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Thải Lưu Anh",
+      "type": "khác",
+      "grade": "",
+      "effects": "Dùng đổi lấy Tinh Nguyệt Dịch.",
+      "owner": "",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hồng La tiên tửu",
+      "type": "linh tửu",
+      "grade": "",
+      "effects": "Từ từ cải thiện tư chất tu luyện.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "lục dịch thần bí",
+      "type": "linh dịch",
+      "grade": "",
+      "effects": "Tăng tốc hiệu quả linh dược/Thực Độc Thảo.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Thực Độc Thảo",
+      "type": "linh dược",
+      "grade": "",
+      "effects": "Tăng hiệu quả bằng lục dịch.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Vạn Lý Phù",
+      "type": "phù",
+      "grade": "",
+      "effects": "Truyền tin cho đệ tử.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Thất Thải Đan",
+      "type": "đan dược",
+      "grade": "",
+      "effects": "Giúp Phệ Kim Trùng tiến giai biến dị.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1774
+    },
+    {
+      "name": "yêu đan Phi Hồng Ngư",
+      "type": "yêu đan",
+      "grade": "",
+      "effects": "Nguyên liệu luyện Thất Thải Đan.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1774
+    },
+    {
+      "name": "chiến xa màu đồng cổ",
+      "type": "phi hành khí",
+      "grade": "",
+      "effects": "Do ưng hai đầu kéo.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Thánh Tinh Chi Hoa",
+      "type": "linh hoa",
+      "grade": "",
+      "effects": "Bảo vật trấn tộc Lục Chi tộc; không phải thứ bạch y nữ tử tìm.",
+      "owner": "bạch y nữ tử",
+      "first_chapter": 1775
+    },
+    {
+      "name": "hộp gỗ màu xanh biếc",
+      "type": "hộp",
+      "grade": "",
+      "effects": "Đựng Thánh Tinh Chi Hoa.",
+      "owner": "bạch y nữ tử",
+      "first_chapter": 1775
+    },
+    {
+      "name": "thuyền độc mộc",
+      "type": "pháp khí",
+      "grade": "",
+      "effects": "Pháp khí của Hải Đại Thiếu.",
+      "owner": "Hải Đại Thiếu",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Nghịch Tinh Bàn",
+      "type": "khác",
+      "grade": "",
+      "effects": "Thanh Nguyên Tử tặng, cần tọa độ sâu Địa Uyên để vào Minh Hà Chi Địa.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Ngọc giản màu lam",
+      "type": "ngọc giản",
+      "grade": "",
+      "effects": "Hàn Lập xem thông tin.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Viên Bàn trắng nhạt",
+      "type": "khác",
+      "grade": "",
+      "effects": "Hàn Lập xem xét.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Hương Nữ Trà",
+      "type": "linh trà",
+      "grade": "",
+      "effects": "Đặc sản Thánh Thành, hái bởi thiếu nữ xử nữ lúc ban mai.",
+      "owner": "Kim Duyệt",
+      "first_chapter": 1778
+    },
+    {
+      "name": "ngọc giản trắng (nửa bộ pháp quyết)",
+      "type": "ngọc giản",
+      "grade": "",
+      "effects": "Nửa bộ công pháp luyện hóa Thiên Bằng chi huyết.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1778
+    },
+    {
+      "name": "Côn Bằng chân huyết",
+      "type": "khác",
+      "grade": "",
+      "effects": "Hàn Lập luyện hóa được.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1778
+    },
+    {
+      "name": "trận kỳ Phi Linh",
+      "type": "trận kỳ",
+      "grade": "",
+      "effects": "Dựng quang cầu hộ tráo.",
+      "owner": "Phi Linh nhân",
+      "first_chapter": 1776
+    },
+    {
+      "name": "pháp trượng kỳ quái",
+      "type": "pháp khí",
+      "grade": "",
+      "effects": "Phi Linh nhân múa may.",
+      "owner": "Phi Linh nhân",
+      "first_chapter": 1775
+    },
+    {
+      "name": "tiểu kỳ ngũ sắc",
+      "type": "trận kỳ",
+      "grade": "",
+      "effects": "Hơn mười cây dựng màn cấm âm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1778
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Vạn Độc Hỗn Nguyên Thân",
+      "type": "luyện thể thuật dị tộc",
+      "levels": "7 tầng",
+      "effects": "Ngâm trong dịch kỳ độc, vạn độc bất xâm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Phạm Thánh Chân Ma Công",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "Tăng kháng độc.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Luyện Thần Thuật",
+      "type": "công pháp",
+      "levels": "tầng thứ hai",
+      "effects": "Cần để khu sử hơn vạn linh trùng.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Kinh Trập Quyết",
+      "type": "công pháp",
+      "levels": "",
+      "effects": "Có biến hóa thuật; Hàn Lập luyện thành mượn lực Thiên Bằng tộc.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1773
+    },
+    {
+      "name": "biến thân Thiên Bằng",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Hóa Thanh Bằng.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Lôi Quang Điện Trận",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Truyền tống người ra ngoài Ngân triều vạn dặm.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Linh Mục Thần Thông",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Kim quang ở mắt.",
+      "owner": "Kim Duyệt",
+      "first_chapter": 1777
+    },
+    {
+      "name": "công pháp luyện hóa Thiên Bằng chi huyết",
+      "type": "công pháp",
+      "levels": "nửa bộ",
+      "effects": "Dành cho Thiên Bằng nhân.",
+      "owner": "Hàn Lập",
+      "first_chapter": 1778
+    }
+  ],
+  "realms": [
+    {
+      "name": "Hợp Thể trung kỳ",
+      "path": "tu tiên",
+      "description": "Hàn Lập tiến giai.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hợp Thể hậu kỳ",
+      "path": "tu tiên",
+      "description": "Mục tiêu của Hàn Lập.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hợp Thể sơ kỳ",
+      "path": "tu tiên",
+      "description": "Tư trưởng lão.",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Hợp Thể đại thành",
+      "path": "tu tiên",
+      "description": "Kim Duyệt.",
+      "first_chapter": 1777
+    },
+    {
+      "name": "Kim Đan hậu kỳ",
+      "path": "tu tiên",
+      "description": "Bạch Quả Nhi.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Kết Đan trung kỳ",
+      "path": "tu tiên",
+      "description": "Hải Đại Thiếu.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Nguyên Anh",
+      "path": "tu tiên",
+      "description": "Khí Linh Tử.",
+      "first_chapter": 1773
+    },
+    {
+      "name": "Hóa Thần",
+      "path": "tu tiên",
+      "description": "Băng Phượng.",
+      "first_chapter": 1774
+    },
+    {
+      "name": "Đại Thừa kỳ",
+      "path": "tu tiên",
+      "description": "Bạch y nữ tử.",
+      "first_chapter": 1775
+    },
+    {
+      "name": "Luyện Hư hậu kỳ",
+      "path": "tu tiên",
+      "description": "Cứu nhiều người cần mức này.",
+      "first_chapter": 1776
+    },
+    {
+      "name": "Thánh giai",
+      "path": "tu tiên",
+      "description": "Hàn Lập biến thân Thiên Bằng.",
+      "first_chapter": 1777
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Ngân triều",
+      "category": "khác",
+      "definition": "Thiên tai ngàn năm một lần ở biển, lốc điện bạc.",
+      "first_chapter": 1775
+    },
+    {
+      "term": "ma kiếp",
+      "category": "khác",
+      "definition": "Kiếp nạn Cổ Ma sắp bộc phát.",
+      "first_chapter": 1774
+    },
+    {
+      "term": "Thánh Tử Thí Luyện",
+      "category": "lịch sử",
+      "definition": "Thí luyện Thiên Bằng tộc mấy trăm năm trước.",
+      "first_chapter": 1776
+    },
+    {
+      "term": "pháp thể song tu",
+      "category": "thuật ngữ",
+      "definition": "Tu luyện pháp và thể cùng lúc, chậm hơn.",
+      "first_chapter": 1774
+    },
+    {
+      "term": "nguyên âm khí",
+      "category": "thuật ngữ",
+      "definition": "Băng Phượng cung cấp lúc Hàn Lập trùng kích bình cảnh.",
+      "first_chapter": 1774
+    },
+    {
+      "term": "tín hiệu cầu cứu Phi Linh tộc",
+      "category": "quy tắc",
+      "definition": "Tiếng huýt âm dương.",
+      "first_chapter": 1776
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập tu luyện tầng bảy Vạn Độc Hỗn Nguyên Thân",
+      "type": "tu luyện",
+      "chapter_start": 1773,
+      "chapter_end": 1773,
+      "location": "động phủ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "tu luyện"
+        },
+        {
+          "name": "Bạch Quả Nhi",
+          "role": "canh cấm chế"
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": "canh cấm chế"
+        }
+      ],
+      "cause": "đủ tài liệu kịch độc",
+      "outcome": "Hàn Lập ngâm trong đỉnh, tiến Hợp Thể trung kỳ sau hơn 120 năm",
+      "consequences": [
+        "Khí Linh Tử Nguyên Anh",
+        "Bạch Quả Nhi Kim Đan hậu kỳ"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "hơn một trăm hai mươi năm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập tiến giai Hợp Thể trung kỳ gây dị tượng",
+      "type": "đột phá",
+      "chapter_start": 1773,
+      "chapter_end": 1773,
+      "location": "động phủ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Băng Phượng",
+          "role": "kích phát cấm chế"
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": "chứng kiến"
+        }
+      ],
+      "cause": "xuất quan",
+      "outcome": "Dị tượng lốc ngũ sắc bị áp chế",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập dặn dò và rời động phủ",
+      "type": "sinh hoạt",
+      "chapter_start": 1774,
+      "chapter_end": 1774,
+      "location": "động phủ",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Băng Phượng",
+          "role": ""
+        },
+        {
+          "name": "Bạch Quả Nhi",
+          "role": ""
+        },
+        {
+          "name": "Khí Linh Tử",
+          "role": ""
+        },
+        {
+          "name": "Hải Đại Thiếu",
+          "role": ""
+        }
+      ],
+      "cause": "chuẩn bị vào Man Hoang thế giới",
+      "outcome": "Hàn Lập rời đi sau ba năm",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "ba năm",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Phệ Kim Trùng biến dị",
+      "type": "thí nghiệm",
+      "chapter_start": 1774,
+      "chapter_end": 1774,
+      "location": "trên không",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        }
+      ],
+      "cause": "dùng Thất Thải Đan",
+      "outcome": "Trùng biến dị có ẩn nặc",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập chém Cự tằm",
+      "type": "chiến đấu",
+      "chapter_start": 1775,
+      "chapter_end": 1775,
+      "location": "sa mạc",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Cự tằm",
+          "role": ""
+        }
+      ],
+      "cause": "",
+      "outcome": "Cự tằm trọng thương",
+      "consequences": [],
+      "winner": "Hàn Lập",
+      "methods": "kiếm khí xanh",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Cướp Thánh Tinh Chi Hoa của Lục Chi tộc",
+      "type": "xung đột",
+      "chapter_start": 1775,
+      "chapter_end": 1775,
+      "location": "hạp cốc Lục Chi tộc",
+      "participants": [
+        {
+          "name": "bạch y nữ tử",
+          "role": ""
+        },
+        {
+          "name": "hắc bào đại hán",
+          "role": ""
+        },
+        {
+          "name": "đại trưởng lão Lục Chi tộc",
+          "role": ""
+        }
+      ],
+      "cause": "tìm linh hoa",
+      "outcome": "Lục Chi tộc giao hoa, bạch y nữ tử thấy không phải",
+      "consequences": [],
+      "winner": "bạch y nữ tử",
+      "methods": "khí tức Đại Thừa",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Phi Linh nhân gặp Ngân triều",
+      "type": "thiên tai",
+      "chapter_start": 1775,
+      "chapter_end": 1776,
+      "location": "biển",
+      "participants": [
+        {
+          "name": "Miện",
+          "role": ""
+        },
+        {
+          "name": "Hiên",
+          "role": ""
+        },
+        {
+          "name": "Phi Linh nhân",
+          "role": ""
+        }
+      ],
+      "cause": "thí luyện",
+      "outcome": "Hàn Lập cứu",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "tám mươi năm sau",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập cứu Phi Linh nhân khỏi Ngân triều",
+      "type": "cứu viện",
+      "chapter_start": 1776,
+      "chapter_end": 1776,
+      "location": "biển",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "cứu"
+        },
+        {
+          "name": "Hiên",
+          "role": ""
+        },
+        {
+          "name": "Miện",
+          "role": ""
+        }
+      ],
+      "cause": "tín hiệu cầu cứu",
+      "outcome": "Truyền tống ra vạn dặm",
+      "consequences": [
+        "Hàn Lập biết chuyện Địa Uyên"
+      ],
+      "winner": "",
+      "methods": "Lôi Quang Điện Trận",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đến Thánh Thành Thiên Bằng",
+      "type": "gặp gỡ",
+      "chapter_start": 1777,
+      "chapter_end": 1777,
+      "location": "Thánh Thành Thiên Bằng",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Kim Duyệt",
+          "role": ""
+        },
+        {
+          "name": "Tư trưởng lão",
+          "role": ""
+        }
+      ],
+      "cause": "cần vào Địa Uyên",
+      "outcome": "Kim Duyệt mời vào thành",
+      "consequences": [],
+      "winner": "",
+      "methods": "",
+      "time_marker": "năm tháng sau",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập đàm phán với Kim Duyệt",
+      "type": "đàm phán",
+      "chapter_start": 1778,
+      "chapter_end": 1778,
+      "location": "Thánh Thành Thiên Bằng",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": ""
+        },
+        {
+          "name": "Kim Duyệt",
+          "role": ""
+        }
+      ],
+      "cause": "muốn vào Địa Uyên",
+      "outcome": "Hàn Lập đề nghị đổi công pháp lấy đường vào",
+      "consequences": [],
+      "winner": "",
+      "methods": "ngọc giản nửa bộ pháp quyết",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Hợp Thể sơ kỳ",
+      "new_value": "Hợp Thể trung kỳ",
+      "chapter": 1773,
+      "note": "",
+      "quote": "ta tiến giai Hợp Thể trung kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Nguyên Anh",
+      "chapter": 1773,
+      "note": "",
+      "quote": "Khí Linh Tử cũng ngưng kết Nguyên Anh thành công",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Kim Đan hậu kỳ",
+      "chapter": 1773,
+      "note": "",
+      "quote": "Bạch Quả Nhi cũng tiến cấp tới Kim Đan hậu kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hải Đại Thiếu",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Kết Đan trung kỳ",
+      "chapter": 1773,
+      "note": "",
+      "quote": "Hải Đại Thiếu cũng tu luyện đến Kết Đan trung kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "cao cấp vệ sĩ Thiên Uyên Thành",
+      "chapter": 1773,
+      "note": "",
+      "quote": "trở thành cao cấp vệ sĩ Thiên Uyên Thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "động phủ Hàn Lập",
+      "new_value": "du ngoạn Nhân tộc",
+      "chapter": 1773,
+      "note": "",
+      "quote": "bắt đầu đơn độc tự mình du ngoạn các nơi trong Nhân tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Vạn Độc Hỗn Nguyên Thân tầng thứ sáu",
+      "chapter": 1773,
+      "note": "tu xong tầng 6 trước đó",
+      "quote": "mới tu luyện Vạn Độc Hỗn Nguyên Thân xong tầng thứ sáu",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Phệ Kim Trùng",
+      "entity_type": "creature",
+      "attribute": "other",
+      "old_value": "thể thành thục",
+      "new_value": "Phệ Kim Trùng biến dị",
+      "chapter": 1774,
+      "note": "nhờ Thất Thải Đan",
+      "quote": "lần nữa tiến giai thành Phệ Kim Trùng biến dị",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "động phủ",
+      "new_value": "rời động phủ đi Man Hoang thế giới",
+      "chapter": 1774,
+      "note": "",
+      "quote": "hóa thành một đạo thanh sắc cầu vồng bay lên trời",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Thánh Tinh Chi Hoa",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Lục Chi tộc",
+      "new_value": "bạch y nữ tử",
+      "chapter": 1775,
+      "note": "bị ép giao",
+      "quote": "Tiền bối không cần đếm nữa, ta sẽ giao ra Thánh Tinh Chi Hoa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "biến thân Thanh Bằng, được coi Thánh giai",
+      "chapter": 1777,
+      "note": "",
+      "quote": "một bộ tiến giai tới thánh giai",
+      "kind": "explicit"
+    },
+    {
+      "entity": "ngọc giản trắng (nửa bộ pháp quyết)",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hàn Lập",
+      "new_value": "Kim Duyệt (xem tạm)",
+      "chapter": 1778,
+      "note": "Hàn Lập ném sang cho xem",
+      "quote": "trực tiếp ném tới đối phương",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "trong Hỏa Đỉnh ngâm độc luyện Vạn Độc Hỗn Nguyên Thân",
+      "chapter": 1773,
+      "note": "",
+      "quote": "Thân thể Hàn Lập trần như nhộng rơi vào trong đỉnh.",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "xuất quan sau khi tiến giai",
+      "chapter": 1773,
+      "note": "",
+      "quote": "Nam tử tự nhiên là Hàn Lập vừa mới xuất quan",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Băng Phượng",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "tu vi cao hơn một tầng, pháp lực khôi phục",
+      "chapter": 1774,
+      "note": "",
+      "quote": "pháp lực khôi phục mà tu vi còn cao hơn một tầng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Khí Linh Tử",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thiên Uyên Thành",
+      "new_value": "động phủ Hàn Lập",
+      "chapter": 1774,
+      "note": "",
+      "quote": "Khí Linh Tử vội từ Thiên Uyên Thành trở về",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Quả Nhi",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "du ngoạn Nhân tộc",
+      "new_value": "động phủ Hàn Lập",
+      "chapter": 1774,
+      "note": "",
+      "quote": "Bạch Quả Nhi cũng trở lại nơi đây",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Cự tằm",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "bị kiếm khí Hàn Lập chém, trọng thương",
+      "chapter": 1775,
+      "note": "",
+      "quote": "phun ra những tia máu màu xanh lục",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lục Chi tộc",
+      "entity_type": "faction",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "bị hắc bào đại hán giết hơn ngàn người",
+      "chapter": 1775,
+      "note": "",
+      "quote": "đại hán kia đã giết hơn ngàn người",
+      "kind": "explicit"
+    },
+    {
+      "entity": "hộp gỗ màu xanh biếc",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "đại trưởng lão Lục Chi tộc",
+      "new_value": "bạch y nữ tử",
+      "chapter": 1775,
+      "note": "",
+      "quote": "đưa một chiếc hộp gỗ màu xanh biếc cho bạch y nữ tử",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bạch y nữ tử (Thánh tổ)",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "hạp cốc Lục Chi tộc",
+      "new_value": "khu vực khác ở Phong Nguyên đại lục tìm linh hoa",
+      "chapter": 1775,
+      "note": "",
+      "quote": "Tiếp theo sẽ tới khu vực phía sau tìm kiếm",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Miện",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "được Hàn Lập cứu khỏi Ngân triều",
+      "chapter": 1776,
+      "note": "",
+      "quote": "Để ta đưa các ngươi rời khỏi nơi đây",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hiên",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "được Hàn Lập cứu khỏi Ngân triều",
+      "chapter": 1776,
+      "note": "",
+      "quote": "Để ta đưa các ngươi rời khỏi nơi đây",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "phụ cận Phi Linh tộc",
+      "chapter": 1776,
+      "note": "",
+      "quote": "đi tới phụ cận Phi Linh tộc",
+      "kind": "explicit"
+    },
+    {
+      "entity": "tứ đại yêu vương Địa Uyên",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "",
+      "new_value": "thất tung, chưa trở về Địa Uyên",
+      "chapter": 1776,
+      "note": "",
+      "quote": "mấy đại yêu vương nơi Địa Uyên bỗng nhiên thất tung không thấy",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "phụ cận Phi Linh tộc",
+      "new_value": "Thánh Thành Thiên Bằng",
+      "chapter": 1777,
+      "note": "",
+      "quote": "Hàn Lập ung dung tiến nhập Thánh Thành Thiên Bằng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Kim Duyệt",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể đại thành",
+      "chapter": 1777,
+      "note": "",
+      "quote": "nàng chính là tồn tại Hợp Thể đại thành",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tư trưởng lão",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Hợp Thể sơ kỳ",
+      "chapter": 1777,
+      "note": "",
+      "quote": "lão giả Hợp Thể sơ kỳ râu đỏ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Địa Uyên",
+      "entity_type": "location",
+      "attribute": "owner",
+      "old_value": "Tứ đại yêu vương",
+      "new_value": "các tộc Phi Linh",
+      "chapter": 1777,
+      "note": "",
+      "quote": "Địa Uyên bị các tộc Phi Linh liên thủ chiếm cứ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Bạch Bích",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "thánh chủ Thiên Bằng tộc",
+      "chapter": 1777,
+      "note": "",
+      "quote": "song song thu được thân phận Thiên Bằng tộc thánh chủ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Lôi Lan",
+      "entity_type": "character",
+      "attribute": "affiliation",
+      "old_value": "",
+      "new_value": "thánh chủ Thiên Bằng tộc",
+      "chapter": 1777,
+      "note": "",
+      "quote": "song song thu được thân phận Thiên Bằng tộc thánh chủ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hương Nữ Trà",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Kim Duyệt",
+      "new_value": "Hàn Lập (được tặng năm cân)",
+      "chapter": 1778,
+      "note": "",
+      "quote": "Tới trà viên lấy năm cân thượng đẳng nhất Hương Nữ Trà",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "Thánh Thành Thiên Bằng",
+      "new_value": "ý định vào Địa Uyên lần nữa",
+      "chapter": 1778,
+      "note": "",
+      "quote": "Hàn mỗ ý định tiến vào Địa Uyên một lần nữa",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Hải Đại Thiếu",
+      "start_chapter": 1773,
+      "end_chapter": null,
+      "note": "",
+      "quote": "Sư phụ! Đúng là lão nhân gia xuất quan",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Bạch Quả Nhi",
+      "start_chapter": 1773,
+      "end_chapter": null,
+      "note": "tam đệ tử",
+      "quote": "Ngoài tam đệ tử là Bạch Quả Nhi",
+      "kind": "explicit"
+    },
+    {
+      "source": "Hàn Lập",
+      "relation": "sư phụ",
+      "target": "Khí Linh Tử",
+      "start_chapter": 1774,
+      "end_chapter": null,
+      "note": "",
+      "quote": "ba người sư huynh muội các ngươi",
+      "kind": "inferred"
+    },
+    {
+      "source": "Băng Phượng",
+      "relation": "đồng minh",
+      "target": "Hàn Lập",
+      "start_chapter": 1773,
+      "end_chapter": null,
+      "note": "",
+      "quote": "nữ tử bên cạnh là Băng Phượng",
+      "kind": "inferred"
+    },
+    {
+      "source": "Kim Duyệt",
+      "relation": "thành viên",
+      "target": "Thiên Bằng tộc",
+      "start_chapter": 1777,
+      "end_chapter": null,
+      "note": "đại trưởng lão",
+      "quote": "Thiên Bằng bộ tộc đại trưởng lão Kim Duyệt",
+      "kind": "explicit"
+    },
+    {
+      "source": "bạch y nữ tử (Thánh tổ)",
+      "relation": "khác",
+      "target": "hắc bào đại hán",
+      "start_chapter": 1775,
+      "end_chapter": null,
+      "note": "thuộc hạ gọi Thánh tổ",
+      "quote": "Thánh tổ, chẳng lẽ Thánh hoa này",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Hàn Lập muốn vào Địa Uyên để tới Minh Hà Chi Địa",
+      "type": "mục tiêu",
+      "description": "Cần tọa độ sâu Địa Uyên cùng Nghịch Tinh Bàn; đổi công pháp với Thiên Bằng tộc.",
+      "opened_chapter": 1777,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Tứ đại yêu vương Địa Uyên mất tích",
+      "type": "bí ẩn",
+      "description": "Chưa thoát Minh Hà Chi Địa, Địa Uyên bị chiếm.",
+      "opened_chapter": 1776,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Bạạch y nữ tử tìm linh hoa",
+      "type": "mục tiêu",
+      "description": "Đại Thừa nữ tử tìm linh hoa ở Phong Nguyên đại lục.",
+      "opened_chapter": 1775,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Hàn Lập chuẩn bị đột phá Hợp Thể hậu kỳ trước ma kiếp",
+      "type": "mục tiêu",
+      "description": "Cần nguyên âm khí và Luyện Thần Thuật tầng hai.",
+      "opened_chapter": 1774,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
+}
