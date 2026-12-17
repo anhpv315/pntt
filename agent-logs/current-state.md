@@ -5,21 +5,21 @@ project: pntt
 updated: 2026-12-17
 branch: main
 task: Rà soát toàn bộ kết quả Pha 1 trước Pha 2 (lỗi từng lô, liên kết lô kề, đối chiếu nguồn)
-state: IN_PROGRESS
-stopped_at: Rà soát Pha 1 xong; state_changes seq 1-799 xong; phần sau (seq 800-2439) bổ sung xong 273/273 lô (đợt 5: 107 lô seq 1750-2439; 12 lô nằm trong skip_seq 1808-1870 giữ nguyên)
-next: chốt đóng Pha 1 (state DONE) rồi lên kế hoạch Pha 2 (gồm tách thực thể trùng tên, B3 nối nhân vật)
+state: DONE
+stopped_at: Pha 1 xong 404/404 lô; rà soát, bổ sung state_changes, pntt-audit A/B1/B2 và sửa dữ liệu theo B2 đều xong; 0 lỗi nghiêm trọng, 0 quote lệch
+next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-17-review-phase1.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-17 — Rà soát toàn bộ Pha 1
+### ✅ 2026-12-17 — Rà soát toàn bộ Pha 1
 - Xong: kiểm máy móc, kiểm liên kết, sửa 365 mục, chạy lại 2105-2109/2348-2353/2354-2359, phát hiện và loại khối lặp seq 1808-1870 (G-036).
 - Xong G-037: bổ sung state_changes 119 lô seq 1-799 (829→3104 mục).
 - Bổ sung phần sau truyện (G-039): 6 lô thử (x2.6) + 50 lô seq 804-1082 (469→1.268, x2.7) + 30 lô seq 1083-1252 (394→841, x2.1) + 30 lô seq 1253-1442 (505→971, x1.92) + 50 lô seq 1443-1749 (691→1.480, x2.14); 0 lỗi nghiêm trọng. Đợt 5: 107 lô seq 1750-2439 (1.306→2.910, x2.23), 0 lỗi nghiêm trọng. Xong 273/273 lô.
 - Xong 2026-12-17: G-041 (seq 2420 trùng 2419 → skip_seq; quote seq 2312 sửa theo nguyên văn).
 - Xong 2026-12-17: G-042 (chạy lại 1467-1473, 1578-1583).
 - Xong 2026-12-17: commit 6342b5a; pntt-audit chế độ A (G-043, data/audit/verdicts.json). B1 xong (G-044, links.json); B2 xong và đã sửa dữ liệu (G-045, conflicts.json). B3 để Pha 2.
-- Còn: G-038 (để Pha 2), G-039 (chờ quyết).
+- Việc kế (Pha 2, chưa bắt đầu): lọc `skip_seq` (G-036, 2278, 2420); tách thực thể trùng tên và chuẩn hoá tên (G-038, G-018, G-024, G-028, G-030, G-045); nối nhân vật B3; đọc `data/audit/links.json` (chỉ tin merge high) và `conflicts.json`; hai chỗ mất chương in 2247 và 2285 coi là thiếu thông tin (G-043); seq 718/739 nghi gộp, độ tin cậy thấp.
 
 ### ✅ 2026-12-17 — Pha 1 trích xuất (404/404 lô)
 - Bước kế (chờ user chốt): bổ sung 2411-2416 (mật độ 8.3); chạy lại G-031/G-032 nếu cần; rồi `pntt-audit` chế độ A → B → Pha 2.

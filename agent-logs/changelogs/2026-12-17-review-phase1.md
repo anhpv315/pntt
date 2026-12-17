@@ -1,8 +1,8 @@
 # Rà soát toàn bộ kết quả Pha 1
 
 date: 2026-12-17
-state: IN_PROGRESS
-commit: dcf9d68
+state: DONE
+commit: 3ce8bff
 
 ## Mục tiêu
 Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa các lô liền kề, đối chiếu với văn bản gốc; sửa những gì sửa được.
