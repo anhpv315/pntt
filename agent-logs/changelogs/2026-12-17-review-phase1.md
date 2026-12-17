@@ -2,7 +2,7 @@
 
 date: 2026-12-17
 state: IN_PROGRESS
-commit: -
+commit: dcf9d68
 
 ## Mục tiêu
 Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa các lô liền kề, đối chiếu với văn bản gốc; sửa những gì sửa được.
