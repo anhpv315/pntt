@@ -73,3 +73,6 @@ Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa c
 
 ## pntt-audit chế độ A (G-043)
 - 3 agent Sonnet kiểm 12 gap, 6 oversize, 2 dup_label; kết quả gộp vào `data/audit/verdicts.json` (kèm kết luận cũ). Phát hiện: 2 mất chương thật (in 2247, in 2285), 4 chương gộp lẻ, 1160≈13 và 1222≈5 chương gộp; 718/739 nghi gộp độ tin cậy thấp.
+
+## pntt-audit chế độ B1 (G-044)
+- 8 agent Sonnet nối sự kiện mở ở ranh giới cho 396 cặp lô; kết quả `data/audit/links.json` (319 merge, 102 cần soát). Chỉ đọc tóm tắt sự kiện.
