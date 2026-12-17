@@ -76,3 +76,6 @@ Rà 404 lô trích xuất trước Pha 2: lỗi từng lô, liên kết giữa c
 
 ## pntt-audit chế độ B1 (G-044)
 - 8 agent Sonnet nối sự kiện mở ở ranh giới cho 396 cặp lô; kết quả `data/audit/links.json` (319 merge, 102 cần soát). Chỉ đọc tóm tắt sự kiện.
+
+## pntt-audit chế độ B2 (G-045)
+- 5 agent Sonnet xác minh 173 cảnh báo (cảnh giới, chuỗi đổi chủ, chết rồi xuất hiện); `data/audit/conflicts.json`: 59 mục cần xử lý, còn lại báo động giả. Chưa sửa dữ liệu gốc.

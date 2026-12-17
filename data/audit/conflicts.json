@@ -1,0 +1,3601 @@
+{
+ "generated": "2026-12-17",
+ "source": "pntt-audit B2 (5 agent Sonnet, đối chiếu chương gốc ở mức khác nhau)",
+ "counts": {
+  "cult": {
+   "false_positive": 20,
+   "real_error": 5,
+   "source_inconsistency": 17
+  },
+  "own": {
+   "real_error": 15,
+   "false_positive": 51,
+   "missing_event": 7,
+   "uncertain": 7
+  },
+  "dead": {
+   "false_positive": 43,
+   "real_error": 6,
+   "resurrection_or_reveal": 2
+  }
+ },
+ "actionable": 59,
+ "items": [
+  {
+   "type": "cultivation",
+   "id": "cult-0",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 213,
+    "lot": "0210-0215",
+    "new_value": "Luyện khí tầng mười hai",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 212 đã kể Hàn Lập Trúc cơ (đại hán hỏi 'ngươi là Trúc cơ kỳ?'); seq 213 hồi tưởng quá trình uống Trúc cơ đan nên Luyện khí tầng 12 xuất hiện sau Trúc cơ chỉ do thứ tự kể (flashback).",
+   "suggested_fix": "Giữ; tùy chọn gắn cờ flashback/đặt thứ tự theo diễn biến (trước mục Trúc cơ seq 212), không phải hạ cảnh giới."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-1",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 240,
+    "lot": "0235-0240",
+    "new_value": "pháp lực tăng mạnh nhờ Luyện khí tán",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "real_error",
+   "evidence": "Mục ghi 'pháp lực tăng mạnh nhờ Luyện khí tán' không phải cảnh giới; chương 240 chỉ nói 'pháp lực đột nhiên tăng mạnh', Hàn Lập vẫn Trúc cơ kỳ.",
+   "suggested_fix": "Đổi attribute cultivation thành other (hoặc bỏ mục seq 240 cultivation)."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-2",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 357,
+    "lot": "0356-0362",
+    "new_value": "Luyện khí tầng ba bốn",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Bị Luân hồi chân quyết hút, tu vi rơi Trúc cơ trung kỳ -> Luyện khí 'tầng ba, bốn mà thôi'; hạ cảnh giới tạm thời có nguyên nhân rõ.",
+   "suggested_fix": "Giữ; đánh dấu tụt tạm thời để bước kiểm tra bỏ qua."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-3",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 364,
+    "lot": "0363-0368",
+    "new_value": "Luyện khí kỳ tầng năm",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Chương 364: tu vi hồi phục dần 'đến trình độ tầng thứ năm Luyện khí kì' sau khi bị hút; là bước khôi phục, không mâu thuẫn.",
+   "suggested_fix": "Giữ; đánh dấu giai đoạn hồi phục."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-4",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 369,
+    "lot": "0369-0374",
+    "new_value": "Luyện khí tầng chín",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 369: tán công theo Tam chuyển trọng nguyên công, tu luyện lại từ Luyện khí tầng 9 rồi uống Trúc cơ đan tiến Trúc cơ; hạ cảnh giới chủ động có chủ đích.",
+   "suggested_fix": "Giữ; đánh dấu tán công chủ động."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-5",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 370,
+    "lot": "0369-0374",
+    "new_value": "Luyện khí tầng tám chín (giả)",
+    "previous_max": "trúc cơ",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 370: 'duy trì linh lực ... tiêu chuẩn Luyện Khí kỳ tám chín tầng' là che giấu bằng liễm khí; thật là Trúc cơ đỉnh phong.",
+   "suggested_fix": "Chuyển mục (giả) sang attribute other/appearance, không tính vào cultivation thật."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-6",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 382,
+    "lot": "0382-0388",
+    "new_value": "Luyện Khí Kỳ (giả)",
+    "previous_max": "kết đan",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 382: 'thu liễm tu vi' để bị đoán là Luyện Khí kỳ; cảnh giới thật là Kết Đan, chỉ là vẻ ngoài.",
+   "suggested_fix": "Chuyển sang dạng appearance/disguise, loại khỏi cultivation thật."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-7",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 391,
+    "lot": "0389-0395",
+    "new_value": "Trúc cơ sơ kỳ",
+    "previous_max": "kết đan",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 391: Hàn Lập chủ động tán công theo Tam chuyển trọng nguyên công 'giảm đến tiêu chuẩn Trúc cơ sơ kỳ' để chuẩn bị kết đan (seq 392 lên Kết đan).",
+   "suggested_fix": "Giữ; đánh dấu tán công chủ động."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-8",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 497,
+    "lot": "0493-0498",
+    "new_value": "Trúc Cơ hậu kỳ (giả)",
+    "previous_max": "kết đan",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 497: 'cải trang, dùng Luyện khí thuật thu liễm tu vi' để giả Trúc Cơ hậu kỳ; thật là Kết Đan kỳ (mục seq 494).",
+   "suggested_fix": "Chuyển sang disguise, không tính cultivation thật."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-9",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 584,
+    "lot": "0581-0584",
+    "new_value": "Luyện Khí tầng mười (giả)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 584: Hàn Lập 'khẩu quyết liễm tức' che ở Luyện Khí mười tầng; cảnh giới thật Kết Đan hậu kỳ đỉnh. previous_max 'nguyên anh' chỉ do chuỗi 'gần ngưng Nguyên Anh' (seq 581).",
+   "suggested_fix": "Chuyển sang disguise; sửa new_value seq 581 để không bị khớp 'nguyên anh'."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-10",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 589,
+    "lot": "0585-0591",
+    "new_value": "Luyện Khí Kỳ (giả)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 589: quote 'đối với một vị Luyện Khí Kỳ tu sĩ' là vẻ ngoài giả; thật Kết Đan hậu kỳ. previous_max sai do 'gần ngưng Nguyên Anh' ở seq 581.",
+   "suggested_fix": "Chuyển sang disguise; không tính cultivation thật."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-11",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 593,
+    "lot": "0592-0598",
+    "new_value": "Kết Đan hậu kỳ",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 593: 'đã đến Kết Đan hậu kỳ' là cảnh giới thật (Hàn Lập chỉ kết Nguyên Anh ở seq 619); previous_max 'nguyên anh' do chuỗi 'gần ngưng Nguyên Anh' ở seq 581.",
+   "suggested_fix": "Không cần sửa mục 593; cải thiện detector (không khớp 'gần ngưng Nguyên Anh')."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-12",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 600,
+    "lot": "0599-0605",
+    "new_value": "Luyện khí kỳ tầng mười (giả)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 600: 'tu vị Luyện khí kỳ tầng thứ mười của Hàn sư đệ' là vẻ ngoài giả; thật là Kết Đan hậu kỳ (Nguyên Anh chỉ từ seq 619).",
+   "suggested_fix": "Chuyển sang disguise; previous_max sai cùng nguyên nhân seq 581."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-13",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 656,
+    "lot": "0650-0656",
+    "new_value": "Trúc Cơ Kỳ (giả)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 656: 'che dấu tu vi ... giống tu sĩ Trúc Cơ Kỳ' khi vào Điền Thiên Thành; thật là Nguyên Anh. Cả Lữ Lạc cùng che.",
+   "suggested_fix": "Chuyển sang disguise, không tính cultivation thật."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-14",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 691,
+    "lot": "0691-0697",
+    "new_value": "Luyện Khí kỳ (giả)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 691: dùng Hoán Hình Quyết nên 'tu vi cũng chỉ có mức Luyện Khí kỳ'; cảnh giới thật Nguyên Anh.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-15",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 846,
+    "lot": "0846-0851",
+    "new_value": "tu vi bị phong ấn, tương đương Trúc Cơ (",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 846: tu vi bị Ngũ Quỷ Tỏa Thần phong ấn, 'nhiều lắm cũng chỉ là Trúc Cơ Trung Kỳ'; hạ có lý do phong ấn.",
+   "suggested_fix": "Giữ; đánh dấu trạng thái bị phong ấn."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-16",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 856,
+    "lot": "0852-0857",
+    "new_value": "Trúc cơ kỳ (bị phong ấn)",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 856: 'pháp lực bị sát khí phong ấn ở Trúc cơ kỳ'; hạ tạm thời do phong ấn, không mâu thuẫn.",
+   "suggested_fix": "Giữ; đánh dấu phong ấn tạm thời."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-17",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 866,
+    "lot": "0863-0867",
+    "new_value": "luyện khí kỳ",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 866: dùng Huyết ảnh độn quá độ nên 'tu vi lần nữa rớt xuống mấy tầng'; tụt tạm thời có nguyên nhân.",
+   "suggested_fix": "Giữ; đánh dấu tụt tạm thời."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-18",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 868,
+    "lot": "0868-0873",
+    "new_value": "Trúc cơ kỳ",
+    "previous_max": "nguyên anh",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 868: 'tu vi âm thầm trở về trúc cơ kì cảnh giới' là giai đoạn hồi phục/suy giảm của chuỗi 866; mục seq 870 là giả dạng Trúc cơ.",
+   "suggested_fix": "Giữ; đánh dấu suy giảm tạm thời; mục 870 (giả) nên là disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-19",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 1208,
+    "lot": "1203-1208",
+    "new_value": "tự tán Nguyên Anh, không còn pháp lực hơ",
+    "previous_max": "hóa thần",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 1208: Cấm chế Băng Phượng phát tác, Hàn Lập chủ động 'tự tán Nguyên Anh' (Nguyên Anh Hư Hoá); hạ có chủ đích và tạm thời.",
+   "suggested_fix": "Giữ; đánh dấu tạm thời, nên tách new_value thành mô tả ngắn."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-20",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 1251,
+    "lot": "1247-1252",
+    "new_value": "Nguyên Anh ngưng tụ lại",
+    "previous_max": "hóa thần",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 1251: Nguyên Anh vốn bị hư hóa 'nhờ linh dược đã ngưng tụ lại' là hồi phục thể Nguyên Anh, không phải hạ cảnh giới xuống Nguyên Anh.",
+   "suggested_fix": "Đề xuất new_value 'Nguyên Anh hồi phục' hoặc attribute other để detector không so cảnh giới."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-21",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 1462,
+    "lot": "1461-1466",
+    "new_value": "Hóa Thần đại viên mãn",
+    "previous_max": "luyện hư",
+    "main": true
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 1462: cùng chương, mục 'Hóa Thần -> Hóa Thần đại viên mãn' đến trước 'tiến nhập Luyện Hư'; previous_max Luyện Hư chỉ do thứ tự trong chương.",
+   "suggested_fix": "Không cần sửa; bỏ qua cặp cùng seq khi kiểm tra."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-22",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 1712,
+    "lot": "1707-1712",
+    "new_value": "giấu ở Trúc Cơ kỳ đỉnh",
+    "previous_max": "hợp thể",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 1712: 'thu liễm tới Trúc Cơ kỳ đỉnh giai' tạm thời để cứu người; cảnh giới thật Hợp Thể (seq 1694).",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-23",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 1780,
+    "lot": "1779-1783",
+    "new_value": "Luyện Hư kỳ (ngụy trang)",
+    "previous_max": "hợp thể",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 1780: ép pháp lực xuống Luyện Hư kỳ để giả thị vệ, seq 1783 lộ tu vi thật Thánh giai/Hợp Thể.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-24",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 2020,
+    "lot": "2018-2023",
+    "new_value": "giả Luyện Hư kỳ khi vào thành",
+    "previous_max": "hợp thể",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 2020: che tu vi khi vào Huyết Nha Thành, giả cấp Luyện Hư; thật Hợp Thể hậu kỳ.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-25",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 2025,
+    "lot": "2024-2029",
+    "new_value": "Luyện Hư hậu kỳ (vẻ ngoài)",
+    "previous_max": "hợp thể",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 2025: 'có tu vi Luyện Hư hậu kỳ' là vẻ ngoài người khác thấy (note 'vẻ ngoài'), thật Hợp Thể.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-26",
+   "detector": {
+    "entity": "hàn lập",
+    "chapter": 2111,
+    "lot": "2110-2115",
+    "new_value": "Luyện Hư hậu kỳ (giả lộ)",
+    "previous_max": "hợp thể",
+    "main": true
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 2111: 'chỉ để lộ ra tu vi Luyện Hư Hậu kỳ'; seq 2113 Chu Di phát hiện còn che giấu, thật là Hợp Thể.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-27",
+   "detector": {
+    "entity": "khúc hồn",
+    "chapter": 335,
+    "lot": "0335-0341",
+    "new_value": "Luyện Khí kỳ (do đoạt xá, tu vi tụt)",
+    "previous_max": "trúc cơ",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Khúc Hồn (cương thi bị đoạt xá) hiện chỉ Luyện Khí tầng 5-6 (seq 333/339); previous_max 'trúc cơ' chỉ từ lời tự nhận về quá khứ ở seq 334. Hiện tại Luyện Khí là đúng.",
+   "suggested_fix": "Sửa mục seq 334: new_value thành Luyện Khí, quá khứ Trúc cơ chuyển vào note; mục seq 339 'trước kia là Kết Đan' đưa vào old/note, không phải cảnh giới."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-28",
+   "detector": {
+    "entity": "khúc hồn",
+    "chapter": 339,
+    "lot": "0335-0341",
+    "new_value": "Luyện Khí kỳ tầng năm, tầng sáu",
+    "previous_max": "trúc cơ",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 339: tu vi hiện tại thân cương thi Luyện Khí tầng 5-6 là đúng; previous_max Trúc cơ/Kết Đan lấy từ lời nói về quá khứ ở seq 334/339.",
+   "suggested_fix": "Tách mục quá khứ (Kết Đan kỳ trước kia) khỏi cultivation hiện tại."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-29",
+   "detector": {
+    "entity": "khúc hồn",
+    "chapter": 370,
+    "lot": "0369-0374",
+    "new_value": "Trúc cơ hậu kỳ",
+    "previous_max": "kết đan",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 370 'Trúc cơ hậu kỳ' là tu vi thật lúc đó, tăng dần tới Sát Đan seq 380; previous_max 'kết đan' chỉ từ chuỗi 'trước kia là Kết Đan kỳ' seq 339.",
+   "suggested_fix": "Không sửa mục 370; chỉnh mục seq 339 như cult-28."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-30",
+   "detector": {
+    "entity": "khúc hồn",
+    "chapter": 382,
+    "lot": "0382-0388",
+    "new_value": "Trúc Cơ Kỳ (giả)",
+    "previous_max": "kết đan",
+    "main": false
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 382: mục 'Trúc Cơ Kỳ (giả)' là thu liễm tu vi, bị chấp pháp nhận ra là Kết Đan Kỳ thật.",
+   "suggested_fix": "Chuyển mục (giả) sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-31",
+   "detector": {
+    "entity": "tử linh",
+    "chapter": 2117,
+    "lot": "2116-2121",
+    "new_value": "Hóa Thần Kỳ",
+    "previous_max": "luyện hư",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 2116 Tử Linh 'Luyện Hư hậu kỳ' hiện tại; seq 2117 'đột phá vào Hóa Thần Kỳ' là Tử Linh kể lại quá trình cải tu ma công trong quá khứ (trước Luyện Hư).",
+   "suggested_fix": "Giữ; đánh dấu mục seq 2117 là hồi tưởng (old Nguyên Anh -> Hóa Thần diễn ra trước Luyện Hư)."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-32",
+   "detector": {
+    "entity": "lữ lạc",
+    "chapter": 656,
+    "lot": "0650-0656",
+    "new_value": "Trúc Cơ Kỳ (giả)",
+    "previous_max": "nguyên anh",
+    "main": false
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 656: Lữ Lạc cùng Hàn Lập 'đã che dấu tu vi ... giống tu sĩ Trúc Cơ Kỳ'; thật Nguyên Anh (seq 653).",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-33",
+   "detector": {
+    "entity": "hoàng lương linh quân",
+    "chapter": 1238,
+    "lot": "1235-1240",
+    "new_value": "Luyện Hư kỳ",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "real_error",
+   "evidence": "Seq 1233 Điền Hưng chỉ đồn 'nghe nói' Hoàng Lương là Hợp Thể Sơ Kỳ; seq 1238 tự nhận 'chỉ là tu sĩ Luyện Hư kỳ', thực tế vẫn Luyện Hư. Mục Hợp Thể là tin đồn ghi như sự thật.",
+   "suggested_fix": "Sửa/bỏ mục seq 1233 (ghi là tin đồn); giữ Luyện Hư."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-34",
+   "detector": {
+    "entity": "hoàng lương linh quân",
+    "chapter": 1241,
+    "lot": "1241-1246",
+    "new_value": "Luyện Hư sơ kì",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "real_error",
+   "evidence": "Seq 1241 'mới bước vào Luyện hư sơ kì' đúng; mâu thuẫn do mục tin đồn Hợp Thể Sơ Kỳ seq 1233 sai.",
+   "suggested_fix": "Sửa/bỏ mục seq 1233 như cult-33."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-35",
+   "detector": {
+    "entity": "hoàng lương linh quân",
+    "chapter": 1248,
+    "lot": "1247-1252",
+    "new_value": "Luyện Hư kỳ",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "real_error",
+   "evidence": "Seq 1248 'ba vị Luyện Hư kỳ' (có Hoàng Lương) đúng; cảnh báo xuất phát từ mục tin đồn Hợp Thể seq 1233.",
+   "suggested_fix": "Sửa/bỏ mục seq 1233 như cult-33."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-36",
+   "detector": {
+    "entity": "lũng gia lão tổ",
+    "chapter": 2020,
+    "lot": "2018-2023",
+    "new_value": "giả Luyện Hư kỳ",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 2020: Lũng gia lão tổ 'phóng thích khí tức cấp bậc Luyện Hư' khi vào thành Ma tộc; thật Hợp Thể hậu kỳ (seq 1764).",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-37",
+   "detector": {
+    "entity": "lũng gia lão tổ",
+    "chapter": 2061,
+    "lot": "2060-2065",
+    "new_value": "giả Luyện Hư Hậu Kỳ",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "source_inconsistency",
+   "evidence": "Seq 2061: 'Lũng gia lão tổ đang áp chế tu vi' còn Luyện Hư Hậu Kỳ; thật Hợp Thể hậu kỳ.",
+   "suggested_fix": "Chuyển sang disguise."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-38",
+   "detector": {
+    "entity": "ngân nguyệt",
+    "chapter": 2299,
+    "lot": "2296-2301",
+    "new_value": "Luyện Hư",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 2299: Ngân Nguyệt 'đã rớt xuống cảnh giới Luyện Hư' sau khi chuyển chân nguyên sang Linh Khu Hóa Thân (Hợp Thể); hạ có lý do.",
+   "suggested_fix": "Giữ; đánh dấu hạ tạm thời do chuyển chân nguyên."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-39",
+   "detector": {
+    "entity": "giải đạo nhân",
+    "chapter": 2144,
+    "lot": "2141-2146",
+    "new_value": "Hợp Thể Kỳ (tạm thời)",
+    "previous_max": "đại thừa",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 2144: Giải Đạo Nhân bị cấm chế/ký khế ước nên 'tu vi chỉ còn lại Hợp Thể Kỳ'; seq 2134/2139 ghi giảm tạm thời, seq 2168 khôi phục Đại Thừa.",
+   "suggested_fix": "Giữ; đánh dấu giảm tạm thời; bỏ old_value 'Thánh Giai' nếu không có căn cứ."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-40",
+   "detector": {
+    "entity": "giải đạo nhân",
+    "chapter": 2153,
+    "lot": "2153-2158",
+    "new_value": "Hợp Thể Hậu Kỳ",
+    "previous_max": "đại thừa",
+    "main": false
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 2153: người ngoài cảm ứng Giải Đạo Nhân 'Hợp Thể Hậu Kỳ?' khi hắn còn chưa khôi phục Đại Thừa (seq 2168); cảnh giới tạm thời.",
+   "suggested_fix": "Giữ; đánh dấu tạm thời, không phải tiến giai."
+  },
+  {
+   "type": "cultivation",
+   "id": "cult-41",
+   "detector": {
+    "entity": "huyết phách",
+    "chapter": 2318,
+    "lot": "2318-2323",
+    "new_value": "Luyện Hư kỳ",
+    "previous_max": "hợp thể",
+    "main": false
+   },
+   "verdict": "real_error",
+   "evidence": "Seq 2318: Huyết Phách nói 'lúc đó tu vi của ta chỉ là Luyện Hư kỳ' là quá khứ ở Huyết Thiên, không phải cảnh giới hiện tại (mục seq 2308 là Hợp Thể).",
+   "suggested_fix": "Bỏ mục seq 2318 cultivation hoặc đổi thành old_value quá khứ, không phải trạng thái hiện tại."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-0",
+   "detector": {
+    "item": "hàn lập",
+    "prev": {
+     "chapter": 422,
+     "new_owner": "thu túi trữ vật và pháp bảo của kim thanh hồ nguyệt thạch điệp",
+     "lot": "0416-0422"
+    },
+    "next": {
+     "chapter": 440,
+     "old_owner": "huyền cốt giữ",
+     "lot": "0438-0444"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "Entity 'Hàn Lập' không phải vật phẩm: owner ch422 (thu túi trữ vật, pháp bảo Kim Thanh/Hồ Nguyệt/Thạch Điệp) và ch440 (Huyền Cốt giữ -> Hàn Lập giữ bản thể Cửu Khúc Linh Sâm) gắn nhầm vào entity chủ.",
+   "suggested_fix": "Xóa 2 state_change owner trên entity 'Hàn Lập'; chuyển ch440 sang entity 'Cửu Khúc Linh Sâm', ch422 sang các túi trữ vật/pháp bảo tương ứng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-1",
+   "detector": {
+    "item": "hoàng long đan",
+    "prev": {
+     "chapter": 131,
+     "new_owner": "thanh niên đội mũ cỏ",
+     "lot": "0126-0132"
+    },
+    "next": {
+     "chapter": 136,
+     "old_owner": "hàn lập",
+     "lot": "0133-0140"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "Ch132: Hàn Lập mời đổi 'Hoàng long đan' nhưng thanh niên đội mũ cỏ từ chối ('Đối phương nếu đã không đồng ý'), nên owner->thanh niên ở seq131 sai.",
+   "suggested_fix": "Xóa owner Hàn Lập->thanh niên đội mũ cỏ (seq131)."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-2",
+   "detector": {
+    "item": "hoàng long đan",
+    "prev": {
+     "chapter": 137,
+     "new_owner": "cô gái chủ quầy trường xuân công",
+     "lot": "0133-0140"
+    },
+    "next": {
+     "chapter": 290,
+     "old_owner": "hàn lập",
+     "lot": "0286-0292"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Hàn Lập có nhiều bình Hoàng Long Đan; ch137 dùng ba bình đổi, ch290 ('hai bình Hoàng Long Đan') đưa Ngô tiên sư từ phần còn lại; chỉ là chuyển một phần số lượng.",
+   "suggested_fix": "Pha 2: coi vật phẩm dạng lô/số lượng, không ép chuỗi owner đơn."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-3",
+   "detector": {
+    "item": "kim tủy hoàn",
+    "prev": {
+     "chapter": 131,
+     "new_owner": "thanh niên đội mũ cỏ",
+     "lot": "0126-0132"
+    },
+    "next": {
+     "chapter": 137,
+     "old_owner": "hàn lập",
+     "lot": "0133-0140"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "Cùng lỗi seq131: thanh niên mũ cỏ từ chối đổi đan dược ('Hoàng long đan' và 'Kim tủy hoàn'), ch138 mới đổi cho cô gái chủ quầy.",
+   "suggested_fix": "Xóa owner Hàn Lập->thanh niên đội mũ cỏ (seq131) cho Kim tủy hoàn."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-4",
+   "detector": {
+    "item": "dưỡng tinh đan",
+    "prev": {
+     "chapter": 97,
+     "new_owner": "vương tuyệt sở",
+     "lot": "0089-0098"
+    },
+    "next": {
+     "chapter": 1721,
+     "old_owner": "hàn lập",
+     "lot": "1718-1723"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "seq97 là giai thoại Vương Tuyệt Sở dùng Dưỡng tinh đan (còn 3 viên, ông mất); bình của Hàn Lập ở seq1721 là vật khác, không có đường chuyển giao.",
+   "suggested_fix": "Tách entity: Dưỡng tinh đan (giai thoại Vương Tuyệt Sở) khỏi bình của Hàn Lập; không nối chuỗi owner."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-5",
+   "detector": {
+    "item": "noãn dương bảo ngọc",
+    "prev": {
+     "chapter": 61,
+     "new_owner": "vợ mặc đại phu",
+     "lot": "0059-0068"
+    },
+    "next": {
+     "chapter": 117,
+     "old_owner": "mặc phủ",
+     "lot": "0109-0118"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Vợ Mặc đại phu (Nghiêm thị) là người của Mặc phủ; ch117 bà nói đã đưa bảo ngọc cho 'người tâm phúc'. Khác cách gọi chủ, chuỗi hợp lý.",
+   "suggested_fix": "Chuẩn hóa owner 'Mặc phủ' -> vợ Mặc đại phu (Nghiêm thị) khi hợp nhất."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-6",
+   "detector": {
+    "item": "dẫn hồn chung",
+    "prev": {
+     "chapter": 62,
+     "new_owner": "hàn lập",
+     "lot": "0059-0068"
+    },
+    "next": {
+     "chapter": 74,
+     "old_owner": "mặc đại phu",
+     "lot": "0069-0078"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch62 Hàn Lập lấy chuông đồng từ đám đồ của Mặc đại phu; seq74 'lấy được từ chỗ Mặc đại phu' chỉ là hồi tưởng lại cùng sự kiện.",
+   "suggested_fix": "Gộp/bỏ bản ghi trùng seq74."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-7",
+   "detector": {
+    "item": "thiên lôi tử",
+    "prev": {
+     "chapter": 162,
+     "new_owner": "vạn bảo lâu",
+     "lot": "0156-0162"
+    },
+    "next": {
+     "chapter": 300,
+     "old_owner": "ngũ muội",
+     "lot": "0300-0306"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "seq162 là Thiên lôi tử đấu giá (Vạn Bảo lâu); seq300 Ngũ muội (Mông Sơn ngũ hữu) cầm viên của nhóm họ, Hàn Lập cướp: vật khác nhau bị gộp.",
+   "suggested_fix": "Tách entity Thiên lôi tử theo từng viên; không nối owner Vạn Bảo lâu với Ngũ muội."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-8",
+   "detector": {
+    "item": "thanh giao kỳ",
+    "prev": {
+     "chapter": 167,
+     "new_owner": "hàn lập",
+     "lot": "0163-0167"
+    },
+    "next": {
+     "chapter": 168,
+     "old_owner": "lục sư huynh",
+     "lot": "0168-0175"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq167 và seq168 cùng ghi Hàn Lập lấy Thanh Giao Kỳ từ Lục sư huynh (ch168: 'lấy được trong túi trữ vật của Lục sư huynh'); trùng sự kiện.",
+   "suggested_fix": "Gộp hai bản ghi."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-9",
+   "detector": {
+    "item": "trúc cơ đan",
+    "prev": {
+     "chapter": 167,
+     "new_owner": "hàn lập",
+     "lot": "0163-0167"
+    },
+    "next": {
+     "chapter": 210,
+     "old_owner": "sư môn",
+     "lot": "0210-0215"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq167 Trúc cơ đan chiến lợi phẩm từ Lục sư huynh, seq210 là viên thưởng mới từ sư môn ('mang đến một viên Trúc cơ đan'); hai viên khác nhau.",
+   "suggested_fix": "Tách theo từng viên Trúc cơ đan."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-10",
+   "detector": {
+    "item": "linh nhãn chi tuyền",
+    "prev": {
+     "chapter": 217,
+     "new_owner": "hàn lập",
+     "lot": "0216-0222"
+    },
+    "next": {
+     "chapter": 637,
+     "old_owner": "động phủ cũ không chủ",
+     "lot": "0637-0642"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Hàn Lập giấu Linh nhãn chi tuyền trong động phủ (seq343 status) rồi tới seq637 mới mang đi; 'động phủ cũ không chủ' chỉ là nơi cất, không phải đổi chủ.",
+   "suggested_fix": "Chuẩn hóa old_value seq637 = Hàn Lập (gửi trong động phủ cũ)."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-11",
+   "detector": {
+    "item": "thanh trúc phong vân kiếm",
+    "prev": {
+     "chapter": 819,
+     "new_owner": "hai khẩu bị cổ ma giữ",
+     "lot": "0816-0821"
+    },
+    "next": {
+     "chapter": 1003,
+     "old_owner": "cổ ma phong ấn",
+     "lot": "0999-1003"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "'Cổ ma' / 'Cổ Ma (phong ấn)' / 'hai khẩu bị cổ ma giữ' là cùng một chủ (seq819, 902 Hàn Lập->cổ ma, 1003 cổ ma->Hàn Lập).",
+   "suggested_fix": "Chuẩn hóa tên chủ = Cổ Ma."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-12",
+   "detector": {
+    "item": "thanh trúc phong vân kiếm",
+    "prev": {
+     "chapter": 1299,
+     "new_owner": "lũng đông chu hồng bạch mi thanh niên diệp dĩnh bốn khẩu kim kiếm giữ làm tin",
+     "lot": "1294-1299"
+    },
+    "next": {
+     "chapter": 1301,
+     "old_owner": "tiểu hồng",
+     "lot": "1300-1305"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Bốn khẩu Kim kiếm giao cho Lũng Đông, Chu Hồng, Bạch mi, Diệp Dĩnh làm tin (seq1299); Chu Hồng/Tiểu Hồng là cùng một người (ch1301 Tiểu Hồng ném trả).",
+   "suggested_fix": "Chuẩn hóa alias Chu Hồng = Tiểu Hồng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-13",
+   "detector": {
+    "item": "thanh trúc phong vân kiếm",
+    "prev": {
+     "chapter": 1301,
+     "new_owner": "hàn lập",
+     "lot": "1300-1305"
+    },
+    "next": {
+     "chapter": 1431,
+     "old_owner": "bị minh lôi thú ném ra",
+     "lot": "1431-1436"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "seq1431 tại ch1431 kiếm 'trôi nổi bên cạnh Minh Lôi Thú' trước khi Hàn Lập thu lại; thiếu lần Hàn Lập -> Minh Lôi Thú (bị cuốn/giành, khoảng ch1430).",
+   "suggested_fix": "Thêm owner Hàn Lập -> Minh Lôi Thú tại seq~1430, kiểm tra lại quote seq1431."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-14",
+   "detector": {
+    "item": "càn khôn tháp",
+    "prev": {
+     "chapter": 242,
+     "new_owner": "phần thưởng cho người đứng đầu đoạt bảo đại hội",
+     "lot": "0241-0246"
+    },
+    "next": {
+     "chapter": 833,
+     "old_owner": "bách xảo viện",
+     "lot": "0828-0833"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "seq242 Càn Khôn Tháp phù bảo của Yến gia là phần thưởng; seq833 'một kiện Càn Khôn Tháp' do Bách Xảo Viện mới luyện chế (trấn phái): hai vật khác.",
+   "suggested_fix": "Tách hai thực thể Càn Khôn Tháp; không nối owner."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-15",
+   "detector": {
+    "item": "già thiên chung",
+    "prev": {
+     "chapter": 266,
+     "new_owner": "hàn lập",
+     "lot": "0265-0271"
+    },
+    "next": {
+     "chapter": 304,
+     "old_owner": "tuyên nhạc",
+     "lot": "0300-0306"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "seq266 chỉ là Tuyên Nhạc thu tiểu chung về (đang đánh nhau), Hàn Lập chưa chiếm; seq304 'chiến lợi phẩm... lúc trước' mới là lần có chủ Hàn Lập.",
+   "suggested_fix": "Xóa/sửa owner seq266; xác định chương Hàn Lập thực sự chiếm Già Thiên chung."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-16",
+   "detector": {
+    "item": "hỗn nguyên bát",
+    "prev": {
+     "chapter": 386,
+     "new_owner": "khúc hồn thu vào cơ thể không hợp nhất tâm thần",
+     "lot": "0382-0388"
+    },
+    "next": {
+     "chapter": 390,
+     "old_owner": "hàn lập",
+     "lot": "0389-0395"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "seq386 Khúc Hồn luyện hóa Hỗn Nguyên Bát 'không phải nguyên chủ nhân'; seq390 old_owner Hàn Lập chưa rõ nguồn; mối quan hệ chủ-nô giữa Hàn Lập và Khúc Hồn gây mơ hồ.",
+   "suggested_fix": "Xem lại ch386-390 khi hợp nhất; ghi owner = Hàn Lập (Khúc Hồn sử dụng)."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-17",
+   "detector": {
+    "item": "phệ kim trùng",
+    "prev": {
+     "chapter": 381,
+     "new_owner": "hàn lập",
+     "lot": "0375-0381"
+    },
+    "next": {
+     "chapter": 386,
+     "old_owner": "không chủ",
+     "lot": "0382-0388"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq386 'không chủ' là bầy Phệ Kim Trùng hoang dưới Tiểu Hoàn Đảo, sau đó Hàn Lập thu (seq386 owner mới); chuỗi tự nhiên, khác nhóm trùng.",
+   "suggested_fix": "Tách bầy hoang vs bầy Hàn Lập thu ở seq381."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-18",
+   "detector": {
+    "item": "phệ kim trùng",
+    "prev": {
+     "chapter": 408,
+     "new_owner": "hàn lập thế hệ mới nhận chủ qua khống thần pháp trận",
+     "lot": "0402-0408"
+    },
+    "next": {
+     "chapter": 1455,
+     "old_owner": "khương lão giả tạm thu",
+     "lot": "1455-1460"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "Ch1450-1455: Khương lão giả thu hai con Phệ Kim Trùng Hàn Lập dò đường, ch1455 trả lại ('hai con Phệ Kim Trùng... bị lão giả thu lấy lúc trước').",
+   "suggested_fix": "Thêm owner Hàn Lập -> Khương lão giả (tạm thu) ở seq~1450."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-19",
+   "detector": {
+    "item": "truyền tống phù",
+    "prev": {
+     "chapter": 387,
+     "new_owner": "hàn lập khúc hồn và năm tu sĩ khác mỗi người một tờ",
+     "lot": "0382-0388"
+    },
+    "next": {
+     "chapter": 497,
+     "old_owner": "kiền tiền bối",
+     "lot": "0493-0498"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq387 Hàn Lập+5 người nhận mỗi người một tờ truyền tống phù; seq497 Kiền tiền bối phát bộ khác cho nhóm Dịch Kính: lô phù khác nhau.",
+   "suggested_fix": "Tách theo từng lô truyền tống phù."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-20",
+   "detector": {
+    "item": "thiên lôi trúc",
+    "prev": {
+     "chapter": 395,
+     "new_owner": "kẻ cướp",
+     "lot": "0389-0395"
+    },
+    "next": {
+     "chapter": 404,
+     "old_owner": "tử linh tiên tử",
+     "lot": "0402-0408"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "seq395 Thiên Lôi Trúc bị cướp giữa đường (kẻ cướp); seq404 Tử Linh tiên tử đưa trong hộp: thiếu lần kẻ cướp -> Tử Linh tiên tử (thu hồi/mua lại).",
+   "suggested_fix": "Đọc ch397-404 để thêm chuyển giao kẻ cướp -> Tử Linh tiên tử."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-21",
+   "detector": {
+    "item": "thiên lôi trúc",
+    "prev": {
+     "chapter": 404,
+     "new_owner": "hàn lập",
+     "lot": "0402-0408"
+    },
+    "next": {
+     "chapter": 428,
+     "old_owner": "tử linh tiên tử",
+     "lot": "0423-0428"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq404 Tử Linh->Hàn Lập; seq428 chỉ là hồi tưởng ('Thiên Lôi Trúc cũng nhận từ tay nữ nhân này'), trùng sự kiện.",
+   "suggested_fix": "Bỏ bản ghi trùng seq428."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-22",
+   "detector": {
+    "item": "đề hồn",
+    "prev": {
+     "chapter": 429,
+     "new_owner": "người áo đen",
+     "lot": "0429-0430"
+    },
+    "next": {
+     "chapter": 1789,
+     "old_owner": "hàn lập",
+     "lot": "1789-1794"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "seq429 Đề Hồn thuộc người áo đen; seq1265 đã là linh thú Hàn Lập, thiếu lần Hàn Lập thu phục/đoạt Đề Hồn; seq1789 new_value rỗng (lỗi).",
+   "suggested_fix": "Thêm chuyển giao người áo đen -> Hàn Lập (khoảng ch433-460); sửa seq1789 new_value."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-23",
+   "detector": {
+    "item": "hàn băng châu",
+    "prev": {
+     "chapter": 446,
+     "new_owner": "hàn lập",
+     "lot": "0445-0451"
+    },
+    "next": {
+     "chapter": 454,
+     "old_owner": "man hồ tử",
+     "lot": "0452-0458"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch446 Man Hồ Tử cho Hàn Lập mượn Hàn Băng châu, ch454 Hàn Lập trả và Man Hồ Tử tặng hẳn: chuỗi mượn-trả-tặng hợp lý.",
+   "suggested_fix": "Giữ; đánh dấu seq446 là cho mượn."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-24",
+   "detector": {
+    "item": "bà la châu",
+    "prev": {
+     "chapter": 455,
+     "new_owner": "hàn lập",
+     "lot": "0452-0458"
+    },
+    "next": {
+     "chapter": 460,
+     "old_owner": "cực âm tổ sư",
+     "lot": "0459-0465"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq455 Cực Âm tổ sư đưa Bà La Châu; seq460 ghi 'mượn' - cùng sự kiện, khác mô tả.",
+   "suggested_fix": "Chuẩn hóa: Hàn Lập (mượn) về Cực Âm, bỏ bản ghi trùng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-25",
+   "detector": {
+    "item": "thanh minh châm",
+    "prev": {
+     "chapter": 455,
+     "new_owner": "hàn lập",
+     "lot": "0452-0458"
+    },
+    "next": {
+     "chapter": 558,
+     "old_owner": "thanh dịch cư sĩ",
+     "lot": "0554-0560"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq455 Thanh Dịch cư sĩ nhầm: ch455 Cực Âm tổ sư đưa Thanh Minh Châm; ch558 là phù bảo Hàn Lập đã có. Không mâu thuẫn chuỗi, chỉ khác tên người cho.",
+   "suggested_fix": "Kiểm tra seq455 old_owner nên là Cực Âm tổ sư; seq558 là sử dụng, không phải đổi chủ."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-26",
+   "detector": {
+    "item": "kim ti tằm",
+    "prev": {
+     "chapter": 466,
+     "new_owner": "hàn lập",
+     "lot": "0466-0472"
+    },
+    "next": {
+     "chapter": 504,
+     "old_owner": "vạn thiên minh",
+     "lot": "0499-0504"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq466 và seq504 cùng ghi Vạn Thiên Minh -> Hàn Lập (Kim Ti Tằm lấy từ Hư Thiên Điện); seq504 chỉ hồi tưởng.",
+   "suggested_fix": "Gộp bản ghi trùng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-27",
+   "detector": {
+    "item": "hư thiên đỉnh",
+    "prev": {
+     "chapter": 1711,
+     "new_owner": "huyết linh",
+     "lot": "1707-1712"
+    },
+    "next": {
+     "chapter": 2199,
+     "old_owner": "hứa gia",
+     "lot": "2199-2204"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "Ch1711 Hàn Lập tự phun Hư Thiên đỉnh ra tay rồi Huyết Linh kinh ngạc; owner Hàn Lập->Huyết Linh sai (không đổi chủ).",
+   "suggested_fix": "Xóa owner seq1711."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-28",
+   "detector": {
+    "item": "hư thiên đỉnh",
+    "prev": {
+     "chapter": 2199,
+     "new_owner": "hàn lập",
+     "lot": "2199-2204"
+    },
+    "next": {
+     "chapter": 2339,
+     "old_owner": "huyết phách",
+     "lot": "2336-2341"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "seq2339 Huyết Phách nói đưa Hư Thiên đỉnh giao dịch từ năm xưa (hồi tưởng, chìa phỏng chế), mâu thuẫn với seq2199 Hứa gia tặng; có thể là phân thân/vật khác.",
+   "suggested_fix": "Đọc ch2199, ch2339 kỹ trước khi sửa."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-29",
+   "detector": {
+    "item": "vạn niên linh dịch",
+    "prev": {
+     "chapter": 550,
+     "new_owner": "hàn lập",
+     "lot": "0547-0553"
+    },
+    "next": {
+     "chapter": 562,
+     "old_owner": "nguyên dao",
+     "lot": "0561-0567"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq550 Nguyên Dao tặng Vạn niên linh dịch, seq562 'vừa mới đến tay': cùng sự kiện.",
+   "suggested_fix": "Gộp bản ghi."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-30",
+   "detector": {
+    "item": "hàng linh phù",
+    "prev": {
+     "chapter": 737,
+     "new_owner": "hàn lập tự luyện chế cất trong hộp gỗ đen có phù lục cấm chế",
+     "lot": "0737-0738"
+    },
+    "next": {
+     "chapter": 741,
+     "old_owner": "hàn lập hộp gỗ",
+     "lot": "0740-0744"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "seq737 Hàn Lập tự luyện, cất hộp gỗ; seq741 'Hàn Lập (hộp gỗ)' cùng chủ, chỉ mô tả vị trí khác.",
+   "suggested_fix": "Chuẩn hóa tên chủ = Hàn Lập."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-31",
+   "detector": {
+    "item": "lục dực sương công",
+    "prev": {
+     "chapter": 646,
+     "new_owner": "hàn lập tạm giữ",
+     "lot": "0643-0649"
+    },
+    "next": {
+     "chapter": 650,
+     "old_owner": "liễu mi",
+     "lot": "0650-0656"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "seq646 ghi Liễu Ngọc -> Hàn Lập (tạm giữ), nhưng seq650 Liễu Mi giao rết cho Hàn Lập; ch646 chủ yếu nói Hạm Vân Chi, có thể nhầm tên Liễu Ngọc/Liễu Mi.",
+   "suggested_fix": "Đọc ch646-650 và sửa tên chủ nếu nhầm."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-32",
+   "detector": {
+    "item": "hồn thạch",
+    "prev": {
+     "chapter": 663,
+     "new_owner": "thiên tinh chân nhân",
+     "lot": "0657-0663"
+    },
+    "next": {
+     "chapter": 664,
+     "old_owner": "hàn lập",
+     "lot": "0664-0669"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Hai lần Hàn Lập đưa hồn thạch cho Thiên Tinh Chân Nhân (seq663, 664, nhiều viên) là các lượt trả riêng.",
+   "suggested_fix": "Giữ; vật dạng số lượng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-33",
+   "detector": {
+    "item": "canh tinh",
+    "prev": {
+     "chapter": 663,
+     "new_owner": "tu sĩ nguyên anh kỳ của cửu quốc minh chưa rõ tên ở núi nhỏ phía tây",
+     "lot": "0657-0663"
+    },
+    "next": {
+     "chapter": 664,
+     "old_owner": "đấu giá",
+     "lot": "0664-0669"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "'đấu giá' là chỗ đấu giá chứ không phải chủ; chuỗi tu sĩ Nguyên Anh Cửu Quốc Minh -> đấu giá -> người mặc ngân bào là hợp lý.",
+   "suggested_fix": "Chuẩn hóa old_value 'đấu giá' = tu sĩ Nguyên Anh (người bán)."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-34",
+   "detector": {
+    "item": "canh tinh",
+    "prev": {
+     "chapter": 664,
+     "new_owner": "người mặc ngân bào",
+     "lot": "0664-0669"
+    },
+    "next": {
+     "chapter": 750,
+     "old_owner": "thiên đạo minh long hàm",
+     "lot": "0745-0750"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Canh Tinh là nguyên liệu nhiều khối; khối đấu giá seq664 khác khối Thiên Đạo Minh tìm cho Hàn Lập (seq750).",
+   "suggested_fix": "Tách theo khối Canh Tinh."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-35",
+   "detector": {
+    "item": "canh tinh",
+    "prev": {
+     "chapter": 750,
+     "new_owner": "hàn lập",
+     "lot": "0745-0750"
+    },
+    "next": {
+     "chapter": 921,
+     "old_owner": "khôn vô cực",
+     "lot": "0916-0921"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Canh Tinh nhiều khối riêng (seq750, 830, 921, 922) lẫn một entity; không phải mâu thuẫn.",
+   "suggested_fix": "Tách theo khối Canh Tinh."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-36",
+   "detector": {
+    "item": "canh tinh",
+    "prev": {
+     "chapter": 922,
+     "new_owner": "hàn lập",
+     "lot": "0922-0927"
+    },
+    "next": {
+     "chapter": 1120,
+     "old_owner": "man hồ tử",
+     "lot": "1120-1124"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Khối Canh Tinh lớn Hàn Lập đổi seq922 và khối Man Hồ Tử đưa seq1120 là các khối riêng.",
+   "suggested_fix": "Tách theo khối Canh Tinh."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-37",
+   "detector": {
+    "item": "ngự phong xa",
+    "prev": {
+     "chapter": 669,
+     "new_owner": "thiên phong bộ",
+     "lot": "0664-0669"
+    },
+    "next": {
+     "chapter": 674,
+     "old_owner": "mục lão giả",
+     "lot": "0670-0676"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "Ch669 Ngự Phong Xa là pháp bảo Thiên Phong Bộ do Mộ Lan pháp sĩ cưỡi; ch674 Hàn Lập thu từ Mục lão giả: thiếu Thiên Phong Bộ -> Mục lão giả (Mộ Lan).",
+   "suggested_fix": "Thêm chuyển giao Thiên Phong Bộ -> Mục lão giả ở khoảng seq670."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-38",
+   "detector": {
+    "item": "cấm chế lệnh bài",
+    "prev": {
+     "chapter": 694,
+     "new_owner": "sư tỷ của nam cung uyển",
+     "lot": "0691-0697"
+    },
+    "next": {
+     "chapter": 1254,
+     "old_owner": "bích nhãn đại hán",
+     "lot": "1253-1258"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "seq694 lệnh bài cấm chế nữ tu bị khống chế; seq1254 bích nhãn đại hán đưa lệnh bài ra vào phòng của Hàn Lập: hai vật khác nhau.",
+   "suggested_fix": "Tách entity theo từng lệnh bài."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-39",
+   "detector": {
+    "item": "hoa lam cổ bảo",
+    "prev": {
+     "chapter": 718,
+     "new_owner": "nhạc thượng sư tạm",
+     "lot": "0718-0718"
+    },
+    "next": {
+     "chapter": 749,
+     "old_owner": "mộ lan nhân đoạt",
+     "lot": "0745-0750"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "Ch718 Hoa Lam Cổ Bảo giao Ngân Nguyệt->Trọng Thần Sư->Nhạc Thượng Sư; ch749 Mộ Lan nhân hoàn lại 'bị đoạt trước đây': thiếu Nhạc Thượng Sư -> Mộ Lan nhân.",
+   "suggested_fix": "Thêm owner Nhạc Thượng Sư -> Mộ Lan nhân (đoạt) giữa seq718-749."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-40",
+   "detector": {
+    "item": "lôi châu",
+    "prev": {
+     "chapter": 742,
+     "new_owner": "ngân nguyệt hai khối",
+     "lot": "0740-0744"
+    },
+    "next": {
+     "chapter": 1062,
+     "old_owner": "thanh sam trung niên nhân",
+     "lot": "1059-1064"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "Mục 1062 ghi chủ cũ 'thanh sam trung niên nhân' nhưng ch.1062 nói lôi châu là dị bảo Hàn Lập tìm được ngày xưa; quote chỉ là thu vào túi trữ vật. Mục 862 còn lặp mục 742.",
+   "suggested_fix": "Sửa old_owner 1062 thành Hàn Lập (hoặc bỏ mục); xem lại 862 là lặp/ngữ cảnh khác."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-41",
+   "detector": {
+    "item": "trụy ma lệnh",
+    "prev": {
+     "chapter": 763,
+     "new_owner": "hàn lập",
+     "lot": "0762-0767"
+    },
+    "next": {
+     "chapter": 772,
+     "old_owner": "người mua",
+     "lot": "0768-0773"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Mục 772 'người mua' nộp lại Trụy Ma lệnh cho Quỷ Linh Môn: chủ cũ chung chung gồm cả Hàn Lập (người mua lệnh ở 763); chuỗi khớp về nghĩa.",
+   "suggested_fix": "Chuẩn hóa old_owner 'người mua' thành Hàn Lập khi hợp nhất."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-42",
+   "detector": {
+    "item": "âm la phiên",
+    "prev": {
+     "chapter": 850,
+     "new_owner": "đệ nhị nguyên anh của hàn lập nhập vào cơ thể",
+     "lot": "0846-0851"
+    },
+    "next": {
+     "chapter": 987,
+     "old_owner": "kiền lão ma",
+     "lot": "0982-0987"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "850: Âm La Phiên của Hàn Lập nhập vào đệ nhị Nguyên Anh; 987 là phiên khác của Kiền lão ma ('hiện ra huyết sắc nguyên anh và Âm La Phiên'). Hai vật cùng tên bị gộp một entity.",
+   "suggested_fix": "Tách thành 2 entity (Âm La Phiên của Hàn Lập / của Kiền lão ma) ở Pha 2."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-43",
+   "detector": {
+    "item": "âm la phiên",
+    "prev": {
+     "chapter": 987,
+     "new_owner": "hàn lập",
+     "lot": "0982-0987"
+    },
+    "next": {
+     "chapter": 989,
+     "old_owner": "trưởng lão âm la tông",
+     "lot": "0988-0993"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "987 Hàn Lập đoạt phiên của Kiền lão ma; 989 'Đúng là một cây Âm La Phiên khác!' từ trưởng lão Âm La Tông (Kiền/Càn lão ma là đại trưởng lão) - có thể là cùng sự kiện hoặc phiên thứ hai.",
+   "suggested_fix": "Đọc ch.987-989 để quyết định gộp hay tách; nếu cùng sự kiện thì dedupe mục 989."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-44",
+   "detector": {
+    "item": "ngũ tử đồng tâm ma",
+    "prev": {
+     "chapter": 987,
+     "new_owner": "hàn lập bị phong ấn",
+     "lot": "0982-0987"
+    },
+    "next": {
+     "chapter": 1034,
+     "old_owner": "càn lão ma đã phản phệ bị giam trong kim cương tráo",
+     "lot": "1032-1037"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "987: 'Hàn Lập không để Ngũ tử đồng tâm ma dễ dàng đắc thủ' chỉ là giao chiến/phong ấn, chưa đoạt; việc thu phục thật ở 1034 (Càn lão ma -> Hàn Lập). Kiền = Càn lão ma.",
+   "suggested_fix": "Xóa/hạ mục owner 987 (new_owner 'hàn lập bị phong ấn' là suy diễn); giữ 1034."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-45",
+   "detector": {
+    "item": "hàn tủy",
+    "prev": {
+     "chapter": 1041,
+     "new_owner": "phản đồ một bình bị trộm",
+     "lot": "1038-1042"
+    },
+    "next": {
+     "chapter": 1147,
+     "old_owner": "hàn lập",
+     "lot": "1142-1147"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1041: bình hàn tủy bị phản đồ trộm, còn 'vài giọt' được Hàn Ly thượng nhân cho thanh sam nam tử (Hàn Lập); hai phần khác nhau nên Hàn Lập có ở 1147 là hợp lý.",
+   "suggested_fix": "Tách phần bị trộm khỏi phần Hàn Lập nhận; không cần sửa chủ."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-46",
+   "detector": {
+    "item": "hàn tủy",
+    "prev": {
+     "chapter": 1147,
+     "new_owner": "thiên lan thánh thú",
+     "lot": "1142-1147"
+    },
+    "next": {
+     "chapter": 1186,
+     "old_owner": "hàn lập",
+     "lot": "1185-1190"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1147 Hàn Lập tặng một phần cho Thiên Lan thánh thú, 1186 vẫn còn phần để chia cho Hô lão ma ('một phần'); vật chia theo lượng.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-47",
+   "detector": {
+    "item": "vạn niên huyền ngọc",
+    "prev": {
+     "chapter": 1050,
+     "new_owner": "bạch mộng hinh",
+     "lot": "1049-1053"
+    },
+    "next": {
+     "chapter": 1193,
+     "old_owner": "hàn lập",
+     "lot": "1191-1196"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Chuỗi thực ra có mục 1069 'động Huyền Ngọc -> Hàn Lập' nối 1050 và 1193; chỉ là vật dạng khối, nhiều lần nhận.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-48",
+   "detector": {
+    "item": "vạn niên huyền ngọc",
+    "prev": {
+     "chapter": 1193,
+     "new_owner": "hô lão ma gần một nửa",
+     "lot": "1191-1196"
+    },
+    "next": {
+     "chapter": 1270,
+     "old_owner": "hàn lập",
+     "lot": "1270-1273"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1193 Hàn Lập chỉ đưa 'gần một nửa' cho Hô lão ma, phần còn lại vẫn của Hàn Lập; 1270 Hàn Lập tặng Hứa tiên tử.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-49",
+   "detector": {
+    "item": "cao giai linh thạch",
+    "prev": {
+     "chapter": 1087,
+     "new_owner": "hàn lập",
+     "lot": "1083-1088"
+    },
+    "next": {
+     "chapter": 1100,
+     "old_owner": "các cửa hàng phường thị",
+     "lot": "1095-1100"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Linh thạch là vật gộp đếm được; Hàn Lập liên tục đổi thêm (1087 hơn 20 khối, 1100 hơn 100 khối), không phải chuỗi một vật.",
+   "suggested_fix": "Coi linh thạch là kho (stackable), không dựng chuỗi owner."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-50",
+   "detector": {
+    "item": "cao giai linh thạch",
+    "prev": {
+     "chapter": 1100,
+     "new_owner": "hàn lập",
+     "lot": "1095-1100"
+    },
+    "next": {
+     "chapter": 1102,
+     "old_owner": "diệu hạc chân nhân hoàng côn",
+     "lot": "1101-1106"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1100 Hàn Lập đổi linh thạch ở phường thị; 1102 lấy thêm hơn trăm khối từ Diệu Hạc/Hoàng Côn - lượng khác nhau của vật gộp.",
+   "suggested_fix": "Coi linh thạch là kho (stackable)."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-51",
+   "detector": {
+    "item": "cực phẩm linh thạch",
+    "prev": {
+     "chapter": 1110,
+     "new_owner": "hàn lập",
+     "lot": "1107-1112"
+    },
+    "next": {
+     "chapter": 1365,
+     "old_owner": "điếm chủ họ ngư",
+     "lot": "1360-1365"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Cực phẩm linh thạch nhận nhiều lần từ nhiều nguồn (1110, 1196, 1365). Lưu ý 1365 chỉ là lời đề nghị đền bù ('sẽ đền bù bằng mấy khối').",
+   "suggested_fix": "Coi là stackable; cân nhắc hạ mục 1365 vì mới là đề nghị."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-52",
+   "detector": {
+    "item": "cực phẩm linh thạch",
+    "prev": {
+     "chapter": 1365,
+     "new_owner": "hàn lập",
+     "lot": "1360-1365"
+    },
+    "next": {
+     "chapter": 1543,
+     "old_owner": "đấu giá hội",
+     "lot": "1538-1543"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Vật gộp: 1365 chỉ là đề nghị đền bù, 1543 Hàn Lập lấy được từ đấu giá hội - hai lần nhận khác nhau.",
+   "suggested_fix": "Coi là stackable."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-53",
+   "detector": {
+    "item": "bích linh đảo",
+    "prev": {
+     "chapter": 1111,
+     "new_owner": "hải tộc",
+     "lot": "1107-1112"
+    },
+    "next": {
+     "chapter": 1115,
+     "old_owner": "tu sĩ nhân loại",
+     "lot": "1113-1119"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Bích Linh Đảo bị hải tộc/yêu tu ngoại hải chiếm (1111, 1115 cùng sự kiện); 'tu sĩ nhân loại' là chủ cũ của đảo, chỉ khác cách gọi phe thắng.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-54",
+   "detector": {
+    "item": "vạn lý phù",
+    "prev": {
+     "chapter": 1114,
+     "new_owner": "hàn lập",
+     "lot": "1113-1119"
+    },
+    "next": {
+     "chapter": 1181,
+     "old_owner": "hướng chi lễ",
+     "lot": "1179-1184"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Vạn lý phù có nhiều tấm: 1114 từ Lăng Khiếu Phong, 1181 Hướng Chi Lễ đưa 'hai cái vạn lý phù'; nhận thêm không mâu thuẫn.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-55",
+   "detector": {
+    "item": "vạn lý phù",
+    "prev": {
+     "chapter": 1181,
+     "new_owner": "hàn lập",
+     "lot": "1179-1184"
+    },
+    "next": {
+     "chapter": 1314,
+     "old_owner": "diệp dĩnh",
+     "lot": "1312-1317"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1181 Hàn nhận hai tấm, 1314 là 'nửa khối vạn lý phù' dùng liên lạc với Diệp Dĩnh; tấm/mảnh khác nhau.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-56",
+   "detector": {
+    "item": "vạn lý phù",
+    "prev": {
+     "chapter": 1314,
+     "new_owner": "hàn lập",
+     "lot": "1312-1317"
+    },
+    "next": {
+     "chapter": 1431,
+     "old_owner": "bạch quỷ",
+     "lot": "1431-1436"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "1431 Bạch Quỷ đưa vạn lý phù 'có chút bất đồng so với của Nhân tộc' (vật quỷ tộc), khác tấm của Hàn Lập ở 1314.",
+   "suggested_fix": "Tách entity 'vạn lý phù (quỷ tộc)' hoặc ghi biến thể."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-57",
+   "detector": {
+    "item": "kim khuyết ngọc thư",
+    "prev": {
+     "chapter": 1571,
+     "new_owner": "hàn lập",
+     "lot": "1566-1571"
+    },
+    "next": {
+     "chapter": 2323,
+     "old_owner": "hách liên thương minh",
+     "lot": "2318-2323"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Kim Khuyết Ngọc Thư gồm nhiều trang ('một trong 36 trang'): 1571, 1594 Hàn Lập; 2323 trang chính do Hách Liên Thương Minh đem đấu giá là trang khác.",
+   "suggested_fix": "Tách theo trang nếu cần; không cần thêm sự kiện."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-58",
+   "detector": {
+    "item": "lục sắc ngọc bình",
+    "prev": {
+     "chapter": 1160,
+     "new_owner": "hàn lập",
+     "lot": "1160-1160"
+    },
+    "next": {
+     "chapter": 1162,
+     "old_owner": "lục đạo cực thánh",
+     "lot": "1161-1166"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1160 và 1162 là cùng sự kiện lặp ở hai lô (1160-1160 và 1161-1166): Lục Đạo Cực Thánh -> Hàn Lập, chuỗi khớp.",
+   "suggested_fix": "Dedupe 2 mục owner trùng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-59",
+   "detector": {
+    "item": "thiên hồn linh",
+    "prev": {
+     "chapter": 1258,
+     "new_owner": "ông hán tử mượn tạm",
+     "lot": "1253-1258"
+    },
+    "next": {
+     "chapter": 1263,
+     "old_owner": "hán tử họ ông mượn",
+     "lot": "1259-1264"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Chuỗi khớp: 1258/1260 Phỉ Thúy Giao Long cho 'Ông hán tử' mượn, 1263 họ Ông trả lại; chỉ khác cách viết tên.",
+   "suggested_fix": "Chuẩn hóa tên 'Hán tử họ Ông'."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-60",
+   "detector": {
+    "item": "diệt trần đan",
+    "prev": {
+     "chapter": 1270,
+     "new_owner": "hàn lập dùng ngay",
+     "lot": "1270-1273"
+    },
+    "next": {
+     "chapter": 1292,
+     "old_owner": "trưởng lão hội",
+     "lot": "1288-1293"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Diệt Trần Đan là thuốc tiêu hao: 1270 Hàn Lập uống ngay, 1292 được cấp đủ lượng mới; new_owner 'dùng ngay' là chú thích.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-61",
+   "detector": {
+    "item": "chi long quả",
+    "prev": {
+     "chapter": 1300,
+     "new_owner": "hàn lập",
+     "lot": "1300-1305"
+    },
+    "next": {
+     "chapter": 1326,
+     "old_owner": "tiểu hồng",
+     "lot": "1324-1329"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1300 Hàn Lập hái được quả, 1326 là một viên Chi Long Quả khác trong hộp gỗ (Tiểu Hồng đưa); hai quả riêng.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-62",
+   "detector": {
+    "item": "ngũ long trát",
+    "prev": {
+     "chapter": 1424,
+     "new_owner": "huyết giáp khôi lỗi sứ giả mượn",
+     "lot": "1419-1424"
+    },
+    "next": {
+     "chapter": 1425,
+     "old_owner": "lão giả trong hang động",
+     "lot": "1425-1430"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Cùng một sự kiện mượn Ngũ Long Trát: 1424 từ Khương tiền bối, 1425 'lão giả trong hang động' = người cho mượn; chỉ khác cách gọi.",
+   "suggested_fix": "Chuẩn hóa Khương tiền bối = lão giả trong hang động; dedupe."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-63",
+   "detector": {
+    "item": "minh hà thần nhũ",
+    "prev": {
+     "chapter": 1442,
+     "new_owner": "lục túc chứa trong thối tinh chuyên",
+     "lot": "1437-1442"
+    },
+    "next": {
+     "chapter": 1790,
+     "old_owner": "thanh nguyên tử",
+     "lot": "1789-1794"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "1442 Lục Túc giữ Minh Hà thần nhũ; 1790 là lời hứa của Thanh Nguyên Tử tặng làm thù lao, mục ghi owner đảo chiều. Khoảng Lục Túc -> Thanh Nguyên Tử không thấy sự kiện.",
+   "suggested_fix": "Đọc lại ch.1790 để xác định ai giao cho ai; có thể hạ mục 1790 vì mới là lời hứa."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-64",
+   "detector": {
+    "item": "liệt dương thần đan",
+    "prev": {
+     "chapter": 1479,
+     "new_owner": "hàn lập",
+     "lot": "1474-1479"
+    },
+    "next": {
+     "chapter": 1480,
+     "old_owner": "hỏa đạo hữu",
+     "lot": "1480-1485"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Hỏa đạo hữu (Hỏa Nguyệt/Hỏa Dương tộc) trao Liệt Dương thần đan cho Hàn Lập: 1479 và 1480 là cùng sự kiện, chỉ khác cách gọi.",
+   "suggested_fix": "Chuẩn hóa tên chủ cũ, dedupe."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-65",
+   "detector": {
+    "item": "thiên ngoại ma giáp",
+    "prev": {
+     "chapter": 1521,
+     "new_owner": "hàn lập",
+     "lot": "1517-1523"
+    },
+    "next": {
+     "chapter": 1599,
+     "old_owner": "tiêm tiêm giữ khi sửa",
+     "lot": "1596-1600"
+    }
+   },
+   "verdict": "missing_event",
+   "evidence": "1591 ghi 'hẹn nửa tháng sau Tiêm Tiêm tu bổ' và 1599 'Tiêm Tiêm giữ khi sửa -> Hàn Lập nhận lại': thiếu mục Hàn Lập giao ma giáp cho Tiêm Tiêm khoảng ch.1591.",
+   "suggested_fix": "Thêm owner Hàn Lập -> Tiêm Tiêm (tu bổ) ở ch.1591."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-66",
+   "detector": {
+    "item": "nghiễm hàn lệnh",
+    "prev": {
+     "chapter": 1527,
+     "new_owner": "hàn lập",
+     "lot": "1524-1530"
+    },
+    "next": {
+     "chapter": 1675,
+     "old_owner": "nhung tộc đội nón rộng vành",
+     "lot": "1670-1675"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "1527 Hàn Lập nhận Nghiễm Hàn Lệnh; 1609 lệnh bị cấm chế ngũ sắc; 1675 ghi chủ cũ 'Nhung tộc đội nón rộng vành' trong khi ch.1675 lệnh 'trước mặt' Hàn Lập. Không thấy lần mất lệnh.",
+   "suggested_fix": "Đọc ch.1609-1675; có thể sửa old_owner 1675 thành Hàn Lập."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-67",
+   "detector": {
+    "item": "lưu ly thiên hỏa dịch",
+    "prev": {
+     "chapter": 1537,
+     "new_owner": "hàn lập",
+     "lot": "1531-1537"
+    },
+    "next": {
+     "chapter": 1543,
+     "old_owner": "phòng đấu giá",
+     "lot": "1538-1543"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1537 Tiêu Bố Y (chủ trì đấu giá) và 1543 phòng đấu giá là cùng một giao dịch Hàn Lập mua Lưu Ly Thiên Hỏa Dịch (ch.1538 'giá ... mà Hàn Lập mua').",
+   "suggested_fix": "Dedupe, chuẩn hóa chủ cũ."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-68",
+   "detector": {
+    "item": "chi tiên",
+    "prev": {
+     "chapter": 1583,
+     "new_owner": "hàn lập",
+     "lot": "1578-1583"
+    },
+    "next": {
+     "chapter": 1586,
+     "old_owner": "vô chủ giữa tranh đoạt",
+     "lot": "1584-1589"
+    }
+   },
+   "verdict": "uncertain",
+   "evidence": "1583 Hàn Lập bắt Chi tiên; 1584 nhiều bên đòi, 1586 hỏi có rơi vào tay Huyết Anh không; mục 1586 ghi chủ cũ 'vô chủ/giữa tranh đoạt'. Có thể thiếu mục vật thoát/bị cướp ở 1584-1585.",
+   "suggested_fix": "Đọc ch.1584-1586 để thêm mục mất vật nếu đúng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-69",
+   "detector": {
+    "item": "trữ vật thủ trạc",
+    "prev": {
+     "chapter": 1790,
+     "new_owner": "thanh nguyên tử",
+     "lot": "1789-1794"
+    },
+    "next": {
+     "chapter": 1904,
+     "old_owner": "tứ đại tông môn",
+     "lot": "1900-1905"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "1790 Hàn Lập đưa trữ vật thủ trạc đựng tài liệu cho Thanh Nguyên Tử; 1904 là vòng khác do tứ đại tông môn đưa (đồng thời một vòng cho Ngân Quang tiên tử).",
+   "suggested_fix": "Tách theo vật cụ thể, không dựng chuỗi chung."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-70",
+   "detector": {
+    "item": "trữ vật thủ trạc",
+    "prev": {
+     "chapter": 1904,
+     "new_owner": "hàn lập",
+     "lot": "1900-1905"
+    },
+    "next": {
+     "chapter": 1939,
+     "old_owner": "hắc vũ thượng nhân",
+     "lot": "1936-1940"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Trữ vật thủ trạc là vật chung chung: 1904 Hàn Lập nhận vòng của tông môn, 1939 là vòng khác của Hắc Vũ thượng nhân.",
+   "suggested_fix": "Tách theo vật cụ thể."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-71",
+   "detector": {
+    "item": "tử ngôn đỉnh",
+    "prev": {
+     "chapter": 1923,
+     "new_owner": "thoát khống chế bay đi",
+     "lot": "1918-1923"
+    },
+    "next": {
+     "chapter": 1929,
+     "old_owner": "huyết quang thánh tổ hóa thân",
+     "lot": "1924-1929"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Chuỗi khớp về nghĩa: 1923 đỉnh thoát khống chế hóa thân bay đi, 1929 Hàn Lập đoạt từ hóa thân; new_owner 1923 là mô tả trạng thái.",
+   "suggested_fix": "Sửa new_owner 1923 thành 'không ai (tự bay)' hoặc đổi sang status."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-72",
+   "detector": {
+    "item": "tử ngôn đỉnh",
+    "prev": {
+     "chapter": 1948,
+     "new_owner": "huyết quang thỏa thuận hoàn lại",
+     "lot": "1947-1952"
+    },
+    "next": {
+     "chapter": 2006,
+     "old_owner": "hàn lập chưa tế luyện",
+     "lot": "2006-2011"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "1948 chỉ là thỏa thuận 'trả về nguyên chủ cũng được' (chưa thực hiện); 2006 đỉnh vẫn trong tay Hàn Lập, tế luyện.",
+   "suggested_fix": "Hạ/xóa mục owner 1948 hoặc ghi là điều kiện; giữ Hàn Lập là chủ."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-73",
+   "detector": {
+    "item": "dị ma kim",
+    "prev": {
+     "chapter": 2021,
+     "new_owner": "hàn lập",
+     "lot": "2018-2023"
+    },
+    "next": {
+     "chapter": 2058,
+     "old_owner": "bảo khố bạch gia",
+     "lot": "2054-2059"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Dị Ma Kim là nguyên liệu nhiều khối: 2021 nhận khối từ Hải Phi (tách đôi 2022), 2058 lấy khối mới ở bảo khố Bạch gia ('Tái Kiến Dị Ma Kim').",
+   "suggested_fix": "Coi là vật gộp/khối riêng."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-74",
+   "detector": {
+    "item": "dị ma kim",
+    "prev": {
+     "chapter": 2058,
+     "new_owner": "hàn lập",
+     "lot": "2054-2059"
+    },
+    "next": {
+     "chapter": 2111,
+     "old_owner": "các cửa hàng lam bộc thành",
+     "lot": "2110-2115"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "2058 và 2111 là hai lần thu thêm vật liệu (bảo khố Bạch gia, cửa hàng Lam Bộc thành); Dị Ma Kim đếm theo khối.",
+   "suggested_fix": "Coi là vật gộp."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-75",
+   "detector": {
+    "item": "vòng trữ vật chứa ma thạch",
+    "prev": {
+     "chapter": 2042,
+     "new_owner": "vạn nô tháp lão giả một sừng",
+     "lot": "2042-2047"
+    },
+    "next": {
+     "chapter": 2121,
+     "old_owner": "hàn lập",
+     "lot": "2116-2121"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "2042 ném vòng ma thạch cho lão giả một sừng; 2121 là vòng trữ vật khác Hàn Lập ném cho đôi vợ chồng Ma tộc (ch.2121 'ném vòng trữ vật qua').",
+   "suggested_fix": "Tách theo vòng cụ thể."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-76",
+   "detector": {
+    "item": "huyết nha mễ",
+    "prev": {
+     "chapter": 2050,
+     "new_owner": "loan long thiên quân",
+     "lot": "2048-2053"
+    },
+    "next": {
+     "chapter": 2127,
+     "old_owner": "người mặc áo bào màu tro",
+     "lot": "2122-2127"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Huyết Nha Mễ là hạt/lương thực: 2050 Loan Long ăn hạt (2051), 2127 Hàn Lập tiếp tục thu mua nhiều lần (mùa thu hoạch).",
+   "suggested_fix": "Coi là vật gộp."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-77",
+   "detector": {
+    "item": "bát túc ma tích",
+    "prev": {
+     "chapter": 2058,
+     "new_owner": "hàn lập",
+     "lot": "2054-2059"
+    },
+    "next": {
+     "chapter": 2064,
+     "old_owner": "triệu gia",
+     "lot": "2060-2065"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "Bát Túc Ma Tích là thú cưỡi đếm theo đầu: 2058 một đoàn, 2061 hai đầu từ Bạch gia, 2064 tám đầu từ Triệu gia; không phải một chuỗi.",
+   "suggested_fix": "Coi là vật gộp theo đàn."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-78",
+   "detector": {
+    "item": "chân hồn đan",
+    "prev": {
+     "chapter": 2394,
+     "new_owner": "dương lộc",
+     "lot": "2393-2398"
+    },
+    "next": {
+     "chapter": 2423,
+     "old_owner": "mã lương",
+     "lot": "2422-2426"
+    }
+   },
+   "verdict": "real_error",
+   "evidence": "2394 Mã Lương chỉ hứa 'Chân Hồn Đan sẽ ban cho ngươi' (Dương Lộc) - chưa trao; 2423 Mã Lương mới còn hai viên rồi đến tay Hàn Lập.",
+   "suggested_fix": "Hạ mục 2394 (lời hứa); giữ Mã Lương -> Hàn Lập ở 2423."
+  },
+  {
+   "type": "owner_chain",
+   "id": "own-79",
+   "detector": {
+    "item": "chân hồn đan",
+    "prev": {
+     "chapter": 2424,
+     "new_owner": "tám đại thừa dị tộc",
+     "lot": "2422-2426"
+    },
+    "next": {
+     "chapter": 2432,
+     "old_owner": "hàn lập",
+     "lot": "2432-2436"
+    }
+   },
+   "verdict": "false_positive",
+   "evidence": "2423 Hàn Lập có hai viên Chân Hồn Đan, 2424 bán một viên cho tám dị tộc, còn một viên; 2432 là bàn trao đổi viên còn lại.",
+   "suggested_fix": "Coi là vật gộp (2 viên)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-0",
+   "detector": {
+    "entity": "mặc đại phu",
+    "died": {
+     "chapter": 45,
+     "lot": "0040-0049",
+     "value": "y sam bụng bị rạch, thoát chết trong gang tấc"
+    },
+    "later": [
+     [
+      50,
+      "0050-0058"
+     ],
+     [
+      51,
+      "0050-0058"
+     ],
+     [
+      52,
+      "0050-0058"
+     ],
+     [
+      53,
+      "0050-0058"
+     ],
+     [
+      54,
+      "0050-0058"
+     ]
+    ],
+    "n_later": 13
+   },
+   "verdict": "false_positive",
+   "evidence": "Giá trị 'thoát chết trong gang tấc' ở seq 45 (Mặc đại phu bị rạch bụng) không phải chết; ông còn sống ở seq 50-54.",
+   "suggested_fix": "Đổi/xoá state_change status chết seq 45; giữ trạng thái sống/bị thương."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-1",
+   "detector": {
+    "entity": "dư tử đồng",
+    "died": {
+     "chapter": 57,
+     "lot": "0050-0058",
+     "value": "bị Mặc đại phu hạ độc, thân xác chết"
+    },
+    "later": [
+     [
+      59,
+      "0059-0068"
+     ],
+     [
+      60,
+      "0059-0068"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 57 ghi 'thân xác chết': thân xác Dư Tử Đồng chết nhưng nguyên thần còn nói chuyện đến seq 60, bị Hàn Lập diệt thần ở seq 60 ('Thần diệt').",
+   "suggested_fix": "Giữ; có thể tách thành 'thân xác chết' (57) và 'nguyên thần diệt' (60) để tránh báo động."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-2",
+   "detector": {
+    "entity": "hán tử khôi ngô",
+    "died": {
+     "chapter": 89,
+     "lot": "0089-0098",
+     "value": "chết"
+    },
+    "later": [
+     [
+      220,
+      "0216-0222"
+     ],
+     [
+      222,
+      "0216-0222"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Hai người khác nhau: seq 89 hán tử bị chết khi đấm kim tráo; seq 220-222 là hán tử khôi ngô Trúc Cơ ở buổi đấu giá (Trúc Cơ, bị giữ trong sảnh).",
+   "suggested_fix": "Tách 2 thực thể (vd 'hán tử khôi ngô (Thất huyền môn, seq 89)' vs 'hán tử khôi ngô (đấu giá 222)')."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-3",
+   "detector": {
+    "entity": "nho sinh",
+    "died": {
+     "chapter": 90,
+     "lot": "0089-0098",
+     "value": "chết (bị chém đầu)"
+    },
+    "later": [
+     [
+      804,
+      "0804-0809"
+     ],
+     [
+      969,
+      "0969-0974"
+     ],
+     [
+      1685,
+      "1682-1686"
+     ],
+     [
+      1687,
+      "1687-1691"
+     ],
+     [
+      1697,
+      "1696-1701"
+     ]
+    ],
+    "n_later": 6
+   },
+   "verdict": "false_positive",
+   "evidence": "Nho sinh seq 90 bị chém đầu là người Thất huyền môn; nho sinh seq 804, 969, 1685 là nho sinh cổ ma/ma giới và trung niên phục trang nho sinh khác.",
+   "suggested_fix": "Tách thực thể theo ngữ cảnh/alias; không gộp nho sinh seq 90 với các nho sinh sau."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-4",
+   "detector": {
+    "entity": "chu nho",
+    "died": {
+     "chapter": 92,
+     "lot": "0089-0098",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1387,
+      "1385-1391"
+     ],
+     [
+      1388,
+      "1385-1391"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Chu Nho seq 92 hóa tro bởi lửa; Chu Nho seq 1387-1388 là nhân vật khác (cầm quải trượng, điều khiển Bích Mộc Yêu), trùng tên.",
+   "suggested_fix": "Tách thực thể 'Chu Nho' (seq 92) và 'Chu Nho' (1385-1391)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-5",
+   "detector": {
+    "entity": "đại hán",
+    "died": {
+     "chapter": 142,
+     "lot": "0141-0148",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1558,
+      "1554-1559"
+     ],
+     [
+      1609,
+      "1608-1614"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "'đại hán' là danh xưng chung; seq 142 đại hán chém Hàn Lập, seq 1558 và 1609 là các đại hán khác (ngồi thạch phòng; đại hán đi cùng Thanh Tộc).",
+   "suggested_fix": "Không gộp thực thể danh xưng chung; đặt tên phân biệt theo chương."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-6",
+   "detector": {
+    "entity": "lục sư huynh",
+    "died": {
+     "chapter": 166,
+     "lot": "0163-0167",
+     "value": "chết, bị chém làm đôi"
+    },
+    "later": [
+     [
+      168,
+      "0168-0175"
+     ],
+     [
+      170,
+      "0168-0175"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Lục sư huynh chết ở seq 166 (bị Hàn Lập giết); seq 168, 170 chỉ nhắc lại ('đoạt từ tay Lục sư huynh', 'sau khi bị Hàn Lập xử lý').",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-7",
+   "detector": {
+    "entity": "phong nhạc",
+    "died": {
+     "chapter": 186,
+     "lot": "0184-0190",
+     "value": "chết"
+    },
+    "later": [
+     [
+      850,
+      "0846-0851"
+     ],
+     [
+      851,
+      "0846-0851"
+     ],
+     [
+      853,
+      "0852-0857"
+     ],
+     [
+      854,
+      "0852-0857"
+     ],
+     [
+      857,
+      "0852-0857"
+     ]
+    ],
+    "n_later": 5
+   },
+   "verdict": "false_positive",
+   "evidence": "Phong Nhạc bị Hàn Lập giết ở seq 186 (Lôi diệt); seq 851-857 là lam bào nhân khác tự xưng Phong Nhạc (cảm tạ cứu mạng), Hàn Lập chỉ thấy quen.",
+   "suggested_fix": "Tách thực thể: 'Phong Nhạc (Hoàng Phong cốc, chết seq 186)' và 'Phong Nhạc (846-857)'."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-8",
+   "detector": {
+    "entity": "đại hán chân trần",
+    "died": {
+     "chapter": 199,
+     "lot": "0198-0203",
+     "value": "chết"
+    },
+    "later": [
+     [
+      207,
+      "0204-0209"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Đại hán chân trần chết ở cấm địa seq 199; seq 207 chỉ nói 'đại hán chân trần ... cũng không thể đi ra', phù hợp với cái chết.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-9",
+   "detector": {
+    "entity": "lâm sư huynh",
+    "died": {
+     "chapter": 228,
+     "lot": "0223-0228",
+     "value": "thân thể chết, hồn còn"
+    },
+    "later": [
+     [
+      229,
+      "0229-0234"
+     ],
+     [
+      230,
+      "0229-0234"
+     ],
+     [
+      1177,
+      "1173-1178"
+     ]
+    ],
+    "n_later": 3
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 228 'thân thể chết, hồn còn' đúng: nguyên thần Lâm sư huynh còn nói chuyện, bị Hàn Lập tra hỏi ở seq 229-230; seq 1177 là Lâm sư huynh xuất thân Lâm gia, người khác.",
+   "suggested_fix": "Giữ status; tách 'Lâm sư huynh' seq 1177 thành thực thể khác."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-10",
+   "detector": {
+    "entity": "tiểu vương gia",
+    "died": {
+     "chapter": 306,
+     "lot": "0300-0306",
+     "value": "chết"
+    },
+    "later": [
+     [
+      308,
+      "0307-0313"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Tiểu vương gia bị Hàn Lập đầu độc chết ở seq 306. Seq 308 chỉ là lời thuộc hạ báo 'Thiếu chủ rơi vào tay đối thủ' và giáo chủ gọi là ký danh đệ tử; không có xuất hiện sống.",
+   "suggested_fix": "Sửa/xoá state_change seq 308 'tù binh' (suy diễn từ lời thuộc hạ); giữ cái chết seq 306."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-11",
+   "detector": {
+    "entity": "băng yêu",
+    "died": {
+     "chapter": 319,
+     "lot": "0314-0320",
+     "value": "chết"
+    },
+    "later": [
+     [
+      321,
+      "0321-0327"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Băng Yêu bị Hàn Lập chém nát ở seq 319; seq 321 chỉ là thi thể và yêu đan lấy ra từ băng vụn.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-12",
+   "detector": {
+    "entity": "vương sư huynh",
+    "died": {
+     "chapter": 320,
+     "lot": "0314-0320",
+     "value": "chết"
+    },
+    "later": [
+     [
+      590,
+      "0585-0591"
+     ],
+     [
+      600,
+      "0599-0605"
+     ],
+     [
+      1142,
+      "1142-1147"
+     ]
+    ],
+    "n_later": 3
+   },
+   "verdict": "false_positive",
+   "evidence": "Vương sư huynh bị lam bào nhân giết (seq 320); Vương sư huynh seq 590/600/1142 là sư huynh của nhóm Khuê Hoán (tọa hóa sau nhiều năm), người khác trùng tên.",
+   "suggested_fix": "Tách thực thể 'Vương sư huynh' (seq 320) và (585-605, 1142)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-13",
+   "detector": {
+    "entity": "lưu tĩnh",
+    "died": {
+     "chapter": 320,
+     "lot": "0314-0320",
+     "value": "chết"
+    },
+    "later": [
+     [
+      321,
+      "0321-0327"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Lưu Tĩnh bị Hắc Sát giáo chủ moi tim chết seq 320; seq 323 chỉ nhắc 'thi thể Lưu Tĩnh' ngã xuống.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-14",
+   "detector": {
+    "entity": "chung vệ nương",
+    "died": {
+     "chapter": 320,
+     "lot": "0314-0320",
+     "value": "thất thần vì Lưu Tĩnh chết"
+    },
+    "later": [
+     [
+      323,
+      "0321-0327"
+     ],
+     [
+      688,
+      "0684-0690"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Chung Vệ Nương KHÔNG chết: seq 320 chỉ thất thần vì Lưu Tĩnh bị giết, vẫn sống ở seq 323; seq 688 nhắc là sư huynh đệ cũ (có thể đã mất sau này, ngoài phạm vi).",
+   "suggested_fix": "Sửa giá trị status seq 320 thành 'thất thần/bị sốc', không bắt đầu bằng 'chết' để khỏi bị nhận nhầm."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-15",
+   "detector": {
+    "entity": "lý hóa nguyên",
+    "died": {
+     "chapter": 359,
+     "lot": "0356-0362",
+     "value": "chết trận"
+    },
+    "later": [
+     [
+      688,
+      "0684-0690"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Seq 359 kể lướt tương lai: Lý Hóa Nguyên chết trận mười mấy năm sau; seq 688 chỉ nhắc ông là sư phụ đã nhận Hàn Lập.",
+   "suggested_fix": "Giữ; ghi chú thời điểm chết là tường thuật hồi cứu (có thể nằm ngoài mốc seq 359)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-16",
+   "detector": {
+    "entity": "ô sửu",
+    "died": {
+     "chapter": 476,
+     "lot": "0473-0478",
+     "value": "chết"
+    },
+    "later": [
+     [
+      485,
+      "0479-0485"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ô Sửu bị Huyền Cốt giết seq 476; seq 485 Man Hồ Tử/Cực Âm chỉ nhắc lại 'Ô Sửu kia không biết thật hay giả'.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-17",
+   "detector": {
+    "entity": "lưu ly thú",
+    "died": {
+     "chapter": 510,
+     "lot": "0505-0511",
+     "value": "chết"
+    },
+    "later": [
+     [
+      513,
+      "0512-0518"
+     ],
+     [
+      1590,
+      "1590-1595"
+     ],
+     [
+      1591,
+      "1590-1595"
+     ]
+    ],
+    "n_later": 3
+   },
+   "verdict": "false_positive",
+   "evidence": "Lưu Ly thú bị chém đầu seq 510; seq 513 là hồi tưởng; seq 1590-1591 là con Lưu Ly thú khác (Hàn Lập liếc nhìn ở nơi khác).",
+   "suggested_fix": "Tách thực thể theo cá thể yêu thú (seq 510 vs 1590)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-18",
+   "detector": {
+    "entity": "độc giao",
+    "died": {
+     "chapter": 537,
+     "lot": "0533-0539",
+     "value": "chết, Giao hồn bị bắt"
+    },
+    "later": [
+     [
+      734,
+      "0731-0736"
+     ],
+     [
+      735,
+      "0731-0736"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Thân xác Độc Giao chết nhưng tinh hồn (Giao hồn) bị bắt và Hàn Lập quan sát tinh hồn ở seq 734-735; không phải sống lại.",
+   "suggested_fix": "Giữ; có thể đổi thành 'thân chết, giao hồn bị thu' và dùng tên 'Giao hồn' cho seq 734-735."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-19",
+   "detector": {
+    "entity": "tuyết vân hồ",
+    "died": {
+     "chapter": 591,
+     "lot": "0585-0591",
+     "value": "có vẻ đã chết"
+    },
+    "later": [
+     [
+      592,
+      "0592-0598"
+     ],
+     [
+      596,
+      "0592-0598"
+     ],
+     [
+      597,
+      "0592-0598"
+     ],
+     [
+      600,
+      "0599-0605"
+     ]
+    ],
+    "n_later": 4
+   },
+   "verdict": "real_error",
+   "evidence": "Seq 592 ghi rõ Tuyết Vân Hồ 'giả chết' ('Nó giả chết đó!'), độn thổ trốn và bị Hàn Lập tìm ra ở seq 596; seq 591 'có vẻ đã chết' là hiểu nhầm.",
+   "suggested_fix": "Xoá/sửa state_change status seq 591 thành 'giả chết' (chưa chết)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-20",
+   "detector": {
+    "entity": "thương khôn thượng nhân",
+    "died": {
+     "chapter": 666,
+     "lot": "0664-0669",
+     "value": "toạ hoá bên ngoài Trụy Ma Cốc (sau khi thoát chết,"
+    },
+    "later": [
+     [
+      795,
+      "0792-0797"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "resurrection_or_reveal",
+   "evidence": "Thương Khôn thượng nhân chính chủ đã chết/tọa hóa (kể lại ở seq 666), nhưng seq 795 xuất hiện hóa thân tàn hồn (họa trục Dưỡng Hồn Mộc) còn trí nhớ; 'chính thức đã sớm chết'.",
+   "suggested_fix": "Giữ trạng thái chết cho bản thể; tạo thực thể riêng 'Thương Khôn (hóa thân tàn hồn)' cho seq 795."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-21",
+   "detector": {
+    "entity": "cốc song bồ",
+    "died": {
+     "chapter": 717,
+     "lot": "0712-0717",
+     "value": "chết"
+    },
+    "later": [
+     [
+      729,
+      "0725-0730"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Cốc Song Bồ bị lộ là gian tế Mộ Lan và bị diệt ở seq 717; seq 729 chỉ nhắc lại người bạn của hắn.",
+   "suggested_fix": "-"
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-22",
+   "detector": {
+    "entity": "hắc bào nữ tử",
+    "died": {
+     "chapter": 744,
+     "lot": "0740-0744",
+     "value": "chết"
+    },
+    "later": [
+     [
+      997,
+      "0994-0998"
+     ],
+     [
+      998,
+      "0994-0998"
+     ],
+     [
+      999,
+      "0999-1003"
+     ],
+     [
+      1003,
+      "0999-1003"
+     ]
+    ],
+    "n_later": 4
+   },
+   "verdict": "false_positive",
+   "evidence": "Hắc bào nữ tử nguyên anh bị Hàn Lập diệt bằng Ích Tà Thần Lôi seq 744; hắc bào nữ tử seq 997-1003 (Hắc Phong Kỳ, đi cùng Cổ ma) là nhân vật khác.",
+   "suggested_fix": "Tách thực thể 'hắc bào nữ tử' (744) và (994-1003)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-23",
+   "detector": {
+    "entity": "cự mãng ba đầu",
+    "died": {
+     "chapter": 778,
+     "lot": "0774-0779",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1460,
+      "1455-1460"
+     ],
+     [
+      1461,
+      "1461-1466"
+     ],
+     [
+      1463,
+      "1461-1466"
+     ]
+    ],
+    "n_later": 3
+   },
+   "verdict": "false_positive",
+   "evidence": "Cự mãng ba đầu seq 778 (tam thủ ô xà giả) bị ba người giết ở sơn cốc; seq 1460-1463 là cự mãng ba đầu khác (Linh giới, nô lệ giao dịch với Hàn Lập).",
+   "suggested_fix": "Tách thực thể theo cá thể (seq 778 vs 1455-1466)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-24",
+   "detector": {
+    "entity": "đại diễn thần quân",
+    "died": {
+     "chapter": 789,
+     "lot": "0786-0791",
+     "value": "chỉ còn mười năm thọ trước khi hồn phi phách tán"
+    },
+    "later": [
+     [
+      821,
+      "0816-0821"
+     ],
+     [
+      841,
+      "0840-0845"
+     ],
+     [
+      846,
+      "0846-0851"
+     ],
+     [
+      880,
+      "0880-0885"
+     ],
+     [
+      885,
+      "0880-0885"
+     ]
+    ],
+    "n_later": 15
+   },
+   "verdict": "real_error",
+   "evidence": "Giá trị seq 789 'chỉ còn mười năm thọ trước khi hồn phi phách tán' là thọ nguyên, KHÔNG phải chết; Đại Diễn Thần Quân vẫn sống và đi cùng Hàn Lập ở seq 821-885.",
+   "suggested_fix": "Sửa state_change status seq 789 thành lifespan/'sắp hết thọ' (không phải 'chết')."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-25",
+   "detector": {
+    "entity": "cổ ma",
+    "died": {
+     "chapter": 833,
+     "lot": "0828-0833",
+     "value": "chết trong khe hở không gian"
+    },
+    "later": [
+     [
+      901,
+      "0898-0903"
+     ],
+     [
+      943,
+      "0940-0945"
+     ],
+     [
+      944,
+      "0940-0945"
+     ],
+     [
+      963,
+      "0963-0968"
+     ],
+     [
+      968,
+      "0963-0968"
+     ]
+    ],
+    "n_later": 11
+   },
+   "verdict": "false_positive",
+   "evidence": "Cổ ma bị chết khi lọt vào khe hở không gian (seq 833) là một trong hai cổ ma; seq 943-968 là cổ ma còn lại ẩn tại Diệp gia, khuôn mặt giống Hàn Lập.",
+   "suggested_fix": "Tách hai cá thể 'Cổ ma' (seq 833 chết vs cổ ma Diệp gia)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-26",
+   "detector": {
+    "entity": "hoa thiên kỳ",
+    "died": {
+     "chapter": 977,
+     "lot": "0977-0981",
+     "value": "đờ đẫn, tai mũi chảy máu, như xác chết"
+    },
+    "later": [
+     [
+      996,
+      "0994-0998"
+     ],
+     [
+      1013,
+      "1010-1014"
+     ],
+     [
+      1014,
+      "1010-1014"
+     ],
+     [
+      1020,
+      "1015-1020"
+     ]
+    ],
+    "n_later": 4
+   },
+   "verdict": "real_error",
+   "evidence": "Ch.977: Hoa Thiên Kỳ chỉ đờ đẫn, tai mũi chảy máu 'nếu không phập phồng ngực chỉ sợ ai cũng nghĩ chết'; sau đó bị Lung Mộng Yêu Phi phụ thể (996, 1013-1014) nên còn sống.",
+   "suggested_fix": "Xoá/sửa state_change status 'đờ đẫn... như xác chết' seq 977 thành 'bị mê/bị phụ thể, còn sống'; không coi là chết."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-27",
+   "detector": {
+    "entity": "tiểu cực cung",
+    "died": {
+     "chapter": 1052,
+     "lot": "1049-1053",
+     "value": "37 đệ tử tử trận"
+    },
+    "later": [
+     [
+      1057,
+      "1054-1058"
+     ],
+     [
+      1071,
+      "1071-1076"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "real_error",
+   "evidence": "Ch.1052: 'Tiểu Cực Cung' là tổ chức; '37 đệ tử tử trận' là thương vong, không phải tổ chức diệt vong; 1057, 1071 cung vẫn tồn tại, cung chủ còn.",
+   "suggested_fix": "Sửa state_change status seq 1052: gắn thương vong vào đệ tử, hoặc đổi giá trị thành 'chịu tổn thất, yêu thú tấn công'; xoá trạng thái 'chết' của thực thể tổ chức."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-28",
+   "detector": {
+    "entity": "lão ẩu",
+    "died": {
+     "chapter": 1068,
+     "lot": "1065-1070",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1162,
+      "1161-1166"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1068: lão ẩu cùng Hôi bào tăng nhân bị Đại Canh Kiếm Trận giảo diệt (đúng). Ch.1162-1163 'lão ẩu' là người khác (Nghịch Tinh Minh, cùng Long lão giả bỏ chạy), không tên.",
+   "suggested_fix": "Giữ cái chết seq 1068; tách thực thể 'lão ẩu' ở 1163 (Nghịch Tinh Minh) khỏi 'lão ẩu' 1068 (thêm định danh/alias riêng)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-29",
+   "detector": {
+    "entity": "lục đạo cực thánh",
+    "died": {
+     "chapter": 1159,
+     "lot": "1154-1159",
+     "value": "chết, cả Nguyên Anh"
+    },
+    "later": [
+     [
+      1160,
+      "1160-1160"
+     ],
+     [
+      1162,
+      "1161-1166"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "resurrection_or_reveal",
+   "evidence": "Ch.1159 thuật Lục Đạo Cực Thánh tưởng chết tro bụi nhiều chục năm trước; ch.1160 Hàn Lập nói 'năm xưa may mắn còn sống', hắn đoạt xá Vạn Thiên Minh; chết thật ở 1160-1162 (tàn thi trong băng).",
+   "suggested_fix": "Sửa seq 1159 thành 'được cho là chết (thực ra sống sót, đoạt xá Vạn Thiên Minh)'; giữ state_change 'chết' ở 1160/1161 làm cái chết thật; liên kết Lục Đạo Cực Thánh = Vạn Thiên Minh."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-30",
+   "detector": {
+    "entity": "hoa đạo hữu",
+    "died": {
+     "chapter": 1160,
+     "lot": "1160-1160",
+     "value": "chết (cả Nguyên Anh)"
+    },
+    "later": [
+     [
+      1607,
+      "1601-1607"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1160: 'Hoa đạo hữu' bị kẻ xâm nhập giết khi thủ Phong Hỏa trận. Ch.1607 'Hoa huynh/Hoa đạo hữu' mở cấm chế cưỡi cự lang là người khác, 400+ chương sau.",
+   "suggested_fix": "Giữ cái chết seq 1160; tách thực thể 'Hoa đạo hữu' (1607) thành nhân vật riêng, đánh dấu trùng tên."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-31",
+   "detector": {
+    "entity": "nghịch tinh minh",
+    "died": {
+     "chapter": 1160,
+     "lot": "1160-1160",
+     "value": "minh chủ (thực chất Lục Đạo Cực Thánh) đã chết"
+    },
+    "later": [
+     [
+      1162,
+      "1161-1166"
+     ],
+     [
+      1163,
+      "1161-1166"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "real_error",
+   "evidence": "Ch.1160: 'Nghịch Tinh Minh' là tổ chức; chỉ minh chủ (Lục Đạo/Vạn Thiên Minh) chết. Ch.1162-1163 minh vẫn đánh nhau, sau đó tan rã, không bị diệt tại 1160.",
+   "suggested_fix": "Xoá state_change status 'đã chết' gắn vào thực thể Nghịch Tinh Minh seq 1160; chuyển cái chết sang Lục Đạo Cực Thánh/Vạn Thiên Minh."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-32",
+   "detector": {
+    "entity": "hàn lập",
+    "died": {
+     "chapter": 1222,
+     "lot": "1222-1222",
+     "value": "bị lục vụ yêu cầm bao phủ khi tường sập, chưa rõ s"
+    },
+    "later": [
+     [
+      1223,
+      "1223-1228"
+     ],
+     [
+      1224,
+      "1223-1228"
+     ],
+     [
+      1227,
+      "1223-1228"
+     ],
+     [
+      1228,
+      "1223-1228"
+     ],
+     [
+      1229,
+      "1229-1234"
+     ]
+    ],
+    "n_later": 917
+   },
+   "verdict": "real_error",
+   "evidence": "Ch.1222: Hàn Lập chỉ bị lục vụ yêu cầm bao phủ, 'chưa rõ sống chết'; nhân vật chính còn sống suốt truyện (917 lần sau).",
+   "suggested_fix": "Xoá/sửa state_change status seq 1222 thành 'bị yêu cầm bao vây, an toàn'; loại 'chết' khỏi suy diễn; thêm ngoại lệ nhân vật chính."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-33",
+   "detector": {
+    "entity": "lôi la chân nhân",
+    "died": {
+     "chapter": 1294,
+     "lot": "1294-1299",
+     "value": "chết, thân thể bị thiêu thành hư vô"
+    },
+    "later": [
+     [
+      1700,
+      "1696-1701"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1294 Tử Ảnh chiếm xác Lôi La, bị thiêu thành hư vô; Lôi La thật đã chết từ trước. Ch.1700 nhắc 'Lôi La đã vẫn lạc' là hồi tưởng nhất quán.",
+   "suggested_fix": "Giữ chết; ghi rõ ch.1294 là Tử Ảnh (đoạt xác Lôi La), Lôi La thật chết trước đó; không cần sửa các mention 1700."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-34",
+   "detector": {
+    "entity": "ngân sa cư sĩ",
+    "died": {
+     "chapter": 1488,
+     "lot": "1486-1490",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1491,
+      "1491-1496"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1486-1488: Ngân Sa cư sĩ chết thảm trước khi Hàn Lập tới; ch.1491 chỉ nhắc lại 'ngay cả Ngân Sa cư sĩ cũng đã chết'.",
+   "suggested_fix": "Giữ chết; bỏ cảnh báo, các lần sau chỉ là nhắc lại."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-35",
+   "detector": {
+    "entity": "quái nga",
+    "died": {
+     "chapter": 1489,
+     "lot": "1486-1490",
+     "value": "chết vì kỳ độc"
+    },
+    "later": [
+     [
+      1491,
+      "1491-1496"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1489: Quái Nga chết vì Hàn Lập dùng kỳ độc; ch.1491 chỉ kể lại ('đánh chết được đầu Quái nga kia').",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-36",
+   "detector": {
+    "entity": "đa nhãn ma",
+    "died": {
+     "chapter": 1552,
+     "lot": "1549-1553",
+     "value": "bị giết"
+    },
+    "later": [
+     [
+      1588,
+      "1584-1589"
+     ],
+     [
+      1589,
+      "1584-1589"
+     ],
+     [
+      1590,
+      "1590-1595"
+     ]
+    ],
+    "n_later": 3
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1552 'Đa nhãn ma' là con ma thú cao giai bị chém; ch.1588-1590 'Đa Nhãn ma' là Thánh giai ma tộc, cha của nó (ch.1589: báo thù quý tử). Hai nhân vật khác nhau trùng tên.",
+   "suggested_fix": "Tách thực thể: 'Đa nhãn ma (con)' chết 1552; 'Đa Nhãn ma (thánh giai, cha)' còn sống; thêm alias riêng."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-37",
+   "detector": {
+    "entity": "việt tông",
+    "died": {
+     "chapter": 1559,
+     "lot": "1554-1559",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1584,
+      "1584-1589"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1559 Việt Tông bị nam tử họ Khuê giết; ch.1584 chỉ nhắc 'chuyện Việt Tông vẫn lạc' trong lời lão giả.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-38",
+   "detector": {
+    "entity": "cửu dạ",
+    "died": {
+     "chapter": 1572,
+     "lot": "1572-1577",
+     "value": "Bị giết"
+    },
+    "later": [
+     [
+      1589,
+      "1584-1589"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1572 Cửu Dạ bị Thiên ngoại Ma quân (phụ thân) một kích giết; ch.1589 chỉ thuật lại 'Cửu Dạ... bị một kích mà chết'.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-39",
+   "detector": {
+    "entity": "ngũ khấp",
+    "died": {
+     "chapter": 1582,
+     "lot": "1578-1583",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1589,
+      "1584-1589"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1582 chỉ thấy mảnh sừng Ngũ Khấp, đồng bọn nói đã bị đánh chết; ch.1589 xác nhận 'bản thân cùng hai thủ hạ ... bị' diệt. Là lần nhắc lại.",
+   "suggested_fix": "Giữ chết (nên đặt kind inferred ở 1582 do chỉ thấy mảnh sừng); không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-40",
+   "detector": {
+    "entity": "huyết ảnh",
+    "died": {
+     "chapter": 1684,
+     "lot": "1682-1686",
+     "value": "bị đốt chết"
+    },
+    "later": [
+     [
+      2345,
+      "2342-2347"
+     ],
+     [
+      2355,
+      "2354-2359"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1684 'huyết ảnh' là hình hài Hô lão ma/ma vật bị thiêu, cách gọi mô tả; ch.2345-2355 'Huyết Ảnh' là Nguyên Anh huynh đệ với Huyết Hợp Ngũ Tử, nhân vật khác.",
+   "suggested_fix": "Tách thực thể: 'huyết ảnh' 1684 (xoá/gộp vào Hô lão ma); 'Huyết Ảnh' 2345 là nhân vật riêng, không dính trạng thái chết."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-41",
+   "detector": {
+    "entity": "lực tôn giả",
+    "died": {
+     "chapter": 1886,
+     "lot": "1882-1887",
+     "value": "chết"
+    },
+    "later": [
+     [
+      1898,
+      "1894-1899"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.1886 Hàn Lập giết Lực tôn giả; ch.1898 hai Ma tộc bàn tán 'ba người Lực tôn giả bị diệt sát' - chỉ là nhắc lại.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-42",
+   "detector": {
+    "entity": "phong huynh",
+    "died": {
+     "chapter": 2011,
+     "lot": "2006-2011",
+     "value": "chết"
+    },
+    "later": [
+     [
+      2216,
+      "2216-2221"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2010-2011: Phong huynh (nam tử có cánh, Ma tộc, bạn Khách Vân) bị lửa Bảo Hoa thiêu. Ch.2216 'Phong huynh' cùng Tước đạo hữu là lão tổ phe liên quân (vai khác, có thuộc hạ), nhiều khả năng trùng tên.",
+   "suggested_fix": "Giữ chết seq 2011 (đổi note rõ 'nam tử có cánh'); tách thực thể 'Phong huynh' ở 2216; nếu muốn chắc, đọc 2216-2221 xác nhận."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-43",
+   "detector": {
+    "entity": "kim trưởng lão",
+    "died": {
+     "chapter": 2075,
+     "lot": "2072-2076",
+     "value": "hồn phi phách tán"
+    },
+    "later": [
+     [
+      2432,
+      "2432-2436"
+     ],
+     [
+      2433,
+      "2432-2436"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2075 là Kim trưởng lão của Linh tộc (hồn phi phách tán). Ch.2432-2433 Kim trưởng lão là Đại trưởng lão Chân Long tộc, nhân vật khác trùng họ.",
+   "suggested_fix": "Tách hai thực thể: 'Kim trưởng lão (Linh tộc)' chết 2075; 'Kim trưởng lão (Chân Long tộc)' còn sống."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-44",
+   "detector": {
+    "entity": "thiên thu thánh nữ",
+    "died": {
+     "chapter": 2082,
+     "lot": "2082-2086",
+     "value": "chết, chỉ còn cổ kính"
+    },
+    "later": [
+     [
+      2195,
+      "2194-2198"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2082 thánh nữ bị thiêu thành tro, chỉ còn cổ kính; ch.2195 sứ giả Linh tộc hỏi và Hàn Lập đáp 'Đã chết' - nhất quán.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-45",
+   "detector": {
+    "entity": "lũng gia lão tổ",
+    "died": {
+     "chapter": 2088,
+     "lot": "2087-2092",
+     "value": "chết"
+    },
+    "later": [
+     [
+      2096,
+      "2093-2098"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2088 Lũng gia lão tổ bị cuốn vào vụ tự bạo, mất tung tích; ch.2096 nói 'đám Lũng gia lão tổ đã vẫn lạc' - xác nhận, không sống lại.",
+   "suggested_fix": "Giữ chết; không sửa (có thể ghi kind inferred ở 2088, explicit ở 2096)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-46",
+   "detector": {
+    "entity": "minh trùng mẫu",
+    "died": {
+     "chapter": 2236,
+     "lot": "2232-2237",
+     "value": "chết"
+    },
+    "later": [
+     [
+      2246,
+      "2244-2249"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2236 Thiên Phạt Chi Lôi giết Minh Trùng Mẫu; ch.2246 Mạc Giản Ly/Hàn Lập chỉ kể lại việc chém chết nó.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-47",
+   "detector": {
+    "entity": "thạch tâm",
+    "died": {
+     "chapter": 2258,
+     "lot": "2256-2261",
+     "value": "đã chết"
+    },
+    "later": [
+     [
+      2262,
+      "2262-2267"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2258 Linh Vương xác nhận lão tổ Thạch Tâm đã chết ở Ma giới (qua thẻ ngọc); ch.2262 'Thạch Tâm lại ngã xuống' chỉ nhắc lại.",
+   "suggested_fix": "Giữ chết; ghi chương chết thực ở Ma giới trước 2258 (chỉ được nhắc đến)."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-48",
+   "detector": {
+    "entity": "thiên vu",
+    "died": {
+     "chapter": 2352,
+     "lot": "2348-2353",
+     "value": "đã chết, còn hài cốt"
+    },
+    "later": [
+     [
+      2354,
+      "2354-2359"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2352-2354: Thiên Vu là cường giả cổ đã chết, chỉ còn hài cốt; các lần sau chỉ là việc tìm truyền thừa trong hài cốt.",
+   "suggested_fix": "Giữ trạng thái 'chết, còn hài cốt'; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-49",
+   "detector": {
+    "entity": "bích ảnh",
+    "died": {
+     "chapter": 2389,
+     "lot": "2388-2392",
+     "value": "vẫn lạc"
+    },
+    "later": [
+     [
+      2403,
+      "2399-2404"
+     ]
+    ],
+    "n_later": 1
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2389 báo Bích Ảnh vẫn lạc; ch.2403 Minh Tôn nói 'cái chết của đạo hữu Bích Ảnh' - chỉ nhắc lại.",
+   "suggested_fix": "Giữ chết; không sửa."
+  },
+  {
+   "type": "dead_reappear",
+   "id": "dead-50",
+   "detector": {
+    "entity": "mã lương",
+    "died": {
+     "chapter": 2421,
+     "lot": "2417-2421",
+     "value": "chết"
+    },
+    "later": [
+     [
+      2422,
+      "2422-2426"
+     ],
+     [
+      2429,
+      "2427-2431"
+     ]
+    ],
+    "n_later": 2
+   },
+   "verdict": "false_positive",
+   "evidence": "Ch.2421 Mã Lương bị chém đầu (câu cuối chương); ch.2422 Hàn Lập thu túi trên xác, ch.2429 chỉ hồi tưởng 'tên Tiên Nhân Mã Lương kia'.",
+   "suggested_fix": "Giữ chết seq 2421; không sửa."
+  }
+ ]
+}
