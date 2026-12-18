@@ -403,7 +403,7 @@
     "Thiên Lôi Thành Mộc",
     "Lôi Văn Thần Bí"
    ],
-   "note": "3 tiêu đề phụ in 1330-1332 thực là gốc 1330-1332 (đã xác nhận bằng tên); chỉ trùng số in của seq 1323-1325 (nhãn lệch, số gốc của chúng chưa xác định)"
+   "note": "3 tiêu đề phụ in 1330-1332 trong file là đúng gốc 1330-1332; chỉ trùng số in của seq 1323-1325 (nhãn lệch; seq 1323-1325 = gốc 1385-1387 theo tools/build_goc_map.py)"
   },
   "1807": {
    "goc": [
@@ -422,6 +422,21 @@
     "Ma Dơi (2)"
    ],
    "note": "bản Trung chỉ 1 chương (魔蝠); đã đủ cả (1),(2)"
+  },
+  "430": {
+   "goc": [
+    439,
+    440,
+    441,
+    442
+   ],
+   "titles": [
+    "Quỷ Vương (1)",
+    "Quỷ Vương (2)",
+    "Quỷ Vương (3)",
+    "Quỷ Vương (4)"
+   ],
+   "note": "in 435, 46k ký tự, gộp 4 chương gốc (suy từ độ dài + mục lục; khớp lệch nhãn các chương sau)"
   }
  }
 }
