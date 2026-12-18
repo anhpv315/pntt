@@ -8702,6 +8702,44 @@
     "G-034(2), G-043 (mất phần (4) in 2285)"
    ],
    "note": "Bản dán 2441 dừng ở cảnh nhíu mày, có thể thiếu đoạn cuối. Tên con Khổng Tước của lão: 'Tử Sắc Khổng Tước' (2276) vs 'Ngũ Sắc Khổng Tước' (2441): cần chuẩn hoá ở Pha 2. Seq 2278 vẫn skip."
+  },
+  {
+   "inserted_seq": 2442,
+   "printed": 2427,
+   "after_seq": 2419,
+   "before_seq": 2421,
+   "batch": "2442-2442",
+   "context_batches": [
+    "2417-2421"
+   ],
+   "verdict": "linked",
+   "method": "đọc chương gốc cuối 2419, đầu 2421 và 2442",
+   "merges": [
+    {
+     "ev_a": "Trảm Tiên (2417-2421, chương 2419-2421)",
+     "ev_b": "Hàn Lập chém kiếm lần hai, Mã Lương tự bạo bảo vật / ảo thuật sáo bạc / truy kích / thả Hỏa Tu Tử (2442)",
+     "merged_name": "Trảm Tiên: Hàn Lập đấu Mã Lương",
+     "chapter_start": 2419,
+     "chapter_end": 2421,
+     "includes_seq": [
+      2442
+     ],
+     "confidence": "high",
+     "reason": "Cuối 2419 Mã Lương thét 'Ngươi dám hủy Trảm Nguyên Tiên Kiếm'; 2442 là phần giữa; đầu 2421 Hàn Lập nói 'Hỏa linh lực… thân thể Hỏa Linh' ngay sau khi Hỏa Tu Tử ra mặt"
+    }
+   ],
+   "resolves": [
+    "G-041(1), G-043 (seq 2420 là bản sao thân bài 2419, nội dung phần Trung mất)"
+   ],
+   "note": "seq 2420 vẫn skip_seq. Hỏa Tu Tử được thả ở 2442 và thành linh bộc của Hàn Lập ở seq 2423."
+  },
+  {
+   "restored_seq": 2138,
+   "printed": 2144,
+   "batch": "2134-2140",
+   "verdict": "linked",
+   "method": "đọc chương gốc cuối 2137 (phi xa vỡ thành lửa xanh) và đầu 2139 (tám bóng người trong suốt)",
+   "note": "Chương khôi phục (không đổi vị trí). Sự kiện 'Phi xa bị bàn tay xanh bóp nát' (2137) kết ở 2138 (thuấn di thoát); 'Trận đấu với Nguyên Sát' mở ở 2138, kết cuối 2140. Tên Nguyên Sát = Nguyên Sát Thánh Tổ; Hóa thân Cự Viên = Sơn Nhạc Cự Viên/Tử Kim Cự Viên (chuẩn hoá ở Pha 2)."
   }
  ]
 }

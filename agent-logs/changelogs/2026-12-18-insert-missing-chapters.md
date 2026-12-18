@@ -21,5 +21,19 @@ Lấp hai chỗ mất chương thật của G-043 bằng bản gốc user cung c
 - B1 (`links.json` → `inserted_links`): nối 2440 với sự kiện seq 2240-2241; 2441 với trận lão già họ Dịch 2276-2283. B2 (`conflicts.json` → `inserted_chapters_review`): 0 mâu thuẫn thật.
 - Bổ sung state_changes thủ công: 2440 thành 9 (Tử Linh được tự do, tặng bí thuật/đan dược, Bảo Hoa giữ kín tin, Hàn Lập tìm bí thuật), 2441 thành 9 (Chân Huyết Thánh Cầm, bị giam/thoát, năm kiếm, hai ngọn núi); thêm item 'Bí thuật ma công và đan dược'.
 
+## Chương in 2427 (seq 2442)
+- User cung cấp bản gốc; nạp `data/chapters/2442.txt`, `inserted_chapters` after_seq 2419, lô `2442-2442` (trích xuất tay, không subagent): 4 nhân vật, 8 state_changes, 4 sự kiện. `check_extract`: 407/407, 0 lỗi; B1/B2 xong, 0 mâu thuẫn. Chưa commit phần này.
+
+## Khôi phục chương in 2144 (seq 2138)
+- File chỉ có link ảnh (G-046); thay bằng văn bản user cung cấp, sao lưu bản cũ, ghi `overrides.json` → `restored_chapters`, cập nhật lô 2134-2140 thủ công (không subagent). `check_extract`: 407/407, 0 lỗi; 4 quote >15 từ là có sẵn từ trước.
+
+## Bổ sung nguồn ngoài (agent tìm nguồn, bao-cao.md)
+- Chương in 15 (seq 15): nối phần thiếu từ hoathinh3d.vn (3.869 → 7.203 ký tự), lô 0010-0019 cập nhật: tóm tắt, +3 key_points, +5 nhân vật (Vạn Kim Bảo, Trương Đại Lỗ, Mã Vân, Tôn Lập Tùng, Lưu thiết đầu), +1 sự kiện, +1 state_change; Vương đại bàn first_chapter 16→15.
+- Chương in 1229 (seq 1222): chèn câu hỏi lại của Hàn Lập sau câu hỏi Kim Cương Quyết. Chương in 2225 (seq 2219): sửa "thơm n" → "thơm ngon". Chương in 2223 (seq 2217): vá "Cổ Đạo h/uynh…am" → "Cổ Đạo huynh, bảo sao lại am hiểu"; còn cụt "Bảo Hoa liếc m".
+- Đối chiếu 4F: các tiêu đề nguồn ngoài ở gốc 1814-1875 đều có sẵn ở seq 1750-1807 (in 1756-1813); không mất nội dung, G-036 giữ nguyên. In 2247, 2285, 2200 đã xác minh đủ.
+
+- Đợt 3: hetushu (bản Trung) xác nhận 1229, 2144, 15, 2223, 2225, 2247, 2285, 2200; ghi `overrides.json` → `goc_numbers` (số gốc cho 17 seq gộp/lệch). Kiểm trên bản in: Hắc la/Tề Thiên La (seq 1749-1750), Ma Dơi (2) trong seq 1871, Thí dược thỏ (seq 22), Kích Đấu gộp trong seq 262: đều có, không thiếu.
+- Đợt 2 (bao-cao-2.md): lưu `data/audit/muc_luc_goc.txt`; chương in 2223 đã đủ câu "Bảo Hoa liếc mắt về phía lão già rồi lạnh nhạt trả lời."; xác nhận Ma Dơi gộp 1876-1877, Kinh hồn định = gốc 24, Chiến huống = gốc 265+266. Số gốc các chương gộp D1-D11 có tên và câu đầu trong báo cáo (chưa nạp vào overrides).
+
 ## Còn lại
-- Bản dán có thể thiếu vài dòng cuối. Seq 2420 (in 2427) vẫn mất, chưa có bản nguồn. Pha 2: chuẩn hoá 'Tử Sắc'/'Ngũ Sắc Khổng Tước', sắp thứ tự theo `inserted_chapters`.
+- Bản dán có thể thiếu vài dòng cuối. Còn thiếu một câu ở chương in 1229 (seq 1222). Pha 2: chuẩn hoá 'Tử Sắc'/'Ngũ Sắc Khổng Tước', sắp thứ tự theo `inserted_chapters`.

@@ -84,7 +84,7 @@
    "sai_chương": 2
   },
   "stats": {
-   "density": 11.9,
+   "density": 11.3,
    "items": 11,
    "characters": 18,
    "creatures": 0,
@@ -661,11 +661,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
-   "rỗng_inferred": 2
+   "exact": 16
   },
   "stats": {
-   "density": 12.2,
+   "density": 12.0,
    "items": 15,
    "characters": 17,
    "creatures": 1,
@@ -675,7 +674,7 @@
    "realms": 3,
    "concepts": 12,
    "events": 8,
-   "state_changes": 12,
+   "state_changes": 10,
    "relations": 6,
    "plot_threads": 4
   },
@@ -3961,11 +3960,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 30,
+   "exact": 29,
    "rỗng_inferred": 2
   },
   "stats": {
-   "density": 13.4,
+   "density": 13.3,
    "items": 8,
    "characters": 19,
    "creatures": 8,
@@ -3975,7 +3974,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 8,
-   "state_changes": 25,
+   "state_changes": 24,
    "relations": 7,
    "plot_threads": 6
   },
@@ -4103,15 +4102,15 @@
   "lot": "0670-0676",
   "errors": [],
   "warns": [
-   "mật độ thấp 9.6/10KB"
+   "mật độ thấp 9.7/10KB"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 21,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 9.6,
+   "density": 9.7,
    "items": 11,
    "characters": 14,
    "creatures": 2,
@@ -4121,7 +4120,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 7,
-   "state_changes": 17,
+   "state_changes": 18,
    "relations": 6,
    "plot_threads": 4
   },
@@ -5217,14 +5216,13 @@
   "lot": "0804-0809",
   "errors": [],
   "warns": [
-   "open_at_end nhưng chapter_end != 809: ['Quỷ đầu hồi sinh và Giải Thể Hóa Hình']",
-   "mật độ thấp 8.8/10KB"
+   "open_at_end nhưng chapter_end != 809: ['Quỷ đầu hồi sinh và Giải Thể Hóa Hình']"
   ],
   "quotes": {
-   "exact": 14
+   "exact": 35
   },
   "stats": {
-   "density": 8.8,
+   "density": 11.3,
    "items": 11,
    "characters": 14,
    "creatures": 5,
@@ -5234,7 +5232,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 28,
    "relations": 7,
    "plot_threads": 4
   },
@@ -5251,27 +5249,25 @@
  {
   "lot": "0810-0815",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.6/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 14,
+   "exact": 26,
    "fuzzy": 1,
    "sai_chương": 2,
    "none": 1
   },
   "stats": {
-   "density": 9.6,
-   "items": 9,
-   "characters": 17,
-   "creatures": 8,
+   "density": 11.5,
+   "items": 11,
+   "characters": 18,
+   "creatures": 9,
    "locations": 4,
    "factions": 7,
    "techniques": 7,
    "realms": 1,
    "concepts": 4,
    "events": 4,
-   "state_changes": 9,
+   "state_changes": 21,
    "relations": 7,
    "plot_threads": 5
   },
@@ -5312,19 +5308,18 @@
   "lot": "0816-0821",
   "errors": [],
   "warns": [
-   "open_at_end nhưng chapter_end != 821: ['Quần tu đối đầu cổ ma ngoài cốc']",
-   "mật độ thấp 9.2/10KB"
+   "open_at_end nhưng chapter_end != 821: ['Quần tu đối đầu cổ ma ngoài cốc']"
   ],
   "quotes": {
-   "exact": 13,
+   "exact": 25,
    "none": 1,
    "sai_chương": 1,
    "rỗng_inferred": 1,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 9.2,
-   "items": 16,
+   "density": 10.9,
+   "items": 18,
    "characters": 14,
    "creatures": 5,
    "locations": 2,
@@ -5333,7 +5328,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 5,
-   "state_changes": 9,
+   "state_changes": 21,
    "relations": 7,
    "plot_threads": 4
   },
@@ -5366,21 +5361,21 @@
    "ends_mid_scene=true nhưng không sự kiện nào open_at_end"
   ],
   "quotes": {
-   "exact": 14,
+   "exact": 27,
    "rỗng_explicit": 2
   },
   "stats": {
-   "density": 10.9,
-   "items": 8,
-   "characters": 17,
-   "creatures": 5,
+   "density": 12.7,
+   "items": 9,
+   "characters": 18,
+   "creatures": 6,
    "locations": 16,
    "factions": 9,
    "techniques": 5,
    "realms": 5,
    "concepts": 4,
    "events": 7,
-   "state_changes": 9,
+   "state_changes": 22,
    "relations": 7,
    "plot_threads": 7
   },
@@ -5401,13 +5396,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 13,
+   "exact": 35,
    "fuzzy": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.4,
-   "items": 16,
+   "density": 13.1,
+   "items": 19,
    "characters": 20,
    "creatures": 3,
    "locations": 10,
@@ -5416,7 +5411,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 7,
-   "state_changes": 5,
+   "state_changes": 27,
    "relations": 9,
    "plot_threads": 6
   },
@@ -5445,20 +5440,18 @@
  {
   "lot": "0834-0839",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.7/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 8,
+   "exact": 25,
    "rỗng_explicit": 1,
    "none": 1,
    "sai_chương": 1,
    "rỗng_inferred": 2
   },
   "stats": {
-   "density": 9.7,
-   "items": 9,
-   "characters": 16,
+   "density": 12.0,
+   "items": 11,
+   "characters": 17,
    "creatures": 2,
    "locations": 12,
    "factions": 9,
@@ -5466,7 +5459,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 9,
-   "state_changes": 6,
+   "state_changes": 23,
    "relations": 6,
    "plot_threads": 6
   },
@@ -5497,12 +5490,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 11,
+   "exact": 30,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.0,
+   "density": 13.2,
    "items": 17,
    "characters": 16,
    "creatures": 2,
@@ -5512,7 +5505,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 7,
-   "state_changes": 6,
+   "state_changes": 25,
    "relations": 6,
    "plot_threads": 7
   },
@@ -5543,14 +5536,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 35,
    "fuzzy": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 12.1,
-   "items": 13,
+   "density": 14.1,
+   "items": 14,
    "characters": 23,
    "creatures": 4,
    "locations": 5,
@@ -5559,7 +5552,7 @@
    "realms": 4,
    "concepts": 8,
    "events": 9,
-   "state_changes": 11,
+   "state_changes": 27,
    "relations": 10,
    "plot_threads": 6
   },
@@ -5598,19 +5591,18 @@
   "lot": "0852-0857",
   "errors": [],
   "warns": [
-   "opens_mid_scene=true nhưng không sự kiện nào open_at_start",
-   "mật độ thấp 8.5/10KB"
+   "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 8,
+   "exact": 19,
    "dài>15": 1,
    "none": 2,
    "sai_chương": 2,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 8.5,
-   "items": 7,
+   "density": 10.1,
+   "items": 9,
    "characters": 12,
    "creatures": 4,
    "locations": 9,
@@ -5619,7 +5611,7 @@
    "realms": 0,
    "concepts": 6,
    "events": 4,
-   "state_changes": 5,
+   "state_changes": 16,
    "relations": 6,
    "plot_threads": 6
   },
@@ -5661,12 +5653,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 9,
+   "exact": 27,
    "rỗng_inferred": 1,
    "rỗng_explicit": 4
   },
   "stats": {
-   "density": 10.3,
+   "density": 12.7,
    "items": 10,
    "characters": 16,
    "creatures": 7,
@@ -5676,7 +5668,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 4,
-   "state_changes": 7,
+   "state_changes": 25,
    "relations": 7,
    "plot_threads": 5
   },
@@ -5693,18 +5685,16 @@
  {
   "lot": "0863-0867",
   "errors": [],
-  "warns": [
-   "mật độ thấp 8.2/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 10,
+   "exact": 24,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 8.2,
+   "density": 10.2,
    "items": 8,
-   "characters": 15,
+   "characters": 16,
    "creatures": 2,
    "locations": 4,
    "factions": 3,
@@ -5712,7 +5702,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 5,
-   "state_changes": 5,
+   "state_changes": 19,
    "relations": 6,
    "plot_threads": 5
   },
@@ -5745,11 +5735,11 @@
    "open_at_start nhưng chapter_start != 868: ['Hàn Lập đánh bại Mã Ngọc Lâm']"
   ],
   "quotes": {
-   "exact": 14
+   "exact": 28
   },
   "stats": {
-   "density": 10.8,
-   "items": 7,
+   "density": 12.7,
+   "items": 8,
    "characters": 19,
    "creatures": 2,
    "locations": 11,
@@ -5758,7 +5748,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 7,
-   "state_changes": 5,
+   "state_changes": 19,
    "relations": 9,
    "plot_threads": 6
   },
@@ -5777,12 +5767,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 14,
+   "exact": 32,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 10.3,
-   "items": 12,
+   "density": 13.1,
+   "items": 17,
    "characters": 19,
    "creatures": 2,
    "locations": 11,
@@ -5791,7 +5781,7 @@
    "realms": 3,
    "concepts": 2,
    "events": 7,
-   "state_changes": 8,
+   "state_changes": 26,
    "relations": 7,
    "plot_threads": 5
   },
@@ -5809,16 +5799,16 @@
   "lot": "0880-0885",
   "errors": [],
   "warns": [
-   "mật độ thấp 7.5/10KB"
+   "mật độ thấp 9.2/10KB"
   ],
   "quotes": {
-   "exact": 5,
+   "exact": 19,
    "rỗng_explicit": 3,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 7.5,
-   "items": 12,
+   "density": 9.2,
+   "items": 13,
    "characters": 14,
    "creatures": 2,
    "locations": 6,
@@ -5827,7 +5817,7 @@
    "realms": 2,
    "concepts": 2,
    "events": 6,
-   "state_changes": 5,
+   "state_changes": 19,
    "relations": 4,
    "plot_threads": 5
   },
@@ -5844,16 +5834,14 @@
  {
   "lot": "0886-0891",
   "errors": [],
-  "warns": [
-   "mật độ thấp 8.0/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 11,
+   "exact": 30,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 8.0,
+   "density": 10.1,
    "items": 9,
    "characters": 14,
    "creatures": 1,
@@ -5863,7 +5851,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 6,
-   "state_changes": 5,
+   "state_changes": 24,
    "relations": 7,
    "plot_threads": 5
   },
@@ -5894,15 +5882,15 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 10,
+   "exact": 21,
    "none": 2,
    "sai_chương": 3,
    "fuzzy": 1
   },
   "stats": {
-   "density": 12.9,
+   "density": 14.3,
    "items": 13,
-   "characters": 24,
+   "characters": 25,
    "creatures": 6,
    "locations": 18,
    "factions": 10,
@@ -5910,7 +5898,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 8,
-   "state_changes": 7,
+   "state_changes": 18,
    "relations": 6,
    "plot_threads": 6
   },
@@ -5961,17 +5949,15 @@
  {
   "lot": "0898-0903",
   "errors": [],
-  "warns": [
-   "state_changes.entity không có mục: 1 (['ba tu sĩ trúc cơ'])"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 15,
+   "exact": 30,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 10.3,
-   "items": 9,
+   "density": 12.3,
+   "items": 10,
    "characters": 14,
    "creatures": 4,
    "locations": 9,
@@ -5980,7 +5966,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 26,
    "relations": 7,
    "plot_threads": 5
   },
@@ -6033,28 +6019,28 @@
   "errors": [],
   "warns": [
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start",
-   "mật độ thấp 7.7/10KB"
+   "mật độ thấp 10.0/10KB"
   ],
   "quotes": {
    "dài>15": 2,
-   "exact": 14,
+   "exact": 30,
    "fuzzy": 1,
    "none": 1,
    "sai_chương": 1,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 7.7,
-   "items": 6,
+   "density": 10.0,
+   "items": 8,
    "characters": 12,
    "creatures": 0,
-   "locations": 6,
+   "locations": 7,
    "factions": 6,
    "techniques": 2,
    "realms": 2,
    "concepts": 5,
    "events": 4,
-   "state_changes": 5,
+   "state_changes": 21,
    "relations": 12,
    "plot_threads": 5
   },
@@ -6094,12 +6080,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25,
+   "exact": 31,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 14.1,
+   "density": 14.7,
    "items": 19,
    "characters": 24,
    "creatures": 2,
@@ -6109,7 +6095,7 @@
    "realms": 8,
    "concepts": 7,
    "events": 7,
-   "state_changes": 9,
+   "state_changes": 15,
    "relations": 17,
    "plot_threads": 7
   },
@@ -6140,15 +6126,15 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18,
+   "exact": 34,
    "rỗng_explicit": 3,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.2,
-   "items": 15,
+   "density": 13.7,
+   "items": 21,
    "characters": 22,
    "creatures": 0,
    "locations": 9,
@@ -6157,7 +6143,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 7,
-   "state_changes": 10,
+   "state_changes": 26,
    "relations": 12,
    "plot_threads": 6
   },
@@ -6190,13 +6176,13 @@
    "open_at_end nhưng chapter_end != 927: ['Linh Phong môn ép Tam Nguyên phường thị']"
   ],
   "quotes": {
-   "exact": 22,
+   "exact": 30,
    "fuzzy": 1,
    "sai_chương": 1,
    "dài>15": 1
   },
   "stats": {
-   "density": 13.8,
+   "density": 14.8,
    "items": 17,
    "characters": 19,
    "creatures": 2,
@@ -6206,7 +6192,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 9,
-   "state_changes": 7,
+   "state_changes": 15,
    "relations": 16,
    "plot_threads": 10
   },
@@ -6240,15 +6226,15 @@
    "open_at_end nhưng chapter_end != 933: ['Đại hội đồ giao của Nam Hải môn', 'Đại hán áo vàng đối đầu lam giao bát cấp']"
   ],
   "quotes": {
-   "exact": 24,
+   "exact": 37,
    "none": 4,
    "sai_chương": 4,
    "rỗng_inferred": 1,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 14.2,
-   "items": 19,
+   "density": 15.8,
+   "items": 20,
    "characters": 12,
    "creatures": 7,
    "locations": 9,
@@ -6257,7 +6243,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 11,
-   "state_changes": 13,
+   "state_changes": 26,
    "relations": 17,
    "plot_threads": 9
   },
@@ -6321,13 +6307,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15,
+   "exact": 30,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.0,
-   "items": 20,
+   "density": 13.8,
+   "items": 21,
    "characters": 9,
    "creatures": 6,
    "locations": 11,
@@ -6336,7 +6322,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 7,
-   "state_changes": 8,
+   "state_changes": 23,
    "relations": 9,
    "plot_threads": 7
   },
@@ -6380,12 +6366,12 @@
    "state_changes.entity không có mục: 1 (['lam sắc phi kiếm'])"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 38,
    "rỗng_explicit": 15,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 15.1,
+   "density": 17.5,
    "items": 9,
    "characters": 20,
    "creatures": 7,
@@ -6395,7 +6381,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 32,
    "relations": 22,
    "plot_threads": 12
   },
@@ -6413,16 +6399,16 @@
   "lot": "0946-0951",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 2 (['thây khô trong nhũ động', 'thây khô (luyện thi) x3'])",
+   "state_changes.entity không có mục: 4 (['thây khô trong nhũ động', 'thây khô (luyện thi) x3', 'thây khô trong nhũ động', 'ba thây khô (luyện thi)'])",
    "open_at_start nhưng chapter_start != 946: ['Truy bắt Âm chi mã']"
   ],
   "quotes": {
-   "exact": 26,
+   "exact": 36,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.7,
+   "density": 13.9,
    "items": 16,
    "characters": 12,
    "creatures": 9,
@@ -6432,7 +6418,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 9,
-   "state_changes": 12,
+   "state_changes": 22,
    "relations": 16,
    "plot_threads": 6
   },
@@ -6473,11 +6459,10 @@
   "lot": "0952-0957",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 1 (['thây khô trên thạch trụ'])",
-   "mật độ thấp 9.8/10KB"
+   "state_changes.entity không có mục: 1 (['thây khô trên thạch trụ'])"
   ],
   "quotes": {
-   "exact": 16,
+   "exact": 37,
    "dài>15": 1,
    "rỗng_explicit": 1,
    "none": 1,
@@ -6485,17 +6470,17 @@
    "rỗng_inferred": 3
   },
   "stats": {
-   "density": 9.8,
-   "items": 10,
+   "density": 12.5,
+   "items": 11,
    "characters": 10,
-   "creatures": 5,
+   "creatures": 7,
    "locations": 7,
    "factions": 2,
    "techniques": 12,
    "realms": 4,
    "concepts": 3,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 31,
    "relations": 11,
    "plot_threads": 5
   },
@@ -6529,16 +6514,16 @@
    "open_at_end nhưng chapter_end != 962: ['Diệp gia tiến vào Côn Ngô sơn qua cái khe phong ấn', 'Thiên tượng bảy cột sáng thu hút tu sĩ Nam Cương', 'Đại trưởng lão áo trắng truy tìm lão giả họ Phú và kẻ họ Hàn']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 42,
    "rỗng_explicit": 13,
    "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.9,
-   "items": 11,
-   "characters": 21,
+   "density": 16.7,
+   "items": 13,
+   "characters": 22,
    "creatures": 7,
    "locations": 10,
    "factions": 3,
@@ -6546,7 +6531,7 @@
    "realms": 3,
    "concepts": 5,
    "events": 11,
-   "state_changes": 15,
+   "state_changes": 37,
    "relations": 20,
    "plot_threads": 11
   },
@@ -6577,13 +6562,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 42,
    "none": 4,
    "sai_chương": 4
   },
   "stats": {
-   "density": 11.5,
-   "items": 8,
+   "density": 14.1,
+   "items": 9,
    "characters": 19,
    "creatures": 3,
    "locations": 7,
@@ -6592,7 +6577,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 9,
-   "state_changes": 8,
+   "state_changes": 30,
    "relations": 16,
    "plot_threads": 9
   },
@@ -6658,12 +6643,12 @@
    "open_at_end nhưng chapter_end != 974: ['Giằng co ở lối vào phong ấn dưới đất']"
   ],
   "quotes": {
-   "exact": 31,
+   "exact": 56,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 15.9,
+   "density": 18.7,
    "items": 11,
    "characters": 21,
    "creatures": 10,
@@ -6673,7 +6658,7 @@
    "realms": 3,
    "concepts": 6,
    "events": 7,
-   "state_changes": 9,
+   "state_changes": 34,
    "relations": 25,
    "plot_threads": 11
   },
@@ -6728,11 +6713,11 @@
    "state_changes.entity không có mục: 1 (['thái âm chân hỏa'])"
   ],
   "quotes": {
-   "exact": 24
+   "exact": 34
   },
   "stats": {
-   "density": 13.2,
-   "items": 12,
+   "density": 14.8,
+   "items": 14,
    "characters": 18,
    "creatures": 5,
    "locations": 9,
@@ -6741,7 +6726,7 @@
    "realms": 4,
    "concepts": 6,
    "events": 6,
-   "state_changes": 9,
+   "state_changes": 19,
    "relations": 15,
    "plot_threads": 7
   },
@@ -6758,25 +6743,23 @@
  {
   "lot": "0976-0976",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.4/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 17,
+   "exact": 30,
    "dài>15": 1
   },
   "stats": {
-   "density": 9.4,
-   "items": 6,
-   "characters": 15,
-   "creatures": 2,
+   "density": 12.2,
+   "items": 9,
+   "characters": 18,
+   "creatures": 4,
    "locations": 5,
    "factions": 5,
    "techniques": 5,
    "realms": 3,
    "concepts": 2,
    "events": 6,
-   "state_changes": 3,
+   "state_changes": 16,
    "relations": 14,
    "plot_threads": 6
   },
@@ -6799,12 +6782,12 @@
    "open_at_end nhưng chapter_end != 981: ['Huyết Diễm gặp thánh tổ trong Trấn Ma tháp']"
   ],
   "quotes": {
-   "exact": 26,
+   "exact": 41,
    "fuzzy": 1,
-   "rỗng_inferred": 1
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 13.4,
+   "density": 15.4,
    "items": 17,
    "characters": 19,
    "creatures": 2,
@@ -6814,7 +6797,7 @@
    "realms": 2,
    "concepts": 6,
    "events": 6,
-   "state_changes": 15,
+   "state_changes": 31,
    "relations": 13,
    "plot_threads": 7
   },
@@ -6842,15 +6825,14 @@
   "lot": "0982-0987",
   "errors": [],
   "warns": [
-   "open_at_start nhưng chapter_start != 982: ['Kiền lão ma và nhị yêu truy đuổi Nhật Nguyệt toa']",
-   "mật độ thấp 10.0/10KB"
+   "open_at_start nhưng chapter_start != 982: ['Kiền lão ma và nhị yêu truy đuổi Nhật Nguyệt toa']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 41,
    "fuzzy": 1
   },
   "stats": {
-   "density": 10.0,
+   "density": 12.3,
    "items": 20,
    "characters": 8,
    "creatures": 3,
@@ -6860,7 +6842,7 @@
    "realms": 2,
    "concepts": 7,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 32,
    "relations": 10,
    "plot_threads": 6
   },
@@ -6891,13 +6873,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 30,
+   "exact": 39,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.8,
-   "items": 18,
+   "density": 14.9,
+   "items": 19,
    "characters": 25,
    "creatures": 0,
    "locations": 10,
@@ -6906,7 +6888,7 @@
    "realms": 3,
    "concepts": 5,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 19,
    "relations": 21,
    "plot_threads": 9
   },
@@ -6939,12 +6921,12 @@
    "open_at_start nhưng chapter_start != 994: ['Phá đại trận thạch khôi lỗi ở tầng tám trấn ma tháp']"
   ],
   "quotes": {
-   "exact": 31,
+   "exact": 62,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 17.0,
+   "density": 20.9,
    "items": 14,
    "characters": 26,
    "creatures": 3,
@@ -6954,7 +6936,7 @@
    "realms": 6,
    "concepts": 8,
    "events": 8,
-   "state_changes": 14,
+   "state_changes": 45,
    "relations": 19,
    "plot_threads": 10
   },
@@ -6996,12 +6978,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 35,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 12.0,
+   "density": 13.9,
    "items": 9,
    "characters": 12,
    "creatures": 5,
@@ -7011,7 +6993,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 13,
    "plot_threads": 7
   },
@@ -7066,24 +7048,25 @@
    "state_changes.entity không có mục: 1 (['Truyền Tống Trận (trong không gian cung điện)'])"
   ],
   "quotes": {
-   "exact": 31,
+   "exact": 51,
    "dài>15": 2,
+   "rỗng_inferred": 1,
    "none": 6,
    "sai_chương": 7,
    "fuzzy": 1
   },
   "stats": {
-   "density": 11.9,
-   "items": 9,
+   "density": 14.6,
+   "items": 11,
    "characters": 15,
-   "creatures": 5,
+   "creatures": 6,
    "locations": 8,
    "factions": 8,
    "techniques": 3,
    "realms": 3,
    "concepts": 3,
    "events": 8,
-   "state_changes": 18,
+   "state_changes": 39,
    "relations": 20,
    "plot_threads": 8
   },
@@ -7180,14 +7163,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 33,
    "none": 4,
    "sai_chương": 4,
    "rỗng_explicit": 2,
    "rỗng_inferred": 4
   },
   "stats": {
-   "density": 16.1,
+   "density": 17.5,
    "items": 17,
    "characters": 21,
    "creatures": 5,
@@ -7197,7 +7180,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 22,
    "relations": 21,
    "plot_threads": 11
   },
@@ -7261,12 +7244,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 31,
+   "exact": 39,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 14.5,
+   "density": 15.3,
    "items": 19,
    "characters": 18,
    "creatures": 4,
@@ -7276,7 +7259,7 @@
    "realms": 5,
    "concepts": 9,
    "events": 11,
-   "state_changes": 19,
+   "state_changes": 27,
    "relations": 14,
    "plot_threads": 9
   },
@@ -7318,12 +7301,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18,
+   "exact": 30,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 10.8,
+   "density": 12.3,
    "items": 14,
    "characters": 14,
    "creatures": 2,
@@ -7333,7 +7316,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 8,
-   "state_changes": 13,
+   "state_changes": 25,
    "relations": 8,
    "plot_threads": 6
   },
@@ -7386,13 +7369,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 27,
+   "exact": 45,
    "fuzzy": 1,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.6,
-   "items": 19,
+   "density": 14.9,
+   "items": 21,
    "characters": 16,
    "creatures": 0,
    "locations": 14,
@@ -7401,7 +7384,7 @@
    "realms": 2,
    "concepts": 5,
    "events": 8,
-   "state_changes": 17,
+   "state_changes": 35,
    "relations": 11,
    "plot_threads": 9
   },
@@ -7430,13 +7413,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 27,
+   "exact": 43,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 15.0,
-   "items": 17,
+   "density": 17.1,
+   "items": 18,
    "characters": 16,
    "creatures": 5,
    "locations": 11,
@@ -7445,7 +7428,7 @@
    "realms": 5,
    "concepts": 9,
    "events": 9,
-   "state_changes": 14,
+   "state_changes": 30,
    "relations": 14,
    "plot_threads": 8
   },
@@ -7476,13 +7459,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
+   "exact": 29,
    "none": 1,
    "sai_chương": 1,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.5,
+   "density": 14.2,
    "items": 8,
    "characters": 14,
    "creatures": 3,
@@ -7492,7 +7475,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 7,
-   "state_changes": 5,
+   "state_changes": 18,
    "relations": 12,
    "plot_threads": 8
   },
@@ -7525,11 +7508,11 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 24
+   "exact": 47
   },
   "stats": {
-   "density": 10.4,
-   "items": 10,
+   "density": 13.3,
+   "items": 13,
    "characters": 15,
    "creatures": 5,
    "locations": 12,
@@ -7538,7 +7521,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 8,
-   "state_changes": 8,
+   "state_changes": 31,
    "relations": 16,
    "plot_threads": 8
   },
@@ -7559,15 +7542,16 @@
    "open_at_end nhưng chapter_end != 1053: ['Hàn Lập lén thả Thái Âm chân hỏa hấp thu Huyền Ngọc hàn khí', 'Hàn Ly thượng nhân đột phá bình cảnh Hóa Thần']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 40,
+   "rỗng_inferred": 3,
    "rỗng_explicit": 1,
    "fuzzy": 1,
    "sai_chương": 2,
    "none": 1
   },
   "stats": {
-   "density": 12.9,
-   "items": 5,
+   "density": 16.0,
+   "items": 6,
    "characters": 22,
    "creatures": 1,
    "locations": 10,
@@ -7576,7 +7560,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 33,
    "relations": 13,
    "plot_threads": 8
   },
@@ -7621,14 +7605,14 @@
    "open_at_end nhưng chapter_end != 1058: ['Bầy yêu công phá và Tiểu Cực Cung rút lui qua Hư Linh Điện']"
   ],
   "quotes": {
-   "exact": 18,
+   "exact": 30,
    "rỗng_inferred": 1,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 10.6,
-   "items": 5,
-   "characters": 21,
+   "density": 12.4,
+   "items": 7,
+   "characters": 22,
    "creatures": 2,
    "locations": 5,
    "factions": 3,
@@ -7636,7 +7620,7 @@
    "realms": 2,
    "concepts": 6,
    "events": 6,
-   "state_changes": 8,
+   "state_changes": 20,
    "relations": 12,
    "plot_threads": 7
   },
@@ -7653,17 +7637,15 @@
  {
   "lot": "1059-1064",
   "errors": [],
-  "warns": [
-   "state_changes.entity không có mục: 1 (['lôi châu'])"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 30,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 10.5,
-   "items": 13,
+   "density": 11.6,
+   "items": 14,
    "characters": 9,
    "creatures": 4,
    "locations": 6,
@@ -7672,7 +7654,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 4,
-   "state_changes": 8,
+   "state_changes": 16,
    "relations": 16,
    "plot_threads": 4
   },
@@ -7716,7 +7698,7 @@
    "open_at_start nhưng chapter_start != 1065: ['Cái chết của Bạch Mộng Hinh và người trung niên áo xanh']"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 32,
    "dài>15": 3,
    "rỗng_explicit": 5,
    "none": 1,
@@ -7724,8 +7706,8 @@
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 11.6,
-   "items": 19,
+   "density": 14.0,
+   "items": 24,
    "characters": 10,
    "creatures": 6,
    "locations": 4,
@@ -7734,7 +7716,7 @@
    "realms": 4,
    "concepts": 3,
    "events": 7,
-   "state_changes": 14,
+   "state_changes": 29,
    "relations": 10,
    "plot_threads": 7
   },
@@ -7767,12 +7749,12 @@
    "open_at_end nhưng chapter_end != 1076: ['Bạch Dao Di và lão giả họ Diệp chiến tạo bào lão giả']"
   ],
   "quotes": {
-   "exact": 16,
+   "exact": 32,
    "none": 4,
    "sai_chương": 4
   },
   "stats": {
-   "density": 11.6,
+   "density": 13.3,
    "items": 19,
    "characters": 16,
    "creatures": 4,
@@ -7782,7 +7764,7 @@
    "realms": 8,
    "concepts": 4,
    "events": 6,
-   "state_changes": 8,
+   "state_changes": 24,
    "relations": 12,
    "plot_threads": 6
   },
@@ -7846,18 +7828,17 @@
   "errors": [],
   "warns": [
    "state_changes.entity không có mục: 1 (['Tiểu Truyền Tống Trận'])",
-   "open_at_end nhưng chapter_end != 1082: ['Tiểu Cực Cung chống Băng Phượng và Xa lão yêu']",
-   "mật độ thấp 9.6/10KB"
+   "open_at_end nhưng chapter_end != 1082: ['Tiểu Cực Cung chống Băng Phượng và Xa lão yêu']"
   ],
   "quotes": {
-   "exact": 13,
+   "exact": 38,
    "none": 4,
    "sai_chương": 4,
    "dài>15": 1,
    "rỗng_explicit": 2
   },
   "stats": {
-   "density": 9.6,
+   "density": 12.5,
    "items": 12,
    "characters": 11,
    "creatures": 3,
@@ -7867,7 +7848,7 @@
    "realms": 4,
    "concepts": 2,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 32,
    "relations": 12,
    "plot_threads": 5
   },
@@ -7931,14 +7912,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25,
+   "exact": 37,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 14.2,
-   "items": 14,
+   "density": 15.7,
+   "items": 15,
    "characters": 24,
    "creatures": 2,
    "locations": 18,
@@ -7947,7 +7928,7 @@
    "realms": 8,
    "concepts": 8,
    "events": 9,
-   "state_changes": 11,
+   "state_changes": 23,
    "relations": 15,
    "plot_threads": 7
   },
@@ -7976,17 +7957,15 @@
  {
   "lot": "1089-1094",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.1/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 23,
+   "exact": 47,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 9.1,
-   "items": 6,
+   "density": 11.9,
+   "items": 7,
    "characters": 14,
    "creatures": 1,
    "locations": 8,
@@ -7995,7 +7974,7 @@
    "realms": 2,
    "concepts": 4,
    "events": 5,
-   "state_changes": 9,
+   "state_changes": 33,
    "relations": 15,
    "plot_threads": 8
   },
@@ -8026,20 +8005,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 27
+   "exact": 41
   },
   "stats": {
-   "density": 11.5,
-   "items": 11,
+   "density": 13.5,
+   "items": 13,
    "characters": 15,
    "creatures": 5,
-   "locations": 8,
+   "locations": 9,
    "factions": 5,
    "techniques": 4,
    "realms": 5,
    "concepts": 5,
    "events": 10,
-   "state_changes": 11,
+   "state_changes": 25,
    "relations": 16,
    "plot_threads": 6
   },
@@ -8060,22 +8039,23 @@
    "state_changes.entity không có mục: 2 (['thủ vệ Trúc Cơ', 'cảnh vệ Trúc Cơ'])"
   ],
   "quotes": {
-   "exact": 22,
+   "exact": 36,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.1,
-   "items": 11,
+   "density": 12.0,
+   "items": 13,
    "characters": 10,
-   "creatures": 3,
+   "creatures": 4,
    "locations": 10,
    "factions": 1,
    "techniques": 12,
    "realms": 5,
    "concepts": 5,
    "events": 6,
-   "state_changes": 13,
+   "state_changes": 28,
    "relations": 10,
    "plot_threads": 6
   },
@@ -8106,14 +8086,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 17,
+   "exact": 30,
    "none": 2,
    "sai_chương": 2,
    "rỗng_inferred": 3
   },
   "stats": {
-   "density": 10.6,
-   "items": 7,
+   "density": 12.5,
+   "items": 10,
    "characters": 25,
    "creatures": 0,
    "locations": 8,
@@ -8122,7 +8102,7 @@
    "realms": 6,
    "concepts": 2,
    "events": 5,
-   "state_changes": 11,
+   "state_changes": 24,
    "relations": 11,
    "plot_threads": 6
   },
@@ -8166,13 +8146,13 @@
    "open_at_end nhưng chapter_end != 1119: ['Yêu thú ngoại hải nổi loạn', 'Tin đồn Hư Thiên Đỉnh tái hiện']"
   ],
   "quotes": {
-   "exact": 34,
+   "exact": 47,
    "fuzzy": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.1,
+   "density": 14.5,
    "items": 16,
    "characters": 16,
    "creatures": 3,
@@ -8182,7 +8162,7 @@
    "realms": 3,
    "concepts": 5,
    "events": 8,
-   "state_changes": 14,
+   "state_changes": 27,
    "relations": 22,
    "plot_threads": 8
   },
@@ -8222,11 +8202,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24
+   "exact": 36
   },
   "stats": {
-   "density": 15.1,
-   "items": 14,
+   "density": 16.7,
+   "items": 15,
    "characters": 16,
    "creatures": 4,
    "locations": 14,
@@ -8235,7 +8215,7 @@
    "realms": 7,
    "concepts": 9,
    "events": 6,
-   "state_changes": 9,
+   "state_changes": 21,
    "relations": 15,
    "plot_threads": 8
   },
@@ -8255,13 +8235,13 @@
   "warns": [],
   "quotes": {
    "dài>15": 1,
-   "exact": 41,
+   "exact": 63,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 16.1,
-   "items": 6,
+   "density": 19.2,
+   "items": 9,
    "characters": 25,
    "creatures": 1,
    "locations": 10,
@@ -8270,7 +8250,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 10,
-   "state_changes": 17,
+   "state_changes": 39,
    "relations": 26,
    "plot_threads": 10
   },
@@ -8314,12 +8294,13 @@
    "open_at_end nhưng chapter_end != 1135: ['Đệ nhị Nguyên Anh bắt sống ba nữ']"
   ],
   "quotes": {
-   "exact": 31,
+   "exact": 47,
+   "rỗng_inferred": 1,
    "rỗng_explicit": 4
   },
   "stats": {
-   "density": 14.9,
-   "items": 15,
+   "density": 17.1,
+   "items": 17,
    "characters": 25,
    "creatures": 2,
    "locations": 14,
@@ -8328,7 +8309,7 @@
    "realms": 3,
    "concepts": 8,
    "events": 10,
-   "state_changes": 18,
+   "state_changes": 35,
    "relations": 17,
    "plot_threads": 7
   },
@@ -8347,13 +8328,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
+   "exact": 26,
    "dài>15": 1,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 15.1,
+   "density": 16.3,
    "items": 11,
    "characters": 22,
    "creatures": 8,
@@ -8363,7 +8344,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 8,
-   "state_changes": 9,
+   "state_changes": 19,
    "relations": 10,
    "plot_threads": 8
   },
@@ -8416,13 +8397,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 27,
+   "exact": 42,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.3,
-   "items": 16,
+   "density": 15.7,
+   "items": 20,
    "characters": 12,
    "creatures": 3,
    "locations": 11,
@@ -8431,7 +8412,7 @@
    "realms": 6,
    "concepts": 7,
    "events": 6,
-   "state_changes": 16,
+   "state_changes": 31,
    "relations": 12,
    "plot_threads": 7
   },
@@ -8464,14 +8445,15 @@
    "open_at_end nhưng chapter_end != 1153: ['Thiên Lan thú chỉ dẫn Hóa Giới Châu và Tật Phong Cửu Biến']"
   ],
   "quotes": {
-   "exact": 25,
+   "exact": 30,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1,
    "rỗng_explicit": 2
   },
   "stats": {
-   "density": 12.7,
-   "items": 13,
+   "density": 13.5,
+   "items": 14,
    "characters": 12,
    "creatures": 2,
    "locations": 10,
@@ -8480,7 +8462,7 @@
    "realms": 4,
    "concepts": 8,
    "events": 6,
-   "state_changes": 13,
+   "state_changes": 19,
    "relations": 15,
    "plot_threads": 7
   },
@@ -8511,12 +8493,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 37,
+   "exact": 52,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 18.5,
+   "density": 20.2,
    "items": 15,
    "characters": 29,
    "creatures": 4,
@@ -8526,7 +8508,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 10,
-   "state_changes": 23,
+   "state_changes": 38,
    "relations": 15,
    "plot_threads": 8
   },
@@ -8556,17 +8538,17 @@
   "lot": "1160-1160",
   "errors": [],
   "warns": [
-   "mật độ thấp 9.1/10KB"
+   "mật độ thấp 9.6/10KB"
   ],
   "quotes": {
-   "exact": 41,
+   "exact": 50,
    "dài>15": 7,
    "rỗng_inferred": 3,
    "rỗng_explicit": 2
   },
   "stats": {
-   "density": 9.1,
-   "items": 26,
+   "density": 9.6,
+   "items": 27,
    "characters": 25,
    "creatures": 7,
    "locations": 14,
@@ -8575,7 +8557,7 @@
    "realms": 4,
    "concepts": 11,
    "events": 9,
-   "state_changes": 22,
+   "state_changes": 31,
    "relations": 24,
    "plot_threads": 11
   },
@@ -8596,24 +8578,24 @@
    "open_at_start nhưng chapter_start != 1161: ['Đại chiến Thiên Tinh Thành giữa Tinh Cung và Nghịch Tinh Minh']"
   ],
   "quotes": {
-   "exact": 23,
+   "exact": 39,
    "rỗng_explicit": 2,
    "none": 2,
    "sai_chương": 2,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 15.7,
-   "items": 17,
-   "characters": 19,
+   "density": 18.2,
+   "items": 19,
+   "characters": 20,
    "creatures": 3,
-   "locations": 17,
+   "locations": 18,
    "factions": 4,
    "techniques": 5,
    "realms": 6,
    "concepts": 9,
    "events": 12,
-   "state_changes": 15,
+   "state_changes": 31,
    "relations": 13,
    "plot_threads": 7
   },
@@ -8655,12 +8637,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15,
+   "exact": 29,
    "rỗng_explicit": 3
   },
   "stats": {
-   "density": 11.6,
-   "items": 13,
+   "density": 13.6,
+   "items": 15,
    "characters": 18,
    "creatures": 0,
    "locations": 13,
@@ -8669,7 +8651,7 @@
    "realms": 2,
    "concepts": 4,
    "events": 4,
-   "state_changes": 5,
+   "state_changes": 19,
    "relations": 13,
    "plot_threads": 6
   },
@@ -8688,11 +8670,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 27
+   "exact": 42,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 13.4,
-   "items": 17,
+   "density": 15.7,
+   "items": 20,
    "characters": 17,
    "creatures": 3,
    "locations": 6,
@@ -8701,7 +8684,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 8,
-   "state_changes": 12,
+   "state_changes": 28,
    "relations": 15,
    "plot_threads": 7
   },
@@ -8722,14 +8705,14 @@
    "state_changes.entity không có mục: 1 (['ngọc giản tư liệu không gian tiết điểm'])"
   ],
   "quotes": {
-   "exact": 14,
+   "exact": 23,
    "rỗng_explicit": 6,
    "rỗng_inferred": 2,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.4,
+   "density": 11.3,
    "items": 9,
    "characters": 22,
    "creatures": 0,
@@ -8739,7 +8722,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 5,
-   "state_changes": 8,
+   "state_changes": 17,
    "relations": 15,
    "plot_threads": 6
   },
@@ -8769,13 +8752,14 @@
   "lot": "1185-1190",
   "errors": [],
   "warns": [
-   "mật độ thấp 8.9/10KB"
+   "mật độ thấp 9.8/10KB"
   ],
   "quotes": {
-   "exact": 12
+   "exact": 19,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 8.9,
+   "density": 9.8,
    "items": 13,
    "characters": 9,
    "creatures": 6,
@@ -8785,7 +8769,7 @@
    "realms": 2,
    "concepts": 4,
    "events": 5,
-   "state_changes": 5,
+   "state_changes": 13,
    "relations": 7,
    "plot_threads": 5
   },
@@ -8804,13 +8788,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 21,
+   "exact": 38,
    "dài>15": 1,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.8,
+   "density": 14.9,
    "items": 18,
    "characters": 12,
    "creatures": 5,
@@ -8820,7 +8804,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 7,
-   "state_changes": 11,
+   "state_changes": 28,
    "relations": 12,
    "plot_threads": 8
   },
@@ -8862,14 +8846,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 29,
+   "exact": 61,
    "none": 1,
    "sai_chương": 1,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 15.7,
-   "items": 26,
+   "density": 20.4,
+   "items": 33,
    "characters": 23,
    "creatures": 5,
    "locations": 12,
@@ -8878,7 +8862,7 @@
    "realms": 3,
    "concepts": 7,
    "events": 9,
-   "state_changes": 19,
+   "state_changes": 51,
    "relations": 12,
    "plot_threads": 8
   },
@@ -8909,21 +8893,21 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 36,
    "rỗng_explicit": 5
   },
   "stats": {
-   "density": 13.7,
+   "density": 16.0,
    "items": 20,
    "characters": 13,
    "creatures": 2,
-   "locations": 11,
+   "locations": 12,
    "factions": 3,
    "techniques": 6,
    "realms": 3,
    "concepts": 6,
    "events": 10,
-   "state_changes": 15,
+   "state_changes": 32,
    "relations": 9,
    "plot_threads": 11
   },
@@ -8942,15 +8926,15 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
+   "exact": 35,
    "fuzzy": 1,
    "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.1,
-   "items": 12,
+   "density": 13.4,
+   "items": 13,
    "characters": 17,
    "creatures": 10,
    "locations": 7,
@@ -8959,7 +8943,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 5,
-   "state_changes": 10,
+   "state_changes": 29,
    "relations": 9,
    "plot_threads": 6
   },
@@ -8999,11 +8983,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15
+   "exact": 21
   },
   "stats": {
-   "density": 12.5,
-   "items": 7,
+   "density": 13.3,
+   "items": 8,
    "characters": 28,
    "creatures": 4,
    "locations": 13,
@@ -9012,7 +8996,7 @@
    "realms": 7,
    "concepts": 10,
    "events": 8,
-   "state_changes": 5,
+   "state_changes": 11,
    "relations": 10,
    "plot_threads": 7
   },
@@ -9031,10 +9015,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 7
+   "exact": 11
   },
   "stats": {
-   "density": 33.3,
+   "density": 36.4,
    "items": 1,
    "characters": 10,
    "creatures": 7,
@@ -9044,7 +9028,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 3,
-   "state_changes": 2,
+   "state_changes": 6,
    "relations": 5,
    "plot_threads": 3
   },
@@ -9063,25 +9047,25 @@
   "errors": [],
   "warns": [
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start",
-   "mật độ thấp 9.0/10KB"
+   "mật độ thấp 9.9/10KB"
   ],
   "quotes": {
-   "exact": 12,
+   "exact": 18,
    "rỗng_explicit": 2,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 9.0,
+   "density": 9.9,
    "items": 5,
    "characters": 13,
-   "creatures": 10,
+   "creatures": 11,
    "locations": 5,
    "factions": 4,
    "techniques": 1,
    "realms": 5,
    "concepts": 5,
    "events": 5,
-   "state_changes": 6,
+   "state_changes": 12,
    "relations": 9,
    "plot_threads": 5
   },
@@ -9100,13 +9084,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24,
+   "exact": 42,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.1,
-   "items": 5,
-   "characters": 18,
+   "density": 14.7,
+   "items": 7,
+   "characters": 19,
    "creatures": 9,
    "locations": 8,
    "factions": 4,
@@ -9114,7 +9098,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 10,
-   "state_changes": 9,
+   "state_changes": 27,
    "relations": 15,
    "plot_threads": 5
   },
@@ -9133,20 +9117,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 42
+   "exact": 65
   },
   "stats": {
-   "density": 17.7,
-   "items": 15,
+   "density": 20.8,
+   "items": 17,
    "characters": 16,
-   "creatures": 12,
+   "creatures": 14,
    "locations": 16,
    "factions": 7,
    "techniques": 4,
    "realms": 9,
    "concepts": 11,
    "events": 15,
-   "state_changes": 29,
+   "state_changes": 52,
    "relations": 13,
    "plot_threads": 7
   },
@@ -9167,13 +9151,13 @@
    "open_at_end nhưng chapter_end != 1240: ['Treo thưởng truy tìm tên Linh Tộc']"
   ],
   "quotes": {
-   "exact": 29,
+   "exact": 45,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 17.2,
+   "density": 19.2,
    "items": 15,
    "characters": 25,
    "creatures": 9,
@@ -9183,7 +9167,7 @@
    "realms": 10,
    "concepts": 4,
    "events": 10,
-   "state_changes": 18,
+   "state_changes": 34,
    "relations": 12,
    "plot_threads": 6
   },
@@ -9216,15 +9200,15 @@
    "open_at_start nhưng chapter_start != 1241: ['Hàn Lập thôn phệ Phệ Viêm']"
   ],
   "quotes": {
-   "exact": 29,
+   "exact": 54,
    "fuzzy": 1,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 14.6,
-   "items": 14,
-   "characters": 15,
+   "density": 17.9,
+   "items": 15,
+   "characters": 17,
    "creatures": 10,
    "locations": 7,
    "factions": 10,
@@ -9232,7 +9216,7 @@
    "realms": 9,
    "concepts": 4,
    "events": 5,
-   "state_changes": 17,
+   "state_changes": 42,
    "relations": 15,
    "plot_threads": 5
   },
@@ -9283,10 +9267,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 33
+   "exact": 58
   },
   "stats": {
-   "density": 15.9,
+   "density": 18.9,
    "items": 24,
    "characters": 16,
    "creatures": 8,
@@ -9296,7 +9280,7 @@
    "realms": 8,
    "concepts": 9,
    "events": 7,
-   "state_changes": 21,
+   "state_changes": 46,
    "relations": 12,
    "plot_threads": 4
   },
@@ -9315,12 +9299,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 40,
+   "exact": 48,
    "dài>15": 3
   },
   "stats": {
-   "density": 18.0,
-   "items": 21,
+   "density": 19.0,
+   "items": 22,
    "characters": 23,
    "creatures": 2,
    "locations": 18,
@@ -9329,7 +9313,7 @@
    "realms": 8,
    "concepts": 17,
    "events": 13,
-   "state_changes": 26,
+   "state_changes": 34,
    "relations": 14,
    "plot_threads": 6
   },
@@ -9348,20 +9332,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24
+   "exact": 49
   },
   "stats": {
-   "density": 13.9,
-   "items": 19,
+   "density": 17.1,
+   "items": 21,
    "characters": 12,
    "creatures": 9,
-   "locations": 13,
+   "locations": 14,
    "factions": 5,
    "techniques": 16,
    "realms": 6,
    "concepts": 7,
    "events": 7,
-   "state_changes": 16,
+   "state_changes": 41,
    "relations": 8,
    "plot_threads": 5
   },
@@ -9380,12 +9364,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
-   "dài>15": 2,
-   "rỗng_inferred": 1
+   "exact": 36,
+   "dài>15": 3,
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 15.6,
+   "density": 17.8,
    "items": 13,
    "characters": 16,
    "creatures": 8,
@@ -9395,7 +9379,7 @@
    "realms": 4,
    "concepts": 6,
    "events": 7,
-   "state_changes": 14,
+   "state_changes": 29,
    "relations": 9,
    "plot_threads": 4
   },
@@ -9416,14 +9400,14 @@
    "state_changes.entity không có mục: 3 (['linh thảo bảy tám ngàn năm', 'linh dược ba ngàn năm', 'linh dược năm ngàn năm'])"
   ],
   "quotes": {
-   "exact": 36,
+   "exact": 48,
    "dài>15": 2,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 15.5,
-   "items": 22,
+   "density": 17.0,
+   "items": 24,
    "characters": 13,
    "creatures": 1,
    "locations": 12,
@@ -9432,7 +9416,7 @@
    "realms": 8,
    "concepts": 9,
    "events": 8,
-   "state_changes": 22,
+   "state_changes": 34,
    "relations": 17,
    "plot_threads": 7
   },
@@ -9488,11 +9472,11 @@
    "open_at_end nhưng chapter_end != 1280: ['Lũng gia bày bẫy dụ Thiên Phượng Huyết Mạch']"
   ],
   "quotes": {
-   "exact": 24
+   "exact": 41
   },
   "stats": {
-   "density": 16.1,
-   "items": 26,
+   "density": 18.3,
+   "items": 29,
    "characters": 19,
    "creatures": 5,
    "locations": 14,
@@ -9501,7 +9485,7 @@
    "realms": 4,
    "concepts": 11,
    "events": 6,
-   "state_changes": 15,
+   "state_changes": 32,
    "relations": 9,
    "plot_threads": 6
   },
@@ -9520,11 +9504,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 29,
+   "exact": 40,
    "dài>15": 1
   },
   "stats": {
-   "density": 14.1,
+   "density": 15.3,
    "items": 20,
    "characters": 20,
    "creatures": 4,
@@ -9534,7 +9518,7 @@
    "realms": 2,
    "concepts": 7,
    "events": 8,
-   "state_changes": 15,
+   "state_changes": 26,
    "relations": 14,
    "plot_threads": 4
   },
@@ -9556,14 +9540,14 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 33,
+   "exact": 49,
    "none": 1,
    "sai_chương": 1,
    "dài>15": 2
   },
   "stats": {
-   "density": 15.5,
-   "items": 12,
+   "density": 17.8,
+   "items": 15,
    "characters": 25,
    "creatures": 2,
    "locations": 13,
@@ -9572,7 +9556,7 @@
    "realms": 4,
    "concepts": 6,
    "events": 8,
-   "state_changes": 19,
+   "state_changes": 35,
    "relations": 15,
    "plot_threads": 7
   },
@@ -9605,10 +9589,10 @@
    "open_at_start nhưng chapter_start != 1294: ['Diệt bầy quái điểu']"
   ],
   "quotes": {
-   "exact": 30
+   "exact": 38
   },
   "stats": {
-   "density": 16.5,
+   "density": 17.4,
    "items": 19,
    "characters": 16,
    "creatures": 9,
@@ -9618,7 +9602,7 @@
    "realms": 6,
    "concepts": 9,
    "events": 6,
-   "state_changes": 17,
+   "state_changes": 25,
    "relations": 13,
    "plot_threads": 6
   },
@@ -9639,11 +9623,12 @@
    "open_at_end nhưng chapter_end != 1305: ['Tiểu Hồng đánh hai tu sĩ phụ thể']"
   ],
   "quotes": {
-   "exact": 34,
-   "dài>15": 1
+   "exact": 53,
+   "dài>15": 1,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 18.4,
+   "density": 20.9,
    "items": 30,
    "characters": 10,
    "creatures": 13,
@@ -9653,7 +9638,7 @@
    "realms": 8,
    "concepts": 6,
    "events": 10,
-   "state_changes": 21,
+   "state_changes": 41,
    "relations": 13,
    "plot_threads": 6
   },
@@ -9672,11 +9657,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25,
+   "exact": 43,
    "dài>15": 1
   },
   "stats": {
-   "density": 15.4,
+   "density": 17.6,
    "items": 21,
    "characters": 13,
    "creatures": 12,
@@ -9686,7 +9671,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 10,
-   "state_changes": 14,
+   "state_changes": 32,
    "relations": 11,
    "plot_threads": 5
   },
@@ -9705,13 +9690,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 21,
+   "exact": 40,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.9,
-   "items": 12,
+   "density": 13.5,
+   "items": 14,
    "characters": 10,
    "creatures": 7,
    "locations": 3,
@@ -9720,7 +9706,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 5,
-   "state_changes": 12,
+   "state_changes": 32,
    "relations": 10,
    "plot_threads": 7
   },
@@ -9751,10 +9737,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 32
+   "exact": 46
   },
   "stats": {
-   "density": 16.9,
+   "density": 18.7,
    "items": 30,
    "characters": 9,
    "creatures": 10,
@@ -9764,7 +9750,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 15,
-   "state_changes": 20,
+   "state_changes": 34,
    "relations": 12,
    "plot_threads": 5
   },
@@ -9783,14 +9769,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 33,
+   "exact": 50,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 14.9,
-   "items": 22,
+   "density": 16.8,
+   "items": 23,
    "characters": 20,
    "creatures": 8,
    "locations": 10,
@@ -9799,7 +9785,7 @@
    "realms": 6,
    "concepts": 7,
    "events": 7,
-   "state_changes": 20,
+   "state_changes": 37,
    "relations": 14,
    "plot_threads": 5
   },
@@ -9830,11 +9816,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 28,
-   "dài>15": 1
+   "exact": 50,
+   "dài>15": 1,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 13.4,
+   "density": 16.0,
    "items": 17,
    "characters": 17,
    "creatures": 11,
@@ -9844,7 +9831,7 @@
    "realms": 7,
    "concepts": 5,
    "events": 12,
-   "state_changes": 18,
+   "state_changes": 41,
    "relations": 10,
    "plot_threads": 4
   },
@@ -9865,12 +9852,12 @@
    "vừa characters vừa creatures: ['ngư yêu bụng sinh tứ chi', 'tam thủ thanh hoa cự mãng', 'vương bát trư yêu', 'yêu vật nửa người nửa mực']"
   ],
   "quotes": {
-   "exact": 21,
+   "exact": 42,
    "dài>15": 1
   },
   "stats": {
-   "density": 15.2,
-   "items": 29,
+   "density": 17.7,
+   "items": 30,
    "characters": 17,
    "creatures": 14,
    "locations": 11,
@@ -9879,7 +9866,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 14,
-   "state_changes": 14,
+   "state_changes": 35,
    "relations": 7,
    "plot_threads": 7
   },
@@ -9898,16 +9885,17 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 23,
+   "exact": 34,
    "dài>15": 2,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1,
    "fuzzy": 1
   },
   "stats": {
-   "density": 12.3,
-   "items": 14,
-   "characters": 13,
+   "density": 14.1,
+   "items": 16,
+   "characters": 14,
    "creatures": 4,
    "locations": 10,
    "factions": 6,
@@ -9915,7 +9903,7 @@
    "realms": 6,
    "concepts": 2,
    "events": 6,
-   "state_changes": 15,
+   "state_changes": 27,
    "relations": 10,
    "plot_threads": 7
   },
@@ -9955,11 +9943,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 37,
+   "exact": 47,
    "dài>15": 2
   },
   "stats": {
-   "density": 16.1,
+   "density": 17.2,
    "items": 18,
    "characters": 18,
    "creatures": 6,
@@ -9969,7 +9957,7 @@
    "realms": 8,
    "concepts": 8,
    "events": 11,
-   "state_changes": 22,
+   "state_changes": 32,
    "relations": 15,
    "plot_threads": 6
   },
@@ -9988,11 +9976,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 30,
+   "exact": 39,
    "dài>15": 2
   },
   "stats": {
-   "density": 17.7,
+   "density": 18.8,
    "items": 25,
    "characters": 22,
    "creatures": 6,
@@ -10002,7 +9990,7 @@
    "realms": 7,
    "concepts": 10,
    "events": 17,
-   "state_changes": 17,
+   "state_changes": 26,
    "relations": 13,
    "plot_threads": 9
   },
@@ -10021,10 +10009,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 30
+   "exact": 47
   },
   "stats": {
-   "density": 13.4,
+   "density": 15.4,
    "items": 20,
    "characters": 8,
    "creatures": 5,
@@ -10034,7 +10022,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 9,
-   "state_changes": 22,
+   "state_changes": 39,
    "relations": 8,
    "plot_threads": 5
   },
@@ -10053,10 +10041,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24
+   "exact": 50
   },
   "stats": {
-   "density": 16.3,
+   "density": 19.3,
    "items": 12,
    "characters": 33,
    "creatures": 5,
@@ -10066,7 +10054,7 @@
    "realms": 7,
    "concepts": 8,
    "events": 12,
-   "state_changes": 14,
+   "state_changes": 40,
    "relations": 10,
    "plot_threads": 6
   },
@@ -10085,13 +10073,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25,
+   "exact": 36,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 12.6,
-   "items": 6,
+   "density": 14.1,
+   "items": 7,
    "characters": 16,
    "creatures": 4,
    "locations": 9,
@@ -10100,7 +10088,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 9,
-   "state_changes": 9,
+   "state_changes": 20,
    "relations": 17,
    "plot_threads": 6
   },
@@ -10134,13 +10122,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 36,
+   "exact": 45,
    "dài>15": 1,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 16.2,
+   "density": 17.2,
    "items": 15,
    "characters": 26,
    "creatures": 11,
@@ -10150,7 +10138,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 11,
-   "state_changes": 18,
+   "state_changes": 27,
    "relations": 21,
    "plot_threads": 8
   },
@@ -10207,13 +10195,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 32,
+   "exact": 41,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.6,
-   "items": 14,
+   "density": 14.8,
+   "items": 15,
    "characters": 12,
    "creatures": 13,
    "locations": 7,
@@ -10222,7 +10210,7 @@
    "realms": 8,
    "concepts": 6,
    "events": 7,
-   "state_changes": 16,
+   "state_changes": 25,
    "relations": 17,
    "plot_threads": 6
   },
@@ -10253,10 +10241,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 31
+   "exact": 46,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 15.1,
+   "density": 16.9,
    "items": 15,
    "characters": 18,
    "creatures": 7,
@@ -10266,7 +10255,7 @@
    "realms": 7,
    "concepts": 8,
    "events": 12,
-   "state_changes": 21,
+   "state_changes": 37,
    "relations": 10,
    "plot_threads": 7
   },
@@ -10287,13 +10276,13 @@
    "open_at_end nhưng chapter_end != 1405: ['Mộc Thanh ra lệnh Hàn Lập học khu lôi chi đạo']"
   ],
   "quotes": {
-   "exact": 22,
+   "exact": 35,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 13.9,
-   "items": 22,
+   "density": 15.8,
+   "items": 25,
    "characters": 11,
    "creatures": 3,
    "locations": 14,
@@ -10302,7 +10291,7 @@
    "realms": 8,
    "concepts": 9,
    "events": 7,
-   "state_changes": 14,
+   "state_changes": 27,
    "relations": 10,
    "plot_threads": 7
   },
@@ -10346,13 +10335,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 29,
+   "exact": 47,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 13.1,
-   "items": 9,
+   "density": 15.3,
+   "items": 10,
    "characters": 14,
    "creatures": 3,
    "locations": 13,
@@ -10361,7 +10350,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 8,
-   "state_changes": 16,
+   "state_changes": 34,
    "relations": 15,
    "plot_threads": 9
   },
@@ -10403,20 +10392,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 12
+   "exact": 22
   },
   "stats": {
-   "density": 11.2,
+   "density": 12.5,
    "items": 14,
    "characters": 11,
    "creatures": 15,
-   "locations": 9,
+   "locations": 10,
    "factions": 2,
    "techniques": 5,
    "realms": 7,
    "concepts": 3,
    "events": 9,
-   "state_changes": 8,
+   "state_changes": 18,
    "relations": 4,
    "plot_threads": 4
   },
@@ -10437,12 +10426,12 @@
    "state_changes.entity không có mục: 1 (['khôi lỗi bốn gã'])"
   ],
   "quotes": {
-   "exact": 15,
+   "exact": 36,
    "none": 4,
    "sai_chương": 4
   },
   "stats": {
-   "density": 11.5,
+   "density": 14.1,
    "items": 13,
    "characters": 16,
    "creatures": 9,
@@ -10452,7 +10441,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 9,
-   "state_changes": 11,
+   "state_changes": 32,
    "relations": 8,
    "plot_threads": 5
   },
@@ -10516,20 +10505,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 23
+   "exact": 36
   },
   "stats": {
-   "density": 11.0,
+   "density": 12.7,
    "items": 15,
    "characters": 15,
-   "creatures": 4,
+   "creatures": 5,
    "locations": 6,
    "factions": 1,
    "techniques": 8,
    "realms": 3,
    "concepts": 5,
    "events": 9,
-   "state_changes": 16,
+   "state_changes": 29,
    "relations": 7,
    "plot_threads": 4
   },
@@ -10548,11 +10537,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 26,
+   "exact": 53,
    "fuzzy": 3
   },
   "stats": {
-   "density": 12.4,
+   "density": 15.6,
    "items": 20,
    "characters": 14,
    "creatures": 9,
@@ -10562,7 +10551,7 @@
    "realms": 2,
    "concepts": 2,
    "events": 7,
-   "state_changes": 21,
+   "state_changes": 48,
    "relations": 8,
    "plot_threads": 5
   },
@@ -10612,11 +10601,11 @@
    "open_at_end nhưng chapter_end != 1442: ['Hỗn chiến cung điện ngầm']"
   ],
   "quotes": {
-   "exact": 28
+   "exact": 38
   },
   "stats": {
-   "density": 10.7,
-   "items": 9,
+   "density": 12.0,
+   "items": 10,
    "characters": 8,
    "creatures": 9,
    "locations": 7,
@@ -10625,7 +10614,7 @@
    "realms": 2,
    "concepts": 4,
    "events": 7,
-   "state_changes": 18,
+   "state_changes": 28,
    "relations": 10,
    "plot_threads": 5
   },
@@ -10643,15 +10632,15 @@
   "lot": "1443-1448",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 1 (['bản thể linh mộc'])"
+   "state_changes.entity không có mục: 2 (['bản thể linh mộc', 'bản thể linh mộc'])"
   ],
   "quotes": {
-   "exact": 23,
+   "exact": 45,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.5,
+   "density": 16.1,
    "items": 19,
    "characters": 11,
    "creatures": 6,
@@ -10661,7 +10650,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 10,
-   "state_changes": 16,
+   "state_changes": 38,
    "relations": 8,
    "plot_threads": 5
   },
@@ -10692,13 +10681,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 14,
+   "exact": 29,
    "none": 1,
    "sai_chương": 1,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 11.3,
+   "density": 13.1,
    "items": 17,
    "characters": 11,
    "creatures": 4,
@@ -10708,7 +10697,7 @@
    "realms": 8,
    "concepts": 5,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 6,
    "plot_threads": 7
   },
@@ -10739,11 +10728,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16
+   "exact": 28
   },
   "stats": {
-   "density": 15.8,
-   "items": 33,
+   "density": 17.5,
+   "items": 35,
    "characters": 16,
    "creatures": 8,
    "locations": 13,
@@ -10752,7 +10741,7 @@
    "realms": 8,
    "concepts": 4,
    "events": 10,
-   "state_changes": 9,
+   "state_changes": 21,
    "relations": 7,
    "plot_threads": 6
   },
@@ -10769,15 +10758,13 @@
  {
   "lot": "1461-1466",
   "errors": [],
-  "warns": [
-   "relations source/target không có mục: 1 (['tứ yêu'])"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 20
+   "exact": 37
   },
   "stats": {
-   "density": 13.5,
-   "items": 24,
+   "density": 15.7,
+   "items": 25,
    "characters": 6,
    "creatures": 12,
    "locations": 12,
@@ -10786,7 +10773,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 9,
-   "state_changes": 13,
+   "state_changes": 30,
    "relations": 7,
    "plot_threads": 4
   },
@@ -10807,10 +10794,10 @@
    "open_at_end nhưng chapter_end != 1473: ['Hai dị tộc đại chiến cốt điểu chín đầu']"
   ],
   "quotes": {
-   "exact": 32
+   "exact": 56
   },
   "stats": {
-   "density": 14.1,
+   "density": 16.8,
    "items": 20,
    "characters": 10,
    "creatures": 6,
@@ -10820,7 +10807,7 @@
    "realms": 2,
    "concepts": 6,
    "events": 12,
-   "state_changes": 22,
+   "state_changes": 46,
    "relations": 10,
    "plot_threads": 5
   },
@@ -10842,12 +10829,12 @@
    "vừa characters vừa creatures: ['đề hồn']"
   ],
   "quotes": {
-   "exact": 18,
+   "exact": 33,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.4,
+   "density": 12.3,
    "items": 13,
    "characters": 8,
    "creatures": 7,
@@ -10857,7 +10844,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 26,
    "relations": 8,
    "plot_threads": 4
   },
@@ -10888,11 +10875,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 34,
+   "exact": 43,
    "dài>15": 1
   },
   "stats": {
-   "density": 13.7,
+   "density": 14.7,
    "items": 15,
    "characters": 12,
    "creatures": 7,
@@ -10902,7 +10889,7 @@
    "realms": 8,
    "concepts": 3,
    "events": 16,
-   "state_changes": 21,
+   "state_changes": 30,
    "relations": 13,
    "plot_threads": 7
   },
@@ -10921,12 +10908,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 29,
    "dài>15": 1
   },
   "stats": {
-   "density": 10.6,
-   "items": 12,
+   "density": 11.9,
+   "items": 14,
    "characters": 11,
    "creatures": 5,
    "locations": 8,
@@ -10935,7 +10922,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 8,
-   "state_changes": 14,
+   "state_changes": 23,
    "relations": 6,
    "plot_threads": 5
   },
@@ -10954,11 +10941,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19
+   "exact": 31
   },
   "stats": {
-   "density": 11.3,
-   "items": 16,
+   "density": 12.8,
+   "items": 17,
    "characters": 9,
    "creatures": 8,
    "locations": 9,
@@ -10967,7 +10954,7 @@
    "realms": 8,
    "concepts": 6,
    "events": 6,
-   "state_changes": 12,
+   "state_changes": 24,
    "relations": 7,
    "plot_threads": 5
   },
@@ -10986,14 +10973,15 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 33,
    "dài>15": 1,
    "fuzzy": 1,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 12.3,
+   "density": 14.2,
    "items": 16,
    "characters": 14,
    "creatures": 6,
@@ -11003,7 +10991,7 @@
    "realms": 5,
    "concepts": 3,
    "events": 8,
-   "state_changes": 13,
+   "state_changes": 28,
    "relations": 8,
    "plot_threads": 4
   },
@@ -11043,11 +11031,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18,
+   "exact": 33,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.3,
+   "density": 14.0,
    "items": 20,
    "characters": 12,
    "creatures": 6,
@@ -11057,7 +11045,7 @@
    "realms": 9,
    "concepts": 4,
    "events": 11,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 8,
    "plot_threads": 5
   },
@@ -11076,10 +11064,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25
+   "exact": 40
   },
   "stats": {
-   "density": 15.1,
+   "density": 16.8,
    "items": 25,
    "characters": 13,
    "creatures": 11,
@@ -11089,7 +11077,7 @@
    "realms": 9,
    "concepts": 5,
    "events": 11,
-   "state_changes": 16,
+   "state_changes": 31,
    "relations": 9,
    "plot_threads": 7
   },
@@ -11110,10 +11098,10 @@
    "vừa characters vừa creatures: ['băng phượng']"
   ],
   "quotes": {
-   "exact": 25
+   "exact": 33
   },
   "stats": {
-   "density": 14.7,
+   "density": 15.6,
    "items": 19,
    "characters": 13,
    "creatures": 6,
@@ -11123,7 +11111,7 @@
    "realms": 8,
    "concepts": 8,
    "events": 9,
-   "state_changes": 14,
+   "state_changes": 22,
    "relations": 11,
    "plot_threads": 6
   },
@@ -11142,11 +11130,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22
+   "exact": 34,
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 14.0,
-   "items": 19,
+   "density": 15.6,
+   "items": 20,
    "characters": 17,
    "creatures": 3,
    "locations": 15,
@@ -11155,7 +11144,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 11,
-   "state_changes": 12,
+   "state_changes": 26,
    "relations": 10,
    "plot_threads": 8
   },
@@ -11174,10 +11163,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16
+   "exact": 25
   },
   "stats": {
-   "density": 12.6,
+   "density": 13.7,
    "items": 16,
    "characters": 24,
    "creatures": 2,
@@ -11187,7 +11176,7 @@
    "realms": 10,
    "concepts": 4,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 19,
    "relations": 6,
    "plot_threads": 5
   },
@@ -11209,13 +11198,13 @@
    "vừa characters vừa creatures: ['tử sắc tiểu thú']"
   ],
   "quotes": {
-   "exact": 35,
+   "exact": 47,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 17.4,
-   "items": 17,
+   "density": 19.0,
+   "items": 18,
    "characters": 25,
    "creatures": 8,
    "locations": 10,
@@ -11224,7 +11213,7 @@
    "realms": 6,
    "concepts": 6,
    "events": 14,
-   "state_changes": 23,
+   "state_changes": 35,
    "relations": 14,
    "plot_threads": 6
   },
@@ -11268,12 +11257,12 @@
    "vừa characters vừa creatures: ['kỳ ảnh']"
   ],
   "quotes": {
-   "exact": 19,
+   "exact": 35,
    "dài>15": 1
   },
   "stats": {
-   "density": 14.6,
-   "items": 22,
+   "density": 17.0,
+   "items": 23,
    "characters": 17,
    "creatures": 6,
    "locations": 9,
@@ -11282,7 +11271,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 11,
-   "state_changes": 12,
+   "state_changes": 28,
    "relations": 7,
    "plot_threads": 7
   },
@@ -11301,11 +11290,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20
+   "exact": 39
   },
   "stats": {
-   "density": 14.9,
-   "items": 14,
+   "density": 17.4,
+   "items": 16,
    "characters": 23,
    "creatures": 8,
    "locations": 10,
@@ -11314,7 +11303,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 15,
-   "state_changes": 11,
+   "state_changes": 30,
    "relations": 9,
    "plot_threads": 6
   },
@@ -11332,15 +11321,15 @@
   "lot": "1554-1559",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 1 (['bốn ma cầm'])"
+   "state_changes.entity không có mục: 2 (['bốn ma cầm', 'bốn ma cầm'])"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 27,
    "dài>15": 7
   },
   "stats": {
-   "density": 15.1,
-   "items": 26,
+   "density": 16.3,
+   "items": 27,
    "characters": 21,
    "creatures": 18,
    "locations": 9,
@@ -11349,7 +11338,7 @@
    "realms": 5,
    "concepts": 2,
    "events": 12,
-   "state_changes": 10,
+   "state_changes": 20,
    "relations": 7,
    "plot_threads": 5
   },
@@ -11370,10 +11359,10 @@
    "tóm tắt <130 ký tự ở seq [1561, 1562, 1565]"
   ],
   "quotes": {
-   "exact": 23
+   "exact": 47
   },
   "stats": {
-   "density": 13.2,
+   "density": 16.0,
    "items": 26,
    "characters": 11,
    "creatures": 10,
@@ -11383,7 +11372,7 @@
    "realms": 3,
    "concepts": 2,
    "events": 9,
-   "state_changes": 16,
+   "state_changes": 40,
    "relations": 7,
    "plot_threads": 5
   },
@@ -11404,11 +11393,11 @@
    "vừa characters vừa creatures: ['ma viên']"
   ],
   "quotes": {
-   "exact": 11
+   "exact": 30
   },
   "stats": {
-   "density": 11.5,
-   "items": 24,
+   "density": 13.9,
+   "items": 25,
    "characters": 7,
    "creatures": 7,
    "locations": 7,
@@ -11417,7 +11406,7 @@
    "realms": 8,
    "concepts": 5,
    "events": 6,
-   "state_changes": 9,
+   "state_changes": 28,
    "relations": 2,
    "plot_threads": 3
   },
@@ -11439,13 +11428,13 @@
    "vừa characters vừa creatures: ['huyệt linh']"
   ],
   "quotes": {
-   "exact": 26,
+   "exact": 39,
    "dài>15": 1,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 14.8,
+   "density": 16.4,
    "items": 14,
    "characters": 15,
    "creatures": 10,
@@ -11455,7 +11444,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 14,
-   "state_changes": 16,
+   "state_changes": 29,
    "relations": 12,
    "plot_threads": 7
   },
@@ -11495,13 +11484,15 @@
  {
   "lot": "1578-1583",
   "errors": [],
-  "warns": [],
+  "warns": [
+   "enum lạ: {\"state_changes.entity_type='technique'\": 1}"
+  ],
   "quotes": {
-   "exact": 17
+   "exact": 39
   },
   "stats": {
-   "density": 14.7,
-   "items": 21,
+   "density": 17.5,
+   "items": 22,
    "characters": 10,
    "creatures": 18,
    "locations": 8,
@@ -11510,7 +11501,7 @@
    "realms": 6,
    "concepts": 2,
    "events": 18,
-   "state_changes": 11,
+   "state_changes": 33,
    "relations": 6,
    "plot_threads": 6
   },
@@ -11530,10 +11521,10 @@
   "warns": [],
   "quotes": {
    "dài>15": 6,
-   "exact": 28
+   "exact": 39
   },
   "stats": {
-   "density": 13.7,
+   "density": 15.0,
    "items": 28,
    "characters": 16,
    "creatures": 5,
@@ -11543,7 +11534,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 13,
-   "state_changes": 18,
+   "state_changes": 29,
    "relations": 10,
    "plot_threads": 7
   },
@@ -11564,11 +11555,11 @@
    "open_at_end nhưng chapter_end != 1595: ['Kỳ ảnh hé lộ thượng cổ di tích']"
   ],
   "quotes": {
-   "exact": 20
+   "exact": 46
   },
   "stats": {
-   "density": 17.6,
-   "items": 34,
+   "density": 20.6,
+   "items": 35,
    "characters": 15,
    "creatures": 11,
    "locations": 13,
@@ -11577,7 +11568,7 @@
    "realms": 10,
    "concepts": 9,
    "events": 15,
-   "state_changes": 13,
+   "state_changes": 39,
    "relations": 7,
    "plot_threads": 8
   },
@@ -11598,11 +11589,11 @@
    "tóm tắt <130 ký tự ở seq [1597, 1598, 1600]"
   ],
   "quotes": {
-   "exact": 24,
+   "exact": 55,
    "dài>15": 1
   },
   "stats": {
-   "density": 14.9,
+   "density": 18.7,
    "items": 25,
    "characters": 13,
    "creatures": 8,
@@ -11612,7 +11603,7 @@
    "realms": 6,
    "concepts": 2,
    "events": 13,
-   "state_changes": 16,
+   "state_changes": 47,
    "relations": 8,
    "plot_threads": 5
   },
@@ -11634,14 +11625,14 @@
    "state_changes.entity không có mục: 2 (['túi tinh thạch (500 vạn)', 'ngọc phiến bí thuật'])"
   ],
   "quotes": {
-   "exact": 26,
+   "exact": 45,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 15.9,
-   "items": 20,
-   "characters": 22,
+   "density": 18.6,
+   "items": 24,
+   "characters": 23,
    "creatures": 6,
    "locations": 13,
    "factions": 10,
@@ -11649,7 +11640,7 @@
    "realms": 11,
    "concepts": 5,
    "events": 11,
-   "state_changes": 16,
+   "state_changes": 35,
    "relations": 11,
    "plot_threads": 6
   },
@@ -11683,12 +11674,12 @@
    "open_at_start nhưng chapter_start != 1608: ['Trấn Hải Viên giao tranh cự điểu']"
   ],
   "quotes": {
-   "exact": 25,
+   "exact": 39,
    "fuzzy": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.9,
+   "density": 14.5,
    "items": 11,
    "characters": 16,
    "creatures": 9,
@@ -11698,7 +11689,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 12,
-   "state_changes": 17,
+   "state_changes": 31,
    "relations": 10,
    "plot_threads": 6
   },
@@ -11740,12 +11731,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 21,
+   "exact": 32,
    "dài>15": 1
   },
   "stats": {
-   "density": 13.6,
-   "items": 17,
+   "density": 15.2,
+   "items": 19,
    "characters": 14,
    "creatures": 10,
    "locations": 10,
@@ -11754,7 +11745,7 @@
    "realms": 1,
    "concepts": 2,
    "events": 18,
-   "state_changes": 14,
+   "state_changes": 25,
    "relations": 7,
    "plot_threads": 4
   },
@@ -11773,12 +11764,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 34,
    "dài>15": 1
   },
   "stats": {
-   "density": 14.4,
-   "items": 27,
+   "density": 15.8,
+   "items": 28,
    "characters": 10,
    "creatures": 13,
    "locations": 9,
@@ -11787,7 +11778,7 @@
    "realms": 9,
    "concepts": 5,
    "events": 11,
-   "state_changes": 13,
+   "state_changes": 25,
    "relations": 9,
    "plot_threads": 5
   },
@@ -11806,12 +11797,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24,
+   "exact": 55,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.4,
+   "density": 17.1,
    "items": 25,
    "characters": 11,
    "creatures": 8,
@@ -11821,7 +11813,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 15,
-   "state_changes": 18,
+   "state_changes": 50,
    "relations": 7,
    "plot_threads": 5
   },
@@ -11854,11 +11846,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 37,
    "dài>15": 4
   },
   "stats": {
-   "density": 12.0,
+   "density": 13.6,
    "items": 26,
    "characters": 8,
    "creatures": 0,
@@ -11868,7 +11860,7 @@
    "realms": 2,
    "concepts": 5,
    "events": 13,
-   "state_changes": 16,
+   "state_changes": 31,
    "relations": 6,
    "plot_threads": 6
   },
@@ -11889,11 +11881,12 @@
    "state_changes.entity không có mục: 3 (['linh thụ', 'kỳ hoa trắng', 'kỳ hoa ngũ sắc'])"
   ],
   "quotes": {
-   "exact": 28
+   "exact": 42,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 11.9,
-   "items": 28,
+   "density": 14.0,
+   "items": 31,
    "characters": 6,
    "creatures": 4,
    "locations": 11,
@@ -11902,7 +11895,7 @@
    "realms": 1,
    "concepts": 2,
    "events": 12,
-   "state_changes": 22,
+   "state_changes": 37,
    "relations": 6,
    "plot_threads": 4
   },
@@ -11921,11 +11914,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 21
+   "exact": 35
   },
   "stats": {
-   "density": 11.3,
-   "items": 30,
+   "density": 13.4,
+   "items": 34,
    "characters": 7,
    "creatures": 2,
    "locations": 10,
@@ -11934,7 +11927,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 12,
-   "state_changes": 15,
+   "state_changes": 29,
    "relations": 6,
    "plot_threads": 4
   },
@@ -11951,16 +11944,14 @@
  {
   "lot": "1652-1657",
   "errors": [],
-  "warns": [
-   "mật độ thấp 10.0/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 23,
+   "exact": 43,
    "dài>15": 1
   },
   "stats": {
-   "density": 10.0,
-   "items": 21,
+   "density": 12.6,
+   "items": 24,
    "characters": 5,
    "creatures": 3,
    "locations": 7,
@@ -11969,7 +11960,7 @@
    "realms": 4,
    "concepts": 0,
    "events": 10,
-   "state_changes": 20,
+   "state_changes": 40,
    "relations": 3,
    "plot_threads": 3
   },
@@ -11990,11 +11981,11 @@
    "state_changes.entity không có mục: 1 (['mảnh vụn khôi lỗi'])"
   ],
   "quotes": {
-   "exact": 17
+   "exact": 29
   },
   "stats": {
-   "density": 10.7,
-   "items": 21,
+   "density": 12.1,
+   "items": 22,
    "characters": 11,
    "creatures": 8,
    "locations": 5,
@@ -12003,7 +11994,7 @@
    "realms": 5,
    "concepts": 3,
    "events": 6,
-   "state_changes": 12,
+   "state_changes": 24,
    "relations": 5,
    "plot_threads": 5
   },
@@ -12024,12 +12015,12 @@
    "state_changes.entity không có mục: 1 (['ngọn núi xám'])"
   ],
   "quotes": {
-   "exact": 19,
+   "exact": 35,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 12.2,
+   "density": 13.9,
    "items": 32,
    "characters": 10,
    "creatures": 6,
@@ -12039,7 +12030,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 9,
-   "state_changes": 13,
+   "state_changes": 29,
    "relations": 7,
    "plot_threads": 6
   },
@@ -12069,15 +12060,15 @@
   "lot": "1670-1675",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 1 (['ngọc giản bản đồ mật động'])",
-   "mật độ thấp 9.0/10KB"
+   "state_changes.entity không có mục: 1 (['ngọc giản bản đồ mật động'])"
   ],
   "quotes": {
-   "exact": 23
+   "exact": 38,
+   "rỗng_inferred": 3
   },
   "stats": {
-   "density": 9.0,
-   "items": 11,
+   "density": 11.6,
+   "items": 16,
    "characters": 15,
    "creatures": 3,
    "locations": 6,
@@ -12086,7 +12077,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 8,
-   "state_changes": 15,
+   "state_changes": 33,
    "relations": 8,
    "plot_threads": 4
   },
@@ -12107,10 +12098,10 @@
    "vừa characters vừa creatures: ['ám thú vương']"
   ],
   "quotes": {
-   "exact": 27
+   "exact": 51
   },
   "stats": {
-   "density": 16.5,
+   "density": 19.2,
    "items": 25,
    "characters": 21,
    "creatures": 7,
@@ -12120,7 +12111,7 @@
    "realms": 8,
    "concepts": 7,
    "events": 12,
-   "state_changes": 16,
+   "state_changes": 40,
    "relations": 11,
    "plot_threads": 6
   },
@@ -12139,11 +12130,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22
+   "exact": 30,
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 13.2,
-   "items": 21,
+   "density": 14.8,
+   "items": 24,
    "characters": 17,
    "creatures": 2,
    "locations": 13,
@@ -12152,7 +12144,7 @@
    "realms": 5,
    "concepts": 2,
    "events": 7,
-   "state_changes": 15,
+   "state_changes": 25,
    "relations": 7,
    "plot_threads": 3
   },
@@ -12171,12 +12163,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22
+   "exact": 39
   },
   "stats": {
-   "density": 16.2,
-   "items": 20,
-   "characters": 22,
+   "density": 18.6,
+   "items": 21,
+   "characters": 23,
    "creatures": 6,
    "locations": 12,
    "factions": 11,
@@ -12184,7 +12176,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 9,
-   "state_changes": 11,
+   "state_changes": 28,
    "relations": 11,
    "plot_threads": 7
   },
@@ -12203,11 +12195,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 11
+   "exact": 21
   },
   "stats": {
-   "density": 15.2,
-   "items": 25,
+   "density": 16.6,
+   "items": 26,
    "characters": 15,
    "creatures": 6,
    "locations": 14,
@@ -12216,7 +12208,7 @@
    "realms": 5,
    "concepts": 9,
    "events": 9,
-   "state_changes": 5,
+   "state_changes": 15,
    "relations": 6,
    "plot_threads": 6
   },
@@ -12235,11 +12227,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 32
+   "exact": 46
   },
   "stats": {
-   "density": 16.0,
-   "items": 18,
+   "density": 17.6,
+   "items": 19,
    "characters": 23,
    "creatures": 3,
    "locations": 18,
@@ -12248,7 +12240,7 @@
    "realms": 8,
    "concepts": 6,
    "events": 8,
-   "state_changes": 17,
+   "state_changes": 31,
    "relations": 15,
    "plot_threads": 10
   },
@@ -12267,12 +12259,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15,
+   "exact": 36,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 13.4,
-   "items": 13,
+   "density": 16.4,
+   "items": 16,
    "characters": 22,
    "creatures": 0,
    "locations": 20,
@@ -12281,7 +12273,7 @@
    "realms": 8,
    "concepts": 3,
    "events": 6,
-   "state_changes": 9,
+   "state_changes": 30,
    "relations": 7,
    "plot_threads": 4
   },
@@ -12302,11 +12294,12 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 21,
-   "dài>15": 1
+   "exact": 37,
+   "dài>15": 1,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 12.8,
+   "density": 14.7,
    "items": 20,
    "characters": 16,
    "creatures": 2,
@@ -12316,7 +12309,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 7,
-   "state_changes": 11,
+   "state_changes": 28,
    "relations": 10,
    "plot_threads": 5
   },
@@ -12337,22 +12330,22 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 32,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.7,
+   "density": 14.7,
    "items": 19,
    "characters": 15,
    "creatures": 4,
-   "locations": 8,
+   "locations": 9,
    "factions": 5,
    "techniques": 5,
    "realms": 7,
    "concepts": 6,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 26,
    "relations": 8,
    "plot_threads": 5
   },
@@ -12394,14 +12387,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 30,
    "none": 2,
    "sai_chương": 3,
    "fuzzy": 1
   },
   "stats": {
-   "density": 11.4,
-   "items": 10,
+   "density": 12.7,
+   "items": 12,
    "characters": 19,
    "creatures": 1,
    "locations": 11,
@@ -12410,7 +12403,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 8,
-   "state_changes": 13,
+   "state_changes": 23,
    "relations": 10,
    "plot_threads": 7
   },
@@ -12465,11 +12458,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 26
+   "exact": 41,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 15.1,
-   "items": 16,
+   "density": 17.1,
+   "items": 18,
    "characters": 25,
    "creatures": 4,
    "locations": 17,
@@ -12478,7 +12472,7 @@
    "realms": 8,
    "concepts": 7,
    "events": 7,
-   "state_changes": 11,
+   "state_changes": 27,
    "relations": 15,
    "plot_threads": 7
   },
@@ -12497,10 +12491,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16
+   "exact": 34
   },
   "stats": {
-   "density": 14.3,
+   "density": 16.3,
    "items": 20,
    "characters": 28,
    "creatures": 4,
@@ -12510,7 +12504,7 @@
    "realms": 6,
    "concepts": 10,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 25,
    "relations": 9,
    "plot_threads": 6
   },
@@ -12529,10 +12523,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 23
+   "exact": 52
   },
   "stats": {
-   "density": 12.9,
+   "density": 16.1,
    "items": 16,
    "characters": 20,
    "creatures": 5,
@@ -12542,7 +12536,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 9,
-   "state_changes": 13,
+   "state_changes": 42,
    "relations": 10,
    "plot_threads": 5
   },
@@ -12562,13 +12556,14 @@
   "warns": [],
   "quotes": {
    "dài>15": 1,
-   "exact": 24,
+   "exact": 50,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 14.9,
-   "items": 16,
+   "density": 18.2,
+   "items": 17,
    "characters": 24,
    "creatures": 3,
    "locations": 13,
@@ -12577,7 +12572,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 12,
-   "state_changes": 15,
+   "state_changes": 42,
    "relations": 10,
    "plot_threads": 7
   },
@@ -12610,11 +12605,11 @@
    "state_changes.entity không có mục: 1 (['bảy nữ tu đỉnh lô'])"
   ],
   "quotes": {
-   "exact": 15
+   "exact": 20
   },
   "stats": {
-   "density": 13.8,
-   "items": 39,
+   "density": 14.8,
+   "items": 42,
    "characters": 17,
    "creatures": 6,
    "locations": 7,
@@ -12623,7 +12618,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 5,
-   "state_changes": 12,
+   "state_changes": 17,
    "relations": 3,
    "plot_threads": 5
   },
@@ -12642,13 +12637,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 36,
+   "exact": 50,
+   "rỗng_inferred": 2,
    "none": 1,
    "sai_chương": 2,
    "fuzzy": 1
   },
   "stats": {
-   "density": 19.2,
+   "density": 21.0,
    "items": 31,
    "characters": 32,
    "creatures": 3,
@@ -12658,7 +12654,7 @@
    "realms": 6,
    "concepts": 8,
    "events": 10,
-   "state_changes": 23,
+   "state_changes": 39,
    "relations": 15,
    "plot_threads": 7
   },
@@ -12702,11 +12698,11 @@
   "warns": [],
   "quotes": {
    "dài>15": 1,
-   "exact": 17
+   "exact": 32
   },
   "stats": {
-   "density": 10.5,
-   "items": 14,
+   "density": 12.3,
+   "items": 15,
    "characters": 15,
    "creatures": 1,
    "locations": 3,
@@ -12715,7 +12711,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 12,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 7,
    "plot_threads": 4
   },
@@ -12734,13 +12730,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 32,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 15.0,
-   "items": 12,
+   "density": 16.8,
+   "items": 14,
    "characters": 26,
    "creatures": 0,
    "locations": 15,
@@ -12749,7 +12745,7 @@
    "realms": 8,
    "concepts": 6,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 22,
    "relations": 11,
    "plot_threads": 5
   },
@@ -12784,10 +12780,10 @@
    "open_at_end nhưng chapter_end != 1778: ['Phi Linh nhân gặp Ngân triều']"
   ],
   "quotes": {
-   "exact": 18
+   "exact": 39
   },
   "stats": {
-   "density": 16.7,
+   "density": 19.2,
    "items": 25,
    "characters": 23,
    "creatures": 8,
@@ -12797,7 +12793,7 @@
    "realms": 11,
    "concepts": 6,
    "events": 10,
-   "state_changes": 12,
+   "state_changes": 33,
    "relations": 6,
    "plot_threads": 4
   },
@@ -12820,12 +12816,12 @@
    "ends_mid_scene=true nhưng không sự kiện nào open_at_end"
   ],
   "quotes": {
-   "exact": 15
+   "exact": 29
   },
   "stats": {
-   "density": 13.5,
+   "density": 15.7,
    "items": 13,
-   "characters": 17,
+   "characters": 19,
    "creatures": 6,
    "locations": 15,
    "factions": 6,
@@ -12833,7 +12829,7 @@
    "realms": 6,
    "concepts": 3,
    "events": 7,
-   "state_changes": 10,
+   "state_changes": 24,
    "relations": 5,
    "plot_threads": 3
   },
@@ -12854,11 +12850,11 @@
    "title không khớp dòng đầu file ở seq [1784, 1785, 1786, 1787, 1788]"
   ],
   "quotes": {
-   "exact": 20
+   "exact": 27
   },
   "stats": {
-   "density": 10.3,
-   "items": 15,
+   "density": 11.3,
+   "items": 16,
    "characters": 5,
    "creatures": 9,
    "locations": 6,
@@ -12867,7 +12863,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 5,
-   "state_changes": 13,
+   "state_changes": 20,
    "relations": 7,
    "plot_threads": 4
   },
@@ -12887,10 +12883,10 @@
   "warns": [],
   "quotes": {
    "dài>15": 5,
-   "exact": 24
+   "exact": 37
   },
   "stats": {
-   "density": 11.3,
+   "density": 13.0,
    "items": 12,
    "characters": 14,
    "creatures": 7,
@@ -12900,7 +12896,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 6,
-   "state_changes": 15,
+   "state_changes": 28,
    "relations": 9,
    "plot_threads": 5
   },
@@ -12922,10 +12918,10 @@
    "state_changes.entity không có mục: 2 (['Minh Hà linh nhũ', 'Minh Hà linh nhũ (năm bình)'])"
   ],
   "quotes": {
-   "exact": 19
+   "exact": 27
   },
   "stats": {
-   "density": 13.3,
+   "density": 14.4,
    "items": 13,
    "characters": 13,
    "creatures": 9,
@@ -12935,7 +12931,7 @@
    "realms": 7,
    "concepts": 10,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 19,
    "relations": 8,
    "plot_threads": 4
   },
@@ -12955,10 +12951,10 @@
   "warns": [],
   "quotes": {
    "dài>15": 3,
-   "exact": 32
+   "exact": 51
   },
   "stats": {
-   "density": 16.9,
+   "density": 19.1,
    "items": 10,
    "characters": 32,
    "creatures": 7,
@@ -12968,7 +12964,7 @@
    "realms": 7,
    "concepts": 5,
    "events": 9,
-   "state_changes": 21,
+   "state_changes": 40,
    "relations": 11,
    "plot_threads": 7
   },
@@ -12989,10 +12985,10 @@
    "state_changes.entity không có mục: 1 (['hắc giáp vệ sĩ'])"
   ],
   "quotes": {
-   "exact": 23
+   "exact": 26
   },
   "stats": {
-   "density": 101.1,
+   "density": 103.1,
    "items": 19,
    "characters": 17,
    "creatures": 15,
@@ -13002,7 +12998,7 @@
    "realms": 7,
    "concepts": 8,
    "events": 16,
-   "state_changes": 13,
+   "state_changes": 16,
    "relations": 10,
    "plot_threads": 5
   },
@@ -13437,12 +13433,12 @@
    "open_at_end nhưng chapter_end != 1875: ['Hàn Lập gặp Lôi Vân Tử và bị hai kẻ đuổi kịp']"
   ],
   "quotes": {
-   "exact": 27
+   "exact": 48
   },
   "stats": {
-   "density": 22.9,
+   "density": 26.3,
    "items": 19,
-   "characters": 22,
+   "characters": 23,
    "creatures": 16,
    "locations": 17,
    "factions": 10,
@@ -13450,7 +13446,7 @@
    "realms": 9,
    "concepts": 7,
    "events": 11,
-   "state_changes": 18,
+   "state_changes": 39,
    "relations": 9,
    "plot_threads": 5
   },
@@ -13469,12 +13465,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 38,
    "dài>15": 2
   },
   "stats": {
-   "density": 15.2,
-   "items": 12,
+   "density": 17.4,
+   "items": 14,
    "characters": 28,
    "creatures": 6,
    "locations": 14,
@@ -13483,7 +13479,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 9,
-   "state_changes": 15,
+   "state_changes": 31,
    "relations": 7,
    "plot_threads": 6
   },
@@ -13502,11 +13498,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
-   "dài>15": 2
+   "exact": 46,
+   "dài>15": 2,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 10.9,
+   "density": 14.4,
    "items": 20,
    "characters": 11,
    "creatures": 6,
@@ -13516,7 +13513,7 @@
    "realms": 6,
    "concepts": 7,
    "events": 5,
-   "state_changes": 10,
+   "state_changes": 41,
    "relations": 6,
    "plot_threads": 3
   },
@@ -13537,11 +13534,11 @@
    "open_at_end nhưng chapter_end != 1893: ['Kinh ma: bốn Thiên Quỷ công tinh tráo']"
   ],
   "quotes": {
-   "exact": 16,
+   "exact": 27,
    "dài>15": 3
   },
   "stats": {
-   "density": 12.2,
+   "density": 13.5,
    "items": 24,
    "characters": 14,
    "creatures": 10,
@@ -13551,7 +13548,7 @@
    "realms": 9,
    "concepts": 5,
    "events": 5,
-   "state_changes": 10,
+   "state_changes": 21,
    "relations": 6,
    "plot_threads": 4
   },
@@ -13570,11 +13567,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15,
+   "exact": 30,
    "dài>15": 1
   },
   "stats": {
-   "density": 10.5,
+   "density": 12.2,
    "items": 15,
    "characters": 17,
    "creatures": 6,
@@ -13584,7 +13581,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 22,
    "relations": 8,
    "plot_threads": 5
   },
@@ -13603,11 +13600,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 12,
+   "exact": 25,
    "dài>15": 2
   },
   "stats": {
-   "density": 13.3,
+   "density": 14.9,
    "items": 14,
    "characters": 20,
    "creatures": 13,
@@ -13617,7 +13614,7 @@
    "realms": 10,
    "concepts": 7,
    "events": 7,
-   "state_changes": 7,
+   "state_changes": 20,
    "relations": 5,
    "plot_threads": 5
   },
@@ -13638,11 +13635,11 @@
    "open_at_end nhưng chapter_end != 1911: ['Lâm Loan tiên tử đấu bạch bào thiếu niên', 'Ma hoá Hóa Huyết Minh vệ']"
   ],
   "quotes": {
-   "exact": 12,
+   "exact": 24,
    "dài>15": 1
   },
   "stats": {
-   "density": 13.1,
+   "density": 14.6,
    "items": 24,
    "characters": 16,
    "creatures": 13,
@@ -13652,7 +13649,7 @@
    "realms": 6,
    "concepts": 6,
    "events": 10,
-   "state_changes": 8,
+   "state_changes": 20,
    "relations": 4,
    "plot_threads": 4
   },
@@ -13673,11 +13670,11 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 21,
+   "exact": 25,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.8,
+   "density": 13.3,
    "items": 16,
    "characters": 13,
    "creatures": 14,
@@ -13687,7 +13684,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 10,
-   "state_changes": 14,
+   "state_changes": 18,
    "relations": 7,
    "plot_threads": 4
   },
@@ -13704,24 +13701,22 @@
  {
   "lot": "1918-1923",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.3/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 13
+   "exact": 38
   },
   "stats": {
-   "density": 9.3,
-   "items": 13,
+   "density": 12.7,
+   "items": 16,
    "characters": 13,
    "creatures": 4,
-   "locations": 6,
+   "locations": 7,
    "factions": 4,
    "techniques": 5,
    "realms": 3,
    "concepts": 5,
    "events": 8,
-   "state_changes": 9,
+   "state_changes": 34,
    "relations": 4,
    "plot_threads": 4
   },
@@ -13739,13 +13734,13 @@
   "lot": "1924-1929",
   "errors": [],
   "warns": [
-   "mật độ thấp 7.3/10KB"
+   "mật độ thấp 8.9/10KB"
   ],
   "quotes": {
-   "exact": 11
+   "exact": 25
   },
   "stats": {
-   "density": 7.3,
+   "density": 8.9,
    "items": 11,
    "characters": 9,
    "creatures": 5,
@@ -13755,7 +13750,7 @@
    "realms": 3,
    "concepts": 2,
    "events": 4,
-   "state_changes": 8,
+   "state_changes": 22,
    "relations": 3,
    "plot_threads": 4
   },
@@ -13776,13 +13771,13 @@
    "vừa characters vừa creatures: ['hoàng lương thạch linh']"
   ],
   "quotes": {
-   "exact": 12,
+   "exact": 48,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.0,
+   "density": 16.4,
    "items": 19,
-   "characters": 18,
+   "characters": 20,
    "creatures": 6,
    "locations": 13,
    "factions": 10,
@@ -13790,7 +13785,7 @@
    "realms": 10,
    "concepts": 3,
    "events": 5,
-   "state_changes": 7,
+   "state_changes": 43,
    "relations": 5,
    "plot_threads": 3
   },
@@ -13809,10 +13804,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 10
+   "exact": 26
   },
   "stats": {
-   "density": 10.8,
+   "density": 12.8,
    "items": 19,
    "characters": 10,
    "creatures": 7,
@@ -13822,7 +13817,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 23,
    "relations": 3,
    "plot_threads": 3
   },
@@ -13841,15 +13836,14 @@
   "errors": [],
   "warns": [
    "state_changes.entity không có mục: 1 (['ngọn núi'])",
-   "opens_mid_scene=true nhưng không sự kiện nào open_at_start",
-   "mật độ thấp 8.8/10KB"
+   "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 15,
+   "exact": 33,
    "dài>15": 1
   },
   "stats": {
-   "density": 8.8,
+   "density": 11.0,
    "items": 13,
    "characters": 11,
    "creatures": 5,
@@ -13859,7 +13853,7 @@
    "realms": 4,
    "concepts": 2,
    "events": 6,
-   "state_changes": 10,
+   "state_changes": 28,
    "relations": 5,
    "plot_threads": 3
   },
@@ -13878,10 +13872,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20
+   "exact": 33
   },
   "stats": {
-   "density": 12.8,
+   "density": 14.3,
    "items": 17,
    "characters": 14,
    "creatures": 5,
@@ -13891,7 +13885,7 @@
    "realms": 4,
    "concepts": 6,
    "events": 11,
-   "state_changes": 14,
+   "state_changes": 27,
    "relations": 6,
    "plot_threads": 4
   },
@@ -13914,11 +13908,11 @@
    "open_at_end nhưng chapter_end != 1958: ['Ma tộc công thành Thiên Uyên thành']"
   ],
   "quotes": {
-   "exact": 15,
+   "exact": 31,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.9,
+   "density": 14.8,
    "items": 22,
    "characters": 18,
    "creatures": 3,
@@ -13928,7 +13922,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 10,
-   "state_changes": 9,
+   "state_changes": 25,
    "relations": 6,
    "plot_threads": 4
   },
@@ -13947,11 +13941,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 38,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.5,
+   "density": 14.8,
    "items": 9,
    "characters": 20,
    "creatures": 8,
@@ -13961,7 +13955,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 7,
-   "state_changes": 14,
+   "state_changes": 33,
    "relations": 5,
    "plot_threads": 6
   },
@@ -13982,12 +13976,12 @@
    "vừa characters vừa creatures: ['báo lân thú']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 41,
    "dài>15": 4
   },
   "stats": {
-   "density": 13.8,
-   "items": 5,
+   "density": 16.7,
+   "items": 8,
    "characters": 31,
    "creatures": 4,
    "locations": 11,
@@ -13996,7 +13990,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 12,
-   "state_changes": 12,
+   "state_changes": 33,
    "relations": 8,
    "plot_threads": 5
   },
@@ -14015,12 +14009,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24,
+   "exact": 35,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.2,
-   "items": 18,
+   "density": 13.6,
+   "items": 19,
    "characters": 19,
    "creatures": 5,
    "locations": 10,
@@ -14029,7 +14023,7 @@
    "realms": 3,
    "concepts": 6,
    "events": 8,
-   "state_changes": 16,
+   "state_changes": 27,
    "relations": 8,
    "plot_threads": 6
   },
@@ -14050,10 +14044,10 @@
    "vừa characters vừa creatures: ['báo lân thú']"
   ],
   "quotes": {
-   "exact": 15
+   "exact": 22
   },
   "stats": {
-   "density": 10.4,
+   "density": 11.2,
    "items": 19,
    "characters": 16,
    "creatures": 6,
@@ -14063,7 +14057,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 5,
-   "state_changes": 11,
+   "state_changes": 18,
    "relations": 4,
    "plot_threads": 5
   },
@@ -14081,14 +14075,13 @@
   "lot": "1983-1988",
   "errors": [],
   "warns": [
-   "title không khớp dòng đầu file ở seq [1983, 1984, 1985, 1986, 1987, 1988]",
-   "mật độ thấp 10.0/10KB"
+   "title không khớp dòng đầu file ở seq [1983, 1984, 1985, 1986, 1987, 1988]"
   ],
   "quotes": {
-   "exact": 11
+   "exact": 20
   },
   "stats": {
-   "density": 10.0,
+   "density": 11.0,
    "items": 14,
    "characters": 16,
    "creatures": 4,
@@ -14098,7 +14091,7 @@
    "realms": 6,
    "concepts": 6,
    "events": 4,
-   "state_changes": 6,
+   "state_changes": 15,
    "relations": 5,
    "plot_threads": 2
   },
@@ -14119,11 +14112,11 @@
    "open_at_end nhưng chapter_end != 1993: ['Ngân phát lão giả và Kim Việt đấu Huyết Quang hóa thân']"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 20,
    "dài>15": 1
   },
   "stats": {
-   "density": 11.5,
+   "density": 11.9,
    "items": 19,
    "characters": 12,
    "creatures": 10,
@@ -14133,7 +14126,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 5,
-   "state_changes": 11,
+   "state_changes": 14,
    "relations": 6,
    "plot_threads": 3
   },
@@ -14152,10 +14145,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22
+   "exact": 36
   },
   "stats": {
-   "density": 11.7,
+   "density": 13.3,
    "items": 18,
    "characters": 18,
    "creatures": 5,
@@ -14165,7 +14158,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 5,
-   "state_changes": 11,
+   "state_changes": 25,
    "relations": 11,
    "plot_threads": 4
   },
@@ -14184,13 +14177,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22,
+   "exact": 35,
    "rỗng_inferred": 3,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 20.3,
+   "density": 22.0,
    "items": 27,
    "characters": 36,
    "creatures": 2,
@@ -14200,7 +14193,7 @@
    "realms": 11,
    "concepts": 9,
    "events": 14,
-   "state_changes": 16,
+   "state_changes": 29,
    "relations": 10,
    "plot_threads": 6
   },
@@ -14233,11 +14226,11 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 18
+   "exact": 24
   },
   "stats": {
-   "density": 12.2,
-   "items": 15,
+   "density": 13.0,
+   "items": 16,
    "characters": 18,
    "creatures": 4,
    "locations": 10,
@@ -14246,7 +14239,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 17,
    "relations": 7,
    "plot_threads": 4
   },
@@ -14267,13 +14260,13 @@
    "open_at_start nhưng chapter_start != 2012: ['Thú triều trên thảo nguyên']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 33,
    "rỗng_inferred": 3,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 17.1,
+   "density": 18.8,
    "items": 21,
    "characters": 19,
    "creatures": 9,
@@ -14283,7 +14276,7 @@
    "realms": 13,
    "concepts": 7,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 24,
    "relations": 13,
    "plot_threads": 6
   },
@@ -14316,12 +14309,12 @@
    "open_at_end nhưng chapter_end != 2023: ['Linh tộc củng cố phong ấn Chỉ Thủy']"
   ],
   "quotes": {
-   "exact": 25,
+   "exact": 43,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 15.3,
+   "density": 17.3,
    "items": 22,
    "characters": 19,
    "creatures": 6,
@@ -14331,7 +14324,7 @@
    "realms": 8,
    "concepts": 5,
    "events": 14,
-   "state_changes": 14,
+   "state_changes": 32,
    "relations": 12,
    "plot_threads": 6
   },
@@ -14362,11 +14355,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19
+   "exact": 27
   },
   "stats": {
-   "density": 12.9,
-   "items": 24,
+   "density": 13.9,
+   "items": 25,
    "characters": 23,
    "creatures": 5,
    "locations": 10,
@@ -14375,7 +14368,7 @@
    "realms": 6,
    "concepts": 6,
    "events": 6,
-   "state_changes": 12,
+   "state_changes": 20,
    "relations": 7,
    "plot_threads": 7
   },
@@ -14396,12 +14389,12 @@
    "vừa characters vừa creatures: ['báo lân thú']"
   ],
   "quotes": {
-   "exact": 25,
+   "exact": 39,
    "rỗng_inferred": 2,
    "dài>15": 1
   },
   "stats": {
-   "density": 15.4,
+   "density": 17.0,
    "items": 20,
    "characters": 17,
    "creatures": 11,
@@ -14411,7 +14404,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 11,
-   "state_changes": 18,
+   "state_changes": 32,
    "relations": 9,
    "plot_threads": 6
   },
@@ -14432,10 +14425,10 @@
    "tóm tắt <130 ký tự ở seq [2037, 2041]"
   ],
   "quotes": {
-   "exact": 19
+   "exact": 25
   },
   "stats": {
-   "density": 15.0,
+   "density": 15.7,
    "items": 23,
    "characters": 16,
    "creatures": 11,
@@ -14445,7 +14438,7 @@
    "realms": 11,
    "concepts": 4,
    "events": 7,
-   "state_changes": 11,
+   "state_changes": 17,
    "relations": 8,
    "plot_threads": 5
   },
@@ -14466,10 +14459,11 @@
    "title không khớp dòng đầu file ở seq [2042, 2043, 2044, 2045, 2046, 2047]"
   ],
   "quotes": {
-   "exact": 21
+   "exact": 28,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 11.7,
+   "density": 12.6,
    "items": 6,
    "characters": 20,
    "creatures": 3,
@@ -14479,7 +14473,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 9,
-   "state_changes": 12,
+   "state_changes": 20,
    "relations": 9,
    "plot_threads": 5
   },
@@ -14500,10 +14494,10 @@
    "title không khớp dòng đầu file ở seq [2049]"
   ],
   "quotes": {
-   "exact": 16
+   "exact": 26
   },
   "stats": {
-   "density": 13.1,
+   "density": 14.3,
    "items": 27,
    "characters": 14,
    "creatures": 8,
@@ -14513,7 +14507,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 12,
-   "state_changes": 9,
+   "state_changes": 19,
    "relations": 7,
    "plot_threads": 5
   },
@@ -14532,10 +14526,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18
+   "exact": 30
   },
   "stats": {
-   "density": 11.0,
+   "density": 12.4,
    "items": 23,
    "characters": 11,
    "creatures": 4,
@@ -14545,7 +14539,7 @@
    "realms": 5,
    "concepts": 2,
    "events": 7,
-   "state_changes": 12,
+   "state_changes": 24,
    "relations": 6,
    "plot_threads": 5
   },
@@ -14567,11 +14561,11 @@
   ],
   "quotes": {
    "dài>15": 3,
-   "exact": 22
+   "exact": 44
   },
   "stats": {
-   "density": 13.9,
-   "items": 19,
+   "density": 16.8,
+   "items": 22,
    "characters": 16,
    "creatures": 6,
    "locations": 11,
@@ -14580,7 +14574,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 14,
-   "state_changes": 16,
+   "state_changes": 38,
    "relations": 6,
    "plot_threads": 5
   },
@@ -14599,13 +14593,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 17,
+   "exact": 26,
+   "rỗng_inferred": 1,
    "dài>15": 1
   },
   "stats": {
-   "density": 10.3,
-   "items": 6,
-   "characters": 14,
+   "density": 11.7,
+   "items": 7,
+   "characters": 15,
    "creatures": 1,
    "locations": 10,
    "factions": 7,
@@ -14613,7 +14608,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 13,
-   "state_changes": 9,
+   "state_changes": 19,
    "relations": 8,
    "plot_threads": 4
   },
@@ -14632,12 +14627,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 28,
+   "exact": 50,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 15.7,
+   "density": 18.5,
    "items": 19,
    "characters": 17,
    "creatures": 12,
@@ -14647,7 +14642,7 @@
    "realms": 5,
    "concepts": 3,
    "events": 8,
-   "state_changes": 20,
+   "state_changes": 42,
    "relations": 9,
    "plot_threads": 5
   },
@@ -14678,11 +14673,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18,
+   "exact": 33,
    "rỗng_explicit": 1
   },
   "stats": {
-   "density": 14.3,
+   "density": 16.2,
    "items": 27,
    "characters": 12,
    "creatures": 5,
@@ -14692,7 +14687,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 9,
    "plot_threads": 6
   },
@@ -14711,12 +14706,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
+   "exact": 41,
    "dài>15": 1
   },
   "stats": {
-   "density": 11.6,
-   "items": 16,
+   "density": 14.9,
+   "items": 17,
    "characters": 13,
    "creatures": 5,
    "locations": 6,
@@ -14725,7 +14720,7 @@
    "realms": 4,
    "concepts": 7,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 35,
    "relations": 6,
    "plot_threads": 3
   },
@@ -14747,12 +14742,12 @@
   ],
   "quotes": {
    "dài>15": 1,
-   "exact": 16,
+   "exact": 33,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 10.5,
+   "density": 12.4,
    "items": 15,
    "characters": 11,
    "creatures": 6,
@@ -14762,7 +14757,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 6,
-   "state_changes": 10,
+   "state_changes": 27,
    "relations": 8,
    "plot_threads": 5
   },
@@ -14806,13 +14801,13 @@
    "title không khớp dòng đầu file ở seq [2093, 2094, 2095, 2096, 2097, 2098]"
   ],
   "quotes": {
-   "exact": 15,
+   "exact": 27,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.6,
+   "density": 12.9,
    "items": 15,
    "characters": 11,
    "creatures": 10,
@@ -14822,7 +14817,7 @@
    "realms": 8,
    "concepts": 7,
    "events": 9,
-   "state_changes": 11,
+   "state_changes": 23,
    "relations": 5,
    "plot_threads": 4
   },
@@ -14852,16 +14847,16 @@
   "lot": "2099-2104",
   "errors": [],
   "warns": [
-   "state_changes.entity không có mục: 2 (['Hoàng Kim Cự Giải', 'Hoàng Kim Cự Giải'])",
+   "state_changes.entity không có mục: 3 (['Hoàng Kim Cự Giải', 'Hoàng Kim Cự Giải', 'Hoàng Kim Cự Giải'])",
    "relations source/target không có mục: 1 (['Hoàng Kim Cự Giải'])"
   ],
   "quotes": {
-   "exact": 16,
+   "exact": 31,
    "dài>15": 1
   },
   "stats": {
-   "density": 10.6,
-   "items": 23,
+   "density": 12.4,
+   "items": 24,
    "characters": 12,
    "creatures": 8,
    "locations": 7,
@@ -14870,7 +14865,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 8,
-   "state_changes": 9,
+   "state_changes": 24,
    "relations": 7,
    "plot_threads": 5
   },
@@ -14889,10 +14884,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 25
+   "exact": 53
   },
   "stats": {
-   "density": 16.0,
+   "density": 19.5,
    "items": 21,
    "characters": 17,
    "creatures": 6,
@@ -14902,7 +14897,7 @@
    "realms": 10,
    "concepts": 6,
    "events": 11,
-   "state_changes": 18,
+   "state_changes": 46,
    "relations": 7,
    "plot_threads": 6
   },
@@ -14923,13 +14918,13 @@
    "state_changes.entity không có mục: 1 (['guồng quay tơ'])"
   ],
   "quotes": {
-   "exact": 18,
+   "exact": 38,
    "dài>15": 2
   },
   "stats": {
-   "density": 10.7,
-   "items": 10,
-   "characters": 21,
+   "density": 13.5,
+   "items": 14,
+   "characters": 22,
    "creatures": 1,
    "locations": 12,
    "factions": 5,
@@ -14937,7 +14932,7 @@
    "realms": 8,
    "concepts": 5,
    "events": 11,
-   "state_changes": 11,
+   "state_changes": 31,
    "relations": 7,
    "plot_threads": 4
   },
@@ -14956,10 +14951,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 21
+   "exact": 32
   },
   "stats": {
-   "density": 14.3,
+   "density": 15.5,
    "items": 20,
    "characters": 21,
    "creatures": 5,
@@ -14969,7 +14964,7 @@
    "realms": 11,
    "concepts": 7,
    "events": 9,
-   "state_changes": 14,
+   "state_changes": 25,
    "relations": 7,
    "plot_threads": 7
   },
@@ -14986,17 +14981,15 @@
  {
   "lot": "2122-2127",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.1/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 14,
+   "exact": 27,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 9.1,
+   "density": 10.7,
    "items": 12,
-   "characters": 14,
+   "characters": 15,
    "creatures": 4,
    "locations": 8,
    "factions": 3,
@@ -15004,7 +14997,7 @@
    "realms": 4,
    "concepts": 2,
    "events": 7,
-   "state_changes": 11,
+   "state_changes": 24,
    "relations": 4,
    "plot_threads": 3
   },
@@ -15026,12 +15019,12 @@
   ],
   "quotes": {
    "dài>15": 2,
-   "exact": 19
+   "exact": 33
   },
   "stats": {
-   "density": 12.0,
+   "density": 13.7,
    "items": 22,
-   "characters": 16,
+   "characters": 17,
    "creatures": 5,
    "locations": 13,
    "factions": 5,
@@ -15039,7 +15032,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 8,
-   "state_changes": 13,
+   "state_changes": 27,
    "relations": 6,
    "plot_threads": 4
   },
@@ -15056,26 +15049,24 @@
  {
   "lot": "2134-2140",
   "errors": [],
-  "warns": [
-   "open_at_start nhưng chapter_start != 2134: ['Trận đấu với Nguyên Sát']",
-   "open_at_end nhưng chapter_end != 2140: ['Phi xa bị bàn tay xanh bóp nát']"
-  ],
+  "warns": [],
   "quotes": {
    "dài>15": 4,
-   "exact": 16
+   "exact": 41,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 13.1,
-   "items": 18,
+   "density": 14.2,
+   "items": 19,
    "characters": 18,
-   "creatures": 8,
+   "creatures": 9,
    "locations": 13,
    "factions": 9,
-   "techniques": 6,
+   "techniques": 7,
    "realms": 9,
    "concepts": 6,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 36,
    "relations": 6,
    "plot_threads": 4
   },
@@ -15083,8 +15074,8 @@
   "boundary": {
    "opens_mid_scene": true,
    "ends_mid_scene": true,
-   "n_open_at_start": 2,
-   "n_open_at_end": 2,
+   "n_open_at_start": 1,
+   "n_open_at_end": 1,
    "opening_note": "Chương đầu lô (seq 2134) mở giữa cảnh nhóm Hàn Lập quan sát cứ điểm Ma tộc qua gương đồng, đang bàn kế vào thông đạo.",
    "ending_note": "Kết lô giữa cuộc nói chuyện trên thuyền của Ngao Khiếu: ông hỏi Hàn Lập có ăn gốc Tịnh Linh Liên nào ở Tẩy Linh Trì không, chưa có câu trả lời."
   }
@@ -15094,12 +15085,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 31,
    "dài>15": 1
   },
   "stats": {
-   "density": 12.4,
-   "items": 9,
+   "density": 14.2,
+   "items": 12,
    "characters": 18,
    "creatures": 1,
    "locations": 15,
@@ -15108,7 +15099,7 @@
    "realms": 11,
    "concepts": 4,
    "events": 6,
-   "state_changes": 13,
+   "state_changes": 25,
    "relations": 6,
    "plot_threads": 3
   },
@@ -15126,17 +15117,16 @@
   "lot": "2147-2152",
   "errors": [],
   "warns": [
-   "opens_mid_scene=true nhưng không sự kiện nào open_at_start",
-   "mật độ thấp 9.2/10KB"
+   "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
    "dài>15": 1,
-   "exact": 9
+   "exact": 28
   },
   "stats": {
-   "density": 9.2,
-   "items": 9,
-   "characters": 18,
+   "density": 11.8,
+   "items": 10,
+   "characters": 20,
    "creatures": 5,
    "locations": 6,
    "factions": 7,
@@ -15144,7 +15134,7 @@
    "realms": 7,
    "concepts": 2,
    "events": 9,
-   "state_changes": 5,
+   "state_changes": 24,
    "relations": 4,
    "plot_threads": 2
   },
@@ -15165,10 +15155,10 @@
    "tóm tắt <130 ký tự ở seq [2156, 2157]"
   ],
   "quotes": {
-   "exact": 18
+   "exact": 28
   },
   "stats": {
-   "density": 10.8,
+   "density": 11.9,
    "items": 11,
    "characters": 20,
    "creatures": 5,
@@ -15178,7 +15168,7 @@
    "realms": 5,
    "concepts": 4,
    "events": 10,
-   "state_changes": 13,
+   "state_changes": 23,
    "relations": 5,
    "plot_threads": 3
   },
@@ -15199,12 +15189,12 @@
    "open_at_end nhưng chapter_end != 2164: ['Nhóm lão Quý tới mắt trận hai']"
   ],
   "quotes": {
-   "exact": 23,
+   "exact": 29,
    "dài>15": 1
   },
   "stats": {
-   "density": 15.0,
-   "items": 17,
+   "density": 15.8,
+   "items": 18,
    "characters": 30,
    "creatures": 11,
    "locations": 8,
@@ -15213,7 +15203,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 10,
-   "state_changes": 18,
+   "state_changes": 24,
    "relations": 5,
    "plot_threads": 3
   },
@@ -15232,11 +15222,12 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 14,
-   "dài>15": 3
+   "exact": 22,
+   "dài>15": 3,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 10.7,
+   "density": 11.7,
    "items": 19,
    "characters": 11,
    "creatures": 4,
@@ -15246,7 +15237,7 @@
    "realms": 5,
    "concepts": 3,
    "events": 11,
-   "state_changes": 8,
+   "state_changes": 17,
    "relations": 6,
    "plot_threads": 3
   },
@@ -15265,15 +15256,15 @@
   "errors": [],
   "warns": [
    "state_changes.entity không có mục: 2 (['mấy lá phù', 'khối đất vàng'])",
-   "mật độ thấp 8.7/10KB"
+   "mật độ thấp 9.9/10KB"
   ],
   "quotes": {
-   "exact": 18
+   "exact": 27
   },
   "stats": {
-   "density": 8.7,
-   "items": 5,
-   "characters": 11,
+   "density": 9.9,
+   "items": 6,
+   "characters": 12,
    "creatures": 8,
    "locations": 3,
    "factions": 3,
@@ -15281,7 +15272,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 9,
-   "state_changes": 13,
+   "state_changes": 22,
    "relations": 5,
    "plot_threads": 3
   },
@@ -15300,10 +15291,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15
+   "exact": 36
   },
   "stats": {
-   "density": 13.0,
+   "density": 15.4,
    "items": 12,
    "characters": 29,
    "creatures": 5,
@@ -15313,7 +15304,7 @@
    "realms": 7,
    "concepts": 8,
    "events": 6,
-   "state_changes": 8,
+   "state_changes": 29,
    "relations": 7,
    "plot_threads": 5
   },
@@ -15334,12 +15325,12 @@
    "vừa characters vừa creatures: ['lục dực sương công', 'thiên lan thánh thú']"
   ],
   "quotes": {
-   "exact": 17,
+   "exact": 26,
    "dài>15": 1
   },
   "stats": {
-   "density": 14.0,
-   "items": 14,
+   "density": 15.2,
+   "items": 15,
    "characters": 30,
    "creatures": 7,
    "locations": 9,
@@ -15348,7 +15339,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 20,
    "relations": 6,
    "plot_threads": 5
   },
@@ -15365,15 +15356,13 @@
  {
   "lot": "2188-2193",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.3/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 15
+   "exact": 29
   },
   "stats": {
-   "density": 9.3,
-   "items": 7,
+   "density": 11.2,
+   "items": 9,
    "characters": 18,
    "creatures": 0,
    "locations": 6,
@@ -15382,7 +15371,7 @@
    "realms": 7,
    "concepts": 5,
    "events": 6,
-   "state_changes": 10,
+   "state_changes": 24,
    "relations": 5,
    "plot_threads": 4
   },
@@ -15401,11 +15390,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 13
+   "exact": 36
   },
   "stats": {
-   "density": 13.3,
-   "items": 14,
+   "density": 16.6,
+   "items": 17,
    "characters": 27,
    "creatures": 3,
    "locations": 6,
@@ -15414,7 +15403,7 @@
    "realms": 5,
    "concepts": 7,
    "events": 7,
-   "state_changes": 7,
+   "state_changes": 30,
    "relations": 6,
    "plot_threads": 4
   },
@@ -15433,13 +15422,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 12,
+   "exact": 29,
    "none": 2,
    "sai_chương": 2
   },
   "stats": {
-   "density": 12.3,
-   "items": 9,
+   "density": 14.5,
+   "items": 12,
    "characters": 27,
    "creatures": 4,
    "locations": 16,
@@ -15448,7 +15437,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 10,
-   "state_changes": 7,
+   "state_changes": 24,
    "relations": 7,
    "plot_threads": 6
   },
@@ -15490,10 +15479,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15
+   "exact": 32,
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 11.1,
+   "density": 13.3,
    "items": 6,
    "characters": 19,
    "creatures": 8,
@@ -15503,7 +15493,7 @@
    "realms": 8,
    "concepts": 5,
    "events": 7,
-   "state_changes": 9,
+   "state_changes": 28,
    "relations": 6,
    "plot_threads": 4
   },
@@ -15522,12 +15512,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 11,
+   "exact": 17,
+   "rỗng_inferred": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.4,
+   "density": 14.3,
    "items": 11,
    "characters": 27,
    "creatures": 5,
@@ -15537,7 +15528,7 @@
    "realms": 6,
    "concepts": 5,
    "events": 10,
-   "state_changes": 6,
+   "state_changes": 13,
    "relations": 6,
    "plot_threads": 5
   },
@@ -15568,12 +15559,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 49,
-   "dài>15": 8
+   "exact": 66,
+   "dài>15": 8,
+   "rỗng_inferred": 4
   },
   "stats": {
-   "density": 16.5,
-   "items": 19,
+   "density": 19.0,
+   "items": 20,
    "characters": 15,
    "creatures": 7,
    "locations": 15,
@@ -15582,7 +15574,7 @@
    "realms": 2,
    "concepts": 7,
    "events": 11,
-   "state_changes": 33,
+   "state_changes": 54,
    "relations": 16,
    "plot_threads": 7
   },
@@ -15603,11 +15595,11 @@
    "vừa characters vừa creatures: ['minh trùng mẫu']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 40,
    "dài>15": 2
   },
   "stats": {
-   "density": 10.3,
+   "density": 12.8,
    "items": 13,
    "characters": 15,
    "creatures": 3,
@@ -15617,7 +15609,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 6,
-   "state_changes": 12,
+   "state_changes": 32,
    "relations": 8,
    "plot_threads": 4
   },
@@ -15634,14 +15626,13 @@
  {
   "lot": "2227-2231",
   "errors": [],
-  "warns": [
-   "mật độ thấp 8.0/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 13
+   "exact": 43,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 8.0,
+   "density": 11.9,
    "items": 9,
    "characters": 12,
    "creatures": 8,
@@ -15651,7 +15642,7 @@
    "realms": 2,
    "concepts": 2,
    "events": 4,
-   "state_changes": 9,
+   "state_changes": 40,
    "relations": 4,
    "plot_threads": 3
   },
@@ -15668,14 +15659,12 @@
  {
   "lot": "2232-2237",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.0/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 16
+   "exact": 28
   },
   "stats": {
-   "density": 9.0,
+   "density": 10.4,
    "items": 7,
    "characters": 11,
    "creatures": 4,
@@ -15685,7 +15674,7 @@
    "realms": 6,
    "concepts": 4,
    "events": 7,
-   "state_changes": 12,
+   "state_changes": 24,
    "relations": 4,
    "plot_threads": 3
   },
@@ -15706,12 +15695,12 @@
    "vừa characters vừa creatures: ['minh trùng mẫu']"
   ],
   "quotes": {
-   "exact": 11,
+   "exact": 24,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.5,
+   "density": 13.0,
    "items": 12,
    "characters": 19,
    "creatures": 7,
@@ -15721,7 +15710,7 @@
    "realms": 5,
    "concepts": 2,
    "events": 8,
-   "state_changes": 6,
+   "state_changes": 19,
    "relations": 6,
    "plot_threads": 5
   },
@@ -15754,12 +15743,13 @@
    "tóm tắt <130 ký tự ở seq [2244, 2246, 2247]"
   ],
   "quotes": {
-   "exact": 26,
+   "exact": 41,
+   "rỗng_inferred": 2,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.6,
+   "density": 15.6,
    "items": 14,
    "characters": 19,
    "creatures": 3,
@@ -15769,7 +15759,7 @@
    "realms": 7,
    "concepts": 7,
    "events": 10,
-   "state_changes": 18,
+   "state_changes": 35,
    "relations": 9,
    "plot_threads": 6
   },
@@ -15802,13 +15792,13 @@
    "opens_mid_scene=true nhưng không sự kiện nào open_at_start"
   ],
   "quotes": {
-   "exact": 25,
+   "exact": 41,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 16.4,
+   "density": 18.2,
    "items": 21,
    "characters": 17,
    "creatures": 7,
@@ -15818,7 +15808,7 @@
    "realms": 6,
    "concepts": 7,
    "events": 11,
-   "state_changes": 15,
+   "state_changes": 31,
    "relations": 11,
    "plot_threads": 6
   },
@@ -15849,13 +15839,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 13,
+   "exact": 39,
+   "rỗng_inferred": 1,
    "fuzzy": 1,
    "sai_chương": 2,
    "none": 1
   },
   "stats": {
-   "density": 11.7,
+   "density": 14.8,
    "items": 17,
    "characters": 14,
    "creatures": 6,
@@ -15865,7 +15856,7 @@
    "realms": 5,
    "concepts": 6,
    "events": 7,
-   "state_changes": 9,
+   "state_changes": 36,
    "relations": 6,
    "plot_threads": 4
   },
@@ -15909,14 +15900,14 @@
    "tóm tắt <130 ký tự ở seq [2266]"
   ],
   "quotes": {
-   "exact": 18,
+   "exact": 39,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 13.8,
-   "items": 17,
-   "characters": 25,
+   "density": 16.6,
+   "items": 19,
+   "characters": 27,
    "creatures": 13,
    "locations": 13,
    "factions": 6,
@@ -15924,7 +15915,7 @@
    "realms": 7,
    "concepts": 6,
    "events": 8,
-   "state_changes": 11,
+   "state_changes": 32,
    "relations": 8,
    "plot_threads": 5
   },
@@ -15953,15 +15944,13 @@
  {
   "lot": "2268-2273",
   "errors": [],
-  "warns": [
-   "mật độ thấp 9.3/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 9
+   "exact": 24
   },
   "stats": {
-   "density": 9.3,
-   "items": 15,
+   "density": 11.2,
+   "items": 16,
    "characters": 16,
    "creatures": 8,
    "locations": 7,
@@ -15970,7 +15959,7 @@
    "realms": 5,
    "concepts": 3,
    "events": 6,
-   "state_changes": 5,
+   "state_changes": 20,
    "relations": 4,
    "plot_threads": 3
   },
@@ -15991,12 +15980,12 @@
    "open_at_end nhưng chapter_end != 2278: ['Trận Huyết Nhiên và Hắc Lân đấu Tu La Thù Tộc Mẫu', 'Trận Mạc Giản Ly đấu bốn Tu La Thù trưởng thành', 'Trận Hàn Lập đấu lão già họ Dịch']"
   ],
   "quotes": {
-   "exact": 20,
+   "exact": 29,
    "rỗng_inferred": 1
   },
   "stats": {
-   "density": 19.1,
-   "items": 23,
+   "density": 20.7,
+   "items": 24,
    "characters": 12,
    "creatures": 19,
    "locations": 8,
@@ -16005,7 +15994,7 @@
    "realms": 3,
    "concepts": 3,
    "events": 9,
-   "state_changes": 8,
+   "state_changes": 17,
    "relations": 13,
    "plot_threads": 6
   },
@@ -16026,10 +16015,10 @@
    "open_at_start nhưng chapter_start != 2279: ['Huyết Nhiên và Hắc Lân đấu Tộc Mẫu Tu La Thù', 'Mạc Giản Ly đấu bốn Tu La Thù']"
   ],
   "quotes": {
-   "exact": 18
+   "exact": 35
   },
   "stats": {
-   "density": 11.5,
+   "density": 13.7,
    "items": 20,
    "characters": 11,
    "creatures": 6,
@@ -16039,7 +16028,7 @@
    "realms": 3,
    "concepts": 6,
    "events": 5,
-   "state_changes": 10,
+   "state_changes": 27,
    "relations": 8,
    "plot_threads": 3
   },
@@ -16058,12 +16047,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 60,
-   "dài>15": 6
+   "exact": 71,
+   "dài>15": 6,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 17.6,
-   "items": 31,
+   "density": 19.0,
+   "items": 32,
    "characters": 14,
    "creatures": 12,
    "locations": 10,
@@ -16072,7 +16062,7 @@
    "realms": 4,
    "concepts": 8,
    "events": 7,
-   "state_changes": 40,
+   "state_changes": 52,
    "relations": 20,
    "plot_threads": 3
   },
@@ -16091,11 +16081,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 24
+   "exact": 42
   },
   "stats": {
-   "density": 13.2,
-   "items": 20,
+   "density": 15.3,
+   "items": 21,
    "characters": 17,
    "creatures": 9,
    "locations": 12,
@@ -16104,7 +16094,7 @@
    "realms": 3,
    "concepts": 5,
    "events": 10,
-   "state_changes": 14,
+   "state_changes": 32,
    "relations": 10,
    "plot_threads": 5
   },
@@ -16126,11 +16116,11 @@
    "open_at_start nhưng chapter_start != 2296: ['Hàn Lập rời Nguyên Hợp Đảo']"
   ],
   "quotes": {
-   "exact": 21
+   "exact": 33
   },
   "stats": {
-   "density": 16.6,
-   "items": 22,
+   "density": 18.2,
+   "items": 24,
    "characters": 29,
    "creatures": 8,
    "locations": 21,
@@ -16139,7 +16129,7 @@
    "realms": 6,
    "concepts": 8,
    "events": 11,
-   "state_changes": 13,
+   "state_changes": 25,
    "relations": 8,
    "plot_threads": 5
   },
@@ -16158,10 +16148,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18
+   "exact": 30
   },
   "stats": {
-   "density": 11.9,
+   "density": 13.4,
    "items": 16,
    "characters": 14,
    "creatures": 5,
@@ -16171,7 +16161,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 6,
-   "state_changes": 9,
+   "state_changes": 21,
    "relations": 9,
    "plot_threads": 5
   },
@@ -16192,13 +16182,13 @@
    "state_changes.entity không có mục: 1 (['Thiên Sát Trận đầu tiên'])"
   ],
   "quotes": {
-   "exact": 23,
+   "exact": 40,
    "dài>15": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 11.7,
+   "density": 13.9,
    "items": 15,
    "characters": 12,
    "creatures": 3,
@@ -16208,7 +16198,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 11,
-   "state_changes": 16,
+   "state_changes": 33,
    "relations": 8,
    "plot_threads": 4
   },
@@ -16241,11 +16231,10 @@
    "title không khớp dòng đầu file ở seq [2312, 2313, 2314, 2315, 2316, 2317]"
   ],
   "quotes": {
-   "exact": 18,
-   "none": 1
+   "exact": 34
   },
   "stats": {
-   "density": 12.5,
+   "density": 14.2,
    "items": 12,
    "characters": 23,
    "creatures": 3,
@@ -16255,21 +16244,11 @@
    "realms": 8,
    "concepts": 4,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 25,
    "relations": 9,
    "plot_threads": 6
   },
-  "bad_quotes": [
-   {
-    "sec": "state_changes",
-    "chapter": 2312,
-    "match": "none",
-    "kind": "inferred",
-    "quote": "bay vụt đến dừng trong lòng bàn tay",
-    "found_in": [],
-    "what": "trữ vật hoàn trắng"
-   }
-  ],
+  "bad_quotes": [],
   "boundary": {
    "opens_mid_scene": true,
    "ends_mid_scene": true,
@@ -16284,10 +16263,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 15
+   "exact": 22
   },
   "stats": {
-   "density": 12.0,
+   "density": 12.8,
    "items": 13,
    "characters": 24,
    "creatures": 3,
@@ -16297,7 +16276,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 9,
-   "state_changes": 7,
+   "state_changes": 14,
    "relations": 8,
    "plot_threads": 4
   },
@@ -16316,13 +16295,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 12,
+   "exact": 25,
+   "rỗng_inferred": 1,
    "fuzzy": 1,
    "none": 1,
    "sai_chương": 1
   },
   "stats": {
-   "density": 10.6,
+   "density": 12.2,
    "items": 18,
    "characters": 21,
    "creatures": 1,
@@ -16332,7 +16312,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 6,
-   "state_changes": 7,
+   "state_changes": 21,
    "relations": 7,
    "plot_threads": 6
   },
@@ -16372,14 +16352,14 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 16,
+   "exact": 29,
    "dài>15": 1,
    "none": 3,
    "sai_chương": 3
   },
   "stats": {
-   "density": 12.5,
-   "items": 14,
+   "density": 14.1,
+   "items": 15,
    "characters": 19,
    "creatures": 5,
    "locations": 17,
@@ -16388,7 +16368,7 @@
    "realms": 6,
    "concepts": 7,
    "events": 8,
-   "state_changes": 8,
+   "state_changes": 21,
    "relations": 11,
    "plot_threads": 5
   },
@@ -16442,20 +16422,20 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 13
+   "exact": 31
   },
   "stats": {
-   "density": 10.8,
-   "items": 13,
+   "density": 13.0,
+   "items": 14,
    "characters": 24,
    "creatures": 2,
-   "locations": 13,
+   "locations": 14,
    "factions": 4,
    "techniques": 8,
    "realms": 5,
    "concepts": 3,
    "events": 9,
-   "state_changes": 8,
+   "state_changes": 26,
    "relations": 5,
    "plot_threads": 4
   },
@@ -16475,10 +16455,10 @@
   "warns": [],
   "quotes": {
    "dài>15": 1,
-   "exact": 15
+   "exact": 34
   },
   "stats": {
-   "density": 10.6,
+   "density": 12.7,
    "items": 12,
    "characters": 19,
    "creatures": 9,
@@ -16488,7 +16468,7 @@
    "realms": 4,
    "concepts": 5,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 29,
    "relations": 5,
    "plot_threads": 3
   },
@@ -16507,10 +16487,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 33
+   "exact": 55
   },
   "stats": {
-   "density": 15.1,
+   "density": 17.6,
    "items": 19,
    "characters": 11,
    "creatures": 16,
@@ -16520,7 +16500,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 14,
-   "state_changes": 23,
+   "state_changes": 45,
    "relations": 10,
    "plot_threads": 6
   },
@@ -16539,11 +16519,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 30
+   "exact": 43
   },
   "stats": {
-   "density": 12.2,
-   "items": 16,
+   "density": 13.9,
+   "items": 18,
    "characters": 17,
    "creatures": 6,
    "locations": 9,
@@ -16552,7 +16532,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 10,
-   "state_changes": 21,
+   "state_changes": 34,
    "relations": 9,
    "plot_threads": 5
   },
@@ -16573,10 +16553,10 @@
    "vừa characters vừa creatures: ['hoàng kim cự giải']"
   ],
   "quotes": {
-   "exact": 19
+   "exact": 35
   },
   "stats": {
-   "density": 11.2,
+   "density": 13.3,
    "items": 12,
    "characters": 21,
    "creatures": 8,
@@ -16586,7 +16566,7 @@
    "realms": 2,
    "concepts": 3,
    "events": 5,
-   "state_changes": 12,
+   "state_changes": 28,
    "relations": 7,
    "plot_threads": 2
   },
@@ -16605,11 +16585,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19,
+   "exact": 40,
    "dài>15": 2
   },
   "stats": {
-   "density": 11.4,
+   "density": 13.8,
    "items": 9,
    "characters": 21,
    "creatures": 6,
@@ -16619,7 +16599,7 @@
    "realms": 5,
    "concepts": 2,
    "events": 9,
-   "state_changes": 10,
+   "state_changes": 31,
    "relations": 9,
    "plot_threads": 4
   },
@@ -16638,11 +16618,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 18,
+   "exact": 29,
    "dài>15": 2
   },
   "stats": {
-   "density": 11.0,
+   "density": 12.2,
    "items": 8,
    "characters": 19,
    "creatures": 6,
@@ -16652,7 +16632,7 @@
    "realms": 2,
    "concepts": 5,
    "events": 8,
-   "state_changes": 10,
+   "state_changes": 21,
    "relations": 8,
    "plot_threads": 5
   },
@@ -16674,11 +16654,12 @@
    "vừa characters vừa creatures: ['băng phượng']"
   ],
   "quotes": {
-   "exact": 21,
-   "dài>15": 2
+   "exact": 38,
+   "dài>15": 2,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 13.6,
+   "density": 15.9,
    "items": 12,
    "characters": 19,
    "creatures": 10,
@@ -16688,7 +16669,7 @@
    "realms": 4,
    "concepts": 3,
    "events": 7,
-   "state_changes": 12,
+   "state_changes": 30,
    "relations": 9,
    "plot_threads": 4
   },
@@ -16707,20 +16688,21 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 19
+   "exact": 37,
+   "rỗng_inferred": 2
   },
   "stats": {
-   "density": 12.4,
+   "density": 14.7,
    "items": 15,
    "characters": 26,
    "creatures": 7,
-   "locations": 11,
+   "locations": 12,
    "factions": 6,
    "techniques": 7,
    "realms": 5,
    "concepts": 5,
    "events": 8,
-   "state_changes": 12,
+   "state_changes": 32,
    "relations": 7,
    "plot_threads": 4
   },
@@ -16739,12 +16721,13 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20
+   "exact": 40,
+   "rỗng_inferred": 3
   },
   "stats": {
-   "density": 14.8,
+   "density": 17.9,
    "items": 9,
-   "characters": 23,
+   "characters": 24,
    "creatures": 8,
    "locations": 10,
    "factions": 9,
@@ -16752,7 +16735,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 13,
-   "state_changes": 14,
+   "state_changes": 37,
    "relations": 6,
    "plot_threads": 4
   },
@@ -16773,10 +16756,11 @@
    "vừa characters vừa creatures: ['cự tước màu xám', 'dương lộc', 'đề long']"
   ],
   "quotes": {
-   "exact": 25
+   "exact": 47,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 16.2,
+   "density": 18.8,
    "items": 29,
    "characters": 24,
    "creatures": 5,
@@ -16786,7 +16770,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 12,
-   "state_changes": 17,
+   "state_changes": 40,
    "relations": 8,
    "plot_threads": 4
   },
@@ -16806,10 +16790,10 @@
   "warns": [],
   "quotes": {
    "dài>15": 2,
-   "exact": 16
+   "exact": 38
   },
   "stats": {
-   "density": 12.8,
+   "density": 15.3,
    "items": 15,
    "characters": 29,
    "creatures": 5,
@@ -16819,7 +16803,7 @@
    "realms": 4,
    "concepts": 3,
    "events": 6,
-   "state_changes": 11,
+   "state_changes": 33,
    "relations": 5,
    "plot_threads": 3
   },
@@ -16841,10 +16825,10 @@
    "open_at_end nhưng chapter_end != 2410: ['Mã Lương bị vây ở Lưỡng Nghi Diệt Trần']"
   ],
   "quotes": {
-   "exact": 28
+   "exact": 50
   },
   "stats": {
-   "density": 11.7,
+   "density": 14.4,
    "items": 16,
    "characters": 15,
    "creatures": 6,
@@ -16854,7 +16838,7 @@
    "realms": 6,
    "concepts": 3,
    "events": 7,
-   "state_changes": 22,
+   "state_changes": 44,
    "relations": 6,
    "plot_threads": 3
   },
@@ -16871,14 +16855,13 @@
  {
   "lot": "2411-2416",
   "errors": [],
-  "warns": [
-   "mật độ thấp 8.3/10KB"
-  ],
+  "warns": [],
   "quotes": {
-   "exact": 16
+   "exact": 37,
+   "rỗng_inferred": 1
   },
   "stats": {
-   "density": 8.3,
+   "density": 10.8,
    "items": 14,
    "characters": 10,
    "creatures": 5,
@@ -16888,7 +16871,7 @@
    "realms": 4,
    "concepts": 4,
    "events": 4,
-   "state_changes": 11,
+   "state_changes": 33,
    "relations": 5,
    "plot_threads": 2
   },
@@ -16910,10 +16893,10 @@
   ],
   "quotes": {
    "dài>15": 3,
-   "exact": 16
+   "exact": 30
   },
   "stats": {
-   "density": 10.7,
+   "density": 15.7,
    "items": 16,
    "characters": 11,
    "creatures": 8,
@@ -16923,7 +16906,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 5,
-   "state_changes": 10,
+   "state_changes": 24,
    "relations": 6,
    "plot_threads": 3
   },
@@ -16934,7 +16917,7 @@
    "n_open_at_start": 1,
    "n_open_at_end": 0,
    "opening_note": "Mở giữa trận Mã Lương đuổi Kim Đồng.",
-   "ending_note": "Mã Lương bị chém đầu, hậu quả chưa xong."
+   "ending_note": "Mã Lương bị chém đầu, hậu quả chưa xong. NGHI NGỜ NGUỒN: seq 2420 (in 2427 Trảm Tiên (Trung)) trùng 100% thân bài seq 2419, nội dung phần Trung bị mất; đoạn giữa cuối 2419 và đầu 2421 (Mã Lương/Hỏa Tu Tử, thân thể Hỏa Linh xuất hiện) không có trong nguồn, mọi suy luận về nó chỉ là suy diễn."
   }
  },
  {
@@ -16943,11 +16926,11 @@
   "warns": [],
   "quotes": {
    "dài>15": 5,
-   "exact": 21
+   "exact": 32
   },
   "stats": {
-   "density": 13.8,
-   "items": 23,
+   "density": 15.5,
+   "items": 25,
    "characters": 12,
    "creatures": 6,
    "locations": 16,
@@ -16956,7 +16939,7 @@
    "realms": 3,
    "concepts": 4,
    "events": 7,
-   "state_changes": 13,
+   "state_changes": 24,
    "relations": 8,
    "plot_threads": 4
   },
@@ -16975,11 +16958,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 14
+   "exact": 20
   },
   "stats": {
-   "density": 14.0,
-   "items": 22,
+   "density": 14.9,
+   "items": 23,
    "characters": 20,
    "creatures": 5,
    "locations": 14,
@@ -16988,7 +16971,7 @@
    "realms": 4,
    "concepts": 6,
    "events": 12,
-   "state_changes": 9,
+   "state_changes": 15,
    "relations": 5,
    "plot_threads": 4
   },
@@ -17007,10 +16990,10 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 22
+   "exact": 34
   },
   "stats": {
-   "density": 19.9,
+   "density": 21.4,
    "items": 23,
    "characters": 31,
    "creatures": 6,
@@ -17020,7 +17003,7 @@
    "realms": 6,
    "concepts": 3,
    "events": 15,
-   "state_changes": 17,
+   "state_changes": 29,
    "relations": 5,
    "plot_threads": 3
   },
@@ -17039,11 +17022,11 @@
   "errors": [],
   "warns": [],
   "quotes": {
-   "exact": 20,
+   "exact": 30,
    "dài>15": 1
   },
   "stats": {
-   "density": 23.3,
+   "density": 25.4,
    "items": 15,
    "characters": 26,
    "creatures": 5,
@@ -17053,7 +17036,7 @@
    "realms": 5,
    "concepts": 5,
    "events": 6,
-   "state_changes": 15,
+   "state_changes": 25,
    "relations": 5,
    "plot_threads": 4
   },
@@ -17065,6 +17048,106 @@
    "n_open_at_end": 0,
    "opening_note": "",
    "ending_note": "Kết truyện: Hàn Lập đến Bắc Hàn Tiên Vực; cuối 2439 là thông báo hết truyện của nguồn."
+  }
+ },
+ {
+  "lot": "2440-2440",
+  "errors": [],
+  "warns": [
+   "title không khớp dòng đầu file ở seq [2440]"
+  ],
+  "quotes": {
+   "exact": 10
+  },
+  "stats": {
+   "density": 28.6,
+   "items": 2,
+   "characters": 7,
+   "creatures": 0,
+   "locations": 5,
+   "factions": 1,
+   "techniques": 1,
+   "realms": 1,
+   "concepts": 3,
+   "events": 2,
+   "state_changes": 9,
+   "relations": 1,
+   "plot_threads": 2
+  },
+  "bad_quotes": [],
+  "boundary": {
+   "opens_mid_scene": true,
+   "ends_mid_scene": false,
+   "n_open_at_start": 1,
+   "n_open_at_end": 0,
+   "opening_note": "Nối tiếp cuối seq 2240: Lam Dĩnh nói 'người đến là khách quý', Hàn Lập vào sảnh gặp Lam Dĩnh.",
+   "ending_note": "Cuộc nói chuyện với Tử Linh đã xong; nối đầu seq 2241 (Tử Linh chọn ở lại Ma giới)."
+  }
+ },
+ {
+  "lot": "2441-2441",
+  "errors": [],
+  "warns": [],
+  "quotes": {
+   "exact": 9
+  },
+  "stats": {
+   "density": 16.7,
+   "items": 3,
+   "characters": 2,
+   "creatures": 3,
+   "locations": 0,
+   "factions": 1,
+   "techniques": 4,
+   "realms": 1,
+   "concepts": 0,
+   "events": 1,
+   "state_changes": 9,
+   "relations": 0,
+   "plot_threads": 1
+  },
+  "bad_quotes": [],
+  "boundary": {
+   "opens_mid_scene": true,
+   "ends_mid_scene": true,
+   "n_open_at_start": 1,
+   "n_open_at_end": 1,
+   "opening_note": "Chương chèn bổ sung (số in 2285), nằm giữa seq 2277 và seq 2279. Nối tiếp cuối seq 2277 (lão già họ Dịch vừa hiện Ngũ Sắc Khổng Tước, Hàn Lập đối đầu); mở giữa trận Hàn Lập đấu lão già họ Dịch.",
+   "ending_note": "Nối sang đầu seq 2279 (phần 5 của trận đánh). Bản dán dừng ở cảnh Hàn Lập nhíu mày trước năm thanh trường kiếm chặn hai ngọn núi, nên có thể thiếu đoạn cuối."
+  }
+ },
+ {
+  "lot": "2442-2442",
+  "errors": [],
+  "warns": [
+   "title không khớp dòng đầu file ở seq [2442]"
+  ],
+  "quotes": {
+   "exact": 9
+  },
+  "stats": {
+   "density": 19.6,
+   "items": 3,
+   "characters": 4,
+   "creatures": 1,
+   "locations": 0,
+   "factions": 0,
+   "techniques": 2,
+   "realms": 2,
+   "concepts": 2,
+   "events": 4,
+   "state_changes": 8,
+   "relations": 1,
+   "plot_threads": 2
+  },
+  "bad_quotes": [],
+  "boundary": {
+   "opens_mid_scene": true,
+   "ends_mid_scene": true,
+   "n_open_at_start": 1,
+   "n_open_at_end": 1,
+   "opening_note": "Chương chèn (số in 2427) nối tiếp cuối seq 2419 (Mã Lương: 'Ngươi dám hủy Trảm Nguyên Tiên Kiếm của ta'); mở giữa trận Hàn Lập (Phạm Thánh Ma Thần) đấu Mã Lương.",
+   "ending_note": "Nối sang đầu seq 2421 (Hàn Lập nói 'Hỏa linh lực dao động… thân thể Hỏa Linh'); chương kết khi Hỏa Tu Tử quay sang đánh giá Hàn Lập. User xác nhận bản dán đủ."
   }
  }
 ]

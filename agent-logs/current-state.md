@@ -4,16 +4,22 @@
 project: pntt
 updated: 2026-12-18
 branch: main
-task: Nạp hai chương mất (in 2247, 2285) do user cung cấp, trích xuất như Pha 1
+task: Nạp chương mất và bổ sung nguồn ngoài (in 2247, 2285, 2427, 2144, 15, 1229, 2223, 2225), ghi số gốc
 state: DONE
-stopped_at: Đã nạp seq 2440 (in 2247) và 2441 (in 2285), trích xuất xong; 406/406 lô, 0 lỗi nghiêm trọng; chưa commit
+stopped_at: Đã nạp, bổ sung và ghi goc_numbers; 407/407 lô, 0 lỗi nghiêm trọng; G-048 đóng, sẵn sàng Pha 2
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-18-insert-missing-chapters.md
 <!-- STATUS:END -->
 
-### ✅ 2026-12-18 — Nạp chương mất 2247 và 2285
+### ✅ 2026-12-18 — Bổ sung nguồn ngoài: in 15, 1229, 2223, 2225 (+ số gốc)
+- Ghi `goc_numbers` vào overrides.json; G-048 đóng. Pha 1 + bổ sung nguồn hoàn tất, sẵn sàng Pha 2.
+- Nối phần thiếu chương in 15 (seq 15), chèn câu ở in 1229 (seq 1222), sửa in 2225, vá một phần in 2223 (còn cụt "Bảo Hoa liếc m"); lô 0010-0019 cập nhật; 407/407, 0 lỗi nghiêm trọng. Chưa commit.
+
+### ✅ 2026-12-18 — Nạp chương mất 2247, 2285 và 2427
+- Thêm 2026-12-18: seq 2442 (in 2427, after_seq 2419) nạp xong; không còn chương mất hoàn toàn. Còn có thể thiếu một câu ở chương in 1229 (seq 1222, dòng 299-301); nguồn user dùng số chương lệch (1228 của user = in 1182 của ta).
 - Xong: `data/chapters/2440.txt` (in 2247, Tâm Tư Của Tử Linh) và `2441.txt` (in 2285, Cuộc chiến với Tu La Thù (4)); `overrides.json` → `inserted_chapters` (after_seq 2240 và 2277); thêm vào `index.json` và manifest; trích xuất 2 lô bằng Sonnet; `check_extract.py` 406/406, 0 lỗi.
+- 2026-12-18: khôi phục chương in 2144 (seq 2138, từng chỉ có link ảnh) từ bản user dán; G-046 đóng. Còn nghi: chương in 1229 thiếu một câu, bản dán 2247/2285 có thể thiếu cuối; mục lục Việt/Trung xem G-047.
 - Pha 2: thứ tự truyện của seq 2440 và 2441 lấy từ `inserted_chapters.after_seq`, không phải số seq.
 
 ### ✅ 2026-12-17 — Rà soát toàn bộ Pha 1

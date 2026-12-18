@@ -1,0 +1,426 @@
+{
+  "batch": "2442-2442",
+  "chapters": [
+    {
+      "seq": 2442,
+      "title": "Trảm Tiên (trung) (số in: Chương 2427, chương chèn giữa seq 2419 và 2421)",
+      "summary": "Hàn Lập biến thân Phạm Thánh Ma Thần ba đầu sáu tay, vung cự kiếm lần hai; Mã Lương tự bạo gần trăm bảo vật và mất một ngón tay để đỡ, rồi dùng ống sáo bạc tạo ảo thuật nhưng bị Hàn Lập phá. Hàn Lập thuấn di truy kích khiến Mã Lương không kịp nghỉ, hắn bèn thả Hỏa Tu Tử ra khỏi hộp ngọc và hứa thêm vạn năm phục vụ, thề nhân danh Cửu Nguyên Đạo Tổ để nhờ giúp.",
+      "key_points": [
+        "Mã Lương tự bạo gần trăm bảo vật, mất một ngón tay",
+        "Ảo thuật sáo bạc của Mã Lương bị Hàn Lập phá",
+        "Hàn Lập thuấn di truy kích trong phạm vi trăm dặm",
+        "Hỏa Tu Tử được thả, đòi thề Cửu Nguyên Đạo Tổ, nhận giúp quấy nhiễu"
+      ],
+      "time_marker": ""
+    }
+  ],
+  "boundary": {
+    "opens_mid_scene": true,
+    "opening_note": "Chương chèn (số in 2427) nối tiếp cuối seq 2419 (Mã Lương: 'Ngươi dám hủy Trảm Nguyên Tiên Kiếm của ta'); mở giữa trận Hàn Lập (Phạm Thánh Ma Thần) đấu Mã Lương.",
+    "ends_mid_scene": true,
+    "ending_note": "Nối sang đầu seq 2421 (Hàn Lập nói 'Hỏa linh lực dao động… thân thể Hỏa Linh'); chương kết khi Hỏa Tu Tử quay sang đánh giá Hàn Lập. User xác nhận bản dán đủ."
+  },
+  "characters": [
+    {
+      "name": "Hàn Lập",
+      "aliases": [
+        "các hạ",
+        "Phạm Thánh Ma Thần"
+      ],
+      "gender": "nam",
+      "race": "Nhân tộc",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+      "identity_hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+      ],
+      "named": true,
+      "first_chapter": 2442
+    },
+    {
+      "name": "Mã Lương",
+      "aliases": [
+        "Bổn Tiên",
+        "Chân Tiên"
+      ],
+      "gender": "nam",
+      "race": "Tiên nhân (Chân Tiên)",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Đang bị giới diện áp chế, mất một ngón tay vàng; tự bạo gần trăm bảo vật, dùng ống sáo bạc, thả Hỏa Tu Tử để nhờ giúp.",
+      "identity_hints": [
+        "vị Chân Tiên",
+        "ống sáo bạc",
+        "chủ của Hỏa Tu Tử"
+      ],
+      "named": true,
+      "first_chapter": 2442
+    },
+    {
+      "name": "Hỏa Tu Tử",
+      "aliases": [
+        "quái giao",
+        "tiểu nhân màu đỏ thẫm"
+      ],
+      "gender": "nam",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Bị Mã Lương phong trong hộp ngọc, được thả ra, từ quái giao hóa thành tiểu nhân đỏ thẫm cao ba thước; đòi Mã Lương thề Cửu Nguyên Đạo Tổ rồi nhận giúp quấy nhiễu Hàn Lập.",
+      "identity_hints": [
+        "quái giao râu đỏ",
+        "bổn mạng châu bị Mã Lương giữ",
+        "bị áp chế bởi giới diện"
+      ],
+      "named": true,
+      "first_chapter": 2442
+    },
+    {
+      "name": "Cửu Nguyên Đạo Tổ",
+      "aliases": [
+        "Tổ Sư"
+      ],
+      "gender": "",
+      "race": "",
+      "origin": "",
+      "age_note": "",
+      "appearance": "",
+      "personality": "",
+      "description": "Tổ Sư của Mã Lương; Mã Lương thề nhân danh ngài (chỉ được nhắc đến).",
+      "identity_hints": [
+        "tổ sư của Mã Lương"
+      ],
+      "named": true,
+      "first_chapter": 2442
+    }
+  ],
+  "creatures": [
+    {
+      "name": "Phạm Thánh Ma Thần",
+      "type": "khác",
+      "description": "Hình thái biến thân ba đầu sáu tay của Hàn Lập, cầm năm binh khí vàng trượng, chùy, giản.",
+      "abilities": "Thuấn di liên tiếp, năm đạo ánh sáng vàng, sóng khí phá ảo thuật",
+      "owner": "Hàn Lập",
+      "first_chapter": 2442
+    }
+  ],
+  "locations": [],
+  "factions": [],
+  "items": [
+    {
+      "name": "Huyền Thiên chi bảo",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Cự kiếm xanh thẫm Hàn Lập vung ra tơ kiếm; dùng toàn lực rất tốn pháp lực.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2442
+    },
+    {
+      "name": "gần trăm kiện bảo vật của Mã Lương",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Tự bạo thành quả cầu ánh sáng để làm tan sợi tơ kiếm.",
+      "owner": "Mã Lương",
+      "first_chapter": 2442
+    },
+    {
+      "name": "bổn mạng châu của Hỏa Tu Tử",
+      "type": "vật bản mệnh",
+      "grade": "",
+      "effects": "Mã Lương giữ, dùng để ép Hỏa Tu Tử.",
+      "owner": "Mã Lương",
+      "first_chapter": 2442
+    }
+  ],
+  "techniques": [
+    {
+      "name": "biến thân Phạm Thánh Ma Thần ba đầu sáu tay",
+      "type": "biến thân",
+      "levels": "",
+      "effects": "Ba đầu sáu tay, cầm cự kiếm và năm binh khí vàng, thuấn di truy kích.",
+      "owner": "Hàn Lập",
+      "first_chapter": 2442
+    },
+    {
+      "name": "thuấn di",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Dịch chuyển tức thời, Hàn Lập và Mã Lương đều dùng.",
+      "owner": "Hàn Lập, Mã Lương",
+      "first_chapter": 2442
+    }
+  ],
+  "realms": [
+    {
+      "name": "Chân Tiên",
+      "path": "tiên",
+      "description": "Mã Lương là Chân Tiên, bị giới diện áp chế nên thần thức chỉ ngang Tiên Nhân bình thường.",
+      "first_chapter": 2442
+    },
+    {
+      "name": "Đại Thừa",
+      "path": "tu tiên",
+      "description": "Mã Lương gọi Hàn Lập là 'một tên Đại Thừa'.",
+      "first_chapter": 2442
+    }
+  ],
+  "concepts": [
+    {
+      "term": "áp chế của giới diện",
+      "category": "quy tắc",
+      "definition": "Tiên nhân ở hạ giới bị áp chế, thần thức và Tiên Linh lực không bằng ở Tiên Giới.",
+      "first_chapter": 2442
+    },
+    {
+      "term": "cấm chế thứ hai trên người Hỏa Tu Tử",
+      "category": "thuật ngữ",
+      "definition": "Mã Lương giải khai để thả Hỏa Tu Tử ra.",
+      "first_chapter": 2442
+    }
+  ],
+  "events": [
+    {
+      "name": "Hàn Lập chém kiếm lần hai, Mã Lương tự bạo bảo vật",
+      "type": "chiến đấu",
+      "chapter_start": 2442,
+      "chapter_end": 2442,
+      "location": "",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "tấn công"
+        },
+        {
+          "name": "Mã Lương",
+          "role": "phòng thủ"
+        }
+      ],
+      "cause": "Hàn Lập vung cự kiếm lần hai",
+      "outcome": "Mã Lương tự bạo gần trăm bảo vật, mất một ngón tay mới hóa giải",
+      "consequences": [
+        "Mã Lương hao tổn"
+      ],
+      "winner": "",
+      "methods": "Huyền Thiên chi bảo, tơ kiếm xanh thẫm, tự bạo bảo vật",
+      "time_marker": "",
+      "open_at_start": true,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Ảo thuật sáo bạc của Mã Lương",
+      "type": "chiến đấu",
+      "chapter_start": 2442,
+      "chapter_end": 2442,
+      "location": "",
+      "participants": [
+        {
+          "name": "Mã Lương",
+          "role": "thi triển"
+        },
+        {
+          "name": "Hàn Lập",
+          "role": "phá giải"
+        }
+      ],
+      "cause": "Mã Lương dùng ống sáo bạc gây ảo giác",
+      "outcome": "Hàn Lập phá biển máu ác quỷ, thần thức mạnh hơn nên thoát ảo thuật",
+      "consequences": [
+        "Chiêu sát thủ của Mã Lương không dùng được"
+      ],
+      "winner": "Hàn Lập",
+      "methods": "ống sáo bạc, sóng âm, năm binh khí vàng",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Hàn Lập thuấn di truy kích Mã Lương",
+      "type": "chiến đấu",
+      "chapter_start": 2442,
+      "chapter_end": 2442,
+      "location": "",
+      "participants": [
+        {
+          "name": "Hàn Lập",
+          "role": "truy kích"
+        },
+        {
+          "name": "Mã Lương",
+          "role": "né tránh"
+        }
+      ],
+      "cause": "Hàn Lập muốn ép Mã Lương",
+      "outcome": "Hơn mười lần thuấn di, Mã Lương không có thời gian nghỉ",
+      "consequences": [
+        "Mã Lương thả Hỏa Tu Tử"
+      ],
+      "winner": "",
+      "methods": "thuấn di, năm đạo ánh sáng vàng",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": false,
+      "kind": "explicit"
+    },
+    {
+      "name": "Mã Lương thả Hỏa Tu Tử và lập lời thề",
+      "type": "giao ước",
+      "chapter_start": 2442,
+      "chapter_end": 2442,
+      "location": "",
+      "participants": [
+        {
+          "name": "Mã Lương",
+          "role": "ra lệnh"
+        },
+        {
+          "name": "Hỏa Tu Tử",
+          "role": "nhận giúp có điều kiện"
+        }
+      ],
+      "cause": "Mã Lương gặp rắc rối, cần giúp",
+      "outcome": "Mã Lương thề nhân danh Cửu Nguyên Đạo Tổ, Hỏa Tu Tử nhận quấy nhiễu Hàn Lập",
+      "consequences": [
+        "Hỏa Tu Tử phục vụ thêm vạn năm sau khi về Tiên Giới"
+      ],
+      "winner": "",
+      "methods": "",
+      "time_marker": "",
+      "open_at_start": false,
+      "open_at_end": true,
+      "kind": "explicit"
+    }
+  ],
+  "state_changes": [
+    {
+      "entity": "Mã Lương",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "đủ ngón tay",
+      "new_value": "mất một ngón tay vàng rực",
+      "chapter": 2442,
+      "note": "Điểm ngón để phá tơ kiếm",
+      "quote": "Ngay lập tức ngón tay nổ tung bắn tung tóe máu",
+      "kind": "explicit"
+    },
+    {
+      "entity": "gần trăm kiện bảo vật của Mã Lương",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "còn nguyên",
+      "new_value": "tự bạo hết",
+      "chapter": 2442,
+      "note": "Dùng để làm tan sợi tơ kiếm",
+      "quote": "cả trăm kiện bảo vật đều tự bạo",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Mã Lương",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Chân Tiên (bị giới diện áp chế, Tiên Linh lực còn ít)",
+      "chapter": 2442,
+      "note": "Thần thức ngang Tiên Nhân bình thường",
+      "quote": "vị Chân Tiên này vô cùng kinh sợ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bị ảo thuật sáo bạc ảnh hưởng",
+      "new_value": "thoát ảo thuật, thức hải sáng rõ",
+      "chapter": 2442,
+      "note": "Nhờ khí mát từ Nguyên Anh",
+      "quote": "cảm giác lâng lâng như say rượu trong thức hải Hàn Lập cũng biến mất",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hỏa Tu Tử",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bị cấm chế trong hộp ngọc",
+      "new_value": "được thả ra (giải khai tầng cấm chế thứ hai)",
+      "chapter": 2442,
+      "note": "Mã Lương thả để nhờ giúp",
+      "quote": "giải khai tầng cấm chế thứ hai trên người của ta",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hỏa Tu Tử",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "quái giao râu đỏ",
+      "new_value": "tiểu nhân màu đỏ thẫm cao ba thước",
+      "chapter": 2442,
+      "note": "Hóa hình",
+      "quote": "biến thành một gã tiểu nhân màu đỏ thẫm chỉ cao có ba thước",
+      "kind": "explicit"
+    },
+    {
+      "entity": "bổn mạng châu của Hỏa Tu Tử",
+      "entity_type": "item",
+      "attribute": "owner",
+      "old_value": "Hỏa Tu Tử",
+      "new_value": "Mã Lương (giữ làm điều kiện)",
+      "chapter": 2442,
+      "note": "Mã Lương dọa không trả",
+      "quote": "xem ra ngươi không muốn thu lại bổn mạng châu của ngươi rồi",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hỏa Tu Tử",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "",
+      "new_value": "nhận giúp quấy nhiễu Hàn Lập, thêm vạn năm phục vụ Mã Lương",
+      "chapter": 2442,
+      "note": "Sau khi Mã Lương thề Cửu Nguyên Đạo Tổ",
+      "quote": "ngươi phải tiếp tục phục vụ cho ta thêm vạn năm",
+      "kind": "explicit"
+    }
+  ],
+  "relations": [
+    {
+      "source": "Mã Lương",
+      "relation": "khác",
+      "target": "Hỏa Tu Tử",
+      "start_chapter": 2442,
+      "end_chapter": null,
+      "note": "chủ - tớ phục vụ, lời thề Cửu Nguyên Đạo Tổ",
+      "quote": "ngươi phải tiếp tục phục vụ cho ta thêm vạn năm",
+      "kind": "explicit"
+    }
+  ],
+  "plot_threads": [
+    {
+      "title": "Hỏa Tu Tử giúp Mã Lương dưới lời thề",
+      "type": "lời hứa",
+      "description": "Hỏa Tu Tử chỉ quấy nhiễu, Mã Lương phải tự giết Hàn Lập; thêm vạn năm phục vụ.",
+      "opened_chapter": 2442,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    },
+    {
+      "title": "Chiêu sát thủ Mã Lương chuẩn bị từ đầu không dùng được",
+      "type": "phục bút",
+      "description": "Ảo thuật sáo bạc thất bại nên chiêu sát thủ bị bỏ.",
+      "opened_chapter": 2442,
+      "resolved_chapter": null,
+      "resolution": "",
+      "status": "open"
+    }
+  ]
+}

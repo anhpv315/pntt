@@ -52,11 +52,15 @@
     {
       "seq": 2138,
       "title": "Chương 2144: Lại Đấu Với Nguyên Sát",
-      "summary": "File chỉ chứa các đường dẫn ảnh minh họa (PNTT-2144-...jpg), không có văn bản truyện. Nội dung trận đấu với Nguyên Sát của chương này không có trong văn bản, nên không trích xuất được; diễn biến phải suy từ đầu chương kế (seq 2139).",
+      "summary": "Hàn Lập dùng thuấn di đưa Chu Quả Nhi và Giải Đạo Nhân thoát khỏi phi xa trước khi bị bóp nát. Nguyên Sát bản thể (Đại Thừa) hiện ra từ cung điện nước giữa hồ, mỉa mai Hàn Lập rồi tung bàn tay nước, ngọn núi trắng rồi tám bóng người băng. Hàn Lập hóa Cự Viên ném hai ngọn núi xanh đen, gọi Phạm Thánh Kim Thân và linh khu, cùng Giải Đạo Nhân đập tan các bóng băng.",
       "key_points": [
-        "Chương chỉ có link ảnh, không có nội dung văn bản"
+        "Hàn Lập thuấn di thoát khỏi phi xa cùng hai người",
+        "Nguyên Sát bản thể (Đại Thừa) hiện ra từ cung điện nước",
+        "Núi trắng của Nguyên Sát đóng băng hai ngọn núi xanh đen của Hàn Lập",
+        "Tám bóng người băng bị Hàn Lập và Giải Đạo Nhân phá hết",
+        "Nguyên Sát cười rồi bấm niệm thần chú tiếp (chương kết giữa cảnh)"
       ],
-      "time_marker": ""
+      "time_marker": "vài ngày sau khi Hàn Lập từ thông đạo xông ra"
     },
     {
       "seq": 2139,
@@ -483,6 +487,14 @@
       "abilities": "",
       "owner": "Mộc tộc",
       "first_chapter": 2137
+    },
+    {
+      "name": "Tám bóng người băng của Nguyên Sát",
+      "type": "khác",
+      "description": "Tám bóng người trong suốt như tượng băng, mặt giống Nguyên Sát, lao vào tấn công Hàn Lập và Giải Đạo Nhân; thực lực ngang Ma tôn thường.",
+      "abilities": "Khí lạnh, giao chiến cận chiến",
+      "owner": "Nguyên Sát",
+      "first_chapter": 2138
     }
   ],
   "locations": [
@@ -845,6 +857,14 @@
       "effects": "Mưa ký hiệu vàng bạc xuyên thủng cấm chế, giảm tu vi xuống dưới Đại Thừa",
       "owner": "Giải Đạo Nhân",
       "first_chapter": 2134
+    },
+    {
+      "name": "Thần thông thủy thuộc tính của Nguyên Sát",
+      "type": "thần thông",
+      "levels": "",
+      "effects": "Ngưng nước hồ thành bàn tay khổng lồ, ngọn núi trắng ngàn trượng có ký hiệu lam, rồi vỡ thành băng ('Tụ', 'Phong').",
+      "owner": "Nguyên Sát",
+      "first_chapter": 2138
     }
   ],
   "realms": [
@@ -1101,7 +1121,7 @@
       "methods": "bàn tay xanh khổng lồ",
       "time_marker": "hơn mười ngày sau",
       "open_at_start": false,
-      "open_at_end": true,
+      "open_at_end": false,
       "kind": "explicit"
     },
     {
@@ -1134,11 +1154,11 @@
         "Hàn Lập gặp Ngao Khiếu và Ngân Nguyệt"
       ],
       "winner": "",
-      "methods": "Phá Diệt Phá Mục, ma tướng sói, chùy mắt vàng",
+      "methods": "Phá Diệt Phá Mục, ma tướng sói, chùy mắt vàng; bàn tay nước, ngọn núi trắng đóng băng, tám bóng người băng; Hàn Lập: chim lửa bạc, Cự Viên, hai ngọn núi xanh đen, Phạm Thánh Kim Thân, linh khu, kiếm khí xanh",
       "time_marker": "",
-      "open_at_start": true,
+      "open_at_start": false,
       "open_at_end": false,
-      "kind": "inferred"
+      "kind": "explicit"
     },
     {
       "name": "Hàn Lập trò chuyện với Ngao Khiếu trên thuyền",
@@ -1482,6 +1502,94 @@
       "chapter": 2140,
       "note": "Hàn Lập nói với Ngao Khiếu",
       "quote": "Ta cùng Giải đạo hữu thực hiện một mối giao dịch",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "trên phi xa",
+      "new_value": "trên không cách phi xa hơn hai mươi trượng (thuấn di thoát)",
+      "chapter": 2138,
+      "note": "Trước khi phi xa bị đánh lén",
+      "quote": "thi triển thuật thuấn di, đem cả ba người chạy ra khỏi phi xa",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nguyên Sát",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "",
+      "new_value": "cung điện nước giữa hồ xanh (bản thể đích thân tới Linh giới)",
+      "chapter": 2138,
+      "note": "",
+      "quote": "Mà lần này là bản thể đích thân đến",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Nguyên Sát",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "",
+      "new_value": "Đại Thừa kỳ (bản thể)",
+      "chapter": 2138,
+      "note": "Hàn Lập nhận ra là bản thể",
+      "quote": "chính là một gã Đại Thừa kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "cultivation",
+      "old_value": "Hợp Thể trung kỳ",
+      "new_value": "Hợp Thể hậu kỳ",
+      "chapter": 2138,
+      "note": "Lời Nguyên Sát đánh giá",
+      "quote": "tu luyện tới Hợp Thể hậu kỳ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hàn Lập",
+      "entity_type": "character",
+      "attribute": "other",
+      "old_value": "hình người",
+      "new_value": "Cự Viên lông vàng",
+      "chapter": 2138,
+      "note": "Hóa thân khi đấu ngọn núi trắng",
+      "quote": "hóa thành một con cự viên lông vàng",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Chu Quả Nhi",
+      "entity_type": "character",
+      "attribute": "status",
+      "old_value": "bị cuốn vào trận",
+      "new_value": "được Hàn Lập (Cự Viên) bao bọc, thuấn di tránh",
+      "chapter": 2138,
+      "note": "",
+      "quote": "đem Chu Quả Nhi bao bọc vào trong",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Hai tòa cực sơn",
+      "entity_type": "item",
+      "attribute": "status",
+      "old_value": "đang xông lên",
+      "new_value": "bị đóng chặt trong lớp băng lam của Nguyên Sát",
+      "chapter": 2138,
+      "note": "Sau khi núi trắng vỡ thành băng",
+      "quote": "đã bị đóng chặt trong một lớp băng màu lam",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Tám bóng người băng của Nguyên Sát",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "vừa hiện ra tấn công",
+      "new_value": "bị Hàn Lập, kim thân, linh khu và Giải Đạo Nhân đập tan hết",
+      "chapter": 2138,
+      "note": "",
+      "quote": "Bốn bóng người trong suốt này liền vỡ vụn",
       "kind": "explicit"
     }
   ],

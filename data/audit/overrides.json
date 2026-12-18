@@ -213,6 +213,215 @@
    "after_seq": 2277,
    "source": "user cung cấp 2026-12-18",
    "note": "Lấp chỗ mất chương in 2285 (G-043/G-034). Thứ tự truyện = sau seq 2277 (2278 là bản sao, skip), trước 2279. Bản dán dừng ở cảnh Hàn Lập nhíu mày, có thể thiếu đoạn cuối."
+  },
+  "2442": {
+   "printed": 2427,
+   "title": "Trảm Tiên (trung)",
+   "position": "giữa seq 2419 và 2421",
+   "after_seq": 2419,
+   "source": "user cung cấp 2026-12-18",
+   "note": "Lấp chỗ mất chương in 2427 (G-041): seq 2420 chỉ là bản sao thân bài seq 2419 và vẫn nằm trong skip_seq. Thứ tự truyện = sau seq 2419, trước 2421. User xác nhận bản dán đầy đủ ('2427 đã hết rồi')."
+  }
+ },
+ "restored_chapters": {
+  "2138": {
+   "printed": 2144,
+   "title": "Lại Đấu Với Nguyên Sát",
+   "source": "user cung cấp 2026-12-18",
+   "note": "File gốc chỉ có link ảnh photobucket; đã thay bằng văn bản đầy đủ, bản cũ lưu ở data/chapters_stub_bak/2138.txt. Chương kết giữa cảnh (Nguyên Sát bấm niệm thần chú), nối đầu seq 2139."
+  }
+ },
+ "goc_numbers": {
+  "_doc": "Số chương GỐC (= Qidian = phamnhantutien.org) cho các seq là chương gộp / lệch nhãn. Khoá = seq. Nguồn: phamnhantutien.org (data/audit/muc_luc_goc.txt) + Qidian + hetushu; 2026-12-18. Không dùng để đổi khoá seq.",
+  "22": {
+   "goc": [
+    23
+   ],
+   "title": "Thí dược thỏ",
+   "note": "lệch nhãn +1"
+  },
+  "23": {
+   "goc": [
+    24
+   ],
+   "title": "Kinh hồn định",
+   "note": "nhãn in 23 = gốc 24; không thiếu chương"
+  },
+  "262": {
+   "goc": [
+    265,
+    266
+   ],
+   "titles": [
+    "Chiến Huống",
+    "Kích Đấu"
+   ],
+   "note": "in 263, 21k ký tự, gộp 2 chương gốc; điểm đổi cảnh dòng 72/142"
+  },
+  "401": {
+   "goc": [
+    407,
+    408
+   ],
+   "titles": [
+    "Đảo Qua",
+    "Yêu Thi"
+   ]
+  },
+  "424": {
+   "goc": [
+    431,
+    432
+   ],
+   "titles": [
+    "Hư Thiên Điện",
+    "Cực Âm Tổ Sư"
+   ]
+  },
+  "429": {
+   "goc": [
+    437,
+    438
+   ],
+   "titles": [
+    "Đề Hồn",
+    "Quỷ Vụ Di Hài"
+   ]
+  },
+  "499": {
+   "goc": [
+    510,
+    511
+   ],
+   "titles": [
+    "Hắc Thạch Thành",
+    "Hải Uyên Yêu Thú"
+   ]
+  },
+  "718": {
+   "goc": [
+    736,
+    737,
+    738,
+    739,
+    740,
+    741,
+    742,
+    743
+   ],
+   "title": "Phá Trận Đại Chiến (1)-(8)",
+   "note": "8 chương (không phải 7)"
+  },
+  "739": {
+   "goc": [
+    764,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771
+   ],
+   "title": "Cuộc Chiến Biên Giới (1)-(8)",
+   "note": "gốc 745 là 'Hồi Quy'; vắng 746 chỉ là lệch nhãn"
+  },
+  "975": {
+   "goc": [
+    1007,
+    1008,
+    1009,
+    1010,
+    1011
+   ],
+   "titles": [
+    "Cự Đỉnh",
+    "Thái Âm Chân Hỏa",
+    "Âm Phách Ngưng Hình",
+    "Tu Di Ngũ Hành Bích",
+    "Nhất Phiến Kinh Địch"
+   ]
+  },
+  "976": {
+   "goc": [
+    1012,
+    1013,
+    1014,
+    1015,
+    1016
+   ],
+   "titles": [
+    "Thanh Đồng Sư",
+    "Vạn Cân Áp Thân",
+    "Hóa Tiên Nhị Nữ",
+    "Kim Từ Linh Mộc",
+    "Nguyên Sát Thánh Tổ"
+   ]
+  },
+  "1160": {
+   "goc": [
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211,
+    1212,
+    1213
+   ],
+   "title": "Tinh Cung Chi Chiến (1)-(14)",
+   "note": "14 phần; Qidian lệch +1 từ giữa nhóm (không có mục 1212): cắt theo 14 phần, không theo số tuyệt đối. Chương kế seq 1161 = gốc 1214 (Qidian 1215)"
+  },
+  "1222": {
+   "goc": [
+    1276,
+    1277,
+    1278,
+    1279,
+    1280,
+    1281
+   ],
+   "title": "Cuồng Thú Chi Triều (1)-(6)",
+   "note": "câu Hàn Lập hỏi lại ở gốc 1279 (đã chèn)"
+  },
+  "1270": {
+   "goc": [
+    1329,
+    1330,
+    1331,
+    1332
+   ],
+   "titles": [
+    "Thiên Uyên Phường Thị",
+    "Chân Thiềm Dịch Và Ngọc Thanh Đan",
+    "Thiên Lôi Thành Mộc",
+    "Lôi Văn Thần Bí"
+   ],
+   "note": "3 tiêu đề phụ in 1330-1332 thực là gốc 1330-1332 (đã xác nhận bằng tên); chỉ trùng số in của seq 1323-1325 (nhãn lệch, số gốc của chúng chưa xác định)"
+  },
+  "1807": {
+   "goc": [
+    1875
+   ],
+   "title": "Giao Dịch",
+   "note": "nối liền Ma Dơi"
+  },
+  "1871": {
+   "goc": [
+    1876,
+    1877
+   ],
+   "titles": [
+    "Ma Dơi (1)",
+    "Ma Dơi (2)"
+   ],
+   "note": "bản Trung chỉ 1 chương (魔蝠); đã đủ cả (1),(2)"
   }
  }
 }

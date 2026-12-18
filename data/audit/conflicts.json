@@ -3602,7 +3602,8 @@
   "date": "2026-12-18",
   "batches": [
    "2440-2440",
-   "2441-2441"
+   "2441-2441",
+   "2442-2442"
   ],
   "result": "0 mâu thuẫn thật; 4 mục nhắc lại hợp lệ; 2 điểm cần chuẩn hoá ở Pha 2",
   "items": [
@@ -3647,6 +3648,30 @@
     "entity": "Ngũ Sắc / Tử Sắc Khổng Tước của lão già họ Dịch",
     "verdict": "normalize_phase2",
     "evidence": "2276 'Tử Sắc Khổng Tước' (owner lão già họ Dịch), 2441 'Ngũ Sắc Khổng Tước'"
+   },
+   {
+    "check": "status",
+    "entity": "Mã Lương (2442)",
+    "verdict": "ok",
+    "evidence": "2418 Chân Tiên suy yếu, 2419 bị thương; 2442 mất ngón tay, còn sống; chết ở seq 2421/2422 (sau 2442 trong truyện)"
+   },
+   {
+    "check": "affiliation",
+    "entity": "Hỏa Tu Tử (2442)",
+    "verdict": "ok",
+    "evidence": "2442 được thả, tự do, đòi thề; 2423 thành linh bộc của Hàn Lập; liền mạch"
+   },
+   {
+    "check": "ownership",
+    "entity": "bổn mạng châu của Hỏa Tu Tử",
+    "verdict": "missing_event_low",
+    "evidence": "Chưa mục nào ghi Mã Lương lấy bổn mạng châu; 2442 chỉ cho biết Mã Lương đang giữ"
+   },
+   {
+    "check": "cultivation",
+    "entity": "Hàn Lập (2138)",
+    "verdict": "ok",
+    "evidence": "2138 Hợp Thể hậu kỳ (lời Nguyên Sát) khớp 2140; Nguyên Sát Đại Thừa khớp 2139"
    }
   ]
  }
