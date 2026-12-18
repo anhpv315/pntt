@@ -6,11 +6,21 @@ updated: 2026-12-18
 branch: main
 task: Nạp chương mất và bổ sung nguồn ngoài (in 2247, 2285, 2427, 2144, 15, 1229, 2223, 2225), ghi số gốc
 state: DONE
-stopped_at: Đã nạp, bổ sung và ghi goc_numbers; 407/407 lô, 0 lỗi nghiêm trọng; G-048 đóng, sẵn sàng Pha 2
+stopped_at: Đã nạp, bổ sung và ghi goc_numbers; 407/407 lô, 0 lỗi nghiêm trọng; G-048 đóng; kế hoạch Pha 2 B0-B6 đã lập (mục bên dưới), chưa bắt đầu
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-18-insert-missing-chapters.md
 <!-- STATUS:END -->
+
+### 📋 2026-12-18 — Kế hoạch Pha 2 (chưa bắt đầu)
+Quy mô vào: 3.785 tên nhân vật, 1.861 địa danh, 942 thế lực, 4.521 vật phẩm, 1.575 công pháp/thần thông, 1.487 sinh vật, 323 cảnh giới, 3.175 sự kiện, 10.946 state_changes, 3.495 quan hệ, 2.118 mạch truyện.
+- [ ] B0 chuẩn bị: lọc `skip_seq`, gán `read_order` theo `inserted_chapters.after_seq` (2440 sau 2240, 2441 sau 2277, 2442 sau 2419), gắn số gốc từ `goc_map.json` → `data/pha2/chapters_ordered.json`.
+- [ ] B1 SQLite `data/pntt.db`: bảng chapters + FTS5.
+- [ ] B2 thang cảnh giới (323 tên → `rank`).
+- [ ] B3 hợp nhất nhân vật: tự động chắc chắn (trùng chuẩn hoá, aliases) → chỉ báo (`identity_hints`, links/conflicts) → mơ hồ giữ nguyên; nhóm mơ hồ ⏸ chờ user chọn cách duyệt (tự duyệt / subagent Sonnet / chỉ gộp chắc chắn).
+- [ ] B4 hợp nhất địa danh (cây parent), thế lực, vật phẩm, công pháp, sinh vật; chuẩn hoá Tử Sắc/Ngũ Sắc Khổng Tước; bản đồ Khấp Linh.
+- [ ] B5 nạp relations, events (nối ranh giới lô), state_changes (giữ quote), plot_threads.
+- [ ] B6 nghiệm thu: truy vấn mẫu, chống spoiler `read_order ≤ N`, cập nhật log.
 
 ### ✅ 2026-12-18 — Bổ sung nguồn ngoài: in 15, 1229, 2223, 2225 (+ số gốc)
 - Ghi `goc_numbers` vào overrides.json; G-048 đóng. Pha 1 + bổ sung nguồn hoàn tất, sẵn sàng Pha 2.

@@ -36,5 +36,8 @@ Lấp hai chỗ mất chương thật của G-043 bằng bản gốc user cung c
 - Số gốc cho mọi seq: `tools/build_goc_map.py` (DP căn chỉnh tên với `muc_luc_goc.txt`, mốc cứng `goc_numbers`) → `data/audit/goc_map.json`; thêm mốc seq 430 = gốc 439-443 (Quỷ Vương 1-5); mọi số gốc 1-2446 đều có seq nhận. Không cần agent ngoài cho seq 1323-1325 (= gốc 1385-1387). Còn 4 seq conf none (445, 446, 1404, 1513).
 - Đợt 2 (bao-cao-2.md): lưu `data/audit/muc_luc_goc.txt`; chương in 2223 đã đủ câu "Bảo Hoa liếc mắt về phía lão già rồi lạnh nhạt trả lời."; xác nhận Ma Dơi gộp 1876-1877, Kinh hồn định = gốc 24, Chiến huống = gốc 265+266. Số gốc các chương gộp D1-D11 có tên và câu đầu trong báo cáo (chưa nạp vào overrides).
 
+## Kế hoạch Pha 2
+- Đã lập kế hoạch B0-B6 (chi tiết ở current-state.md); chưa bắt đầu.
+
 ## Còn lại
 - Bản dán có thể thiếu vài dòng cuối. Còn thiếu một câu ở chương in 1229 (seq 1222). Pha 2: chuẩn hoá 'Tử Sắc'/'Ngũ Sắc Khổng Tước', sắp thứ tự theo `inserted_chapters`.
