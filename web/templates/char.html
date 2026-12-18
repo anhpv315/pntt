@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% from '_m.html' import ch, ref, rel_groups, pager, back %}
+{% block title %}{{ c.name }}{% endblock %}
+{% block main %}
+<header class="ph">
+  <p class="kicker">Nhân vật · xuất hiện từ {{ ch(first_goc) }}</p>
+  <div class="titlerow">{{ back('/nhan-vat', 'danh sách nhân vật') }}<h1>{{ c.name }}</h1></div>
+  {% if aliases %}<p class="aka">Còn gọi: {{ aliases[:14]|join(', ') }}{% if aliases|length > 14 %}…{% endif %}</p>{% endif %}
+  <p class="tags">
+    {% if c.gender %}<span>{{ c.gender }}</span>{% endif %}
+    {% if c.race %}<span>{{ c.race }}</span>{% endif %}
+    {% if realms %}<span class="gold">{{ realms[-1].name }}</span>{% endif %}
+    {% if death %}<span class="dead">Đã mất</span>{% endif %}
+    <a class="btn ghost" href="/quan-he#{{ c.id }}">Xem trên mạng quan hệ</a>
+  </p>
+</header>
+
+{% if death %}
+<p class="dead-box">Tử vong ở {{ ch(death.goc) }}{% if death.note %}: {{ death.note }}{% endif %}{% if death.low %} <span class="muted">(độ chắc thấp: còn được nhắc nhiều chương sau)</span>{% endif %}</p>
+{% endif %}
+
+<div class="cols">
+<div class="col-main">
+  <section class="block">
+    <h2>Hồ sơ tới chương {{ N|so }}</h2>
+    <dl class="dl">
+      {% if profile.description %}<div><dt>Mô tả</dt><dd>{{ profile.description }}</dd></div>{% endif %}
+      {% if profile.appearance %}<div><dt>Ngoại hình</dt><dd>{{ profile.appearance }}</dd></div>{% endif %}
+      {% if profile.personality %}<div><dt>Tính cách</dt><dd>{{ profile.personality }}</dd></div>{% endif %}
+      {% if profile.origin %}<div><dt>Xuất thân</dt><dd>{{ profile.origin }}</dd></div>{% endif %}
+      {% if profile.age_note %}<div><dt>Tuổi</dt><dd>{{ profile.age_note }}</dd></div>{% endif %}
+      {% if aff %}<div><dt>Thế lực, thân phận</dt><dd>{{ ref(aff[-1].url, aff[-1].value) }} <span class="when">{{ ch(aff[-1].goc) }}</span></dd></div>{% endif %}
+      {% if loc %}<div><dt>Vị trí gần nhất</dt><dd>{{ ref(loc.url, loc.value) }} <span class="when">{{ ch(loc.goc) }}</span></dd></div>{% endif %}
+    </dl>
+    {% if hints %}<p class="chips">{% for h in hints %}<span>{{ h }}</span>{% endfor %}</p>{% endif %}
+  </section>
+
+  <section class="block">
+    <h2>Quan hệ</h2>
+    {{ rel_groups(rels) }}
+  </section>
+
+  <section class="block">
+    <h2>Sự kiện tham gia <span class="count">{{ ev_total|so }}</span></h2>
+    {% if events %}
+    <ol class="events">
+    {% for e in events %}
+      <li><span class="when">{{ ch(e.goc) }}</span>
+        <div><b>{{ e.name }}</b>{% if e.role %} <span class="role">· {{ e.role }}</span>{% endif %}
+        {% if e.location %}<span class="muted"> · tại {{ ref(e.loc_url, e.location) }}</span>{% endif %}
+        {% if e.outcome %}<p>{{ e.outcome }}</p>{% endif %}</div></li>
+    {% endfor %}
+    </ol>
+    {{ pager(ev_page, ev_pages, '/nhan-vat/' ~ c.id ~ '?', 'sk') }}
+    {% else %}<p class="muted">Chưa có sự kiện nào.</p>{% endif %}
+  </section>
+</div>
+
+<aside class="col-side">
+  {% if realms %}
+  <section class="block">
+    <h2>Cảnh giới</h2>
+    <ol class="steps">
+    {% for r in realms %}<li><b>{{ r.name }}</b> <span class="when">{{ ch(r.goc) }}</span>{% if r.raw and r.raw != r.name %}<small>{{ r.raw }}</small>{% endif %}</li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+  {% if items %}
+  <section class="block">
+    <h2>Từng sở hữu <span class="count">{{ items|length }}</span></h2>
+    <ul class="plain">
+    {% for i in items[-60:]|reverse %}<li><a href="{{ i.url }}">{{ i.name }}</a> <span class="muted">{{ i.etype }}</span> <span class="when">{{ ch(i.goc) }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if status %}
+  <section class="block">
+    <h2>Trạng thái gần đây</h2>
+    <ul class="plain">{% for s in status|reverse %}<li>{{ s.value }} <span class="when">{{ ch(s.goc) }}</span></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% if history|length > 1 %}
+  <section class="block">
+    <details><summary>Diễn biến mô tả qua các chương ({{ history|length }})</summary>
+      <ol class="steps">{% for h in history %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol>
+    </details>
+  </section>
+  {% endif %}
+</aside>
+</div>
+{% endblock %}

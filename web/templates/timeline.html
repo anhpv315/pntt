@@ -1,0 +1,166 @@
+{% extends 'base.html' %}
+{% from '_m.html' import pager %}
+{% set COLOR = {'Chưa rõ': '#4a5468', 'Phàm nhân': '#9aa3b2', 'Luyện Khí': '#7fa7d6', 'Trúc Cơ': '#6fc3d0', 'Kết Đan': '#6fd3a8',
+  'Nguyên Anh': '#a8d86f', 'Hóa Thần': '#e6d45a', 'Luyện Hư': '#f2b04a', 'Hợp Thể': '#f28a5a', 'Đại Thừa': '#f2789a', 'cao': '#c39bff'} %}
+{% set span = (N - 1) if N > 1 else 1 %}
+{% macro pc(x) %}{{ '%.3f'|format((x - 1) * 100 / span) }}%{% endmacro %}
+{% set pick_ids = picked|map(attribute='id')|list %}
+{% macro url(xep=sort, loc=show, q_=q, chon=pick_ids) %}/dong-thoi-gian?q={{ quote(q_) }}{% if xep != 'nhac' %}&xep={{ xep }}{% endif %}{% if loc %}&loc={{ loc }}{% endif %}{% if chon %}&chon={{ chon|join(',') }}{% endif %}{% endmacro %}
+{% block title %}Dòng thời gian nhân vật{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Dòng thời gian nhân vật</h1>
+  <p class="lead">Mỗi dòng là một nhân vật, từ lần đầu đến lần cuối xuất hiện. Màu thanh là cảnh giới lúc đó. Cột nền là vùng đất truyện đang diễn ra. {% if picked %}Đang xem {{ picked|length }} nhân vật đã chọn{% else %}{{ total|so }} nhân vật có tên{% if q %} khớp “{{ q }}”{% endif %}{% endif %}, tính tới chương {{ N|so }}.</p>
+  <form class="filter suggest" action="/dong-thoi-gian" data-kind="c" data-mode="pick" data-picked="{{ pick_ids|join(',') }}">
+    <input name="q" value="{{ q }}" placeholder="Gõ tên hoặc tên gọi khác để chọn nhân vật (gõ không dấu được)" aria-label="Lọc nhân vật">
+    <ul class="sug" hidden></ul>
+    {% if sort != 'nhac' %}<input type="hidden" name="xep" value="{{ sort }}">{% endif %}
+    {% if show %}<input type="hidden" name="loc" value="{{ show }}">{% endif %}
+    <button class="btn">Lọc</button>
+  </form>
+  {% if picked %}
+  <div class="picks" aria-label="Nhân vật đã chọn">
+    {% for p in picked %}<span class="pick"><a href="/nhan-vat/{{ p.id }}">{{ p.name }}</a><a class="x" href="{{ url(chon=pick_ids|reject('equalto', p.id)|list) }}" aria-label="Bỏ chọn {{ p.name }}" title="Bỏ chọn">×</a></span>{% endfor %}
+    {% if picked|length > 1 %}<a class="clear" href="{{ url(chon=[]) }}">Bỏ chọn tất cả</a>{% endif %}
+  </div>
+  {% endif %}
+</header>
+
+<div class="tl-bar">
+  <nav class="tl-chips" aria-label="Lọc và sắp xếp">
+    {% for k, label in shows.items() %}<a href="{{ url(loc=k, chon=[]) }}"{% if k == show %} aria-current="true"{% endif %}>{{ label }}</a>{% endfor %}
+    {% for k, label in sorts.items() %}<a class="sort" href="{{ url(xep=k) }}"{% if k == sort %} aria-current="true"{% endif %}>Sắp xếp: {{ label }}</a>{% endfor %}
+  </nav>
+  <p class="tl-spoil">Sau ch. {{ N|so }} bị ẩn để tránh spoiler</p>
+</div>
+
+{% if rows %}
+<div class="tl" data-n="{{ N }}">
+  <div class="tl-bg" aria-hidden="true">
+    <div class="tl-cur" hidden><span></span></div>
+    {% for r in regions %}<div class="band{{ loop.index0 % 2 }}" style="left: {{ pc(r.a) }}; width: calc({{ pc(r.b) }} - {{ pc(r.a) }})">{% if (r.b - r.a) / span > 0.06 %}<span>{{ r.name }}</span>{% endif %}</div>{% endfor %}
+  </div>
+  <div class="tl-head" aria-hidden="true"></div>
+  <ul class="tl-rows">
+  {% for c in rows %}
+    {% set s0, s1 = (c.a - 1) * 100 / span, (c.b - 1) * 100 / span %}
+    <li>
+      <a class="tl-name{% if c.id == 'c00001' %} hl{% endif %}" href="/nhan-vat/{{ c.id }}" data-id="{{ c.id }}" aria-describedby="tl-tip">{{ c.name }}{% if c.dead %} <em class="chip-dead">Đã mất</em>{% endif %}</a>
+      <div class="tl-track">
+        {% set dead_in = c.dead and s1 > 82 %}{% set dead_left = dead_in and s0 > 22 %}
+        {% if s0 > 30 and not dead_left %}<span class="tl-note l" style="right: calc({{ 100 - s0 }}% + 10px)">xuất hiện · ch. {{ c.a|so }}</span>{% endif %}
+        <div class="tl-line" data-id="{{ c.id }}" style="left: {{ pc(c.a) }}; width: calc({{ pc(c.b) }} - {{ pc(c.a) }})" role="img"
+             aria-label="{{ c.name }}: ch. {{ c.a|so }}–{{ c.b|so }}{% for s in c.segs %}, {{ s.name }} từ ch. {{ s.a|so }}{% endfor %}{% if c.dead %}, chết ở ch. {{ c.dead|so }}{% endif %}">
+          {% for s in c.segs %}<i style="flex-grow: {{ [s.b - s.a, 1]|max }}; background: {{ COLOR[s.key] }}"></i>{% endfor %}
+        </div>
+        {% for u in c.ups %}<span class="tl-up" style="left: {{ pc(u) }}" title="Đột phá · ch. {{ u|so }}"></span>{% endfor %}
+        {% if c.dead %}
+          <span class="tl-note dead{% if dead_in and not dead_left %} pill{% endif %}" style="{% if dead_left %}right: calc({{ 100 - s0 }}% + 10px){% elif dead_in %}right: calc({{ 100 - s1 }}% + 4px){% else %}left: calc({{ pc(c.b) }} + 6px){% endif %}"><svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 2 L12 12 M12 2 L2 12"/></svg>chết · ch. {{ c.dead|so }}</span>
+        {% elif s1 < 78 %}
+          <span class="tl-note r" style="left: calc({{ pc(c.b) }} + 10px)">lần cuối gặp · ch. {{ c.b|so }}</span>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  <div class="tl-tip" id="tl-tip" role="tooltip" hidden></div>
+  <script type="application/json" id="tl-data">{{ tips|tojson }}</script>
+  <div class="tl-axis" aria-hidden="true">
+    {% for t in ticks %}<span style="left: {{ pc(t) }}"{% if loop.last %} class="end"{% elif loop.first %} class="start"{% endif %}>ch. {{ t|so }}</span>{% endfor %}
+  </div>
+</div>
+
+<div class="tl-legend">
+  {% for k in ['Chưa rõ', 'Phàm nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa', 'cao'] %}
+  <span><i style="background: {{ COLOR[k] }}"></i>{{ 'Độ Kiếp trở lên' if k == 'cao' else k }}</span>
+  {% endfor %}
+  <span><b class="dot"></b>đột phá</span>
+  <span><svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 2 L12 12 M12 2 L2 12"/></svg>chết</span>
+  <span class="muted">Rê chuột lên thanh để xem chi tiết tại từng chương (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</span>
+</div>
+{% else %}
+<p class="muted">Không có nhân vật nào.</p>
+{% endif %}
+{{ pager(trang, pages, url() ~ '&') }}
+{% endblock %}
+{% block scripts %}
+<script>
+{
+  /* Tooltip dòng thời gian: chương dưới con trỏ, cảnh giới, thế lực, nơi ở, sự kiện gần nhất; vạch dọc theo chương. */
+  const tl = document.querySelector('.tl');
+  if (tl) {
+    const D = JSON.parse(document.getElementById('tl-data').textContent), N = +tl.dataset.n || 1;
+    const tip = document.getElementById('tl-tip'), cur = tl.querySelector('.tl-cur'), bg = tl.querySelector('.tl-bg');
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fmt = n => Number(n).toLocaleString('vi-VN');
+    const at = (list, x) => { let v = null; for (const r of list) { if (r[0] > x) break; v = r; } return v; };
+    const chAt = clientX => {
+      const r = bg.getBoundingClientRect();
+      return Math.round(1 + Math.max(0, Math.min(1, (clientX - r.left) / r.width)) * (N - 1));
+    };
+    function html(d, x) {
+      const seg = d.s.find(s => x >= s[1] && x <= s[2]) || d.s[d.s.length - 1];
+      const aff = at(d.aff, x), loc = at(d.loc, x);
+      const near = d.ev.map(e => [Math.abs(e[0] - x), e]).sort((a, b) => a[0] - b[0]).slice(0, 3).map(p => p[1]).sort((a, b) => a[0] - b[0]);
+      const meta = [d.g, d.r && d.r !== 'người' ? d.r : ''].filter(Boolean).join(' · ');
+      let h = `<p class="tt-h"><b>${esc(d.n)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}</p>`;
+      h += `<p class="tt-ch"><b>ch. ${fmt(x)}</b>${seg ? ` · ${esc(seg[0])} <small>(ch. ${fmt(seg[1])}–${fmt(seg[2])})</small>` : ''}</p>`;
+      if (aff || loc) h += '<dl>' + (aff ? `<dt>Thế lực</dt><dd>${esc(aff[1])} <small>từ ch. ${fmt(aff[0])}</small></dd>` : '')
+        + (loc ? `<dt>Ở</dt><dd>${esc(loc[1])} <small>từ ch. ${fmt(loc[0])}</small></dd>` : '') + '</dl>';
+      if (near.length) h += '<p class="tt-sub">Sự kiện gần ch. ' + fmt(x) + '</p><ul>' + near.map(e => `<li><small>ch. ${fmt(e[0])}</small> ${esc(e[1].length > 80 ? e[1].slice(0, 79) + '…' : e[1])}</li>`).join('') + '</ul>';
+      h += `<p class="tt-f">Xuất hiện ch. ${fmt(d.a)}–${fmt(d.b)} · ${fmt(d.ev.length)} sự kiện${d.d ? ` · <span class="dead">chết ở ch. ${fmt(d.d)}${d.note ? ': ' + esc(d.note) : ''}</span>` : ''}</p>`;
+      return h;
+    }
+    function place(cx, cy) {
+      const w = tip.offsetWidth, h = tip.offsetHeight, pad = 14;
+      let x = cx + pad, y = cy + pad;
+      if (x + w > innerWidth - 8) x = cx - w - pad;
+      if (y + h > innerHeight - 8) y = cy - h - pad;
+      tip.style.left = Math.max(8, x) + 'px'; tip.style.top = Math.max(8, y) + 'px';
+    }
+    let key = '';
+    function show(id, x, cx, cy) {
+      const d = D[id];
+      if (!d) return hide();
+      const k = id + ':' + x;
+      if (k !== key) { tip.innerHTML = html(d, x); key = k; }
+      tip.hidden = false; place(cx, cy);
+    }
+    function hide() { tip.hidden = true; key = ''; }
+    function line(x) {
+      cur.hidden = false;
+      const pct = (x - 1) * 100 / Math.max(1, N - 1);
+      cur.style.left = pct + '%'; cur.classList.toggle('flip', pct > 92);
+      cur.firstChild.textContent = 'ch. ' + fmt(x);
+    }
+    tl.addEventListener('mousemove', e => {
+      const track = e.target.closest('.tl-track');
+      if (!track) { cur.hidden = true; hide(); return; }
+      const x = chAt(e.clientX);
+      line(x);
+      const bar = track.querySelector('.tl-line'), r = bar.getBoundingClientRect();
+      if (e.clientX >= r.left - 6 && e.clientX <= r.right + 6) {
+        const d = D[bar.dataset.id];
+        show(bar.dataset.id, Math.max(d.a, Math.min(d.b, x)), e.clientX, e.clientY);
+      } else hide();
+    });
+    tl.addEventListener('mouseleave', () => { cur.hidden = true; hide(); });
+    tl.addEventListener('click', e => {
+      const bar = e.target.closest('.tl-line');
+      if (bar) location.href = '/nhan-vat/' + bar.dataset.id;
+    });
+    /* bàn phím: focus vào tên thì hiện tooltip tại lần gặp cuối */
+    tl.addEventListener('focusin', e => {
+      const a = e.target.closest('.tl-name');
+      if (!a || !D[a.dataset.id]) return;
+      const r = a.getBoundingClientRect(), d = D[a.dataset.id];
+      show(a.dataset.id, d.b, r.right, r.top);
+    });
+    tl.addEventListener('focusout', hide);
+    addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+    addEventListener('scroll', hide, { passive: true });
+  }
+}
+</script>
+{% endblock %}
+

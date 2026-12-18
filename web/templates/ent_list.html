@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% from '_m.html' import pager, suggest_input, picks %}
+{% block title %}{{ ETYPES[loai] if loai else 'Thực thể' }}{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>{{ ETYPES[loai] if loai else 'Địa danh, thế lực, vật phẩm…' }}</h1>
+  <p class="lead">{% if picked %}Đang xem {{ picked|length }} mục đã chọn{% else %}{{ total|so }} mục{% if q %} khớp “{{ q }}”{% endif %}, xuất hiện tới chương {{ N|so }}{% endif %}.</p>
+  <nav class="tabs">
+    <a href="/thuc-the?q={{ quote(q) }}" {% if not loai and not picked %}aria-current="page"{% endif %}>Tất cả</a>
+    {% for k, v in ETYPES.items() %}<a href="/thuc-the?loai={{ k }}&q={{ quote(q) }}" {% if loai == k and not picked %}aria-current="page"{% endif %}>{{ v }}</a>{% endfor %}
+  </nav>
+  <form class="filter suggest" action="/thuc-the" data-kind="{{ loai or 'entity' }}" data-mode="pick" data-picked="{{ picked|map(attribute='id')|join(',') }}">
+    <input type="hidden" name="loai" value="{{ loai }}">
+    {{ suggest_input(q, loai, picked, 'Gõ tên để chọn' ~ (' ' ~ ETYPES[loai]|lower if loai else '') ~ ' (gõ không dấu được)', 'Lọc') }}
+    <button class="btn">Lọc</button>
+  </form>
+  {{ picks(picked, '/thuc-the?') }}
+</header>
+<ul class="cards">
+{% for e in rows %}
+  <li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span></a></li>
+{% else %}
+  <li class="muted">Không có mục nào.</li>
+{% endfor %}
+</ul>
+{{ pager(trang, pages, '/thuc-the?loai=' ~ loai ~ '&q=' ~ quote(q) ~ '&') }}
+{% endblock %}

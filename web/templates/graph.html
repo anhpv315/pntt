@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}Mạng quan hệ{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/graph.css">{% endblock %}
+{% block body_class %}gpage{% endblock %}
+{% block main %}
+<div class="gwrap">
+<h1 style="margin: 0; font-size: 28px">Mạng quan hệ theo arc</h1>
+<p style="margin: 8px 0 0; max-width: 860px; font-size: 14px; line-height: 22px; color: #9aa3b2">Hàn Lập luôn ở giữa. Cuộn xuống để đi theo truyện: tới chương nào, những người gắn với ông ở chương đó hiện ra tới đó. Bấm bất kỳ ai để đưa người đó vào giữa và xem toàn bộ quan hệ của họ tới hết arc đang xem. Chỉ gồm những gì xảy ra tới chương {{ N|so }}.</p>
+</div>
+
+<div id="scrolly">
+<div class="sticky">
+<nav class="tl" aria-label="Dòng thời gian">
+<div class="now" id="now"></div>
+<ol id="arcs"></ol>
+<div class="legend">
+<span style="color: #8fb8ff"><i style="border-top-style: solid"></i>Sư môn</span>
+<span style="color: #ff8fc8"><i style="border-top-style: solid; border-top-width: 3px"></i>Thân tình</span>
+<span style="color: #6fd39a"><i style="border-top-style: dotted; border-top-width: 3px"></i>Đồng minh</span>
+<span style="color: #ff6b6b"><i style="border-top-style: dashed"></i>Kẻ thù</span>
+<span style="color: #a7b0bf"><i style="border-top-style: dashed; border-top-width: 1px"></i>Khác, sở hữu</span>
+</div>
+</nav>
+<div class="graph" id="stage">
+<svg id="lines" aria-hidden="true"></svg>
+<div id="layer"></div>
+<div class="hint" id="hint"></div>
+<div class="loading" id="loading">Đang nạp dữ liệu…</div>
+</div>
+<aside class="detail" id="detail" aria-live="polite"></aside>
+</div>
+</div>
+
+{% endblock %}
+{% block scripts %}<script src="/static/graph.js"></script>{% endblock %}

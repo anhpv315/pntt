@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dòng thời gian nhân vật</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap&amp;subset=vietnamese">
+<style>
+body{margin:0;background:#11151d}
+a{color:#c4cbd6}a:hover{color:#ffffff}
+</style>
+</head>
+<body>
+<div style="position: relative; width: 1440px; height: 820px; overflow: hidden; background: #11151d; color: #e9e6dd; font-family: 'Be Vietnam Pro', system-ui, sans-serif">
+<div style="position: absolute; left: 0; top: 0; width: 1440px; height: 64px; box-sizing: border-box; padding: 0 32px; display: flex; align-items: center; gap: 24px; background: #0b0e14; border-bottom: 1px solid #263041">
+<div style="font-weight: 700; font-size: 16px; color: #f2c14e; white-space: nowrap">PNTT · Bách khoa trực quan</div>
+<nav style="display: flex; gap: 4px">
+<a href="main.html" style="padding: 10px 14px; border-radius: 8px; font-size: 14px; text-decoration: none">Hành trình</a>
+<a href="ladder.html" style="padding: 10px 14px; border-radius: 8px; font-size: 14px; text-decoration: none">Cảnh giới</a>
+<a href="timeline.html" style="padding: 10px 14px; border-radius: 8px; font-size: 14px; text-decoration: none; background: #243049; color: #ffffff; font-weight: 600">Dòng thời gian</a>
+<a href="graph.html" style="padding: 10px 14px; border-radius: 8px; font-size: 14px; text-decoration: none">Quan hệ</a>
+<a href="chain.html" style="padding: 10px 14px; border-radius: 8px; font-size: 14px; text-decoration: none">Truyền thừa</a>
+</nav>
+<div style="flex: 1"></div>
+<input aria-label="Tìm nhân vật, vật phẩm, địa danh" placeholder="Tìm nhân vật, vật phẩm…" style="width: 220px; height: 36px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #334055; background: #161c27; color: #e9e6dd; font-family: inherit; font-size: 13px">
+<div style="display: flex; align-items: center; gap: 8px; height: 36px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; background: #2c2312; border: 1px solid #f2b04a; font-size: 13px; color: #f2d9a8; white-space: nowrap">Đã đọc đến <b style="color: #ffffff">ch. 1.200</b> / 2.446</div>
+</div>
+
+<div style="position: absolute; left: 64px; top: 84px; font-size: 28px; font-weight: 700">Dòng thời gian nhân vật</div>
+<div style="position: absolute; left: 64px; top: 126px; font-size: 14px; color: #9aa3b2">Mỗi dòng là một nhân vật, từ lần đầu đến lần cuối xuất hiện. Màu thanh là cảnh giới lúc đó. Cột nền là vùng đất truyện đang diễn ra.</div>
+
+<div style="position: absolute; left: 64px; top: 158px; display: flex; gap: 8px; font-size: 12px">
+<span style="padding: 5px 10px; border-radius: 999px; background: #243049; color: #ffffff">Tất cả</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #c39bff; color: #dcc8ff">Hoàng Phong Cốc</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #c39bff; color: #dcc8ff">Loạn Tinh Hải</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #c39bff; color: #dcc8ff">Lạc Vân Tông</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #334055; color: #c4cbd6">Sắp xếp: xuất hiện trước</span>
+</div>
+<div style="position: absolute; left: 1000px; top: 162px; width: 376px; text-align: right; font-size: 12px; color: #f2d9a8">Sau ch. 1.200 bị ẩn để tránh spoiler</div>
+
+<div style="position: absolute; left: 280px; top: 200px; width: 365px; height: 480px; background: #151b26"></div>
+<div style="position: absolute; left: 645px; top: 200px; width: 274px; height: 480px; background: #18202e"></div>
+<div style="position: absolute; left: 919px; top: 200px; width: 320px; height: 480px; background: #151b26"></div>
+<div style="position: absolute; left: 1239px; top: 200px; width: 137px; height: 480px; background: #18202e"></div>
+<div style="position: absolute; left: 1380px; top: 200px; width: 28px; height: 480px; border-radius: 4px; background: repeating-linear-gradient(135deg, #2a2312 0, #2a2312 6px, #11151d 6px, #11151d 12px)"></div>
+<div style="position: absolute; left: 288px; top: 206px; font-size: 12px; color: #d9b98f">Việt quốc</div>
+<div style="position: absolute; left: 653px; top: 206px; font-size: 12px; color: #d9b98f">Loạn Tinh Hải</div>
+<div style="position: absolute; left: 927px; top: 206px; font-size: 12px; color: #d9b98f">Thiên Nam</div>
+<div style="position: absolute; left: 1247px; top: 206px; font-size: 12px; color: #d9b98f">Đại Tấn</div>
+
+<div style="position: absolute; left: 64px; top: 248px; width: 200px; font-size: 14px; font-weight: 700">Hàn Lập</div>
+<div style="position: absolute; left: 64px; top: 304px; width: 200px; font-size: 14px">Nam Cung Uyển</div>
+<div style="position: absolute; left: 64px; top: 360px; width: 200px; font-size: 14px">Lệ Phi Vũ</div>
+<div style="position: absolute; left: 64px; top: 416px; width: 200px; font-size: 14px">Mặc Đại Phu</div>
+<div style="position: absolute; left: 64px; top: 472px; width: 200px; font-size: 14px">Lý Hóa Nguyên</div>
+<div style="position: absolute; left: 64px; top: 528px; width: 200px; font-size: 14px">Cực Âm Tổ Sư</div>
+<div style="position: absolute; left: 64px; top: 584px; width: 200px; font-size: 14px">Tử Linh</div>
+<div style="position: absolute; left: 64px; top: 640px; width: 200px; font-size: 14px">Ngân Nguyệt</div>
+
+<div style="position: absolute; left: 280px; top: 246px; width: 1096px; height: 24px; display: flex; border-radius: 12px; overflow: hidden">
+<div style="width: 14px; background: #9aa3b2"></div>
+<div style="width: 105px; background: #7fa7d6"></div>
+<div style="width: 182px; background: #6fc3d0"></div>
+<div style="width: 210px; background: #6fd3a8"></div>
+<div style="width: 448px; background: #a8d86f"></div>
+<div style="width: 137px; background: #e6d45a"></div>
+</div>
+<div style="position: absolute; left: 290px; top: 254px; width: 8px; height: 8px; border-radius: 50%; background: #11151d; border: 1px solid #ffffff"></div>
+<div style="position: absolute; left: 395px; top: 254px; width: 8px; height: 8px; border-radius: 50%; background: #11151d; border: 1px solid #ffffff"></div>
+<div style="position: absolute; left: 577px; top: 254px; width: 8px; height: 8px; border-radius: 50%; background: #11151d; border: 1px solid #ffffff"></div>
+<div style="position: absolute; left: 787px; top: 254px; width: 8px; height: 8px; border-radius: 50%; background: #11151d; border: 1px solid #ffffff"></div>
+<div style="position: absolute; left: 1235px; top: 254px; width: 8px; height: 8px; border-radius: 50%; background: #11151d; border: 1px solid #ffffff"></div>
+
+<div style="position: absolute; left: 463px; top: 304px; width: 913px; height: 20px; display: flex; border-radius: 10px; overflow: hidden">
+<div style="width: 228px; background: #6fd3a8"></div>
+<div style="width: 685px; background: #a8d86f"></div>
+</div>
+<div style="position: absolute; left: 298px; top: 360px; width: 256px; height: 20px; border-radius: 10px; background: #9aa3b2"></div>
+<div style="position: absolute; left: 564px; top: 362px; font-size: 12px; color: #9aa3b2">lần cuối gặp · ch. 300</div>
+<div style="position: absolute; left: 283px; top: 416px; width: 38px; height: 20px; border-radius: 10px; background: #9aa3b2"></div>
+<svg role="img" aria-label="Mặc Đại Phu chết ở chương 45" width="14" height="14" sc-camel-view-box="0 0 14 14" style="position: absolute; left: 326px; top: 419px; width: 14px; height: 14px; fill: none; stroke: #ff6b6b; stroke-width: 3; stroke-linecap: round"><path d="M2 2 L12 12 M12 2 L2 12"></path></svg>
+<div style="position: absolute; left: 348px; top: 418px; font-size: 12px; color: #ff9b9b">chết · ch. 45</div>
+<div style="position: absolute; left: 408px; top: 472px; width: 255px; height: 20px; border-radius: 10px; background: #6fd3a8"></div>
+<div style="position: absolute; left: 663px; top: 528px; width: 256px; height: 20px; border-radius: 10px; background: #a8d86f"></div>
+<svg role="img" aria-label="Cực Âm Tổ Sư chết ở chương 700" width="14" height="14" sc-camel-view-box="0 0 14 14" style="position: absolute; left: 924px; top: 531px; width: 14px; height: 14px; fill: none; stroke: #ff6b6b; stroke-width: 3; stroke-linecap: round"><path d="M2 2 L12 12 M12 2 L2 12"></path></svg>
+<div style="position: absolute; left: 946px; top: 530px; font-size: 12px; color: #ff9b9b">chết · ch. 700</div>
+<div style="position: absolute; left: 718px; top: 584px; width: 658px; height: 20px; display: flex; border-radius: 10px; overflow: hidden">
+<div style="width: 201px; background: #6fc3d0"></div>
+<div style="width: 274px; background: #6fd3a8"></div>
+<div style="width: 183px; background: #a8d86f"></div>
+</div>
+<div style="position: absolute; left: 1266px; top: 640px; width: 110px; height: 20px; border-radius: 10px; background: #a8d86f"></div>
+<div style="position: absolute; left: 1120px; top: 642px; width: 136px; text-align: right; font-size: 12px; color: #9aa3b2">xuất hiện · ch. 1.080</div>
+
+<div style="position: absolute; left: 280px; top: 688px; width: 1096px; height: 1px; background: #3a4558"></div>
+<div style="position: absolute; left: 280px; top: 696px; font-size: 11px; color: #9aa3b2">ch. 1</div>
+<div style="position: absolute; left: 536px; top: 696px; font-size: 11px; color: #9aa3b2">ch. 300</div>
+<div style="position: absolute; left: 810px; top: 696px; font-size: 11px; color: #9aa3b2">ch. 600</div>
+<div style="position: absolute; left: 1084px; top: 696px; font-size: 11px; color: #9aa3b2">ch. 900</div>
+<div style="position: absolute; left: 1316px; top: 696px; width: 60px; text-align: right; font-size: 11px; color: #9aa3b2">ch. 1.200</div>
+
+<div style="position: absolute; left: 64px; top: 740px; width: 1312px; display: flex; flex-wrap: wrap; align-items: center; gap: 18px; font-size: 13px; color: #c4cbd6">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #9aa3b2"></span>Phàm nhân</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #7fa7d6"></span>Luyện Khí</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #6fc3d0"></span>Trúc Cơ</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #6fd3a8"></span>Kết Đan</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #a8d86f"></span>Nguyên Anh</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 16px; height: 10px; border-radius: 5px; background: #e6d45a"></span>Hóa Thần</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; border: 1px solid #ffffff"></span>đột phá</span>
+<span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 14 14" style="fill: none; stroke: #ff6b6b; stroke-width: 3; stroke-linecap: round"><path d="M2 2 L12 12 M12 2 L2 12"></path></svg>chết</span>
+<span style="color: #9aa3b2">Rê chuột lên thanh để xem chương và nguyên văn; bấm tên để mở mạng quan hệ.</span>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% from '_m.html' import ch, ref, rel_groups, back %}
+{% block title %}{{ e.name }}{% endblock %}
+{% block main %}
+<header class="ph">
+  <p class="kicker"><a href="/thuc-the?loai={{ e.etype }}">{{ etype }}</a>{% if e.type %} · {{ e.type }}{% endif %} · xuất hiện từ {{ ch(first_goc) }}</p>
+  {% if chain %}<p class="path">{% for c in chain %}<a href="{{ c.url }}">{{ c.name }}</a> › {% endfor %}</p>{% endif %}
+  <div class="titlerow">{{ back('/thuc-the?loai=' ~ e.etype, 'danh sách ' ~ etype|lower) }}<h1>{{ e.name }}</h1></div>
+  {% if aliases %}<p class="aka">Còn gọi: {{ aliases[:12]|join(', ') }}</p>{% endif %}
+  {% if e.world or n_owner >= 2 %}<p class="tags">{% if e.world %}<span>{{ e.world }}</span>{% endif %}{% if n_owner >= 2 %}<a class="btn ghost" href="/truyen-thua?vat={{ e.id }}">Xem chuỗi truyền thừa</a>{% endif %}</p>{% endif %}
+</header>
+
+<div class="cols">
+<div class="col-main">
+  {% if e.description or extra %}
+  <section class="block">
+    <h2>Thông tin</h2>
+    <dl class="dl">
+      {% if e.description %}<div><dt>Mô tả</dt><dd>{{ e.description }}</dd></div>{% endif %}
+      {% for k, vs in extra.items() %}<div><dt>{{ k }}</dt><dd>{{ vs|join(', ') }}</dd></div>{% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+
+  {% if hist %}
+  <section class="block">
+    <h2>Diễn biến tới chương {{ N|so }}</h2>
+    <ol class="events">
+    {% for h in hist %}<li><span class="when">{{ ch(h.goc) }}</span><div><span class="role">{{ h.attr }}:</span> {{ ref(h.url, h.value) }}</div></li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {% if events %}
+  <section class="block">
+    <h2>Sự kiện diễn ra tại đây</h2>
+    <ol class="events">
+    {% for ev in events %}<li><span class="when">{{ ch(ev.goc) }}</span><div><b>{{ ev.name }}</b>{% if ev.outcome %}<p>{{ ev.outcome }}</p>{% endif %}</div></li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {% if present %}
+  <section class="block">
+    <h2>Sự kiện có mặt <span class="count">{{ present|length }}</span></h2>
+    <ol class="events">
+    {% for ev in present %}<li><span class="when">{{ ch(ev.goc) }}</span><div><b>{{ ev.name }}</b>{% if ev.role %} <span class="role">· {{ ev.role }}</span>{% endif %}{% if ev.place %}<span class="muted"> · tại {{ ref(ev.place_url, ev.place) }}</span>{% endif %}{% if ev.outcome %}<p>{{ ev.outcome }}</p>{% endif %}</div></li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <section class="block">
+    <h2>Liên hệ</h2>
+    {{ rel_groups(rels, 'Chưa có liên hệ nào được ghi nhận.') }}
+  </section>
+</div>
+<aside class="col-side">
+  {% if e.etype != 'location' %}
+  <section class="block">
+    <h2>Nơi xuất hiện</h2>
+    {% if places.first or places.homes or places.owners %}
+    <dl class="places">
+      {% if places.first %}<div><dt>Lần đầu</dt><dd>{% if places.first.name %}{{ ref(places.first.url, places.first.name) }} <small>{{ ch(places.first.goc) }}</small>{% else %}{{ ch(places.first.goc) }}{% endif %}</dd></div>{% endif %}
+      {% if places.homes %}<div><dt>Nơi tồn tại</dt><dd><ul>{% for p in places.homes %}<li>{{ ref(p.url, p.name) }} <small>{% if p.a == p.b %}{{ ch(p.a) }}{% else %}{{ ch(p.a) }}–{{ p.b|so }}{% endif %}</small></li>{% endfor %}</ul></dd></div>{% endif %}
+      {% if places.owners %}<div><dt>{{ 'Đi theo' if e.etype == 'creature' else 'Thuộc về' }}</dt><dd><ul>{% for o in places.owners %}<li>{{ ref(o.url, o.name) }} <small>từ {{ ch(o.a) }}</small></li>{% endfor %}</ul></dd></div>{% endif %}
+    </dl>
+    {% else %}<p class="muted">Chưa có ghi nhận nơi xuất hiện tới chương này.</p>{% endif %}
+  </section>
+  {% endif %}
+  {% if children %}
+  <section class="block">
+    <h2>Bên trong <span class="count">{{ children|length }}</span></h2>
+    <ul class="plain">{% for c in children %}<li><a href="{{ c.url }}">{{ c.name }}</a>{% if c.type %} <span class="muted">{{ c.type }}</span>{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</aside>
+</div>
+{% endblock %}

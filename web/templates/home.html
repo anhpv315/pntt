@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %}Hành trình Hàn Lập{% endblock %}
+{% block main %}
+<section class="jhead">
+  <div>
+    <h1>Hành trình Hàn Lập</h1>
+    <p class="lead">Trục chính của truyện. Ngang là chương gốc, ray đổi màu theo cảnh giới, nền chia theo giới. Người ở trên, vật ở dưới.
+      Tới chương {{ N|so }}, Hàn Lập đang ở <b class="gold">{{ realm }}</b>, arc <a href="/arc/{{ arc_now.id }}">{{ arc_now.name }}</a>.</p>
+  </div>
+  <dl class="stats">
+    <div><dt>Chương đã qua</dt><dd>{{ stats.chapters|so }}</dd></div>
+    <div><dt>Nhân vật</dt><dd><a href="/nhan-vat">{{ stats.chars|so }}</a></dd></div>
+    <div><dt>Địa danh, vật phẩm…</dt><dd><a href="/thuc-the">{{ stats.entities|so }}</a></dd></div>
+    <div><dt>Sự kiện</dt><dd>{{ stats.events|so }}</dd></div>
+  </dl>
+</section>
+
+<div class="jtool" id="jtool"></div>
+<div class="jinfo">
+  <span class="jstat" id="jstat" aria-live="polite"></span>
+  <p class="jhint"><span><kbd>Ctrl</kbd> + lăn chuột: zoom</span><span>Nhấp đúp: phóng to</span><span>Kéo: di chuyển</span><span>Rê lên thẻ: xem quãng chương</span><span>Bấm thẻ: mở chi tiết</span></p>
+</div>
+<section id="journey" class="journey" tabindex="0" aria-label="Trục hành trình Hàn Lập tới chương {{ N }}. Phím cộng, trừ để zoom, mũi tên để di chuyển, 0 để xem toàn bộ.">
+  <noscript><p class="muted" style="position: static; padding: 16px">Trục hành trình cần JavaScript. Xem các arc bên dưới.</p></noscript>
+</section>
+<div class="jmini" id="jmini" title="Bản đồ toàn truyện: kéo khung vàng để di chuyển"></div>
+<div class="jfoot">
+  <span><i style="background: #8fb8ff"></i>Người: màu viền theo quan hệ</span>
+  <span><i style="background: #3a2d55"></i>Thế lực</span>
+  <span><i style="background: #c8a27a"></i>Vùng đất</span>
+  <span><i style="background: #f2c14e"></i>Pháp khí, bảo vật</span>
+  <span><i style="background: #ff9a5c"></i>Linh trùng</span>
+  <span><i style="background: #6fd39a"></i>Linh thú</span>
+  <span><i style="background: #ff7b7b"></i>Công pháp</span>
+  <button type="button" class="btn ghost" id="jreplay">Phát lại</button>
+</div>
+
+<section class="band" id="arcs-list" style="margin-top: 36px; min-height: calc(100vh - 32px)">
+  <h2>Các arc</h2>
+  <ol class="arcs">
+  {% for a in arcs %}
+    <li class="{{ 'now' if a.id == arc_now.id else '' }}">
+      <a class="arc-card" href="/arc/{{ a.id }}">
+        <span class="when">Arc {{ a.ord }} · ch. {{ a.goc_start|so }}–{{ a.upto|so }}{% if a.partial %} (đang đọc){% endif %} · {{ a.world }}</span>
+        <b>{{ a.name }}</b>
+        <span class="realm">Hàn Lập: {{ a.realm }}</span>
+        {% if not a.partial %}<span class="sum">{{ a.summary }}</span>{% endif %}
+      </a>
+    </li>
+  {% endfor %}
+  </ol>
+  {% if arcs|length < 10 %}<p class="muted">Các arc sau chương {{ N|so }} được ẩn.</p>{% endif %}
+</section>
+<script type="application/json" id="jdata">{{ journey|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="/static/journey.js"></script>{% endblock %}

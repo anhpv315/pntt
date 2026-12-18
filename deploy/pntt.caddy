@@ -1,0 +1,11 @@
+# PNTTWIKI — chép vào /opt/thuyengiay/caddy-sites/pntt.caddy rồi nạp lại Caddy (không restart):
+#   docker exec thuyengiay-caddy-1 caddy reload --config /etc/caddy/Caddyfile
+pnttwiki.io.vn {
+	encode zstd gzip
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	reverse_proxy pntt-wiki:8000
+}

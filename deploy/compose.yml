@@ -1,0 +1,29 @@
+# Chạy trên máy chủ ở /home/deploy/pntt (deploy.sh chép code vào app/, DB vào data/).
+# Nối mạng Docker của Caddy (dự án thuyengiay) để Caddy gọi được pntt-wiki:8000; không mở cổng ra ngoài.
+name: pntt
+services:
+  wiki:
+    build: ./app
+    image: pntt-wiki:latest
+    container_name: pntt-wiki
+    restart: unless-stopped
+    environment:
+      PNTT_READ_URL: "https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/"
+      PNTT_CONTACT_EMAIL: "munbox.dev@gmail.com"   # email nhận thông báo DMCA (hiện ở /dmca)
+    volumes:
+      - ./data/pntt.db:/data/pntt.db:ro
+    mem_limit: 320m
+    cpus: 0.8                     # chừa CPU cho API thuyengiay trên cùng máy (1 vCPU)
+    pids_limit: 128
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [edge]
+    logging:
+      driver: json-file
+      options: { max-size: "5m", max-file: "2" }
+networks:
+  edge:
+    external: true
+    name: thuyengiay_default

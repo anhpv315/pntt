@@ -1,0 +1,1148 @@
+"""Truy cập data/pntt.db (chỉ đọc) cho web wiki.
+
+Quy ước chống spoiler: người đọc chọn "đã đọc đến chương gốc N"; máy chủ đổi N thành
+L = max(read_order) của các chương có goc_est <= N, và MỌI truy vấn đều lọc ro <= L.
+Số chương hiển thị luôn là số gốc (goc_est).
+"""
+import bisect
+import functools
+import json
+import os
+import re
+import sqlite3
+import threading
+import unicodedata
+from collections import Counter, defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DB_PATH = os.environ.get('PNTT_DB', os.path.join(ROOT, 'data', 'pntt.db'))
+HL = 'c00001'
+
+GROUPS = {'su': 'Sư môn', 'than': 'Thân tình', 'dong': 'Đồng minh', 'thu': 'Kẻ thù', 'member': 'Thành viên',
+          'owner': 'Sở hữu', 'other': 'Khác'}
+MAIN_GROUPS = ('su', 'than', 'dong', 'thu')
+INV = {'sư phụ': 'đệ tử', 'đệ tử': 'sư phụ', 'cha mẹ': 'con', 'con': 'cha mẹ', 'chủ sở hữu': 'thuộc quyền',
+       'thành viên': 'có thành viên'}
+ETYPES = {'location': 'Địa danh', 'faction': 'Thế lực', 'item': 'Vật phẩm', 'technique': 'Công pháp',
+          'creature': 'Linh thú, linh trùng'}
+ATTRS = {'status': 'Trạng thái', 'owner': 'Chủ sở hữu', 'location': 'Vị trí', 'cultivation': 'Cảnh giới',
+         'affiliation': 'Thế lực', 'other': 'Khác'}
+EXTRA_KEYS = {'leader': 'Người đứng đầu', 'owner': 'Chủ', 'grade': 'Phẩm cấp', 'founder': 'Người lập',
+              'region': 'Vùng', 'effect': 'Công dụng', 'creator': 'Người tạo'}
+
+
+def fold(s):
+    """Bỏ dấu tiếng Việt, đ→d, chữ thường (giống tools/pha2_b1_db.fold). Giữ nguyên độ dài với chuỗi NFC."""
+    s = (s or '').replace('đ', 'd').replace('Đ', 'D')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    return unicodedata.normalize('NFC', s).lower()
+
+
+_local = threading.local()
+
+
+def con():
+    c = getattr(_local, 'con', None)
+    if c is None:
+        uri = 'file:' + DB_PATH.replace('\\', '/') + '?mode=ro&immutable=1'
+        c = sqlite3.connect(uri, uri=True, check_same_thread=False)
+        c.row_factory = sqlite3.Row
+        _local.con = c
+    return c
+
+
+def q(sql, *args):
+    return con().execute(sql, args).fetchall()
+
+
+def one(sql, *args):
+    r = con().execute(sql, args).fetchone()
+    return r
+
+
+# ---------------------------------------------------------------- dữ liệu nền (nạp 1 lần)
+
+class Meta:
+    def __init__(self):
+        rows = q("SELECT read_order, goc_est, seq, title, arc_id FROM chapters ORDER BY read_order")
+        self.ro_goc = {r['read_order']: r['goc_est'] for r in rows}
+        self.seq_ro = {r['seq']: r['read_order'] for r in rows}
+        self.gocs = [r['goc_est'] for r in rows]          # không giảm theo read_order (B0)
+        self.max_goc = max(self.gocs)
+        self.max_ro = rows[-1]['read_order']
+        self.arcs = [dict(r) for r in q("SELECT * FROM arcs ORDER BY ord")]
+        for a in self.arcs:
+            a['regions'] = json.loads(a['regions'] or '[]')
+        self.arc_by_id = {a['id']: a for a in self.arcs}
+        self.realms = {r['id']: dict(r) for r in q("SELECT * FROM realms")}
+        self.named = {r['id']: dict(r) for r in q("SELECT * FROM web_char")}
+        self.entities = {r['id']: (r['name'], r['etype'], r['first_ro'])
+                         for r in q("SELECT id, name, etype, first_ro FROM entities")}
+        # chỉ mục tên cho tìm kiếm: (tên gấp, tên, id, loại, first_ro, nặng)
+        idx = []
+        for r in q("SELECT char_id, name FROM character_names"):
+            c = self.named.get(r['char_id'])
+            if c:
+                idx.append((fold(r['name']), r['name'], c['id'], 'c', c['first_ro'], c['n_mentions'] or 0))
+        for r in q("SELECT n.entity_id, n.name, e.etype, e.first_ro, e.n_batches FROM entity_names n "
+                   "JOIN entities e ON e.id = n.entity_id"):
+            idx.append((fold(r['name']), r['name'], r['entity_id'], r['etype'], r['first_ro'], r['n_batches'] or 0))
+        self.names = idx
+
+    def limit(self, n):
+        """Số chương gốc N -> read_order tối đa L."""
+        return max(0, bisect.bisect_right(self.gocs, n))
+
+    def goc(self, ro):
+        return self.ro_goc.get(ro) if ro else None
+
+    def arc_of_goc(self, n):
+        for a in self.arcs:
+            if a['goc_start'] <= n <= a['goc_end']:
+                return a
+        return self.arcs[-1]
+
+
+_meta = None
+
+
+def meta():
+    global _meta
+    if _meta is None:
+        _meta = Meta()
+    return _meta
+
+
+# ---------------------------------------------------------------- tiện ích
+
+def link_of(id_, name=None):
+    """(url | None, tên) cho một id trong dữ liệu."""
+    m = meta()
+    if id_ and id_ in m.named:
+        return f'/nhan-vat/{id_}', name or m.named[id_]['name']
+    if id_ and id_ in m.entities:
+        return f'/thuc-the/{id_}', name or m.entities[id_][0]
+    return None, name or id_ or ''
+
+
+def visible(id_, L):
+    m = meta()
+    if id_ in m.named:
+        return (m.named[id_]['first_ro'] or 0) <= L
+    if id_ in m.entities:
+        return (m.entities[id_][2] or 0) <= L
+    return False
+
+
+def hl_realm_at(L):
+    r = one("SELECT realm_id FROM state_changes WHERE entity_id=? AND attribute='cultivation' AND reliable=1 "
+            "AND realm_id IS NOT NULL AND ro<=? ORDER BY ro DESC, id DESC LIMIT 1", HL, L)
+    return meta().realms[r['realm_id']]['name'] if r else 'Phàm nhân'
+
+
+def realm_runs(cid, L):
+    """Các bậc cảnh giới theo thứ tự xuất hiện: [{name, goc, raw}] (bỏ ghi chép lùi bậc lẻ tẻ)."""
+    m = meta()
+    out, best = [], -1
+    for r in q("SELECT ro, realm_id, new_value FROM state_changes WHERE entity_id=? AND attribute='cultivation' "
+               "AND reliable=1 AND realm_id IS NOT NULL AND ro<=? ORDER BY ro, id", cid, L):
+        rank = m.realms[r['realm_id']]['rank']
+        if not out or (r['realm_id'] != out[-1]['id'] and rank >= best):
+            out.append({'id': r['realm_id'], 'name': m.realms[r['realm_id']]['name'], 'goc': m.goc(r['ro']),
+                        'raw': r['new_value']})
+            best = max(best, rank)
+    return out
+
+
+def _role(rec, me):
+    """Vai trò của phía bên kia đối với `me` từ một bản ghi relations (source là `relation` của target)."""
+    other_is_source = rec['source_id'] != me
+    rel = rec['relation'] or ''
+    if rel == 'khác':
+        return rec['note'] or 'liên quan'
+    return rel if other_is_source else INV.get(rel, rel)
+
+
+def relations_of(xid, L):
+    """Gộp quan hệ theo người/thực thể bên kia, bản ghi mới nhất <= L. Trả {group: [..]}, sắp theo số bản ghi."""
+    m = meta()
+    agg = {}
+    for r in q("SELECT * FROM relations WHERE (source_id=? OR target_id=?) AND start_ro<=? ORDER BY start_ro, id",
+               xid, xid, L):
+        if r['source_id'] == r['target_id']:
+            continue
+        mine_src = r['source_id'] == xid
+        oid, oname = (r['target_id'], r['target']) if mine_src else (r['source_id'], r['source'])
+        if oid and not visible(oid, L):
+            continue
+        k = oid or ('?' + (oname or ''))
+        a = agg.setdefault(k, {'id': oid, 'name': oname, 'n': 0, 'groups': Counter(), 'last': None})
+        a['n'] += 1
+        a['groups'][r['rel_group']] += 1
+        a['last'] = r
+    out = defaultdict(list)
+    for a in agg.values():
+        last = a['last']
+        g = last['rel_group']
+        if g not in MAIN_GROUPS:
+            mains = [(c, gg) for gg, c in a['groups'].items() if gg in MAIN_GROUPS]
+            if mains:
+                g = max(mains)[1]
+        url, name = link_of(a['id'], a['name'])
+        out[g].append({'url': url, 'name': name, 'id': a['id'], 'role': _role(last, xid), 'note': last['note'],
+                       'goc': m.goc(last['start_ro']), 'n': a['n'], 'is_char': bool(a['id'] and a['id'] in m.named)})
+    for g in out:
+        out[g].sort(key=lambda x: -x['n'])
+    order = list(MAIN_GROUPS) + ['member', 'owner', 'other']
+    return [(g, GROUPS.get(g, g), out[g]) for g in order if out.get(g)]
+
+
+def dedupe(rows, key):
+    seen, res = set(), []
+    for r in rows:
+        k = key(r)
+        if k in seen:
+            continue
+        seen.add(k)
+        res.append(r)
+    return res
+
+
+# ---------------------------------------------------------------- trang chủ
+
+def home(L, N):
+    m = meta()
+    arcs = []
+    for a in m.arcs:
+        if a['goc_start'] > N:
+            break
+        arcs.append(dict(a, realm=m.realms.get(a['hl_realm'], {}).get('name', ''),
+                         partial=N < a['goc_end'], upto=min(N, a['goc_end'])))
+    stats = {
+        'chapters': L,
+        'chars': sum(1 for c in m.named.values() if (c['first_ro'] or 0) <= L),
+        'entities': sum(1 for e in m.entities.values() if (e[2] or 0) <= L),
+        'events': one("SELECT count(DISTINCT coalesce(group_id, id)) n FROM events WHERE start_ro<=?", L)['n'],
+    }
+    return {'arcs': arcs, 'stats': stats, 'realm': hl_realm_at(L), 'ladder': realm_runs(HL, L)}
+
+
+# ---------------------------------------------------------------- nhân vật
+
+TL_REALMS = ('Phàm nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa')
+TL_SORTS = {'nhac': 'nhắc nhiều nhất', 'som': 'xuất hiện trước'}
+TL_SHOWS = {'': 'Tất cả', 'song': 'Còn sống', 'mat': 'Đã mất'}
+
+
+def _tl_last(ids, L):
+    """Lần xuất hiện cuối (read_order) tới L, theo lô có nhắc tên: lấy chương cuối của lô, cắt ở L."""
+    if not ids:
+        return {}
+    m, out = meta(), {}
+    for r in q(f"SELECT char_id, batch FROM character_mentions WHERE char_id IN ({','.join('?' * len(ids))})", *ids):
+        try:
+            a, b = (int(x) for x in r['batch'].split('-'))
+        except ValueError:
+            continue
+        ra = m.seq_ro.get(a)
+        if ra is None or ra > L:
+            continue
+        rb = min(m.seq_ro.get(b, ra), L)
+        if rb > out.get(r['char_id'], 0):
+            out[r['char_id']] = rb
+    return out
+
+
+def _tl_realms(cid, L, a, b):
+    """Dải cảnh giới (hệ tu tiên, lũy tiến) trong [a, b] chương gốc: [{name, a, b}]; trước bản ghi đầu là 'Chưa rõ'."""
+    m = meta()
+    segs, best = [], -1
+    for r in q("SELECT ro, realm_id FROM state_changes WHERE entity_id=? AND attribute='cultivation' AND reliable=1 "
+               "AND realm_id IS NOT NULL AND ro<=? ORDER BY ro, id", cid, L):
+        rr = m.realms[r['realm_id']]
+        if rr['path'] != 'tu tiên' or rr['rank'] < best:
+            continue
+        best = rr['rank']
+        g = min(max(m.goc(r['ro']) or a, a), b)
+        if segs and segs[-1]['name'] == rr['name']:
+            continue
+        if segs and segs[-1]['a'] == g:
+            segs[-1]['name'] = rr['name']
+        else:
+            segs.append({'name': rr['name'], 'a': g})
+    if cid == HL and (not segs or segs[0]['a'] > a):
+        segs.insert(0, {'name': 'Phàm nhân', 'a': a})      # như trục Hành trình (G-052: chưa có bản ghi trước gốc 129)
+    elif not segs or segs[0]['a'] > a:
+        segs.insert(0, {'name': 'Chưa rõ', 'a': a})
+    for i, x in enumerate(segs):
+        x['b'] = segs[i + 1]['a'] if i + 1 < len(segs) else b
+        x['key'] = x['name'] if x['name'] in TL_REALMS or x['name'] == 'Chưa rõ' else 'cao'
+    return segs
+
+
+def suggest(text, N, kind='', limit=10):
+    """Gợi ý cho ô lọc/tìm: [{id, name, alias, goc, kind, url}]. kind: 'c' nhân vật, một etype, 'entity' (mọi
+    thực thể), 'chain' (vật có chuỗi đổi chủ), '' (tất cả). Khớp đúng > khớp đầu/đầu từ > khớp giữa; cùng mức thì
+    tên chính trước tên gọi khác, rồi theo độ nặng."""
+    m = meta()
+    L = m.limit(N)
+    f = fold((text or '').strip()[:60])
+    if not f:
+        return []
+    allow = chain_ids(N) if kind == 'chain' else None
+    hits = {}
+    for fn, name, id_, k, first, w in m.names:
+        if (first or 0) > L or f not in fn:
+            continue
+        if kind == 'c' and k != 'c' or kind == 'entity' and k == 'c' or kind in ETYPES and k != kind:
+            continue
+        if allow is not None and id_ not in allow:
+            continue
+        main = m.named[id_]['name'] if k == 'c' else m.entities[id_][0] if id_ in m.entities else name
+        rank = 0 if fn == f else 1 if fn.startswith(f) or (' ' + f) in fn else 2
+        rank = rank * 2 + (name != main)
+        cur = hits.get(id_)
+        if not cur or (rank, -w) < (cur[0], -cur[1]):
+            hits[id_] = (rank, w, name, k, first, main)
+    out = []
+    for id_, (rank, w, alias, k, first, main) in sorted(hits.items(), key=lambda x: (x[1][0], -x[1][1]))[:limit]:
+        out.append({'id': id_, 'name': main, 'alias': alias if alias != main else None, 'goc': m.goc(first),
+                    'kind': 'Nhân vật' if k == 'c' else ETYPES.get(k, k), 'url': link_of(id_)[0]})
+    return out
+
+
+def _picks(pick, ok):
+    """Lọc danh sách id đã chọn: bỏ trùng, bỏ id không hợp lệ/sau mốc, tối đa 60."""
+    out = []
+    for x in pick:
+        if x not in out and ok(x):
+            out.append(x)
+    return out[:60]
+
+
+def characters_list(L, text='', page=1, size=60, pick=()):
+    m = meta()
+    pick = _picks(pick, lambda x: x in m.named and (m.named[x]['first_ro'] or 0) <= L)
+    rows = [m.named[x] for x in pick] if pick else [c for c in m.named.values() if (c['first_ro'] or 0) <= L]
+    if pick:
+        text, page = '', 1
+    if text:
+        f = fold(text)
+        ids = {n[2] for n in m.names if n[3] == 'c' and f in n[0]}
+        rows = [c for c in rows if c['id'] in ids]
+    if not pick:
+        rows.sort(key=lambda c: -(c['n_mentions'] or 0))
+    total = len(rows)
+    rows = rows[(page - 1) * size: page * size]
+    return {'rows': [dict(c, goc=m.goc(c['first_ro']), dead=bool(c['death_ro'] and c['death_ro'] <= L)) for c in rows],
+            'total': total, 'pages': max(1, -(-total // size)),
+            'picked': [{'id': x, 'name': m.named[x]['name'], 'url': f'/nhan-vat/{x}'} for x in pick]}
+
+
+def _tl_details(ids, L):
+    """Dữ liệu tooltip dòng thời gian cho các nhân vật trên trang (tới L): sự kiện [goc, tên], thế lực và
+    nơi ở [goc, giá trị] (bỏ trùng liền kề)."""
+    if not ids:
+        return {}
+    m, ph = meta(), ','.join('?' * len(ids))
+    out = {c: {'ev': [], 'aff': [], 'loc': []} for c in ids}
+    for r in q(f"""SELECT p.ref_id id, coalesce(e.group_id, e.id) g, min(e.start_ro) ro, min(e.name) name
+                   FROM event_participants p JOIN events e ON e.id = p.event_id
+                   WHERE p.ref_id IN ({ph}) AND e.start_ro<=? GROUP BY p.ref_id, g ORDER BY ro""", *ids, L):
+        ev = out[r['id']]['ev']
+        if len(ev) < 160:
+            ev.append([m.goc(r['ro']), r['name']])
+    for r in q(f"""SELECT entity_id id, attribute a, ro, new_value v FROM state_changes
+                   WHERE entity_id IN ({ph}) AND attribute IN ('affiliation', 'location') AND ro<=?
+                   ORDER BY ro, id""", *ids, L):
+        k = 'aff' if r['a'] == 'affiliation' else 'loc'
+        lst, v = out[r['id']][k], (r['v'] or '').strip()
+        if v and (not lst or lst[-1][1] != v):
+            lst.append([m.goc(r['ro']), v[:80]])
+    return out
+
+
+def timeline(L, N, text='', page=1, sort='nhac', show='', size=40, pick=()):
+    m = meta()
+    pick = _picks(pick, lambda x: x in m.named and (m.named[x]['first_ro'] or 0) <= L)
+    if pick:
+        text, show, page, size = '', '', 1, 60
+        rows = [m.named[x] for x in pick]
+    else:
+        rows = [c for c in m.named.values() if (c['first_ro'] or 0) <= L]
+    if text:
+        f = fold(text)
+        ids = {n[2] for n in m.names if n[3] == 'c' and f in n[0]}
+        rows = [c for c in rows if c['id'] in ids]
+    dead = lambda c: bool(c['death_ro'] and c['death_ro'] <= L)
+    if show == 'song':
+        rows = [c for c in rows if not dead(c)]
+    elif show == 'mat':
+        rows = [c for c in rows if dead(c)]
+    if sort == 'som':
+        rows.sort(key=lambda c: (c['first_ro'] or 0, -(c['n_mentions'] or 0)))
+    else:
+        rows.sort(key=lambda c: -(c['n_mentions'] or 0))
+    total = len(rows)
+    rows = rows[(page - 1) * size: page * size]
+    last = _tl_last([c['id'] for c in rows], L)
+    det = _tl_details([c['id'] for c in rows], L)
+    out = []
+    for c in rows:
+        a = m.goc(c['first_ro']) or 1
+        d = m.goc(c['death_ro']) if dead(c) else None
+        b = max(a, d or m.goc(max(last.get(c['id'], 0), c['first_ro'] or 0)) or a)
+        b = min(b, N)
+        segs = _tl_realms(c['id'], L, a, b)
+        dt = det.get(c['id'], {})
+        out.append(dict(c, goc=a, a=a, b=b, dead=d, segs=segs,
+                        ups=[s['a'] for p, s in zip(segs, segs[1:]) if p['name'] != 'Chưa rõ'],
+                        tip={'n': c['name'], 'a': a, 'b': b, 'd': d, 'g': c['gender'] or '', 'r': c['race'] or '',
+                             'note': c['death_note'] if d else '',
+                             's': [[x['name'], x['a'], x['b']] for x in segs],
+                             'ev': dt.get('ev', []), 'aff': dt.get('aff', []), 'loc': dt.get('loc', [])}))
+    regions = [r for r in journey(N)['regions'] if r['b'] >= r['a']]
+    step = next(s for s in (50, 100, 200, 300, 500) if N / s <= 6) if N > 50 else 10
+    ticks = [1] + list(range(step, N - step // 3, step)) + [N]
+    return {'rows': out, 'tips': {c['id']: c.pop('tip') for c in out},
+            'total': total, 'pages': max(1, -(-total // size)), 'regions': regions, 'ticks': ticks,
+            'sorts': TL_SORTS, 'shows': TL_SHOWS, 'sort': sort if sort in TL_SORTS else 'nhac',
+            'show': None if pick else (show if show in TL_SHOWS else ''),
+            'picked': [{'id': x, 'name': m.named[x]['name']} for x in pick]}
+
+
+def character(cid, L, ev_page=1):
+    m = meta()
+    c = m.named.get(cid)
+    if not c:
+        return None
+    if (c['first_ro'] or 0) > L:
+        return {'locked': True, 'name': c['name'], 'goc': m.goc(c['first_ro'])}
+    aliases = [r['name'] for r in q("SELECT name FROM character_names WHERE char_id=? AND name<>? ORDER BY kind DESC",
+                                    cid, c['name'])]
+    profs = q("SELECT ro, description, appearance, personality, origin, age_note, identity_hints FROM character_profiles "
+              "WHERE char_id=? AND ro<=? ORDER BY ro, batch", cid, L)
+    latest = {}
+    for p in profs:                         # gộp: trường nào có giá trị mới nhất thì lấy
+        for k in ('description', 'appearance', 'personality', 'origin', 'age_note'):
+            if p[k]:
+                latest[k] = p[k]
+    hints = []
+    for p in profs:
+        for h in json.loads(p['identity_hints'] or '[]'):
+            if h not in hints:
+                hints.append(h)
+    history = dedupe([{'goc': m.goc(p['ro']), 'text': p['description']} for p in profs if p['description']],
+                     lambda x: x['text'])
+    def states(attr):
+        return [{'goc': m.goc(r['ro']), 'value': r['new_value'], 'url': link_of(r['value_id'])[0] if r['value_id'] else None}
+                for r in q("SELECT ro, new_value, value_id FROM state_changes WHERE entity_id=? AND attribute=? "
+                           "AND ro<=? ORDER BY ro, id", cid, attr, L)]
+    aff, loc, status = states('affiliation'), states('location'), states('status')
+    items = []
+    for r in q("SELECT entity_id, min(ro) ro FROM state_changes WHERE value_id=? AND attribute='owner' AND ro<=? "
+               "AND entity_id IS NOT NULL GROUP BY entity_id ORDER BY ro", cid, L):
+        url, name = link_of(r['entity_id'])
+        if url:
+            items.append({'url': url, 'name': name, 'goc': m.goc(r['ro']),
+                          'etype': ETYPES.get(m.entities.get(r['entity_id'], ('', ''))[1], '')})
+    size = 30
+    evs = q("""SELECT e.id, e.name, e.type, e.start_ro, e.outcome, e.location, e.location_id, p.role,
+                      coalesce(e.group_id, e.id) g
+               FROM event_participants p JOIN events e ON e.id = p.event_id
+               WHERE p.ref_id=? AND e.start_ro<=? GROUP BY g ORDER BY e.start_ro DESC, e.id DESC""", cid, L)
+    ev_total = len(evs)
+    evs = evs[(ev_page - 1) * size: ev_page * size]
+    dead = c['death_ro'] and c['death_ro'] <= L
+    return {
+        'c': c, 'aliases': aliases, 'first_goc': m.goc(c['first_ro']), 'profile': latest, 'hints': hints[:12],
+        'history': history, 'realms': realm_runs(cid, L), 'aff': aff, 'loc': loc[-1] if loc else None,
+        'status': status[-6:], 'items': items, 'rels': relations_of(cid, L),
+        'events': [dict(e, goc=m.goc(e['start_ro']), loc_url=link_of(e['location_id'])[0] if e['location_id'] else None)
+                   for e in evs],
+        'ev_page': ev_page, 'ev_pages': max(1, -(-ev_total // size)), 'ev_total': ev_total,
+        'death': {'goc': m.goc(c['death_ro']), 'note': c['death_note'], 'low': c['death_low']} if dead else None,
+    }
+
+
+# ---------------------------------------------------------------- thực thể
+
+def entities_list(L, etype='', text='', page=1, size=60, pick=()):
+    m = meta()
+    pick = _picks(pick, lambda x: x in m.entities and (m.entities[x][2] or 0) <= L)
+    if pick:
+        rows, text, page = [(x, m.entities[x]) for x in pick], '', 1
+    else:
+        rows = [(eid, e) for eid, e in m.entities.items() if (e[2] or 0) <= L and (not etype or e[1] == etype)]
+    if text:
+        f = fold(text)
+        ids = {n[2] for n in m.names if n[3] != 'c' and f in n[0]}
+        rows = [r for r in rows if r[0] in ids]
+    nb = {r['id']: (r['n_batches'] or 0, r['type']) for r in q("SELECT id, n_batches, type FROM entities")}
+    if not pick:
+        rows.sort(key=lambda r: -nb[r[0]][0])
+    total = len(rows)
+    rows = rows[(page - 1) * size: page * size]
+    return {'rows': [{'id': eid, 'name': e[0], 'etype': ETYPES.get(e[1], e[1]), 'type': nb[eid][1],
+                      'goc': m.goc(e[2])} for eid, e in rows],
+            'total': total, 'pages': max(1, -(-total // size)),
+            'picked': [{'id': x, 'name': m.entities[x][0], 'url': f'/thuc-the/{x}'} for x in pick]}
+
+
+_loc_fold = None
+
+
+def loc_by_name(text):
+    """Tên địa điểm dạng chữ -> id địa danh nếu khớp đúng một tên/tên gọi khác (gấp dấu); chọn mục nặng nhất."""
+    global _loc_fold
+    if _loc_fold is None:
+        best = {}
+        for fn, name, id_, k, first, w in meta().names:
+            if k == 'location' and (fn not in best or w > best[fn][1]):
+                best[fn] = (id_, w)
+        _loc_fold = {k: v[0] for k, v in best.items()}
+    return _loc_fold.get(fold((text or '').strip()))
+
+
+def places_of(eid, L, first_ro=None):
+    """Nơi xuất hiện gọn của một thực thể (không phải địa danh), tới L:
+    - first: nơi của ghi chép sớm nhất (sự kiện có tham gia hoặc ghi chép vị trí);
+    - homes: địa danh thật (khớp trang địa danh) nó ở khi KHÔNG có chủ — có chủ thì nó đi theo chủ, không liệt kê;
+    - owners: các đoạn đi theo chủ [{name, url, a}] (ghi chép owner; 'tự do' kết thúc đoạn).
+    Kèm danh sách sự kiện có mặt."""
+    m = meta()
+    recs, evs = [], []                      # (ro, value_id, chữ)
+
+    for r in q("""SELECT e.name, e.outcome, e.location, e.location_id, min(e.start_ro) ro, p.role,
+                         coalesce(e.group_id, e.id) g
+                  FROM event_participants p JOIN events e ON e.id = p.event_id
+                  WHERE p.ref_id=? AND e.start_ro<=? GROUP BY g ORDER BY ro""", eid, L):
+        if r['location_id'] or r['location']:
+            recs.append((r['ro'], r['location_id'], r['location']))
+        url = f'/thuc-the/{r["location_id"]}' if r['location_id'] in m.entities and (m.entities[r['location_id']][2] or 0) <= L else None
+        evs.append({'goc': m.goc(r['ro']), 'name': r['name'], 'outcome': r['outcome'], 'role': r['role'],
+                    'place': r['location'] or (m.entities[r['location_id']][0] if url else None), 'place_url': url})
+    for r in q("SELECT ro, new_value, value_id FROM state_changes WHERE entity_id=? AND attribute='location' AND ro<=? "
+               "ORDER BY ro, id", eid, L):
+        recs.append((r['ro'], r['value_id'], r['new_value']))
+    recs.sort(key=lambda x: x[0])
+
+    def loc_id(vid, text):
+        """id địa danh đã xuất hiện (khớp value_id hoặc tên), không thì None."""
+        lid = vid if vid in m.entities and m.entities[vid][1] == 'location' else loc_by_name(text)
+        return lid if lid and (m.entities[lid][2] or 0) <= L else None
+
+    # đoạn đi theo chủ
+    owners, spans = [], []
+    for r in q("SELECT ro, new_value, value_id FROM state_changes WHERE entity_id=? AND attribute='owner' AND ro<=? "
+               "ORDER BY ro, id", eid, L):
+        vid, text = r['value_id'], (r['new_value'] or '').strip()
+        if not vid:
+            if 'tu do' in fold(text) and owners and owners[-1]['id']:
+                owners.append({'id': None, 'name': 'Tự do', 'url': None, 'a': m.goc(r['ro']), 'ro': r['ro']})
+            continue
+        if owners and owners[-1]['id'] == vid:
+            continue
+        if vid in m.named:
+            name = m.named[vid]['name']
+            url = f'/nhan-vat/{vid}' if (m.named[vid]['first_ro'] or 0) <= L else None
+        elif vid in m.entities:
+            name, url = m.entities[vid][0], (f'/thuc-the/{vid}' if (m.entities[vid][2] or 0) <= L else None)
+        else:
+            name, url = re.sub(r'\s*\(.*?\)\s*$', '', text) or text, None      # không có trang: dùng chữ trong ghi chép
+        owners.append({'id': vid, 'name': name or text, 'url': url, 'a': m.goc(r['ro']), 'ro': r['ro']})
+    for i, o in enumerate(owners):
+        if o['id']:
+            spans.append((o['ro'], owners[i + 1]['ro'] if i + 1 < len(owners) and not owners[i + 1]['id'] else None))
+    owned = lambda ro: any(a <= ro and (b is None or ro < b) for a, b in spans)
+
+    # lần đầu: luôn là chương xuất hiện đầu tiên; kèm nơi nếu ghi chép nơi sớm nhất nằm trong 10 chương từ đó
+    g0 = m.goc(first_ro) if first_ro else (m.goc(recs[0][0]) if recs else None)
+    first = {'goc': g0, 'name': None, 'url': None} if g0 else None
+    if recs and first and m.goc(recs[0][0]) - g0 <= 10:
+        ro, vid, text = recs[0]
+        lid = loc_id(vid, text)
+        first.update(name=m.entities[lid][0] if lid else (text or '').strip(), url=f'/thuc-the/{lid}' if lid else None)
+    homes = {}
+    for ro, vid, text in recs:
+        lid = loc_id(vid, text)
+        if not lid or owned(ro) or not m.entities[lid][0][:1].isupper():   # bỏ tên chung (viết thường: mật thất, đại điện…)
+            continue
+        g = m.goc(ro)
+        h = homes.setdefault(lid, {'name': m.entities[lid][0], 'url': f'/thuc-the/{lid}', 'a': g, 'b': g, 'n': 0})
+        h['b'], h['n'] = g, h['n'] + 1
+    homes = [h for h in sorted(homes.values(), key=lambda h: h['a'])
+             if not (first and first['url'] and h['url'] == first['url'] and h['n'] == 1)]
+    return {'first': first, 'homes': homes, 'owners': owners}, evs[::-1][:80]
+
+
+def entity(eid, L):
+    m = meta()
+    e = one("SELECT * FROM entities WHERE id=?", eid)
+    if not e:
+        return None
+    if (e['first_ro'] or 0) > L:
+        return {'locked': True, 'name': e['name'], 'goc': m.goc(e['first_ro'])}
+    aliases = [r['name'] for r in q("SELECT name FROM entity_names WHERE entity_id=? AND name<>?", eid, e['name'])]
+    chain, p = [], e['parent_id']
+    while p and p in m.entities and len(chain) < 8:
+        chain.insert(0, {'url': f'/thuc-the/{p}', 'name': m.entities[p][0]})
+        r = one("SELECT parent_id FROM entities WHERE id=?", p)
+        p = r['parent_id'] if r else None
+    children = [{'url': f'/thuc-the/{r["id"]}', 'name': r['name'], 'type': r['type']}
+                for r in q("SELECT id, name, type FROM entities WHERE parent_id=? AND first_ro<=? ORDER BY n_batches DESC "
+                           "LIMIT 120", eid, L)]
+    extra = defaultdict(list)
+    for part in (e['extra'] or '').split('|'):
+        if ':' in part:
+            k, v = part.split(':', 1)
+            if v and v not in extra[EXTRA_KEYS.get(k, k)]:
+                extra[EXTRA_KEYS.get(k, k)].append(v)
+    hist = [{'goc': m.goc(r['ro']), 'attr': ATTRS.get(r['attribute'], r['attribute']), 'value': r['new_value'],
+             'url': link_of(r['value_id'])[0] if r['value_id'] else None}
+            for r in q("SELECT ro, attribute, new_value, value_id FROM state_changes WHERE entity_id=? AND ro<=? "
+                       "ORDER BY ro DESC, id DESC LIMIT 150", eid, L)]
+    evs = [dict(r, goc=m.goc(r['start_ro'])) for r in q(
+        "SELECT id, name, type, start_ro, outcome, coalesce(group_id, id) g FROM events WHERE location_id=? "
+        "AND start_ro<=? GROUP BY g ORDER BY start_ro DESC LIMIT 60", eid, L)]
+    n_owner = one("SELECT count(*) n FROM state_changes WHERE entity_id=? AND attribute='owner' AND ro<=?", eid, L)['n']
+    places, present = places_of(eid, L, e['first_ro']) if e['etype'] != 'location' else ({}, [])
+    return {'e': dict(e), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
+            'children': children, 'extra': dict(extra), 'hist': hist, 'events': evs, 'rels': relations_of(eid, L),
+            'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present}
+
+
+# ---------------------------------------------------------------- arc, chương
+
+# ---------------------------------------------------------------- truyền thừa (chuỗi đổi chủ)
+
+def _same_owner(a, b):
+    fa, fb = fold(a or ''), fold(b or '')
+    return bool(fa and fb) and (fa in fb or fb in fa)
+
+
+def _chain(rows, N):
+    """Dải truyền thừa từ các bản ghi owner (đã xếp theo ro): nodes + arrows xen kẽ; nút 'gap' khi chủ cũ trong
+    bản ghi sau khác chủ hiện tại (không tự đoán đoạn giữa)."""
+    m = meta()
+    nodes, arrows = [], []
+
+    def node(name, vid, a, gap=False):
+        url = link_of(vid)[0] if vid else None
+        nodes.append({'name': name, 'url': url, 'a': a, 'b': None, 'gap': gap, 'hl': vid == HL,
+                      'kind': (vid or '')[:1]})
+
+    for r in rows:
+        g = m.goc(r['ro'])
+        new, vid, old = (r['new_value'] or '').strip(), r['value_id'], (r['old_value'] or '').strip()
+        cur = nodes[-1] if nodes else None
+        if cur and ((vid and vid == cur.get('vid')) or _same_owner(new, cur['name'])):
+            continue                                            # vẫn chủ cũ
+        if old and (not cur or not _same_owner(old, cur['name'])):
+            if cur:
+                cur['b'] = None
+                arrows.append({'goc': None, 'act': 'chưa rõ', 'gap': True})
+            node(old, None, None, gap=True)
+            cur = nodes[-1]
+        if cur:
+            cur['b'] = g
+            arrows.append({'goc': g, 'act': (r['note'] or '').strip(), 'gap': False, 'inferred': r['kind'] == 'inferred',
+                           'quote': (r['quote'] or '').strip(), 'from': cur['name'], 'to': new,
+                           'to_url': link_of(vid)[0] if vid else None})
+        node(new, vid, g)
+        nodes[-1]['vid'] = vid
+    return nodes, arrows
+
+
+@functools.lru_cache(maxsize=48)
+def chain_order(N):
+    """Id vật có >= 2 bản ghi đổi chủ tới chương N, xếp theo số lần đổi chủ."""
+    m = meta()
+    L = m.limit(N)
+    rows = q("""SELECT s.entity_id id, count(*) n FROM state_changes s JOIN entities e ON e.id = s.entity_id
+                WHERE s.attribute='owner' AND s.ro<=? AND e.first_ro<=? AND coalesce(e.flags,'') NOT LIKE '%generic%'
+                GROUP BY s.entity_id HAVING n >= 2 ORDER BY n DESC, e.n_batches DESC""", L, L)
+    return tuple(r['id'] for r in rows if r['id'] in m.entities)
+
+
+@functools.lru_cache(maxsize=48)
+def chain_ids(N):
+    return frozenset(chain_order(N))
+
+
+def chains(N, text='', etype='', page=1, size=12, only='', pick=()):
+    m = meta()
+    L = m.limit(N)
+    ids = list(chain_order(N))
+    pick = _picks(pick, lambda x: x in chain_ids(N))
+    if pick:
+        ids, text, etype, page, only, size = list(pick), '', '', 1, '', 60
+    if etype:
+        ids = [i for i in ids if m.entities[i][1] == etype]
+    if text:
+        f = fold(text)
+        hit = {n[2] for n in m.names if n[3] != 'c' and f in n[0]}
+        ids = [i for i in ids if i in hit]
+    if only and only in m.entities and (m.entities[only][2] or 0) <= L:
+        ids = [only] + [i for i in ids if i != only]
+    total = len(ids)
+    ids = ids[(page - 1) * size: page * size]
+    out = []
+    for i in ids:
+        recs = q("SELECT ro, old_value, new_value, value_id, kind, note, quote FROM state_changes "
+                 "WHERE entity_id=? AND attribute='owner' AND ro<=? ORDER BY ro, id", i, L)
+        nodes, arrows = _chain(recs, N)
+        if len(nodes) < 2:
+            continue
+        e = one("SELECT name, etype, type FROM entities WHERE id=?", i)
+        out.append({'id': i, 'name': e['name'], 'etype': e['etype'], 'type': e['type'] or ETYPES.get(e['etype'], ''),
+                    'moves': sum(1 for a in arrows if not a['gap']), 'nodes': nodes, 'arrows': arrows})
+    return {'items': out, 'total': total, 'pages': max(1, -(-total // size)),
+            'picked': [{'id': x, 'name': m.entities[x][0], 'url': f'/thuc-the/{x}'} for x in pick],
+            'etypes': {k: v for k, v in ETYPES.items() if k in ('item', 'technique', 'creature')}}
+
+
+# ---------------------------------------------------------------- thang cảnh giới
+
+LADDER = [  # (id bậc, tên, giới, các realm_id gộp vào bậc) — từ thấp lên cao
+    ('pham', 'Phàm nhân', 'Phàm nhân', ('pham',)),
+    ('luyen_khi', 'Luyện Khí', 'Nhân giới', ('luyen_khi',)),
+    ('truc_co', 'Trúc Cơ', 'Nhân giới', ('truc_co',)),
+    ('ket_dan', 'Kết Đan', 'Nhân giới', ('ket_dan',)),
+    ('nguyen_anh', 'Nguyên Anh', 'Nhân giới', ('nguyen_anh',)),
+    ('hoa_than', 'Hóa Thần', 'Nhân giới', ('hoa_than',)),
+    ('luyen_hu', 'Luyện Hư', 'Linh giới', ('luyen_hu',)),
+    ('hop_the', 'Hợp Thể', 'Linh giới', ('hop_the',)),
+    ('dai_thua', 'Đại Thừa', 'Linh giới', ('dai_thua', 'do_kiep', 'nguy_tien')),
+    ('chan_tien', 'Chân Tiên', 'Tiên giới', ('chan_tien', 'tien_nhan', 'huyen_tien', 'kim_tien', 'thai_at', 'dai_la')),
+]
+LADDER_WORLDS = [  # (giới, dòng mô tả) — từ cao xuống thấp như mockup
+    ('Tiên giới', ['Chân Tiên trở lên']),
+    ('Linh giới', ['Trần cao nhất: Đại Thừa', 'Muốn lên nữa phải phi thăng']),
+    ('Nhân giới', ['Trần cao nhất: Hóa Thần', 'Luyện Khí là cửa vào tu tiên']),
+    ('Phàm nhân', ['Chưa có linh căn được khai mở']),
+]
+STAGES = {1: 'Sơ kỳ', 2: 'Trung kỳ', 3: 'Hậu kỳ'}
+
+
+@functools.lru_cache(maxsize=48)
+def ladder(N):
+    """Các bậc tới chương N. Mỗi nhân vật: bậc cao nhất có ghi chép (ro <= L) và kỳ cao nhất ghi ở từng bậc.
+    'reach' của bậc = số người có bậc cao nhất >= bậc đó (đã đạt tới); 'here' = người dừng ở bậc đó."""
+    m = meta()
+    L = m.limit(N)
+    of = {rid: i for i, (_, _, _, ids) in enumerate(LADDER) for rid in ids}
+    top, stage, first = {}, defaultdict(dict), {}
+    for r in q("SELECT entity_id, realm_id, max(CASE WHEN stage_rank BETWEEN 1 AND 3 THEN stage_rank END) st, min(ro) ro "
+               "FROM state_changes WHERE attribute='cultivation' AND reliable=1 AND realm_id IS NOT NULL "
+               "AND entity_id LIKE 'c%' AND ro<=? GROUP BY entity_id, realm_id", L):
+        i = of.get(r['realm_id'])
+        if i is None or r['entity_id'] not in m.named:
+            continue
+        c = r['entity_id']
+        top[c] = max(top.get(c, 0), i)
+        if r['st']:
+            stage[c][i] = max(stage[c].get(i, 0), r['st'])
+        first[i] = min(first.get(i, r['ro']), r['ro'])
+    hl = {}
+    for x in journey(N)['realms']:                      # mốc Hàn Lập: như trục Hành trình (lũy tiến)
+        i = of.get(x['id'])
+        if i is not None and i not in hl:
+            hl[i] = x['a']
+    cur = max(hl) if hl else 0
+    rungs = []
+    for i, (rid, name, world, ids) in enumerate(LADDER):
+        here = [c for c, t in top.items() if t == i]
+        rungs.append({'i': i, 'id': rid, 'name': name, 'world': world, 'ids': ids, 'hl': hl.get(i),
+                      'first': m.goc(first[i]) if i in first else None,
+                      'reach': sum(1 for t in top.values() if t >= i) if i else 0,
+                      'here': here, 'above': [c for c, t in top.items() if t > i] if i else [],
+                      'seen': i == 0 or i in hl or i in first, 'cur': i == cur})
+    top_seen = max((r['i'] for r in rungs if r['seen']), default=0)
+    return {'rungs': rungs, 'cur': cur, 'top': top_seen, 'L': L, 'stage': stage}
+
+
+def ladder_page(N, sel=''):
+    m = meta()
+    d = ladder(N)
+    rungs, L = d['rungs'], d['L']
+    pick = next((r for r in rungs if r['id'] == sel and r['seen']), rungs[d['top']])
+    i = pick['i']
+    nxt = next((r for r in rungs[i + 1:] if r['hl']), None)
+    w = lambda c: -(m.named[c]['n_mentions'] or 0)
+    groups = []
+    if i:
+        by = defaultdict(list)
+        for c in pick['here']:
+            by[d['stage'][c].get(i, 0)].append(c)
+        for k, label in ((1, 'Sơ kỳ'), (2, 'Trung kỳ'), (3, 'Hậu kỳ'), (0, 'Không rõ kỳ')):
+            ids = sorted(by.get(k, []), key=w)
+            groups.append({'label': label, 'n': len(ids), 'ids': ids,
+                           'people': [{'id': c, 'name': m.named[c]['name'], 'hl': c == HL} for c in ids[:12]]})
+        above = sorted(pick['above'], key=w)
+        groups.append({'label': 'Đã lên bậc cao hơn', 'n': len(above), 'ids': above, 'above': True,
+                       'people': [{'id': c, 'name': m.named[c]['name'], 'hl': c == HL} for c in above[:12]]})
+    seen = [r for r in rungs if r['seen']]
+    k = seen.index(pick)
+    worlds = []
+    for wn, lines in LADDER_WORLDS:
+        rs = [r for r in reversed(rungs) if r['world'] == wn]
+        worlds.append({'name': wn, 'lines': lines, 'open': any(r['seen'] for r in rs), 'rungs': rs})
+    return {'worlds': worlds, 'sel': pick, 'next_hl': nxt, 'total': len(LADDER), 'groups': groups,
+            'n_here': len(pick['here']),
+            'prev': seen[k - 1] if k else None, 'next': seen[k + 1] if k + 1 < len(seen) else None}
+
+
+@functools.lru_cache(maxsize=16)
+def arc_toc(aid):
+    a = meta().arc_by_id.get(aid)
+    if not a:
+        return []
+    out, seen = [], set()
+    for r in q("SELECT goc_est, title FROM chapters WHERE goc_est BETWEEN ? AND ? ORDER BY read_order",
+               a['goc_start'], a['goc_end']):
+        if r['goc_est'] not in seen:
+            seen.add(r['goc_est'])
+            out.append([r['goc_est'], (r['title'] or '').strip()])
+    return out
+
+
+def arcs_list(N):
+    """Các arc đã bắt đầu tới chương N (arc sau chỉ đếm, không lộ tên)."""
+    m = meta()
+    rows = []
+    for a in m.arcs:
+        if a['goc_start'] > N:
+            continue
+        end = min(a['goc_end'], N)
+        rows.append(dict(a, realm=m.realms.get(a['hl_realm'], {}).get('name', ''), end=end,
+                         pct=round(100 * (end - a['goc_start'] + 1) / max(1, a['goc_end'] - a['goc_start'] + 1)),
+                         now=a['goc_start'] <= N <= a['goc_end']))
+    return {'arcs': rows, 'hidden': len(m.arcs) - len(rows)}
+
+
+def arc(aid, L, N):
+    m = meta()
+    a = m.arc_by_id.get(aid)
+    if not a:
+        return None
+    if a['goc_start'] > N:
+        return {'locked': True, 'name': a['name'], 'goc': a['goc_start']}
+    chs = q("""SELECT c.read_order, c.goc_est, c.title, s.summary FROM chapters c
+               LEFT JOIN chapter_summaries s ON s.seq = c.seq
+               WHERE c.arc_id=? AND c.read_order<=? ORDER BY c.read_order""", aid, L)
+    lo = min((c['read_order'] for c in chs), default=0)
+    hi = max((c['read_order'] for c in chs), default=0)
+    people = []
+    for r in q("""SELECT p.ref_id id, count(DISTINCT coalesce(e.group_id, e.id)) n FROM event_participants p
+                  JOIN events e ON e.id = p.event_id
+                  WHERE e.start_ro BETWEEN ? AND ? AND p.ref_id LIKE 'c%' GROUP BY p.ref_id ORDER BY n DESC LIMIT 60""",
+               lo, hi):
+        if r['id'] in m.named and len(people) < 30:
+            people.append({'url': f'/nhan-vat/{r["id"]}', 'name': m.named[r['id']]['name'], 'n': r['n']})
+    i = m.arcs.index(a)
+    return {'a': dict(a, realm=m.realms.get(a['hl_realm'], {}).get('name', '')),
+            'chapters': [dict(c) for c in chs], 'people': people,
+            'prev': m.arcs[i - 1] if i else None,
+            'next': m.arcs[i + 1] if i + 1 < len(m.arcs) and m.arcs[i + 1]['goc_start'] <= N else None}
+
+
+def chapter(goc, L):
+    """Trang chương: tóm tắt, sự kiện, nhân vật mới. Không bao giờ trả toàn văn (đọc ở trang ngoài, PNTT_READ_URL)."""
+    m = meta()
+    g = one("SELECT seq FROM chapter_goc WHERE goc=?", goc)
+    if not g:
+        return None
+    c = one("SELECT seq, read_order, title, label_num, goc_min, goc_max, goc_est, goc_conf, merged, inserted, chars, arc_id "
+            "FROM chapters WHERE seq=?", g['seq'])
+    if not c:
+        return None
+    if c['read_order'] > L:
+        return {'locked': True, 'name': f'Chương {goc}', 'goc': c['goc_est']}
+    s = one("SELECT * FROM chapter_summaries WHERE seq=?", c['seq'])
+    ro = c['read_order']
+    prev = one("SELECT goc_est FROM chapters WHERE read_order=?", ro - 1)
+    nxt = one("SELECT goc_est FROM chapters WHERE read_order=? AND read_order<=?", ro + 1, L)
+    events = []
+    for e in q("SELECT id, name, type, outcome, location, location_id FROM events WHERE start_ro=? ORDER BY id", ro):
+        parts = []
+        for p in q("SELECT name, ref_id, role FROM event_participants WHERE event_id=?", e['id']):
+            url, name = link_of(p['ref_id'], p['name'])
+            parts.append({'url': url if p['ref_id'] and visible(p['ref_id'], L) else None, 'name': name, 'role': p['role']})
+        events.append(dict(e, parts=parts, loc_url=link_of(e['location_id'])[0] if e['location_id'] else None))
+    new_chars = [{'url': f'/nhan-vat/{x["id"]}', 'name': x['name']} for x in m.named.values() if x['first_ro'] == ro]
+    return {'c': dict(c), 'summary': s['summary'] if s else '', 'points': json.loads(s['key_points'] or '[]') if s else [],
+            'time': s['time_marker'] if s else '', 'arc': m.arc_by_id.get(c['arc_id']),
+            'prev': prev['goc_est'] if prev else None, 'next': nxt['goc_est'] if nxt else None,
+            'events': events, 'new_chars': new_chars}
+
+
+# ---------------------------------------------------------------- tìm kiếm
+
+def _phrase(s):
+    return '"' + s.replace('"', '""') + '"'
+
+
+def search(text, L):
+    m = meta()
+    text = (text or '').strip()[:80]
+    if not text:
+        return None
+    f = fold(text)
+    hits = {}
+    for fn, name, id_, kind, first, w in m.names:
+        if (first or 0) > L or f not in fn:
+            continue
+        rank = 0 if fn == f else 1 if fn.startswith(f) else 2
+        cur = hits.get(id_)
+        if not cur or (rank, -w) < (cur['rank'], -cur['w']):
+            hits[id_] = {'rank': rank, 'w': w, 'kind': kind, 'alias': name}
+    people, things = [], []
+    for id_, h in sorted(hits.items(), key=lambda x: (x[1]['rank'], -x[1]['w'])):
+        url, name = link_of(id_)
+        row = {'url': url, 'name': name, 'alias': h['alias'] if h['alias'] != name else None,
+               'kind': 'Nhân vật' if h['kind'] == 'c' else ETYPES.get(h['kind'], h['kind'])}
+        (people if h['kind'] == 'c' else things).append(row)
+    accented = fold(text) != text.lower()
+    tbl, needle = ('chapters_fts', text) if accented else ('chapters_fts_ascii', f)
+    try:
+        rows = q(f"""SELECT c.seq, c.read_order, c.goc_est, c.title, c.text FROM {tbl} JOIN chapters c ON c.seq = {tbl}.rowid
+                     WHERE {tbl} MATCH ? AND c.read_order<=? ORDER BY c.read_order LIMIT 40""", _phrase(needle), L)
+        total = one(f"""SELECT count(*) n FROM {tbl} JOIN chapters c ON c.seq = {tbl}.rowid
+                        WHERE {tbl} MATCH ? AND c.read_order<=?""", _phrase(needle), L)['n']
+    except sqlite3.OperationalError:
+        rows, total = [], 0
+    chapters = []
+    for r in rows:
+        t = r['text'] or ''
+        ft = fold(t) if not accented else t.lower()
+        i = ft.find(needle.lower())
+        snip = None
+        if i >= 0:
+            a, b = max(0, i - 90), min(len(t), i + len(needle) + 140)
+            snip = ('…' if a else '') + t[a:i], t[i:i + len(needle)], t[i + len(needle):b] + ('…' if b < len(t) else '')
+        chapters.append({'goc': r['goc_est'], 'title': r['title'], 'snip': snip})
+    return {'q': text, 'people': people[:40], 'things': things[:60], 'chapters': chapters, 'ch_total': total}
+
+
+# ---------------------------------------------------------------- dữ liệu màn Quan hệ
+
+class _GraphAll:
+    """Toàn bộ dữ liệu đồ thị (mọi ro), cắt theo L khi phục vụ."""
+
+    def __init__(self):
+        m = meta()
+        named = m.named
+        self.rels = [(r['source_id'], r['target_id'], r['rel_group'], r['relation'], r['start_ro'], r['note'] or '',
+                      1 if r['kind'] == 'inferred' else 0)
+                     for r in q("SELECT source_id, target_id, rel_group, relation, start_ro, note, kind FROM relations "
+                                "WHERE source_id<>target_id ORDER BY start_ro, id")
+                     if r['source_id'] in named and r['target_id'] in named]
+        self.alias = defaultdict(list)
+        for r in q("SELECT char_id, name FROM character_names WHERE kind='alias'"):
+            if r['char_id'] in named and len(self.alias[r['char_id']]) < 6:
+                self.alias[r['char_id']].append(r['name'])
+        self.prof = defaultdict(list)
+        for r in q("SELECT char_id, ro, description FROM character_profiles WHERE description<>'' ORDER BY char_id, ro, batch"):
+            L_ = self.prof[r['char_id']]
+            if r['char_id'] in named and (not L_ or L_[-1][1] != r['description']):
+                L_.append((r['ro'], r['description']))
+        self.realm = defaultdict(list)
+        for r in q("SELECT entity_id, ro, realm_id, new_value FROM state_changes WHERE attribute='cultivation' "
+                   "AND reliable=1 AND realm_id IS NOT NULL ORDER BY ro, id"):
+            if r['entity_id'] in named:
+                self.realm[r['entity_id']].append((r['ro'], m.realms[r['realm_id']]['name'], r['new_value']))
+        self.aff = defaultdict(list)
+        for r in q("SELECT entity_id, ro, new_value FROM state_changes WHERE attribute='affiliation' "
+                   "AND entity_type='character' ORDER BY ro, id"):
+            if r['entity_id'] in named:
+                self.aff[r['entity_id']].append((r['ro'], r['new_value']))
+
+
+_graph_all = None
+
+
+@functools.lru_cache(maxsize=6)          # ~4 MB mỗi mốc: giữ ít để vừa RAM máy chủ
+def graph_json(N):
+    global _graph_all
+    if _graph_all is None:
+        _graph_all = _GraphAll()
+    G, m = _graph_all, meta()
+    L = m.limit(N)
+    goc = m.goc
+    rels = [r for r in G.rels if (r[4] or 0) <= L]
+    adj = defaultdict(set)
+    for r in rels:
+        adj[r[0]].add(r[1])
+        adj[r[1]].add(r[0])
+    keep, queue = {HL}, [HL]
+    for x in queue:
+        for y in adj[x]:
+            if y not in keep:
+                keep.add(y)
+                queue.append(y)
+    people = {}
+    for cid in keep:
+        c = m.named[cid]
+        p = {'n': c['name'], 'a': G.alias.get(cid, []), 'f': goc(c['first_ro']), 'm': c['n_mentions'] or 0}
+        if c['gender']:
+            p['g'] = c['gender']
+        if c['race']:
+            p['r'] = c['race']
+        if c['death_ro'] and c['death_ro'] <= L:
+            p['d'] = goc(c['death_ro'])
+            if c['death_note']:
+                p['dn'] = c['death_note']
+        p['p'] = [[goc(ro), d] for ro, d in G.prof.get(cid, []) if ro <= L]
+        p['rl'] = [[goc(ro), n, raw] for ro, n, raw in G.realm.get(cid, []) if ro <= L]
+        p['af'] = [[goc(ro), v] for ro, v in G.aff.get(cid, []) if ro <= L]
+        people[cid] = p
+    arcs = [{'n': a['ord'], 'id': a['id'], 'name': a['name'], 'world': a['world'], 'ch0': a['goc_start'],
+             'ch1': min(a['goc_end'], N), 'realm': m.realms.get(a['hl_realm'], {}).get('name', ''),
+             'summary': a['summary'] or ''} for a in m.arcs if a['goc_start'] <= N]
+    hl = [[r['goc'], r['name']] for r in realm_runs(HL, L)]
+    data = {'ch_max': N, 'center': HL, 'arcs': arcs, 'hl_realms': hl, 'people': people,
+            'rels': [[s, t, g, rel, goc(ro), note, k] for s, t, g, rel, ro, note, k in rels if s in keep and t in keep]}
+    return json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+
+
+# ---------------------------------------------------------------- màn Hành trình
+
+WORLDS = ('Nhân giới', 'Linh giới', 'Ma giới', 'Tiên giới', 'Thánh giới')
+
+
+def _smooth_runs(points, n_max, bin_size, min_bins=2):
+    """[(goc, value)] -> đoạn liền mạch [{value, a, b}] theo khối chương, lấy giá trị nhiều nhất mỗi khối,
+    khối trống mang giá trị khối trước, đoạn ngắn hơn min_bins nhập vào đoạn trước."""
+    nb = n_max // bin_size + 1
+    cnt = [Counter() for _ in range(nb)]
+    for g, v in points:
+        if g and g <= n_max:
+            cnt[g // bin_size][v] += 1
+    vals, last = [], None
+    for c in cnt:
+        if c:
+            last = c.most_common(1)[0][0]
+        vals.append(last)
+    runs = []
+    for i, v in enumerate(vals):
+        if v is None:
+            continue
+        if runs and runs[-1]['value'] == v:
+            runs[-1]['bins'] += 1
+        else:
+            runs.append({'value': v, 'start': i, 'bins': 1})
+    merged = []
+    for r in runs:
+        if merged and (r['bins'] < min_bins or merged[-1]['value'] == r['value']):
+            merged[-1]['bins'] += r['bins']
+        else:
+            merged.append(r)
+    out = []
+    for r in merged:
+        a = max(1, r['start'] * bin_size)
+        out.append({'value': r['value'], 'a': a, 'b': min(n_max, (r['start'] + r['bins']) * bin_size - 1)})
+    for i in range(len(out) - 1):
+        out[i]['b'] = out[i + 1]['a'] - 1
+    if out:
+        out[0]['a'] = 1
+        out[-1]['b'] = n_max
+    return out
+
+
+@functools.lru_cache(maxsize=24)         # ~0,6 MB mỗi mốc
+def journey(N):
+    """Dữ liệu trục Hành trình của Hàn Lập tới chương gốc N (đã cắt spoiler)."""
+    m = meta()
+    L = m.limit(N)
+    goc = m.goc
+    ents = {r['id']: (r['name'], r['etype'], r['parent_id']) for r in q("SELECT id, name, etype, parent_id FROM entities")}
+
+    def region(eid):
+        chain = []
+        while eid and eid in ents and ents[eid][1] == 'location' and len(chain) < 12:
+            chain.append(eid)
+            eid = ents[eid][2]
+        if chain and ents[chain[-1]][0] in WORLDS:
+            return ents[chain[-1]][0], (ents[chain[-2]][0] if len(chain) > 1 else None)
+        return None, None
+
+    loc_w, loc_r = [], []
+    for r in q("SELECT ro, value_id FROM state_changes WHERE entity_id=? AND attribute='location' AND value_id IS NOT NULL "
+               "AND ro<=? ORDER BY ro, id", HL, L):
+        w, reg = region(r['value_id'])
+        if w:
+            loc_w.append((goc(r['ro']), w))
+            if reg:
+                loc_r.append((goc(r['ro']), reg))
+    bin_size = max(8, N // 140)
+    worlds = _smooth_runs(loc_w, N, bin_size, 3)
+    regions = _smooth_runs(loc_r, N, bin_size, 2)
+
+    # cảnh giới hệ tu tiên, max lũy tiến (như B7)
+    realms, best = [], -1
+    for r in q("SELECT ro, realm_id FROM state_changes WHERE entity_id=? AND attribute='cultivation' AND reliable=1 "
+               "AND realm_id IS NOT NULL AND ro<=? ORDER BY ro, id", HL, L):
+        rr = m.realms[r['realm_id']]
+        if rr['path'] != 'tu tiên' or rr['rank'] < best:
+            continue
+        best = rr['rank']
+        if not realms or realms[-1]['id'] != r['realm_id']:
+            realms.append({'id': r['realm_id'], 'name': rr['name'], 'rank': rr['rank'], 'a': goc(r['ro'])})
+    realms.insert(0, {'id': 'pham', 'name': 'Phàm nhân', 'rank': 0, 'a': 1})
+    if len(realms) > 1 and realms[1]['a'] <= 1:
+        realms.pop(0)
+    for i, s in enumerate(realms):
+        s['b'] = realms[i + 1]['a'] - 1 if i + 1 < len(realms) else N
+
+    # thế lực: giữ tới khi đổi thế lực khác
+    facs = []
+    for r in q("SELECT ro, value_id FROM state_changes WHERE entity_id=? AND attribute='affiliation' "
+               "AND value_id LIKE 'f%' AND ro<=? ORDER BY ro, id", HL, L):
+        if r['value_id'] in ents and (not facs or facs[-1]['id'] != r['value_id']):
+            facs.append({'id': r['value_id'], 'name': ents[r['value_id']][0], 'a': goc(r['ro'])})
+    for i, f in enumerate(facs):
+        f['b'] = facs[i + 1]['a'] - 1 if i + 1 < len(facs) else N
+    facs = [f for f in facs if f['b'] - f['a'] >= max(15, N // 120)]
+
+    # người: cùng tham gia sự kiện với Hàn Lập; giữ danh sách chương từng sự kiện để chọn theo khung zoom
+    roles = {}
+    for g, label, rows in relations_of(HL, L):
+        for x in rows:
+            if x['id'] and x['id'] not in roles:
+                roles[x['id']] = (x['role'], g)
+    evs = defaultdict(dict)
+    for r in q("""SELECT p2.ref_id id, coalesce(e.group_id, e.id) g, min(e.start_ro) ro
+                  FROM event_participants p1 JOIN event_participants p2 ON p2.event_id = p1.event_id
+                  JOIN events e ON e.id = p1.event_id
+                  WHERE p1.ref_id=? AND p2.ref_id LIKE 'c%' AND p2.ref_id<>? AND e.start_ro<=?
+                  GROUP BY p2.ref_id, g""", HL, HL, L):
+        if r['id'] in m.named:
+            evs[r['id']][r['g']] = goc(r['ro'])
+    people = []
+    for cid, d in sorted(evs.items(), key=lambda x: -len(x[1]))[:160]:
+        c = m.named[cid]
+        ev = sorted(d.values())
+        role, g = roles.get(cid, ('', 'other'))
+        people.append({'id': cid, 'name': c['name'], 'n': len(ev), 'a': ev[0], 'b': ev[-1], 'ev': ev,
+                       'role': role, 'g': g, 'dead': goc(c['death_ro']) if c['death_ro'] and c['death_ro'] <= L else None})
+
+    # vật: từng thuộc Hàn Lập, nặng theo số lô nhắc tới
+    things = []
+    for r in q("""SELECT s.entity_id id, min(s.ro) ro, e.name, e.etype, e.type, e.n_batches w, e.flags
+                  FROM state_changes s JOIN entities e ON e.id = s.entity_id
+                  WHERE s.value_id=? AND s.attribute='owner' AND s.ro<=? GROUP BY s.entity_id
+                  ORDER BY e.n_batches DESC""", HL, L):
+        if 'generic' in (r['flags'] or ''):
+            continue
+        things.append({'id': r['id'], 'name': r['name'], 'etype': r['etype'], 'type': r['type'] or '',
+                       'a': goc(r['ro']), 'n': r['w'] or 0})
+        if len(things) >= 260:
+            break
+    arcs = [{'id': a['id'], 'name': a['name'], 'a': a['goc_start'], 'b': min(a['goc_end'], N)}
+            for a in m.arcs if a['goc_start'] <= N]
+
+    return {'N': N, 'max': m.max_goc, 'worlds': [{'name': w['value'], 'a': w['a'], 'b': w['b']} for w in worlds],
+            'regions': [{'name': r['value'], 'a': r['a'], 'b': r['b']} for r in regions],
+            'realms': realms, 'factions': facs, 'people': people, 'things': things, 'arcs': arcs}

@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% from '_m.html' import ch, pager, suggest_input, picks %}
+{% block title %}Nhân vật{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Nhân vật</h1>
+  <p class="lead">{% if picked %}Đang xem {{ picked|length }} nhân vật đã chọn{% else %}{{ total|so }} nhân vật có tên{% if q %} khớp “{{ q }}”{% endif %}, xuất hiện tới chương {{ N|so }}. Xếp theo mức độ được nhắc{% endif %}. Xem theo thời gian ở <a href="/dong-thoi-gian">Dòng thời gian</a>.</p>
+  <form class="filter suggest" action="/nhan-vat" data-kind="c" data-mode="pick" data-picked="{{ picked|map(attribute='id')|join(',') }}">
+    {{ suggest_input(q, 'c', picked, 'Gõ tên hoặc tên gọi khác để chọn nhân vật (gõ không dấu được)', 'Lọc nhân vật') }}
+    <button class="btn">Lọc</button>
+  </form>
+  {{ picks(picked, '/nhan-vat?') }}
+</header>
+<ul class="cards">
+{% for c in rows %}
+  <li><a href="/nhan-vat/{{ c.id }}"><b>{{ c.name }}{% if c.dead %} <em class="chip-dead">Đã mất</em>{% endif %}</b>
+    <span>{{ c.gender or '' }}{% if c.race and c.race != 'người' %} · {{ c.race }}{% endif %} · từ ch. {{ c.goc|so }}</span></a></li>
+{% else %}
+  <li class="muted">Không có nhân vật nào.</li>
+{% endfor %}
+</ul>
+{{ pager(trang, pages, '/nhan-vat?q=' ~ quote(q) ~ '&') }}
+{% endblock %}

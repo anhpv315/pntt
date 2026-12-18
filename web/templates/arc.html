@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% from '_m.html' import ch, back, read %}
+{% block title %}{{ a.name }}{% endblock %}
+{% block main %}
+<header class="ph">
+  <p class="kicker">Arc {{ a.ord }} · {{ a.world }} · ch. {{ a.goc_start|so }}–{{ a.goc_end|so }}</p>
+  <div class="titlerow">{{ back('/arc', 'danh sách arc') }}<h1>{{ a.name }}</h1></div>
+  <p class="lead">Hàn Lập: <b class="gold">{{ a.realm }}</b>{% if a.regions %} · {{ a.regions|join(', ') }}{% endif %}</p>
+  {% if N >= a.goc_end %}<p class="lead">{{ a.summary }}</p>{% else %}<p class="muted">Tóm tắt arc ẩn vì bạn chưa đọc hết arc này.</p>{% endif %}
+  <nav class="pager">
+    {% if prev %}<a href="/arc/{{ prev.id }}">← {{ prev.name }}</a>{% endif %}
+    {% if next %}<a href="/arc/{{ next.id }}">{{ next.name }} →</a>{% endif %}
+  </nav>
+</header>
+<div class="cols">
+<div class="col-main">
+  <section class="block">
+    <h2>Chương <span class="count">{{ chapters|length }}</span></h2>
+    <ol class="events">
+    {% for c in chapters %}
+      <li><span class="when">{{ ch(c.goc_est) }}</span><div><a href="/chuong/{{ c.goc_est }}"><b>{{ c.title }}</b></a> {{ read(c.goc_est) }}{% if c.summary %}<p>{{ c.summary }}</p>{% endif %}</div></li>
+    {% endfor %}
+    </ol>
+  </section>
+</div>
+<aside class="col-side">
+  <section class="block">
+    <h2>Nhân vật nổi bật</h2>
+    <ul class="plain">{% for p in people %}<li><a href="{{ p.url }}">{{ p.name }}</a> <span class="muted">{{ p.n }} sự kiện</span></li>{% endfor %}</ul>
+  </section>
+</aside>
+</div>
+{% endblock %}

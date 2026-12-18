@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% set COLOR = {'pham': '#9aa3b2', 'luyen_khi': '#7fa7d6', 'truc_co': '#6fc3d0', 'ket_dan': '#6fd3a8', 'nguyen_anh': '#a8d86f',
+  'hoa_than': '#e6d45a', 'luyen_hu': '#f2b04a', 'hop_the': '#f28a5a', 'dai_thua': '#f2789a', 'chan_tien': '#c39bff'} %}
+{% block title %}Cảnh giới{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Thang cảnh giới</h1>
+  <p class="lead">Bậc càng cao càng mạnh. Mỗi vùng nền là một giới. Trên mỗi bậc: chương đầu tiên truyện có người ở bậc đó, và số nhân vật đã đạt tới bậc đó (cảnh giới cao nhất từng ghi nhận ≥ bậc này), tính tới chương {{ N|so }}. Bấm một bậc để xem ai đang dừng ở đó, theo từng kỳ.</p>
+</header>
+
+<div class="lad-wrap">
+  <div class="lad">
+  {% for w in worlds %}
+    <section class="lad-world{% if not w.open %} locked{% endif %}" aria-label="{{ w.name if w.open else 'Giới chưa xuất hiện' }}">
+      <div class="lad-label">
+        <b>{{ w.name if w.open else 'Chưa xuất hiện' }}</b>
+        {% if w.open %}{% for l in w.lines %}<small>{{ l }}</small>{% endfor %}{% endif %}
+      </div>
+      <ol class="lad-rungs">
+      {% for r in w.rungs %}
+        <li style="--i: {{ r.i }}">
+          {% if r.seen %}
+          <a class="rung{% if r.id == sel.id %} on{% endif %}" href="/canh-gioi?bac={{ r.id }}" style="--c: {{ COLOR[r.id] }}"{% if r.id == sel.id %} aria-current="true"{% endif %}>
+            <b>{{ r.name }}</b><span>{% if r.first %}lần đầu · ch. {{ r.first|so }}{% elif r.i == 0 %}khởi điểm{% endif %}</span>
+          </a>
+          <span class="rung-n">{% if r.reach %}<b>{{ r.reach|so }}</b> nhân vật đạt tới{% elif r.i %}chưa có ghi chép{% endif %}</span>
+          {% else %}
+          <span class="rung lock"><b>Bậc chưa xuất hiện</b><span>sau ch. {{ N|so }}</span></span>
+          {% endif %}
+        </li>
+      {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+  </div>
+
+  <aside class="lad-side" aria-label="Chi tiết bậc {{ sel.name }}">
+    <h2><i style="background: {{ COLOR[sel.id] }}"></i>{{ sel.name }}</h2>
+    <p class="muted">Bậc {{ sel.i + 1 }}/{{ total }} · {{ sel.world }}{% if sel.first %} · lần đầu ch. {{ sel.first|so }}{% endif %}</p>
+    {% if sel.i %}
+    <dl class="lad-stats">
+      <div><dt>Đạt tới</dt><dd>{{ sel.reach|so }}</dd></div>
+      <div><dt>Dừng ở bậc này</dt><dd>{{ n_here|so }}</dd></div>
+      <div><dt>Đã lên cao hơn</dt><dd>{{ (sel.reach - n_here)|so }}</dd></div>
+    </dl>
+    {% for g in groups %}
+      <h3>{{ g.label }} <span>{{ g.n|so }}</span></h3>
+      {% if g.people %}
+      <p class="lad-chips{% if g.above %} above{% endif %}">{% for p in g.people %}<a href="/nhan-vat/{{ p.id }}"{% if p.hl %} class="hl"{% endif %}>{{ p.name }}</a>{% endfor %}{% if g.n > g.people|length %}<a class="more" href="/dong-thoi-gian?chon={{ g.ids[:60]|join(',') }}" title="Xem cả nhóm trên Dòng thời gian">+{{ (g.n - g.people|length)|so }}</a>{% endif %}</p>
+      {% else %}<p class="muted">Không có.</p>{% endif %}
+    {% endfor %}
+    {% else %}
+    <p class="lad-text">Khởi điểm của mọi người tu tiên. Truyện không ghi riêng ai là phàm nhân, nên bậc này không có thống kê.</p>
+    {% endif %}
+    <p class="lad-hl muted">{% if sel.hl %}Hàn Lập đạt bậc này ở ch. {{ sel.hl|so }}{% if next_hl %}, lên {{ next_hl.name }} ở ch. {{ next_hl.hl|so }}{% endif %}.{% elif sel.i %}Tới ch. {{ N|so }}, Hàn Lập chưa đạt bậc này.{% endif %}</p>
+    <nav class="lad-nav">
+      {% if prev %}<a href="/canh-gioi?bac={{ prev.id }}">← {{ prev.name }}</a>{% else %}<span></span>{% endif %}
+      {% if next %}<a href="/canh-gioi?bac={{ next.id }}">{{ next.name }} →</a>{% endif %}
+    </nav>
+  </aside>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+{
+  /* Đổi bậc không tải lại trang: lấy HTML bậc mới, thay khối .lad-wrap, giữ vị trí cuộn + focus. */
+  let wrap = document.querySelector('.lad-wrap'), busy = 0;
+  async function show(href, fromKey) {
+    const my = ++busy;
+    try {
+      const res = await fetch(href, { credentials: 'same-origin' });
+      if (!res.ok) throw new Error(res.status);
+      const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+      const fresh = doc.querySelector('.lad-wrap');
+      if (!fresh || my !== busy) return;
+      const y = scrollY;
+      wrap.replaceWith(fresh); wrap = fresh;
+      scrollTo(0, y);
+      history.replaceState(history.state, '', href);
+      const on = wrap.querySelector('.rung.on');
+      if (fromKey && on) on.focus({ preventScroll: true });
+      const side = wrap.querySelector('.lad-side'), r = side.getBoundingClientRect();
+      if (r.top > innerHeight - 80 || r.bottom < 0)                       // màn hẹp: ô chi tiết ở dưới, đang khuất
+        side.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    } catch (e) { location.href = href; }
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('.lad-wrap a[href^="/canh-gioi"]');
+    if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (a.classList.contains('on')) return;
+    show(a.getAttribute('href'), e.detail === 0);
+  }, true);
+}
+</script>
+{% endblock %}
+

@@ -1,0 +1,231 @@
+"""PNTTWIKI: web wiki Phàm Nhân Tu Tiên (SSR, FastAPI + Jinja2), đọc data/pntt.db chỉ đọc.
+
+Chạy local:  python -m uvicorn web.app:app --port 8000   (từ thư mục gốc dự án)
+Biến môi trường:
+  PNTT_DB        đường dẫn DB (mặc định data/pntt.db; cần chạy tools/pha2_b9_web.py trước)
+  PNTT_READ_URL  mẫu link đọc toàn văn ở trang ngoài, {n} = số chương gốc
+                 (mặc định https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/; rỗng = ẩn link).
+                 Wiki không bao giờ hiện toàn văn chương (bản quyền, G-054).
+  PNTT_CONTACT_EMAIL  email nhận thông báo bản quyền, hiện ở /dmca (rỗng = ghi "đang cập nhật").
+"""
+import os
+from urllib.parse import quote, urlsplit
+
+from fastapi import FastAPI, Request
+from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
+from fastapi.staticfiles import StaticFiles
+from fastapi.templating import Jinja2Templates
+from starlette.middleware.gzip import GZipMiddleware
+
+from . import db
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CONTACT_EMAIL = os.environ.get('PNTT_CONTACT_EMAIL', '').strip()
+READ_URL = os.environ.get('PNTT_READ_URL', 'https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/').strip()
+COOKIE = 'doc_den'
+
+app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
+app.add_middleware(GZipMiddleware, minimum_size=2048)
+app.mount('/static', StaticFiles(directory=os.path.join(HERE, 'static')), name='static')
+tpl = Jinja2Templates(directory=os.path.join(HERE, 'templates'))
+tpl.env.filters['so'] = lambda n: '' if n is None else f'{n:,}'.replace(',', '.')
+tpl.env.globals['ETYPES'] = db.ETYPES
+tpl.env.globals['contact_email'] = CONTACT_EMAIL
+tpl.env.globals['read_url'] = lambda n: READ_URL.replace('{n}', str(int(n))) if READ_URL and n else ''
+tpl.env.globals['read_site'] = urlsplit(READ_URL).hostname or '' if READ_URL else ''
+
+
+@app.on_event('startup')
+def _warm():
+    db.meta()
+
+
+def progress(request: Request):
+    """(N, L): đã đọc đến chương gốc N (cookie, mặc định hết truyện) và read_order tối đa L."""
+    m = db.meta()
+    try:
+        n = int(request.cookies.get(COOKIE, m.max_goc))
+    except ValueError:
+        n = m.max_goc
+    n = min(max(1, n), m.max_goc)
+    return n, m.limit(n)
+
+
+def page(request, name, code=200, **ctx):
+    n, L = progress(request)
+    m = db.meta()
+    ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path,
+               full_path=request.url.path + (('?' + request.url.query) if request.url.query else ''),
+               arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies,
+               arcs_all=[{'id': a['id'], 'ord': a['ord'], 'name': a['name'], 'world': a['world'],
+                          'a': a['goc_start'], 'b': a['goc_end']} for a in m.arcs])
+    return tpl.TemplateResponse(request, name, ctx, status_code=code)
+
+
+def gone(request, what, title):
+    if what is None:
+        return page(request, 'msg.html', 404, title='Không tìm thấy', locked=None)
+    return page(request, 'msg.html', 200, title=title, locked=what)
+
+
+def int_arg(v, default=1):
+    try:
+        return max(1, int(v))
+    except (TypeError, ValueError):
+        return default
+
+
+@app.get('/doc-den')
+def set_progress(request: Request, ch: str = '', next: str = '/'):
+    m = db.meta()
+    # chỉ cho quay về đường dẫn trong site: chặn //host, /\\host (trình duyệt coi \\ như /), ký tự điều khiển
+    safe = next.startswith('/') and not next.startswith(('//', '/\\')) and not any(c in next for c in '\\\r\n\t')
+    target = next if safe else '/'
+    resp = RedirectResponse(target, status_code=303)
+    try:
+        n = min(max(1, int(ch)), m.max_goc)
+    except ValueError:
+        return resp
+    https = request.headers.get('x-forwarded-proto', request.url.scheme) == 'https'
+    resp.set_cookie(COOKIE, str(n), max_age=400 * 86400, samesite='lax', httponly=True, secure=https)
+    return resp
+
+
+@app.get('/', response_class=HTMLResponse)
+def home(request: Request):
+    n, L = progress(request)
+    return page(request, 'home.html', journey=db.journey(n), **db.home(L, n))
+
+
+def ids_arg(chon):
+    return [x for x in chon.split(',') if x][:60]
+
+
+@app.get('/nhan-vat', response_class=HTMLResponse)
+def characters(request: Request, q: str = '', trang: str = '1', chon: str = ''):
+    _, L = progress(request)
+    p = int_arg(trang)
+    return page(request, 'char_list.html', q=q, trang=p, **db.characters_list(L, q.strip(), p, pick=ids_arg(chon)))
+
+
+@app.get('/dong-thoi-gian', response_class=HTMLResponse)
+def timeline(request: Request, q: str = '', trang: str = '1', xep: str = 'nhac', loc: str = '', chon: str = ''):
+    n, L = progress(request)
+    p = int_arg(trang)
+    pick = ids_arg(chon)
+    return page(request, 'timeline.html', q=q, trang=p, **db.timeline(L, n, q.strip(), p, xep, loc, pick=pick))
+
+
+@app.get('/api/goi-y')
+def suggest(request: Request, q: str = '', loai: str = ''):
+    n, _ = progress(request)
+    loai = loai if loai in db.ETYPES or loai in ('c', 'entity', 'chain') else ''
+    return JSONResponse(db.suggest(q, n, loai), headers={'Cache-Control': 'no-store'})
+
+
+@app.get('/nhan-vat/{cid}', response_class=HTMLResponse)
+def character(request: Request, cid: str, sk: str = '1'):
+    _, L = progress(request)
+    d = db.character(cid, L, int_arg(sk))
+    if not d or d.get('locked'):
+        return gone(request, d, d['name'] if d else '')
+    return page(request, 'char.html', **d)
+
+
+@app.get('/thuc-the', response_class=HTMLResponse)
+def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', chon: str = ''):
+    _, L = progress(request)
+    loai = loai if loai in db.ETYPES else ''
+    p = int_arg(trang)
+    return page(request, 'ent_list.html', loai=loai, q=q, trang=p,
+                **db.entities_list(L, loai, q.strip(), p, pick=ids_arg(chon)))
+
+
+@app.get('/thuc-the/{eid}', response_class=HTMLResponse)
+def entity(request: Request, eid: str):
+    _, L = progress(request)
+    d = db.entity(eid, L)
+    if not d or d.get('locked'):
+        return gone(request, d, d['name'] if d else '')
+    return page(request, 'ent.html', **d)
+
+
+@app.get('/api/muc-luc/{aid}')
+def toc(aid: str):
+    """Mục lục một arc cho hộp thoại "đã đọc đến": [[chương gốc, tiêu đề]] (người dùng tự chọn arc nên không cắt theo N)."""
+    return JSONResponse(db.arc_toc(aid), headers={'Cache-Control': 'public, max-age=86400'})
+
+
+@app.get('/truyen-thua', response_class=HTMLResponse)
+def chains(request: Request, q: str = '', loai: str = '', trang: str = '1', vat: str = '', chon: str = ''):
+    n, _ = progress(request)
+    loai = loai if loai in ('item', 'technique', 'creature') else ''
+    p = int_arg(trang)
+    return page(request, 'chain.html', q=q, loai=loai, trang=p, vat=vat,
+                **db.chains(n, q.strip(), loai, p, only=vat, pick=ids_arg(chon)))
+
+
+@app.get('/canh-gioi', response_class=HTMLResponse)
+def ladder(request: Request, bac: str = ''):
+    n, _ = progress(request)
+    return page(request, 'ladder.html', **db.ladder_page(n, bac))
+
+
+@app.get('/dmca', response_class=HTMLResponse)
+def dmca(request: Request):
+    return page(request, 'dmca.html')
+
+
+@app.get('/ban-quyen')
+def dmca_alias():
+    return RedirectResponse('/dmca', status_code=301)
+
+
+@app.get('/arc', response_class=HTMLResponse)
+def arcs(request: Request):
+    n, _ = progress(request)
+    return page(request, 'arc_list.html', **db.arcs_list(n))
+
+
+@app.get('/arc/{aid}', response_class=HTMLResponse)
+def arc(request: Request, aid: str):
+    n, L = progress(request)
+    d = db.arc(aid, L, n)
+    if not d or d.get('locked'):
+        return gone(request, d, d['name'] if d else '')
+    return page(request, 'arc.html', **d)
+
+
+@app.get('/chuong/{goc}', response_class=HTMLResponse)
+def chapter(request: Request, goc: int):
+    _, L = progress(request)
+    d = db.chapter(goc, L)
+    if not d or d.get('locked'):
+        return gone(request, d, d['name'] if d else '')
+    return page(request, 'chapter.html', **d)
+
+
+@app.get('/tim', response_class=HTMLResponse)
+def search(request: Request, q: str = ''):
+    _, L = progress(request)
+    return page(request, 'search.html', q=q, r=db.search(q, L))
+
+
+@app.get('/quan-he', response_class=HTMLResponse)
+def graph(request: Request):
+    return page(request, 'graph.html')
+
+
+@app.get('/api/quan-he.json')
+def graph_data(request: Request):
+    n, _ = progress(request)
+    return Response(db.graph_json(n), media_type='application/json',
+                    headers={'Cache-Control': 'private, max-age=300', 'Vary': 'Cookie'})
+
+
+@app.exception_handler(404)
+def not_found(request: Request, exc):
+    return page(request, 'msg.html', 404, title='Không tìm thấy', locked=None)
+
+
+tpl.env.globals['quote'] = quote

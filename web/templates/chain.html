@@ -1,0 +1,102 @@
+{% extends 'base.html' %}
+{% from '_m.html' import pager, suggest_input, picks %}
+{% set TONE = {'item': '#f2b04a', 'technique': '#ff8a8a', 'creature': '#f28a5a'} %}
+{% block title %}Truyền thừa{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Chuỗi truyền thừa</h1>
+  <p class="lead">Mỗi dải là một vật. Đọc từ trái sang phải: từ đâu ra, qua tay ai. Nét đứt là đoạn chưa có dữ liệu, hệ thống không tự đoán. {{ total|so }} vật đổi chủ từ 2 lần trở lên tới chương {{ N|so }}. Bấm một mũi tên để xem trích dẫn.</p>
+  <nav class="tabs">
+    <a href="/truyen-thua?q={{ quote(q) }}" {% if not loai and not picked %}aria-current="page"{% endif %}>Tất cả</a>
+    {% for k, v in etypes.items() %}<a href="/truyen-thua?loai={{ k }}&q={{ quote(q) }}" {% if loai == k and not picked %}aria-current="page"{% endif %}>{{ v }}</a>{% endfor %}
+  </nav>
+  <form class="filter suggest" action="/truyen-thua" data-kind="chain" data-mode="pick" data-picked="{{ picked|map(attribute='id')|join(',') }}">
+    {% if loai %}<input type="hidden" name="loai" value="{{ loai }}">{% endif %}
+    {{ suggest_input(q, 'chain', picked, 'Gõ tên vật để chọn (gõ không dấu được)', 'Lọc vật') }}
+    <button class="btn">Lọc</button>
+  </form>
+  {{ picks(picked, '/truyen-thua?') }}
+</header>
+
+{% if items %}
+<div class="chains">
+{% for it in items %}
+  {% set ii = loop.index0 %}
+  <section class="chain{% if it.id == vat %} on{% endif %}" style="--t: {{ TONE.get(it.etype, '#f2b04a') }}" aria-label="Truyền thừa {{ it.name }}">
+    <div class="chain-head">
+      <a href="/thuc-the/{{ it.id }}"><b>{{ it.name }}</b></a>
+      <small><span>{{ it.type }}</span> · {{ it.moves }} lần đổi chủ</small>
+    </div>
+    <ol class="chain-flow">
+    {% for nd in it.nodes %}
+      {% if not loop.first %}
+        {% set ar = it.arrows[loop.index0 - 1] %}
+        <li class="arrow{% if ar.gap %} gap{% elif ar.inferred %} inf{% endif %}">
+          {% if ar.gap %}
+          <span class="lbl">ch. ?<br>chưa rõ</span><i></i>
+          {% else %}
+          <button type="button" class="lbl" data-ch="{{ ar.goc }}" data-act="{{ ar.act }}" data-from="{{ ar.from }}" data-to="{{ ar.to }}"
+                  data-kind="{{ 'inferred' if ar.inferred else 'explicit' }}" data-quote="{{ ar.quote }}" data-url="{{ ar.to_url or '' }}"
+                  aria-label="ch. {{ ar.goc|so }}: {{ ar.from }} sang {{ ar.to }}">ch. {{ ar.goc|so }}<br><span>{{ (ar.act or 'đổi chủ')|truncate(26, True, '…') }}{% if ar.inferred %} · suy ra{% endif %}</span></button><i></i>
+          {% endif %}
+        </li>
+      {% endif %}
+      <li class="node{% if nd.gap %} gap{% elif nd.hl %} hl{% elif nd.kind == 'x' %} beast{% endif %}">
+        {% if nd.url %}<a href="{{ nd.url }}"><b>{{ nd.name|truncate(40, True, '…') }}</b></a>{% else %}<b>{{ nd.name|truncate(40, True, '…') }}</b>{% endif %}
+        <small>{% if nd.gap %}chưa có dữ liệu{% elif nd.b %}ch. {{ nd.a|so }}–{{ nd.b|so }}{% elif nd.a %}từ ch. {{ nd.a|so }}{% endif %}</small>
+      </li>
+    {% endfor %}
+    </ol>
+  </section>
+{% endfor %}
+</div>
+
+<aside class="chain-detail" id="chain-detail" hidden aria-live="polite">
+  <div>
+    <small>Đang chọn: mũi tên đổi chủ</small>
+    <b id="cd-title"></b>
+    <span id="cd-move"></span>
+  </div>
+  <div>
+    <p id="cd-kind"></p>
+    <blockquote id="cd-quote"></blockquote>
+  </div>
+  <div class="cd-acts">
+    <a class="btn" id="cd-ch" href="#">Mở chương</a>
+    <a class="btn ghost" id="cd-to" href="#">Trang của chủ mới</a>
+  </div>
+  <button type="button" class="cd-x" aria-label="Đóng">×</button>
+</aside>
+{% else %}
+<p class="muted">Không có vật nào đổi chủ từ 2 lần trở lên tới chương này.</p>
+{% endif %}
+{{ pager(trang, pages, '/truyen-thua?loai=' ~ loai ~ '&q=' ~ quote(q) ~ '&') }}
+{% endblock %}
+{% block scripts %}
+<script>
+{
+  const box = document.getElementById('chain-detail');
+  if (box) {
+    const $ = id => document.getElementById(id), fmt = n => Number(n).toLocaleString('vi-VN');
+    let cur = null;
+    document.querySelector('.chains').addEventListener('click', e => {
+      const b = e.target.closest('button.lbl');
+      if (!b) return;
+      if (cur) cur.removeAttribute('aria-pressed');
+      cur = b; b.setAttribute('aria-pressed', 'true');
+      const d = b.dataset;
+      $('cd-title').textContent = `ch. ${fmt(d.ch)} · ${d.act || 'đổi chủ'}`;
+      $('cd-move').textContent = `${d.from} → ${d.to}`;
+      $('cd-kind').innerHTML = d.kind === 'explicit'
+        ? 'Độ chắc: <b class="ok">explicit</b>, có trích dẫn trong chương'
+        : 'Độ chắc: <b class="inf">inferred</b>, suy ra từ ngữ cảnh';
+      $('cd-quote').textContent = d.quote ? `“${d.quote}”` : 'Không có trích dẫn.';
+      $('cd-ch').href = '/chuong/' + d.ch; $('cd-ch').textContent = 'Mở chương ' + fmt(d.ch);
+      $('cd-to').hidden = !d.url; if (d.url) { $('cd-to').href = d.url; $('cd-to').textContent = 'Trang của ' + d.to; }
+      box.hidden = false;
+    });
+    box.querySelector('.cd-x').addEventListener('click', () => { box.hidden = true; if (cur) { cur.removeAttribute('aria-pressed'); cur.focus(); cur = null; } });
+  }
+}
+</script>
+{% endblock %}

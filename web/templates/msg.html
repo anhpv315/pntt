@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}{{ title or 'Không tìm thấy' }}{% endblock %}
+{% block main %}
+<section class="msg">
+{% if locked %}
+  <h1>{{ title }}</h1>
+  <p>Mục này xuất hiện từ <b>chương {{ locked.goc|so }}</b>, sau chỗ bạn đang đọc (chương {{ N|so }}). Ẩn đi để tránh tiết lộ nội dung.</p>
+  <form action="/doc-den">
+    <input type="hidden" name="ch" value="{{ locked.goc }}">
+    <input type="hidden" name="next" value="{{ full_path }}">
+    <button class="btn">Tôi đã đọc tới chương {{ locked.goc|so }}, hiện ra</button>
+  </form>
+{% else %}
+  <h1>Không tìm thấy</h1>
+  <p>Đường dẫn này không có trong dữ liệu. Thử <a href="/tim">tìm kiếm</a> hoặc về <a href="/">trang Hành trình</a>.</p>
+{% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phàm Nhân Tu Tiên: mockup 5 góc nhìn</title>
+<meta name="claude:search" content="Bảng mockup giao diện cho một bách khoa trực quan về truyện Phàm Nhân Tu Tiên, gồm năm góc nhìn: hành trình nhân vật chính, thang cảnh giới, dòng thời gian nhân vật, chuỗi truyền thừa vật phẩm và mạng quan hệ theo arc. Nền tối, chữ Be Vietnam Pro, dữ liệu minh hoạ. Có thể mở riêng từng màn và bấm vào nhân vật trong mạng quan hệ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap&amp;subset=vietnamese">
+<style>
+:root{color-scheme:dark;--bg:#0b0e14;--ink:#e9e6dd;--dim:#9aa3b2;--gold:#f2c14e;--line:#263041}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1240px;margin:0 auto;padding:0 16px}
+header{padding-top:40px;padding-bottom:24px}
+h1{margin:0;font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:700}
+header p{margin:12px 0 0;max-width:68ch;color:var(--dim)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.toc a{padding:10px 14px;border-radius:8px;background:#1b2330;color:#c4cbd6;text-decoration:none;font-size:14px}
+.toc a:hover,.toc a:focus-visible{background:#243049;color:#fff}
+.note{margin-top:12px;font-size:13px;color:var(--dim)}
+section{padding:32px 0;border-top:1px solid var(--line)}
+section .bar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+h2{margin:0;font-size:20px;font-weight:600}
+h2 span{color:var(--gold)}
+.bar a{color:#8fb8ff;font-size:14px}
+.fit{position:relative;width:100%;overflow:hidden;border-radius:10px;border:1px solid var(--line);background:#11151d}
+.fit iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#11151d}
+footer{max-width:1240px;margin:0 auto;padding:24px 16px 48px;font-size:13px;color:var(--dim)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+<h1>Năm góc nhìn cho bách khoa Phàm Nhân Tu Tiên</h1>
+<p>Bản mockup giao diện: cùng một kho dữ liệu truyện, xem theo năm cách. Mỗi khung dưới đây là một màn thật, bấm được; thanh điều hướng trong khung chuyển sang màn khác ngay trong khung đó.</p>
+<nav class="toc" id="toc" aria-label="Các góc nhìn"></nav>
+<div class="note">Dữ liệu minh hoạ, không phải số liệu thật.</div>
+</header>
+<main id="boards"></main>
+<footer>Thiết kế dựng lại từ bản export của canvas, font Be Vietnam Pro.</footer>
+<script>
+{
+const V = [
+  { id: 'hanh-trinh', n: 1, name: 'Hành trình Hàn Lập', src: 'main.html', h: 800 },
+  { id: 'canh-gioi', n: 2, name: 'Thang cảnh giới', src: 'ladder.html', h: 840 },
+  { id: 'dong-thoi-gian', n: 3, name: 'Dòng thời gian nhân vật', src: 'timeline.html', h: 820 },
+  { id: 'truyen-thua', n: 5, name: 'Chuỗi truyền thừa', src: 'chain.html', h: 820 },
+  { id: 'quan-he', n: 4, name: 'Mạng quan hệ theo arc', src: 'graph.html', h: 900 }
+];
+const W = 1440;
+document.getElementById('toc').innerHTML = V.map(v => `<a href="#${v.id}">${v.n} · ${v.name}</a>`).join('');
+const main = document.getElementById('boards');
+main.innerHTML = V.map(v => `<section id="${v.id}">
+<div class="bar"><h2><span>${v.n}</span> · ${v.name}</h2><a href="${v.src}">Mở riêng màn này</a></div>
+<div class="fit" data-h="${v.h}"><iframe src="${v.src}" title="${v.name}" width="${W}" height="${v.h}" loading="lazy"></iframe></div>
+</section>`).join('');
+const fits = [...document.querySelectorAll('.fit')];
+const size = () => fits.forEach(f => {
+  const s = Math.min(1, f.clientWidth / W), h = +f.dataset.h;
+  f.style.height = Math.round(h * s) + 'px';
+  f.firstElementChild.style.transform = `scale(${s})`;
+});
+const ro = new ResizeObserver(size);
+fits.forEach(f => ro.observe(f));
+const go = () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); };
+addEventListener('hashchange', go);
+go();
+}
+</script>
+</body></html>

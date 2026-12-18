@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %} · PNTTWIKI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap&amp;subset=vietnamese">
+<link rel="stylesheet" href="/static/site.css">
+{% block head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}" data-snap="{{ 'off' if path in ('/', '/quan-he') else 'on' }}">
+<header class="top">
+  <a class="brand" href="/">PNTTWIKI <span>- Bách khoa toàn thư</span></a>
+  <nav class="nav" aria-label="Menu chính">
+    {% set navs = [('/', 'Hành trình'), ('/canh-gioi', 'Cảnh giới'), ('/dong-thoi-gian', 'Dòng thời gian'), ('/quan-he', 'Quan hệ'), ('/truyen-thua', 'Truyền thừa')] %}
+    {% for href, label in navs %}
+    <a href="{{ href }}" {% if (href == '/' and path == '/') or (href != '/' and path.startswith(href)) %}aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+    {% set refs = [('/nhan-vat', 'Nhân vật', 'Danh sách và trang từng người'), ('/thuc-the', 'Thực thể', 'Địa danh, thế lực, vật phẩm, công pháp, linh thú, linh trùng'), ('/arc', 'Arc', 'Các giai đoạn truyện, chương từng arc')] %}
+    {% set in_ref = path.startswith('/nhan-vat') or path.startswith('/thuc-the') or path.startswith('/arc') %}
+    <details class="navgrp">
+      <summary{% if in_ref %} aria-current="page"{% endif %}>Tra cứu</summary>
+      <div class="navmenu">
+        {% for href, label, desc in refs %}
+        <a href="{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}><b>{{ label }}</b><small>{{ desc }}</small></a>
+        {% endfor %}
+      </div>
+    </details>
+  </nav>
+  <form class="find suggest" action="/tim" role="search" data-mode="go" data-kind="">
+    <input name="q" value="{{ q if q is defined and path == '/tim' else '' }}" placeholder="Tìm nhân vật, vật phẩm, chương…" aria-label="Tìm kiếm">
+    <ul class="sug" hidden></ul>
+  </form>
+  <form class="read" action="/doc-den">
+    <button type="button" class="read-open" data-open-progress title="Chọn chương theo arc" aria-haspopup="dialog">Đã đọc đến</button>
+    <input id="ch" name="ch" aria-label="Đã đọc đến chương" type="number" min="1" max="{{ max_goc }}" value="{{ N }}" inputmode="numeric">
+    <span>/ {{ max_goc|so }}</span>
+    <input type="hidden" name="next" value="{{ full_path }}">
+    <button>Lưu</button>
+  </form>
+</header>
+<dialog class="progress-dlg" id="progress-dlg" aria-labelledby="pd-title"{% if ask_progress %} data-auto{% endif %}>
+  <form method="dialog" class="pd-x-form"><button class="pd-x" aria-label="Đóng"{% if ask_progress %} hidden{% endif %}>×</button></form>
+  <h2 id="pd-title">Bạn đã đọc đến chương nào?</h2>
+  <p class="muted">Wiki chỉ hiện những gì xảy ra tới chương đó, để không lộ nội dung phía sau. Có thể đổi lại bất cứ lúc nào ở ô "Đã đọc đến" trên cùng.</p>
+  <form class="pd-direct" action="/doc-den">
+    <label for="pd-ch">Nhập số chương</label>
+    <input id="pd-ch" name="ch" type="number" min="1" max="{{ max_goc }}" inputmode="numeric" required placeholder="vd 350">
+    <input type="hidden" name="next" value="{{ full_path }}">
+    <button class="btn">Lưu</button>
+  </form>
+  <div class="pd-pick">
+    <p class="pd-crumbs" id="pd-crumbs"></p>
+    <ol class="pd-list" id="pd-list"></ol>
+  </div>
+  <form class="pd-all" action="/doc-den">
+    <input type="hidden" name="ch" value="{{ max_goc }}"><input type="hidden" name="next" value="{{ full_path }}">
+    <button class="btn ghost">Tôi đọc hết rồi (ch. {{ max_goc|so }})</button>
+  </form>
+  <script type="application/json" id="pd-arcs">{{ arcs_all|tojson }}</script>
+</dialog>
+<button type="button" class="to-top" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10 L8 5 L13 10"/></svg></button>
+<main class="page">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  Dữ liệu trích tự động từ truyện, chưa duyệt tay hết. Mọi trang chỉ hiện những gì xảy ra tới chương {{ N|so }}.
+  <nav class="foot-links" aria-label="Thông tin"><a href="/dmca">Bản quyền &amp; DMCA</a></nav>
+</footer>
+<script>
+{
+  /* Nút lên đầu trang (hiện khi đã cuộn quá ~1 màn hình) + cuộn bắt điểm qua thanh menu cho trang dài
+     (như trang Hành trình: từ đầu trang lăn xuống một nấc thì trượt tới chỗ menu vừa khuất; ở đó lăn lên thì về 0). */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const btn = document.getElementById('to-top'), bar = document.querySelector('.top');
+  let shown = false;
+  const upd = () => { const v = scrollY > innerHeight * 0.9; if (v !== shown) { shown = v; btn.hidden = !v; } };
+  addEventListener('scroll', upd, { passive: true }); upd();
+  btn.addEventListener('click', () => { scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); bar.querySelector('a, button, input')?.focus({ preventScroll: true }); });
+
+  if (document.body.dataset.snap === 'on' && bar) {
+    const long = () => document.documentElement.scrollHeight > innerHeight * 1.8;
+    const head = () => bar.offsetHeight;
+    let lock = 0;
+    const go = y => { lock = performance.now() + (reduce ? 50 : 650); scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' }); };
+    /* đang lăn trong một khung tự cuộn được theo chiều dọc (gợi ý, danh sách trong hộp thoại...) thì để yên */
+    const innerScroll = (el, dy) => {
+      for (; el && el !== document.body; el = el.parentElement) {
+        const cs = getComputedStyle(el);
+        if (/(auto|scroll)/.test(cs.overflowY) && el.scrollHeight > el.clientHeight + 1)
+          if (dy > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 1 : el.scrollTop > 0) return true;
+      }
+      return false;
+    };
+    const busy = () => document.querySelector('dialog[open]');
+    addEventListener('wheel', e => {
+      if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) < Math.abs(e.deltaX) || busy() || !long()) return;
+      if (innerScroll(e.target, e.deltaY)) return;
+      const y = scrollY, H = head();
+      if (performance.now() < lock) { if (y <= H + 4) e.preventDefault(); return; }
+      if (e.deltaY > 0 && y < H - 2) { e.preventDefault(); go(H); }
+      else if (e.deltaY < 0 && y > 2 && y <= H + 2) { e.preventDefault(); go(0); }
+    }, { passive: false });
+    addEventListener('keydown', e => {
+      if (e.target.closest('input, textarea, select, [contenteditable], dialog') || e.ctrlKey || e.altKey || e.metaKey || busy() || !long()) return;
+      const y = scrollY, H = head();
+      const down = ['ArrowDown', 'PageDown', ' '].includes(e.key) && !e.shiftKey && y < H - 2;
+      const up = (['ArrowUp', 'PageUp'].includes(e.key) || (e.key === ' ' && e.shiftKey)) && y > 2 && y <= H + 2;
+      if (!down && !up) return;
+      e.preventDefault(); go(down ? H : 0);
+    });
+  }
+}
+{
+  /* Hộp thoại "đã đọc đến": tự mở khi chưa có cookie; nhập số chương, hoặc chọn dần arc → khối 20 chương → chương */
+  const dlg = document.getElementById('progress-dlg');
+  if (dlg && dlg.showModal) {
+    const arcs = JSON.parse(document.getElementById('pd-arcs').textContent);
+    const list = document.getElementById('pd-list'), crumbs = document.getElementById('pd-crumbs');
+    const next = dlg.querySelector('.pd-direct [name=next]').value, auto = dlg.hasAttribute('data-auto');
+    const fmt = n => Number(n).toLocaleString('vi-VN');
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const go = ch => { location.href = '/doc-den?ch=' + ch + '&next=' + encodeURIComponent(next); };
+    const toc = {};
+    const crumb = parts => { crumbs.innerHTML = parts.map((p, i) => i < parts.length - 1
+      ? `<button type="button" data-step="${i}">${esc(p)}</button> › ` : `<b>${esc(p)}</b>`).join(''); };
+    function showArcs() {
+      crumb(['Hoặc chọn dần theo arc']);
+      list.className = 'pd-list arcs';
+      list.innerHTML = arcs.map((a, i) => `<li><button type="button" data-arc="${i}"><small>Arc ${a.ord} · ${esc(a.world)}</small><b>${esc(a.name)}</b><span>ch. ${fmt(a.a)}–${fmt(a.b)}</span></button></li>`).join('');
+    }
+    async function load(a) {
+      if (!toc[a.id]) {
+        list.innerHTML = '<li class="muted">Đang tải mục lục…</li>';
+        try { toc[a.id] = await (await fetch('/api/muc-luc/' + a.id)).json(); } catch (e) { toc[a.id] = []; }
+      }
+      return toc[a.id];
+    }
+    async function showBlocks(i) {
+      const a = arcs[i], rows = await load(a), n = 20;
+      crumb(['Arc', a.name]);
+      list.className = 'pd-list blocks';
+      const blocks = [];
+      for (let k = 0; k < rows.length; k += n) blocks.push(rows.slice(k, k + n));
+      list.innerHTML = blocks.map((b, k) => `<li><button type="button" data-arc="${i}" data-block="${k}"><b>ch. ${fmt(b[0][0])}–${fmt(b[b.length - 1][0])}</b><span>${esc(b[0][1])}</span></button></li>`).join('')
+        || '<li class="muted">Không có mục lục cho arc này, hãy nhập số chương ở trên.</li>';
+    }
+    async function showChapters(i, k) {
+      const a = arcs[i], rows = (await load(a)).slice(k * 20, k * 20 + 20);
+      crumb(['Arc', a.name, `ch. ${fmt(rows[0][0])}–${fmt(rows[rows.length - 1][0])}`]);
+      list.className = 'pd-list chs';
+      list.innerHTML = rows.map(r => `<li><button type="button" data-ch="${r[0]}"><b>${fmt(r[0])}</b><span>${esc(r[1])}</span></button></li>`).join('');
+      list.dataset.arc = i;
+    }
+    list.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.dataset.ch) go(b.dataset.ch);
+      else if (b.dataset.block !== undefined) showChapters(+b.dataset.arc, +b.dataset.block);
+      else if (b.dataset.arc !== undefined) showBlocks(+b.dataset.arc);
+    });
+    crumbs.addEventListener('click', e => {
+      const b = e.target.closest('[data-step]');
+      if (!b) return;
+      if (b.dataset.step === '0') showArcs(); else showBlocks(+list.dataset.arc);
+    });
+    list.addEventListener('click', e => { const b = e.target.closest('[data-arc]'); if (b) list.dataset.arc = b.dataset.arc; }, true);
+    if (auto) dlg.addEventListener('cancel', e => e.preventDefault());   // lần đầu: phải chọn
+    const open = () => { showArcs(); dlg.showModal(); document.getElementById('pd-ch').focus(); };
+    document.querySelectorAll('[data-open-progress]').forEach(b => b.addEventListener('click', open));
+    if (auto) open();
+  }
+}
+{
+  /* Menu "Tra cứu": bấm ra ngoài hoặc Esc thì đóng */
+  const grp = document.querySelector('.navgrp');
+  if (grp) {
+    document.addEventListener('click', e => { if (grp.open && !grp.contains(e.target)) grp.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && grp.open) { grp.open = false; grp.querySelector('summary').focus(); } });
+  }
+}
+{
+  /* Nút "Quay lại": đến từ trang trong wiki thì lùi lịch sử (giữ vị trí cũ), không thì về trang danh sách. */
+  const key = 'back:' + location.pathname;
+  let ref = document.referrer ? new URL(document.referrer) : null;
+  if (ref && ref.origin !== location.origin) ref = null;
+  try {
+    if (ref && ref.pathname !== location.pathname) sessionStorage.setItem(key, ref.href);   // vào từ trang khác: ghi nhớ
+    else if (ref) { const s = sessionStorage.getItem(key); ref = s ? new URL(s) : null; }  // chỉ đổi tham số: dùng điểm đã nhớ
+  } catch (e) {}
+  const same = !!ref;
+  /* link chỉ đổi tham số trên cùng trang (phân trang, tab lọc): thay mục lịch sử, để Quay lại vẫn về trang trước đó */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.hasAttribute('data-back')) return;
+    const u = new URL(a.href, location.href);
+    if (u.origin === location.origin && u.pathname === location.pathname && u.search !== location.search && !u.hash) {
+      e.preventDefault(); location.replace(u.href);
+    }
+  });
+  const names = [[/^\/$/, 'Hành trình'], [/^\/nhan-vat$/, 'danh sách nhân vật'], [/^\/thuc-the$/, 'danh sách thực thể'],
+    [/^\/dong-thoi-gian$/, 'Dòng thời gian'], [/^\/canh-gioi$/, 'Cảnh giới'], [/^\/truyen-thua$/, 'Truyền thừa'], [/^\/arc$/, 'danh sách arc'],
+    [/^\/tim$/, 'kết quả tìm kiếm'], [/^\/quan-he$/, 'Mạng quan hệ']];
+  document.querySelectorAll('[data-back]').forEach(a => {
+    if (!same) return;
+    const hit = names.find(([re]) => re.test(ref.pathname));
+    let label = hit ? hit[1] : null;
+    try { const prev = sessionStorage.getItem('title:' + ref.pathname + ref.search); if (!label && prev) label = prev; } catch (e) {}
+    a.textContent = '← Quay lại ' + (label || 'trang trước');
+    a.addEventListener('click', e => { if (e.button || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); history.back(); });
+  });
+  try { sessionStorage.setItem('title:' + location.pathname + location.search, (document.querySelector('h1') || {}).textContent || document.title); } catch (e) {}
+}
+</script>
+<script src="/static/suggest.js"></script>
+{% block scripts %}{% endblock %}
+</body></html>

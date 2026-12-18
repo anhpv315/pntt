@@ -1,0 +1,52 @@
+{% macro ch(n) %}{% if n %}<a class="chl" href="/chuong/{{ n }}">ch. {{ n|so }}</a>{% endif %}{% endmacro %}
+
+{% macro ref(url, name) %}{% if url %}<a href="{{ url }}">{{ name }}</a>{% else %}{{ name }}{% endif %}{% endmacro %}
+
+{% macro rel_groups(groups, empty='Chưa có quan hệ nào tới chương này.') %}
+{% if groups %}
+<div class="rels">
+{% for g, label, rows in groups %}
+  <section class="relg g-{{ g }}">
+    <h3>{{ label }} <span>{{ rows|length }}</span></h3>
+    <ul>
+    {% for r in rows %}
+      <li>{{ ref(r.url, r.name) }} <span class="role">{{ r.role }}</span>{% if r.note and r.note != r.role %} <span class="note">· {{ r.note }}</span>{% endif %} <span class="when">{{ ch(r.goc) }}{% if r.n > 1 %} · {{ r.n }} lần{% endif %}</span></li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>
+{% else %}<p class="muted">{{ empty }}</p>{% endif %}
+{% endmacro %}
+
+{% macro pager(cur, pages, base, key='trang') %}
+{% if pages > 1 %}
+<nav class="pager" aria-label="Phân trang">
+  {% if cur > 1 %}<a href="{{ base }}{{ key }}={{ cur - 1 }}">← Trước</a>{% endif %}
+  <span>Trang {{ cur }} / {{ pages }}</span>
+  {% if cur < pages %}<a href="{{ base }}{{ key }}={{ cur + 1 }}">Sau →</a>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}
+
+{% macro back(fallback, label) %}<a class="back" href="{{ fallback }}" data-back data-fallback-label="{{ label }}">← Quay lại {{ label }}</a>{% endmacro %}
+
+{# Ô lọc có gợi ý (static/suggest.js) + thẻ mục đã chọn. base: URL trang giữ các tham số khác, kết thúc bằng ? hoặc & #}
+{% macro suggest_input(q, kind, picked, placeholder, label) %}
+<input name="q" value="{{ q }}" placeholder="{{ placeholder }}" aria-label="{{ label }}">
+<ul class="sug" hidden></ul>
+{% endmacro %}
+
+{% macro picks(picked, base) %}
+{% if picked %}
+<div class="picks" aria-label="Đã chọn">
+  {% set ids = picked|map(attribute='id')|list %}
+  {% for p in picked %}{% set rest = ids|reject('equalto', p.id)|list %}<span class="pick"><a href="{{ p.url }}">{{ p.name }}</a><a class="x" href="{{ base }}{% if rest %}chon={{ rest|join(',') }}{% endif %}" aria-label="Bỏ chọn {{ p.name }}" title="Bỏ chọn">×</a></span>{% endfor %}
+  {% if picked|length > 1 %}<a class="clear" href="{{ base }}">Bỏ chọn tất cả</a>{% endif %}
+</div>
+{% endif %}
+{% endmacro %}
+
+{# Link đọc toàn văn ở trang ngoài (PNTT_READ_URL); wiki không hiện toàn văn #}
+{% macro read(n, label='Đọc ↗') %}{% set u = read_url(n) %}{% if u %}<a class="readx" href="{{ u }}" target="_blank" rel="noopener noreferrer" title="Đọc chương {{ n|so }} tại {{ read_site }} (mở tab mới)">{{ label }}</a>{% endif %}{% endmacro %}
+

@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% from '_m.html' import ch, ref, back, read %}
+{% block title %}Chương {{ c.goc_est }}: {{ c.title }}{% endblock %}
+{% block main %}
+<header class="ph">
+  <p class="kicker">{% if arc %}<a href="/arc/{{ arc.id }}">{{ arc.name }}</a> · {% endif %}Chương {{ c.goc_est|so }}{% if c.goc_min != c.goc_max %} (gộp {{ c.goc_min }}–{{ c.goc_max }}){% endif %}{% if time %} · {{ time }}{% endif %}</p>
+  <div class="titlerow">{{ back('/arc/' ~ arc.id if arc else '/', arc.name if arc else 'Hành trình') }}<h1>{{ c.title }}</h1></div>
+  <nav class="pager">
+    {% if prev %}<a href="/chuong/{{ prev }}">← Chương {{ prev|so }}</a>{% endif %}
+    {% if next %}<a href="/chuong/{{ next }}">Chương {{ next|so }} →</a>{% else %}<span class="muted">Chương sau bị ẩn: bạn đang đọc tới đây.</span>{% endif %}
+  </nav>
+</header>
+<div class="cols">
+<div class="col-main">
+  <section class="block">
+    <h2>Tóm tắt</h2>
+    {% if summary %}<p>{{ summary }}</p>{% else %}<p class="muted">Chưa có tóm tắt.</p>{% endif %}
+    {% if points %}<ul class="points">{% for p in points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+  </section>
+  {% if events %}
+  <section class="block">
+    <h2>Sự kiện</h2>
+    <ol class="events">
+    {% for e in events %}
+      <li><span class="when">{{ e.type or '' }}</span><div><b>{{ e.name }}</b>{% if e.location %}<span class="muted"> · tại {{ ref(e.loc_url, e.location) }}</span>{% endif %}
+        {% if e.outcome %}<p>{{ e.outcome }}</p>{% endif %}
+        {% if e.parts %}<p class="chips">{% for p in e.parts %}<span>{{ ref(p.url, p.name) }}{% if p.role %} · {{ p.role }}{% endif %}</span>{% endfor %}</p>{% endif %}</div></li>
+    {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+  {% set rn = c.goc_min or c.goc_est %}
+  {% if read_url(rn) %}
+  <section class="block readbox">
+    <div>
+      <h2>Đọc toàn văn</h2>
+      <p>Wiki chỉ có tóm tắt và dữ liệu tra cứu. Nguyên văn chương {{ rn|so }}{% if c.goc_min != c.goc_max %} (gộp tới {{ c.goc_max|so }}){% endif %} đọc tại {{ read_site }}.</p>
+    </div>
+    <a class="btn" href="{{ read_url(rn) }}" target="_blank" rel="noopener noreferrer">Đọc chương {{ rn|so }} tại {{ read_site }} ↗</a>
+  </section>
+  {% endif %}
+</div>
+<aside class="col-side">
+  {% if new_chars %}
+  <section class="block">
+    <h2>Lần đầu xuất hiện</h2>
+    <ul class="plain">{% for n in new_chars %}<li><a href="{{ n.url }}">{{ n.name }}</a></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</aside>
+</div>
+{% endblock %}

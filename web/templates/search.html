@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% from '_m.html' import read %}
+{% block title %}Tìm “{{ q }}”{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Tìm kiếm</h1>
+  <form class="filter" action="/tim">
+    <input name="q" value="{{ q }}" placeholder="Tên nhân vật, vật phẩm, địa danh, hay một câu trong truyện" aria-label="Tìm kiếm" autofocus>
+    <button class="btn">Tìm</button>
+  </form>
+  <p class="muted">Gõ có dấu để tìm đúng chữ, không dấu để tìm rộng. Chỉ tìm tới chương {{ N|so }}.</p>
+</header>
+{% if r %}
+<div class="cols">
+<div class="col-main">
+  <section class="block">
+    <h2>Trong chương <span class="count">{{ r.ch_total|so }}</span></h2>
+    {% if r.chapters %}
+    <ol class="events">
+    {% for c in r.chapters %}
+      <li><span class="when"><a class="chl" href="/chuong/{{ c.goc }}">ch. {{ c.goc|so }}</a></span>
+        <div><a href="/chuong/{{ c.goc }}"><b>{{ c.title }}</b></a> {{ read(c.goc) }}
+        {% if c.snip %}<p class="snip">{{ c.snip[0] }}<mark>{{ c.snip[1] }}</mark>{{ c.snip[2] }}</p>{% endif %}</div></li>
+    {% endfor %}
+    </ol>
+    {% if r.ch_total > r.chapters|length %}<p class="muted">Hiện {{ r.chapters|length }} chương đầu tiên.</p>{% endif %}
+    {% else %}<p class="muted">Không thấy trong văn bản chương.</p>{% endif %}
+  </section>
+</div>
+<aside class="col-side">
+  <section class="block">
+    <h2>Nhân vật <span class="count">{{ r.people|length }}</span></h2>
+    {% if r.people %}<ul class="plain">{% for p in r.people %}<li><a href="{{ p.url }}">{{ p.name }}</a>{% if p.alias %} <span class="muted">· “{{ p.alias }}”</span>{% endif %}</li>{% endfor %}</ul>
+    {% else %}<p class="muted">Không có.</p>{% endif %}
+  </section>
+  <section class="block">
+    <h2>Thực thể <span class="count">{{ r.things|length }}</span></h2>
+    {% if r.things %}<ul class="plain">{% for p in r.things %}<li><a href="{{ p.url }}">{{ p.name }}</a> <span class="muted">{{ p.kind }}{% if p.alias %} · “{{ p.alias }}”{% endif %}</span></li>{% endfor %}</ul>
+    {% else %}<p class="muted">Không có.</p>{% endif %}
+  </section>
+</aside>
+</div>
+{% endif %}
+{% endblock %}

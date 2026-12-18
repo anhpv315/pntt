@@ -3,18 +3,34 @@
 <!-- STATUS:BEGIN -->
 project: pntt
 updated: 2026-12-18
-branch: main
-task: Pha 2 — hợp nhất dữ liệu và nạp SQLite (B0-B8)
+branch: web-wiki
+task: Web wiki PNTTWIKI (SSR từ data/pntt.db): dựng web, deploy https://pnttwiki.io.vn
 state: DONE
-stopped_at: Xong B0-B8 + lọc rác diễn đàn ở B1 + hồ sơ nhân vật (character_profiles); B6 0 lỗi; dữ liệu đủ cho wiki tra cứu
+stopped_at: Đã deploy công khai pnttwiki.io.vn (container pntt-wiki sau Caddy thuyengiay), có trang /dmca; còn gap bảo mật/tải G-059, nội dung DMCA G-060
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-18-pha2-loc-rac-ho-so.md
+changelog: agent-logs/changelogs/2026-12-18-web-wiki-deploy.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-18 — Web wiki (SSR)
+Quyết định: SSR bằng Python FastAPI + Jinja2, đọc thẳng `data/pntt.db` (mở `mode=ro&immutable=1`), 1 worker, cache trong tiến trình; không Redis/Postgres. "Đã đọc đến chương N" lưu cookie, máy chủ chỉ trả dữ liệu ≤ N. Đổi giao diện = sửa template/CSS + restart, không build. Máy chủ: `deploy/SERVER.md` (Docker, container riêng `pntt-wiki`, thêm `pntt.caddy`, nạp lại bằng `caddy reload`). Rủi ro: G-054.
+- [x] B9 `tools/pha2_b9_web.py`: 13 index + bảng `web_char` (970 nhân vật, chương tử vong theo quy tắc B7); chạy lại sau B1/B7
+- [x] Khung `web/`: `app.py` (route), `db.py` (truy vấn, mốc L = max read_order có goc_est ≤ N), `templates/`, `static/` (site.css theo mockup, graph.js/css chuyển từ mockup)
+- [x] Trang: Hành trình, nhân vật (+ danh sách lọc không dấu), thực thể (5 loại), arc, chương (chỉ tóm tắt; toàn văn đọc ở trang ngoài qua `PNTT_READ_URL`), tìm kiếm (tên + FTS có/không dấu), Quan hệ (/api/quan-he.json cắt theo mốc)
+- [x] Chạy thử local: `python -m uvicorn web.app:app --port 8000` (từ gốc dự án); mọi route 200, mục sau mốc hiện thông báo khoá + nút mở
+- [x] Bố cục full-width; trang Hành trình dựng lại theo mockup (`static/journey.js`, `db.journey(N)`): vạch quét, zoom (Ctrl+lăn, nhấp đúp, kéo, chip arc, bản đồ thu nhỏ), vừa một màn hình, cuộn bắt điểm 0 → khít → Các arc
+- [x] Nút "← Quay lại" ở mép phải hàng tiêu đề trang chi tiết; quay về Hành trình khôi phục đoạn zoom + vị trí cuộn
+- [x] Đổi tên PNTTWIKI; menu Hành trình · Nhân vật · Quan hệ · Thực thể · Arc
+- [x] Trang Nhân vật dựng lại theo mockup `timeline.html` (dòng thời gian); sửa mở `/quan-he#id` cho nhân vật khác Hàn Lập (G-057)
+- [x] Menu theo mockup + nhóm "Tra cứu" (Nhân vật · Thực thể · Arc); trang `/canh-gioi`, `/truyen-thua`, `/dong-thoi-gian`, `/arc`; hộp thoại chọn chương khi chưa có cookie
+- Chạy local: `python -m uvicorn web.app:app --port 8000` (không `--reload`: kẹt khi chạy nền, G-058); sửa `.py` thì khởi động lại
+- [x] Deploy: `deploy/deploy.sh` (Dockerfile, compose, `pntt.caddy`) → https://pnttwiki.io.vn; `--no-db` chỉ code. Chi tiết máy chủ: `deploy/SERVER.md`
+- [x] Công khai, không toàn văn (link ngoài `PNTT_READ_URL`), trang `/dmca`
+- [ ] Bảo mật/tải/chống tấn công còn lại (G-059), nội dung DMCA chưa khớp site (G-060) ⏸ chờ user quyết
 
 ### ✅ 2026-12-18 — Pha 2
 Quy mô vào: 3.785 tên nhân vật, 1.861 địa danh, 942 thế lực, 4.521 vật phẩm, 1.575 công pháp/thần thông, 1.487 sinh vật, 323 cảnh giới, 3.175 sự kiện, 10.946 state_changes, 3.495 quan hệ, 2.118 mạch truyện.
-Ý tưởng visualization (5 góc nhìn, mockup dữ liệu giả định): canvas https://claude.ai/artifact/Df1d1qqoptAKL1rQeTop4q — B7/B8 phục vụ phần này.
+Ý tưởng visualization (5 góc nhìn, mockup dữ liệu giả định): canvas https://claude.ai/artifact/Df1d1qqoptAKL1rQeTop4q — B7/B8 phục vụ phần này. Bản dựng lại từ file export (HTML thuần, không bundler, trang Quan hệ viết bằng JS thuần): `design/mockup/` → artifact https://claude.ai/artifact/CBeDzXU9PqRj2NHBgXWhfd. Màn Quan hệ đã chuyển sang dữ liệu thật: `tools/mockup_graph_data.py` (từ `data/viz/`) → `design/mockup/graph-data.json` (362 nhân vật liên thông với Hàn Lập, 1.254 quan hệ); bố cục 3 cột (dòng thời gian 10 arc · đồ thị cuộn hiện dần · chi tiết đối tượng giữa); bấm ai cũng ra đủ quan hệ tới hết arc đang xem. Vấn đề dữ liệu: G-055.
 - [x] B0 `tools/pha2_b0_chapters.py` → `data/pha2/chapters_ordered.json`: 2.377 chương, số gốc phủ 1-2446, không đi lùi.
 - [x] B1 `tools/pha2_b1_db.py` → `data/pntt.db` (không commit, có `.gitignore`): `chapters`, `chapter_goc`, FTS5 có dấu + không dấu (`fold()`: bỏ dấu, đ→d).
 - [x] B2 `tools/pha2_b2_realms.py` → bảng `realms`, `realm_alias` (+ `data/pha2/realm_aliases.json`): 88,4% lượt nhận diện, cột `reliable` loại giả/phong ấn/phân thân/sắp đột phá/tin đồn.

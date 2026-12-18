@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}Arc{% endblock %}
+{% block main %}
+<header class="ph">
+  <h1>Arc</h1>
+  <p class="lead">Truyện chia thành các arc theo nơi Hàn Lập ở và cảnh giới của ông. {{ arcs|length }} arc đã bắt đầu tới chương {{ N|so }}{% if hidden %}; {{ hidden }} arc sau bị ẩn để tránh spoiler{% endif %}.</p>
+</header>
+<ol class="cards arcs">
+{% for a in arcs %}
+  <li><a href="/arc/{{ a.id }}"{% if a.now %} aria-current="true"{% endif %}>
+    <small>Arc {{ a.ord }} · {{ a.world }}{% if a.now %} · <span class="gold">đang đọc</span>{% endif %}</small>
+    <b>{{ a.name }}</b>
+    <span>ch. {{ a.goc_start|so }}–{{ a.end|so }} · Hàn Lập <em class="gold">{{ a.realm }}</em></span>
+    {% if a.regions %}<span>{{ a.regions[:3]|join(', ') }}{% if a.regions|length > 3 %}…{% endif %}</span>{% endif %}
+    <i class="bar" aria-label="Đã đọc {{ a.pct }}%"><i style="width: {{ a.pct }}%"></i></i>
+  </a></li>
+{% endfor %}
+</ol>
+{% endblock %}

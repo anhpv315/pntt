@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# Deploy PNTTWIKI lên máy chủ (chạy từ gốc dự án, Git Bash/Linux).
+#   deploy/deploy.sh          chép code + DB (nếu DB đổi), build lại, chạy container, cập nhật Caddy
+#   deploy/deploy.sh --no-db  chỉ code
+set -euo pipefail
+HOST=${PNTT_HOST:-deploy@45.117.177.13}
+KEY=${PNTT_KEY:-$HOME/.ssh/id_ed25519}
+DIR=/home/deploy/pntt
+SSH="ssh -i $KEY -o BatchMode=yes $HOST"
+cd "$(dirname "$0")/.."
+
+echo "== đóng gói code"
+tmp=$(mktemp -d)
+mkdir -p "$tmp/app"
+cp deploy/Dockerfile "$tmp/app/"
+tar --exclude='__pycache__' -cf - web | tar -xf - -C "$tmp/app"
+cp deploy/compose.yml deploy/pntt.caddy "$tmp/"
+tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml pntt.caddy
+
+echo "== chép code"
+$SSH "mkdir -p $DIR/data"
+scp -q -i "$KEY" "$tmp/pntt-app.tgz" "$HOST:$DIR/"
+$SSH "cd $DIR && rm -rf app && tar -xzf pntt-app.tgz && rm pntt-app.tgz"
+
+if [[ "${1:-}" != "--no-db" ]]; then
+  local_sum=$(sha256sum data/pntt.db | cut -d' ' -f1)
+  remote_sum=$($SSH "sha256sum $DIR/data/pntt.db 2>/dev/null | cut -d' ' -f1" || true)
+  if [[ "$local_sum" != "$remote_sum" ]]; then
+    echo "== chép DB ($(du -h data/pntt.db | cut -f1))"
+    scp -q -i "$KEY" data/pntt.db "$HOST:$DIR/data/pntt.db.new"
+    $SSH "mv $DIR/data/pntt.db.new $DIR/data/pntt.db"
+  else
+    echo "== DB không đổi"
+  fi
+fi
+
+echo "== build + chạy container"
+$SSH "cd $DIR && docker compose up -d --build --force-recreate && docker image prune -f >/dev/null"
+
+echo "== chờ app sẵn sàng"
+$SSH 'for i in $(seq 1 40); do docker exec pntt-wiki python -c "import urllib.request; urllib.request.urlopen(\"http://127.0.0.1:8000/arc\", timeout=3)" 2>/dev/null && { echo "app OK"; exit 0; }; sleep 2; done; echo "app không lên"; docker logs --tail 40 pntt-wiki; exit 1'
+
+echo "== Caddy"
+# Caddy dùng chung với dự án thuyengiay: chỉ thêm/sửa đúng file pntt.caddy; validate lỗi thì trả lại bản cũ ngay
+# (để file hỏng không làm lần reload sau của họ thất bại). reload không làm ngắt dịch vụ của họ.
+$SSH 'set -e
+SITES=/opt/thuyengiay/caddy-sites; NEW='"$DIR"'/pntt.caddy
+if cmp -s "$NEW" "$SITES/pntt.caddy"; then echo "Caddy không đổi"; exit 0; fi
+[ -f "$SITES/pntt.caddy" ] && cp "$SITES/pntt.caddy" "$SITES/.pntt.caddy.bak" || rm -f "$SITES/.pntt.caddy.bak"
+cp "$NEW" "$SITES/pntt.caddy"
+if docker exec thuyengiay-caddy-1 caddy validate --config /etc/caddy/Caddyfile >/dev/null 2>&1; then
+  docker exec thuyengiay-caddy-1 caddy reload --config /etc/caddy/Caddyfile && rm -f "$SITES/.pntt.caddy.bak"
+else
+  echo "Caddy validate lỗi: trả lại bản cũ"; if [ -f "$SITES/.pntt.caddy.bak" ]; then mv "$SITES/.pntt.caddy.bak" "$SITES/pntt.caddy"; else rm -f "$SITES/pntt.caddy"; fi; exit 1
+fi'
+
+rm -rf "$tmp"
+echo "== xong: https://pnttwiki.io.vn"
