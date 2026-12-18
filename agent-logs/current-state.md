@@ -6,7 +6,7 @@ updated: 2026-12-19
 branch: web-wiki
 task: Web: tương tác 2 người khi bấm đường nối ở Quan hệ + mục Ngoại hình cho nhân vật/vật thể
 state: DONE
-stopped_at: Xong local: /api/cap.json + panel cặp, Ngoại hình (bảng appearances 310 đối tượng); chưa deploy
+stopped_at: Đã deploy prod (commit 9bc2c13 + DB có bảng appearances): tương tác 2 người, Ngoại hình
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-19-tuong-tac-ngoai-hinh.md
@@ -22,7 +22,7 @@ changelog: agent-logs/changelogs/2026-12-19-tuong-tac-ngoai-hinh.md
 - [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)
 - [x] Ngoại hình: nhãn luôn hiện ("Không có mô tả" khi trống) ở trang nhân vật, trang vật phẩm/sinh vật, cột chi tiết Quan hệ; mới nhất + "Các mô tả trước" (`db.looks`, macro `look_row`)
 - [x] Trích xuất bổ sung ngoại hình (16 subagent Sonnet, B10): 350 mô tả cho 310 đối tượng → bảng `appearances`; chạy lại sau B9
-- [ ] Deploy lại ⏸ chờ user
+- [x] Deploy prod 2026-12-19. Từ macOS: `PNTT_KEY=~/.ssh/thuyengiay_ed25519`, và cần lệnh `sha256sum` (macOS không có; dùng shim `shasum -a 256`)
 
 ### 🚧 2026-12-18 — Sửa trang Truyền thừa (G-061)
 - [x] Cờ `heirloom`: `data/pha2/heirlooms.json` (44 vật, Opus rà 232 vật) → B9 `mark_heirlooms` → `web/db.py::chain_order` chỉ lấy vật có cờ; `entity()` chỉ có `n_owner` cho vật có cờ
@@ -38,7 +38,7 @@ changelog: agent-logs/changelogs/2026-12-19-tuong-tac-ngoai-hinh.md
 - [x] Menu: Hành trình · Quan hệ · Dòng thời gian · Cảnh giới; Truyền thừa vào Tra cứu
 - [x] G-066: Quan hệ mở từ trang nhân vật nhảy đúng arc; file tĩnh có `?v=mtime`
 - [x] Dòng thời gian: tiêu đề trục 'Chương (số gốc) →', ~10-12 vạch, lưới dọc; nền chia theo 10 arc (thay 22 dải vùng đất), rê chuột làm nổi cột arc + nhãn 'ch. X · arc · vùng đất Hàn Lập'
-- [ ] Deploy lại DB + code (`deploy/deploy.sh`) ⏸ chờ user
+- [x] Deploy lại DB + code (2026-12-19)
 
 ### ✅ 2026-12-18 — Web wiki (SSR)
 Quyết định: SSR bằng Python FastAPI + Jinja2, đọc thẳng `data/pntt.db` (mở `mode=ro&immutable=1`), 1 worker, cache trong tiến trình; không Redis/Postgres. "Đã đọc đến chương N" lưu cookie, máy chủ chỉ trả dữ liệu ≤ N. Đổi giao diện = sửa template/CSS + restart, không build. Máy chủ: `deploy/SERVER.md` (Docker, container riêng `pntt-wiki`, thêm `pntt.caddy`, nạp lại bằng `caddy reload`). Rủi ro: G-054.
