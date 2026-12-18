@@ -1,0 +1,5399 @@
+{
+ "part": "p2_alias_spelling",
+ "items": [
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hàn lập",
+    "lệ phi vũ"
+   ],
+   "same_batches": [
+    "0020-0029",
+    "0030-0039",
+    "0040-0049",
+    "0059-0068",
+    "0069-0078"
+   ],
+   "a": [
+    {
+     "id": "c00001",
+     "name": "Hàn Lập",
+     "names": [
+      "Hàn Lập"
+     ],
+     "aliases": [
+      "Hàn đạo hữu",
+      "Hàn mỗ",
+      "Hàn huynh",
+      "Hàn tiền bối",
+      "Hàn sư đệ",
+      "Hàn tiểu tử",
+      "Hàn trưởng lão",
+      "công tử",
+      "Hàn huynh đệ",
+      "Hàn sư thúc"
+     ],
+     "n_batches": 394,
+     "first_seq": 1,
+     "last_seq": 2442,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0001-0009",
+       "name": "Hàn Lập",
+       "seq": 1,
+       "description": "Nhân vật chính, con thứ tư nhà nông nghèo, vào Thất Huyền môn rồi theo Mặc đại phu.",
+       "hints": [
+        "nhân vật chính",
+        "cháu ruột của Hàn béo",
+        "đệ tử Mặc đại phu"
+       ]
+      },
+      {
+       "batch": "0010-0019",
+       "name": "Hàn Lập",
+       "seq": 10,
+       "description": "Thân truyền đệ tử của Mặc đại phu ở thần thủ cốc, luyện bộ khẩu quyết vô danh, biết y thuật, nhặt được bình xanh bí ẩn.",
+       "hints": [
+        "đệ tử Mặc đại phu",
+        "ở thần thủ cốc",
+        "chủ nhân cái bình xanh"
+       ]
+      },
+      {
+       "batch": "0020-0029",
+       "name": "Hàn Lập",
+       "seq": 20,
+       "description": "Đệ tử của Mặc đại phu ở thần thủ cốc, học y và tu luyện khẩu quyết.",
+       "hints": [
+        "thân truyền đệ tử của Mặc đại phu",
+        "sống ở thần thủ cốc, Thất huyền môn",
+        "có bình nhỏ thần bí và bình an phù"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Hàn Lập",
+       "seq": 30,
+       "description": "Bán nội môn đệ tử Thất Huyền môn, tu Trường Xuân Công, bị Mặc đại phu khống chế bằng Thi Trùng Hoàn.",
+       "hints": [
+        "học trò của Mặc đại phu",
+        "ở Thần thủ cốc",
+        "chơi thân với Lệ Phi Vũ"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Hàn Lập",
+       "seq": 2437,
+       "description": "Nhân vật chính; hóa thân áo bào xanh về phế tích Hàn gia, lấy Bắc Cực Nguyên Tinh, rồi độ phi thăng Thiên Kiếp thành công và phi thăng Tiên Giới.",
+       "hints": [
+        "Hàn Thiên Tôn",
+        "Đại Thừa Nhân tộc",
+        "chủ Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2440-2440",
+       "name": "Hàn Lập",
+       "seq": 2440,
+       "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ Quảng Nguyên Trai giúp tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+       "hints": [
+        "lão tổ Đại Thừa",
+        "vừa trở ra từ Thủy ấn",
+        "từng hai lần vào Ma giới"
+       ]
+      },
+      {
+       "batch": "2441-2441",
+       "name": "Hàn Lập",
+       "seq": 2441,
+       "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+       "hints": [
+        "nhân vật chính",
+        "đối đầu lão già họ Dịch ở trận Tu La Thù"
+       ]
+      },
+      {
+       "batch": "2442-2442",
+       "name": "Hàn Lập",
+       "seq": 2442,
+       "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+       "hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00045",
+     "name": "Lệ Phi Vũ",
+     "names": [
+      "Lệ Phi Vũ"
+     ],
+     "aliases": [
+      "Lệ sư huynh",
+      "Lệ đại sư huynh",
+      "Lê Phi Vũ",
+      "Lệ hộ pháp",
+      "Lệ đại đường chủ",
+      "Lệ Đường chủ"
+     ],
+     "n_batches": 13,
+     "first_seq": 20,
+     "last_seq": 2435,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0020-0029",
+       "name": "Lệ Phi Vũ",
+       "seq": 20,
+       "description": "Võ công cao, đệ tử một hộ pháp thường nhưng được trọng vọng; phải dùng trừu tủy hoàn.",
+       "hints": [
+        "đệ tử của một hộ pháp bình thường",
+        "uống trừu tủy hoàn",
+        "Hàn Lập cứu ở dưới vách núi"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Lệ Phi Vũ",
+       "seq": 32,
+       "description": "Thủ lĩnh đám đệ tử, tu luyện ở Thất tuyệt đường, bị trúng Trừu tủy hoàn, dựa vào thuốc của Hàn Lập.",
+       "hints": [
+        "đại sư huynh Thất Huyền môn",
+        "có chân khí cương dương",
+        "dùng đao"
+       ]
+      },
+      {
+       "batch": "0040-0049",
+       "name": "Lệ Phi Vũ",
+       "seq": 40,
+       "description": "Đệ tử Thất Huyền môn, bạn tốt của Hàn Lập, bắt gian tế Dã Lang bang và được phong hộ pháp.",
+       "hints": [
+        "đệ tử Thất Huyền môn",
+        "trù phòng quản sự"
+       ]
+      },
+      {
+       "batch": "0059-0068",
+       "name": "Lệ Phi Vũ",
+       "seq": 65,
+       "description": "Đại sư huynh, bạn thân của Hàn Lập, có vẻ phải lòng một thiếu nữ",
+       "hints": [
+        "gọi thẳng tên Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0619-0623",
+       "name": "Lệ Phi Vũ",
+       "seq": 619,
+       "description": "(chỉ được nhắc đến) Người Hàn Lập quen ở Thất Huyền Môn.",
+       "hints": [
+        "Thất Huyền Môn"
+       ]
+      },
+      {
+       "batch": "0637-0642",
+       "name": "Lệ Phi Vũ",
+       "seq": 639,
+       "description": "Tổ tiên Lệ gia, kết nghĩa huynh đệ với Hàn Lập, võ công đại thành, dùng Trừu Tuỷ Hoàn (chỉ được nhắc đến).",
+       "hints": [
+        "Thất Huyền Môn"
+       ]
+      },
+      {
+       "batch": "2176-2181",
+       "name": "Lệ Phi Vũ",
+       "seq": 2177,
+       "description": "Sư huynh Thất Huyền Môn; tâm ma biến hóa làm môn chủ muốn giết Hàn Lập.",
+       "hints": [
+        "Lệ sư huynh"
+       ]
+      },
+      {
+       "batch": "2432-2436",
+       "name": "Lệ Phi Vũ",
+       "seq": 2435,
+       "description": "Người quen cũ của Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "nhân giới"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hàn lập",
+    "viên khôn"
+   ],
+   "same_batches": [
+    "0684-0690",
+    "0691-0697"
+   ],
+   "a": [
+    {
+     "id": "c00001",
+     "name": "Hàn Lập",
+     "names": [
+      "Hàn Lập"
+     ],
+     "aliases": [
+      "Hàn đạo hữu",
+      "Hàn mỗ",
+      "Hàn huynh",
+      "Hàn tiền bối",
+      "Hàn sư đệ",
+      "Hàn tiểu tử",
+      "Hàn trưởng lão",
+      "công tử",
+      "Hàn huynh đệ",
+      "Hàn sư thúc"
+     ],
+     "n_batches": 394,
+     "first_seq": 1,
+     "last_seq": 2442,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0001-0009",
+       "name": "Hàn Lập",
+       "seq": 1,
+       "description": "Nhân vật chính, con thứ tư nhà nông nghèo, vào Thất Huyền môn rồi theo Mặc đại phu.",
+       "hints": [
+        "nhân vật chính",
+        "cháu ruột của Hàn béo",
+        "đệ tử Mặc đại phu"
+       ]
+      },
+      {
+       "batch": "0010-0019",
+       "name": "Hàn Lập",
+       "seq": 10,
+       "description": "Thân truyền đệ tử của Mặc đại phu ở thần thủ cốc, luyện bộ khẩu quyết vô danh, biết y thuật, nhặt được bình xanh bí ẩn.",
+       "hints": [
+        "đệ tử Mặc đại phu",
+        "ở thần thủ cốc",
+        "chủ nhân cái bình xanh"
+       ]
+      },
+      {
+       "batch": "0020-0029",
+       "name": "Hàn Lập",
+       "seq": 20,
+       "description": "Đệ tử của Mặc đại phu ở thần thủ cốc, học y và tu luyện khẩu quyết.",
+       "hints": [
+        "thân truyền đệ tử của Mặc đại phu",
+        "sống ở thần thủ cốc, Thất huyền môn",
+        "có bình nhỏ thần bí và bình an phù"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Hàn Lập",
+       "seq": 30,
+       "description": "Bán nội môn đệ tử Thất Huyền môn, tu Trường Xuân Công, bị Mặc đại phu khống chế bằng Thi Trùng Hoàn.",
+       "hints": [
+        "học trò của Mặc đại phu",
+        "ở Thần thủ cốc",
+        "chơi thân với Lệ Phi Vũ"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Hàn Lập",
+       "seq": 2437,
+       "description": "Nhân vật chính; hóa thân áo bào xanh về phế tích Hàn gia, lấy Bắc Cực Nguyên Tinh, rồi độ phi thăng Thiên Kiếp thành công và phi thăng Tiên Giới.",
+       "hints": [
+        "Hàn Thiên Tôn",
+        "Đại Thừa Nhân tộc",
+        "chủ Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2440-2440",
+       "name": "Hàn Lập",
+       "seq": 2440,
+       "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ Quảng Nguyên Trai giúp tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+       "hints": [
+        "lão tổ Đại Thừa",
+        "vừa trở ra từ Thủy ấn",
+        "từng hai lần vào Ma giới"
+       ]
+      },
+      {
+       "batch": "2441-2441",
+       "name": "Hàn Lập",
+       "seq": 2441,
+       "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+       "hints": [
+        "nhân vật chính",
+        "đối đầu lão già họ Dịch ở trận Tu La Thù"
+       ]
+      },
+      {
+       "batch": "2442-2442",
+       "name": "Hàn Lập",
+       "seq": 2442,
+       "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+       "hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00436",
+     "name": "Viên Khôn",
+     "names": [
+      "Viên Khôn"
+     ],
+     "aliases": [
+      "Viên đại quản sự",
+      "Viên đại quản gia",
+      "Viên sư điệt"
+     ],
+     "n_batches": 2,
+     "first_seq": 690,
+     "last_seq": 691,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0684-0690",
+       "name": "Viên Khôn",
+       "seq": 690,
+       "description": "Quản sự Yểm Nguyệt Tông duy nhất tu vi Luyện Khí kỳ, phụ trách mua vật phẩm thế tục, cháu ruột gia chủ Viên gia; giỏi quản lý.",
+       "hints": [
+        "quản sự Yểm Nguyệt Tông",
+        "Viên gia ở phía Bắc Bắc Lương Quốc"
+       ]
+      },
+      {
+       "batch": "0691-0697",
+       "name": "Viên Khôn",
+       "seq": 691,
+       "description": "Quản sự Luyện Khí kỳ của Yểm Nguyệt Tông phụ trách hàng thế tục tại phường thị Linh Lung sơn, ái mộ Nam Cung Uyển; bị Hàn Lập bắt và bị giả dạng",
+       "hints": [
+        "quản sự cấp thấp",
+        "quan hệ trong tông xấu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hàn lập",
+    "nam lũng hầu"
+   ],
+   "same_batches": [
+    "0650-0656",
+    "0664-0669",
+    "0670-0676",
+    "0677-0683",
+    "0684-0690"
+   ],
+   "a": [
+    {
+     "id": "c00001",
+     "name": "Hàn Lập",
+     "names": [
+      "Hàn Lập"
+     ],
+     "aliases": [
+      "Hàn đạo hữu",
+      "Hàn mỗ",
+      "Hàn huynh",
+      "Hàn tiền bối",
+      "Hàn sư đệ",
+      "Hàn tiểu tử",
+      "Hàn trưởng lão",
+      "công tử",
+      "Hàn huynh đệ",
+      "Hàn sư thúc"
+     ],
+     "n_batches": 394,
+     "first_seq": 1,
+     "last_seq": 2442,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0001-0009",
+       "name": "Hàn Lập",
+       "seq": 1,
+       "description": "Nhân vật chính, con thứ tư nhà nông nghèo, vào Thất Huyền môn rồi theo Mặc đại phu.",
+       "hints": [
+        "nhân vật chính",
+        "cháu ruột của Hàn béo",
+        "đệ tử Mặc đại phu"
+       ]
+      },
+      {
+       "batch": "0010-0019",
+       "name": "Hàn Lập",
+       "seq": 10,
+       "description": "Thân truyền đệ tử của Mặc đại phu ở thần thủ cốc, luyện bộ khẩu quyết vô danh, biết y thuật, nhặt được bình xanh bí ẩn.",
+       "hints": [
+        "đệ tử Mặc đại phu",
+        "ở thần thủ cốc",
+        "chủ nhân cái bình xanh"
+       ]
+      },
+      {
+       "batch": "0020-0029",
+       "name": "Hàn Lập",
+       "seq": 20,
+       "description": "Đệ tử của Mặc đại phu ở thần thủ cốc, học y và tu luyện khẩu quyết.",
+       "hints": [
+        "thân truyền đệ tử của Mặc đại phu",
+        "sống ở thần thủ cốc, Thất huyền môn",
+        "có bình nhỏ thần bí và bình an phù"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Hàn Lập",
+       "seq": 30,
+       "description": "Bán nội môn đệ tử Thất Huyền môn, tu Trường Xuân Công, bị Mặc đại phu khống chế bằng Thi Trùng Hoàn.",
+       "hints": [
+        "học trò của Mặc đại phu",
+        "ở Thần thủ cốc",
+        "chơi thân với Lệ Phi Vũ"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Hàn Lập",
+       "seq": 2437,
+       "description": "Nhân vật chính; hóa thân áo bào xanh về phế tích Hàn gia, lấy Bắc Cực Nguyên Tinh, rồi độ phi thăng Thiên Kiếp thành công và phi thăng Tiên Giới.",
+       "hints": [
+        "Hàn Thiên Tôn",
+        "Đại Thừa Nhân tộc",
+        "chủ Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2440-2440",
+       "name": "Hàn Lập",
+       "seq": 2440,
+       "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ Quảng Nguyên Trai giúp tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+       "hints": [
+        "lão tổ Đại Thừa",
+        "vừa trở ra từ Thủy ấn",
+        "từng hai lần vào Ma giới"
+       ]
+      },
+      {
+       "batch": "2441-2441",
+       "name": "Hàn Lập",
+       "seq": 2441,
+       "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+       "hints": [
+        "nhân vật chính",
+        "đối đầu lão già họ Dịch ở trận Tu La Thù"
+       ]
+      },
+      {
+       "batch": "2442-2442",
+       "name": "Hàn Lập",
+       "seq": 2442,
+       "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+       "hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00031",
+     "name": "Nam Lũng Hầu",
+     "names": [
+      "Nam Lũng Hầu"
+     ],
+     "aliases": [
+      "bản hầu",
+      "Nam Lũng huynh",
+      "Nam Lũng đạo hữu",
+      "Quân Hầu",
+      "bổn tôn",
+      "Ma hồn",
+      "Lũng Hầu",
+      "Nam Lũng Hậu",
+      "bổn hầu",
+      "Bản hầu"
+     ],
+     "n_batches": 18,
+     "first_seq": 653,
+     "last_seq": 810,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0650-0656",
+       "name": "Nam Lũng Hầu",
+       "seq": 653,
+       "description": "Lão quái Nguyên Anh Trung Kỳ đỉnh phong, đi xe do thú kéo, có hơn chục thị thiếp.",
+       "hints": [
+        "đoàn kim giáp sĩ, xe bay",
+        "Nguyên Anh Trung Kỳ"
+       ]
+      },
+      {
+       "batch": "0664-0669",
+       "name": "Nam Lũng Hầu",
+       "seq": 664,
+       "description": "Nguyên Anh Trung Kỳ, người phát khởi chuyến đi Mạc Lan thảo nguyên tìm di bảo Thương Khôn Thượng Nhân.",
+       "hints": [
+        "dùng kim hà phá huyễn tượng",
+        "có tinh bàn dị bảo"
+       ]
+      },
+      {
+       "batch": "0670-0676",
+       "name": "Nam Lũng Hầu",
+       "seq": 670,
+       "description": "Tu sĩ Nguyên Anh dẫn đầu nhóm, dẫn đường đến động phủ Thương Khôn Thượng Nhân, dùng kim sắc phi kiếm.",
+       "hints": [
+        "dẫn đầu nhóm tu sĩ",
+        "từng luận bàn thần thức với Hàn Lập ở Điền Tiên Thành"
+       ]
+      },
+      {
+       "batch": "0677-0683",
+       "name": "Nam Lũng Hầu",
+       "seq": 677,
+       "description": "Tu sĩ Nguyên Anh trung kỳ, chủ trì chuyến vào động phủ, bị Vân lão giả phản bội, bị thương nặng, dùng bí thuật thoát thân.",
+       "hints": [
+        "Nguyên Anh trung kỳ",
+        "hậu nhân Thương Khôn Thượng Nhân",
+        "mặc Thanh Tê Giáp"
+       ]
+      },
+      {
+       "batch": "0792-0797",
+       "name": "Nam Lũng Hầu",
+       "seq": 792,
+       "description": "Tu sĩ Nguyên Anh Trung Kỳ, từng bị thương nguyên khí ở trận Mộ Lan thảo nguyên. Cùng Lỗ Vệ Anh phá Tiểu tu di kim cương trận, rồi bị ô quang từ viên bát đoạt xá.",
+       "hints": [
+        "đồng hành với lão giả họ Lỗ",
+        "dùng phi kiếm vàng",
+        "ở đại sảnh dưới lòng đất sau huyết chú chi môn"
+       ]
+      },
+      {
+       "batch": "0798-0803",
+       "name": "Nam Lũng Hầu",
+       "seq": 798,
+       "description": "Thân thể ma hóa bị một tồn tại tự xưng 'bổn tôn' chiếm giữ, giết lão giả họ Lỗ, nuốt Nguyên anh, rời Trụy Ma Cốc phi đi hướng khác",
+       "hints": [
+        "thân thể ma hóa có mặt quỷ ở sống lưng",
+        "mắt ngân bạch",
+        "tự xưng bổn tôn"
+       ]
+      },
+      {
+       "batch": "0804-0809",
+       "name": "Nam Lũng Hầu",
+       "seq": 806,
+       "description": "Thân thể Nam Lũng Hầu bị một ma hồn cổ ma (từ thượng cổ ma giới) chiếm; Nam Lũng Hầu thật đã chết. Hàn Lập chưa biết rõ. Dùng ma diễm hắc hồng, tàn ảnh, hóa thân.",
+       "hints": [
+        "bị ma hồn xâm thể",
+        "đuổi giết Lệnh Hồ lão tổ",
+        "kiêng kỵ Hàn Lập và Ích Tà Thần Lôi"
+       ]
+      },
+      {
+       "batch": "0810-0815",
+       "name": "Nam Lũng Hầu",
+       "seq": 810,
+       "description": "Ma hồn mượn thân Nam Lũng Hầu, móc Nguyên Anh tu sĩ, ma hóa cổ bảo; tự nhận là chủ nguyên thần có phân hồn tức cổ ma",
+       "hints": [
+        "móc Nguyên Anh tu sĩ",
+        "hai đầu bốn tay",
+        "ẩn thân cực nhanh"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hàn lập",
+    "phong nhạc"
+   ],
+   "same_batches": [
+    "0184-0190",
+    "0191-0197",
+    "0198-0203",
+    "0846-0851",
+    "0852-0857"
+   ],
+   "a": [
+    {
+     "id": "c00001",
+     "name": "Hàn Lập",
+     "names": [
+      "Hàn Lập"
+     ],
+     "aliases": [
+      "Hàn đạo hữu",
+      "Hàn mỗ",
+      "Hàn huynh",
+      "Hàn tiền bối",
+      "Hàn sư đệ",
+      "Hàn tiểu tử",
+      "Hàn trưởng lão",
+      "công tử",
+      "Hàn huynh đệ",
+      "Hàn sư thúc"
+     ],
+     "n_batches": 394,
+     "first_seq": 1,
+     "last_seq": 2442,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0001-0009",
+       "name": "Hàn Lập",
+       "seq": 1,
+       "description": "Nhân vật chính, con thứ tư nhà nông nghèo, vào Thất Huyền môn rồi theo Mặc đại phu.",
+       "hints": [
+        "nhân vật chính",
+        "cháu ruột của Hàn béo",
+        "đệ tử Mặc đại phu"
+       ]
+      },
+      {
+       "batch": "0010-0019",
+       "name": "Hàn Lập",
+       "seq": 10,
+       "description": "Thân truyền đệ tử của Mặc đại phu ở thần thủ cốc, luyện bộ khẩu quyết vô danh, biết y thuật, nhặt được bình xanh bí ẩn.",
+       "hints": [
+        "đệ tử Mặc đại phu",
+        "ở thần thủ cốc",
+        "chủ nhân cái bình xanh"
+       ]
+      },
+      {
+       "batch": "0020-0029",
+       "name": "Hàn Lập",
+       "seq": 20,
+       "description": "Đệ tử của Mặc đại phu ở thần thủ cốc, học y và tu luyện khẩu quyết.",
+       "hints": [
+        "thân truyền đệ tử của Mặc đại phu",
+        "sống ở thần thủ cốc, Thất huyền môn",
+        "có bình nhỏ thần bí và bình an phù"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Hàn Lập",
+       "seq": 30,
+       "description": "Bán nội môn đệ tử Thất Huyền môn, tu Trường Xuân Công, bị Mặc đại phu khống chế bằng Thi Trùng Hoàn.",
+       "hints": [
+        "học trò của Mặc đại phu",
+        "ở Thần thủ cốc",
+        "chơi thân với Lệ Phi Vũ"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Hàn Lập",
+       "seq": 2437,
+       "description": "Nhân vật chính; hóa thân áo bào xanh về phế tích Hàn gia, lấy Bắc Cực Nguyên Tinh, rồi độ phi thăng Thiên Kiếp thành công và phi thăng Tiên Giới.",
+       "hints": [
+        "Hàn Thiên Tôn",
+        "Đại Thừa Nhân tộc",
+        "chủ Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2440-2440",
+       "name": "Hàn Lập",
+       "seq": 2440,
+       "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ Quảng Nguyên Trai giúp tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+       "hints": [
+        "lão tổ Đại Thừa",
+        "vừa trở ra từ Thủy ấn",
+        "từng hai lần vào Ma giới"
+       ]
+      },
+      {
+       "batch": "2441-2441",
+       "name": "Hàn Lập",
+       "seq": 2441,
+       "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+       "hints": [
+        "nhân vật chính",
+        "đối đầu lão già họ Dịch ở trận Tu La Thù"
+       ]
+      },
+      {
+       "batch": "2442-2442",
+       "name": "Hàn Lập",
+       "seq": 2442,
+       "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+       "hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00200",
+     "name": "Phong Nhạc",
+     "names": [
+      "Phong Nhạc"
+     ],
+     "aliases": [
+      "lam bào nhân",
+      "Phong tiên sư",
+      "Phong mỗ",
+      "Phong đạo hữu",
+      "Phùng đạo hữu"
+     ],
+     "n_batches": 4,
+     "first_seq": 850,
+     "last_seq": 903,
+     "flags": [
+      "hard_split",
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0846-0851",
+       "name": "Phong Nhạc",
+       "seq": 850,
+       "description": "Tu sĩ Trúc Cơ kỳ, tiên sư tự do do Hồng Lang bộ thuê; có phù lục hỏa xà, tiểu kiếm thượng phẩm; muốn mua phi châm và linh trùng của Hàn Lập",
+       "hints": [
+        "Trúc Cơ kỳ",
+        "gia thế khá giả",
+        "tiên sư của Hồng Lang bộ"
+       ]
+      },
+      {
+       "batch": "0852-0857",
+       "name": "Phong Nhạc",
+       "seq": 852,
+       "description": "Trúc cơ kỳ, trưởng tử Phùng gia, đã đoạt xá một lần, trốn vào bộ lạc Đột Ngột; trúng Khổ độc sắp chết.",
+       "hints": [
+        "đeo chìa khóa bạc khắc chữ Phong",
+        "ngọc bội Linh hà bội khắc Trữ Trung Phùng",
+        "trú trong xe bộ lạc Hồng Lang"
+       ]
+      },
+      {
+       "batch": "0858-0862",
+       "name": "Phong Nhạc",
+       "seq": 858,
+       "description": "Đi cùng đoàn xe, trúng độc do Hàn Lập; đi theo Hàn Lập để dẫn đường tới mật quật.",
+       "hints": [
+        "bị độc, ở trong xe ngựa",
+        "từng nói Hàn Lập tiêu diệt Phùng Chẩm"
+       ]
+      },
+      {
+       "batch": "0898-0903",
+       "name": "Phong Nhạc",
+       "seq": 903,
+       "description": "Người chủ ngọc bội mà Hàn Lập dùng thân phận (chỉ được nhắc đến)",
+       "hints": [
+        "ngọc bội chữ Phùng"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00248",
+     "name": "Phong Nhạc",
+     "names": [
+      "Phong Nhạc"
+     ],
+     "aliases": [
+      "cuồng nhân Phong Nhạc",
+      "lão Phong"
+     ],
+     "n_batches": 3,
+     "first_seq": 184,
+     "last_seq": 199,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0184-0190",
+       "name": "Phong Nhạc",
+       "seq": 184,
+       "description": "Trúc Cơ không thành, công pháp đỉnh tầng mười ba, ác danh trong thất đại phái; chết do Thiên Lôi Tử của Hàn Lập",
+       "hints": [
+        "Thiên Khuyết Bảo",
+        "áo lam",
+        "phù bảo tiểu đao, Hoàng La Tán, Đạp vân ngoa"
+       ]
+      },
+      {
+       "batch": "0191-0197",
+       "name": "Phong Nhạc",
+       "seq": 191,
+       "description": "Đối thủ cũ của Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "từng giao đấu với Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0198-0203",
+       "name": "Phong Nhạc",
+       "seq": 199,
+       "description": "Đệ tử bị Hàn Lập giết, từng giữ Thanh Ngưng kính (chỉ được nhắc đến)",
+       "hints": [
+        "Hàn Lập lấy gương từ tay hắn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hàn lập",
+    "lâm hiên"
+   ],
+   "same_batches": [
+    "0719-0724"
+   ],
+   "a": [
+    {
+     "id": "c00001",
+     "name": "Hàn Lập",
+     "names": [
+      "Hàn Lập"
+     ],
+     "aliases": [
+      "Hàn đạo hữu",
+      "Hàn mỗ",
+      "Hàn huynh",
+      "Hàn tiền bối",
+      "Hàn sư đệ",
+      "Hàn tiểu tử",
+      "Hàn trưởng lão",
+      "công tử",
+      "Hàn huynh đệ",
+      "Hàn sư thúc"
+     ],
+     "n_batches": 394,
+     "first_seq": 1,
+     "last_seq": 2442,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0001-0009",
+       "name": "Hàn Lập",
+       "seq": 1,
+       "description": "Nhân vật chính, con thứ tư nhà nông nghèo, vào Thất Huyền môn rồi theo Mặc đại phu.",
+       "hints": [
+        "nhân vật chính",
+        "cháu ruột của Hàn béo",
+        "đệ tử Mặc đại phu"
+       ]
+      },
+      {
+       "batch": "0010-0019",
+       "name": "Hàn Lập",
+       "seq": 10,
+       "description": "Thân truyền đệ tử của Mặc đại phu ở thần thủ cốc, luyện bộ khẩu quyết vô danh, biết y thuật, nhặt được bình xanh bí ẩn.",
+       "hints": [
+        "đệ tử Mặc đại phu",
+        "ở thần thủ cốc",
+        "chủ nhân cái bình xanh"
+       ]
+      },
+      {
+       "batch": "0020-0029",
+       "name": "Hàn Lập",
+       "seq": 20,
+       "description": "Đệ tử của Mặc đại phu ở thần thủ cốc, học y và tu luyện khẩu quyết.",
+       "hints": [
+        "thân truyền đệ tử của Mặc đại phu",
+        "sống ở thần thủ cốc, Thất huyền môn",
+        "có bình nhỏ thần bí và bình an phù"
+       ]
+      },
+      {
+       "batch": "0030-0039",
+       "name": "Hàn Lập",
+       "seq": 30,
+       "description": "Bán nội môn đệ tử Thất Huyền môn, tu Trường Xuân Công, bị Mặc đại phu khống chế bằng Thi Trùng Hoàn.",
+       "hints": [
+        "học trò của Mặc đại phu",
+        "ở Thần thủ cốc",
+        "chơi thân với Lệ Phi Vũ"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Hàn Lập",
+       "seq": 2437,
+       "description": "Nhân vật chính; hóa thân áo bào xanh về phế tích Hàn gia, lấy Bắc Cực Nguyên Tinh, rồi độ phi thăng Thiên Kiếp thành công và phi thăng Tiên Giới.",
+       "hints": [
+        "Hàn Thiên Tôn",
+        "Đại Thừa Nhân tộc",
+        "chủ Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2440-2440",
+       "name": "Hàn Lập",
+       "seq": 2440,
+       "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ Quảng Nguyên Trai giúp tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+       "hints": [
+        "lão tổ Đại Thừa",
+        "vừa trở ra từ Thủy ấn",
+        "từng hai lần vào Ma giới"
+       ]
+      },
+      {
+       "batch": "2441-2441",
+       "name": "Hàn Lập",
+       "seq": 2441,
+       "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+       "hints": [
+        "nhân vật chính",
+        "đối đầu lão già họ Dịch ở trận Tu La Thù"
+       ]
+      },
+      {
+       "batch": "2442-2442",
+       "name": "Hàn Lập",
+       "seq": 2442,
+       "description": "Biến thân Phạm Thánh Ma Thần ba đầu sáu tay, dùng cự kiếm xanh thẫm và năm binh khí vàng, thuấn di truy kích Mã Lương; phá ảo thuật sáo bạc.",
+       "hints": [
+        "ba đầu sáu tay",
+        "Đại Thừa",
+        "đang đấu Mã Lương"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c01400",
+     "name": "Lâm Hiên",
+     "names": [
+      "Lâm Hiên"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 723,
+     "last_seq": 723,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0719-0724",
+       "name": "Lâm Hiên",
+       "seq": 723,
+       "description": "Tên xuất hiện làm người phát biểu về việc Canh Tinh khó tìm trong đại điện (có thể là lỗi nguồn, chưa rõ là ai).",
+       "hints": [
+        "phát ngôn sau lời Hàn Lập về Canh Tinh",
+        "đề cập hội đấu giá lần trước"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "nam cung uyển",
+    "nam cung bình"
+   ],
+   "same_batches": [
+    "0356-0362",
+    "0684-0690"
+   ],
+   "a": [
+    {
+     "id": "c00003",
+     "name": "Nam Cung Uyển",
+     "names": [
+      "Nam Cung Uyển",
+      "Uyển Nhi",
+      "Uyển nhi",
+      "bạch y nữ tử"
+     ],
+     "aliases": [
+      "Uyển Nhi",
+      "Uyển nhi",
+      "Nam Cung tiên tử",
+      "Nam Cung muội tử",
+      "Nam Cung tỷ tỷ",
+      "ái thê",
+      "Nam Cung sư thúc",
+      "Nam Cung cô nương",
+      "Nam Cung sư muội",
+      "đệ muội"
+     ],
+     "n_batches": 63,
+     "first_seq": 204,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0204-0209",
+       "name": "Nam Cung Uyển",
+       "seq": 204,
+       "description": "Tu sĩ Kết đan kỳ luyện Tố nữ luân hồi công, dùng Chu tước hoàn; đã có quan hệ với Hàn Lập",
+       "hints": [
+        "tổ sư Yểm Nguyệt tông",
+        "Kết đan kỳ",
+        "dùng Chu tước hoàn"
+       ]
+      },
+      {
+       "batch": "0265-0271",
+       "name": "Nam Cung Uyển",
+       "seq": 269,
+       "description": "Tu sĩ Kết Đan kỳ Yểm Nguyệt tông, chấn động khi thấy Hàn Lập nhưng phủ nhận quen biết.",
+       "hints": [
+        "Yểm Nguyệt tông",
+        "Hàn Lập từng đáp ứng giữ kín chuyện riêng"
+       ]
+      },
+      {
+       "batch": "0349-0355",
+       "name": "Nam Cung Uyển",
+       "seq": 355,
+       "description": "Nữ tu Yểm Nguyệt tông Kết Đan kỳ, từng có duyên hợp thể với Hàn Lập; Hàn Lập chỉ nghe giọng và nghi là nàng (nữ tử đội nón).",
+       "hints": [
+        "nữ tử áo trắng đội nón trên phi kiếm",
+        "Yểm Nguyệt tông",
+        "Kết Đan kỳ"
+       ]
+      },
+      {
+       "batch": "0356-0362",
+       "name": "Nam Cung Uyển",
+       "seq": 356,
+       "description": "Đường tỷ của Nam Cung Bình, Hàn Lập tưởng nhầm Nam Cung Bình là nàng; Hàn Lập nhờ hỏi thăm nàng (không xuất hiện).",
+       "hints": [
+        "đường tỷ của Nam Cung Bình",
+        "đã kể chuyện của Hàn Lập cho em họ"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Nam Cung Uyển",
+       "seq": 2401,
+       "description": "Được Hàn Lập giao xử lý mọi việc khi hắn vắng mặt.",
+       "hints": [
+        "ngồi cạnh Hàn Lập",
+        "lo âu"
+       ]
+      },
+      {
+       "batch": "2427-2431",
+       "name": "Uyển Nhi",
+       "seq": 2427,
+       "description": "Đạo lữ song tu của Hàn Lập, liên lạc qua kính cổ.",
+       "hints": [
+        "đạo lữ song tu của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2432-2436",
+       "name": "Nam Cung Uyển",
+       "seq": 2434,
+       "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
+       "hints": [
+        "Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Nam Cung Uyển",
+       "seq": 2438,
+       "description": "Một trong ba nữ tử tuyệt sắc đứng ở hoang đảo lo lắng cho Hàn Lập; đứng cạnh Hàn Lập, chạy tới khi hắn phi thăng.",
+       "hints": [
+        "Nam Cung tỷ tỷ",
+        "Nam Cung Uyên"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00397",
+     "name": "Nam Cung Bình",
+     "names": [
+      "Nam Cung Bình"
+     ],
+     "aliases": [
+      "nữ tử che mặt",
+      "Nam Cung tiền bối"
+     ],
+     "n_batches": 2,
+     "first_seq": 356,
+     "last_seq": 689,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0356-0362",
+       "name": "Nam Cung Bình",
+       "seq": 356,
+       "description": "Tu sĩ Kết Đan kỳ của Yểm Nguyệt Tông, đường muội của Nam Cung Uyển, bị thương nặng, hút tu vi Hàn Lập bằng Luân hồi chân quyết, sau đó trả ơn bằng linh thạch.",
+       "hints": [
+        "đường muội của Nam Cung Uyển",
+        "Kết Đan kỳ Yểm Nguyệt Tông",
+        "được ma đạo gọi là Nam Cung tiền bối"
+       ]
+      },
+      {
+       "batch": "0684-0690",
+       "name": "Nam Cung Bình",
+       "seq": 689,
+       "description": "Nữ tu từng xưng đường muội Nam Cung Uyển; Hàn Lập suy ra là Nam Cung Uyển dịch dung (không có trong tông) (chỉ được nhắc đến).",
+       "hints": [
+        "Yểm Nguyệt Tông (giả)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "nam cung uyển",
+    "nguyệt tiên tử"
+   ],
+   "same_batches": [
+    "2382-2387"
+   ],
+   "a": [
+    {
+     "id": "c00003",
+     "name": "Nam Cung Uyển",
+     "names": [
+      "Nam Cung Uyển",
+      "Uyển Nhi",
+      "Uyển nhi",
+      "bạch y nữ tử"
+     ],
+     "aliases": [
+      "Uyển Nhi",
+      "Uyển nhi",
+      "Nam Cung tiên tử",
+      "Nam Cung muội tử",
+      "Nam Cung tỷ tỷ",
+      "ái thê",
+      "Nam Cung sư thúc",
+      "Nam Cung cô nương",
+      "Nam Cung sư muội",
+      "đệ muội"
+     ],
+     "n_batches": 63,
+     "first_seq": 204,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0204-0209",
+       "name": "Nam Cung Uyển",
+       "seq": 204,
+       "description": "Tu sĩ Kết đan kỳ luyện Tố nữ luân hồi công, dùng Chu tước hoàn; đã có quan hệ với Hàn Lập",
+       "hints": [
+        "tổ sư Yểm Nguyệt tông",
+        "Kết đan kỳ",
+        "dùng Chu tước hoàn"
+       ]
+      },
+      {
+       "batch": "0265-0271",
+       "name": "Nam Cung Uyển",
+       "seq": 269,
+       "description": "Tu sĩ Kết Đan kỳ Yểm Nguyệt tông, chấn động khi thấy Hàn Lập nhưng phủ nhận quen biết.",
+       "hints": [
+        "Yểm Nguyệt tông",
+        "Hàn Lập từng đáp ứng giữ kín chuyện riêng"
+       ]
+      },
+      {
+       "batch": "0349-0355",
+       "name": "Nam Cung Uyển",
+       "seq": 355,
+       "description": "Nữ tu Yểm Nguyệt tông Kết Đan kỳ, từng có duyên hợp thể với Hàn Lập; Hàn Lập chỉ nghe giọng và nghi là nàng (nữ tử đội nón).",
+       "hints": [
+        "nữ tử áo trắng đội nón trên phi kiếm",
+        "Yểm Nguyệt tông",
+        "Kết Đan kỳ"
+       ]
+      },
+      {
+       "batch": "0356-0362",
+       "name": "Nam Cung Uyển",
+       "seq": 356,
+       "description": "Đường tỷ của Nam Cung Bình, Hàn Lập tưởng nhầm Nam Cung Bình là nàng; Hàn Lập nhờ hỏi thăm nàng (không xuất hiện).",
+       "hints": [
+        "đường tỷ của Nam Cung Bình",
+        "đã kể chuyện của Hàn Lập cho em họ"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Nam Cung Uyển",
+       "seq": 2401,
+       "description": "Được Hàn Lập giao xử lý mọi việc khi hắn vắng mặt.",
+       "hints": [
+        "ngồi cạnh Hàn Lập",
+        "lo âu"
+       ]
+      },
+      {
+       "batch": "2427-2431",
+       "name": "Uyển Nhi",
+       "seq": 2427,
+       "description": "Đạo lữ song tu của Hàn Lập, liên lạc qua kính cổ.",
+       "hints": [
+        "đạo lữ song tu của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2432-2436",
+       "name": "Nam Cung Uyển",
+       "seq": 2434,
+       "description": "Người ở Thanh Nguyên Cung, Hàn Lập tụ họp trước khi bế quan.",
+       "hints": [
+        "Thanh Nguyên Cung"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Nam Cung Uyển",
+       "seq": 2438,
+       "description": "Một trong ba nữ tử tuyệt sắc đứng ở hoang đảo lo lắng cho Hàn Lập; đứng cạnh Hàn Lập, chạy tới khi hắn phi thăng.",
+       "hints": [
+        "Nam Cung tỷ tỷ",
+        "Nam Cung Uyên"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00050",
+     "name": "Văn Tư Nguyệt",
+     "names": [
+      "Nguyệt tiên tử",
+      "Văn Tư Nguyệt"
+     ],
+     "aliases": [
+      "Tư Nguyệt",
+      "Nguyệt đạo hữu",
+      "Văn cô nương",
+      "Tư Nguyệt đạo hữu",
+      "Nguyệt tiên tử",
+      "nữ tử Kết Đan",
+      "thiếu phụ",
+      "nữ tử",
+      "Nguyệt Tiên tử",
+      "Nam Cung Uyển"
+     ],
+     "n_batches": 12,
+     "first_seq": 423,
+     "last_seq": 2385,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0423-0428",
+       "name": "Văn Tư Nguyệt",
+       "seq": 423,
+       "description": "Đệ tử Diệu Âm Môn, Trúc Cơ, con gái Văn Tường, góa chồng, bị cao tầng gài nhiệm vụ nguy hiểm",
+       "hints": [
+        "đệ tử Trác Hữu sứ",
+        "góa phụ"
+       ]
+      },
+      {
+       "batch": "0519-0525",
+       "name": "Văn Tư Nguyệt",
+       "seq": 521,
+       "description": "Con gái của Văn Tường thuộc Diệu Âm Môn, tu vi Trúc Cơ; bị ép làm người tiếp khách bí thị, muốn thoát khỏi việc bị làm lô đỉnh.",
+       "hints": [
+        "con gái Văn Tường",
+        "đệ tử Diệu Âm Môn",
+        "biết sào huyệt Liệt Phong Thú"
+       ]
+      },
+      {
+       "batch": "0526-0532",
+       "name": "Văn Tư Nguyệt",
+       "seq": 526,
+       "description": "Nữ tu Trúc Cơ kỳ của Diệu Âm môn, được Hàn Lập cứu khỏi bí thị, cho biết vị trí sào huyệt Liệt Phong Thú.",
+       "hints": [
+        "nữ tu Diệu Âm môn",
+        "từng nhận làm thiếp để được cứu"
+       ]
+      },
+      {
+       "batch": "0619-0623",
+       "name": "Văn Tư Nguyệt",
+       "seq": 623,
+       "description": "(chỉ được nhắc đến) Nữ tử gặp Hàn Lập sớm, từng có ý với hắn nhưng bị từ chối.",
+       "hints": [
+        "Văn cô nương"
+       ]
+      },
+      {
+       "batch": "1664-1669",
+       "name": "Nguyệt tiên tử",
+       "seq": 1666,
+       "description": "Nữ tử dẫn đội khác cùng Hàn Lập vào Nghiễm Hàn Giới; bị Nhung Tộc truy sát vì Cửu diễm thảo, sau tặng thảo cho Hàn Lập.",
+       "hints": [
+        "Độn quang màu lam",
+        "Đi cùng lão giả họ Tư",
+        "Dẫn đội khác vào Nghiễm Hàn Giới"
+       ]
+      },
+      {
+       "batch": "1670-1675",
+       "name": "Nguyệt tiên tử",
+       "seq": 1670,
+       "description": "Nữ tu cùng Tư lão đi mật động, hiểu Kim triện văn; kiểm tra ngọc giản của Hàn Lập và phát hiện chỉ ghi nửa đầu công pháp.",
+       "hints": [
+        "đồng hành với Tư lão",
+        "dùng tấm vải trắng ẩn thân"
+       ]
+      },
+      {
+       "batch": "1676-1681",
+       "name": "Nguyệt tiên tử",
+       "seq": 1676,
+       "description": "Nữ tu cùng nhóm vào Nghiễm Hàn Giới, tiến giai Hợp Thể sơ kỳ khi ra.",
+       "hints": [
+        "cùng đọc thiên Kim triện văn công pháp",
+        "chứng thực lệnh bài của Thanh Tộc Ngu"
+       ]
+      },
+      {
+       "batch": "2382-2387",
+       "name": "Nguyệt tiên tử",
+       "seq": 2385,
+       "description": "Cường giả đệ nhất Nhân tộc Tiểu Linh Thiên, Hợp Thể đại thành, bế quan tu bí thuật; về sau xác nhận chính là Nam Cung Uyển.",
+       "hints": [
+        "đệ nhất cường giả Nhân tộc",
+        "tu luyện chỉ trong 2000 năm",
+        "thiếu nữ áo trắng trong mật thất băng phong"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "ngân nguyệt",
+    "linh lung"
+   ],
+   "same_batches": [
+    "1015-1020",
+    "1021-1025",
+    "1026-1031"
+   ],
+   "a": [
+    {
+     "id": "c00002",
+     "name": "Ngân Nguyệt",
+     "names": [
+      "Linh Lung Yêu Phi",
+      "Ngân Nguyệt"
+     ],
+     "aliases": [
+      "tiểu hồ",
+      "bạch hồ",
+      "Linh Lung",
+      "Linh Lung đạo hữu",
+      "Linh Lung tiên tử",
+      "thiếu phụ",
+      "tiểu tỳ",
+      "Tuyết Linh",
+      "nha đầu Ngân Nguyệt",
+      "Linh nhi"
+     ],
+     "n_batches": 75,
+     "first_seq": 597,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0592-0598",
+       "name": "Ngân Nguyệt",
+       "seq": 597,
+       "description": "Khí linh trong Ngọc Như Ý, đoạt xá thân yêu hồ rồi hóa người",
+       "hints": [
+        "tên tự đặt theo tộc",
+        "hồng và hoàng lang hợp thể"
+       ]
+      },
+      {
+       "batch": "0599-0605",
+       "name": "Ngân Nguyệt",
+       "seq": 599,
+       "description": "Hồn khí của Ngọc Như Ý, đoạt xá yêu hồ rồi nhận Hàn Lập làm chủ, cuối cùng thành khí linh của Thanh Trúc Phong Vân Kiếm.",
+       "hints": [
+        "bản thể ngân sắc cự lang",
+        "trước ở Ngọc Như Ý",
+        "khí linh phi kiếm"
+       ]
+      },
+      {
+       "batch": "0606-0611",
+       "name": "Ngân Nguyệt",
+       "seq": 608,
+       "description": "Khí linh tu vi Kết Đan hậu kỳ nhưng chiếm thân Yêu hồ, chỉ có tu vi yêu thú cấp thấp, tu luyện nhờ đan Hàn Lập",
+       "hints": [
+        "ở trong động phủ Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0612-0618",
+       "name": "Ngân Nguyệt",
+       "seq": 613,
+       "description": "Khí linh/linh thú của Hàn Lập, giỏi thổ độn và huyễn thuật, dùng Thiên Hồ Mê Linh Đại Pháp",
+       "hints": [
+        "sống trong cơ thể Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Ngân Nguyệt",
+       "seq": 2297,
+       "description": "Nữ tu Yêu Tộc (Lang Tộc), cháu của Ngao Khiếu, đạo lữ thân cận của Hàn Lập, tu Vong Tình Quyết, ở cảnh giới Hợp Thể.",
+       "hints": [
+        "tổ phụ là Ngao Khiếu",
+        "được mời làm Lang Vương",
+        "sư cô của đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2393-2398",
+       "name": "Ngân Nguyệt",
+       "seq": 2396,
+       "description": "Người quen cũ ở Nhân giới của Nam Cung Uyển, đang bế quan ở Thanh Nguyên Cung ở thời điểm mấu chốt.",
+       "hints": [
+        "sư cô của Hải Đại Thiểu"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Ngân Nguyệt",
+       "seq": 2401,
+       "description": "Đang tu luyện đến lúc mấu chốt, ra ngồi cạnh Nam Cung Uyển.",
+       "hints": [
+        "tưởng đang bế quan"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Ngân Nguyệt",
+       "seq": 2438,
+       "description": "Nữ tử tuyệt sắc, sau khi bỏ hậu hoạn của Vong Tình quyết đã tiến giai Đại Thừa kỳ hơn mười năm trước.",
+       "hints": [
+        "Vong Tình quyết"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00118",
+     "name": "Linh Lung",
+     "names": [
+      "Linh Lung",
+      "Lung nhi"
+     ],
+     "aliases": [
+      "Lung Linh",
+      "nữ tử tóc bạc",
+      "ngân phát nữ tử",
+      "Linh Lung Vương Phi",
+      "Linh Lung",
+      "Linh Lung tiên tử",
+      "Yêu phi Linh Lung",
+      "Lung Mộng",
+      "Ngân phát nữ tử",
+      "Linh Lung muội muội"
+     ],
+     "n_batches": 7,
+     "first_seq": 996,
+     "last_seq": 1892,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0994-0998",
+       "name": "Lung nhi",
+       "seq": 996,
+       "description": "Thân phận hợp nhất trước kia của Ngân Nguyệt và Lung Mộng; vì ứng phó thiên kiếp lần hai đã tu luyện bí thuật Ngân Nguyệt tộc, luyện sai nên tinh hồn tách làm hai (chỉ được nhắc đến). Ngân Nguyệt nói ",
+       "hints": [
+        "Lang tộc đệ nhất mỹ nữ, ái phi của Thiên Khuê Thần Lang",
+        "khuôn mặt giống hắc bào nữ tử (thân thể bị ma hồn chiếm)"
+       ]
+      },
+      {
+       "batch": "1015-1020",
+       "name": "Linh Lung",
+       "seq": 1020,
+       "description": "Nhân cách xuất hiện sau khi Ngân Nguyệt và Lung Mộng dung hợp; xưng đại công chúa bộ tộc Ngân Nguyệt, cháu Ngao Khiếu yêu vương; có Nghịch Tinh Bàn; đe dọa giết Hàn Lập nếu gọi nàng là Ngân Nguyệt.",
+       "hints": [
+        "đại công chúa bộ tộc Ngân Nguyệt",
+        "Ngao Khiếu yêu vương là gia tổ",
+        "ma tượng gọi là Hóa Thần hậu kỳ không có thân thể"
+       ]
+      },
+      {
+       "batch": "1021-1025",
+       "name": "Linh Lung",
+       "seq": 1021,
+       "description": "Linh hồn mới dung hợp Linh Lung (Lung Mộng) với nguyên thần Ngân Nguyệt; thần thông tiếp cận Luyện Hư sơ kỳ; dùng Nghịch Tinh Bàn và Phệ Kim Trùng phá trận; thân thể Ngân Lang bị phân thân Nguyên Sát ",
+       "hints": [
+        "chủ nhân Nghịch Tinh Bàn",
+        "đã dung hợp nguyên thần Ngân Nguyệt",
+        "từng bị Côn Ngô nhị lão phong ấn"
+       ]
+      },
+      {
+       "batch": "1026-1031",
+       "name": "Linh Lung",
+       "seq": 1026,
+       "description": "Phi tử Thiên Khuê Lang Vương, công chúa Ngân Nguyệt Lang Tộc từ Linh giới hạ xuống; thân thể từng bị phân thần Nguyên Sát Thánh Tổ chiếm, thần niệm chia lìa. Đoạt lại thân thể rồi trở về Linh giới qua",
+       "hints": [
+        "từng bị giam dưới Trấn Ma Tháp",
+        "có ấn ký Nghịch Tinh Bàn",
+        "dung hợp thần niệm với Ngân Nguyệt"
+       ]
+      },
+      {
+       "batch": "1054-1058",
+       "name": "Linh Lung",
+       "seq": 1055,
+       "description": "Trước khi dời đi đã để lại ngọc giản cho Hàn Lập, nhắc về hạn chế của Hóa Thần kỳ ở nhân giới (chỉ được nhắc đến).",
+       "hints": []
+      },
+      {
+       "batch": "1801-1806",
+       "name": "Linh Lung",
+       "seq": 1806,
+       "description": "Người của Ngân Lang Tộc, Hàn Lập hỏi thăm; nay Luyện Hư hậu kỳ, vẫn mạnh khỏe.",
+       "hints": [
+        "Hàn Lập quen biết"
+       ]
+      },
+      {
+       "batch": "1888-1893",
+       "name": "Linh Lung",
+       "seq": 1892,
+       "description": "Nha đầu cùng tộc với Ngân Quang Tiên Tử, từng nhắc về Hàn Lập, hiện theo Ngao Khiếu (chỉ được nhắc đến).",
+       "hints": [
+        "đồng tộc Ngân Quang",
+        "đi cùng Ngao Khiếu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "ngân nguyệt",
+    "linh lung tiên tử"
+   ],
+   "same_batches": [
+    "2182-2187"
+   ],
+   "a": [
+    {
+     "id": "c00002",
+     "name": "Ngân Nguyệt",
+     "names": [
+      "Linh Lung Yêu Phi",
+      "Ngân Nguyệt"
+     ],
+     "aliases": [
+      "tiểu hồ",
+      "bạch hồ",
+      "Linh Lung",
+      "Linh Lung đạo hữu",
+      "Linh Lung tiên tử",
+      "thiếu phụ",
+      "tiểu tỳ",
+      "Tuyết Linh",
+      "nha đầu Ngân Nguyệt",
+      "Linh nhi"
+     ],
+     "n_batches": 75,
+     "first_seq": 597,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0592-0598",
+       "name": "Ngân Nguyệt",
+       "seq": 597,
+       "description": "Khí linh trong Ngọc Như Ý, đoạt xá thân yêu hồ rồi hóa người",
+       "hints": [
+        "tên tự đặt theo tộc",
+        "hồng và hoàng lang hợp thể"
+       ]
+      },
+      {
+       "batch": "0599-0605",
+       "name": "Ngân Nguyệt",
+       "seq": 599,
+       "description": "Hồn khí của Ngọc Như Ý, đoạt xá yêu hồ rồi nhận Hàn Lập làm chủ, cuối cùng thành khí linh của Thanh Trúc Phong Vân Kiếm.",
+       "hints": [
+        "bản thể ngân sắc cự lang",
+        "trước ở Ngọc Như Ý",
+        "khí linh phi kiếm"
+       ]
+      },
+      {
+       "batch": "0606-0611",
+       "name": "Ngân Nguyệt",
+       "seq": 608,
+       "description": "Khí linh tu vi Kết Đan hậu kỳ nhưng chiếm thân Yêu hồ, chỉ có tu vi yêu thú cấp thấp, tu luyện nhờ đan Hàn Lập",
+       "hints": [
+        "ở trong động phủ Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0612-0618",
+       "name": "Ngân Nguyệt",
+       "seq": 613,
+       "description": "Khí linh/linh thú của Hàn Lập, giỏi thổ độn và huyễn thuật, dùng Thiên Hồ Mê Linh Đại Pháp",
+       "hints": [
+        "sống trong cơ thể Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Ngân Nguyệt",
+       "seq": 2297,
+       "description": "Nữ tu Yêu Tộc (Lang Tộc), cháu của Ngao Khiếu, đạo lữ thân cận của Hàn Lập, tu Vong Tình Quyết, ở cảnh giới Hợp Thể.",
+       "hints": [
+        "tổ phụ là Ngao Khiếu",
+        "được mời làm Lang Vương",
+        "sư cô của đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2393-2398",
+       "name": "Ngân Nguyệt",
+       "seq": 2396,
+       "description": "Người quen cũ ở Nhân giới của Nam Cung Uyển, đang bế quan ở Thanh Nguyên Cung ở thời điểm mấu chốt.",
+       "hints": [
+        "sư cô của Hải Đại Thiểu"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Ngân Nguyệt",
+       "seq": 2401,
+       "description": "Đang tu luyện đến lúc mấu chốt, ra ngồi cạnh Nam Cung Uyển.",
+       "hints": [
+        "tưởng đang bế quan"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Ngân Nguyệt",
+       "seq": 2438,
+       "description": "Nữ tử tuyệt sắc, sau khi bỏ hậu hoạn của Vong Tình quyết đã tiến giai Đại Thừa kỳ hơn mười năm trước.",
+       "hints": [
+        "Vong Tình quyết"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00078",
+     "name": "Lung Mộng",
+     "names": [
+      "Linh Lung tiên tử",
+      "Lung Linh tiên tử",
+      "Lung Mộng",
+      "Lung Mộng Yêu Phi",
+      "Yêu Phi"
+     ],
+     "aliases": [
+      "bản phi",
+      "Linh Lung tiên tử (cách Ngân Sí dạ xoa gọi)",
+      "bản phi (tự xưng)",
+      "Lung Mộng yêu phi",
+      "yêu phi linh giới",
+      "Lung Mộng đạo hữu",
+      "yêu phi",
+      "Yêu Phi",
+      "Vương phi",
+      "Lung Mông yêu Phi"
+     ],
+     "n_batches": 10,
+     "first_seq": 996,
+     "last_seq": 2186,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0994-0998",
+       "name": "Lung Mộng",
+       "seq": 996,
+       "description": "Nửa nguyên thần còn lại tách từ Lung nhi, từng ngủ say dưới sự áp chế của Ngân Nguyệt. Tỉnh lại nhờ phụ thể Hoa Thiên Kỳ, tọa trấn bên dưới Bát Linh Xích, thần thông áp đảo tu sĩ Nguyên Anh hậu kỳ.",
+       "hints": [
+        "phụ thể Đại trưởng lão Độc Thánh Môn Hoa Thiên Kỳ",
+        "từng phong ấn Không Huyền đạo sĩ",
+        "dùng Hắc Phong kỳ trấn áp ma hồn Nguyên Sát"
+       ]
+      },
+      {
+       "batch": "0999-1003",
+       "name": "Lung Mộng",
+       "seq": 999,
+       "description": "Yêu phi Hóa Thần hậu kỳ, ở trong cung điện được Cửu Chân Phục Ma Trận và Bát Linh Xích bảo vệ; từ chối để nguyên thần Nguyên Sát làm chủ khi dung hợp.",
+       "hints": [
+        "từng nhiều lần dung hợp nguyên thần với Nguyên Sát Thánh Tổ",
+        "bị phong ấn cùng cổ ma thánh tổ hóa thân"
+       ]
+      },
+      {
+       "batch": "1004-1009",
+       "name": "Lung Mộng",
+       "seq": 1004,
+       "description": "Tàn hồn không thân thể bị Bát Linh Xích trấn áp trong cung điện; liên thủ với bạch bào nho sinh chống Nguyên Sát, từ chối cứu tu sĩ Diệp gia.",
+       "hints": [
+        "thân thể là Ngân Lang yêu thể Hóa Thần hậu kỳ bị Nguyên Sát chiếm",
+        "ở trong cung điện bị Cửu Chân Phục Ma đại trận vây",
+        "tự xưng bản phi"
+       ]
+      },
+      {
+       "batch": "1010-1014",
+       "name": "Lung Mộng Yêu Phi",
+       "seq": 1014,
+       "description": "Phụ thân vào Hoa Thiên Kỳ; nhiều năm tranh đoạt thân thể ngân lang với cổ ma.",
+       "hints": [
+        "kẻ thù lâu năm của Cổ Ma Thánh Tổ"
+       ]
+      },
+      {
+       "batch": "1049-1053",
+       "name": "Yêu Phi",
+       "seq": 1050,
+       "description": "Đồn đã xuất hiện ở vụ Côn Ngô Sơn (chỉ được nhắc đến).",
+       "hints": [
+        "Côn Ngô Sơn"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Lung Linh tiên tử",
+       "seq": 1074,
+       "description": "Đã trở về Linh giới qua Nghịch Tinh Bàn; từng ở tầng thứ chín Trấn Ma Tháp; tặng Hàn Lập Phá Giới Phù (chỉ được nhắc đến).",
+       "hints": [
+        "Xa lão gọi là yêu vương phi",
+        "người quen cũ của Xa lão"
+       ]
+      },
+      {
+       "batch": "1702-1706",
+       "name": "Linh Lung tiên tử",
+       "seq": 1702,
+       "description": "(chỉ được nhắc đến) Phi tử của Thiên Khuê Thần Lang, từ hạ giới trở về, hậu nhân chính thống của Ngao Khiếu, đang theo Ngao Khiếu",
+       "hints": [
+        "sủng phi của Lang Vương",
+        "Luyện Hư trung kỳ đỉnh phong"
+       ]
+      },
+      {
+       "batch": "2182-2187",
+       "name": "Linh Lung tiên tử",
+       "seq": 2186,
+       "description": "Hậu bối của Ngao Khiếu, đang cùng Hàn Lập bế quan theo lời đồn (chỉ được nhắc đến).",
+       "hints": [
+        "hậu bối Ngao Khiếu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "vân lộ lão ma",
+    "cổ lão ma"
+   ],
+   "same_batches": [
+    "0731-0736"
+   ],
+   "a": [
+    {
+     "id": "c00160",
+     "name": "Vân Lộ lão ma",
+     "names": [
+      "Vân Lộ lão ma"
+     ],
+     "aliases": [
+      "Cổ lão ma",
+      "Vân Lộ chân nhân"
+     ],
+     "n_batches": 5,
+     "first_seq": 728,
+     "last_seq": 1156,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0725-0730",
+       "name": "Vân Lộ lão ma",
+       "seq": 728,
+       "description": "Lão quái họ Cổ của Hợp Hoan Tông, Nguyên Anh trung kỳ, âm dương đồng thể, giỏi thải bổ, háo sắc; mang Đổng Huyên Nhi theo; chú ý Hàn Lập.",
+       "hints": [
+        "họ Cổ",
+        "tự xưng Vân Lộ chân nhân",
+        "trông trẻ tuấn mỹ, khí tức âm nhu"
+       ]
+      },
+      {
+       "batch": "0731-0736",
+       "name": "Vân Lộ lão ma",
+       "seq": 731,
+       "description": "Đồng ý đổ chiến; kính sợ hắc bào đại hán, gọi là sư huynh.",
+       "hints": [
+        "có Đổng Huyên Nhi đi cùng",
+        "sư đệ của hắc bào đại hán"
+       ]
+      },
+      {
+       "batch": "0739-0739",
+       "name": "Vân Lộ lão ma",
+       "seq": 739,
+       "description": "Một trong mười Nguyên Anh tu sĩ vào pháp trận",
+       "hints": [
+        "Nguyên Anh lão quái"
+       ]
+      },
+      {
+       "batch": "0740-0744",
+       "name": "Vân Lộ lão ma",
+       "seq": 744,
+       "description": "Lão ma Hợp Hoan Tông, được Hàn Lập cứu khỏi huyết tráo, cản Chúc thần sư.",
+       "hints": [
+        "Hợp Hoan Tông",
+        "vẻ ngoài thanh niên"
+       ]
+      },
+      {
+       "batch": "1154-1159",
+       "name": "Vân Lộ lão ma",
+       "seq": 1156,
+       "description": "Tổ tiên của Đổng Huyên Nhi, thi triển Dịch mộng quyết lên nàng khi mới sinh (chỉ được nhắc đến).",
+       "hints": [
+        "Hợp Hoan Tông",
+        "tổ tiên Đổng Huyên Nhi"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00447",
+     "name": "Cổ lão ma",
+     "names": [
+      "Cổ lão ma"
+     ],
+     "aliases": [],
+     "n_batches": 2,
+     "first_seq": 731,
+     "last_seq": 921,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0731-0736",
+       "name": "Cổ lão ma",
+       "seq": 731,
+       "description": "Được hắc bào đại hán truyền âm.",
+       "hints": [
+        "Đại trưởng lão cùng tông"
+       ]
+      },
+      {
+       "batch": "0916-0921",
+       "name": "Cổ lão ma",
+       "seq": 921,
+       "description": "(chỉ được nhắc đến) Khôn Vô Cực nói Cổ lão ma bọn họ sẽ hối hận khi biết Ma tủy toản xuất hiện.",
+       "hints": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "lâm ngân bình",
+    "thiên lan thánh nữ"
+   ],
+   "same_batches": [
+    "0976-0976"
+   ],
+   "a": [
+    {
+     "id": "c00019",
+     "name": "Lâm Ngân Bình",
+     "names": [
+      "Lâm Loan",
+      "Lâm Loan tiên tử",
+      "Lâm Ngân Bình",
+      "Lâm tiên tử"
+     ],
+     "aliases": [
+      "Thiên Lan thánh nữ",
+      "Lâm tiên tử",
+      "Lâm đạo hữu",
+      "Lâm tỷ tỷ",
+      "Ngân Bình",
+      "Thiên Lan Thánh Nữ",
+      "thánh nữ",
+      "Lâm loan tiên tử",
+      "Lâm cô nương",
+      "bạch y nữ tử"
+     ],
+     "n_batches": 24,
+     "first_seq": 908,
+     "last_seq": 1978,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0904-0909",
+       "name": "Lâm Ngân Bình",
+       "seq": 908,
+       "description": "Thánh nữ Thiên Lan, Nguyên Anh trung kỳ, đã ở Đại Tấn mấy năm tìm kẻ lấy Quỷ La phiên; nghi Hàn Lập vì ống trúc sau lưng.",
+       "hints": [
+        "thánh nữ của Đột Ngột nhân",
+        "từng đại chiến Hàn Lập ở thảo nguyên",
+        "đi cùng người Âm La tông"
+       ]
+      },
+      {
+       "batch": "0910-0915",
+       "name": "Lâm Ngân Bình",
+       "seq": 910,
+       "description": "Thánh nữ Thiên Lan, tu sĩ Nguyên Anh, ở lại Đại Tấn nhiều năm truy tìm Hàn Lập. Đưa ngọc bội hồ điệp cho Hàn Lập rồi hợp tác với Âm La Tông để diệt hắn; đi mượn Diệu Âm bảo kính của Thất Diệu.",
+       "hints": [
+        "Thánh nữ Thiên Lan thánh điện",
+        "Liên quan Đột Ngột nhân",
+        "Mất thánh thú phân thân và tiểu đỉnh vào tay Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0916-0921",
+       "name": "Lâm Ngân Bình",
+       "seq": 917,
+       "description": "Hợp tác với Âm La tông truy tìm Hàn Lập, dùng Diệu Âm bảo kính.",
+       "hints": [
+        "tự xưng 'bản điện'",
+        "công pháp chú trọng cảm ứng thần giác"
+       ]
+      },
+      {
+       "batch": "0940-0945",
+       "name": "Lâm Ngân Bình",
+       "seq": 943,
+       "description": "Thánh Nữ Thiên Lan, truy sát Hàn Lập để cứu phân thân thánh thú bị bắt; đã phái người lẻn vào Thiên Nam điều tra Hàn Lập; chờ một đội hộ điện tu sĩ từ thảo nguyên.",
+       "hints": [
+        "không dám liên lạc thượng giới vì phân thân thánh thú bị cấm",
+        "định lợi dụng tu sĩ Âm La tông"
+       ]
+      },
+      {
+       "batch": "1912-1917",
+       "name": "Lâm Loan",
+       "seq": 1915,
+       "description": "Nữ tu Nhân tộc (Lâm tiên tử), điều khiển Hợp Tức thú bằng huyết phù giữa trán và tam sắc hỏa diễm.",
+       "hints": [
+        "Huyết phù giữa hai lông mày",
+        "Tam sắc hỏa diễm"
+       ]
+      },
+      {
+       "batch": "1918-1923",
+       "name": "Lâm Loan tiên tử",
+       "seq": 1918,
+       "description": "Tu sĩ Hợp thể Nhân tộc bỏ chạy, bị bạch bào thiếu niên đuổi theo.",
+       "hints": [
+        "trưởng lão Hợp thể Nhân tộc"
+       ]
+      },
+      {
+       "batch": "1971-1976",
+       "name": "Lâm Loan tiên tử",
+       "seq": 1976,
+       "description": "Tu sĩ Hợp Thể kỳ còn lại của Ỷ Thiên thành, Thái thượng trưởng lão tứ đại tông môn; nhận chăm sóc đệ tử Cửu Tinh tông khi Thanh Long rời đi.",
+       "hints": [
+        "chỉ còn cùng Thanh Long là Thái thượng trưởng lão tứ đại tông môn",
+        "ở trong thạch tháp điện phủ"
+       ]
+      },
+      {
+       "batch": "1977-1982",
+       "name": "Lâm Loan tiên tử",
+       "seq": 1978,
+       "description": "Nhân vật có thái độ quan trọng với Thiên Uyên thành (được nhắc đến), nghe tin Thanh Long chết thì thất thố rồi im lặng.",
+       "hints": [
+        "băng tuyết trí giả"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00095",
+     "name": "Thiên Lan thánh nữ",
+     "names": [
+      "Thiên Lan Thánh Nữ",
+      "Thiên Lan Thánh nữ",
+      "Thiên Lan thánh nữ"
+     ],
+     "aliases": [
+      "ngân bào nữ tử",
+      "Lâm đạo hữu",
+      "Thiên Lan Thánh Nữ",
+      "nữ tử trong quầng sáng bạc",
+      "Thánh nữ"
+     ],
+     "n_batches": 8,
+     "first_seq": 718,
+     "last_seq": 1291,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0718-0718",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 718,
+       "description": "Thánh nữ Đột Ngột có thân phận cao, từng thắng Nhạc Thượng Sư (chỉ được nhắc đến).",
+       "hints": [
+        "người Đột Ngột"
+       ]
+      },
+      {
+       "batch": "0858-0862",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 860,
+       "description": "Nguyên anh trung kỳ, chủ trì nghi thức triệu hoán thánh thú và truy đuổi Hàn Lập.",
+       "hints": [
+        "dùng cổ đỉnh giống Hư Thiên đỉnh",
+        "xưng 'bổn cung'",
+        "cưỡi ngưu giao long"
+       ]
+      },
+      {
+       "batch": "0863-0867",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 863,
+       "description": "Thánh nữ Đột Ngột tộc, tu vi nguyên anh hậu kỳ, điều khiển Thiên Lan thú, mất thánh đỉnh và thánh thú; quyết đi Đại Tấn tìm Hàn Lập",
+       "hints": [
+        "cưỡi Thiên Lan thú",
+        "có khăn ngân tằm, vòng bích lục, thánh đỉnh"
+       ]
+      },
+      {
+       "batch": "0880-0885",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 884,
+       "description": "(chỉ được nhắc đến) Linh sa của nàng từng bị Hư Thiên Đỉnh thu",
+       "hints": [
+        "linh sa",
+        "Hư Thiên Đỉnh"
+       ]
+      },
+      {
+       "batch": "0922-0927",
+       "name": "Thiên Lan Thánh nữ",
+       "seq": 922,
+       "description": "Nữ tử giao dịch ngũ hành ngọc lấy ma tủy toản; Hàn Lập nhìn bằng Minh Thanh linh mục thấy dường như là Thiên Lan Thánh nữ, kẻ thù cũ (cừu gia); nàng không nhận ra Hàn Lập.",
+       "hints": [
+        "cần ma tủy toản",
+        "Hàn Lập coi là cừu gia",
+        "nhận diện chưa chắc chắn"
+       ]
+      },
+      {
+       "batch": "0976-0976",
+       "name": "Thiên Lan Thánh nữ",
+       "seq": 976,
+       "description": "Đuổi theo Hàn Lập để cứu thánh thú phân thân.",
+       "hints": [
+        "muốn cứu thánh thú phân thân từ Hàn Lập",
+        "đi cùng thanh niên họ Từ",
+        "có thể là Lâm Ngân Bình (văn bản không nói rõ)"
+       ]
+      },
+      {
+       "batch": "1167-1172",
+       "name": "Thiên Lan Thánh Nữ",
+       "seq": 1169,
+       "description": "Cùng các đại tiên sư triệu tập cao giai tu sĩ Đột Ngột tộc về Thiên Lan Thánh Điện bế quan (chỉ được nhắc đến).",
+       "hints": [
+        "Thiên Lan Thánh Điện",
+        "Mộ Lan thảo nguyên"
+       ]
+      },
+      {
+       "batch": "1288-1293",
+       "name": "Thiên Lan Thánh Nữ",
+       "seq": 1291,
+       "description": "Nguồn bí thuật tế luyện Phệ Kim Trùng của Hàn Lập. (chỉ được nhắc đến)",
+       "hints": [
+        "bí thuật Phệ Kim Trùng"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00095",
+     "name": "Thiên Lan thánh nữ",
+     "names": [
+      "Thiên Lan Thánh Nữ",
+      "Thiên Lan Thánh nữ",
+      "Thiên Lan thánh nữ"
+     ],
+     "aliases": [
+      "ngân bào nữ tử",
+      "Lâm đạo hữu",
+      "Thiên Lan Thánh Nữ",
+      "nữ tử trong quầng sáng bạc",
+      "Thánh nữ"
+     ],
+     "n_batches": 8,
+     "first_seq": 718,
+     "last_seq": 1291,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0718-0718",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 718,
+       "description": "Thánh nữ Đột Ngột có thân phận cao, từng thắng Nhạc Thượng Sư (chỉ được nhắc đến).",
+       "hints": [
+        "người Đột Ngột"
+       ]
+      },
+      {
+       "batch": "0858-0862",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 860,
+       "description": "Nguyên anh trung kỳ, chủ trì nghi thức triệu hoán thánh thú và truy đuổi Hàn Lập.",
+       "hints": [
+        "dùng cổ đỉnh giống Hư Thiên đỉnh",
+        "xưng 'bổn cung'",
+        "cưỡi ngưu giao long"
+       ]
+      },
+      {
+       "batch": "0863-0867",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 863,
+       "description": "Thánh nữ Đột Ngột tộc, tu vi nguyên anh hậu kỳ, điều khiển Thiên Lan thú, mất thánh đỉnh và thánh thú; quyết đi Đại Tấn tìm Hàn Lập",
+       "hints": [
+        "cưỡi Thiên Lan thú",
+        "có khăn ngân tằm, vòng bích lục, thánh đỉnh"
+       ]
+      },
+      {
+       "batch": "0880-0885",
+       "name": "Thiên Lan thánh nữ",
+       "seq": 884,
+       "description": "(chỉ được nhắc đến) Linh sa của nàng từng bị Hư Thiên Đỉnh thu",
+       "hints": [
+        "linh sa",
+        "Hư Thiên Đỉnh"
+       ]
+      },
+      {
+       "batch": "0922-0927",
+       "name": "Thiên Lan Thánh nữ",
+       "seq": 922,
+       "description": "Nữ tử giao dịch ngũ hành ngọc lấy ma tủy toản; Hàn Lập nhìn bằng Minh Thanh linh mục thấy dường như là Thiên Lan Thánh nữ, kẻ thù cũ (cừu gia); nàng không nhận ra Hàn Lập.",
+       "hints": [
+        "cần ma tủy toản",
+        "Hàn Lập coi là cừu gia",
+        "nhận diện chưa chắc chắn"
+       ]
+      },
+      {
+       "batch": "0976-0976",
+       "name": "Thiên Lan Thánh nữ",
+       "seq": 976,
+       "description": "Đuổi theo Hàn Lập để cứu thánh thú phân thân.",
+       "hints": [
+        "muốn cứu thánh thú phân thân từ Hàn Lập",
+        "đi cùng thanh niên họ Từ",
+        "có thể là Lâm Ngân Bình (văn bản không nói rõ)"
+       ]
+      },
+      {
+       "batch": "1167-1172",
+       "name": "Thiên Lan Thánh Nữ",
+       "seq": 1169,
+       "description": "Cùng các đại tiên sư triệu tập cao giai tu sĩ Đột Ngột tộc về Thiên Lan Thánh Điện bế quan (chỉ được nhắc đến).",
+       "hints": [
+        "Thiên Lan Thánh Điện",
+        "Mộ Lan thảo nguyên"
+       ]
+      },
+      {
+       "batch": "1288-1293",
+       "name": "Thiên Lan Thánh Nữ",
+       "seq": 1291,
+       "description": "Nguồn bí thuật tế luyện Phệ Kim Trùng của Hàn Lập. (chỉ được nhắc đến)",
+       "hints": [
+        "bí thuật Phệ Kim Trùng"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "linh lung",
+    "lung mộng"
+   ],
+   "same_batches": [
+    "1015-1020",
+    "1026-1031"
+   ],
+   "a": [
+    {
+     "id": "c00118",
+     "name": "Linh Lung",
+     "names": [
+      "Linh Lung",
+      "Lung nhi"
+     ],
+     "aliases": [
+      "Lung Linh",
+      "nữ tử tóc bạc",
+      "ngân phát nữ tử",
+      "Linh Lung Vương Phi",
+      "Linh Lung",
+      "Linh Lung tiên tử",
+      "Yêu phi Linh Lung",
+      "Lung Mộng",
+      "Ngân phát nữ tử",
+      "Linh Lung muội muội"
+     ],
+     "n_batches": 7,
+     "first_seq": 996,
+     "last_seq": 1892,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0994-0998",
+       "name": "Lung nhi",
+       "seq": 996,
+       "description": "Thân phận hợp nhất trước kia của Ngân Nguyệt và Lung Mộng; vì ứng phó thiên kiếp lần hai đã tu luyện bí thuật Ngân Nguyệt tộc, luyện sai nên tinh hồn tách làm hai (chỉ được nhắc đến). Ngân Nguyệt nói ",
+       "hints": [
+        "Lang tộc đệ nhất mỹ nữ, ái phi của Thiên Khuê Thần Lang",
+        "khuôn mặt giống hắc bào nữ tử (thân thể bị ma hồn chiếm)"
+       ]
+      },
+      {
+       "batch": "1015-1020",
+       "name": "Linh Lung",
+       "seq": 1020,
+       "description": "Nhân cách xuất hiện sau khi Ngân Nguyệt và Lung Mộng dung hợp; xưng đại công chúa bộ tộc Ngân Nguyệt, cháu Ngao Khiếu yêu vương; có Nghịch Tinh Bàn; đe dọa giết Hàn Lập nếu gọi nàng là Ngân Nguyệt.",
+       "hints": [
+        "đại công chúa bộ tộc Ngân Nguyệt",
+        "Ngao Khiếu yêu vương là gia tổ",
+        "ma tượng gọi là Hóa Thần hậu kỳ không có thân thể"
+       ]
+      },
+      {
+       "batch": "1021-1025",
+       "name": "Linh Lung",
+       "seq": 1021,
+       "description": "Linh hồn mới dung hợp Linh Lung (Lung Mộng) với nguyên thần Ngân Nguyệt; thần thông tiếp cận Luyện Hư sơ kỳ; dùng Nghịch Tinh Bàn và Phệ Kim Trùng phá trận; thân thể Ngân Lang bị phân thân Nguyên Sát ",
+       "hints": [
+        "chủ nhân Nghịch Tinh Bàn",
+        "đã dung hợp nguyên thần Ngân Nguyệt",
+        "từng bị Côn Ngô nhị lão phong ấn"
+       ]
+      },
+      {
+       "batch": "1026-1031",
+       "name": "Linh Lung",
+       "seq": 1026,
+       "description": "Phi tử Thiên Khuê Lang Vương, công chúa Ngân Nguyệt Lang Tộc từ Linh giới hạ xuống; thân thể từng bị phân thần Nguyên Sát Thánh Tổ chiếm, thần niệm chia lìa. Đoạt lại thân thể rồi trở về Linh giới qua",
+       "hints": [
+        "từng bị giam dưới Trấn Ma Tháp",
+        "có ấn ký Nghịch Tinh Bàn",
+        "dung hợp thần niệm với Ngân Nguyệt"
+       ]
+      },
+      {
+       "batch": "1054-1058",
+       "name": "Linh Lung",
+       "seq": 1055,
+       "description": "Trước khi dời đi đã để lại ngọc giản cho Hàn Lập, nhắc về hạn chế của Hóa Thần kỳ ở nhân giới (chỉ được nhắc đến).",
+       "hints": []
+      },
+      {
+       "batch": "1801-1806",
+       "name": "Linh Lung",
+       "seq": 1806,
+       "description": "Người của Ngân Lang Tộc, Hàn Lập hỏi thăm; nay Luyện Hư hậu kỳ, vẫn mạnh khỏe.",
+       "hints": [
+        "Hàn Lập quen biết"
+       ]
+      },
+      {
+       "batch": "1888-1893",
+       "name": "Linh Lung",
+       "seq": 1892,
+       "description": "Nha đầu cùng tộc với Ngân Quang Tiên Tử, từng nhắc về Hàn Lập, hiện theo Ngao Khiếu (chỉ được nhắc đến).",
+       "hints": [
+        "đồng tộc Ngân Quang",
+        "đi cùng Ngao Khiếu"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00078",
+     "name": "Lung Mộng",
+     "names": [
+      "Linh Lung tiên tử",
+      "Lung Linh tiên tử",
+      "Lung Mộng",
+      "Lung Mộng Yêu Phi",
+      "Yêu Phi"
+     ],
+     "aliases": [
+      "bản phi",
+      "Linh Lung tiên tử (cách Ngân Sí dạ xoa gọi)",
+      "bản phi (tự xưng)",
+      "Lung Mộng yêu phi",
+      "yêu phi linh giới",
+      "Lung Mộng đạo hữu",
+      "yêu phi",
+      "Yêu Phi",
+      "Vương phi",
+      "Lung Mông yêu Phi"
+     ],
+     "n_batches": 10,
+     "first_seq": 996,
+     "last_seq": 2186,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0994-0998",
+       "name": "Lung Mộng",
+       "seq": 996,
+       "description": "Nửa nguyên thần còn lại tách từ Lung nhi, từng ngủ say dưới sự áp chế của Ngân Nguyệt. Tỉnh lại nhờ phụ thể Hoa Thiên Kỳ, tọa trấn bên dưới Bát Linh Xích, thần thông áp đảo tu sĩ Nguyên Anh hậu kỳ.",
+       "hints": [
+        "phụ thể Đại trưởng lão Độc Thánh Môn Hoa Thiên Kỳ",
+        "từng phong ấn Không Huyền đạo sĩ",
+        "dùng Hắc Phong kỳ trấn áp ma hồn Nguyên Sát"
+       ]
+      },
+      {
+       "batch": "0999-1003",
+       "name": "Lung Mộng",
+       "seq": 999,
+       "description": "Yêu phi Hóa Thần hậu kỳ, ở trong cung điện được Cửu Chân Phục Ma Trận và Bát Linh Xích bảo vệ; từ chối để nguyên thần Nguyên Sát làm chủ khi dung hợp.",
+       "hints": [
+        "từng nhiều lần dung hợp nguyên thần với Nguyên Sát Thánh Tổ",
+        "bị phong ấn cùng cổ ma thánh tổ hóa thân"
+       ]
+      },
+      {
+       "batch": "1004-1009",
+       "name": "Lung Mộng",
+       "seq": 1004,
+       "description": "Tàn hồn không thân thể bị Bát Linh Xích trấn áp trong cung điện; liên thủ với bạch bào nho sinh chống Nguyên Sát, từ chối cứu tu sĩ Diệp gia.",
+       "hints": [
+        "thân thể là Ngân Lang yêu thể Hóa Thần hậu kỳ bị Nguyên Sát chiếm",
+        "ở trong cung điện bị Cửu Chân Phục Ma đại trận vây",
+        "tự xưng bản phi"
+       ]
+      },
+      {
+       "batch": "1010-1014",
+       "name": "Lung Mộng Yêu Phi",
+       "seq": 1014,
+       "description": "Phụ thân vào Hoa Thiên Kỳ; nhiều năm tranh đoạt thân thể ngân lang với cổ ma.",
+       "hints": [
+        "kẻ thù lâu năm của Cổ Ma Thánh Tổ"
+       ]
+      },
+      {
+       "batch": "1049-1053",
+       "name": "Yêu Phi",
+       "seq": 1050,
+       "description": "Đồn đã xuất hiện ở vụ Côn Ngô Sơn (chỉ được nhắc đến).",
+       "hints": [
+        "Côn Ngô Sơn"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Lung Linh tiên tử",
+       "seq": 1074,
+       "description": "Đã trở về Linh giới qua Nghịch Tinh Bàn; từng ở tầng thứ chín Trấn Ma Tháp; tặng Hàn Lập Phá Giới Phù (chỉ được nhắc đến).",
+       "hints": [
+        "Xa lão gọi là yêu vương phi",
+        "người quen cũ của Xa lão"
+       ]
+      },
+      {
+       "batch": "1702-1706",
+       "name": "Linh Lung tiên tử",
+       "seq": 1702,
+       "description": "(chỉ được nhắc đến) Phi tử của Thiên Khuê Thần Lang, từ hạ giới trở về, hậu nhân chính thống của Ngao Khiếu, đang theo Ngao Khiếu",
+       "hints": [
+        "sủng phi của Lang Vương",
+        "Luyện Hư trung kỳ đỉnh phong"
+       ]
+      },
+      {
+       "batch": "2182-2187",
+       "name": "Linh Lung tiên tử",
+       "seq": 2186,
+       "description": "Hậu bối của Ngao Khiếu, đang cùng Hàn Lập bế quan theo lời đồn (chỉ được nhắc đến).",
+       "hints": [
+        "hậu bối Ngao Khiếu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "thi hùng",
+    "thi hùng"
+   ],
+   "same_batches": [
+    "1015-1020"
+   ],
+   "a": [
+    {
+     "id": "c00163",
+     "name": "Vạn Niên Thi Hùng",
+     "names": [
+      "Hùng Sư",
+      "Hùng sư",
+      "Vạn Niên Thi Hùng",
+      "thi hùng"
+     ],
+     "aliases": [
+      "Vạn niên thi hùng",
+      "hùng sư",
+      "Bạch Mao Thi Hùng",
+      "Thi Hùng",
+      "Thi Sát",
+      "Hùng đạo hữu"
+     ],
+     "n_batches": 5,
+     "first_seq": 1012,
+     "last_seq": 1179,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1010-1014",
+       "name": "thi hùng",
+       "seq": 1012,
+       "description": "Luyện thi của Vạn Yêu Cốc, pháp lực Nguyên Anh hậu kỳ; vào núi sớm, biến thành tu sĩ ám toán hủy thân thể họ Từ; dùng huyết nhận khắc chế ma khí; lao đi cướp linh bảo.",
+       "hints": [
+        "có thể đã dùng Mê Hình Châu",
+        "chỉ huy Ngân Sí Dạ Xoa và Sư Cầm Thú bằng truyền âm"
+       ]
+      },
+      {
+       "batch": "1026-1031",
+       "name": "Vạn Niên Thi Hùng",
+       "seq": 1026,
+       "description": "Yêu vật của Vạn Yêu Cốc, cho Linh Lung mượn Ma Long Huyết Nhận; đồng ý việc diệt Diệp gia.",
+       "hints": [
+        "Vạn Yêu Cốc có Cốc chủ quen Linh Lung",
+        "chương 1027 văn bản ghi 'Thi Sát', có thể lỗi dịch"
+       ]
+      },
+      {
+       "batch": "1043-1048",
+       "name": "Vạn Niên Thi Hùng",
+       "seq": 1045,
+       "description": "Yêu thú đi cùng phó cốc chủ Vạn Yêu Cốc (chỉ được nhắc đến).",
+       "hints": [
+        "đi song song Thanh Bối Thương Lang"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Hùng sư",
+       "seq": 1074,
+       "description": "Người đã kể với Xa lão yêu về Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "có liên hệ với Xa lão yêu",
+        "biết Hàn Lập có Ích Tà Thần Lôi"
+       ]
+      },
+      {
+       "batch": "1179-1184",
+       "name": "Hùng Sư",
+       "seq": 1179,
+       "description": "Người Vạn Yêu Cốc được Linh Lung Yêu Phi cho biết tin tức không gian tiết điểm (chỉ được nhắc đến).",
+       "hints": [
+        "Vạn Yêu Cốc"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00288",
+     "name": "Thi Hùng",
+     "names": [
+      "Thi Hùng",
+      "Tứ Tán chân nhân",
+      "Vạn năm thi hùng"
+     ],
+     "aliases": [
+      "Thi Hùng",
+      "Vạn Niên Thi Hùng",
+      "Trịnh mỗ",
+      "Vạn Năm Thi Hùng",
+      "bạch mao luyện thi",
+      "quái vật lông trắng",
+      "Hùng Thi",
+      "thi hung",
+      "Hùng đạo hữu",
+      "Hùng thi"
+     ],
+     "n_batches": 3,
+     "first_seq": 1006,
+     "last_seq": 1021,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1004-1009",
+       "name": "Tứ Tán chân nhân",
+       "seq": 1006,
+       "description": "Phó cốc chủ Vạn Yêu cốc, Nguyên Anh hậu kỳ, hóa thân thành tán tu Tứ Tán chân nhân; dùng huyết nhận thôn phệ tu sĩ Nguyên Anh; phục kích thanh niên họ Từ, rồi dẫn Ngân Sí Dạ Xoa và Sư Cầm Thú đi về cu",
+       "hints": [
+        "sở hữu huyết nhận nghi là Ma Long Nhận phỏng chế",
+        "từng đánh lén Hàn Lập ở Trấn Ma Tháp và hắc sam trưởng lão Âm La Tông",
+        "Khuê Linh từng có giao tình khi nó còn là linh thú"
+       ]
+      },
+      {
+       "batch": "1015-1020",
+       "name": "Thi Hùng",
+       "seq": 1015,
+       "description": "Thuộc hạ hộ pháp cho Lung Mộng; trước khi khai linh trí từng là linh thú của nhân loại; tu vi chưa quá Hóa Thần; muốn về Linh Giới qua nghịch linh thông đạo; từng tới Trấn Ma Tháp cứu Lung Mộng.",
+       "hints": [
+        "hộ pháp cho Hoa Thiên Kỳ/Lung Mộng",
+        "dùng huyết quang",
+        "tham Nghịch Tinh Bàn"
+       ]
+      },
+      {
+       "batch": "1021-1025",
+       "name": "Vạn năm thi hùng",
+       "seq": 1021,
+       "description": "Dùng huyết quang nhận và huyết quang hộ thân; sống sót sau khe nứt không gian, cùng thoát ra tầng bảy.",
+       "hints": [
+        "dùng quang nhận màu máu",
+        "được gọi là một yêu"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00163",
+     "name": "Vạn Niên Thi Hùng",
+     "names": [
+      "Hùng Sư",
+      "Hùng sư",
+      "Vạn Niên Thi Hùng",
+      "thi hùng"
+     ],
+     "aliases": [
+      "Vạn niên thi hùng",
+      "hùng sư",
+      "Bạch Mao Thi Hùng",
+      "Thi Hùng",
+      "Thi Sát",
+      "Hùng đạo hữu"
+     ],
+     "n_batches": 5,
+     "first_seq": 1012,
+     "last_seq": 1179,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1010-1014",
+       "name": "thi hùng",
+       "seq": 1012,
+       "description": "Luyện thi của Vạn Yêu Cốc, pháp lực Nguyên Anh hậu kỳ; vào núi sớm, biến thành tu sĩ ám toán hủy thân thể họ Từ; dùng huyết nhận khắc chế ma khí; lao đi cướp linh bảo.",
+       "hints": [
+        "có thể đã dùng Mê Hình Châu",
+        "chỉ huy Ngân Sí Dạ Xoa và Sư Cầm Thú bằng truyền âm"
+       ]
+      },
+      {
+       "batch": "1026-1031",
+       "name": "Vạn Niên Thi Hùng",
+       "seq": 1026,
+       "description": "Yêu vật của Vạn Yêu Cốc, cho Linh Lung mượn Ma Long Huyết Nhận; đồng ý việc diệt Diệp gia.",
+       "hints": [
+        "Vạn Yêu Cốc có Cốc chủ quen Linh Lung",
+        "chương 1027 văn bản ghi 'Thi Sát', có thể lỗi dịch"
+       ]
+      },
+      {
+       "batch": "1043-1048",
+       "name": "Vạn Niên Thi Hùng",
+       "seq": 1045,
+       "description": "Yêu thú đi cùng phó cốc chủ Vạn Yêu Cốc (chỉ được nhắc đến).",
+       "hints": [
+        "đi song song Thanh Bối Thương Lang"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Hùng sư",
+       "seq": 1074,
+       "description": "Người đã kể với Xa lão yêu về Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "có liên hệ với Xa lão yêu",
+        "biết Hàn Lập có Ích Tà Thần Lôi"
+       ]
+      },
+      {
+       "batch": "1179-1184",
+       "name": "Hùng Sư",
+       "seq": 1179,
+       "description": "Người Vạn Yêu Cốc được Linh Lung Yêu Phi cho biết tin tức không gian tiết điểm (chỉ được nhắc đến).",
+       "hints": [
+        "Vạn Yêu Cốc"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00288",
+     "name": "Thi Hùng",
+     "names": [
+      "Thi Hùng",
+      "Tứ Tán chân nhân",
+      "Vạn năm thi hùng"
+     ],
+     "aliases": [
+      "Thi Hùng",
+      "Vạn Niên Thi Hùng",
+      "Trịnh mỗ",
+      "Vạn Năm Thi Hùng",
+      "bạch mao luyện thi",
+      "quái vật lông trắng",
+      "Hùng Thi",
+      "thi hung",
+      "Hùng đạo hữu",
+      "Hùng thi"
+     ],
+     "n_batches": 3,
+     "first_seq": 1006,
+     "last_seq": 1021,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1004-1009",
+       "name": "Tứ Tán chân nhân",
+       "seq": 1006,
+       "description": "Phó cốc chủ Vạn Yêu cốc, Nguyên Anh hậu kỳ, hóa thân thành tán tu Tứ Tán chân nhân; dùng huyết nhận thôn phệ tu sĩ Nguyên Anh; phục kích thanh niên họ Từ, rồi dẫn Ngân Sí Dạ Xoa và Sư Cầm Thú đi về cu",
+       "hints": [
+        "sở hữu huyết nhận nghi là Ma Long Nhận phỏng chế",
+        "từng đánh lén Hàn Lập ở Trấn Ma Tháp và hắc sam trưởng lão Âm La Tông",
+        "Khuê Linh từng có giao tình khi nó còn là linh thú"
+       ]
+      },
+      {
+       "batch": "1015-1020",
+       "name": "Thi Hùng",
+       "seq": 1015,
+       "description": "Thuộc hạ hộ pháp cho Lung Mộng; trước khi khai linh trí từng là linh thú của nhân loại; tu vi chưa quá Hóa Thần; muốn về Linh Giới qua nghịch linh thông đạo; từng tới Trấn Ma Tháp cứu Lung Mộng.",
+       "hints": [
+        "hộ pháp cho Hoa Thiên Kỳ/Lung Mộng",
+        "dùng huyết quang",
+        "tham Nghịch Tinh Bàn"
+       ]
+      },
+      {
+       "batch": "1021-1025",
+       "name": "Vạn năm thi hùng",
+       "seq": 1021,
+       "description": "Dùng huyết quang nhận và huyết quang hộ thân; sống sót sau khe nứt không gian, cùng thoát ra tầng bảy.",
+       "hints": [
+        "dùng quang nhận màu máu",
+        "được gọi là một yêu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "bạch mộng hinh",
+    "bạch dao di"
+   ],
+   "same_batches": [
+    "1043-1048",
+    "1049-1053",
+    "1054-1058",
+    "1071-1076"
+   ],
+   "a": [
+    {
+     "id": "c00141",
+     "name": "Bạch Mộng Hinh",
+     "names": [
+      "Bạch Mộng Hinh"
+     ],
+     "aliases": [
+      "Bạch đạo hữu",
+      "Bạch tiên tử",
+      "Bạch sư muội",
+      "bạch sam nữ tử",
+      "Mộng Hinh"
+     ],
+     "n_batches": 6,
+     "first_seq": 1046,
+     "last_seq": 1076,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1043-1048",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1046,
+       "description": "Đường tỷ của Bạch Dao Di, trưởng lão nội cung Tiểu Cực Cung, Nguyên Anh trung kỳ gần đỉnh phong, tu luyện Phong Ly Băng Diễm (băng diễm trắng). Thử Hàn Lập rồi dẫn hắn đến gặp Hàn Ly.",
+       "hints": [
+        "một trong ba người Tiểu Cực Cung tu luyện Cực Hàn Chi Diễm",
+        "cùng thanh sam trung niên kích phát pháp trận tế đàn"
+       ]
+      },
+      {
+       "batch": "1049-1053",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1049,
+       "description": "Tu sĩ Tiểu Cực Cung, cùng Hàn Ly và Âu Dương bố trận; dùng Âm Thủy gỡ Huyền Ngọc, điều khiển trận bàn tạo quang mạc ngũ sắc và lốc trắng.",
+       "hints": [
+        "giữ bình Âm Thủy",
+        "sư muội của Hàn Ly thượng nhân"
+       ]
+      },
+      {
+       "batch": "1054-1058",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1054,
+       "description": "Tu sĩ Tiểu Cực Cung cùng trợ giúp Hàn Ly đột phá, khuyên mọi người không nên tùy tiện ra tay.",
+       "hints": [
+        "gọi Hàn Ly là sư huynh/Đại trưởng lão"
+       ]
+      },
+      {
+       "batch": "1059-1064",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1059,
+       "description": "Tu sĩ Tiểu Cực Cung, gọi Hàn Ly là sư huynh; bổn mạng pháp bảo Huyền Băng Kiếm bị Hàn Lập phá hủy hơn nửa, linh trùng Song Vĩ Nhân Diện Hạt bị giết.",
+       "hints": [
+        "Huyền Băng Kiếm",
+        "bảo kính trắng nuôi linh trùng",
+        "tu Cực hàn chi diễm (bạch sắc băng diễm)"
+       ]
+      },
+      {
+       "batch": "1065-1070",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1066,
+       "description": "Tu sĩ tu luyện Phong Ly Băng Diễm, dùng Âm Linh Thủy lấy Huyền Ngọc; bỏ chạy và bị khôi lỗi hình người giết cả thân lẫn Nguyên Anh.",
+       "hints": [
+        "đi cùng Hàn Ly thượng nhân",
+        "tu luyện Phong Ly Băng Diễm"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Bạch Mộng Hinh",
+       "seq": 1076,
+       "description": "Người sử dụng Phong Ly Băng Diễm (chỉ được nhắc đến).",
+       "hints": [
+        "Phong Ly Băng Diễm"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00009",
+     "name": "Bạch Quả Nhi",
+     "names": [
+      "Bạch Bích Dao",
+      "Bạch Dao Di",
+      "Bạch Quả Nhi",
+      "Bạch Quả nhi",
+      "Bạch Vân Hinh",
+      "Bạch tiên tử"
+     ],
+     "aliases": [
+      "Bạch đạo hữu",
+      "Bạch sư muội",
+      "Bạch tiên tử",
+      "Quả Nhi",
+      "Dao Di",
+      "thiếp thân",
+      "Ngân Hạnh Nhi",
+      "Quá Nhi",
+      "tiểu nha đầu",
+      "nữ đồng"
+     ],
+     "n_batches": 32,
+     "first_seq": 939,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0934-0939",
+       "name": "Bạch Dao Di",
+       "seq": 939,
+       "description": "Ngoại sự trưởng lão Tiểu Cực cung, tu sĩ Nguyên Anh trung kỳ, công pháp hàn thuộc tính, tu luyện bằng băng ngọc; đến Song Hạt Sơn theo hẹn của Phú lão giả.",
+       "hints": [
+        "Bắc Dạ Tiểu Cực cung",
+        "ngoại sự trưởng lão",
+        "có pháp khí dạng cái ô"
+       ]
+      },
+      {
+       "batch": "0940-0945",
+       "name": "Bạch Dao Di",
+       "seq": 940,
+       "description": "Nguyên Anh trung kỳ, tới vì nợ Phú lão một nhân tình. Lập huyết thệ trên Minh hà chi trang. Dùng băng tinh phi đao, theo Hàn Lập vào thông đạo bên trái/phải, rút được lam sắc phi kiếm bị đóng băng.",
+       "hints": [
+        "nợ Phú lão nhân tình",
+        "dùng băng tinh phi đao và sợi dây đỏ"
+       ]
+      },
+      {
+       "batch": "0946-0951",
+       "name": "Bạch Dao Di",
+       "seq": 946,
+       "description": "Nữ tu Nguyên Anh, xưng thiếp thân, công pháp và pháp bảo thuộc tính hàn; cùng nhóm tìm Âm chi mã; cuối lô bị nhốt trong kén Sát hồn ti.",
+       "hints": [
+        "dùng bạch ngọc tán, băng điêu tiểu phiến (quạt băng), lưới tơ tằm",
+        "thuộc Bắc Dạ Tiểu Cực Cung"
+       ]
+      },
+      {
+       "batch": "0958-0962",
+       "name": "Bạch Dao Di",
+       "seq": 959,
+       "description": "Nữ tu Nguyên anh kì cùng nhóm lấy Âm Chi mã, được Hàn Lập cứu, nhận một viên Bồi Nguyên đan; ẩn thân bằng lệnh bài băng tinh.",
+       "hints": [
+        "đồng hành với lão giả họ Phú",
+        "lệnh bài trong suốt như băng tinh"
+       ]
+      },
+      {
+       "batch": "2244-2249",
+       "name": "Bạch Quả Nhi",
+       "seq": 2248,
+       "description": "Đệ tử ít tuổi nhất của Hàn Lập, thân thể Băng Tủy, tiến lên Hóa Thần Hậu Kỳ.",
+       "hints": [
+        "đệ tử út của Hàn Lập",
+        "thân thể Băng Tủy"
+       ]
+      },
+      {
+       "batch": "2250-2255",
+       "name": "Bạch Quả Nhi",
+       "seq": 2250,
+       "description": "Đệ tử của Hàn Lập, thân thể Băng Tủy, tu luyện thần thông Hàn Phách bước đầu thành công, sắp vào khu hoang dã.",
+       "hints": [
+        "thân thể Băng Tủy",
+        "được Hàn Lập hao tổn chân nguyên giúp"
+       ]
+      },
+      {
+       "batch": "2432-2436",
+       "name": "Bạch Quả Nhi",
+       "seq": 2434,
+       "description": "Đệ tử của Hàn Lập, mặc áo trắng, tu Hàn Phách Thần Thông, tìm được Hạo Âm Chi Thạch.",
+       "hints": [
+        "đệ tử Hàn Lập",
+        "Hàn Phách Thần Thông"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Bạch Quả Nhi",
+       "seq": 2438,
+       "description": "Môn hạ đệ tử của Hàn Lập đứng chờ ở hoang đảo, đã vào Hợp Thể.",
+       "hints": [
+        "đệ tử Hàn Lập"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "lăng khiếu phong",
+    "ôn thanh"
+   ],
+   "same_batches": [
+    "1113-1119"
+   ],
+   "a": [
+    {
+     "id": "c01933",
+     "name": "Lăng Khiếu Phong",
+     "names": [
+      "Lăng Khiếu Phong"
+     ],
+     "aliases": [
+      "Thiên Tinh Song Thánh",
+      "Thánh Tôn"
+     ],
+     "n_batches": 1,
+     "first_seq": 1114,
+     "last_seq": 1114,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1113-1119",
+       "name": "Lăng Khiếu Phong",
+       "seq": 1114,
+       "description": "Một trong Thiên Tinh Song Thánh, chủ Tinh Cung, Nguyên anh hậu kỳ, tu luyện Nguyên Từ Thần Quang; chồng Ôn Thanh.",
+       "hints": [
+        "phu quân Ôn Thanh, cha Lăng Ngọc Linh",
+        "bị Nguyên Từ Sơn trói buộc ở Tinh Thành"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00061",
+     "name": "Thiên Tinh Song Thánh",
+     "names": [
+      "Thiên Tinh Song Thánh",
+      "Thiên Tinh song thánh",
+      "Thiên tinh song thánh",
+      "Ôn Thanh"
+     ],
+     "aliases": [
+      "Song Thánh",
+      "Thiên Tinh Song Thánh",
+      "gia phụ mẫu",
+      "hai vị Thánh Tôn Tinh Cung",
+      "hai vị cung chủ",
+      "hai vị lão cung chủ",
+      "lệnh tôn",
+      "nữ tử che mặt",
+      "cung chủ",
+      "nữ tử Song Thánh"
+     ],
+     "n_batches": 11,
+     "first_seq": 402,
+     "last_seq": 1195,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0402-0408",
+       "name": "Thiên tinh song thánh",
+       "seq": 402,
+       "description": "Hai lão quái vật chủ Tinh Cung, tu luyện Nguyên Từ Thần Quang; tin đồn tẩu hỏa nhập ma (chỉ được nhắc đến).",
+       "hints": [
+        "Thiên Tinh Thành",
+        "tu vi hiếm có"
+       ]
+      },
+      {
+       "batch": "0445-0451",
+       "name": "Thiên Tinh song thánh",
+       "seq": 445,
+       "description": "Hai lão quái cũng muốn Hư Thiên đỉnh (chỉ được nhắc đến).",
+       "hints": [
+        "hai lão quái vật"
+       ]
+      },
+      {
+       "batch": "0486-0492",
+       "name": "Thiên Tinh song thánh",
+       "seq": 487,
+       "description": "Đang bế quan luyện Nguyên Từ thần quang (chỉ được nhắc đến).",
+       "hints": []
+      },
+      {
+       "batch": "1083-1088",
+       "name": "Thiên Tinh song thánh",
+       "seq": 1084,
+       "description": "Nguyên Anh hậu kỳ, tu Nguyên Từ Thần Quang, gần như bất bại khi không rời xa Thiên Tinh đảo (chỉ được nhắc đến).",
+       "hints": [
+        "có thể là nam nữ trong động quật Thánh Sơn (chưa nói rõ)"
+       ]
+      },
+      {
+       "batch": "1154-1159",
+       "name": "Thiên Tinh Song Thánh",
+       "seq": 1157,
+       "description": "Đôi vợ chồng Nguyên Anh hậu kỳ thống lĩnh Tinh Cung, mấy chục năm trước tự bạo Nguyên Từ Thần Quang tại tổng đàn Nghịch Tinh Minh mà chết (chỉ được nhắc đến).",
+       "hints": [
+        "Tinh Cung",
+        "Nguyên Từ Thần Quang",
+        "từng giao dịch với Hàn Lập"
+       ]
+      },
+      {
+       "batch": "1160-1160",
+       "name": "Thiên Tinh Song Thánh",
+       "seq": 1160,
+       "description": "Cha mẹ của Lăng Ngọc Linh, cựu cung chủ Tinh Cung, đã vẫn lạc từ hơn trăm năm trước. Tu luyện Nguyên Từ Thần Quang sau khi tìm được Nguyên Từ Sơn, từng truy sát Lam thị Song ma, cùng tiến giai hậu kỳ.",
+       "hints": [
+        "cha mẹ Lăng Ngọc Linh",
+        "giao ước ba lần tương trợ với Hàn Lập"
+       ]
+      },
+      {
+       "batch": "1161-1166",
+       "name": "Thiên Tinh Song Thánh",
+       "seq": 1163,
+       "description": "Cha mẹ Lăng Ngọc Linh, đã qua đời (chỉ được nhắc đến). Mang Nguyên Từ Thần Sơn từ Ngoại Hải về, tu Nguyên Từ Thần Quang, bị núi trói buộc ở Tinh Cung mấy trăm năm; từng đưa Hàn Lập bí thuật đột phá Hó",
+       "hints": [
+        "người duy nhất ở Loạn Tinh Hải tu thành Nguyên Từ Thần Quang"
+       ]
+      },
+      {
+       "batch": "1191-1196",
+       "name": "Thiên Tinh Song Thánh",
+       "seq": 1195,
+       "description": "Năm xưa dùng Nguyên Từ Sơn để giữ Hàn Lập ở lại Tinh Cung (chỉ được nhắc đến).",
+       "hints": [
+        "Tinh Cung"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "ngân nguyệt",
+    "yêu phi"
+   ],
+   "same_batches": [
+    "1049-1053"
+   ],
+   "a": [
+    {
+     "id": "c00002",
+     "name": "Ngân Nguyệt",
+     "names": [
+      "Linh Lung Yêu Phi",
+      "Ngân Nguyệt"
+     ],
+     "aliases": [
+      "tiểu hồ",
+      "bạch hồ",
+      "Linh Lung",
+      "Linh Lung đạo hữu",
+      "Linh Lung tiên tử",
+      "thiếu phụ",
+      "tiểu tỳ",
+      "Tuyết Linh",
+      "nha đầu Ngân Nguyệt",
+      "Linh nhi"
+     ],
+     "n_batches": 75,
+     "first_seq": 597,
+     "last_seq": 2438,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0592-0598",
+       "name": "Ngân Nguyệt",
+       "seq": 597,
+       "description": "Khí linh trong Ngọc Như Ý, đoạt xá thân yêu hồ rồi hóa người",
+       "hints": [
+        "tên tự đặt theo tộc",
+        "hồng và hoàng lang hợp thể"
+       ]
+      },
+      {
+       "batch": "0599-0605",
+       "name": "Ngân Nguyệt",
+       "seq": 599,
+       "description": "Hồn khí của Ngọc Như Ý, đoạt xá yêu hồ rồi nhận Hàn Lập làm chủ, cuối cùng thành khí linh của Thanh Trúc Phong Vân Kiếm.",
+       "hints": [
+        "bản thể ngân sắc cự lang",
+        "trước ở Ngọc Như Ý",
+        "khí linh phi kiếm"
+       ]
+      },
+      {
+       "batch": "0606-0611",
+       "name": "Ngân Nguyệt",
+       "seq": 608,
+       "description": "Khí linh tu vi Kết Đan hậu kỳ nhưng chiếm thân Yêu hồ, chỉ có tu vi yêu thú cấp thấp, tu luyện nhờ đan Hàn Lập",
+       "hints": [
+        "ở trong động phủ Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0612-0618",
+       "name": "Ngân Nguyệt",
+       "seq": 613,
+       "description": "Khí linh/linh thú của Hàn Lập, giỏi thổ độn và huyễn thuật, dùng Thiên Hồ Mê Linh Đại Pháp",
+       "hints": [
+        "sống trong cơ thể Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Ngân Nguyệt",
+       "seq": 2297,
+       "description": "Nữ tu Yêu Tộc (Lang Tộc), cháu của Ngao Khiếu, đạo lữ thân cận của Hàn Lập, tu Vong Tình Quyết, ở cảnh giới Hợp Thể.",
+       "hints": [
+        "tổ phụ là Ngao Khiếu",
+        "được mời làm Lang Vương",
+        "sư cô của đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2393-2398",
+       "name": "Ngân Nguyệt",
+       "seq": 2396,
+       "description": "Người quen cũ ở Nhân giới của Nam Cung Uyển, đang bế quan ở Thanh Nguyên Cung ở thời điểm mấu chốt.",
+       "hints": [
+        "sư cô của Hải Đại Thiểu"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Ngân Nguyệt",
+       "seq": 2401,
+       "description": "Đang tu luyện đến lúc mấu chốt, ra ngồi cạnh Nam Cung Uyển.",
+       "hints": [
+        "tưởng đang bế quan"
+       ]
+      },
+      {
+       "batch": "2437-2439",
+       "name": "Ngân Nguyệt",
+       "seq": 2438,
+       "description": "Nữ tử tuyệt sắc, sau khi bỏ hậu hoạn của Vong Tình quyết đã tiến giai Đại Thừa kỳ hơn mười năm trước.",
+       "hints": [
+        "Vong Tình quyết"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00078",
+     "name": "Lung Mộng",
+     "names": [
+      "Linh Lung tiên tử",
+      "Lung Linh tiên tử",
+      "Lung Mộng",
+      "Lung Mộng Yêu Phi",
+      "Yêu Phi"
+     ],
+     "aliases": [
+      "bản phi",
+      "Linh Lung tiên tử (cách Ngân Sí dạ xoa gọi)",
+      "bản phi (tự xưng)",
+      "Lung Mộng yêu phi",
+      "yêu phi linh giới",
+      "Lung Mộng đạo hữu",
+      "yêu phi",
+      "Yêu Phi",
+      "Vương phi",
+      "Lung Mông yêu Phi"
+     ],
+     "n_batches": 10,
+     "first_seq": 996,
+     "last_seq": 2186,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0994-0998",
+       "name": "Lung Mộng",
+       "seq": 996,
+       "description": "Nửa nguyên thần còn lại tách từ Lung nhi, từng ngủ say dưới sự áp chế của Ngân Nguyệt. Tỉnh lại nhờ phụ thể Hoa Thiên Kỳ, tọa trấn bên dưới Bát Linh Xích, thần thông áp đảo tu sĩ Nguyên Anh hậu kỳ.",
+       "hints": [
+        "phụ thể Đại trưởng lão Độc Thánh Môn Hoa Thiên Kỳ",
+        "từng phong ấn Không Huyền đạo sĩ",
+        "dùng Hắc Phong kỳ trấn áp ma hồn Nguyên Sát"
+       ]
+      },
+      {
+       "batch": "0999-1003",
+       "name": "Lung Mộng",
+       "seq": 999,
+       "description": "Yêu phi Hóa Thần hậu kỳ, ở trong cung điện được Cửu Chân Phục Ma Trận và Bát Linh Xích bảo vệ; từ chối để nguyên thần Nguyên Sát làm chủ khi dung hợp.",
+       "hints": [
+        "từng nhiều lần dung hợp nguyên thần với Nguyên Sát Thánh Tổ",
+        "bị phong ấn cùng cổ ma thánh tổ hóa thân"
+       ]
+      },
+      {
+       "batch": "1004-1009",
+       "name": "Lung Mộng",
+       "seq": 1004,
+       "description": "Tàn hồn không thân thể bị Bát Linh Xích trấn áp trong cung điện; liên thủ với bạch bào nho sinh chống Nguyên Sát, từ chối cứu tu sĩ Diệp gia.",
+       "hints": [
+        "thân thể là Ngân Lang yêu thể Hóa Thần hậu kỳ bị Nguyên Sát chiếm",
+        "ở trong cung điện bị Cửu Chân Phục Ma đại trận vây",
+        "tự xưng bản phi"
+       ]
+      },
+      {
+       "batch": "1010-1014",
+       "name": "Lung Mộng Yêu Phi",
+       "seq": 1014,
+       "description": "Phụ thân vào Hoa Thiên Kỳ; nhiều năm tranh đoạt thân thể ngân lang với cổ ma.",
+       "hints": [
+        "kẻ thù lâu năm của Cổ Ma Thánh Tổ"
+       ]
+      },
+      {
+       "batch": "1049-1053",
+       "name": "Yêu Phi",
+       "seq": 1050,
+       "description": "Đồn đã xuất hiện ở vụ Côn Ngô Sơn (chỉ được nhắc đến).",
+       "hints": [
+        "Côn Ngô Sơn"
+       ]
+      },
+      {
+       "batch": "1071-1076",
+       "name": "Lung Linh tiên tử",
+       "seq": 1074,
+       "description": "Đã trở về Linh giới qua Nghịch Tinh Bàn; từng ở tầng thứ chín Trấn Ma Tháp; tặng Hàn Lập Phá Giới Phù (chỉ được nhắc đến).",
+       "hints": [
+        "Xa lão gọi là yêu vương phi",
+        "người quen cũ của Xa lão"
+       ]
+      },
+      {
+       "batch": "1702-1706",
+       "name": "Linh Lung tiên tử",
+       "seq": 1702,
+       "description": "(chỉ được nhắc đến) Phi tử của Thiên Khuê Thần Lang, từ hạ giới trở về, hậu nhân chính thống của Ngao Khiếu, đang theo Ngao Khiếu",
+       "hints": [
+        "sủng phi của Lang Vương",
+        "Luyện Hư trung kỳ đỉnh phong"
+       ]
+      },
+      {
+       "batch": "2182-2187",
+       "name": "Linh Lung tiên tử",
+       "seq": 2186,
+       "description": "Hậu bối của Ngao Khiếu, đang cùng Hàn Lập bế quan theo lời đồn (chỉ được nhắc đến).",
+       "hints": [
+        "hậu bối Ngao Khiếu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "minh lão quái",
+    "phỉ thúy giao long"
+   ],
+   "same_batches": [
+    "1259-1264"
+   ],
+   "a": [
+    {
+     "id": "c00213",
+     "name": "Minh lão quái",
+     "names": [
+      "Minh lão quái"
+     ],
+     "aliases": [
+      "gia sư của Ông hán tử",
+      "Minh đạo hữu",
+      "Minh huynh",
+      "Minh mỗ",
+      "Phỉ Thúy Tiểu Giao",
+      "Phỉ Thúy Giao Long"
+     ],
+     "n_batches": 4,
+     "first_seq": 1257,
+     "last_seq": 1290,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1253-1258",
+       "name": "Minh lão quái",
+       "seq": 1257,
+       "description": "Sư phụ của Ông hán tử, đã qua sáu đại thiên kiếp, bế quan hai trăm năm tế luyện Linh bảo chống thiên kiếp thứ bảy; (chỉ được nhắc đến ở ch1257, về sau suy ra là chủ của phỉ thúy giao long phân thân).",
+       "hints": [
+        "sư phụ Ông hán tử",
+        "sư huynh/đệ của Tiêu sư thúc theo suy luận",
+        "đang bế quan"
+       ]
+      },
+      {
+       "batch": "1259-1264",
+       "name": "Minh lão quái",
+       "seq": 1260,
+       "description": "Người được kim giáp tu sĩ nhắc là chủ nhân Thiên Hồn Linh, sư phụ của hán tử họ Ông (chỉ được nhắc đến).",
+       "hints": [
+        "được gọi là sư phụ Luyện Hư kì của Ông hán tử, ghép với Phỉ Thúy Giao Long là suy luận"
+       ]
+      },
+      {
+       "batch": "1274-1280",
+       "name": "Minh lão quái",
+       "seq": 1278,
+       "description": "sư phụ hán tử mày xếch, phái hóa thân đến linh địa; biết đầu mối bảo vật Thiên Bảo Thượng Nhân",
+       "hints": [
+        "d",
+        "ù",
+        "n"
+       ]
+      },
+      {
+       "batch": "1288-1293",
+       "name": "Minh lão quái",
+       "seq": 1290,
+       "description": "Từng cùng đám người đến đoạt bảo trong linh địa của Hàn Lập. (chỉ được nhắc đến)",
+       "hints": [
+        "linh địa Hàn Lập"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00516",
+     "name": "Phỉ Thúy Giao Long",
+     "names": [
+      "Phỉ Thúy Giao Long"
+     ],
+     "aliases": [
+      "Phỉ Thuý Tiểu Giao",
+      "Minh huynh",
+      "Minh lão ma",
+      "Giao Long",
+      "Lục Giao"
+     ],
+     "n_batches": 2,
+     "first_seq": 1262,
+     "last_seq": 1282,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1259-1264",
+       "name": "Phỉ Thúy Giao Long",
+       "seq": 1262,
+       "description": "Giao long màu thúy, sư phụ của hán tử họ Ông, cho đệ tử mượn Thiên Hồn Linh; muốn tìm di bảo của một vị tiền bối trong linh địa.",
+       "hints": [
+        "sư phụ của hán tử họ Ông",
+        "cho mượn Thiên Hồn Linh",
+        "có thân thể đang bế quan ở nơi khác"
+       ]
+      },
+      {
+       "batch": "1281-1287",
+       "name": "Phỉ Thúy Giao Long",
+       "seq": 1282,
+       "description": "Hóa thân của một Luyện Hư tu sĩ, sư tôn của hán tử mày xếch; từng muốn giết Hàn Lập nhưng kiêng Triệu Vô Quy và Lôi La Chân Nhân.",
+       "hints": [
+        "sư phụ hán tử mày xếch",
+        "Luyện Hư",
+        "họ Minh"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "hải đại thiếu",
+    "nguyệt thiên"
+   ],
+   "same_batches": [
+    "2399-2404"
+   ],
+   "a": [
+    {
+     "id": "c00015",
+     "name": "Hải Đại Thiếu",
+     "names": [
+      "Hải Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải đại thiếu"
+     ],
+     "aliases": [
+      "Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải sư huynh",
+      "Hải lão đệ",
+      "mỹ nam tử",
+      "Hải đạo hữu",
+      "Hải đại thiếu",
+      "Hải Nguyệt Thiên",
+      "sư huynh",
+      "Bổn Đại Thiếu"
+     ],
+     "n_batches": 25,
+     "first_seq": 1712,
+     "last_seq": 2401,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1707-1712",
+       "name": "Hải đại thiếu",
+       "seq": 1712,
+       "description": "Luyện thể sĩ Trúc Cơ kỳ, linh căn tuyệt hảo, xuất thân thế gia thành phàm nhân, tự xưng đại thiếu gia; kết bái với Khí Linh Tử",
+       "hints": [
+        "luyện Kim Cương Quyết tầng ba",
+        "đi dự Vạn bảo đại hội"
+       ]
+      },
+      {
+       "batch": "1713-1717",
+       "name": "Hải đại thiếu",
+       "seq": 1713,
+       "description": "Luyện thể sĩ trung giai, thực ra nhìn như phàm nhân vì linh căn biến mất, có dị linh căn phong thuộc tính tự biến mất rồi hiện lại; dùng kim sắc bao tay và quạt",
+       "hints": [
+        "đồng hành với Khí Linh Tử và Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "1718-1723",
+       "name": "Hải Đại Thiếu",
+       "seq": 1719,
+       "description": "Tu sĩ cấp thấp từng đồng hành với Hàn Lập, bị Hàn Lập gieo truy tung linh ấn; xin bái sư.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "gọi Hàn Lập là Hàn huynh trước đó"
+       ]
+      },
+      {
+       "batch": "1724-1729",
+       "name": "Hải Đại Thiếu",
+       "seq": 1724,
+       "description": "Đi theo Hàn Lập, có Linh căn quái dị có thể biến mất.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "linh căn quái dị biến mất"
+       ]
+      },
+      {
+       "batch": "2244-2249",
+       "name": "Hải Đại Thiếu",
+       "seq": 2247,
+       "description": "Đệ tử của Hàn Lập, có Ẩn Lôi linh căn, tu vi Hóa Thần Sơ kỳ, bồng bột, từng lỡ miệng.",
+       "hints": [
+        "đệ tử thứ hai của Hàn Lập",
+        "Ẩn Lôi linh căn"
+       ]
+      },
+      {
+       "batch": "2250-2255",
+       "name": "Hải Đại Thiếu",
+       "seq": 2250,
+       "description": "Đệ tử của Hàn Lập ở Thánh Đảo.",
+       "hints": [
+        "đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Hải Đại Thiếu",
+       "seq": 2297,
+       "description": "Chân truyền đệ tử của Hàn Lập, tự Nguyệt Thiên; tìm được động phủ mới, sau phụ trách tạp vụ bên ngoài Thanh Nguyên Cung.",
+       "hints": [
+        "đệ tử chân truyền của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Hải Đại Thiếu",
+       "seq": 2401,
+       "description": "Đệ tử của Hàn Lập.",
+       "hints": [
+        "đứng nghiêm bên cạnh"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00015",
+     "name": "Hải Đại Thiếu",
+     "names": [
+      "Hải Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải đại thiếu"
+     ],
+     "aliases": [
+      "Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải sư huynh",
+      "Hải lão đệ",
+      "mỹ nam tử",
+      "Hải đạo hữu",
+      "Hải đại thiếu",
+      "Hải Nguyệt Thiên",
+      "sư huynh",
+      "Bổn Đại Thiếu"
+     ],
+     "n_batches": 25,
+     "first_seq": 1712,
+     "last_seq": 2401,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1707-1712",
+       "name": "Hải đại thiếu",
+       "seq": 1712,
+       "description": "Luyện thể sĩ Trúc Cơ kỳ, linh căn tuyệt hảo, xuất thân thế gia thành phàm nhân, tự xưng đại thiếu gia; kết bái với Khí Linh Tử",
+       "hints": [
+        "luyện Kim Cương Quyết tầng ba",
+        "đi dự Vạn bảo đại hội"
+       ]
+      },
+      {
+       "batch": "1713-1717",
+       "name": "Hải đại thiếu",
+       "seq": 1713,
+       "description": "Luyện thể sĩ trung giai, thực ra nhìn như phàm nhân vì linh căn biến mất, có dị linh căn phong thuộc tính tự biến mất rồi hiện lại; dùng kim sắc bao tay và quạt",
+       "hints": [
+        "đồng hành với Khí Linh Tử và Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "1718-1723",
+       "name": "Hải Đại Thiếu",
+       "seq": 1719,
+       "description": "Tu sĩ cấp thấp từng đồng hành với Hàn Lập, bị Hàn Lập gieo truy tung linh ấn; xin bái sư.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "gọi Hàn Lập là Hàn huynh trước đó"
+       ]
+      },
+      {
+       "batch": "1724-1729",
+       "name": "Hải Đại Thiếu",
+       "seq": 1724,
+       "description": "Đi theo Hàn Lập, có Linh căn quái dị có thể biến mất.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "linh căn quái dị biến mất"
+       ]
+      },
+      {
+       "batch": "2244-2249",
+       "name": "Hải Đại Thiếu",
+       "seq": 2247,
+       "description": "Đệ tử của Hàn Lập, có Ẩn Lôi linh căn, tu vi Hóa Thần Sơ kỳ, bồng bột, từng lỡ miệng.",
+       "hints": [
+        "đệ tử thứ hai của Hàn Lập",
+        "Ẩn Lôi linh căn"
+       ]
+      },
+      {
+       "batch": "2250-2255",
+       "name": "Hải Đại Thiếu",
+       "seq": 2250,
+       "description": "Đệ tử của Hàn Lập ở Thánh Đảo.",
+       "hints": [
+        "đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Hải Đại Thiếu",
+       "seq": 2297,
+       "description": "Chân truyền đệ tử của Hàn Lập, tự Nguyệt Thiên; tìm được động phủ mới, sau phụ trách tạp vụ bên ngoài Thanh Nguyên Cung.",
+       "hints": [
+        "đệ tử chân truyền của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Hải Đại Thiếu",
+       "seq": 2401,
+       "description": "Đệ tử của Hàn Lập.",
+       "hints": [
+        "đứng nghiêm bên cạnh"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c00632",
+     "name": "Hải Đại Thiểu",
+     "names": [
+      "Hải Đại Thiểu",
+      "Nguyệt Thiên"
+     ],
+     "aliases": [
+      "Cổ Nguyệt Thiên",
+      "Nguyệt thiên"
+     ],
+     "n_batches": 2,
+     "first_seq": 2396,
+     "last_seq": 2401,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2393-2398",
+       "name": "Hải Đại Thiểu",
+       "seq": 2396,
+       "description": "Đệ tử thân truyền của Hàn Lập, xử lý việc trên đảo Nguyên Hợp; bị Hàn Lập chê tu vi thấp.",
+       "hints": [
+        "đệ tử thân truyền ở Thanh Nguyên Cung",
+        "Nam Cung Uyển gọi là Cổ Nguyệt Thiên"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Nguyệt Thiên",
+       "seq": 2401,
+       "description": "(chỉ được nhắc đến) Được Hàn Lập dặn hỗ trợ Uyển Nhi.",
+       "hints": [
+        "người Thanh Nguyên cung"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "alias_cooccur",
+   "pair": [
+    "tiêu minh",
+    "tiêu lão quái"
+   ],
+   "same_batches": [
+    "2342-2347"
+   ],
+   "a": [
+    {
+     "id": "c00126",
+     "name": "Tiêu Minh",
+     "names": [
+      "Tiêu Minh"
+     ],
+     "aliases": [
+      "Tiêu huynh",
+      "Tiêu lão quái",
+      "nam tử đeo mặt nạ",
+      "Tiêu đạo hữu",
+      "Cuồng Ma",
+      "Cuồng Ma lão tổ",
+      "Thái Thượng Trưởng lão Huyết Cốt Môn",
+      "gã nam tử đeo mặt nạ",
+      "Tiêu mỗ",
+      "Tiêu Thần"
+     ],
+     "n_batches": 7,
+     "first_seq": 2334,
+     "last_seq": 2378,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2330-2335",
+       "name": "Tiêu Minh",
+       "seq": 2334,
+       "description": "Thành chủ Huyết Hạc Thành, đeo mặt nạ, đại tông sư trận pháp, Đại Thừa, tọa trấn thành hơn mấy trăm năm",
+       "hints": [
+        "nam tử đeo mặt nạ",
+        "bố trí cấm chế cả thành",
+        "gọi là Tiêu lão quái"
+       ]
+      },
+      {
+       "batch": "2336-2341",
+       "name": "Tiêu Minh",
+       "seq": 2336,
+       "description": "Đại Thừa của Huyết Cốt Môn trấn thủ thành Huyết Hạc, đeo mặt nạ trắng, luyện hóa chân huyết Cửu Mục Huyết Thiềm, nắm chìa khóa thật Thiên Đỉnh cung.",
+       "hints": [
+        "đeo mặt nạ",
+        "Huyết Cốt Môn",
+        "trận pháp"
+       ]
+      },
+      {
+       "batch": "2342-2347",
+       "name": "Tiêu Minh",
+       "seq": 2342,
+       "description": "Đại Thừa, có hư ảnh Cửu Mục Huyết Thiềm; đi cùng Vạn Hoa phu nhân và Thanh Bình đạo nhân, dùng trận bàn bạch ngọc tìm mắt trận, đi đường ngắn tới trung tâm Thiên Đỉnh cung.",
+       "hints": [
+        "dẫn nhóm ba người Đại Thừa",
+        "phát hiện có kẻ ẩn nấp ngoài cửa"
+       ]
+      },
+      {
+       "batch": "2348-2353",
+       "name": "Tiêu Minh",
+       "seq": 2348,
+       "description": "Lão tổ Đại Thừa từng có danh xưng Cuồng Ma, dẫn nhóm ba người tới Thiên Đỉnh Cung để tranh giành quyền điều khiển khu trung tâm.",
+       "hints": [
+        "Đi cùng Vạn Hoa phu nhân và Thanh Bình đạo nhân",
+        "Có kế hoạch vào trung tâm Thiên Đỉnh Cung"
+       ]
+      },
+      {
+       "batch": "2354-2359",
+       "name": "Tiêu Minh",
+       "seq": 2357,
+       "description": "Đại Thừa của đại lục Huyết Thiên, biến thành Cửu Mục Huyết Thiềm, cầm đầu nhóm đối đầu Hàn Lập.",
+       "hints": [
+        "Đại Thừa đại lục Huyết Thiên",
+        "đeo mặt nạ",
+        "gọi là Cuồng Ma"
+       ]
+      },
+      {
+       "batch": "2360-2364",
+       "name": "Tiêu Minh",
+       "seq": 2360,
+       "description": "Hóa thân Cửu Mục Huyết Thiềm giao chiến với Hàn Lập, lưỡng bại câu thương rồi nhận thua, đền ba khóa Âm Huyết Tinh và rời đi.",
+       "hints": [
+        "đồng bọn của Vạn Hoa phu nhân và Thanh Bình đạo nhân",
+        "hóa thân cự thiềm chín mắt",
+        "độn quang huyết quang"
+       ]
+      },
+      {
+       "batch": "2377-2381",
+       "name": "Tiêu Minh",
+       "seq": 2378,
+       "description": "Thái thượng trưởng lão Huyết Cốt Môn, đeo mặt nạ, điều khiển Hoàng Phong Đồ.",
+       "hints": [
+        "đeo mặt nạ",
+        "Huyết Cốt Môn"
+       ]
+      }
+     ]
+    }
+   ],
+   "b": [
+    {
+     "id": "c03526",
+     "name": "Tiêu lão quái",
+     "names": [
+      "Tiêu lão quái"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 2347,
+     "last_seq": 2347,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2342-2347",
+       "name": "Tiêu lão quái",
+       "seq": 2347,
+       "description": "Đồng môn Huyết Cốt môn, tọa trấn Huyết Hạc thành nhiều năm, bị cho là chiếm chìa khóa Thiên Đỉnh Cung mà giấu hai người kia (truyện chưa nói rõ có phải Tiêu Minh).",
+       "hints": [
+        "tọa trấn Huyết Hạc thành",
+        "đồng môn Huyết Cốt môn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00015",
+     "name": "Hải Đại Thiếu",
+     "names": [
+      "Hải Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải đại thiếu"
+     ],
+     "aliases": [
+      "Nguyệt Thiên",
+      "Hải Đại Thiếu",
+      "Hải sư huynh",
+      "Hải lão đệ",
+      "mỹ nam tử",
+      "Hải đạo hữu",
+      "Hải đại thiếu",
+      "Hải Nguyệt Thiên",
+      "sư huynh",
+      "Bổn Đại Thiếu"
+     ],
+     "n_batches": 25,
+     "first_seq": 1712,
+     "last_seq": 2401,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1707-1712",
+       "name": "Hải đại thiếu",
+       "seq": 1712,
+       "description": "Luyện thể sĩ Trúc Cơ kỳ, linh căn tuyệt hảo, xuất thân thế gia thành phàm nhân, tự xưng đại thiếu gia; kết bái với Khí Linh Tử",
+       "hints": [
+        "luyện Kim Cương Quyết tầng ba",
+        "đi dự Vạn bảo đại hội"
+       ]
+      },
+      {
+       "batch": "1713-1717",
+       "name": "Hải đại thiếu",
+       "seq": 1713,
+       "description": "Luyện thể sĩ trung giai, thực ra nhìn như phàm nhân vì linh căn biến mất, có dị linh căn phong thuộc tính tự biến mất rồi hiện lại; dùng kim sắc bao tay và quạt",
+       "hints": [
+        "đồng hành với Khí Linh Tử và Hàn Lập",
+        "gọi Hàn Lập là Hàn huynh"
+       ]
+      },
+      {
+       "batch": "1718-1723",
+       "name": "Hải Đại Thiếu",
+       "seq": 1719,
+       "description": "Tu sĩ cấp thấp từng đồng hành với Hàn Lập, bị Hàn Lập gieo truy tung linh ấn; xin bái sư.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "gọi Hàn Lập là Hàn huynh trước đó"
+       ]
+      },
+      {
+       "batch": "1724-1729",
+       "name": "Hải Đại Thiếu",
+       "seq": 1724,
+       "description": "Đi theo Hàn Lập, có Linh căn quái dị có thể biến mất.",
+       "hints": [
+        "đi cùng Khí Linh Tử",
+        "linh căn quái dị biến mất"
+       ]
+      },
+      {
+       "batch": "2244-2249",
+       "name": "Hải Đại Thiếu",
+       "seq": 2247,
+       "description": "Đệ tử của Hàn Lập, có Ẩn Lôi linh căn, tu vi Hóa Thần Sơ kỳ, bồng bột, từng lỡ miệng.",
+       "hints": [
+        "đệ tử thứ hai của Hàn Lập",
+        "Ẩn Lôi linh căn"
+       ]
+      },
+      {
+       "batch": "2250-2255",
+       "name": "Hải Đại Thiếu",
+       "seq": 2250,
+       "description": "Đệ tử của Hàn Lập ở Thánh Đảo.",
+       "hints": [
+        "đệ tử Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2296-2301",
+       "name": "Hải Đại Thiếu",
+       "seq": 2297,
+       "description": "Chân truyền đệ tử của Hàn Lập, tự Nguyệt Thiên; tìm được động phủ mới, sau phụ trách tạp vụ bên ngoài Thanh Nguyên Cung.",
+       "hints": [
+        "đệ tử chân truyền của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Hải Đại Thiếu",
+       "seq": 2401,
+       "description": "Đệ tử của Hàn Lập.",
+       "hints": [
+        "đứng nghiêm bên cạnh"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00632",
+     "name": "Hải Đại Thiểu",
+     "names": [
+      "Hải Đại Thiểu",
+      "Nguyệt Thiên"
+     ],
+     "aliases": [
+      "Cổ Nguyệt Thiên",
+      "Nguyệt thiên"
+     ],
+     "n_batches": 2,
+     "first_seq": 2396,
+     "last_seq": 2401,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2393-2398",
+       "name": "Hải Đại Thiểu",
+       "seq": 2396,
+       "description": "Đệ tử thân truyền của Hàn Lập, xử lý việc trên đảo Nguyên Hợp; bị Hàn Lập chê tu vi thấp.",
+       "hints": [
+        "đệ tử thân truyền ở Thanh Nguyên Cung",
+        "Nam Cung Uyển gọi là Cổ Nguyệt Thiên"
+       ]
+      },
+      {
+       "batch": "2399-2404",
+       "name": "Nguyệt Thiên",
+       "seq": 2401,
+       "description": "(chỉ được nhắc đến) Được Hàn Lập dặn hỗ trợ Uyển Nhi.",
+       "hints": [
+        "người Thanh Nguyên cung"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00049",
+     "name": "Tân Như Âm",
+     "names": [
+      "Tân Như Âm"
+     ],
+     "aliases": [
+      "Tân cô nương",
+      "Tân đạo hữu",
+      "Tân Âm Như",
+      "Âm nhi",
+      "Như Âm",
+      "quả phụ Tân thị",
+      "Tân tiểu thư",
+      "Tân tiền bối"
+     ],
+     "n_batches": 12,
+     "first_seq": 273,
+     "last_seq": 1126,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0272-0278",
+       "name": "Tân Như Âm",
+       "seq": 273,
+       "description": "trận pháp sư nữ, có bệnh lâu năm, nhận chữa bản vẽ Cổ Truyền tống trận",
+       "hints": [
+        "trận pháp sư",
+        "sống ở nhà trúc giữa núi sương mù"
+       ]
+      },
+      {
+       "batch": "0342-0348",
+       "name": "Tân Như Âm",
+       "seq": 346,
+       "description": "Nữ tu giỏi trận pháp, thể chất Long ngâm chi chất, kinh mạch khô héo, sống không quá hai năm; thủ tiết cho Tề Vân Tiêu và nhờ Hàn Lập báo thù Phó gia.",
+       "hints": [
+        "Trận pháp sư",
+        "Được Hàn Lập cứu trước đó",
+        "Có nha hoàn Tiểu Mai"
+       ]
+      },
+      {
+       "batch": "0349-0355",
+       "name": "Tân Như Âm",
+       "seq": 352,
+       "description": "Nữ trận pháp sư áo trắng ở ngọn núi vô danh, sửa xong cổ Truyền Tống trận; chỉ còn sống một hai năm.",
+       "hints": [
+        "áo trắng",
+        "sống ở núi vô danh",
+        "Tề đại ca"
+       ]
+      },
+      {
+       "batch": "0402-0408",
+       "name": "Tân Như Âm",
+       "seq": 405,
+       "description": "Người tặng Hàn Lập điển tịch trận pháp (chỉ được nhắc đến).",
+       "hints": [
+        "thiên tài trận pháp"
+       ]
+      },
+      {
+       "batch": "0963-0968",
+       "name": "Tân Như Âm",
+       "seq": 966,
+       "description": "Năm xưa tặng Hàn Lập điển tịch có loại cấm chế tương tự giúp hắn phá trận (chỉ được nhắc đến).",
+       "hints": [
+        "người tặng điển tịch trận pháp cho Hàn Lập"
+       ]
+      },
+      {
+       "batch": "1089-1094",
+       "name": "Tân Như Âm",
+       "seq": 1093,
+       "description": "Cố nhân nữ của Hàn Lập, tinh thông trận pháp; Hàn Lập thấy Điền Cầm Nhi có khí chất giống nàng. (chỉ được nhắc đến)",
+       "hints": [
+        "tinh thông trận pháp",
+        "có Long Ngâm Chi Thể (suy ra từ lời Hàn Lập)"
+       ]
+      },
+      {
+       "batch": "1095-1100",
+       "name": "Tân Như Âm",
+       "seq": 1095,
+       "description": "(chỉ được nhắc đến) Cố giao của Hàn Lập, tinh thông trận pháp, từng đưa Hàn Lập quyển pháp trận điển tịch; khi còn Trúc Cơ đã giúp Tề Vân Tiêu nghiên cứu khí cụ bày trận.",
+       "hints": [
+        "liên quan Tề Vân Tiêu",
+        "nghi chuyển thế thành Điền Cầm Nhi"
+       ]
+      },
+      {
+       "batch": "1125-1129",
+       "name": "Tân Như Âm",
+       "seq": 1126,
+       "description": "Bạn cũ của Hàn Lập, có Long Ngâm Chi Thể và thiên phú trận pháp, đã chết; để lại trúc lâu và Trận Pháp Thư (chỉ được nhắc đến).",
+       "hints": [
+        "ẩn cư trên ngọn núi gần biên giới Nguyên Vũ Quốc",
+        "quen Hàn Lập qua Tề Vân Thiên",
+        "chủ nhân của Tiểu Mai"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01281",
+     "name": "Tần Như Âm",
+     "names": [
+      "Tần Như Âm"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 627,
+     "last_seq": 627,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0624-0630",
+       "name": "Tần Như Âm",
+       "seq": 627,
+       "description": "Người từng nhờ Hàn Lập diệt Phó gia (chỉ được nhắc đến)",
+       "hints": [
+        "lời hứa với Hàn Lập"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00052",
+     "name": "Liễu Ngọc",
+     "names": [
+      "Liễu Ngọc"
+     ],
+     "aliases": [
+      "Liễu sư điệt",
+      "Liễu sư muội",
+      "nữ tử họ Liễu",
+      "Liễu sư thúc",
+      "Liễu Mi",
+      "Liễu tỷ tỷ",
+      "nha đầu Liễu Ngọc",
+      "Liễu Ngọc sư tỷ"
+     ],
+     "n_batches": 12,
+     "first_seq": 631,
+     "last_seq": 1198,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0631-0636",
+       "name": "Liễu Ngọc",
+       "seq": 631,
+       "description": "Nữ tu Ngự Linh Tông, linh căn mộc, được cử đi Nguyên Vũ Quốc, người dự định dung hợp Linh Anh.",
+       "hints": [
+        "Liễu sư thúc"
+       ]
+      },
+      {
+       "batch": "0643-0649",
+       "name": "Liễu Ngọc",
+       "seq": 643,
+       "description": "Nữ tu Kết Đan Ngự Linh Tông, bị Hàn Lập bắt sống, rồi xin bái làm ký danh đệ tử và gia nhập Lạc Vân Tông.",
+       "hints": [
+        "dùng Lục Dực Sương Công",
+        "cùng Hạm Vân Chi cảm ứng Mộc Linh Anh",
+        "người Liễu gia duy nhất còn sống cùng thế hệ"
+       ]
+      },
+      {
+       "batch": "0650-0656",
+       "name": "Liễu Ngọc",
+       "seq": 650,
+       "description": "Nữ tu Kết Đan Kỳ, bị hạ cấm thần thuật, bái Hàn Lập làm sư phụ, làm phó phong chủ Bạch Phượng Phong.",
+       "hints": [
+        "từng thuộc Ngự Linh Tông",
+        "dâng Khu trùng thuật"
+       ]
+      },
+      {
+       "batch": "0745-0750",
+       "name": "Liễu Ngọc",
+       "seq": 750,
+       "description": "Đệ tử kí danh của Hàn Lập, cơ trí, xu nịnh Nam Cung Uyển, chọc Mộ Phái Linh.",
+       "hints": [
+        "gọi Hàn Lập là sư phụ"
+       ]
+      },
+      {
+       "batch": "1154-1159",
+       "name": "Liễu Ngọc",
+       "seq": 1158,
+       "description": "Một trong hai người phát triển Lạc Vân Tông.",
+       "hints": [
+        "Lạc Vân Tông"
+       ]
+      },
+      {
+       "batch": "1161-1166",
+       "name": "Liễu Ngọc",
+       "seq": 1166,
+       "description": "Đại biểu của Hàn Lập trong Lạc Vân Tông, quyền thế lớn dù tu vi ít tăng; được giao thu thập tài liệu luyện Xích Hồn Phiên.",
+       "hints": [
+        "người thân tín của Hàn Lập ở Lạc Vân Tông"
+       ]
+      },
+      {
+       "batch": "1167-1172",
+       "name": "Liễu Ngọc",
+       "seq": 1167,
+       "description": "Nhiều lần trùng kích Nguyên Anh thất bại, chuyên tâm hiệp trợ Lữ Lạc kinh doanh Lạc Vân Tông, được ủy quyền nhiều việc.",
+       "hints": [
+        "đệ tử/người thân cận Hàn Lập",
+        "được Hàn Lập gọi vào động phủ"
+       ]
+      },
+      {
+       "batch": "1197-1202",
+       "name": "Liễu Ngọc",
+       "seq": 1198,
+       "description": "Vẫn ở lại Lạc Vân Tông khi Hàn Lập rời đi.",
+       "hints": [
+        "người thân cận Hàn Lập ở Lạc Vân Tông"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01458",
+     "name": "Liểu Ngọc",
+     "names": [
+      "Liểu Ngọc"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 760,
+     "last_seq": 760,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0757-0761",
+       "name": "Liểu Ngọc",
+       "seq": 760,
+       "description": "Người từng giao Lục Dực Sương Công cho Hàn Lập (chỉ được nhắc đến)",
+       "hints": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00111",
+     "name": "Trần Xảo Thiến",
+     "names": [
+      "Trần Xảo Thiến"
+     ],
+     "aliases": [
+      "Trần sư tỷ",
+      "Trần sư muội",
+      "Thất sư muội",
+      "Thất muội",
+      "gia muội"
+     ],
+     "n_batches": 7,
+     "first_seq": 310,
+     "last_seq": 1531,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0307-0313",
+       "name": "Trần Xảo Thiến",
+       "seq": 310,
+       "description": "Đệ tử Huy Minh, có thể nghi Hàn Lập là người từng cứu mình.",
+       "hints": [
+        "có anh là đại ca",
+        "từng quen Hàn Lập qua Huyết sắc thí luyện"
+       ]
+      },
+      {
+       "batch": "0314-0320",
+       "name": "Trần Xảo Thiến",
+       "seq": 314,
+       "description": "Nữ tu Hoàng Phong cốc, bắt Việt hoàng cùng Chung Vệ Nương, nhìn Hàn Lập với thần sắc phức tạp",
+       "hints": [
+        "có các sư huynh, sư tỷ cùng đi"
+       ]
+      },
+      {
+       "batch": "0321-0327",
+       "name": "Trần Xảo Thiến",
+       "seq": 321,
+       "description": "Nữ tu Hoàng Phong cốc, có Phù bảo màu đỏ (tiểu kiếm) dùng cùng trận; sau chiến mời Hàn Lập đi Bạch Cúc sơn.",
+       "hints": [
+        "đồng môn Hoàng Phong cốc",
+        "đạo lữ song tu đã chết"
+       ]
+      },
+      {
+       "batch": "0328-0334",
+       "name": "Trần Xảo Thiến",
+       "seq": 328,
+       "description": "Có ý với Hàn Lập, sắp gả cho đệ tử Tần gia ở rể Trần gia.",
+       "hints": [
+        "thuộc Trần gia",
+        "sư tỷ của Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0619-0623",
+       "name": "Trần Xảo Thiến",
+       "seq": 622,
+       "description": "(chỉ được nhắc đến) Xuất hiện trong ảo giác tâm ma.",
+       "hints": []
+      },
+      {
+       "batch": "0762-0767",
+       "name": "Trần Xảo Thiến",
+       "seq": 766,
+       "description": "Bạn cũ của Hàn Lập, em gái Trần Xảo Thiên; mất vì bệnh lạ, cả đời không lấy chồng (đã mất, được nhắc đến).",
+       "hints": [
+        "từng thổ lộ lòng với Hàn Lập",
+        "tham gia Huyết Sắc Thí Luyện"
+       ]
+      },
+      {
+       "batch": "1531-1537",
+       "name": "Trần Xảo Thiến",
+       "seq": 1531,
+       "description": "Nữ tử đã mất ở nhân giới, từng bày tỏ yêu thương với Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "đã chết ở nhân giới",
+        "từng thích Hàn Lập"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01464",
+     "name": "Trần Xảo Thiên",
+     "names": [
+      "Trần Xảo Thiên"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 766,
+     "last_seq": 766,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0762-0767",
+       "name": "Trần Xảo Thiên",
+       "seq": 766,
+       "description": "Tu sĩ Kết Đan trung kỳ, anh của Trần Xảo Thiến, mới luyện pháp bảo Kim Thư ngân bút, kết nghĩa với hai huynh muội Hóa Đao Ổ.",
+       "hints": [
+        "dấu chiếc lá vàng ở cổ tay",
+        "bị ma tu Ngự Linh Tông tấn công"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00138",
+     "name": "Từ tiên sư",
+     "names": [
+      "Thanh niên họ Từ",
+      "Từ tiên sư",
+      "thanh niên họ Từ"
+     ],
+     "aliases": [
+      "Từ đạo hữu",
+      "Từ mỗ",
+      "Từ huynh",
+      "Đại Tiên Sư của Thiên Lan Thảo Nguyên",
+      "Đại Tiên Sư của Mộ Lan",
+      "Từ đại tiên sư",
+      "Từ tiên sư",
+      "Từ thanh niên",
+      "Từ Tính thanh niên"
+     ],
+     "n_batches": 6,
+     "first_seq": 909,
+     "last_seq": 1015,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0904-0909",
+       "name": "Từ tiên sư",
+       "seq": 909,
+       "description": "Tiên sư của Thiên Lan tộc, mười năm trước tiến giai Nguyên Anh hậu kỳ, là một trong bốn đại tiên sư (chỉ được nhắc đến).",
+       "hints": [
+        "một trong bốn đại tiên sư Thiên Lan",
+        "Nguyên Anh hậu kỳ"
+       ]
+      },
+      {
+       "batch": "0994-0998",
+       "name": "Thanh niên họ Từ",
+       "seq": 996,
+       "description": "Tu sĩ cạnh tranh Bát Linh Xích với Diệp gia, muốn lôi kéo Lung Mộng.",
+       "hints": [
+        "Mộc phu nhân không rõ lai lịch hắn",
+        "Mộc phu nhân thấy trên người hắn có phản ứng ma khí"
+       ]
+      },
+      {
+       "batch": "0999-1003",
+       "name": "thanh niên họ Từ",
+       "seq": 999,
+       "description": "Đại Tiên Sư, đi cùng Lâm Ngân Bình; đề xuất liên thủ đánh Cổ Ma để thoát thân. Văn bản ch.1000 có chỗ gọi là 'Đại Tiên Sư của Mộ Lan'.",
+       "hints": [
+        "chủ Linh Tê Khổng Tước",
+        "dùng khỏa linh châu xanh biếc",
+        "biết về Cổ Ma chạy từ Thiên Nam"
+       ]
+      },
+      {
+       "batch": "1004-1009",
+       "name": "thanh niên họ Từ",
+       "seq": 1004,
+       "description": "Đại tiên sư Thiên Lan, Nguyên Anh hậu kỳ; cùng Hàn Lập chủ trì Phong Viêm Long Liệt trận; bị Thi Hùng phục kích mất nửa thân, tự bạo thân thể, Nguyên Anh nhập vào Linh Tê Khổng Tước.",
+       "hints": [
+        "chủ nhân Linh Tê Khổng Tước",
+        "pháp bảo: thanh châu, ngân câu, lệnh bài bản mạng tựa kim phi kim",
+        "biết bí quyết thành thục thể Phệ Kim trùng của Thiên Lan thánh điện"
+       ]
+      },
+      {
+       "batch": "1010-1014",
+       "name": "thanh niên họ Từ",
+       "seq": 1010,
+       "description": "Trưởng lão Thiên Lan thánh điện, tu sĩ Nguyên Anh hậu kỳ; thân thể bị thi hùng hủy, nguyên anh nhập vào Linh Tê khổng tước; bị Hàn Lập hạ sất niệm chân lôi.",
+       "hints": [
+        "từng cùng thánh nữ truy sát Hàn Lập từ Đại Tấn",
+        "ký thân trong Linh Tê khổng tước",
+        "chưa từng đoạt xá, cần tìm thân thể mới"
+       ]
+      },
+      {
+       "batch": "1015-1020",
+       "name": "thanh niên họ Từ",
+       "seq": 1015,
+       "description": "Đại tiên sư Thiên Lan thảo nguyên, ký thân Linh Tê Khổng Tước; bị ma tượng giết, Nguyên Anh tự bạo.",
+       "hints": [
+        "phụ thể Linh Tê Khổng Tước",
+        "đại tiên sư Thiên Lan thảo nguyên"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01548",
+     "name": "Tú tiên sư",
+     "names": [
+      "Tú tiên sư"
+     ],
+     "aliases": [
+      "cung trang nữ tử"
+     ],
+     "n_batches": 1,
+     "first_seq": 848,
+     "last_seq": 848,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0846-0851",
+       "name": "Tú tiên sư",
+       "seq": 848,
+       "description": "Tiên sư Kết Đan kỳ Đột Ngột; biết người ngoại tộc bị Hô đại tiên sư đánh trọng thương nên tránh nguy hiểm",
+       "hints": [
+        "Kết Đan kỳ",
+        "có trưởng bối cho tin tức"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00182",
+     "name": "Chu Nho",
+     "names": [
+      "Chu Nho"
+     ],
+     "aliases": [
+      "Kim Quang thượng nhân",
+      "Kim quang thượng nhân",
+      "Trương tiên sư"
+     ],
+     "n_batches": 4,
+     "first_seq": 80,
+     "last_seq": 140,
+     "flags": [
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0079-0088",
+       "name": "Chu Nho",
+       "seq": 80,
+       "description": "Tu tiên giả pháp lực thấp, biết phi kiếm thuật, kim cương bất hoại công, bùa kim quang tráo; do Cổ Thiên Long thuê",
+       "hints": [
+        "lùn, trang sức vàng",
+        "được thuê bằng vàng",
+        "dùng bùa vàng"
+       ]
+      },
+      {
+       "batch": "0089-0098",
+       "name": "Chu Nho",
+       "seq": 89,
+       "description": "Người tu tiên được Dã Lang bang mời làm trấn sơn; dùng kiếm phù và kim tráo phù; bị Hàn Lập giết.",
+       "hints": [
+        "trấn sơn của Dã Lang bang",
+        "mang Tần thị tộc phổ"
+       ]
+      },
+      {
+       "batch": "0126-0132",
+       "name": "Chu Nho",
+       "seq": 130,
+       "description": "Người Hàn Lập từng giết, từng nói xuất thân Tần diệp lĩnh (chỉ được nhắc đến).",
+       "hints": [
+        "đã bị Hàn Lập giết"
+       ]
+      },
+      {
+       "batch": "0133-0140",
+       "name": "Chu Nho",
+       "seq": 140,
+       "description": "Người của Tần gia, tư chất thấp, nhát gan, mang Thăng tiên lệnh trốn Diệp gia nhiều năm, chỉ được nhắc đến",
+       "hints": [
+        "chủ cũ lệnh bài Thăng tiên",
+        "Tần gia"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c02356",
+     "name": "Chu Nho",
+     "names": [
+      "Chu Nho"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 1387,
+     "last_seq": 1387,
+     "flags": [
+      "hard_split"
+     ],
+     "samples": [
+      {
+       "batch": "1385-1391",
+       "name": "Chu Nho",
+       "seq": 1387,
+       "description": "Khu sử Bích Mộc Yêu, đòi báo lân thú; tương đương Luyện Hư Trung Kỳ; bỏ chạy về phía tây.",
+       "hints": [
+        "thổ địa ở Địa Uyên",
+        "kính sợ Địa Huyết"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00188",
+     "name": "Minh nhi",
+     "names": [
+      "Con út của Hinh Vương",
+      "Minh nhi",
+      "Tiểu vương gia",
+      "tiểu Vương gia"
+     ],
+     "aliases": [
+      "tiểu vương gia",
+      "Tiểu vương gia",
+      "khuyển tử",
+      "Tiểu vương tử",
+      "Tiểu Vương gia"
+     ],
+     "n_batches": 4,
+     "first_seq": 283,
+     "last_seq": 321,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0279-0285",
+       "name": "Con út của Hinh Vương",
+       "seq": 283,
+       "description": "Được Ngô tiên sư nhận có tiên căn, sẽ học tiên thuật",
+       "hints": [
+        "con út Hinh Vương"
+       ]
+      },
+      {
+       "batch": "0286-0292",
+       "name": "Minh nhi",
+       "seq": 286,
+       "description": "Tiểu vương gia, con Hinh Vương, thanh niên áo trắng khoảng 20 tuổi, nhã nhặn; khiến Hàn Lập cảm thấy nguy hiểm",
+       "hints": [
+        "con Hinh Vương",
+        "đổi tính sau 10 tuổi"
+       ]
+      },
+      {
+       "batch": "0293-0299",
+       "name": "Tiểu vương gia",
+       "seq": 295,
+       "description": "Bị Hàn Lập đoán là một trong hai hắc thủ khiến tu sĩ mất tích, thuộc Hắc sát giáo; lúc này chưa lộ mặt trong lô.",
+       "hints": [
+        "hắc thủ",
+        "Hắc sát giáo",
+        "Việt Kinh"
+       ]
+      },
+      {
+       "batch": "0321-0327",
+       "name": "tiểu Vương gia",
+       "seq": 321,
+       "description": "Đã nói với Hàn Lập về Ngũ hành huyết ngưng đan; tu Hắc Sát Tu La công (chỉ được nhắc đến).",
+       "hints": [
+        "không có pháp lực khi gặp lần đầu",
+        "đi cùng Vương tổng quản"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c03371",
+     "name": "Minh Nhị",
+     "names": [
+      "Minh Nhị"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 2227,
+     "last_seq": 2227,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2227-2231",
+       "name": "Minh Nhị",
+       "seq": 2227,
+       "description": "Kẻ tấn công bằng bàn tay khổng lồ móng xanh.",
+       "hints": [
+        "bàn tay khổng lồ",
+        "gắn với Minh Trùng Mẫu"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00200",
+     "name": "Phong Nhạc",
+     "names": [
+      "Phong Nhạc"
+     ],
+     "aliases": [
+      "lam bào nhân",
+      "Phong tiên sư",
+      "Phong mỗ",
+      "Phong đạo hữu",
+      "Phùng đạo hữu"
+     ],
+     "n_batches": 4,
+     "first_seq": 850,
+     "last_seq": 903,
+     "flags": [
+      "hard_split",
+      "reappear_after_death"
+     ],
+     "samples": [
+      {
+       "batch": "0846-0851",
+       "name": "Phong Nhạc",
+       "seq": 850,
+       "description": "Tu sĩ Trúc Cơ kỳ, tiên sư tự do do Hồng Lang bộ thuê; có phù lục hỏa xà, tiểu kiếm thượng phẩm; muốn mua phi châm và linh trùng của Hàn Lập",
+       "hints": [
+        "Trúc Cơ kỳ",
+        "gia thế khá giả",
+        "tiên sư của Hồng Lang bộ"
+       ]
+      },
+      {
+       "batch": "0852-0857",
+       "name": "Phong Nhạc",
+       "seq": 852,
+       "description": "Trúc cơ kỳ, trưởng tử Phùng gia, đã đoạt xá một lần, trốn vào bộ lạc Đột Ngột; trúng Khổ độc sắp chết.",
+       "hints": [
+        "đeo chìa khóa bạc khắc chữ Phong",
+        "ngọc bội Linh hà bội khắc Trữ Trung Phùng",
+        "trú trong xe bộ lạc Hồng Lang"
+       ]
+      },
+      {
+       "batch": "0858-0862",
+       "name": "Phong Nhạc",
+       "seq": 858,
+       "description": "Đi cùng đoàn xe, trúng độc do Hàn Lập; đi theo Hàn Lập để dẫn đường tới mật quật.",
+       "hints": [
+        "bị độc, ở trong xe ngựa",
+        "từng nói Hàn Lập tiêu diệt Phùng Chẩm"
+       ]
+      },
+      {
+       "batch": "0898-0903",
+       "name": "Phong Nhạc",
+       "seq": 903,
+       "description": "Người chủ ngọc bội mà Hàn Lập dùng thân phận (chỉ được nhắc đến)",
+       "hints": [
+        "ngọc bội chữ Phùng"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00248",
+     "name": "Phong Nhạc",
+     "names": [
+      "Phong Nhạc"
+     ],
+     "aliases": [
+      "cuồng nhân Phong Nhạc",
+      "lão Phong"
+     ],
+     "n_batches": 3,
+     "first_seq": 184,
+     "last_seq": 199,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0184-0190",
+       "name": "Phong Nhạc",
+       "seq": 184,
+       "description": "Trúc Cơ không thành, công pháp đỉnh tầng mười ba, ác danh trong thất đại phái; chết do Thiên Lôi Tử của Hàn Lập",
+       "hints": [
+        "Thiên Khuyết Bảo",
+        "áo lam",
+        "phù bảo tiểu đao, Hoàng La Tán, Đạp vân ngoa"
+       ]
+      },
+      {
+       "batch": "0191-0197",
+       "name": "Phong Nhạc",
+       "seq": 191,
+       "description": "Đối thủ cũ của Hàn Lập (chỉ được nhắc đến).",
+       "hints": [
+        "từng giao đấu với Hàn Lập"
+       ]
+      },
+      {
+       "batch": "0198-0203",
+       "name": "Phong Nhạc",
+       "seq": 199,
+       "description": "Đệ tử bị Hàn Lập giết, từng giữ Thanh Ngưng kính (chỉ được nhắc đến)",
+       "hints": [
+        "Hàn Lập lấy gương từ tay hắn"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00252",
+     "name": "Yến Vũ",
+     "names": [
+      "Yến Vũ"
+     ],
+     "aliases": [
+      "Vũ sư huynh",
+      "Yến huynh"
+     ],
+     "n_batches": 3,
+     "first_seq": 244,
+     "last_seq": 254,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0241-0246",
+       "name": "Yến Vũ",
+       "seq": 244,
+       "description": "Tinh anh đệ tử Yến gia, anh tuấn, mê Huyên Nhi",
+       "hints": [
+        "anh trai Yến Linh",
+        "Yến Linh bảo"
+       ]
+      },
+      {
+       "batch": "0247-0253",
+       "name": "Yến Vũ",
+       "seq": 247,
+       "description": "Đưa Hàn Lập ngọc giản địa đồ Yến linh bảo (chỉ được nhắc đến)",
+       "hints": [
+        "người Yến gia"
+       ]
+      },
+      {
+       "batch": "0254-0259",
+       "name": "Yến Vũ",
+       "seq": 254,
+       "description": "Tu sĩ Trúc Cơ, theo đuổi Đổng Huyên Nhi, dùng pháp khí giống đoản thương",
+       "hints": [
+        "si mê Đổng Huyên Nhi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c03539",
+     "name": "Yên Vũ",
+     "names": [
+      "Yên Vũ"
+     ],
+     "aliases": [
+      "Yên Vũ chân nhân",
+      "Yên Vũ tiền bối"
+     ],
+     "n_batches": 1,
+     "first_seq": 2366,
+     "last_seq": 2366,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "2365-2370",
+       "name": "Yên Vũ",
+       "seq": 2366,
+       "description": "Đại Thừa của Thương Minh (chân nhân), vẫn lạc ở dãy Tề Vân cùng hai Đại Thừa khác khi điều tra vụ mất tích.",
+       "hints": [
+        "đã chết trong chương 2366"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00409",
+     "name": "Trác Hữu sứ",
+     "names": [
+      "Trác Hữu sứ",
+      "Trác hữu sứ"
+     ],
+     "aliases": [],
+     "n_batches": 2,
+     "first_seq": 424,
+     "last_seq": 526,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0423-0428",
+       "name": "Trác Hữu sứ",
+       "seq": 424,
+       "description": "(chỉ được nhắc đến) Hữu sứ Diệu Âm Môn, sư phụ của Văn Tư Nguyệt",
+       "hints": []
+      },
+      {
+       "batch": "0526-0532",
+       "name": "Trác hữu sứ",
+       "seq": 526,
+       "description": "Hữu sứ Diệu Âm môn, mất tung tích (chỉ được nhắc đến).",
+       "hints": [
+        "hữu sứ Diệu Âm môn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01055",
+     "name": "Trác hữu sử",
+     "names": [
+      "Trác hữu sử"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 422,
+     "last_seq": 422,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0416-0422",
+       "name": "Trác hữu sử",
+       "seq": 422,
+       "description": "Hữu sử Diệu Âm môn, sư phụ nữ tu (chỉ được nhắc đến).",
+       "hints": [
+        "chức hữu sử"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00458",
+     "name": "Minh Hĩnh",
+     "names": [
+      "Minh Hĩnh"
+     ],
+     "aliases": [],
+     "n_batches": 2,
+     "first_seq": 832,
+     "last_seq": 835,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0828-0833",
+       "name": "Minh Hĩnh",
+       "seq": 832,
+       "description": "Tu sĩ Nguyên Anh Cổ Kiếm Môn, tu Bách Hoa Dương Xuân Quyết, pháp bảo luyện từ ngàn năm Hoàng Mộc, dò hỏi Hàn Lập",
+       "hints": [
+        "thiếu phụ Cổ Kiếm Môn",
+        "hương hoa quái dị"
+       ]
+      },
+      {
+       "batch": "0834-0839",
+       "name": "Minh Hĩnh",
+       "seq": 835,
+       "description": "Nữ tu có mặt ở trận tỷ thí, ngạc nhiên rồi trấn tĩnh",
+       "hints": [
+        "nữ tu",
+        "có mặt cùng đoàn Cổ Kiếm Môn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01533",
+     "name": "Minh Hình",
+     "names": [
+      "Minh Hình"
+     ],
+     "aliases": [
+      "trung niên Cổ Kiếm Môn"
+     ],
+     "n_batches": 1,
+     "first_seq": 831,
+     "last_seq": 831,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0828-0833",
+       "name": "Minh Hình",
+       "seq": 831,
+       "description": "Người mới của Cổ Kiếm Môn, được Phùng nhắc cùng Hàn Lập; có thể là trung niên đi cùng Kim lão quái (truyện không nối rõ)",
+       "hints": [
+        "người mới Cổ Kiếm Môn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01963",
+     "name": "Minh Hinh",
+     "names": [
+      "Minh Hinh"
+     ],
+     "aliases": [
+      "Minh Hinh tiên tử"
+     ],
+     "n_batches": 1,
+     "first_seq": 1131,
+     "last_seq": 1131,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1130-1135",
+       "name": "Minh Hinh",
+       "seq": 1131,
+       "description": "Nữ tu Nguyên Anh của Cổ Kiếm Môn, có dị vật giúp tu luyện cực nhanh; không tin Hàn Lập tiến giai hậu kỳ cho đến khi bị hắn nói trúng tu vi.",
+       "hints": [
+        "từng thử Hàn Lập bằng bí thuật ở lễ Bách Xảo Viện",
+        "sắp tới bình cảnh sơ kỳ"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00466",
+     "name": "Phú lão",
+     "names": [
+      "Phú lão"
+     ],
+     "aliases": [
+      "lão giả họ Phú",
+      "Phú mỗ",
+      "Phú huynh",
+      "Phú tiền bối",
+      "lão giả mặt đỏ",
+      "Phú đạo hữu"
+     ],
+     "n_batches": 2,
+     "first_seq": 905,
+     "last_seq": 923,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0904-0909",
+       "name": "Phú lão",
+       "seq": 905,
+       "description": "Tu sĩ Nguyên Anh trung kỳ đỉnh giai, chủ khối Lôi Linh thạch; đổi lấy Xích tinh chi của Hàn Lập và hứa tiến cử hắn vào hội giao dịch dưới lòng đất.",
+       "hints": [
+        "Nguyên Anh trung kỳ đỉnh giai",
+        "quen thân Vương trưởng lão Thiên Cơ các",
+        "tiến cử Hàn Lập vào hội giao dịch ngầm của ma đạo"
+       ]
+      },
+      {
+       "batch": "0922-0927",
+       "name": "Phú lão",
+       "seq": 923,
+       "description": "Lão giả quen Hàn Lập, có việc nhờ Hàn Lập luyện bảo vật; hẹn bốn năm sau gặp tại Vân phủ ở Nam vương quận triều.",
+       "hints": [
+        "biết Âm La tông đuổi theo Hàn Lập",
+        "hẹn vài đạo hữu gặp tại Song Hạt sơn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c00503",
+     "name": "Phù lão",
+     "names": [
+      "Phù lão"
+     ],
+     "aliases": [
+      "lão giả áo trắng",
+      "Phù thí chủ",
+      "Phù sử",
+      "hoàng lão giả"
+     ],
+     "n_batches": 2,
+     "first_seq": 1210,
+     "last_seq": 1537,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1209-1214",
+       "name": "Phù lão",
+       "seq": 1210,
+       "description": "Đệ tử Phù gia, tinh thông Huyền Thiên Kim Châm thuật, dùng kim châm tạm khôi phục khả năng cử động cho Hàn Lập.",
+       "hints": [
+        "được bốn thiếu nữ kính trọng"
+       ]
+      },
+      {
+       "batch": "1531-1537",
+       "name": "Phù lão",
+       "seq": 1537,
+       "description": "Lão giả nổi danh ở Vân thành, ra giá 3200 vạn rồi bỏ cuộc.",
+       "hints": [
+        "ngồi giữa đại điện"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00545",
+     "name": "Huyết Anh",
+     "names": [
+      "Huyết Anh",
+      "nữ tử huyết quang"
+     ],
+     "aliases": [
+      "Huyết Anh",
+      "huyết sắc cung trang nữ tử"
+     ],
+     "n_batches": 2,
+     "first_seq": 1558,
+     "last_seq": 1584,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1554-1559",
+       "name": "Huyết Anh",
+       "seq": 1558,
+       "description": "Nữ tử mặc cung trang huyết hồng, mặt che huyết vụ, con gái đại hán, được sai điều tra việc Chi tiên",
+       "hints": [
+        "gọi đại hán là phụ thân đại nhân"
+       ]
+      },
+      {
+       "batch": "1584-1589",
+       "name": "nữ tử huyết quang",
+       "seq": 1584,
+       "description": "Nữ tử mi anh, mặc huyết sắc cung trang, Luyện Hư đỉnh giai, dùng huyết phiến và huyết hồ lô; tự xưng cháu gái Thiết bá phụ, gọi là nha đầu Huyết Anh, là con gái Huyết Tí.",
+       "hints": [
+        "con gái Huyết tí (ái nữ/lệnh ái của Huyết Tí huynh)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c03519",
+     "name": "Huyết Ảnh",
+     "names": [
+      "Huyết Ảnh"
+     ],
+     "aliases": [
+      "Huyết Ảnh tử",
+      "huyết ảnh"
+     ],
+     "n_batches": 1,
+     "first_seq": 2342,
+     "last_seq": 2342,
+     "flags": [
+      "hard_split"
+     ],
+     "samples": [
+      {
+       "batch": "2342-2347",
+       "name": "Huyết Ảnh",
+       "seq": 2342,
+       "description": "Bóng người đỏ như máu, mắt xanh nhạt, đồng ý lấy máu Huyết Hợp ngũ tử; tự xưng Huyết Ảnh tử, công pháp bá đạo.",
+       "hints": [
+        "bóng đỏ như máu",
+        "bay ra từ huyệt động đen"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00558",
+     "name": "Hứa Hỏa",
+     "names": [
+      "Hứa Hỏa"
+     ],
+     "aliases": [
+      "Hỏa thúc"
+     ],
+     "n_batches": 2,
+     "first_seq": 1704,
+     "last_seq": 2200,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1702-1706",
+       "name": "Hứa Hỏa",
+       "seq": 1704,
+       "description": "Thúc tổ Hứa gia, Luyện Hư kỳ (sơ kỳ hoặc trung kỳ; truyện không chỉ rõ ai là ai giữa Hỏa và Nham), dùng hồng quang làm tan băng",
+       "hints": [
+        "thúc tổ",
+        "dùng quầng sáng đỏ sậm"
+       ]
+      },
+      {
+       "batch": "2199-2204",
+       "name": "Hứa Hỏa",
+       "seq": 2200,
+       "description": "Trưởng lão Hứa gia, từng gặp Hàn Lập năm trước",
+       "hints": [
+        "trưởng lão Hứa gia"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c02690",
+     "name": "Hứa Hoả",
+     "names": [
+      "Hứa Hoả"
+     ],
+     "aliases": [
+      "lão giả Hứa Hoả"
+     ],
+     "n_batches": 1,
+     "first_seq": 1708,
+     "last_seq": 1708,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1707-1712",
+       "name": "Hứa Hoả",
+       "seq": 1708,
+       "description": "Tu sĩ Luyện Hư kỳ của Hứa gia, là lão giả, tham gia nghi thức",
+       "hints": [
+        "Luyện Hư kỳ Hứa gia",
+        "lão giả"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c00565",
+     "name": "Ly Hỏa Giao Vương",
+     "names": [
+      "Ly Hỏa Giao Vương",
+      "Ly Hỏa giao vương"
+     ],
+     "aliases": [
+      "Ly Hỏa đạo hữu",
+      "Ly Hỏa Giao Vương"
+     ],
+     "n_batches": 2,
+     "first_seq": 1726,
+     "last_seq": 1733,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1724-1729",
+       "name": "Ly Hỏa Giao Vương",
+       "seq": 1726,
+       "description": "(chỉ được nhắc đến) Đại yêu vương, không có mặt ở Cửu Tiên Sơn, sẽ về ngày Vạn Bảo đại hội khai mạc.",
+       "hints": [
+        "Yêu Vương",
+        "giao tộc"
+       ]
+      },
+      {
+       "batch": "1730-1736",
+       "name": "Ly Hỏa giao vương",
+       "seq": 1733,
+       "description": "Một trong bảy đại Yêu vương",
+       "hints": [
+        "sừng đỏ sẫm"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c02702",
+     "name": "Ly Hoả Giao Vương",
+     "names": [
+      "Ly Hoả Giao Vương"
+     ],
+     "aliases": [],
+     "n_batches": 1,
+     "first_seq": 1718,
+     "last_seq": 1718,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "1718-1723",
+       "name": "Ly Hoả Giao Vương",
+       "seq": 1718,
+       "description": "Yêu vương nghe nói đã đến trước Cửu Tiên Sơn (chỉ được nhắc đến).",
+       "hints": [
+        "một trong thất đại yêu vương (suy ra)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "task": "spelling_variant",
+   "candidates": [
+    {
+     "id": "c01567",
+     "name": "Tôn tiên sứ",
+     "names": [
+      "Tôn tiên sứ"
+     ],
+     "aliases": [
+      "tử y mỹ phụ",
+      "tử phát mỹ phụ",
+      "bổn phu nhân"
+     ],
+     "n_batches": 1,
+     "first_seq": 860,
+     "last_seq": 860,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0858-0862",
+       "name": "Tôn tiên sứ",
+       "seq": 860,
+       "description": "Đại tiên sư nguyên anh hậu kỳ, cùng thánh nữ truy bản thể Hàn Lập.",
+       "hints": [
+        "đi cùng Từ đạo hữu",
+        "cánh tay dài quái dị"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c01570",
+     "name": "Tôn tiên sư",
+     "names": [
+      "Tôn tiên sư"
+     ],
+     "aliases": [
+      "tử phát mỹ phụ",
+      "tử y mỹ phụ"
+     ],
+     "n_batches": 1,
+     "first_seq": 863,
+     "last_seq": 863,
+     "flags": [],
+     "samples": [
+      {
+       "batch": "0863-0867",
+       "name": "Tôn tiên sư",
+       "seq": 863,
+       "description": "Nữ tu Đột Ngột tộc nguyên anh hậu kỳ, đuổi theo một Hàn Lập rồi bị lừa bởi bản sao Ngân Nguyệt",
+       "hints": [
+        "được thánh nữ gọi là Tôn tiên sư"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

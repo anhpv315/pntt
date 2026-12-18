@@ -1,0 +1,451 @@
+{
+ "part": "p2_alias_spelling",
+ "decisions": [
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Lệ Phi Vũ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 642: «Ta năm đó cùng với Lệ Phi Vũ xưng huynh gọi đệ» — Hàn Lập nói về Lệ Phi Vũ như người khác; seq 32: «niên này là Hàn Lập, còn gã còn lại là Lệ Phi Vũ». Hai người riêng, alias chéo là nhiễu."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Viên Khôn"
+   ],
+   "confidence": "high",
+   "evidence": "seq 690: «Viên Khôn là cháu ruột của vị gia chủ Viên gia»; seq 691: «Hàn Lập ... Đem một tia thần thức dính tại người Viên Khôn». Viên Khôn là quản sự thật, Hàn Lập đứng ngoài khống chế."
+  },
+  {
+   "kind": "pseudonym",
+   "name": "Viên sư điệt",
+   "of": "Hàn Lập",
+   "seq_from": 692,
+   "seq_to": 693,
+   "evidence": "seq 692: Hàn Lập mạo nhận thân phận Viên Khôn khi nói chuyện với hai tu sĩ Yểm Nguyệt Tông, bị gọi «Viên sư điệt» — «Hàn Lập trong nháy mắt tạo ra vẻ bi thảm nói» (chương 697 tên «Hóa hình nhập sơn»). Suy luận ngữ cảnh (medium), không gộp với Viên Khôn thật."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Nam Lũng Hầu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 654: «Vãn bối Hàn Lập ra mắt Nam Lũng Hầu!» — hai người gặp nhau, rõ ràng hai nhân vật."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Phong Nhạc"
+   ],
+   "confidence": "high",
+   "evidence": "seq 190: «Phong Nhạc kia đã sớm chết, đôi giày này được lấy từ chân của hắn!» (Hàn Lập nói); seq 199: Hàn Lập «giết Phong Nhạc». Hai người riêng."
+  },
+  {
+   "kind": "split_at",
+   "name": "Phong Nhạc",
+   "from_seq": 850,
+   "confidence": "high",
+   "evidence": "seq 190: «Phong Nhạc kia đã sớm chết» (do Hàn Lập giết, seq 184-199) trong khi seq 851: «tại hạ tên Phong Nhạc, cảm tạ đạo hữu đã cứu mạng» (Phong Nhạc Trúc Cơ, Phùng gia, Hồng Lang bộ). Hai người trùng tên: thẻ seq 184-199 và thẻ seq 850-903 phải tách."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Lâm Hiên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 723: «Lâm Hiên than thở, lắc đầu nói.» rồi «Nghe lời ấy, trong lòng Hàn Lập trầm xuống» — Lâm Hiên là người đối thoại với Hàn Lập, không phải Hàn Lập; tên này có thể là sót tên bản dịch/lỗi nguồn."
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Hàn Lập",
+    "Lâm Hiên"
+   ],
+   "evidence": "seq 1753 (chưa có trong thẻ): «Phệ Linh chân hỏa của hắn ... khiến Lâm Hiên không khỏi buồn bực» — ở đó Lâm Hiên dường như là tên sót chỉ Hàn Lập (Phệ Linh chân hỏa là của Hàn Lập). Nên xem Lâm Hiên là tên lỗi nguồn, không gộp thẻ seq 723."
+  },
+  {
+   "kind": "pseudonym",
+   "name": "Nam Cung Bình",
+   "of": "Nam Cung Uyển",
+   "seq_from": 356,
+   "seq_to": 693,
+   "evidence": "seq 693: «trên đời này cũng không có người nào tên là Nam Cung Bình cả. Căn bản là do thiếp dịch dung cải trang» (Nam Cung Uyển nói). Tên giả/dịch dung của Nam Cung Uyển."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nam Cung Uyển",
+    "Nguyệt tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2387: «đạo lữ song tu Nam Cung Uyển, đồng thời cũng là vị 'Nguyệt Tiên tử' có danh vọng rất lớn trong Nhân tộc»."
+  },
+  {
+   "kind": "split",
+   "from_character": "Văn Tư Nguyệt",
+   "names": [
+    "Nguyệt tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "Nguyệt tiên tử (seq 1666-1676, 2385: Luyện Hư -> Hợp Thể, đệ nhất Nhân tộc) là Nam Cung Uyển (seq 2387), không phải Văn Tư Nguyệt (con gái Văn Tường, đã có chồng con ở seq 1124: «vợ chồng Văn Tư Nguyệt cùng con gái Điền Cầm Nhi»). Tên viết tắt «Tư Nguyệt/Nguyệt đạo hữu» của Văn Tư Nguyệt không được gộp với Nguyệt tiên tử."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Ngân Nguyệt",
+    "Linh Lung"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1021-1022: Linh Lung là hồn mới dung hợp Lung Mộng với nguyên thần Ngân Nguyệt; seq 2186: «hậu bối của Ngao Khiếu tiền bối là Linh Lung tiên tử ... đang cùng bế quan» khớp seq 2297: Ngân Nguyệt là «cháu của Ngao Khiếu». Linh Lung (từ seq 1020 trở đi) = Ngân Nguyệt sau dung hợp. Riêng seq 996 «Lung nhi» là thân phận hợp nhất cũ của hai nửa, không phải một người riêng."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Ngân Nguyệt",
+    "Linh Lung tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2186 (thẻ Lung Mộng): «Linh Lung tiên tử» hậu bối Ngao Khiếu đang bế quan cùng Hàn Lập = Ngân Nguyệt (seq 2297, 2396: bế quan ở Thanh Nguyên Cung). Mẫu seq 2186 nên chuyển về Ngân Nguyệt."
+  },
+  {
+   "kind": "split",
+   "from_character": "Lung Mộng",
+   "names": [
+    "Linh Lung tiên tử"
+   ],
+   "confidence": "low",
+   "evidence": "Chỉ mẫu seq 2186 của thẻ Lung Mộng thuộc Ngân Nguyệt; các mẫu «Linh Lung tiên tử» trong alias (cách Ngân Sí dạ xoa gọi, ~seq 1004) có thể chỉ Lung Mộng nên chỉ tách mẫu seq 2186."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Vân Lộ lão ma",
+    "Cổ lão ma"
+   ],
+   "confidence": "high",
+   "evidence": "seq 728: «một vị lão quái vật họ Cổ ... tự xưng là 'Vân Lộ chân nhân' ... người khác gọi lão là 'Vân Lộ lão ma'»; seq 731: «hắc bào đại hán cũng truyền âm báo cho Cổ lão ma» rồi cùng đoạn «Vân Lộ lão ma cũng mở miệng»."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lâm Ngân Bình",
+    "Thiên Lan thánh nữ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 912: «Lâm đạo hữu thân là Thánh Nữ trong tộc sao lại ... lưu lại Đại Tấn»; seq 910: Hàn Lập nhìn «Thiên Lan thánh nữ» rồi gọi «Lâm đạo hữu»; seq 909: «Thiên Lan Lâm Ngân Bình ra mắt»."
+  },
+  {
+   "kind": "split",
+   "from_character": "Lâm Ngân Bình",
+   "names": [
+    "Lâm Loan",
+    "Lâm Loan tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1976: «tu sĩ Hợp Thể kỳ còn lại của Ỷ Thiên thành, Lâm Loan tiên tử» (Nhân tộc, Linh giới, đi với Ngân Quang tiên tử, seq 1915) khác bối cảnh Lâm Ngân Bình (Nguyên Anh, Thiên Lan thảo nguyên, Đại Tấn, seq 908-976). Không có văn bản nối hai tên."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Linh Lung",
+    "Lung Mộng"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 996: «ta cũng không phải là Linh Lung, mà là Lung Mộng»; «ta và ngươi trước kia hợp nhất tên là Lung nhi» — Lung Mộng là nửa nguyên thần riêng, còn Linh Lung (seq 1020+) là hồn sau dung hợp với Ngân Nguyệt (seq 1021). Tên «Linh Lung» bị dùng cho cả hai nên dễ lẫn."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Thi Hùng",
+    "Hùng Sư",
+    "Vạn Niên Thi Hùng",
+    "Tứ Tán chân nhân"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1008: Tứ Tán chân nhân là hóa thân «hiển nhiên chỉ có Vạn Năm Thi Hùng của Vạn Yêu cốc»; seq 1009/1014/1016 gọi «Thi Hùng»/«Vạn Niên Thi Hùng»; seq 1012: «Hùng sư như thế nào lại đi vào được»."
+  },
+  {
+   "kind": "pseudonym",
+   "name": "Tứ Tán chân nhân",
+   "of": "Thi Hùng",
+   "seq_from": 1004,
+   "seq_to": 1009,
+   "evidence": "seq 1008: «vị này không biết dùng loại bí thuật nào biến thành Tứ Tán chân nhân, lén lút lộ ra một tia thân phận luyện thi»."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Bạch Mộng Hinh",
+    "Bạch Dao Di"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1046: «Các hạ là đường tỷ của Bạch tiên tử?» — «thiếp thân là Bạch Mộng Hinh, là trưởng lão nội cung của Tiểu Cực Cung» (đường tỷ của Bạch Dao Di)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Bạch Dao Di",
+   "names": [
+    "Bạch Quả Nhi",
+    "Bạch Quả nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1715: «nữ đồng Bạch Quả Nhi» (Ngân Hạnh Nhi, seq 1717-1719); sau là đệ tử Hàn Lập (seq 2248). Khác Bạch Dao Di (Nguyên Anh Tiểu Cực Cung, seq 939)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Bạch Dao Di",
+   "names": [
+    "Bạch Vân Hinh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2038-2051: Bạch Vân Hinh «nữ tử tóc tím» của Bạch gia Linh giới, có con gái; khác Bạch Dao Di."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Bạch Dao Di",
+    "Bạch Bích Dao"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1036: Hàn Lập tìm «Bạch Bích Dao tiên tử» ở Tiểu Cực Cung, đệ tử gọi «Bạch sư thúc»; seq 1037: «Bạch tiên tử... Là Bạch Dao Di sư muội sao?» rồi xuất hiện Bạch Dao Di."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Lăng Khiếu Phong",
+    "Ôn Thanh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1114: Ôn Thanh nói «Vị này chính là phu quân Lăng Khiếu Phong» — hai vợ chồng, hai người; cùng là Thiên Tinh Song Thánh."
+  },
+  {
+   "kind": "split",
+   "from_character": "Ôn Thanh",
+   "names": [
+    "Thiên Tinh Song Thánh",
+    "Thiên Tinh song thánh",
+    "Thiên tinh song thánh"
+   ],
+   "confidence": "medium",
+   "evidence": "Tên «Thiên Tinh Song Thánh» chỉ cặp vợ chồng (Ôn Thanh + Lăng Khiếu Phong, seq 1114/1157 «Đôi vợ chồng Nguyên Anh hậu kỳ»), không phải riêng Ôn Thanh; nên là mục nhóm hoặc alias của cả hai."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Ngân Nguyệt",
+    "Yêu Phi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 996: Ngân Nguyệt nói chuyện với đối phương «ta cũng không phải là Linh Lung, mà là Lung Mộng»; seq 1000: «Sau khi nhìn thấy Lung Mộng thì Ngân Nguyệt có chút hoảng hốt». Yêu Phi (Lung Mộng) là người riêng; seq 1050 «Yêu Phi» chỉ nhắc đến nên chưa chắc."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Minh lão quái",
+    "Phỉ Thúy Giao Long"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1257: «sư phụ ngươi ... Minh lão quái» của hán tử họ Ông; seq 1262-1263: Phỉ Thúy Giao Long là sư phụ hán tử họ Ông; seq 1284: Kim đồng tử gọi Giao Long «Minh huynh». Chỉ là medium vì seq 1278 mô tả hoán đổi (Giao ↔ người lùn) rối."
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Minh lão quái",
+    "Phỉ Thúy Tiểu Giao"
+   ],
+   "evidence": "seq 1278: «Minh lão quái, ngươi tự mình xuất thủ sao?» — người lùn hóa thân và Tiểu Giao bị lẫn ai là Minh/Kim; Phỉ Thúy Tiểu Giao có thể là hóa thân Giao Long = Minh lão quái."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hải Đại Thiếu",
+    "Hải Nguyệt Thiên",
+    "Nguyệt Thiên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1731: «Sư tôn gọi ta là Hải Nguyệt Thiên là được, danh xưng Hải Đại Thiếu chỉ là lời nói đùa của bằng hữu» — «Về sau kêu ngươi là Nguyệt Thiên»."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiêu Minh",
+    "Tiêu lão quái"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2335: «Tiêu Minh, cuối cùng thì ngươi cũng chịu xuất hiện» rồi «Tiêu lão quái, ngươi muốn giải thích cái gì?» — người đeo mặt nạ trả lời «Tiêu mỗ»; seq 2347: Tiêu lão quái tọa trấn Huyết Hạc thành."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hải Đại Thiếu",
+    "Hải Đại Thiểu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2396: «Hải Đại Thiểu vị này đệ tử thân truyền» tự xưng «Nguyệt thiên bái kiến sư mẫu»; seq 2397: «Tất cả mọi chuyện trên đảo vẫn giao cho Hải Đại Thiếu xử lý» (cùng người, lỗi gõ Thiếu/Thiểu)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hải Đại Thiếu",
+    "Cổ Nguyệt Thiên"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2396: Nam Cung Uyển nói «Ngươi chính là Cổ Nguyệt Thiên» với đệ tử Hải Đại Thiểu — «Cổ» có thể là lỗi dịch của «Hải»."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tân Như Âm",
+    "Tần Như Âm"
+   ],
+   "confidence": "high",
+   "evidence": "seq 352: Hàn Lập hứa với «Tân cô nương» diệt tộc Phó gia; seq 627: «Năm đó hắn đã đáp ứng khẩn cầu của Tần Như Âm» (diệt Phó gia). Lỗi gõ Tân/Tần."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Liễu Ngọc",
+    "Liểu Ngọc"
+   ],
+   "confidence": "high",
+   "evidence": "seq 649: Hàn Lập hỏi Liễu Ngọc về mấy con Lục Dực Sương Công; seq 760: «Lục Dực Sương Công ... lúc mới vừa được Liểu Ngọc giao cho». Lỗi gõ."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Trần Xảo Thiến",
+    "Trần Xảo Thiên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 766: «Vãn bối là Hoàng Phong Cốc Trần Xảo Thiên» — anh của Trần Xảo Thiến; seq 767: Trần Xảo Thiên nói chuyện về «Trần Xảo Thiến năm đó». Hai người, không phải lỗi gõ."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Từ tiên sư",
+    "Tú tiên sư"
+   ],
+   "confidence": "high",
+   "evidence": "seq 848: «Tú tiên sư» là nữ cung trang («Cung trang nữ tử cười lạnh», Kết Đan kỳ) — khác Từ tiên sư (nam, Nguyên Anh hậu kỳ Thiên Lan tộc, seq 909). Họ Tú/Từ khác nhau."
+  },
+  {
+   "kind": "split_at",
+   "name": "Chu Nho",
+   "from_seq": 1387,
+   "confidence": "high",
+   "evidence": "seq 89-130: Chu Nho tu tiên giả bị Hàn Lập giết («Đó không phải là chỗ xuất thân theo lời của Chu Nho đã bị hắn giết chết sao?» seq 130); seq 1387: «Chu Nho ngay cả mí mắt cũng không chớp» đứng đối đầu đám Hàn Lập Luyện Hư — người khác trùng tên."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Minh Nhi",
+    "Minh Nhị"
+   ],
+   "confidence": "high",
+   "evidence": "seq 286: «Minh nhi, đến gặp các vị thế bá» (Hinh Vương gọi con); seq 2227: «Lúc này Minh Nhị ta sẽ đến gặp gỡ» sau «đánh bại được Minh Nhất» — Minh Nhị là một trong bộ ba Minh Nhất/Nhị/Tam, không liên quan Minh nhi."
+  },
+  {
+   "kind": "split_at",
+   "name": "Phong Nhạc",
+   "from_seq": 850,
+   "confidence": "high",
+   "evidence": "Xem mục Hàn Lập/Phong Nhạc: seq 190 «Phong Nhạc kia đã sớm chết» vs seq 851 «tại hạ tên Phong Nhạc». Thẻ seq 184-199 (cuồng nhân, chết) và thẻ seq 850-903 (Phùng gia, Trúc Cơ) là hai người."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Yến Vũ",
+    "Yên Vũ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 254: Yến Vũ Trúc Cơ theo đuổi Huyên Nhi; seq 2366: «Yên Vũ đạo hữu vậy mà vẫn lạc» — Đại Thừa của Thương Minh (Yên Vũ chân nhân). Khác nhân vật dù tên gần giống."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Trác Hữu sứ",
+    "Trác hữu sử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 422: «đệ tử thân truyền của Trác hữu sử Diệu Âm môn» (sư phụ Tư Nguyệt); seq 424/526: «Trác Hữu sứ»/«Trác hữu sứ» cùng là sư phụ Văn Tư Nguyệt. Lỗi gõ sử/sứ."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Minh Hĩnh",
+    "Minh Hình"
+   ],
+   "confidence": "high",
+   "evidence": "seq 831: «Minh Hình đạo hữu của Cổ Kiếm Môn» rồi seq 832: «Tiểu nữ tử chính là Minh Hĩnh» (Cổ Kiếm Môn)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Minh Hĩnh",
+    "Minh Hinh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1131: «nữ tu của Cổ Kiếm Viện ... tên gọi là Minh Hinh» từng ra mắt Hàn Lập năm đó — cùng sư môn Cổ Kiếm, nữ Nguyên Anh; khớp Minh Hĩnh (nữ Nguyên Anh Cổ Kiếm Môn, seq 832-835), chưa có câu nối tuyệt đối."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Phú lão",
+    "Phù lão"
+   ],
+   "confidence": "medium",
+   "evidence": "Phú lão (seq 905-923): lão giả mặt đỏ, Nguyên Anh trung kỳ, chủ khối Lôi Linh thạch; Phù lão (seq 1210, 1537): «lão giả áo bào trắng», đệ tử Phù gia, dùng Huyền Thiên Kim Châm; họ Phú/Phù khác nhau và ngoại hình khác. Medium vì không có câu nói rõ."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyết Anh",
+    "nữ tử huyết quang"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1586: «Nha đầu Huyết Anh kia, Chi tiên kia có phải là rơi vào tay ngươi?» nói với «cung trang nữ tử» huyết sắc; seq 1558: «Huyết Anh, ngươi đứng lên đi» (con gái đại hán, cung trang huyết hồng)."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Huyết Anh",
+    "Huyết Ảnh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2342: «một bóng người màu đỏ như máu ... huyết ảnh» mắt xanh nhạt, tự xưng Huyết Ảnh tử — thực thể bóng huyết, khác Huyết Anh (nữ cung trang, seq 1558)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hứa Hỏa",
+    "Hứa Hoả"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1704: «Bọn vãn bối là Hứa Hỏa cùng Hứa Nham»; seq 1708: «Trong số đó có cả Hứa Nham, Hứa Hoả hai người». Cùng cặp Hứa Hỏa/Hứa Nham, lỗi dấu."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Ly Hỏa Giao Vương",
+    "Ly Hoả Giao Vương"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1718: «Ly Hoả Giao Vương cùng với Hắc Phượng Yêu Vương cũng đều đã tới trước Cửu Tiên Sơn»; seq 1726: «Hắc Phong Vương và Ly Hỏa Giao Vương» cùng ngữ cảnh Vạn Bảo đại hội. Biến thể dấu hỏi/ngã."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tôn tiên sứ",
+    "Tôn tiên sư"
+   ],
+   "confidence": "high",
+   "evidence": "seq 862: «Tôn đạo hữu» đuổi theo cùng thánh thú; seq 863: «Tôn tiên sư cứ việc yên tâm» (nói với tử phát mỹ phụ); alias chung «tử y/tử phát mỹ phụ», cùng nhóm Thiên Lan thánh nữ. Lỗi sứ/sư."
+  }
+ ]
+}

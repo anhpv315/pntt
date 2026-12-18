@@ -4,23 +4,28 @@
 project: pntt
 updated: 2026-12-18
 branch: main
-task: Nạp chương mất và bổ sung nguồn ngoài (in 2247, 2285, 2427, 2144, 15, 1229, 2223, 2225), ghi số gốc
+task: Pha 2 — hợp nhất dữ liệu và nạp SQLite (B0-B8)
 state: DONE
-stopped_at: Đã nạp, bổ sung và ghi goc_numbers; 407/407 lô, 0 lỗi nghiêm trọng; G-048 đóng; kế hoạch Pha 2 B0-B6 đã lập (mục bên dưới), chưa bắt đầu
+stopped_at: Xong B0-B8: data/pntt.db có bảng arcs (10 arc), data/viz/ có 7 file JSON cho 5 góc nhìn; B6 0 lỗi
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-18-insert-missing-chapters.md
+changelog: agent-logs/changelogs/2026-12-18-pha2-b7-b8.md
 <!-- STATUS:END -->
 
-### 📋 2026-12-18 — Kế hoạch Pha 2 (chưa bắt đầu)
+### ✅ 2026-12-18 — Pha 2
 Quy mô vào: 3.785 tên nhân vật, 1.861 địa danh, 942 thế lực, 4.521 vật phẩm, 1.575 công pháp/thần thông, 1.487 sinh vật, 323 cảnh giới, 3.175 sự kiện, 10.946 state_changes, 3.495 quan hệ, 2.118 mạch truyện.
-- [ ] B0 chuẩn bị: lọc `skip_seq`, gán `read_order` theo `inserted_chapters.after_seq` (2440 sau 2240, 2441 sau 2277, 2442 sau 2419), gắn số gốc từ `goc_map.json` → `data/pha2/chapters_ordered.json`.
-- [ ] B1 SQLite `data/pntt.db`: bảng chapters + FTS5.
-- [ ] B2 thang cảnh giới (323 tên → `rank`).
-- [ ] B3 hợp nhất nhân vật: tự động chắc chắn (trùng chuẩn hoá, aliases) → chỉ báo (`identity_hints`, links/conflicts) → mơ hồ giữ nguyên; nhóm mơ hồ ⏸ chờ user chọn cách duyệt (tự duyệt / subagent Sonnet / chỉ gộp chắc chắn).
-- [ ] B4 hợp nhất địa danh (cây parent), thế lực, vật phẩm, công pháp, sinh vật; chuẩn hoá Tử Sắc/Ngũ Sắc Khổng Tước; bản đồ Khấp Linh.
-- [ ] B5 nạp relations, events (nối ranh giới lô), state_changes (giữ quote), plot_threads.
-- [ ] B6 nghiệm thu: truy vấn mẫu, chống spoiler `read_order ≤ N`, cập nhật log.
+Ý tưởng visualization (5 góc nhìn, mockup dữ liệu giả định): canvas https://claude.ai/artifact/Df1d1qqoptAKL1rQeTop4q — B7/B8 phục vụ phần này.
+- [x] B0 `tools/pha2_b0_chapters.py` → `data/pha2/chapters_ordered.json`: 2.377 chương, số gốc phủ 1-2446, không đi lùi.
+- [x] B1 `tools/pha2_b1_db.py` → `data/pntt.db` (không commit, có `.gitignore`): `chapters`, `chapter_goc`, FTS5 có dấu + không dấu (`fold()`: bỏ dấu, đ→d).
+- [x] B2 `tools/pha2_b2_realms.py` → bảng `realms`, `realm_alias` (+ `data/pha2/realm_aliases.json`): 88,4% lượt nhận diện, cột `reliable` loại giả/phong ấn/phân thân/sắp đột phá/tin đồn.
+- [x] B3 `tools/pha2_b3_characters.py`: 6.671 mục → 3.633 nhân vật (970 tên riêng, 2.663 cách gọi chung theo cảnh). User chọn duyệt ngay bằng subagent: `pntt-audit` B3, 5 agent Sonnet (`tools/pha2_b3_tasks.py` → `data/audit/b3/`), gộp bằng `tools/pha2_b3_merge_results.py` → `data/audit/char_merges.json` (204 quyết định; áp dụng high/medium; 1 mâu thuẫn bỏ merge).
+- [x] B4 `tools/pha2_b4_entities.py` → bảng `entities` (8.708: 1.541 địa danh, 740 thế lực, 3.900 vật phẩm, 1.278 công pháp, 1.249 sinh vật); cây địa danh 1.074 có parent, 951 biết giới; 32 loại vật phẩm hàng hoá cờ `generic`.
+- [x] B5 `tools/pha2_b5_facts.py`: relations (nhóm su/than/dong/thu/member/owner/other), events (+311 nhóm nối ranh giới lô), state_changes (gắn realm, value_id, audit death_wrong), plot_threads, concepts, chapter_summaries. Nối tên→id ≥97%.
+- [x] B6 `tools/pha2_b6_check.py`: 0 lỗi toàn vẹn; truy vấn mẫu, chống spoiler theo số gốc chạy đúng.
+- Chạy lại toàn bộ: B0 → B1 → B2 → B3 → B4 → B5 → B6 → B8 → B7 (B3 trước B4 vì B4 đọc tên nhân vật). Dùng `python` (không phải `python3`) + `PYTHONIOENCODING=utf-8`.
+- [x] B7 `tools/pha2_b7_export.py` → `data/viz/` (không commit): meta, journey, characters, relations, events, items, entities; mọi bản ghi có `ch` = số gốc. Hạn chế: G-052.
+- [x] B8 `tools/pha2_b8_arcs.py` + `data/pha2/arcs.json` (định nghĩa tay) → bảng `arcs` 10 arc + `chapters.arc_id`: Thất Huyền Môn 1-146, Hoàng Phong Cốc -349, Loạn Tinh Hải -593, Lạc Vân Tông -898, Đại Tấn và phi thăng -1261, Thiên Uyên Thành -1420, Các đại lục Linh giới -1749, Hợp Thể và Ma kiếp -2010, Ma giới -2142, Đại Thừa và phi thăng -2446.
+- Tồn đọng sau Pha 2 (kiểm tra 2026-12-18): (1) lọc rác diễn đàn trong `chapters.text` ở B1 (G-006, G-022); (2) có thể dời arc cuối theo Quyển 11 = gốc 2176 (G-052); (3) chuẩn hoá địa danh/vật phẩm, phân lại quan hệ "khác", duyệt `death_ch` (G-051, G-052); (4) đóng các gap Pha 2 đã xử lý nhưng còn mở: G-002, G-036, G-041, G-043, G-044, G-045, G-047, phần nhân vật của G-011/G-018.
 
 ### ✅ 2026-12-18 — Bổ sung nguồn ngoài: in 15, 1229, 2223, 2225 (+ số gốc)
 - Ghi `goc_numbers` vào overrides.json; G-048 đóng. Pha 1 + bổ sung nguồn hoàn tất, sẵn sàng Pha 2.

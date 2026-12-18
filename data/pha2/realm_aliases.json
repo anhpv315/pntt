@@ -1,0 +1,6963 @@
+{
+ "_doc": "B2: chuỗi cảnh giới -> realm_id/stage/flags. unmapped: chưa nhận diện.",
+ "scale": [
+  {
+   "id": "pham",
+   "path": "tu tiên",
+   "name": "Phàm nhân",
+   "rank": 0,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "luyen_khi",
+   "path": "tu tiên",
+   "name": "Luyện Khí",
+   "rank": 1,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "truc_co",
+   "path": "tu tiên",
+   "name": "Trúc Cơ",
+   "rank": 2,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "ket_dan",
+   "path": "tu tiên",
+   "name": "Kết Đan",
+   "rank": 3,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "nguyen_anh",
+   "path": "tu tiên",
+   "name": "Nguyên Anh",
+   "rank": 4,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "hoa_than",
+   "path": "tu tiên",
+   "name": "Hóa Thần",
+   "rank": 5,
+   "world": "Nhân giới"
+  },
+  {
+   "id": "luyen_hu",
+   "path": "tu tiên",
+   "name": "Luyện Hư",
+   "rank": 6,
+   "world": "Linh giới"
+  },
+  {
+   "id": "hop_the",
+   "path": "tu tiên",
+   "name": "Hợp Thể",
+   "rank": 7,
+   "world": "Linh giới"
+  },
+  {
+   "id": "dai_thua",
+   "path": "tu tiên",
+   "name": "Đại Thừa",
+   "rank": 8,
+   "world": "Linh giới"
+  },
+  {
+   "id": "do_kiep",
+   "path": "tu tiên",
+   "name": "Độ Kiếp",
+   "rank": 9,
+   "world": "Linh giới"
+  },
+  {
+   "id": "chan_tien",
+   "path": "tu tiên",
+   "name": "Chân Tiên",
+   "rank": 10,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "huyen_tien",
+   "path": "tu tiên",
+   "name": "Huyền Tiên",
+   "rank": 11,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "kim_tien",
+   "path": "tu tiên",
+   "name": "Kim Tiên",
+   "rank": 12,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "thai_at",
+   "path": "tu tiên",
+   "name": "Thái Ất",
+   "rank": 13,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "dai_la",
+   "path": "tu tiên",
+   "name": "Đại La",
+   "rank": 14,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "tien_nhan",
+   "path": "tu tiên",
+   "name": "Tiên nhân (chung)",
+   "rank": 10,
+   "world": "Tiên giới"
+  },
+  {
+   "id": "nguy_tien",
+   "path": "tu tiên",
+   "name": "Ngụy Tiên",
+   "rank": 9,
+   "world": "Linh giới"
+  },
+  {
+   "id": "ma_tuong",
+   "path": "ma tộc",
+   "name": "Ma tướng",
+   "rank": 1,
+   "world": "Ma giới"
+  },
+  {
+   "id": "ma_soai",
+   "path": "ma tộc",
+   "name": "Ma soái",
+   "rank": 2,
+   "world": "Ma giới"
+  },
+  {
+   "id": "ma_vuong",
+   "path": "ma tộc",
+   "name": "Ma vương",
+   "rank": 3,
+   "world": "Ma giới"
+  },
+  {
+   "id": "ma_ton",
+   "path": "ma tộc",
+   "name": "Ma tôn",
+   "rank": 4,
+   "world": "Ma giới"
+  },
+  {
+   "id": "thanh_to",
+   "path": "ma tộc",
+   "name": "Thánh Tổ",
+   "rank": 5,
+   "world": "Ma giới"
+  },
+  {
+   "id": "thuong_toc",
+   "path": "linh tộc",
+   "name": "Thượng tộc (giai)",
+   "rank": 1,
+   "world": "Linh giới"
+  },
+  {
+   "id": "thanh_giai",
+   "path": "linh tộc",
+   "name": "Thánh giai",
+   "rank": 2,
+   "world": "Linh giới"
+  },
+  {
+   "id": "linh_tuong",
+   "path": "linh binh",
+   "name": "Linh Tướng",
+   "rank": 1,
+   "world": "Linh giới"
+  },
+  {
+   "id": "linh_suat",
+   "path": "linh binh",
+   "name": "Linh Suất",
+   "rank": 2,
+   "world": "Linh giới"
+  },
+  {
+   "id": "luyen_the",
+   "path": "luyện thể",
+   "name": "Luyện thể",
+   "rank": 1,
+   "world": ""
+  },
+  {
+   "id": "chan_linh",
+   "path": "huyết mạch",
+   "name": "Chân Linh",
+   "rank": 3,
+   "world": ""
+  },
+  {
+   "id": "thanh_linh",
+   "path": "huyết mạch",
+   "name": "Thánh Linh",
+   "rank": 2,
+   "world": ""
+  },
+  {
+   "id": "huyen_linh",
+   "path": "huyết mạch",
+   "name": "Huyền Linh",
+   "rank": 1,
+   "world": ""
+  },
+  {
+   "id": "yeu_cap",
+   "path": "yêu thú",
+   "name": "Yêu thú (cấp)",
+   "rank": 1,
+   "world": ""
+  },
+  {
+   "id": "yeu_vuong",
+   "path": "yêu thú",
+   "name": "Yêu vương",
+   "rank": 2,
+   "world": ""
+  },
+  {
+   "id": "hoa_hinh",
+   "path": "yêu thú",
+   "name": "Hóa Hình",
+   "rank": 1,
+   "world": ""
+  }
+ ],
+ "aliases": {
+  "Trúc Cơ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 26
+  },
+  "Trường Xuân công tầng thứ bảy, chưa Trúc Cơ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện thành mười tầng công pháp, chưa uống Trúc cơ đan": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng thứ tám (công pháp mộc thuộc tính)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng thứ",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng thứ chín (kẹt bình cảnh)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng thứ",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng thứ tám đại viên mãn": {
+   "realm_id": "luyen_khi",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 27
+  },
+  "Trúc cơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 28
+  },
+  "Kết đan kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 36
+  },
+  "Nguyên Anh kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 71
+  },
+  "Nguyên anh": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 10
+  },
+  "Trúc cơ kỳ hậu kỳ": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng chín (ngụy linh căn tứ thuộc tính)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng chín",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng chín (bị đệ tử khác nhìn ra)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng chín",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng chín": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng chín",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Trúc Cơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 68
+  },
+  "ít nhất Trúc Cơ kỳ (Thiên nhãn thuật không nhìn ra)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "min"
+   ],
+   "count": 1
+  },
+  "Luyện khí kỳ đỉnh phong (dùng Trúc Cơ đan vẫn không Trúc Cơ được)": {
+   "realm_id": "luyen_khi",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện Khí kỳ": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 39
+  },
+  "Trúc Cơ trung kỳ": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 18
+  },
+  "Kết Đan kỳ (được đệ tử gọi sư tổ, nghi ngờ)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết đan kỳ (pháp lực chỉ đỉnh Luyện khí)": {
+   "realm_id": "ket_dan",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện khí tầng mười một": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên anh kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 7
+  },
+  "tầng mười ba rồi Trúc cơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng mười hai": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng mười": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng sáu bảy": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng sáu",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc cơ kỳ (một người Trúc Cơ trung kỳ)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 50
+  },
+  "Luyện khí kỳ cấp mười trở lại": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 82
+  },
+  "Trúc Cơ kỳ, Đại Diễn quyết tầng thứ ba": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan kỳ, công pháp Lôi thuộc tính": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 8
+  },
+  "Trúc cơ (nhờ ba viên Trúc cơ đan)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc cơ (mới Trúc cơ không lâu)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "gần Trúc cơ trung kỳ, kẹt một tầng": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Trúc Cơ sơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 7
+  },
+  "Luyện Khí Kỳ": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 14
+  },
+  "Trúc Cơ Kỳ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 25
+  },
+  "Kết Đan Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 44
+  },
+  "Luyện Khí": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 9
+  },
+  "Trúc Cơ (tiền trung kỳ)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ tầng năm": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ kỳ (bị Tề Vân Tiêu nhận ra)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "phàm nhân (giả)": {
+   "realm_id": "pham",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 4
+  },
+  "Luyện khí kỳ tầng năm, sáu": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng năm": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ kỳ (bị Thanh bào lão giả đoán ra)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ tầng sáu (Liệt dương quyết)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng sáu",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ tầng sáu": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng sáu",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng 11": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 11",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ trung kỳ (bị Huyết Thị nhận ra)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ sơ kỳ (gần trung kỳ)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Trúc Cơ trung kỳ (đang muốn đột phá)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ kỳ hậu kỳ": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ hậu kỳ": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 9
+  },
+  "Luyện Khí tầng 5-6": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 5",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "tự nhận trước là Trúc Cơ kỳ, giờ Luyện Khí (tự nói)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện Khí kỳ (do đoạt xá, tu vi tụt)": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "trước kia là Kết Đan kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ tầng năm, tầng sáu (hiện tại)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ tầng năm, tầng sáu": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu thú bậc một cấp thấp (Luyện Khí kỳ tầng ba, tầng bốn)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện khí tầng ba bốn": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng ba",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc cơ trung kỳ": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Kết đan kỳ nhưng hao tổn, mất hơn mười năm khổ tu": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng năm": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng năm",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ vài tầng": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Giả Đan": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 3
+  },
+  "Luyện khí tầng chín": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng chín",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Trúc cơ đỉnh phong": {
+   "realm_id": "truc_co",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Trúc cơ hậu kỳ": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Luyện khí tầng tám": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng tám",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc cơ trung kỳ (sau tán công)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí tầng tám chín (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng tám",
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Trúc cơ đỉnh phong (Giả Đan)": {
+   "realm_id": "truc_co",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "disguise",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Kết Đan sơ kỳ (Sát Đan)": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết đan sơ kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "kết đan thất bại, vẫn Trúc Cơ hậu kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 39
+  },
+  "Hóa Thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 71
+  },
+  "yêu thú đỉnh cấp hàng đầu": {
+   "realm_id": "yeu_cap",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ Kỳ (giả)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 4
+  },
+  "Luyện Khí Kỳ (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Trúc cơ sơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Trúc cơ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "yêu thú cấp bốn đỉnh phong": {
+   "realm_id": "yeu_cap",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan hậu kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 16
+  },
+  "Kết Đan sơ kỳ (thân ngoại hóa thân, bị Tử Linh nhận ra)": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "phàm nhân không pháp lực (giả)": {
+   "realm_id": "pham",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Kết Đan sơ kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 25
+  },
+  "Kết Đan trung kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 15
+  },
+  "vượt Kết Đan sơ kỳ sau khi bị phụ thân": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tán Nguyên Anh, tu Huyền hồn thân thể": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 100
+  },
+  "Kết Đan hậu kỳ cao lắm (Hàn Lập đoán)": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết đan hậu kỳ (bề ngoài), chiến lực gần Nguyên Anh": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise",
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh kỳ (Hàn Lập đoán)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "đã tu thành Nguyên Anh (trong lần đến trước)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh sơ kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 35
+  },
+  "Nguyên Anh trung kỳ (Hàn Lập đoán)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết đan": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Kết Đan sơ kỳ (sắp lên trung kỳ)": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên anh trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "Nguyên Anh xuất khiếu (Nguyên Anh trung kỳ), dùng Thiên La chân lôi": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh xuất khiếu cầm tiểu thuẫn": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tu vi tụt, chưa khôi phục Nguyên Anh kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh kỳ (thời trước)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan sơ kỳ (tu Thất Sát quyết)": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ hậu kỳ, sắp tới giả đan": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Trúc Cơ hậu kỳ (giả)": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Kết Đan kỳ (lộ cho Thốn Kim Các, dưới dạng trung niên ốm yếu họ Khúc)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Yêu thú cấp tám": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Yêu thú cấp chín": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "đang độ Hóa Hình Lôi Kiếp để lên cấp tám": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu thú cấp tám, đối địch cấp chín không hạ phong": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Trung Kỳ, gặp bình cảnh gần Hậu Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "gần cảnh giới Kết Đan (giả đan)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "near"
+   ],
+   "count": 1
+  },
+  "Kết Đan Sơ Kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Kết Đan Trung Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Trúc Cơ Hậu Kỳ": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "hóa hình, cấp tám": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên Anh sơ kỳ (Hàn Lập đoán)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan hậu kỳ (thu liễm khí tức giấu Diệu Hạc)": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Kết Đan Hậu Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 8
+  },
+  "Kết Đan Sơ Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "mất pháp lực và thần thức như phàm nhân": {
+   "realm_id": "pham",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "mất pháp lực, như phàm nhân": {
+   "realm_id": "pham",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "Hóa Thần Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 41
+  },
+  "Kết Đan Kỳ (nói rõ với Mai Ngưng)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Kỳ (che giấu)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Hóa Hình Kỳ": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "kim đan vỡ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "bắt đầu tu Âm dương luân hồi quyết cùng Nghiên Lệ, mong trở lại Kết Đan Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "kim đan đã vỡ, không tu luyện được": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Hậu Kỳ đỉnh, gần ngưng Nguyên Anh": {
+   "realm_id": "ket_dan",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Kết Đan (mới kết đan)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ Trung Kỳ": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "Luyện Khí tầng mười (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Kết Đan Hậu Kỳ đỉnh": {
+   "realm_id": "ket_dan",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí tầng mười (có hàn khí lạ)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Khí kỳ (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "yêu thú cấp thấp": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hóa hình thất cấp (do thi tiêu tiếp tu vi)": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 63
+  },
+  "Luyện khí kỳ tầng mười (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng mười",
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "yêu thú cấp thấp (cấp một, thân Yêu hồ)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Hậu Kỳ (khí linh)": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Sơ Kỳ (ước chừng)": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Sơ Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 16
+  },
+  "Kết Đan (giả anh)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "giả anh (Kết Đan)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "nguyên anh ngưng thể thành công, tâm thần sơ bộ hợp nhất": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "nguyên anh vừa kết": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ (giả)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh Trung Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 12
+  },
+  "Nguyên Anh Sơ Kỳ (theo nhận định của Nam Lũng Hầu)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Kỳ (mới tiến cấp)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Kỳ (mới tu thành)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Sơ Kỳ đỉnh cấp, sắp đột phá Trung Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 72
+  },
+  "Nguyên Anh (bị nhóm Lôi Vạn Hạc nhận ra)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh (kết trong ba trăm năm)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh (nguyên anh cũng bị diệt)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Hậu Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 13
+  },
+  "giả đan": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 3
+  },
+  "Trúc Cơ kỳ đỉnh phong": {
+   "realm_id": "truc_co",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên Anh hậu kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 79
+  },
+  "Nguyên Anh sơ kỳ (do pháp sĩ nhận định)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Trung Kỳ (ba bốn trăm năm chưa đột phá hậu kỳ)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Hậu Kỳ (mới vào vài năm)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Sơ Kỳ đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "bị Mộ Lan nhận là Nguyên Anh Trung Kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đỉnh Nguyên Anh Sơ Kỳ (nửa giao)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Trung Kỳ (Hàn Lập đoán qua thần thức)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Sơ Kỳ (bị Hắc bào thanh niên nói thẳng)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "nguyên anh thứ nhất đã ngưng cố, bắt đầu luyện đệ nhị nguyên anh": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan Sơ Kỳ (gần đỉnh)": {
+   "realm_id": "ket_dan",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh Sơ Kỳ (Ngũ Hành Linh Anh)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đệ nhị Nguyên Anh (Mộc Linh Anh) đã đồng hóa bảy tám phần": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh kỳ (cùng năm tu sĩ lục bào)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chưa đột phá, có hy vọng lên Nguyên Anh trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "có thể lên Kết Đan trung kỳ sau vài năm đả tọa": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "mất tối thiểu một phần ba tu vi do Giải Thể Hóa Hình": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tạm lên gần Nguyên Anh trung kỳ nhờ Hàng Linh Phù": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh sơ kỳ đỉnh cấp (tạm, nhờ Hàng Linh Phù)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Giả Đan Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Trúc Cơ trung kỳ đỉnh phong": {
+   "realm_id": "truc_co",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chuyển tu Điên Phượng Bồi Nguyên Công sau khi Kết đan (đồng ý)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Trung Kỳ (bị trưởng lão Bách Xảo Viện nhận ra)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Kỳ (đã tiến giai năm sáu mươi năm)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Hậu Kỳ (Kim lão quái cảm ứng)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hai Nguyên anh, Nguyên anh thứ hai đại thành": {
+   "realm_id": "nguyen_anh",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "một Nguyên anh": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tu vi bị phong ấn, tương đương Trúc Cơ (trung kỳ)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "sealed",
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Trúc cơ kỳ (giả)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "tương đương Trúc Cơ trung kỳ (bị phong ấn)": {
+   "realm_id": "truc_co",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "sealed",
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Trúc cơ kỳ (bị phong ấn)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "trúc cơ kì": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "kết đan kì": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "nguyên anh kì": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "trúc cơ kì (giả)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "nguyên anh": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 6
+  },
+  "luyện khí kỳ": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "trúc cơ kỳ": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "nguyên anh trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "luyện khí kỳ tầng 2-3": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 2",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện khí tầng bốn": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng bốn",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện khí tầng ba": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng ba",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ (đã tụt)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "hóa thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên anh trung kỳ (hiện)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc cơ kỳ (vỏ ngoài)": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "kết đan sơ kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện khí kỳ ba bốn tầng (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "kết đan sơ kì": {
+   "realm_id": "ket_dan",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "trúc cơ hậu kì": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "trúc cơ sơ kì": {
+   "realm_id": "truc_co",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "kết đan kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "nguyên anh kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "giả luyện khí tầng 3-4": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 3",
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "luyện khí kỳ tầng 3-4 (giả)": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 3",
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "luyện khí kỳ tầng 10": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 10",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên anh kỳ (lộ khi bẫy chim)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên anh hậu kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 10
+  },
+  "kết đan kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Luyện khí kỳ tầng 5": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 5",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ tầng 7": {
+   "realm_id": "luyen_khi",
+   "stage": "tầng 7",
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "nguyên anh hậu kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ đỉnh giai": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ (đỉnh giai)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hoá Thần Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "yêu thú cấp tám": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Kết Đan kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 3
+  },
+  "Kết đan hậu kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện khí kỳ (giả), thực lực thật không rõ, nghi Hóa Thần kỳ": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "multi"
+   ],
+   "count": 1
+  },
+  "thất cấp / bát cấp / cửu cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (suy đoán của Khô Trúc lão nhân)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thất cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [],
+   "count": 2
+  },
+  "tạm thời Nguyên Anh trung kỳ đỉnh phong nhờ Hàng Linh Phù": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đang tiến giai hướng Kim Thân Nguyệt Thi, thần thông tương đương Nguyên Anh hậu kỳ trở lên": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "min",
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Nguyên anh trung kì": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa thần kì": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên anh hậu kì": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần kỳ (ghi chú của người dịch)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ đỉnh giai (tạm thời, sau biến hình)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tương đương Nguyên Anh hậu kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "yêu thú cấp mười (Huyền Nham Quy)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 17
+  },
+  "Luyện Hư kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 64
+  },
+  "Thập cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 3
+  },
+  "thập cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 8
+  },
+  "thất cấp linh cầm": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 16
+  },
+  "Hóa Thần sơ kỳ (bị đình trệ)": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần kỳ hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hiện nguyên hình Ngân Lang hai đầu, thân thể yêu lang Hóa Thần kỳ hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (bị hạn chế do công pháp ẩn nặc)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đỉnh phong Nguyên Anh trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu thú cấp mười": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Hóa Thần hậu kỳ (theo ma tượng)": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư sơ kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 15
+  },
+  "Hóa Thần Hậu Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 8
+  },
+  "Hóa Thần Sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên Anh trung kỳ, pháp lực tăng mạnh, nguyên anh lớn thêm nửa tấc": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ đỉnh phong, nửa bước Hóa Thần": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Hóa Hình": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 12
+  },
+  "bát cấp (Hóa Hình)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ (gần đỉnh phong)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Kim Đan kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "thất cấp yêu thú (hóa hình)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "đang đột phá Hóa Thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh kỳ, bình cảnh Hóa Thần": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Thập cấp yêu thú (Băng phượng)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 1
+  },
+  "Thập cấp yêu thú (phân thân hóa đồng tử)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "đột phá Hóa Thần thất bại, nguyên khí phản phệ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (đột phá Hóa Thần thất bại)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "yêu thú cấp sáu/bảy/tám/chín/mười": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Hình kỳ, cửu cấp cao giai yêu thú (mới đột phá)": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Hình kỳ, bát cấp yêu thú": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "thập cấp yêu thú hóa người": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 1
+  },
+  "thập cấp": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên anh hậu kỳ (quỷ tu đỉnh cao)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thập cấp, áp chế tu vi chuẩn Hóa Thần kỳ": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên anh trung kỳ, thần thông không thua đại tu sĩ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa hình yêu thú": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh kỳ (sơ kỳ)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (thập cấp Băng phượng, chuẩn Hóa Thần)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Kết Đan trung kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "lục cấp": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 6,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan hậu kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh (bị đoán là trung kỳ)": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thập cấp đại thành yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": 10,
+   "flags": [],
+   "count": 2
+  },
+  "bát cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [],
+   "count": 5
+  },
+  "lục cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 6,
+   "flags": [],
+   "count": 1
+  },
+  "thập cấp yêu tu": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên anh sơ kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kim Đan": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 9
+  },
+  "bát cấp yêu thú, chưa độ Lôi kiếp hóa hình": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Trúc Cơ Sơ Kỳ": {
+   "realm_id": "truc_co",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan trung kỳ (đã tới bình cảnh)": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh sơ kỳ (tới bình cảnh)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (Đại tu sĩ) - tam nữ Mộ Phái Linh phát hiện": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan trung kỳ (đỉnh phong)": {
+   "realm_id": "ket_dan",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "bát cấp yêu thú (độ hóa hình lôi kiếp)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "bát cấp Hóa Hình": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "thất cấp yêu thú đại thành": {
+   "realm_id": "yeu_cap",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": 7,
+   "flags": [],
+   "count": 1
+  },
+  "khoảng ngũ cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 5,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Kết Đan trung kỳ đại thành": {
+   "realm_id": "ket_dan",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "gần bát cấp Hóa Hình": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh sơ kỳ (giả)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (đại tu sĩ)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 20
+  },
+  "Hợp Thể Kỳ": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 57
+  },
+  "Đại Thừa Kỳ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 39
+  },
+  "đang đánh vào Hóa Thần Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ đỉnh giai (trùng kích Hóa Thần thất bại)": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ (bị Tào Phong Duy nhận ra)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hiển lộ Hóa Thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hiển lộ Nguyên Anh sơ kỳ (che giấu)": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Kinh Thần Thứ luyện tới tầng cuối, Nguyên Anh hậu kỳ đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh trung kỳ đỉnh phong, kẹt bình cảnh": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ đại thành": {
+   "realm_id": "nguyen_anh",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hoá Thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "cửu cấp yêu thú": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 1
+  },
+  "thập cấp yêu thú (hoá hình)": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 10,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "yêu tu hoá hình (thanh bào)": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ đại tu sĩ (bị Kim Giao Vương, Phong Hi nhận ra)": {
+   "realm_id": "nguyen_anh",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đỉnh phong Hóa Thần sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần kỳ (lộ thân phận)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tự tán Nguyên Anh, không còn pháp lực hơn trăm năm": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "Luyện thể sĩ": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hóa Thần Kỳ (pháp lực hiện vô lực)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu thú cấp một": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Trúc Cơ hậu kỳ (giả đan)": {
+   "realm_id": "truc_co",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise",
+    "multi"
+   ],
+   "count": 1
+  },
+  "yêu thú bát cấp": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [],
+   "count": 2
+  },
+  "Hoá Thần kỳ cao giai yêu tu (Hắc Phượng Tộc)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "giả làm yêu thú bát cấp biến hình": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Độ Kiếp kỳ": {
+   "realm_id": "do_kiep",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Cao giai luyện thể sĩ": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "một con sáu cánh, gần Hóa Thần kỳ đại thành": {
+   "realm_id": "hoa_than",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Kết Đan Kỳ (có thể)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 2
+  },
+  "mất hết khí lực nhưng vẫn là luyện thể sĩ (cấp bậc không thấp)": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cao giai luyện thể sĩ": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Linh Tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Huyền Linh": {
+   "realm_id": "huyen_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "Thánh Linh": {
+   "realm_id": "thanh_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "cao giai luyện thể sĩ, mất hết pháp lực": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "linh tướng": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 85
+  },
+  "Hợp Thể": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 71
+  },
+  "Linh tướng": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Luyện Hư trung kì": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư sơ kì": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần yêu tu sơ kì": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "trung giai thần tướng (linh tướng)": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "thần thức Hóa Thần, pháp lực tạm từ hỏa linh lực của Phệ Viêm": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "mỗi phân thân Nguyên Anh đại thành": {
+   "realm_id": "nguyen_anh",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "đỉnh cấp Luyện thể sĩ": {
+   "realm_id": "luyen_the",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư trung kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 11
+  },
+  "Yêu Vương": {
+   "realm_id": "yeu_vuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư kỳ (Huyền Linh)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh ngưng tụ lại": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh bị hư hóa": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Hóa Thần Sơ Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Luyện Hư kỳ (một trong hai là Luyện Hư trung kỳ)": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 77
+  },
+  "Chân linh cấp": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa thần hậu kì": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa thần trung kì": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần kì": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư kì": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hợp Thể kì": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Đại Thừa kỳ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 34
+  },
+  "Hóa Thần trung kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 23
+  },
+  "Hóa Thần sơ kì (theo lời đối phương)": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "hearsay"
+   ],
+   "count": 1
+  },
+  "Luyện thể sĩ Kim Cương Quyết đại thành": {
+   "realm_id": "luyen_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Chân Linh": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 15
+  },
+  "chưa hóa hình": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hoá Thần sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Hoá Thần trung kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 6
+  },
+  "Hoá Thần hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hoá Hình Yêu Tu": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần Trung Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Luyện Hư hậu kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 25
+  },
+  "Hóa Thần trung kỳ trở lên": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "min"
+   ],
+   "count": 4
+  },
+  "thực lực cỡ Luyện Hư kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 110
+  },
+  "chân linh cấp": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Chân linh": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 6
+  },
+  "luyện hư kỳ đại thành": {
+   "realm_id": "luyen_hu",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện hư sơ kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Luyện hư trung kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "hậu kỳ (Hóa Thần)": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ đại thành": {
+   "realm_id": "luyen_hu",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 7
+  },
+  "luyện hư": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "hợp thể": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hóa thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "luyện hư trung kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "luyện hư kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hóa thần hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "cao cấp Hóa Thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Dạ Xoa Vương, ngang hoặc gần Hợp Thể trở lên": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "min",
+    "near"
+   ],
+   "count": 2
+  },
+  "Hóa Thần trung kỳ (đột phá thất bại)": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hóa Thần trung kỳ (thất bại lần ba)": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hóa Thần trung kỳ, chưa phá được bình cảnh trung kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu thú cấp tám hóa hình": {
+   "realm_id": "yeu_cap",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "trên Hợp Thể trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tương đương Luyện Khí": {
+   "realm_id": "luyen_khi",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Phi Linh Tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chân tiên": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "thần thông cấp Luyện Hư": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tương (Điếm chủ gọi)": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Luyện hư": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh suất": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hóa thần sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cao giai linh tương (Chúc Âm Tử đoán)": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hợp thể trung kỳ (ít nhất)": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "min"
+   ],
+   "count": 1
+  },
+  "hợp thể trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "linh suất cấp (Lôi Lan đoán)": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "linh tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "yêu vương": {
+   "realm_id": "yeu_vuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "hóa thần (cao giai)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cao giai linh tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tương Kỳ": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Linh Suất Kỳ": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "cao giai Linh Tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "sơ giai Linh Tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tương Kỳ (theo huyết bào nhân)": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cao giai Linh Tương (tương đương Hóa Thần Hậu Kỳ)": {
+   "realm_id": "linh_tuong",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "uncertain",
+    "multi"
+   ],
+   "count": 1
+  },
+  "trung giai Linh Tương": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư Trung Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Luyện Hư Hậu Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "tương đương Luyện Hư Trung Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Linh Suất Sơ Kỳ": {
+   "realm_id": "linh_suat",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cao giai Linh Suất Kỳ": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tương kỳ": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Linh Suất kỳ": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tương hậu kỳ": {
+   "realm_id": "linh_tuong",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ (yêu vương)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 4
+  },
+  "Hợp Thể Sơ Kỳ": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 11
+  },
+  "Luyện Hư Sơ Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hóa Thần Sơ Kỳ (vượt tiểu thiên kiếp thứ hai)": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "có thể đã Hóa Thần Kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 10
+  },
+  "có thể Hợp Thể Hậu Kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "có thể chống lại Luyện Hư trung kỳ trở xuống": {
+   "realm_id": "luyen_hu",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Linh tướng (theo lời Kim Linh)": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "hearsay"
+   ],
+   "count": 1
+  },
+  "Hợp Thể cấp": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Tướng": {
+   "realm_id": "linh_tuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Linh Suất": {
+   "realm_id": "linh_suat",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Linh Tướng hậu kỳ, thực lực ngang Linh Suất hậu kỳ": {
+   "realm_id": "linh_tuong",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "yêu vương Lục Túc": {
+   "realm_id": "yeu_vuong",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa sơ kỳ": {
+   "realm_id": "dai_thua",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Quỷ Vương Luyện Hư hậu kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần hậu kỳ (bế quan chuẩn bị đột phá)": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Luyện Hư kỳ (Hạo Thú Tộc tu quỷ đạo)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần đại viên mãn": {
+   "realm_id": "hoa_than",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "thượng tộc hóa hình": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh Kỳ, hình người": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc tầng thứ năm": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc tam giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 3,
+   "flags": [],
+   "count": 3
+  },
+  "thượng tộc ngũ giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 5,
+   "flags": [],
+   "count": 2
+  },
+  "Hóa thần sơ kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "bị Thanh Tiểu nhận định là thượng tộc thượng tam giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 3,
+   "flags": [],
+   "count": 1
+  },
+  "thánh tộc tam giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh Tộc nhất giai/nhị giai/tam giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thượng Tộc (tam giai)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh Tộc nhất giai tương đương": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "bán bộ Thánh Tộc (tương đương Thánh Tộc Nhất Giai)": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain",
+    "near"
+   ],
+   "count": 2
+  },
+  "Hợp thể kỳ": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "thượng tộc thất giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [],
+   "count": 7
+  },
+  "thánh tộc": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "thượng tộc thất giai (Giác Xi tộc nhận định)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc (giai)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thánh tộc (giai)": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thánh giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 20
+  },
+  "Hợp Thể Kỳ đỉnh phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "thượng tộc cửu giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 5
+  },
+  "Luyện Hư Sơ Kỳ (Thiên Cơ Tử đánh giá thượng tộc ngũ giai)": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện Hư Kỳ đỉnh giai (thượng tộc cửu giai)": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Trung Kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 18
+  },
+  "thượng tộc": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Độ Kiếp Kỳ": {
+   "realm_id": "do_kiep",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Chân tiên": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Hợp Thể Kỳ đỉnh giai": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hóa Thần Trung Kỳ (Hàn Lập nhận định)": {
+   "realm_id": "hoa_than",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư đỉnh giai": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 7
+  },
+  "Luyện Hư Kỳ đỉnh giai": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "thượng tộc bát giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 8,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc thất giai (giả)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "thượng tộc cửu giai (thực lực)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc bảy tám giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 6
+  },
+  "Hợp Thể Kỳ trung giai (thánh giai)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "thánh giai trung kỳ": {
+   "realm_id": "thanh_giai",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Luyện Hư hậu kì": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể sơ kỳ": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 30
+  },
+  "Hợp Thể trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 48
+  },
+  "Luyện Hư hậu kỳ đỉnh phong (tu vi tổn hao)": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "pháp tướng Sơn Nhạc Cự Viên (huyết mạch Chân linh)": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Hợp Thể trung kỳ (thực lực gốc, đã suy giảm)": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ đỉnh phong": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Hợp Thể đỉnh giai": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chưa phải thánh giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thánh giai sơ giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư sơ giai": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Thượng tộc thất giai": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 7,
+   "flags": [],
+   "count": 1
+  },
+  "Hoá Thần cảnh giới": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hợp thể kỳ": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Trung Kỳ đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tiến giai, nguyên thần hóa hình nữ đồng": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "cửu giai (thượng tộc)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 1
+  },
+  "tiên thiên Nguyên từ chi thể, Luyện Hư đỉnh giai": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên từ chi thể tu luyện hậu thiên, Luyện Hư đỉnh giai": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thánh tộc sơ giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần trung kỳ, gần hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "thánh giai (thánh tộc)": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể cảnh giới": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh hậu kỳ đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thánh tộc / thánh giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư đỉnh phong": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thượng tộc cửu giai (bị Thiên Cơ Tử nhận ra)": {
+   "realm_id": "thuong_toc",
+   "stage": null,
+   "stage_rank": null,
+   "level": 9,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư đỉnh phong (che giấu)": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "bị Thải Lưu Anh, Đoạn Thiên Nhận nhận ra thần thông không dưới thánh tộc sơ giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Chân Tiên": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 27
+  },
+  "Luyện Hư trung kỳ đỉnh phong": {
+   "realm_id": "luyen_hu",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ (mới đột phá lúc rời đi)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ sắp đại viên mãn": {
+   "realm_id": "luyen_hu",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "giấu ở Trúc Cơ kỳ đỉnh": {
+   "realm_id": "truc_co",
+   "stage": "đỉnh",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Trúc Cơ kỳ; Kim Cương Quyết tầng ba": {
+   "realm_id": "truc_co",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ (giả Trúc Cơ)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "multi"
+   ],
+   "count": 1
+  },
+  "gần Kim Đan kỳ (giả)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "near"
+   ],
+   "count": 1
+  },
+  "luyện thể sĩ trung giai": {
+   "realm_id": "luyen_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 36
+  },
+  "Hoá Thần": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "Hợp Thể sơ kỳ (pháp lực gần gấp đôi cùng giai)": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hợp Thể đỉnh phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hóa Hình kỳ": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư Sơ kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể đỉnh phong (che giấu bằng bí thuật)": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Hợp Thể kỳ (mới tiến giai)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể hậu kỳ đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Yêu tu Hóa Thần kỳ": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hóa hình trở lại, hồi Hóa Thần": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "không thể hóa hình, bị phong ấn": {
+   "realm_id": "hoa_hinh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "sealed"
+   ],
+   "count": 1
+  },
+  "Hợp Thể trung giai": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể hậu kỳ đỉnh phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kim Đan trung kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan đại thành": {
+   "realm_id": "ket_dan",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chuẩn bị trùng kích Hợp Thể trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hợp Thể đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Kim Đan hậu kỳ": {
+   "realm_id": "ket_dan",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Luyện Hư kỳ (ngụy trang)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 3
+  },
+  "Thánh giai trung kỳ": {
+   "realm_id": "thanh_giai",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh giai sơ kỳ": {
+   "realm_id": "thanh_giai",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh giai hậu kỳ đại thành": {
+   "realm_id": "thanh_giai",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh giai đại thành": {
+   "realm_id": "thanh_giai",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện hư kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể Sơ kỳ": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể Trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể Hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể Sơ kỳ đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể hậu kỳ đỉnh phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa sơ kỳ (dạng Cự Cầm)": {
+   "realm_id": "dai_thua",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 8
+  },
+  "Nguyên Anh Trung kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh Sơ kỳ": {
+   "realm_id": "nguyen_anh",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Trung kỳ, sắp tới hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "gần Hóa Thần Hậu kỳ": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Đại Thừa Sơ kỳ": {
+   "realm_id": "dai_thua",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Sơ kỳ": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Trung kỳ (Kim Việt nhận ra)": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ Ma tộc": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Thánh Tổ Ma tộc": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Ma Tôn / tôn giả": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Sơ Kỳ đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hợp thể hậu kì đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể hậu kỳ đại thành (hóa thân)": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Hợp thể trung kỳ": {
+   "realm_id": "hop_the",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hợp thể sơ kỳ": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể hậu kỳ đỉnh giai đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh giai",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh Tổ": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 18
+  },
+  "Thánh Tổ của Thánh Giới, thuộc nhóm lâu đời nhất": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ (nhiều năm), Thái thượng trưởng lão tứ đại tông môn": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hóa Thần đại thành": {
+   "realm_id": "hoa_than",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Ma tôn": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 14
+  },
+  "Ma tôn giả": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh tổ": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 4
+  },
+  "Hợp Thể trung kỳ đại viên mãn (dự tính)": {
+   "realm_id": "hop_the",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đang chuẩn bị đánh Hợp Thể hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "chuẩn bị trùng kích Hợp Thể hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hợp Thể sơ kỳ (kế thừa huyết Kỳ lân)": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Ma tôn hậu kỳ": {
+   "realm_id": "ma_ton",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Ma Tôn": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 11
+  },
+  "Hợp Thể sơ kỳ (khi gặp Thiên Thu ở Vạn Linh Thai)": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể sơ kỳ (vừa tiến giai)": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể sơ kỳ (khi gặp Hàn Lập ở Vạn Linh Thai)": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kim Tiên chân hồn": {
+   "realm_id": "kim_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ (Thánh Linh Hậu Kỳ)": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Ma tôn trung giai": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hợp Thể hậu kỳ đại viên mãn": {
+   "realm_id": "hop_the",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "giả Luyện Hư kỳ khi vào thành": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "giả Luyện Hư kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Ma tôn (giả, hai Ma tộc tưởng vậy)": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "hearsay"
+   ],
+   "count": 1
+  },
+  "Luyện Hư kỳ (giả)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Luyện Hư sơ kỳ (vẻ ngoài)": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Ma tôn": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ (vẻ ngoài)": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Ma tôn / Ma tộc tôn giả": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Pháp Tướng cực lớn; hóa thân Hợp Thể sơ kỳ không địch nổi thần lôi": {
+   "realm_id": "hop_the",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ (giả)": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Hợp Thể kỳ / Ma tôn": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Nguyên Anh (đang Luân Hồi kỳ)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kết Đan kỳ (biểu kiến)": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ (lộ với Bạch Vân Hinh)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư kỳ (Bạch Vân Hinh tưởng)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "hearsay"
+   ],
+   "count": 1
+  },
+  "Ma Tôn (kẹt bình cảnh hơn ngàn năm)": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Ma Tôn (Bạch gia giấu kín)": {
+   "realm_id": "ma_ton",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "giả Luyện Hư Hậu Kỳ": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Đại Thừa Kỳ (Ma tộc thánh tổ)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Hậu kỳ": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Ma Tôn Hợp Thể Trung kỳ": {
+   "realm_id": "ma_ton",
+   "stage": "trung kỳ",
+   "stage_rank": 2,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Luyện Hư (che giấu), thực có thể cao hơn": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise",
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Thủy Tổ": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 6
+  },
+  "Thủy Tổ (tự xưng thánh tổ)": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "hearsay"
+   ],
+   "count": 1
+  },
+  "Hợp Thể (hình người)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể kỳ chưa tẩy tủy": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "pháp lực tăng, thần niệm và Nguyên Anh mạnh hơn ba phần": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "hơi mạnh hơn Hợp Thể hậu kỳ, chưa Đại Thừa (hóa thân)": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "part",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Hợp Thể kỳ tu Niết Bàn Thánh thể đến nhị niết (bị hóa thân Niết Bàn nhận ra)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Luyện Hư hậu kỳ (giả lộ)": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Ma Tôn hậu kỳ đại thành": {
+   "realm_id": "ma_ton",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hoá Thần kỳ (vừa tiến vào)": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hoá Thần kỳ cao giai": {
+   "realm_id": "hoa_than",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư (giả)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Hợp Thể Hậu kỳ đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư Hậu kỳ (giả, che giấu tu vi Hợp Thể Hậu kỳ)": {
+   "realm_id": "luyen_hu",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "disguise",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Thuỷ tổ": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "dưới Đại Thừa (tạm thời)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chưa hồi phục hẳn Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "dưới Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Đại Thừa (Thánh Tổ Ma tộc)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Đại Thừa kỳ (bản thể)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Kim Đan Kỳ": {
+   "realm_id": "ket_dan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thánh Giai": {
+   "realm_id": "thanh_giai",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hợp Thể Kỳ (tạm thời)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Ngụy Tiên": {
+   "realm_id": "nguy_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư Hậu Kỳ đại thành": {
+   "realm_id": "luyen_hu",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ (hóa thân)": {
+   "realm_id": "hop_the",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ Đỉnh Phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "thiên kiếp Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ đỉnh phong": {
+   "realm_id": "hop_the",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Đại Thừa Kỳ (khôi phục thực lực)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "đang đột phá Đại Thừa Kỳ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "khí tức đạt Đại Thừa, chờ qua thiên kiếp": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần Hậu Kỳ, gần Luyện Hư": {
+   "realm_id": "hoa_than",
+   "stage": "hậu kỳ",
+   "stage_rank": 3,
+   "level": null,
+   "flags": [
+    "near",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ Đại Thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 3
+  },
+  "Hợp Thể Kỳ (thấp hơn Tiểu Quán một cảnh giới)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "nguyên anh trưởng thành (mặt người lớn, khoác áo dài)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "nguyên anh nhỏ, mặt chưa trưởng thành": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 5
+  },
+  "Đại Thừa kỳ (tin lan khắp hai tộc)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "bình cảnh Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Thủy tổ Ma tộc": {
+   "realm_id": "thanh_to",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa (mới tiến cấp)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa, chân nguyên vượt Đại Thừa bình thường": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa Kỳ không tầm thường": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "pháp tướng ba đầu sáu tay hợp thể, da vàng rực": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "part"
+   ],
+   "count": 1
+  },
+  "Huyền Tiên": {
+   "realm_id": "huyen_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Tiên nhân": {
+   "realm_id": "tien_nhan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hóa Thần Hậu Kỳ (gần đại thành)": {
+   "realm_id": "hoa_than",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ đại thành": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư cao cấp": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "gần Đại Thừa Kỳ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "near"
+   ],
+   "count": 1
+  },
+  "cách Hợp Thể một bước nhỏ": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa Kỳ (Hoa Thạch biết thân phận)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "kim tiên": {
+   "realm_id": "kim_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa vừa tiến cấp": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Luyện Hư sơ kỳ (khi dùng Dục Hỏa thuật)": {
+   "realm_id": "luyen_hu",
+   "stage": "sơ kỳ",
+   "stage_rank": 1,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "chân linh": {
+   "realm_id": "chan_linh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Nguyên Anh đại thành": {
+   "realm_id": "nguyen_anh",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "tạm tương đương Đại Thừa kỳ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "uncertain"
+   ],
+   "count": 1
+  },
+  "Luyện Hư (mới vào)": {
+   "realm_id": "luyen_hu",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể Hậu Kỳ đại viên mãn": {
+   "realm_id": "hop_the",
+   "stage": "đại viên mãn",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Phạm Thánh Chân Ma Công tới cực hạn, Kim Thân vượt Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể (giả)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 2
+  },
+  "Đại Thừa (bản thể)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Hợp thể (áp chế)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp thể hoặc thấp hơn (giả)": {
+   "realm_id": "hop_the",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "disguise"
+   ],
+   "count": 1
+  },
+  "Đại Thừa (bị ba nhóm người nhận ra)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể hậu kỳ đại thành (năm phân thân của một Đại Thừa)": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "part",
+    "multi"
+   ],
+   "count": 1
+  },
+  "Đại La Kim Tiên": {
+   "realm_id": "dai_la",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Đại Thừa (mới tiến giai)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Chân Tiên hạ giới (tự nhận), chỉ phát huy ba bốn thành": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Nguyên Anh (nguyên thần thứ hai)": {
+   "realm_id": "nguyen_anh",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "khôi phục thần thông Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa nhưng không dùng được thần thông Đại Thừa": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "không dùng được thần thông Đại Thừa (bị ám toán)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Hợp Thể đại thành, cận bình cảnh Đại Thừa": {
+   "realm_id": "hop_the",
+   "stage": "đại thành",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "multi"
+   ],
+   "count": 1
+  },
+  "Đại Thừa (bản thể Lục Dực ngô công)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Linh Hồn Chân Tiên": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa (tộc Thiên Kỵ)": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "khôi phục thực lực chân tiên, pháp lực thành Tiên Linh lực": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Chân Tiên (suy yếu còn một phần thực lực)": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "Đại Thừa lão tổ": {
+   "realm_id": "dai_thua",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  },
+  "phân hồn ở nhân giới gần Nguyên Anh đỉnh phong": {
+   "realm_id": "nguyen_anh",
+   "stage": "đỉnh phong",
+   "stage_rank": 4,
+   "level": null,
+   "flags": [
+    "part",
+    "near"
+   ],
+   "count": 1
+  },
+  "Tiên Nhân": {
+   "realm_id": "tien_nhan",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 2
+  },
+  "Chân Tiên (bị giới diện áp chế, Tiên Linh lực còn ít)": {
+   "realm_id": "chan_tien",
+   "stage": null,
+   "stage_rank": null,
+   "level": null,
+   "flags": [],
+   "count": 1
+  }
+ },
+ "other": {
+  "đệ nhị tầng khẩu quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "đệ nhất tầng khẩu quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Tượng giáp công tầng một đỉnh phong": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tầng thứ ba khẩu quyết": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "tầng thứ nhất khẩu quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Tượng giáp công tầng ba": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Tượng giáp công tầng một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Tượng giáp công tầng thứ nhất": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "tầng thứ ba": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "tầng thứ tư": {
+   "kind": "technique_level",
+   "count": 3
+  },
+  "đỉnh phong tầng thứ ba": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "tầng thứ năm": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng thứ tư": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng thứ ba (theo Mặc đại phu biết)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng thứ tư (giấu Mặc đại phu)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường xuân công tầng sáu": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường xuân công tầng bốn": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường xuân công tầng bốn (giả); thực tế tầng sáu": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "Trường Xuân công tầng sáu": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "đỉnh phong tầng 6 Trường Xuân công": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "Trường xuân công đệ bát tầng": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng thứ tám": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "bảy tám tầng công pháp cơ sở (do thanh niên áo lam đoán)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng 9": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng 8": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Công pháp tầng 8": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Công pháp tầng 10": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Công pháp tầng 7-8": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Công pháp tầng 5": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Công pháp tầng 9": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường xuân công tầng mười một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường xuân công tầng chín": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp sơ sở đỉnh tầng chín (mười một tuổi)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng mười một (không đột phá)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Trường Xuân công tầng mười một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tầng thứ chín": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng mười hai (bậc trung)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng mười một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng mười ba": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng mười hai (đỉnh điểm)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng mười hai": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "công pháp tầng 13 đỉnh điểm (Hàn Lập phỏng đoán)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng thứ ba": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn quyết tầng 1": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "công pháp tầng chín": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại diễn quyết tầng thứ nhất": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng hai": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng ba (luyện thành)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Thanh nguyên kiếm quyết tầng bảy": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "-": {
+   "kind": "noise",
+   "count": 4
+  },
+  "có pháp lực": {
+   "kind": "noise",
+   "count": 2
+  },
+  "chuẩn bị tu Đại Diễn Quyết tầng 4 cùng Thanh Nguyên Kiếm Quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tiến vào giai đoạn giả anh, Thanh Nguyên Kiếm Quyết đại viên mãn tầng 9": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng thứ tư": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Đại Diễn Quyết tầng bốn, thần thức bao phủ trăm dặm": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Thanh Nguyên Kiếm Quyết đã tu tới tầng thứ mười trở lên": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Minh Vương quyết tầng thứ nhất": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Quy Linh quyết tầng bảy": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "không rõ": {
+   "kind": "noise",
+   "count": 3
+  },
+  "giấu tu vi": {
+   "kind": "noise",
+   "count": 3
+  },
+  "Thông Thiên Bảo Quyết tầng thứ nhất": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Thông Thiên Bảo quyết tầng hai": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Thông Thiên Bảo quyết tầng một": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Minh Vương Quyết tầng 2": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Minh Vương Quyết tầng bốn": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Nguyên từ thần quang đỉnh tầng một": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "Nguyên từ thần quang tầng thứ nhất (thành công)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tầng thứ tư Minh Vương Quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tầng thứ ba Minh Vương Quyết": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng thứ ba": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Minh Vương Quyết tầng ba; Thối Cốt Quyết tầng bốn": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Hổ Phách Quyết tầng thứ năm": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "thân luyện Minh Vương Quyết tầng thứ tư": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng 3 (giả)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng 4": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương quyết đệ ngũ tầng (đang nghiền ngẫm tu luyện)": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng thứ tư": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng thứ tư, đã phá bình cảnh, chờ tiến giai tầng năm": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng thứ tư, bị kẹt bình cảnh": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết đệ thất tầng": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết đệ ngũ tầng đại thành": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết đệ lục tầng": {
+   "kind": "technique_level",
+   "count": 2
+  },
+  "Kim Cương Quyết đệ ngũ tầng": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "Kim Cương Quyết tầng thứ bảy": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "tầng năm": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "đã tiến giai": {
+   "kind": "noise",
+   "count": 2
+  },
+  "chưa tiến giai": {
+   "kind": "noise",
+   "count": 2
+  },
+  "tầng cũ": {
+   "kind": "technique_level",
+   "count": 1
+  },
+  "chưa rõ": {
+   "kind": "noise",
+   "count": 1
+  },
+  "bản thể": {
+   "kind": "noise",
+   "count": 2
+  },
+  "Luyện Thần Thuật tầng ba, Ngũ Tàng Đoán Nguyên Công (đã tu thành)": {
+   "kind": "technique_level",
+   "count": 1
+  }
+ },
+ "unmapped": {
+  "sơ giai": 3,
+  "Kim Phù": 3,
+  "Cự Viên": 3,
+  "Cự Viên ba đầu sáu tay": 3,
+  "tầng mười một": 2,
+  "pháp lực bị cấm bởi Tuyệt Linh Chi Khí": 2,
+  "giả anh": 2,
+  "kim thân nguyệt thi": 2,
+  "tu sĩ giai vị thấp (giả)": 2,
+  "Dạ Xoa Vương": 2,
+  "ngân giai": 2,
+  "Nhất niết biến thân": 2,
+  "Hóa Linh Cảnh": 2,
+  "Tạo Vật Kính": 2,
+  "có luồng chân khí lạnh nhỏ như sợi tóc": 1,
+  "chưa tu luyện": 1,
+  "chưa luyện": 1,
+  "luồng chân khí to như sợi chỉ": 1,
+  "sợi tóc": 1,
+  "không luyện thành, không sinh chân khí": 1,
+  "khẩu quyết vô danh: không phản ứng": 1,
+  "lâm vào bình cảnh hơn một năm": 1,
+  "võ công cao cường (giả, theo Kim Đông Bảo tưởng)": 1,
+  "Phong Lôi đao pháp (Bôn lôi đao pháp)": 1,
+  "chưa luyện thành tầng thứ tư (giả)": 1,
+  "tầng thứ ba (Mặc đại phu biết)": 1,
+  "học võ công Thất tuyệt đường (Cuồng mãnh kình) từ Lệ Phi Vũ": 1,
+  "thành thạo Triền ti thủ (học hai tháng từ Lệ Phi Vũ)": 1,
+  "nội gia chân khí đã có hỏa hậu không ít": 1,
+  "mất nội gia chân khí, không thể tu lại": 1,
+  "công lực cao thâm": 1,
+  "Liễm tức công và Nguỵ nặc thuật có hoả hầu nhất định": 1,
+  "Nhuyễn cốt công kết hợp Liễm tức công, Nguỵ nặc thuật để ẩn thân": 1,
+  "Ma Ngân thủ (hai tay hoá màu bạc)": 1,
+  "công lực khôi phục nhờ dược hoàn": 1,
+  "mất công lực": 1,
+  "đỉnh phong tầng 6, có dấu hiệu sắp đột phá tầng 7": 1,
+  "bán tu tiên giả, có pháp lực (bạch quang quanh đan điền)": 1,
+  "chưa có pháp thuật": 1,
+  "tự xưng Kim Quang thượng nhân, người tu tiên (phi kiếm thuật, kim cương bất hoại công)": 1,
+  "người tu tiên nửa vời, pháp lực thấp hơn Hàn Lập": 1,
+  "người tu tiên mới bắt đầu, pháp lực thâm hậu hơn Chu Nho": 1,
+  "võ công cực cao, tuổi hơn sáu mươi, thân hình phình thành thiết tháp": 1,
+  "tự xưng kim cương bất hoại công (thực chất dựa kim tráo từ bùa)": 1,
+  "người tu tiên (bị Chu Nho nhận ra)": 1,
+  "pháp lực thâm hậu hơn Chu Nho mấy lần": 1,
+  "lộ là tu tiên giả trước các phu nhân Mặc phủ": 1,
+  "giấu thân phận": 1,
+  "Hạ cảnh giới": 1,
+  "Trung cảnh giới": 1,
+  "Thượng cảnh giới": 1,
+  "pháp lực mười một tầng": 1,
+  "pháp lực trung giai tầng thứ mười hai": 1,
+  "tầng thứ mười một": 1,
+  "tầng mười hai": 1,
+  "tầng mười ba": 1,
+  "tầng mười ba (tạm thời)": 1,
+  "Thanh nguyên kiếm quang tầng thứ tư": 1,
+  "Huyết Linh Đại Pháp luyện thành hai tầng": 1,
+  "tầng một sắp viên mãn": 1,
+  "Đại Diễn Quyết chưa luyện": 1,
+  "phân ra thần niệm độc lập đầu tiên nhờ Đại Diễn Quyết": 1,
+  "chưa phân thần": 1,
+  "mạnh hơn nhiều sau khi hấp thu Lam bào nhân": 1,
+  "(giả) không có pháp lực": 1,
+  "mạnh hơn, hấp thu huyết quang Lam bào nhân": 1,
+  "phàm thể": 1,
+  "Pháp sĩ": 1,
+  "thăng hai giai, đạt bậc linh thú cao": 1,
+  "tu vi cao": 1,
+  "kết thành Sát Đan (mất bốn năm)": 1,
+  "Quỷ Vương": 1,
+  "cấp bảy": 1,
+  "cấp chín, biến hóa tầng hai": 1,
+  "tạm hồi chút pháp lực": 1,
+  "pháp lực bị phong": 1,
+  "pháp lực mất dần": 1,
+  "có chút pháp lực": 1,
+  "thần thông khôi phục khi ra khỏi khe không gian": 1,
+  "pháp lực/thần thông bị phong ở âm minh": 1,
+  "Đoán kim chi thể": 1,
+  "kiêm tu mật thuật Huyết Ảnh Độn": 1,
+  "Hàn Lập nắm giữ hoàn toàn": 1,
+  "ẩn tu vi": 1,
+  "Đại Diễn Quyết đột phá bình cảnh": 1,
+  "Đại Diễn Quyết gặp chướng ngại": 1,
+  "Giả anh": 1,
+  "xích kim": 1,
+  "kim ngân": 1,
+  "tiến hóa mạnh hơn, nuốt cả pháp bảo": 1,
+  "tổn hại nguyên khí": 1,
+  "Đại Thượng Sư": 1,
+  "đột phá một tầng thần thông ẩn nặc của yêu khu Tứ Đồng Linh Hồ": 1,
+  "Thiên Sát Chân Ma Công cực cao, mượn Thiên Sát chân ma khí phụ thân": 1,
+  "tán phần lớn tu vi, chỉ còn thần thức dùng được": 1,
+  "công pháp ban đầu": 1,
+  "tu vi suy giảm": 1,
+  "thiên thi thân thể": 1,
+  "thi vương": 1,
+  "hiện nguyên hình vạn năm thi vương": 1,
+  "giấu thi khí": 1,
+  "tu vi rớt xuống thấp, đang hồi phục (giả)": 1,
+  "Quy Linh quyết": 1,
+  "thất giai đỉnh cấp": 1,
+  "tiến giai: thân lớn gấp mấy lần, mọc đôi cánh trắng": 1,
+  "Kim Thân Nguyệt Thi": 1,
+  "âm phách ngưng hình": 1,
+  "đang dùng Hỏa Tinh Tảo đột phá bình cảnh công pháp": 1,
+  "hóa thân hắc bào nữ tử": 1,
+  "hậu kỳ đại tu sĩ": 1,
+  "Đại tu sĩ": 1,
+  "vừa tu luyện xong Tật Phong Cửu Biến": 1,
+  "chưa tu Nguyên từ thần quang": 1,
+  "Liệt Phong Thú cửu cấp": 1,
+  "Nguyên Từ Thần Quang đại thành": 1,
+  "Thanh Nguyên Kiếm Quyết đại viên mãn": 1,
+  "tu vi giảm, sắp về đệ tứ tầng": 1,
+  "kẹt bình cảnh đệ thất tầng": 1,
+  "mười hai con bốn cánh": 1,
+  "Ngũ hành thể": 1,
+  "không có pháp lực, dùng Hỏa Linh Khí của Phệ Viêm": 1,
+  "Kim Cương Quyết đại thành": 1,
+  "chọn tu Pháp Thể Song Tu (Thác Thiên Ma Công, Kim Cương Quyết, Phạm Thánh Chân Phiến)": 1,
+  "Ảnh Tộc trung giai đỉnh phong": 1,
+  "Xích Ảnh": 1,
+  "ngân giai (cao giai mộc linh)": 1,
+  "Ngân Giai Mộc Linh": 1,
+  "Đại Dạ Xoa Vương": 1,
+  "Ngân Giai": 1,
+  "Phi Linh cấp cao": 1,
+  "Thánh tử": 1,
+  "Thánh chủ": 1,
+  "luyện thành Bách Mạch Luyện Bảo Quyết ở hai bàn tay": 1,
+  "Phi Linh soái": 1,
+  "tinh hạch": 1,
+  "tiến lên một giai (chưa rõ cảnh giới cụ thể)": 1,
+  "Phi linh (nhất danh)": 1,
+  "trung giai yêu vật": 1,
+  "tu vi tăng, thân nổi bạch sắc oánh quang": 1,
+  "Thiên Linh Cảnh": 1,
+  "tu vi tăng tiến, luyện thành biến thân ngũ sắc khổng tước": 1,
+  "tu Âm Dương Luân Hồi Quyết, thân bán quỷ": 1,
+  "thiên phù cấp": 1,
+  "yêu phù": 1,
+  "linh lực tăng non nửa tạm thời (huyết phù)": 1,
+  "Linh uất": 1,
+  "Linh uất sơ giai": 1,
+  "Độ Kiếp": 1,
+  "kiếm tâm thông linh": 1,
+  "vô thượng ma thân": 1,
+  "bán quỷ chi thân (bị Khương lão giả nhận ra)": 1,
+  "pháp thể song tu (bị Khương lão giả nhận ra)": 1,
+  "Cửu U Minh Thi": 1,
+  "giai đoạn tiến hóa thứ hai, chưa tới Cửu U Minh Thi": 1,
+  "kim sắc pháp tướng ba đầu sáu tay hiển lộ": 1,
+  "Phạm Thánh Chân Ma Công đệ nhị bộ phận": 1,
+  "ngũ giai": 1,
+  "cửu giai": 1,
+  "pháp tướng ngày càng ngưng tụ nhờ Đằng Long Đan": 1,
+  "Nguyên Từ Chi Thể": 1,
+  "Viêm Linh Chi Thể": 1,
+  "Cao giai ma thú": 1,
+  "Thông thiên linh bảo": 1,
+  "cao giai ma thú": 1,
+  "trung giai ma thú": 1,
+  "lên một tầng cao mới (thanh phong)": 1,
+  "non nửa pháp lực": 1,
+  "pháp lực đầy đủ trước đây": 1,
+  "Cửu Khúc Linh Tham (linh dược)": 1,
+  "thất giai": 1,
+  "pháp tướng kim thân ba đầu sáu tay (mới tu luyện thành)": 1,
+  "Kinh Trập Thập Nhị biến: biến thân Sơn Nhạc cự viên": 1,
+  "tham ngộ trọn vẹn Thông bảo quyết, khu sử được Hỗn nguyên xích": 1,
+  "chưa tu Thông bảo quyết Hỗn nguyên xích": 1,
+  "Phạm Thánh Chân Ma Công gần đạt đại thành": 1,
+  "Đại thiên kiếp": 1,
+  "Hàn Diễm (Kiền Lam Băng Diễm) lô hỏa thuần thành": 1,
+  "đột phá": 1,
+  "tu vi trì trệ": 1,
+  "Nhãn Hạ": 1,
+  "gần cảnh Nhãn Hạ": 1,
+  "mạnh hơn sau khi luyện bảo": 1,
+  "linh tiên chi thể": 1,
+  "Vạn Độc Hỗn Nguyên Thân tầng thứ sáu": 1,
+  "tu vi cao hơn một tầng, pháp lực khôi phục": 1,
+  "linh soái": 1,
+  "biến thân Hình thú (cự quỷ ba mắt)": 1,
+  "bình cảnh hậu kỳ": 1,
+  "tu vi đang giảm do tu Phân Nguyên Trảm Thi đại pháp": 1,
+  "tăng tiến sau khi hút lôi điện": 1,
+  "tu thành Khiên Cơ đại pháp": 1,
+  "hai phần thực lực bản thể": 1,
+  "pháp lực đỉnh phong": 1,
+  "pháp lực khô kiệt": 1,
+  "tăng tiến": 1,
+  "Phạm Thánh Chân Ma Công tiếp cận đại thành": 1,
+  "Nhất niết sơ kỳ": 1,
+  "dùng Nhị niết biến thân": 1,
+  "được Lũng gia lão tổ xác nhận hậu kỳ": 1,
+  "tôn giả Ma Tộc": 1,
+  "Linh nô": 1,
+  "rớt một cảnh giới": 1,
+  "cảnh giới cũ": 1,
+  "Hỏa Thần Kỳ": 1,
+  "Tôn giả Ma tộc": 1,
+  "chân nguyên tăng bảy, tám năm khổ tu": 1,
+  "Thông Huyền": 1,
+  "Luân Hồi kỳ": 1,
+  "Tử Tủy Kim Cốt": 1,
+  "gần Tử Tủy Kim Cốt": 1,
+  "pháp lực khôi phục": 1,
+  "pháp lực bị áp chế chín phần": 1,
+  "pháp lực tăng thêm": 1,
+  "lộ một phần thần thông chân chính khi diệt Sa Ảnh thú": 1,
+  "Chân Ma Chi Khu": 1,
+  "Thiên Ma Chi Kiếp": 1,
+  "Niết Bàn Thánh Thể ba đầu sáu tay": 1,
+  "Nhị niết biến thân hai đầu bốn tay": 1,
+  "ba đầu sáu tay": 1,
+  "pháp tướng ba đầu sáu tay bị hủy trong vụ nổ": 1,
+  "Kim thân pháp tướng ba đầu sáu tay": 1,
+  "tẩy tủy dịch kinh xong, thoát thai hoán cốt": 1,
+  "Nhị niết biến thân": 1,
+  "thi triển Nhị niết biến thân": 1,
+  "Nhị Niết biến thân": 1,
+  "dùng Nhị Niết biến thân": 1,
+  "Khấp Huyết Ma Công đạt vong tình cảnh giới, sắp vượt thiên kiếp": 1,
+  "Phạm Thánh Chân Ma Công tăng tiến": 1,
+  "luyện thành Huyền Thiên Lĩnh Vực (mới sơ thành)": 1,
+  "bị Chu Di phát hiện có che giấu tu vi": 1,
+  "Chân Ma": 1,
+  "Xá Nữ Tố Âm Chi Thể": 1,
+  "Huyền Thiên Linh Vực tầng thấp nhất": 1,
+  "Tôn giả": 1,
+  "tu sĩ Nhân tộc tầm thường (giả)": 1,
+  "Niết Bàn Biến Thân": 1,
+  "cự viên": 1,
+  "nhị niết tiến triển, gần giai đoạn thứ ba": 1,
+  "Niết Bàn Thánh Thể nhị niết": 1,
+  "tu vi tiến bộ không ít": 1,
+  "Luyện Thần Thuật tầng hai (bị bóng người trong hang nhận ra)": 1,
+  "tu luyện Bách Sinh Vô Vọng Đại Pháp, cảm ứng được kẻ ẩn nấp ngoài mười dặm": 1,
+  "Linh Vực của nàng chỉ là ngụy Linh Vực": 1,
+  "Chân Cực Chi Khu": 1,
+  "Lực sĩ": 1,
+  "có thể tụt cảnh giới": 1,
+  "Chân Cực Chi Khu (Ngọc Cốt Chân Khu đã thành)": 1,
+  "biến thân thứ ba Niết Bàn Thánh Thể, thêm chân nguyên hỏa": 1,
+  "Luyện Thần Thuật tầng thứ hai (bị sứ giả Tiên giới nhận ra)": 1,
+  "Luyện Lư": 1,
+  "Luyện Thần Thuật tầng hai": 1,
+  "Phệ Kim Trùng Vương": 1,
+  "Phệ Kim Trùng": 1,
+  "Pháp Tướng ba đầu sáu tay (thi triển)": 1,
+  "Niết Bàn Thánh Thể (Tam Niết)": 1,
+  "Đại Thiên Kiếp": 1,
+  "Phi Thăng": 1,
+  "thân nửa người nửa quỷ, tu vi thấp hơn": 1,
+  "Cự Viên ba đầu sáu tay hợp nhất Phạm Thánh Pháp Tướng": 1,
+  "hóa ma vật tám tay (thần thông Vu Đạo)": 1,
+  "tu vi thấp": 1,
+  "người": 1,
+  "tam giai biến thân Niết Bàn thân thể, ma hóa": 1,
+  "linh trí khai mở, khí tức mạnh hơn, đổi lông đỏ như máu": 1,
+  "gần khai mở linh trí": 1,
+  "bình cảnh trước khi vào Tiểu Linh Thiên": 1,
+  "Phi Thăng Tiên Giới": 1,
+  "chịu giao diện chi lực áp chế": 1,
+  "Niết Bàn thánh thể tam niết biến thân": 1,
+  "Thiên Kiếp Phi Thăng": 1,
+  "hấp thu Quảng Linh Đạo Quả": 1
+ }
+}

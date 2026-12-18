@@ -1,0 +1,375 @@
+{
+ "part": "p4_gaps_a",
+ "decisions": [
+  {
+   "kind": "merge",
+   "names": [
+    "Nam Cung Uyển",
+    "Nam Cung Nguyệt",
+    "Cung Uyển"
+   ],
+   "confidence": "high",
+   "evidence": "seq 749: «đã nhìn qua bộ dạng người đánh lén Nam Cung Nguyệt» và seq 750: «hạ phong hồn chú với Cung Uyển» — cùng vụ Nam Cung Uyển bị đánh lén/ bị hạ chú (Liễu Ngọc hỏi chuyện Nam Cung Uyển); là viết lệch/gọi tắt.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Mộ Phái Linh",
+    "Mạc đạo hữu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 750: «Liễu Ngọc ... cười dài hỏi Mộ Phái Linh. “Mạc đạo hữu, ngươi mặc dù thân là thị thiếp» — Mộ Phái Linh đáp ngay sau; 'Mạc' là lỗi viết của 'Mộ'. Lưu ý: 'Mạc đạo hữu' là alias của Mạc Giản Ly (người khác, seq 1702+), đừng gộp với ông ta.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "split",
+   "from_character": "Mạc Giản Ly",
+   "names": [
+    "Mộ Phái Linh"
+   ],
+   "confidence": "low",
+   "evidence": "Phòng ngừa: alias 'Mạc đạo hữu' của Mạc Giản Ly (seq 1702+) khác 'Mạc đạo hữu' = Mộ Phái Linh (seq 750); không gộp hai người.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lữ sư huynh",
+    "Lữ Lạc"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 700-701: «Lạc Vân Tông Lữ sư huynh», «Lữ tiền bối thân là Thiên Đạo Minh Nguyên Anh tu sĩ»; 'Cổ tiền bối/Cổ sư huynh' (701) là lỗi nguồn của 'Lữ'. Lữ Lạc xuất hiện liền sau (707, 720). Các mục 'Lữ sư huynh' ở seq 847 («Lữ sư huynh chắc có thể ứng phó được») và 1145 («Lữ sư bá ... quản lý Tông Môn») nhiều khả năng cũng là Lữ Lạc nhưng không có tên đầy đủ.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Trần Xảo Thiến",
+    "Trần Xảo Thiên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 766-767: tiêu đề «Chương 773: Trần Xảo Thiến» nhưng thoại «Hoàng Phong Cốc Trần Xảo Thiên»; cùng một người viết lệch (Hàn Lập hỏi 'ngươi là người của Trần thị gia tộc', nhắc «Trần Xảo Thiến gả»).",
+   "gap": "G-011"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Lâm Hiên",
+    "Hàn Lập"
+   ],
+   "evidence": "seq 723: «Lâm Hiên than thở, lắc lắc đầu nói» trong cảnh Hàn Lập + Lữ Lạc bàn đấu giá; không có Lâm Hiên nào khác trong cảnh, nhiều khả năng lỗi nguồn thay tên Hàn Lập nhưng văn bản không nói rõ (confidence low).",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nhạc thượng sư",
+    "nữ tử họ Nhạc"
+   ],
+   "confidence": "high",
+   "evidence": "seq 746: «Nữ tử họ Nhạc ...» rồi «Vị đệ nhất nữ thượng sư Mộ Lan tộc vừa thấy cảnh này» — cùng một người; seq 718: «Nhạc thượng sư» cũng là «Áo lục nữ tử ... Mộ Lan tộc đệ nhất nữ pháp sĩ». Các mục 'nữ tử họ Nhạc' ở seq 720, 770 (nữ tử cầm cổ đăng, khớp cổ đăng ở 746), 792 gộp theo cùng người (medium).",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Trọng Thần Sư",
+    "nho sinh họ Trọng",
+    "Mộ Lan thần sư họ Trọng",
+    "thần sư họ Trọng"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 718: «Đa tạ Trọng Thần Sư ... Trọng huynh», «Trọng mỗ»; seq 719: «Trọng thần sư cùng hai hóa thân», «Hàn Lập ... nhìn Mộ Lan Thần sư» — 'Mộ Lan Thần sư' ở đây là chức danh của Trọng thần sư; các mục 'họ Trọng' ở 770-844 cùng người theo tên/họ.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Trọng Thần Sư",
+    "Mộ Lan Thần sư"
+   ],
+   "evidence": "seq 725: «áp chế được Mộ Lan Thần sư» chỉ chức danh chung, chưa chắc chỉ Trọng thần sư; mục c01402 không có họ nên để possibly_same_as.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Âm thượng sư",
+    "Ấm thượng sư"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 718: nguồn lẫn «Âm thượng sư»/«Ấm thượng sư» cho cùng pháp sĩ cao gầy (đã là alias trong mục); lỗi chính tả.",
+   "gap": "G-011"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Vương Thiên Cổ",
+    "Quỷ Linh Môn môn chủ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 790: «hai người Quỷ Linh Môn môn chủ cùng Ngụy Vô Nhai. Vương Thiên Cổ thì đi sau hai người» — hai người khác nhau; seq 794 «Vương môn chủ, Ngụy mỗ...» nói với môn chủ, không phải Thiên Cổ. Lô 0798-0803 gộp là sai.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "split",
+   "from_character": "Vương Thiên Cổ",
+   "names": [
+    "Vương môn chủ"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 790/794: 'Vương môn chủ'/'Vương mỗ' là cách gọi Quỷ Linh Môn môn chủ, không phải Vương Thiên Cổ; alias 'Vương môn chủ' trên mục Vương Thiên Cổ nên bỏ.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hoàn Thương Kì",
+    "Hoàn Thiên Kỳ",
+    "Hoàng Thiên Kỳ"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1241: «Hoàn Thương Kì, là ngươi…» và tự xưng «Hoàn mỗ»; cùng nhân vật thiếu niên họ Hoàn trong lô 1241-1247; Thương Kì/Thiên Kỳ/Hoàng là viết lệch, cùng chuỗi chương nên gộp.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hoàng Lương Linh Quân",
+    "Hoàng Lương linh quân"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1241: «Hoàng Lương đạo hữu», «Hoàng Lương linh quân trả lời»; 'Hoàn Lương' chỉ là viết lệch.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Diệp Dĩnh",
+    "Bạch bào thiếu nữ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1300: «hai đạo nhân ảnh chính là Diệp Dĩnh và Lũng Đông», câu sau «Bạch bào thiếu nữ và Lũng Đông cũng sợ mất cả mật»; seq 1301 «Bạch bào thiếu nữ cười dài nói» rồi «Diệp Dĩnh khẽ cười». 'Tiếu Sinh Sinh' không có trong characters.json, không đủ chứng cứ.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lũng Đông",
+    "Thanh niên nốt ruồi đỏ"
+   ],
+   "confidence": "medium",
+   "evidence": "Alias hiện có trong mục Lũng Đông (lô 1294-1299, theo Pha 1); đồng hành với Diệp Dĩnh ở seq 1300 như nhau.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Bạch mi thanh niên",
+    "Lý đạo hữu"
+   ],
+   "evidence": "Hai mục (c00520 và c02213) cùng alias 'Lý huynh'/'Bạch mi thanh niên' trong lô 1292-1300; có vẻ cùng người, chưa xác minh văn bản.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiểu Hồng",
+    "Du Hồng",
+    "Du tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1307: «Du tiên tử bình tĩnh đề nghị» trong nhóm cùng Lũng Đông/Diệp Dĩnh; mục Tiểu Hồng đã chứa Du tiên tử/Du Hồng; 'Du Hồng' là gõ sai (suy luận từ Pha 1).",
+   "gap": "G-018"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Minh lão quái",
+    "Phỉ Thúy Giao Long"
+   ],
+   "evidence": "seq 1278: «Minh lão quái, ngươi tự mình xuất thủ sao?», «Phân hồn thuật! ... biến thành một con Phỉ Thúy Tiểu Giao và một người lùn» — Giao Long là một hóa thân phân hồn của Minh lão quái; chưa chắc là cùng một 'nhân vật' độc lập.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Công Dương Kĩ",
+    "Công Tôn lão ma"
+   ],
+   "evidence": "seq 1263: «hảo hữu của ta là Công Dương Kĩ» và «nợ Công Tôn lão ma một món nợ nhân tình» trong cùng chương; có vẻ cùng người nhưng văn bản không nối rõ.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Giám Sát Thiên Vệ",
+    "Công Dương Kĩ"
+   ],
+   "confidence": "low",
+   "evidence": "seq 1263: «nhờ Giám Sát Thiên Vệ ra tay tương trợ» là một thế lực/người khác, không có chứng cứ gộp.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tư trưởng lão",
+    "Lão xích tu"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1367: «do Tư trưởng lão nói những việc...», ngay sau «Lão xích tu một bên từ từ nói»; seq 1354/1357 «lão già râu đỏ» = «Lão già họ Tư» = «nam tử họ Từ» (Từ/Tư lệch chữ).",
+   "gap": "G-018"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Lục phu nhân",
+    "Hoằng mỗ"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 739-740 (Lục phu nhân: hắc bào nữ tử, tông môn có đồng giáp thi, phe Thiên Nam) khác hẳn seq 1497 «Lữ phu nhân» dị tộc; hai người trùng họ chữ. Hai mục 'Lục phu nhân' (c01425/c01430 vs c00538) không nên gộp.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "split",
+   "from_character": "Hoằng mỗ",
+   "names": [
+    "Hỏa Nguyệt"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1497: «Hoằng mỗ» là dị tộc nhân trong hồng quang; seq 1499: «Hỏa Nguyệt nhìn thấy cảnh này thì biến sắc» là người khác (tế ti). Alias 'Hỏa Nguyệt nhân' trên Hoằng mỗ không có cơ sở.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nghiên Lệ",
+    "Nguyên Lệ"
+   ],
+   "confidence": "medium",
+   "evidence": "Mục c00027 đã chứa cả hai (alias 'Nghiên đạo hữu', 'Lệ nhi'); đây là viết lệch Nguyên/Nghiên.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nguyên",
+    "Gã đầu to"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1494: «Nguyên huynh» do dị tộc da lục gọi; mục Nguyên có alias 'Vô huynh/Vô mỗ' (lỗi chép); mục 'Gã đầu to' có alias Nguyên huynh/Nguyên mỗ cùng cảnh 1497.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "trung niên nhân Giác Xi tộc (Nanh huynh)",
+    "Nanh đạo hữu"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1499: «một trung niên nhân hơn bốn mươi tuổi ... ngân bào»; seq 1501: «rõ ràng là trung niên nhân Giác Xi Tộc kia»; mục Nanh đạo hữu (1507) có alias 'ngân bào trung niên nhân'.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "thanh niên một sừng",
+    "người mắt cá"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1467: 'Mẫn huynh' (thanh niên một sừng) và 'Giản đạo hữu' (người mắt cá) là hai người khác nhau trong cùng cuộc nói chuyện.",
+   "gap": "G-018"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiêm Tiêm",
+    "Tinh Tộc nữ tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1571: «cảm ứng vị trí Phệ Kim Trùng theo dõi Tiêm Tiêm» rồi «Tinh Tộc nữ tử kia vẫn chưa hoàn toàn đắc thủ» — cùng một người; không thấy Tinh Tộc nữ tử nào khác trong 1566-1570.",
+   "gap": "G-024"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Thải Lưu Anh",
+    "Thái tiền bối",
+    "gia sư của Liễu Thuý Nhi"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1617: Liễu Thuý Nhi nói «gia sư cho mượn Thiên Biến Huyễn Diện», Hàn Lập đáp «độc môn của Thái tiền bối»; seq 1631/1646: «gia sư cùng Đoạn tiền bối» ↔ «Thải Lưu Anh cùng Đoạn Thiên Nhận», «hai người Thải tiền bối sai nhị vị đạo hữu». Thái/Thải là viết lệch.",
+   "gap": "G-024"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lục Phát",
+    "dị tộc nhân tóc xanh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1585: tiêu đề «Đánh chết Lục Phát» cùng cảnh «dị tộc nhân tóc xanh» bị đánh. Mục c02522 (seq 1549) cùng tên chung chưa chắc cùng người.",
+   "gap": "G-024"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "dị tộc nhân tóc xanh",
+    "Lục Phát"
+   ],
+   "evidence": "Mục c02522 'dị tộc nhân tóc xanh' (seq 1549) và c00315 (1577-1584): cách gọi chung, chưa thể xác nhận cùng người.",
+   "gap": "G-024"
+  },
+  {
+   "kind": "split",
+   "from_character": "Yên đạo hữu",
+   "names": [
+    "Bảo đạo hữu"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1702: «À, Bảo đạo hữu, trong Tộc của ta ... Yêu tộc các ngươi» (Bảo thuộc Yêu tộc, được gọi) và «Yên đạo hữu bảo thế không sai» (người khác nói trước); seq 1878: «Bảo đạo hữu yên tâm. Ma tộc lấy ma thú...» — người nói là Ma tộc, Bảo là người nhận. Hai người khác nhau.",
+   "gap": "G-025"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Bạch Quả Nhi",
+    "Quả Nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1714-1717: «nữ đồng Bạch Quả Nhi», mẹ gọi «Quá Nhi»/«Quả Nhi», «nữ đồng tên là Ngân Hạnh Nhi» — cùng bé gái hàn độc; Quá/Quả là lỗi viết. 'Ngân Hạnh Nhi' (1717) cũng chỉ bé này nhưng có thể là tên giả khi vào động phủ, ghi medium.",
+   "gap": "G-025"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Bạch Quả Nhi",
+    "Chu Quả Nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2199: «Bạch Quả Nhi cũng có tu vi đạt tới Hóa Thần trung kỳ» và «Khí Linh Tử, Chu Quả Nhi, hai người các ngươi quay về» — hai người khác nhau cùng xuất hiện.",
+   "gap": "G-025"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nhạc Hoa tiên tử",
+    "Nguyệt Hoa tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1714: «vị Nhạc Hoa tiên tử kia»; seq 1717: «Thiếp thân Nhạc Hoa ... Nhạc Hoa nhất định phải cảm tạ»; 'Nguyệt Hoa' chỉ là viết lệch trong alias, không có Nguyệt Hoa nào khác trong văn bản 1713-1723.",
+   "gap": "G-025"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Hàn Lập",
+    "Kim Mao cự viên"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1742: «Nếu là Hàn Lập ở đây, liếc mắt có thể nhận ra thiếu nữ này chính là Thiên Thu thánh nữ» — Hàn Lập không có mặt trong cảnh Kim Mao Cự Viên (seq 1741 Hàn Lập đang ở chỗ khác, ngoài thành Lũng gia). Suy luận 'Hàn Lập hóa trang' không có cơ sở.",
+   "gap": "G-025"
+  }
+ ]
+}

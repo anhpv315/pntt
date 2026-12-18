@@ -1,0 +1,9 @@
+{
+ "part": "p4_gaps_a",
+ "items": [
+  {
+   "task": "gaps_list",
+   "instruction": "Đọc agent-logs/gaps.md, các mục G-011, G-018, G-024, G-025. Mỗi cặp/nhóm tên được nêu là 'nghi trùng', '=' hay 'gộp/tách' thì tra trong data/pha2/characters.json (trường names/aliases) để biết hiện đang gộp hay tách, rồi quyết định theo bằng chứng chương gốc."
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "part": "p5_gaps_b",
+ "decisions": [
+  {
+   "kind": "merge",
+   "names": [
+    "Bảo Hoa Thánh Tổ",
+    "bạch y nữ tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1805: «Đa tạ Bảo Hoa Thánh Tổ!» — đại hán đáp lời bạch y nữ tử vừa xuất hiện ở 1804, cùng cảnh. Chỉ gộp 'bạch y nữ tử' của seq 1804-1806 (cụm này còn là cách gọi chung của nhiều người khác).",
+   "gap": "G-028"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lực tôn giả",
+    "Lực lão quái",
+    "Bạch giáp Lão hán",
+    "lão giả một sừng"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1882: «hóa thành một tên Bạch giáp Lão hán»; seq 1883: «Đúng là người mà bọn hắn vừa đề cập tới. Lực lão quái!» và «lão giả một sừng»/«Lực tôn giả» cùng người — một người.",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Phi Nha",
+    "Lãnh Nhận",
+    "bạch bào thiếu niên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1895: thiếu niên «trường bào tuyết trắng» và «còn vị này là băng linh bộ đích Phi Nha»; seq 1898 «Lãnh Nhận cũng giao thủ qua» cùng hai tu sĩ mới đến, thiếu niên bào trắng tựa cột đá, gọi «Lãnh huynh». Ghi chú: bản ghi 'bạch bào thiếu niên' (batch 1900-1918, Ma Tôn bạch bào) nhiều khả năng cũng là người này (1903: «Phía sau là Lãnh Nhận cùng nữ tử Ma tộc nhỏ xinh») nhưng chưa đọc đủ 1905-1918.",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Thiết Long",
+    "Tàng lão quái",
+    "hắc giáp nam tử",
+    "Hắc giáp đại hán"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1895: hắc giáp đại hán hợp thể hậu kỳ, lão tự xưng «Lão phu là thánh tộc cương cốt bộ xưng là Thiết Long» cùng Phi Nha; seq 1898: hắc giáp đại hán nói «không riêng gì Tàng mỗ mà cả Lãnh Nhận cũng giao thủ qua» (cùng hai người đó) => Thiết Long = Tàng huynh = hắc giáp đại hán; seq 1903: «Tàng lão quái» và «hắc giáp nam tử» đứng cạnh Lãnh Nhận; seq 1907: «tên họ Tàng hắc giáp đại hán». Suy luận từ cùng cảnh/cùng cặp, nên medium.",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Vũ tiên tử",
+    "nữ tử nhỏ xinh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1906: «\"Vũ tiên tử\" của Ma tộc đương nhiên không lộ ra vẻ sợ hãi» ngay sau câu nói về nữ tử Ma tộc bị tấn công; seq 1903/1898 nữ tử Ma tộc nhỏ xinh đi cùng Lãnh Nhận. Tên 'Vũ tiên tử' đặt trong ngoặc kép (biệt hiệu).",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Xa Kỵ Cung",
+    "lục bào lão giả",
+    "Xa Cung Kỵ"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1900-1901: lục bào lão giả nói chuyện với Hàn Lập; seq 1901: «Bản tọa tên là Xa Kỵ Cung!»; seq 1929 gõ ngược «Xa Cung Kỵ» (cùng lời thệ, lệch thứ tự chữ).",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Cốc trưởng lão",
+    "Ngân phát lão giả",
+    "Cổ huynh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1877: «Cổ huynh không cần quá lo lắng» do Kim Việt thiền sư nói với Cốc trưởng lão (bạch bào) — 'Cổ' là lệch của 'Cốc'; seq 1978: «Ngân phát bạch bào lão giả ngồi tại ví trí đầu» cùng Kim Việt thiền sư, 1979 «Cốc huynh». Cùng hội đồng trưởng lão Ỷ Thiên/Thiên Uyên thành, nên cho là một người; chưa có câu nêu rõ ngân phát = họ Cốc ở 1876.",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Cố lão giả",
+    "lão giả họ Cố"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1972: «Cố huynh nói quá rồi», «Cố lão giả ngáp một cái»; seq 1978: «lão giả họ Cố thần sắc lại nghiêm nghị» — cùng người. 'Cố trưởng lão' có ái đồ bị thương (1971) nhiều khả năng cũng là ông (cùng thành, cùng cảnh).",
+   "gap": "G-030"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Cố lão giả",
+    "Ngân phát lão giả"
+   ],
+   "evidence": "seq 1978: «Vị tu sĩ họ Cố kia lại như có vẻ đăm chiêu» đi sau lời Ngân phát lão giả; seq 1987 «Lão giả họ Cố sắc mặt trắng bệch» rồi «Cốc huynh» — 'Cố' và 'Cốc' có thể là một người viết lệch (nguồn lẫn Cố/Cốc/Cổ) hoặc hai người; không đủ chứng cứ.",
+   "gap": "G-030"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Kim Duyệt",
+    "Kim Việt thiền sư"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1777: «Thiếu nữ này chính là Thiên Bằng bộ tộc đại trưởng lão Kim Duyệt!» (nữ, Thiên Bằng) khác Kim Việt thiền sư (tăng nhân). Dòng seq 1881 «lão phu cùng Kim Duyệt đại sư» nhiều khả năng là gõ lệch 'Kim Việt đại sư' (không có bản ghi riêng 'Kim Duyệt đại sư').",
+   "gap": "G-030"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Chu Quả Nhi",
+    "Chu Quả Tâm"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2043: «Vãn bối gọi Chu Quả Tâm» do thiếu nữ áo vàng của lô 2042-2047 nói; sau đó mọi nơi là Chu Quả Nhi — viết lệch tên của cùng một người.",
+   "gap": "G-031"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Bạch Quả Nhi",
+    "Chu Quả Nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2199: «Bạch Quả Nhi bất ngờ cũng xuất hiện ở trong đó, cũng cùng Chu Quả Nhi không sai biệt» và «Chu Quả Nhi cùng Khí Linh Tử» — hai người xuất hiện song song trong cùng đoạn.",
+   "gap": "G-033"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hạc Nhan",
+    "bà lão"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2105: «một bà lão xấu xí, bàn tay nhăn nheo đang cầm quải trượng»; seq 2107: «Bào lão tên Hạc Nhan thấy vậy liền nổi lên giận dữ đem quải trượng» — cùng người (alias 'bà lão' chỉ đúng ở 2105-2107).",
+   "gap": "G-031"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Niết Sào",
+    "Niết Bàn"
+   ],
+   "evidence": "seq 2093: «ta và Niết Sào đã ở cảnh giới Đại Thừa biết bao nhiêu vạn năm» — lời người nói là một Thánh Tổ khác Niết Bàn?; seq 2094-2095 chỉ có Niết Bàn. Không có câu khẳng định đồng nhất; để riêng, chờ đọc thêm.",
+   "gap": "G-031"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Linh Vương",
+    "bạch bào lão giả"
+   ],
+   "evidence": "Gộp tự động trong lô 2012-2017 (alias 'bạch bào lão giả' ở hai bản ghi Linh Vương); chưa đọc lại văn bản để xác nhận; có thêm các bản ghi 'Linh Vương' ở 1768, 2247, 2294 cần xét theo ngữ cảnh.",
+   "gap": "G-031"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hắc Phượng Yêu Vương",
+    "Tiêu Quán"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2178: «Thiếu phụ là Tiểu Quán của tộc Hắc Phượng»; seq 2181: «Hắc Phượng đạo hữu, ngươi nhận ra vị tiền bối này?» và «Tiêu đạo hữu» (Hàn Lập gọi) đối với «Hắc Phượng Vương» — một người; 'Tiểu Quán' là gõ lệch 'Tiêu Quán'.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Tiểu Hồng",
+    "Hắc Phượng Yêu Vương"
+   ],
+   "evidence": "seq 1292: thiếu phụ váy đen «Du Hồng đến từ Hắc Phượng Tộc»; seq 2178: «Hàn Lập tham gia Vạn Bảo Hội... đã gặp mặt Tiểu Quán một lần». Bản ghi Tiểu Hồng (Du Hồng) hiện có alias 'Hắc Phượng' có thể là cùng hoặc khác người với Tiêu Quán; chưa có câu nối.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Ngân Nguyệt",
+    "Linh Lung đạo hữu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2139: «Hàn Lập vừa gặp lại được Ngân Nguyệt» ngay sau «từ biệt ở Côn Ngô Sơn... chưa gặp lại, Linh Lung tiên tử»; seq 2186: «hậu bối của Ngao Khiếu tiền bối là Linh Lung tiên tử... đi cùng Hàn đạo hữu»; seq 2201 «Linh Lung đạo hữu» trong nhóm đi cùng.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Linh Lung",
+    "Ngân Nguyệt"
+   ],
+   "evidence": "Bản ghi 'Linh Lung' (batch 0994-1031, 1801-1893) tự xưng seq 1020: «Ta là đại công chúa bộ tộc Ngân Nguyệt, Linh Lung!»; Ngân Nguyệt (seq 2139-2140) cũng được gọi Linh Lung tiên tử. Hai bản ghi hiện có alias chéo 'Linh Lung'; có khả năng là một người nhưng chưa đọc đoạn 996-1031 để xác nhận.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hải Đại Thiếu",
+    "Hải Đại Thiểu",
+    "Hải Nguyệt Thiên"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2396: «Hải Đại Thiểu vị này đệ tử thân truyền» và «Ngươi chính là Cổ Nguyệt Thiên»; seq 2401: «Hải Đại Thiếu» / «Nguyệt Thiên» — 'Thiểu/Thiếu' là gõ lệch; Cổ Nguyệt Thiên là tên gốc (Hải Nguyệt Thiên trong lô 2110-2198 là cùng tên 'Nguyệt Thiên').",
+   "gap": "G-035"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Giải Đạo Nhân",
+    "Hoàng Kim Cự Giải"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2159: «hình dáng thật của Giải Đạo Nhân liền trở nên kinh hoảng... thấy được hình dáng của Hoàng Kim Cự Giải» cùng cảnh, cùng nhân vật; «Là Thánh Giải ở Ma Nguyên Hải».",
+   "gap": "G-032"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Nguyệt tiên tử",
+    "Nam Cung Uyển"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2387: «đạo lữ song tu Nam Cung Uyển, đồng thời cũng là vị \"Nguyệt Tiên tử\" có danh vọng rất lớn trong Nhân tộc».",
+   "gap": "G-035"
+  },
+  {
+   "kind": "split",
+   "from_character": "Văn Tư Nguyệt",
+   "names": [
+    "Nguyệt tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2385: «chẳng lẽ các ngươi quên Nguyệt tiên tử rồi à» là lời nói về Nam Cung Uyển (xác nhận 2387); không phải Văn Tư Nguyệt — bản ghi Văn Tư Nguyệt lẫn mention 2385 do trùng chữ 'Nguyệt tiên tử'. Lưu ý: Văn Tư Nguyệt trong Nhân giới có thể cũng được gọi 'Nguyệt tiên tử' ở các chương đầu (seq 423-623) — chỉ bỏ mention từ 2385.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "split_at",
+   "name": "Văn Tư Nguyệt",
+   "from_seq": 2385,
+   "confidence": "high",
+   "evidence": "seq 2385: «Nguyệt Tiên tử tư chất kinh người... tiến giai Đại Thừa» — nói về Nam Cung Uyển (2387); mention từ 2385 không thuộc Văn Tư Nguyệt.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hoa Thạch lão tổ",
+    "Hoa Thạc"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2254: «vị lão tổ Hoa Thạc của Yêu tộc»; seq 2252-2255 cùng lô cũng có «Hoa Thạch» — gõ lệch của cùng người.",
+   "gap": "G-033"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Mạc Giản Ly",
+    "Mặc Giản Ly"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2145/2147/2196 dùng 'Mặc Giản Ly', 2144-2147/2254 dùng 'Mạc Giản Ly' — cùng cảnh/lô, viết lệch.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Phỉ Tiểu Tịch",
+    "Phi Tiểu Tịch"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2148 có cả hai dạng 'Phỉ Tiểu Tịch' và 'Phi Tiểu Tịch'; các seq 2149-2151 tiếp tục dùng Phi — viết lệch cùng người.",
+   "gap": "G-032"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hung Tư Vương",
+    "Hung Ti Vương",
+    "Hung Ty Vương"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2369-2375: 'Hung Tư Vương' (2369-2374), 'Hung Ti Vương' (2370-2371), 'Hung Ty Vương' (2372-2375) xuất hiện liên tục trong cùng trận — viết lệch của một tên.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Bích Ảnh",
+    "Bích Ánh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2374 'Bích Ánh' trong khi 2375 «Bích Ảnh cũng không giữ đối phương lại»; cùng cảnh với Hàn Lập — viết lệch.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hỏa Tu Tử",
+    "Hòa Tu Tư"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2438: «Hàn Lập và Giải Đạo Nhân, Hòa Tu Tư, Ma Quang đang đứng chung một chỗ» — đồng hành cùng Hàn Lập như Hỏa Tu Tử ở 2421-2434; viết lệch.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Phật Cốt Vương",
+    "Âm Ty Quỷ Vương"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2374: «bộ xương màu trắng do Âm Ty Quỷ Vương biến thành» rồi «vị Phật Cốt Vương này»; nhưng seq 2375 có «bốn tên Âm Ty Quỷ Vương» nên 'Âm Ty Quỷ Vương' là danh hiệu chung — chỉ gộp phần chỉ cụ thể bộ xương trắng ở 2374; 'Bạch Cốt' (alias) chưa xác nhận.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Minh Nhất",
+    "Minh Nhị"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2227: «Các ngươi cứ tưởng là đánh bại được Minh Nhất... Minh Nhị ta sẽ đến gặp» và «Chớ vội, Minh Nhị! Ngươi phải dành lại cho lão tam ta» — ba kẻ khác nhau. Quan hệ với Minh Trùng Mẫu (hóa thân) giữ nguyên là suy luận.",
+   "gap": "G-033"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Minh Nhất",
+    "Minh Trùng Mẫu"
+   ],
+   "evidence": "G-033 ghi Minh Nhất/Nhị là hóa thân Minh Trùng Mẫu (inferred); seq 2227 chỉ cho thấy ba anh em Minh Nhất, Minh Nhị, 'lão tam' — chưa có câu nêu gốc Trùng Mẫu.",
+   "gap": "G-033"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiêu Minh",
+    "nam tử đeo mặt nạ"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2348: «lão phụ, một gã đạo sĩ và một gã nam tử đeo mặt nạ, đúng là đám người Tiêu Minh, Vạn Hoa phu nhân» — loại trừ: lão phụ = Vạn Hoa, nam tử mặt nạ = Tiêu Minh (suy luận).",
+   "gap": "G-034"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Kim Đồng",
+    "Phệ Kim Trùng Vương"
+   ],
+   "evidence": "seq 2417 chỉ 'Kim Đồng' bị giáp sĩ ép; seq 2371/2374 'Phệ Kim Trùng Vương' đánh Hàn Lập đồng minh — chưa thấy câu nối trực tiếp; gộp tự động hiện giữ chung.",
+   "gap": "G-035"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Thanh Long thượng nhân",
+    "Thanh Huyết Nhân"
+   ],
+   "evidence": "seq 2186: «Ngày đó Thanh Huyết Nhân ngã xuống, mặc dù không ai tận mắt thấy» ở bản ghi Thanh Long thượng nhân (2186); không chắc 'Thanh Huyết Nhân' là Thanh Long hay nhân vật khác (alias có thể gộp sai).",
+   "gap": "G-032"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Mã Lương",
+    "thanh niên áo đen"
+   ],
+   "evidence": "seq 2393-2394: «thanh niên áo đen» bị xiềng xích, về sau bản ghi Mã Lương lấy alias này; chưa tìm thấy chữ 'Mã Lương' trong 2393-2394 để xác nhận trực tiếp.",
+   "gap": "G-035"
+  }
+ ]
+}

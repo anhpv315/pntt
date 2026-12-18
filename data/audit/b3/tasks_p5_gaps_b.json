@@ -1,0 +1,9 @@
+{
+ "part": "p5_gaps_b",
+ "items": [
+  {
+   "task": "gaps_list",
+   "instruction": "Đọc agent-logs/gaps.md, các mục G-028, G-030, G-031, G-032, G-033, G-034, G-035 (bỏ qua khối seq 1808-1870 vì đã skip). Mỗi cặp/nhóm tên được nêu là 'nghi trùng', '=' hay 'gộp/tách' thì tra trong data/pha2/characters.json (trường names/aliases) để biết hiện đang gộp hay tách, rồi quyết định theo bằng chứng chương gốc."
+  }
+ ]
+}

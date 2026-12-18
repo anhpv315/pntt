@@ -1,0 +1,223 @@
+{
+ "part": "p3_reappear",
+ "decisions": [
+  {
+   "kind": "death_wrong",
+   "name": "Hàn Lập",
+   "seq": 1207,
+   "evidence": "seq 1207: «Hàn Lập đứng dưới cự đại quang đoàn, ngẩng đầu ngắm nhìn» — nhân vật chính còn sống, tiếp tục đến seq 2442; ghi chết là sai."
+  },
+  {
+   "kind": "same_person",
+   "name": "Hàn Lập",
+   "confidence": "high",
+   "evidence": "seq 1207-2442 liên tục là nhân vật chính, không có người trùng tên."
+  },
+  {
+   "kind": "same_person",
+   "name": "Mặc đại phu",
+   "confidence": "high",
+   "evidence": "seq 209: «trước đó sự giáo huấn của một vị sư phụ Mặc đại phu» — chỉ hồi tưởng sau khi chết ở ch56; seq 332, 619, 1789, 2177 cũng chỉ nhắc/tâm ma."
+  },
+  {
+   "kind": "same_person",
+   "name": "Dư Tử Đồng",
+   "confidence": "high",
+   "evidence": "seq 105: «Hàn Lập trước nay tổng cộng chỉ thấy qua Dư Tử Đồng và Kim Quang thượng nhân» và seq 230 «vị Dư Tử Đồng trước kia» — chỉ nhắc lại người đã chết."
+  },
+  {
+   "kind": "split_at",
+   "name": "Khúc Hồn",
+   "from_seq": 1606,
+   "confidence": "medium",
+   "evidence": "seq 1606: «đặt tên cho Cửu Khúc Linh Tham ... là “Khúc Nhi”» — Khúc Nhi (dược linh/linh sâm) là nhân vật khác với thi thể Khúc Hồn (seq 50-711, cuối cùng seq 711 nhắc Huyền Cốt từng đoạt xá thân Khúc Hồn). Các mẫu seq 1967-2298 (Linh khu, Khúc Nhi) thuộc người mới; tên 'Khúc Nhi'/Thiết Nô nên tách."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Khúc Hồn",
+   "seq": 339,
+   "evidence": "seq 341/344/345: «mang theo Khúc Hồn», «Khúc Hồn vẫn đứng phía sau không nhúc nhích» — sau seq 339 Khúc Hồn vẫn hoạt động; seq 339 chỉ là cảnh đấu với “Khúc Hồn” (có Dẫn Hồn chung), không chết. Còn dùng đến seq 375, 505 (phân thân), 711."
+  },
+  {
+   "kind": "same_person",
+   "name": "Chu Nho",
+   "confidence": "high",
+   "evidence": "seq 130: «lời của Chu Nho đã bị hắn giết chết sao» ; seq 140 nhắc lệnh bài lấy từ Chu Nho — chỉ nhắc lại người đã chết ở seq 89-92."
+  },
+  {
+   "kind": "same_person",
+   "name": "Âu Dương Phi Thiên",
+   "confidence": "high",
+   "evidence": "seq 248: «Hàn Lập thế Mặc phủ trừ đi Độc phách sơn trang Âu Dương Phi Thiên» — hồi tưởng."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Phong Nhạc",
+   "seq": 853,
+   "evidence": "seq 854-860: Phong Nhạc tỉnh dậy sau khi giải độc, seq 860 «Phong Nhạc đầu mang nón lá từ bên trong đi ra» — chưa chết ở seq 853 (trúng độc sắp chết)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Phong Nhạc",
+   "confidence": "medium",
+   "evidence": "seq 903: «Hàn Lập đưa ngọc bội của Phong Nhạc cho Phùng chưởng quỹ» — chỉ nhắc ngọc bội/thân phận; cái chết thực (nếu có) nằm giữa seq 860-903, không đủ dữ liệu."
+  },
+  {
+   "kind": "same_person",
+   "name": "Lý Hóa Nguyên",
+   "confidence": "high",
+   "evidence": "seq 359: «Sư phụ của Hàn Lập, Lý Hóa Nguyên ... đã chết trận»; seq 688, 927 chỉ nhắc lại là sư phụ."
+  },
+  {
+   "kind": "split_at",
+   "name": "Lý Hóa Nguyên",
+   "from_seq": 1215,
+   "confidence": "medium",
+   "evidence": "seq 1215: «Lý tiên sinh, hoàng đại sư! Thỉnh nhị vị kiểm tra» do Trương Khuê nói — một Lý tiên sinh kiểm tra xe đội, không liên quan sư phụ Hoàng Phong Cốc; mẫu ghi 'Ghép tên ... inferred'. Alias 'Lý tiên sinh' ghép nhầm."
+  },
+  {
+   "kind": "same_person",
+   "name": "Tề Vân Tiêu",
+   "confidence": "high",
+   "evidence": "seq 349 tựa chương «Tề Vân Tiêu chết»; seq 634: «cùng Tân Như Âm và Tề Vân Tiêu ... báo đại cừu», seq 1095 cũng nhắc — hồi tưởng."
+  },
+  {
+   "kind": "same_person",
+   "name": "Hoàng Long",
+   "confidence": "high",
+   "evidence": "seq 261: «cự hổ khôi lỗi mà tên Hoàng Long của Thiên Trúc Giáo cưỡi» — nhắc lại về người đã chết ở seq 230."
+  },
+  {
+   "kind": "same_person",
+   "name": "Tuyên Nhạc",
+   "confidence": "high",
+   "evidence": "seq 304: «Già Thiên chung, chiến lợi phẩm của Hàn Lập thu được từ Tuyên Nhạc» — nhắc lại sau khi bị giết ở seq 265-266."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Chung Vệ Nương",
+   "seq": 320,
+   "evidence": "seq 322: «Chung Vệ Nương cuối cùng cũng tỉnh táo lại», seq 324-325 còn dùng phù bảo — nàng không chết; cái chết ở seq 320 là Lưu Tĩnh."
+  },
+  {
+   "kind": "same_person",
+   "name": "Chung Vệ Nương",
+   "confidence": "medium",
+   "evidence": "seq 688: Hàn Lập nhớ «Vu Khôn, Tống Mông, Chung Vệ Nương» và đoán họ «đã tọa hóa» — chỉ hồi tưởng, một người."
+  },
+  {
+   "kind": "same_person",
+   "name": "Trần Xảo Thiến",
+   "confidence": "high",
+   "evidence": "seq 1531: «Trần Xảo Thiến, đây là tên của nữ tử mà năm đó đã từng biểu đạt yêu thương» — nhắc lại sau khi mất ở seq 773 (chương «Trần Xảo Thiến»)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Việt hoàng",
+   "confidence": "high",
+   "evidence": "seq 368: «ngọc giản tìm được bên người Việt hoàng» — nhắc lại di vật sau khi bị giết ở seq 325."
+  },
+  {
+   "kind": "same_person",
+   "name": "Ô Sửu",
+   "confidence": "high",
+   "evidence": "seq 1139: «Cực Âm tổ sư và Ô Sửu mà bọn này đã bị hắn diệt sát» — nhắc lại."
+  },
+  {
+   "kind": "same_person",
+   "name": "Cực Âm tổ sư",
+   "confidence": "high",
+   "evidence": "seq 1139: «Cực Âm tổ sư và Ô Sửu mà bọn này đã bị hắn diệt sát»; seq 2179 tâm ma biến thành Cực Âm tổ sư — chỉ nhắc/tâm ma sau cái chết ở seq 1107."
+  },
+  {
+   "kind": "same_person",
+   "name": "Thiên Tinh Song Thánh",
+   "confidence": "high",
+   "evidence": "seq 1159: «Thiên Tinh Song Thánh mấy chục năm trước đã vẫn lạc»; seq 1195 «Năm đó Thiên Tinh Song Thánh dùng phương pháp này bắt chẹt Hàn Lập» — hồi tưởng; seq 1114 họ còn sống (chương 1121 «Điều kiện của Song Thánh») rồi có bước nhảy thời gian, cùng một cặp nhân vật."
+  },
+  {
+   "kind": "same_person",
+   "name": "Hồ Nguyệt",
+   "confidence": "high",
+   "evidence": "seq 497: «Hai thanh phi đao này chính là vật của Hồ Nguyệt bị Huyền Cốt sát hại khi xưa» — nhắc lại."
+  },
+  {
+   "kind": "same_person",
+   "name": "Độc Giao",
+   "confidence": "high",
+   "evidence": "seq 588: «Hàn Lập mới nhớ Độc Giao nọ từng nói qua» ; seq 734 tinh hồn Độc Giao trong tay Hàn Lập — hồi tưởng/hồn còn sau cái chết ở seq 537."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Ngao Khiếu",
+   "seq": 2235,
+   "evidence": "seq 2246 còn là «lão tổ Yêu tộc ... hồn bị thương trong phong ấn» và chương seq 2297 «Ngao Khiếu Qua Đời» — chết thật ở khoảng seq 2297-2304, không phải seq ~2235 (medium)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Ngao Khiếu",
+   "confidence": "medium",
+   "evidence": "seq 2294-2297 cùng một lão tổ Yêu tộc, tổ phụ Ngân Nguyệt; không có người trùng tên."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Điền Cầm Nhi",
+   "seq": 1094,
+   "evidence": "seq 1094: «nhìn ánh mắt của Điền Cầm Nhi lại càng thấy cổ quái hơn» và seq 1125 «thiếu nữ ... Điền Cầm Nhi» — còn sống nhiều chục chương sau; ghi chết ở 1094 sai (chết thật là độ kiếp Hóa Thần thất bại, nhắc ở seq 2436)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Điền Cầm Nhi",
+   "confidence": "high",
+   "evidence": "seq 2436: «hắn năm đó đệ tử Điền Cầm Nhi» — cùng một người, nhắc lại đệ tử cũ."
+  },
+  {
+   "kind": "same_person",
+   "name": "Hô lão ma",
+   "confidence": "medium",
+   "evidence": "seq 1517: «Nguyên thần đăng đã vỡ nát, sớm bị cho rằng đã chết»; seq 1684: «người ... cùng tiến vào không gian tiết điểm với Hướng Chi Lễ, chính là Hô lão ma» — nguyên thần còn trong huyết ảnh, cùng một người (khả năng c: chưa chết hẳn)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Lũng gia lão tổ",
+   "confidence": "high",
+   "evidence": "seq 2128-2144 nhắc nhóm Lũng gia lão tổ đã chết; chết thật ở seq 2088 «Lũng gia lão tổ cùng vũ y nữ tử bị cảnh này dọa» (tự bạo) — chỉ nhắc lại."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Lũng gia lão tổ",
+   "seq": 2033,
+   "evidence": "seq 2065: «Hàn Lập cùng đám người Lũng gia lão tổ» vẫn đồng hành, seq 2088 mới chết trong vụ tự bạo — chết ở seq 2033 là sai (medium; số seq xấp xỉ)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Thiên Thu thánh nữ",
+   "confidence": "high",
+   "evidence": "seq 2195: «Thiên Thu Thánh nữ của tệ tộc còn sống hay không?» và seq 2262 nhắc — hồi tưởng sau cái chết ở seq 2082."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Thiên Thu thánh nữ",
+   "seq": 2019,
+   "evidence": "seq 2019 «đám người Thiên Thu thánh nữ cũng sao chép một lần», seq 2082 còn sống thi triển — chết thật ở seq ~2082, không phải 2019 (medium)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Bạch Thích",
+   "confidence": "medium",
+   "evidence": "seq 2247: Bạch Thích bị Linh Vương mượn cơ thể bằng Phân Linh Phù (chỉ nhắc) sau cái chết ở seq 2082; cùng một người."
+  },
+  {
+   "kind": "death_wrong",
+   "name": "Bạch Thích",
+   "seq": 2023,
+   "evidence": "seq 2082: «lão giả tên Bạch Thích kia vẫn đứng im không nhúc nhích trong màn bạch quang» — còn sống đến seq 2082; chết ở seq 2023 sai (medium)."
+  },
+  {
+   "kind": "same_person",
+   "name": "Minh Trùng Mẫu",
+   "confidence": "medium",
+   "evidence": "seq 2232-2242: bị Thiên Phạt Chi Lôi giết (mẫu ghi chương 2242); các seq 2246-2440 chỉ nhắc «bị Hàn Lập chém chết» — cùng một nhân vật, không có người trùng tên."
+  }
+ ]
+}

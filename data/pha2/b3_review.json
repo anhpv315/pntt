@@ -1,0 +1,399 @@
+{
+ "reappear_after_death": [
+  {
+   "key": "khúc hồn",
+   "death_read_order": 339,
+   "reappear_read_order": 375,
+   "batch": "0375-0381"
+  }
+ ],
+ "alias_cooccur": [
+  {
+   "a": "ngân nguyệt",
+   "b": "linh lung",
+   "clash": [
+    "ngân nguyệt",
+    "linh lung"
+   ],
+   "same_batches": [
+    "1015-1020",
+    "1021-1025",
+    "1026-1031"
+   ]
+  },
+  {
+   "a": "ngân nguyệt",
+   "b": "linh lung tiên tử",
+   "clash": [
+    "ngân nguyệt",
+    "linh lung tiên tử"
+   ],
+   "same_batches": [
+    "2182-2187"
+   ]
+  },
+  {
+   "a": "vân lộ lão ma",
+   "b": "cổ lão ma",
+   "clash": [
+    "vân lộ lão ma",
+    "cổ lão ma"
+   ],
+   "same_batches": [
+    "0731-0736"
+   ]
+  },
+  {
+   "a": "lâm ngân bình",
+   "b": "thiên lan thánh nữ",
+   "clash": [
+    "lâm ngân bình",
+    "thiên lan thánh nữ"
+   ],
+   "same_batches": [
+    "0976-0976"
+   ]
+  },
+  {
+   "a": "linh lung",
+   "b": "ngân nguyệt",
+   "clash": [
+    "linh lung",
+    "ngân nguyệt"
+   ],
+   "same_batches": [
+    "1015-1020",
+    "1021-1025",
+    "1026-1031"
+   ]
+  },
+  {
+   "a": "linh lung yêu phi",
+   "b": "linh lung tiên tử",
+   "clash": [
+    "ngân nguyệt",
+    "linh lung"
+   ],
+   "same_batches": [
+    "1015-1020",
+    "1021-1025",
+    "1026-1031"
+   ]
+  },
+  {
+   "a": "minh lão quái",
+   "b": "phỉ thúy giao long",
+   "clash": [
+    "minh lão quái",
+    "phỉ thúy giao long"
+   ],
+   "same_batches": [
+    "1259-1264"
+   ]
+  },
+  {
+   "a": "hải đại thiếu",
+   "b": "nguyệt thiên",
+   "clash": [
+    "hải đại thiếu",
+    "nguyệt thiên"
+   ],
+   "same_batches": [
+    "2399-2404"
+   ]
+  },
+  {
+   "a": "hải nguyệt thiên",
+   "b": "nguyệt thiên",
+   "clash": [
+    "hải đại thiếu",
+    "nguyệt thiên"
+   ],
+   "same_batches": [
+    "2399-2404"
+   ]
+  },
+  {
+   "a": "tiêu minh",
+   "b": "tiêu lão quái",
+   "clash": [
+    "tiêu minh",
+    "tiêu lão quái"
+   ],
+   "same_batches": [
+    "2342-2347"
+   ]
+  }
+ ],
+ "hard_split": [
+  {
+   "key": "chu nho",
+   "at_read_order": 1387
+  },
+  {
+   "key": "phong nhạc",
+   "at_read_order": 850
+  },
+  {
+   "key": "huyết ảnh",
+   "at_read_order": 2238
+  }
+ ],
+ "override_unmatched": [
+  {
+   "names": [
+    "Địa Huyết",
+    "Địa Huyết lão quái",
+    "Huyết lão quái",
+    "huyết lão quái",
+    "Địa Huyết đạo hữu"
+   ],
+   "missing": [
+    "Địa Huyết đạo hữu"
+   ]
+  },
+  {
+   "names": [
+    "Chi tiên",
+    "chi tiên",
+    "Linh Khu",
+    "Linh khu",
+    "linh khu của Hàn Lập"
+   ],
+   "missing": [
+    "linh khu của Hàn Lập"
+   ]
+  },
+  {
+   "names": [
+    "Nam Cung Uyển",
+    "Nam Cung Nguyệt",
+    "Cung Uyển"
+   ],
+   "missing": [
+    "Nam Cung Nguyệt",
+    "Cung Uyển"
+   ]
+  },
+  {
+   "names": [
+    "Trọng Thần Sư",
+    "nho sinh họ Trọng",
+    "Mộ Lan thần sư họ Trọng",
+    "thần sư họ Trọng"
+   ],
+   "missing": [
+    "Mộ Lan thần sư họ Trọng",
+    "thần sư họ Trọng"
+   ]
+  },
+  {
+   "names": [
+    "Lực tôn giả",
+    "Lực lão quái",
+    "Bạch giáp Lão hán",
+    "lão giả một sừng"
+   ],
+   "missing": [
+    "lão giả một sừng"
+   ]
+  },
+  {
+   "names": [
+    "Xa Kỵ Cung",
+    "lục bào lão giả",
+    "Xa Cung Kỵ"
+   ],
+   "missing": [
+    "lục bào lão giả"
+   ]
+  },
+  {
+   "names": [
+    "Cốc trưởng lão",
+    "Ngân phát lão giả",
+    "Cổ huynh"
+   ],
+   "missing": [
+    "Ngân phát lão giả"
+   ]
+  },
+  {
+   "names": [
+    "Ngân Nguyệt",
+    "Linh Lung đạo hữu"
+   ],
+   "missing": [
+    "Linh Lung đạo hữu"
+   ]
+  }
+ ],
+ "multi_name": [
+  {
+   "id": "c00002",
+   "name": "Ngân Nguyệt",
+   "names": [
+    "Linh Lung",
+    "Linh Lung Yêu Phi",
+    "Linh Lung tiên tử",
+    "Lung Linh tiên tử",
+    "Lung nhi",
+    "Ngân Nguyệt"
+   ]
+  },
+  {
+   "id": "c00003",
+   "name": "Nam Cung Uyển",
+   "names": [
+    "Nam Cung Bình",
+    "Nam Cung Uyển",
+    "Nguyệt tiên tử",
+    "Uyển Nhi",
+    "Uyển nhi",
+    "bạch y nữ tử"
+   ]
+  },
+  {
+   "id": "c00011",
+   "name": "Hải Đại Thiếu",
+   "names": [
+    "Hải Nguyệt Thiên",
+    "Hải Đại Thiếu",
+    "Hải Đại Thiểu",
+    "Hải đại thiếu",
+    "Nguyệt Thiên"
+   ]
+  },
+  {
+   "id": "c00020",
+   "name": "Cực Âm tổ sư",
+   "names": [
+    "Cực Âm",
+    "Cực Âm Lão Tổ",
+    "Cực Âm Tổ Sư",
+    "Cực Âm lão ma",
+    "Cực Âm lão quái",
+    "Cực Âm lão tổ",
+    "Cực Âm tổ sư"
+   ]
+  },
+  {
+   "id": "c00023",
+   "name": "Huyết Quang",
+   "names": [
+    "Huyết Quang",
+    "Huyết Quang Thánh Tổ",
+    "Huyết Quang Thánh tổ",
+    "Huyết Quang thánh tổ",
+    "Huyết Quang tiểu tử",
+    "Huyết Tý",
+    "Huyết bào Nam tử",
+    "Huyết tý",
+    "Huyết ảnh"
+   ]
+  },
+  {
+   "id": "c00054",
+   "name": "Địa Huyết",
+   "names": [
+    "Huyết lão quái",
+    "huyết bào nhân",
+    "huyết lão quái",
+    "Địa Huyết",
+    "Địa Huyết lão quái",
+    "Địa Huyết đạo hữu"
+   ]
+  },
+  {
+   "id": "c00062",
+   "name": "Tống sư điệt",
+   "names": [
+    "Tống Ngọc",
+    "Tống nữ",
+    "Tống sư điệt",
+    "nữ tử họ Tống"
+   ]
+  },
+  {
+   "id": "c00065",
+   "name": "Hắc Phượng Yêu Vương",
+   "names": [
+    "Hắc Phượng Vương",
+    "Hắc Phượng Yêu Vương",
+    "Hắc Phượng Yêu vương",
+    "Tiêu Quán",
+    "Tiêu Tiên Tử",
+    "Tiêu tiên tử",
+    "Tiểu Quán"
+   ]
+  },
+  {
+   "id": "c00080",
+   "name": "Tiểu Hồng",
+   "names": [
+    "Chu Hồng",
+    "Du Hồng",
+    "Du tiên tử",
+    "Tiêu Hồng",
+    "Tiểu Hồng"
+   ]
+  },
+  {
+   "id": "c00087",
+   "name": "Thất thúc",
+   "names": [
+    "Diệp Nguyệt Thánh",
+    "Quái nhân đầu to",
+    "Thất thúc",
+    "quái nhân đầu to",
+    "Đại đầu quái nhân",
+    "đại đầu quái nhân"
+   ]
+  },
+  {
+   "id": "c00089",
+   "name": "Vạn Niên Thi Hùng",
+   "names": [
+    "Hùng Sư",
+    "Hùng sư",
+    "Thi Hùng",
+    "Tứ Tán chân nhân",
+    "Vạn Niên Thi Hùng",
+    "Vạn năm thi hùng",
+    "thi hùng"
+   ]
+  },
+  {
+   "id": "c00110",
+   "name": "Hồng Phất",
+   "names": [
+    "Hồng Phất",
+    "Hồng Phất sư thúc",
+    "Hồng Phất sư thúc tổ",
+    "Hồng Phất tiên cô"
+   ]
+  },
+  {
+   "id": "c00172",
+   "name": "Thiết Long",
+   "names": [
+    "Hắc giáp đại hán",
+    "Thiết Long",
+    "Tàng lão quái",
+    "hắc giáp nam tử",
+    "hắc giáp đại hán"
+   ]
+  },
+  {
+   "id": "c00206",
+   "name": "Huyễn vương",
+   "names": [
+    "Huyễn Diệp Vương",
+    "Huyễn Diệp vương",
+    "Huyễn vương",
+    "trung niên nam tử trong quan tài giữa",
+    "đại vương (thi vương nam)"
+   ]
+  }
+ ]
+}

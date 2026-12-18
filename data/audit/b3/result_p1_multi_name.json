@@ -1,0 +1,432 @@
+{
+ "part": "p1_multi_name",
+ "decisions": [
+  {
+   "kind": "merge",
+   "names": [
+    "Khúc Hồn",
+    "Thiết Nô",
+    "Cự hán thiết nô"
+   ],
+   "confidence": "high",
+   "evidence": "seq 63: «ta gọi ngươi là Khúc Hồn đi» — Hàn Lập đặt tên mới cho cự hán 'thiết nô' (seq 50, 60); seq 77 'Cự hán Khúc Hồn'. Seq 124/330/335 'Khúc Hồn đại nhân' là tu sĩ Ngự Linh tông, cùng người (seq 330 'Khúc đại nhân')."
+  },
+  {
+   "kind": "split",
+   "from_character": "Khúc Hồn",
+   "names": [
+    "Khúc Nhi",
+    "Khúc nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1606: «đặt tên cho Cửu Khúc Linh Tham ... là Khúc Nhi» — linh sâm hóa nữ đồng, người khác Khúc Hồn (alias 'nữ đồng' thuộc Khúc Nhi, seq 1606/1643)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Bạch Dao Di",
+    "Bạch tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1037: «Bạch tiên tử... Là Bạch Dao Di sư muội sao?» — 'Bạch tiên tử' là Bạch Dao Di; seq 939 'Thiếp thân là Bắc Minh đảo Bạch Dao Di'."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Bạch Dao Di",
+    "Bạch Bích Dao"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1036: «Bạch Bích Dao tiên tử cùng ta năm đó từng có duyên» — Hàn Lập hỏi bằng tên này ở Tiểu Cực cung, kế đó seq 1037-1038 người đến là Bạch Dao Di; có vẻ biến thể tên do dịch."
+  },
+  {
+   "kind": "split",
+   "from_character": "Bạch Dao Di",
+   "names": [
+    "Bạch Quả Nhi",
+    "Bạch Quả nhi",
+    "Quả Nhi",
+    "Quá Nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1714/1721: «Quả Nhi không muốn rời đi một mình đâu» — nữ hài con gái Thạch Luân, về sau đệ tử ký danh của Hàn Lập, người khác."
+  },
+  {
+   "kind": "split",
+   "from_character": "Bạch Dao Di",
+   "names": [
+    "Bạch Vân Hinh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2038: «tại hạ là Bạch Vân Hinh. Còn đây là hai vị tộc huynh» — người khác, xuất hiện ở Linh giới, không liên quan Dao Di."
+  },
+  {
+   "kind": "split",
+   "from_character": "Bạch Dao Di",
+   "names": [
+    "Ngân Hạnh Nhi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1717: «nữ đồng tên là Ngân Hạnh Nhi» — cháu ngoại của thiếu phụ trong nhóm, người khác."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Băng Phượng",
+    "Băng Phượng tiên tử",
+    "Phượng tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1203: «Phượng tiên tử cũng đồng dạng tiến giai lên Hóa Thần» rồi «Băng Phượng tiên tử trầm mặt» — cùng người (đảo chủ Băng Uyên đảo, dạng người nữ áo bạc)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Băng Phượng",
+   "names": [
+    "Ngân bào nữ tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 860-861: Ngân bào nữ tử chủ trì tế đàn triệu hoán thánh thú ở thảo nguyên Thiên Lan, bối cảnh khác hẳn Băng Phượng (seq 1050+). Nhưng seq 1052-1053 'Ngân sam nữ tử' mới là Băng Phượng dạng người."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lâm Ngân Bình",
+    "Lâm tiên tử",
+    "Thiên Lan thánh nữ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 909: «Thiên Lan Lâm Ngân Bình ra mắt nhị vị đạo hữu» và «bản thân là thánh nữ». 'Lâm tiên tử' ở seq 1000-1007 có thể vẫn là nàng nhưng chưa chắc."
+  },
+  {
+   "kind": "split",
+   "from_character": "Lâm Ngân Bình",
+   "names": [
+    "Lâm Loan",
+    "Lâm Loan tiên tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1813/1826: «Lâm tiên tử của Thiên Vương Tông» / «Lâm Loan tiên tử» — người Thiên Vương Tông ở Linh giới (seq 1813-1979), khác thánh nữ Thiên Lan. Các alias 'Lâm tỷ tỷ/Lâm cô nương/Lâm đạo hữu' ở seq ≥1800 thuộc Lâm Loan."
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Lâm tiên tử",
+    "Lâm Ngân Bình",
+    "Lâm Loan"
+   ],
+   "evidence": "Tên 'Lâm tiên tử' dùng cho cả hai người: seq 908-1007 gần Ngân Bình, seq 1813-1909 là Lâm Loan (Thiên Vương Tông)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Cực Âm",
+    "Cực Âm Lão Tổ",
+    "Cực Âm lão tổ",
+    "Cực Âm Tổ Sư",
+    "Cực Âm tổ sư",
+    "Cực Âm lão ma",
+    "Cực Âm lão quái"
+   ],
+   "confidence": "high",
+   "evidence": "seq 400: 'Cực Âm tổ sư' và 'Cực Âm lão tổ' cùng chỉ một người đang đấu pháp với Xích Hỏa lão quái; seq 399 'Cực Âm lão ma'."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Cực Âm tổ sư",
+    "Ô mỗ"
+   ],
+   "confidence": "high",
+   "evidence": "seq 442: «Thanh đạo hữu, ngươi theo dõi Ô mỗ sao?» — lão quái tự xưng, đoạn ngay trước nhắc 'Cực Âm tổ sư'; seq 424 'gia nghiệp Cực Âm đảo' nói với Ô mỗ. Alias 'Ô đạo hữu' (seq 433) cùng người."
+  },
+  {
+   "kind": "keep_separate",
+   "names": [
+    "Cực Âm",
+    "Ô Sửu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 376/397: Ô Sửu là hậu bối ('gia tổ của Ô Sửu'); seq 442 «Ô Sửu đã được Cực Âm dặn dò» — hai người."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyết Quang",
+    "Huyết Quang Thánh Tổ",
+    "Huyết Quang Thánh tổ",
+    "Huyết Quang thánh tổ",
+    "Huyết bào Nam tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1813: Huyết bào Nam tử tự xưng «bản Thánh Tổ», bị gọi «Huyết Quang đại nhân»; seq 1811/1874 «Bái kiến Huyết Quang Thánh Tổ»."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyết Quang Thánh Tổ",
+    "Huyết ảnh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1811/1874: huyết ảnh (hình ảnh/hóa thân huyết sắc) của Huyết Quang Thánh Tổ cầm Ô trượng; 'huyết ảnh' còn là tên chiêu 'Huyết ảnh độn' (seq 588, 862) nên chỉ gộp trong ngữ cảnh Ma tộc."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyết Quang",
+    "Huyết Quang tiểu tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2084: «bảo vật của Huyết Quang tiểu tử kia» — Hàn Lập/đối phương gọi khinh, cùng Huyết Quang (Tử Ngôn Đỉnh); suy luận."
+  },
+  {
+   "kind": "split",
+   "from_character": "Huyết Quang",
+   "names": [
+    "Huyết Tý",
+    "Huyết tý"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1589: «Thiết sí ma cùng Huyết tí, đều là thánh giai ma thú» — một trong tam ma, người khác Huyết Quang Thánh Tổ; seq 1558 Huyết Tý có thủ hạ nhân diện thứu. Alias 'huyết bào nhân' ở seq 1588-1590 cũng thuộc Huyết Tý."
+  },
+  {
+   "kind": "split",
+   "from_character": "Diệp Dĩnh",
+   "names": [
+    "Vũ Y thiếu nữ",
+    "Vũ y thiếu nữ",
+    "Diệp gia lão tổ",
+    "Diệp gia thái thượng trưởng lão"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1762: Diệp Dĩnh «không dám tiếp lời lão tổ... Mẫu thân đại nhân» và 'Hình dáng... năm sáu phân giống võ y thiếu nữ' — lão tổ Diệp gia (vũ y, Hợp Thể, seq 2002/2060) là mẹ, người khác Diệp Dĩnh (bạch bào thiếu nữ, seq 1292)."
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Diệp tiên tử",
+    "Diệp Tiên tử",
+    "Diệp Dĩnh",
+    "Vũ Y thiếu nữ"
+   ],
+   "evidence": "'Diệp tiên tử' chỉ Diệp Dĩnh ở seq 1310-1321, nhưng chỉ lão tổ Diệp gia (vũ y) ở seq 1728, 2002-2085; cần tách theo seq."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Địa Huyết",
+    "Địa Huyết lão quái",
+    "Huyết lão quái",
+    "huyết lão quái",
+    "Địa Huyết đạo hữu"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1401: «một gã huyết bào nhân, đúng là Địa Huyết lão quái»; seq 1402-1404 gọi 'Huyết lão quái' cho cùng người, giao thuật luyện khôi lỗi."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Địa Huyết",
+    "huyết bào nhân"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1381/1401: huyết bào nhân ở Địa Uyên = Địa Huyết (seq 1381 bị gọi 'Huyết lão quái'). Giới hạn seq ~1380-1522."
+  },
+  {
+   "kind": "split_at",
+   "name": "huyết bào nhân",
+   "from_seq": 1588,
+   "confidence": "medium",
+   "evidence": "seq 1588: «Bên cạnh một gã huyết bào nhân» thuộc nhóm tam ma Ma giới (cùng Thiết huynh), không phải Địa Huyết ở Địa Uyên."
+  },
+  {
+   "kind": "split_at",
+   "name": "Huyết đạo hữu",
+   "from_seq": 1868,
+   "confidence": "medium",
+   "evidence": "seq 1868/1949: 'Huyết đạo hữu' = hóa thân Huyết Quang; seq 2261-2332 'Huyết đạo hữu' = Huyết Nhiên/Huyết Phách (Huyết Thiên đại lục) — không phải Địa Huyết."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hắc Phượng Vương",
+    "Hắc Phượng Yêu Vương",
+    "Hắc Phượng Yêu vương",
+    "Tiêu Quán",
+    "Tiểu Quán"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1737: «Hắc phượng vương Tiêu Quán»; seq 1733 «Bổn cung là Tiêu Quán» (hắc y phụ nhân); seq 2178 'Tiểu Quán của tộc Hắc Phượng' là một trong bảy Đại Yêu Vương."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiêu Quán",
+    "Tiêu Tiên Tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 2182: phụ nhân váy đen Hắc Phượng tộc được Hàn Lập gọi «Tiêu Tiên Tử», hỏi chuyện 'Đại Nhi' — khớp Tiêu Quán (seq 1733)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Hắc Phượng Vương",
+   "names": [
+    "Tiêu tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1329: «tiểu nữ tử xinh xắn... vị Tiêu tiên tử kia» dùng tuyết trắng tiểu phiên, nữ tu Hóa Thần trong nhóm nhiệm vụ (seq 1328-1337) — khác hắc y phụ nhân Hắc Phượng Vương. Alias 'Tiếu tiên tử','Tiếu đạo hữu','nữ tu/nữ tử họ Tiêu/Tiếu' thuộc người này."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tống Ngọc",
+    "nữ tử họ Tống",
+    "Tống nữ",
+    "Tống sư điệt"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1130: «ba nữ tử... Liễu Ngọc, Mộ Phái Linh và tiểu nữ họ Tống Bạch Phượng Phong» cùng nhóm với 'Tống Ngọc' (seq 1131-1133); seq 1140 «Tống sư điệt» / «Tống nữ». Seq 721/1129 cùng 'nữ tử họ Tống Bạch Phượng Phong' (Lạc Vân Tông)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Lung Mộng",
+   "names": [
+    "Linh Lung tiên tử",
+    "Lung Linh tiên tử"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 996: «ta cũng không phải là Linh Lung, mà là Lung Mộng»; seq 2139-2141 Linh Lung tiên tử (đạo hữu của Hàn Lập, Hợp Thể) là người khác. Lung Linh = đảo chữ của Linh Lung."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Lung Mộng",
+    "Lung Mộng Yêu Phi",
+    "Yêu Phi"
+   ],
+   "confidence": "high",
+   "evidence": "seq 996-999/1004: yêu phi tự xưng 'bản phi', tên Lung Mộng, ở cung điện bị Bát Linh Xích trấn áp; seq 998 'Lung Mộng đạo hữu'. Alias 'bản phi','Vương phi','yêu phi' cùng người."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyền Vũ",
+    "Huyền Vũ Phách Hoàng",
+    "Phách Hoàng"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1218: «Huyền Vũ Phách Hoàng khống chế Huyền Vũ kính... gọi tắt là Phách Hoàng»; seq 1767/1805 'Huyền Vũ Bá Hoàng' (alias Bá Hoàng) — cùng người. 'Huyền Vũ huynh' (seq 1297) có thể là ông ta."
+  },
+  {
+   "kind": "split",
+   "from_character": "Huyền Vũ Phách Hoàng",
+   "names": [
+    "Bạch Ảnh"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1297: Bạch ảnh nói «Huyền Vũ huynh quả là tính toán hay» — nên Bạch ảnh không phải Huyền Vũ; seq 1419/1424 'bạch ảnh' là quỷ vật/ảnh nô khác (không liên quan)."
+  },
+  {
+   "kind": "split",
+   "from_character": "Huyền Vũ Phách Hoàng",
+   "names": [
+    "bạch bào nữ tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 975, 1144, 1292, 1419: 'bạch bào nữ tử' là Thiên Lan thánh nữ, đệ tử Hàn Lập, Diệp Dĩnh, quỷ nữ... — tên gọi chung chung, không phải Huyền Vũ."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Du Hồng",
+    "Chu Hồng",
+    "Du tiên tử",
+    "Tiểu Hồng"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1292: «tại hạ là Du Hồng đến từ Hắc Phượng Tộc»; seq 1293 «Chu Hồng... Du tiên tử thực sự quá khen»; seq 1970 «nữ tử Tiểu Hồng của Hắc Phượng tộc» (cùng nhóm nhiệm vụ seq 1301-1326)."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Tiểu Hồng",
+    "Tiêu Hồng"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1733: «Hậu bối của bổn cung là Tiêu Hồng» rồi «Tiểu Hồng nha đầu kia» mắc mưu Diệp gia về Thiên Phượng chân huyết — 'Tiêu Hồng' là biến thể của Tiểu Hồng."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Thất thúc",
+    "Quái nhân đầu to",
+    "quái nhân đầu to",
+    "Đại đầu quái nhân",
+    "đại đầu quái nhân",
+    "Diệp Nguyệt Thánh"
+   ],
+   "confidence": "high",
+   "evidence": "seq 960: «quái nhân đầu to... chính là Diệp gia Thất thúc»; seq 975: «Diệp Nguyệt Thánh sớm đã giả chết» (bị nhận ra), khớp 'giả chết mấy trăm năm'."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Hồng Phất",
+    "Hồng Phất sư thúc",
+    "Hồng Phất sư thúc tổ",
+    "Hồng Phất tiên cô"
+   ],
+   "confidence": "high",
+   "evidence": "seq 143: «nữ nhân duy nhất đạt tới Kết Đan Kỳ của Hoàng Phong Cốc... Hồng Phất sư thúc»; seq 240-241 'Hồng Phất sư bá/sư tỷ/tiên cô' phu nhân áo hồng Kết Đan; seq 165 'sư thúc tổ'."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Chi tiên",
+    "chi tiên",
+    "Linh Khu",
+    "Linh khu",
+    "linh khu của Hàn Lập"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1606: «chi tiên thân thể đúng là vật tuyệt hảo để luyện chế... thế thân» rồi 'linh khu' — Linh Khu là thân thể Chi tiên được luyện thành hóa thân; seq 1913 'Hoá thân Linh Khu'."
+  },
+  {
+   "kind": "split",
+   "from_character": "Chi tiên",
+   "names": [
+    "Hàn Lập da xanh (hóa thân Linh Khu)"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 1913/1924: hóa thân da xanh của Hàn Lập là con rối/hóa thân, không phải Hàn Lập; nên gắn với Linh Khu, không gộp vào Hàn Lập. (Nếu pipeline muốn giữ trong cụm Linh Khu thì chấp nhận.)"
+  },
+  {
+   "kind": "possibly_same_as",
+   "names": [
+    "Chi tiên",
+    "Khúc Nhi"
+   ],
+   "evidence": "seq 1606: Cửu Khúc Linh Sâm tiến giai thành Khúc Nhi, còn Chi tiên (nhân hình, seq 1553-1597) hóa thành 'Hàn Lập' trong tử quang — có vẻ hai thực thể khác nhau, chưa rõ."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyễn Diệp Vương",
+    "Huyễn Diệp vương",
+    "Huyễn vương"
+   ],
+   "confidence": "high",
+   "evidence": "seq 872: «Huyễn vương, nổi tiếng hung tàn» và «Huyễn Diệp vương trong truyền thuyết» ở quan tài; seq 879 'Huyễn Diệp lão ma'/'Huyễn vương' cùng người."
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Huyễn Diệp Vương",
+    "trung niên nam tử trong quan tài giữa",
+    "đại vương (thi vương nam)"
+   ],
+   "confidence": "medium",
+   "evidence": "seq 872-874: thi vương chủ cổ mộ trong quan tài, 'phụ vương' của Vương nhi (seq 873) — suy luận cùng Huyễn Diệp vương, văn bản không ghi tên trực tiếp ở các câu này."
+  }
+ ]
+}
