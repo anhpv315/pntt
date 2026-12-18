@@ -8626,5 +8626,82 @@
    "unmatched_b": [],
    "note": ""
   }
+ ],
+ "inserted_links": [
+  {
+   "inserted_seq": 2440,
+   "printed": 2247,
+   "after_seq": 2240,
+   "before_seq": 2241,
+   "batch": "2440-2440",
+   "context_batches": [
+    "2238-2243"
+   ],
+   "verdict": "linked",
+   "method": "đọc chương gốc cuối 2240, đầu 2241 và 2440",
+   "merges": [
+    {
+     "ev_a": "Hàn Lập đến Quảng Nguyên Trai (2238-2243, chương 2240-2241)",
+     "ev_b": "Hàn Lập gặp Lam Dĩnh, cho xem bản đồ Khấp Linh (2440)",
+     "merged_name": "Hàn Lập đến Quảng Nguyên Trai, gặp Lam Dĩnh và Tử Linh",
+     "chapter_start": 2240,
+     "chapter_end": 2241,
+     "includes_seq": [
+      2440
+     ],
+     "confidence": "high",
+     "reason": "Cuối 2240 Lam Dĩnh nói 'khách quý' đến; 2440 là cuộc gặp; đầu 2241 mở sau khi nói chuyện với Tử Linh xong (Hàn Lập dặn dò vài câu)"
+    },
+    {
+     "ev_a": "Hàn Lập đến Quảng Nguyên Trai (outcome: Tử Linh chọn ở lại Ma giới)",
+     "ev_b": "Hàn Lập nói chuyện với Tử Linh (2440)",
+     "merged_name": "Hàn Lập nói chuyện với Tử Linh, nàng chọn ở lại Ma giới",
+     "chapter_start": 2440,
+     "chapter_end": 2441,
+     "includes_seq": [
+      2440
+     ],
+     "confidence": "high",
+     "reason": "Outcome của sự kiện ở 2238-2243 khớp đúng cảnh trong 2440"
+    }
+   ],
+   "resolves": [
+    "plot_thread 'Nghi mất chương giữa seq 2240 và 2241' (2238-2243)",
+    "G-033(1), G-043 (mất chương in 2247)"
+   ],
+   "note": "Pha 2: dựng dòng thời gian theo after_seq. Plot thread 'Bảo tàng Khấp Linh' (2241, open) nối với 'Bí tàng Khấp Linh' (2440): cùng mạch, 2440 đứng trước."
+  },
+  {
+   "inserted_seq": 2441,
+   "printed": 2285,
+   "after_seq": 2277,
+   "before_seq": 2279,
+   "batch": "2441-2441",
+   "context_batches": [
+    "2274-2278",
+    "2279-2283"
+   ],
+   "verdict": "linked",
+   "method": "đọc chương gốc cuối 2277, đầu 2279 và 2441",
+   "merges": [
+    {
+     "ev_a": "Trận Hàn Lập đấu lão già họ Dịch (2274-2278, 2276-2277)",
+     "ev_b": "Hàn Lập đấu lão già họ Dịch (2441)",
+     "ev_c": "Hàn Lập đại chiến lão già họ Dịch (2279-2283, 2279-2283)",
+     "merged_name": "Hàn Lập đại chiến lão già họ Dịch",
+     "chapter_start": 2276,
+     "chapter_end": 2283,
+     "includes_seq": [
+      2441
+     ],
+     "confidence": "high",
+     "reason": "Cuối 2277 Ngũ Sắc Khổng Tước hiện; 2441 là phần (4) Hàn Lập hóa Khổng Tước rồi Cự Viên, hai ngọn núi bị năm kiếm chặn; đầu 2279 vẫn trận đó, nhắc năm Tinh Kiếm"
+    }
+   ],
+   "resolves": [
+    "G-034(2), G-043 (mất phần (4) in 2285)"
+   ],
+   "note": "Bản dán 2441 dừng ở cảnh nhíu mày, có thể thiếu đoạn cuối. Tên con Khổng Tước của lão: 'Tử Sắc Khổng Tước' (2276) vs 'Ngũ Sắc Khổng Tước' (2441): cần chuẩn hoá ở Pha 2. Seq 2278 vẫn skip."
+  }
  ]
 }

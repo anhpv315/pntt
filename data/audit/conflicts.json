@@ -3597,5 +3597,57 @@
    "evidence": "Ch.2421 Mã Lương bị chém đầu (câu cuối chương); ch.2422 Hàn Lập thu túi trên xác, ch.2429 chỉ hồi tưởng 'tên Tiên Nhân Mã Lương kia'.",
    "suggested_fix": "Giữ chết seq 2421; không sửa."
   }
- ]
+ ],
+ "inserted_chapters_review": {
+  "date": "2026-12-18",
+  "batches": [
+   "2440-2440",
+   "2441-2441"
+  ],
+  "result": "0 mâu thuẫn thật; 4 mục nhắc lại hợp lệ; 2 điểm cần chuẩn hoá ở Pha 2",
+  "items": [
+   {
+    "check": "cultivation",
+    "entity": "Hàn Lập",
+    "verdict": "ok",
+    "evidence": "Đại Thừa ở 2440, 2441 khớp 2438-2439 (Đại Thừa từ 2170/2180); không tụt cảnh giới"
+   },
+   {
+    "check": "dead_then_appears",
+    "entity": "Lục Cực",
+    "verdict": "ok_recap",
+    "evidence": "Chết ở seq 2240 (Bảo Hoa diệt); 2440 chỉ nhắc lại tin cho Tử Linh, đã ghi note 'nhắc lại'"
+   },
+   {
+    "check": "dead_then_appears",
+    "entity": "Minh Trùng Mẫu",
+    "verdict": "ok_recap",
+    "evidence": "Chết 2236 và 'bị Hàn Lập chém chết' 2246 (hai ghi nhận gốc, chưa thống nhất, ngoài phạm vi); 2440 chỉ nhắc lại"
+   },
+   {
+    "check": "status",
+    "entity": "Tử Linh",
+    "verdict": "ok",
+    "evidence": "2117 bị Lục Cực khống chế → 2440 được tự do → 2241 ở lại Ma giới; liền mạch"
+   },
+   {
+    "check": "ownership",
+    "entity": "Bản đồ kho báu Khấp Linh",
+    "verdict": "missing_event_low",
+    "evidence": "Chưa mục nào ghi Hàn Lập có bản đồ từ chương nào (gạch/bản đồ Khấp Linh); 2440 chỉ cho Lam Dĩnh xem, 2243 Hàn Lập tự mở bốn miếng gạch → KHÔNG đổi chủ (đã xoá state_change sai của agent)"
+   },
+   {
+    "check": "ownership",
+    "entity": "Chân Huyết Thánh Cầm",
+    "verdict": "ok",
+    "evidence": "Lời lão già họ Dịch nhận ra Hàn Lập luyện hóa một ít; không mục xung đột"
+   },
+   {
+    "check": "naming",
+    "entity": "Ngũ Sắc / Tử Sắc Khổng Tước của lão già họ Dịch",
+    "verdict": "normalize_phase2",
+    "evidence": "2276 'Tử Sắc Khổng Tước' (owner lão già họ Dịch), 2441 'Ngũ Sắc Khổng Tước'"
+   }
+  ]
+ }
 }
