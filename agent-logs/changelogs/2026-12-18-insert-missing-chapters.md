@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: DONE
-commit: -
+commit: 4f81978, f9d51ca, 65da42f
 
 ## Mục tiêu
 Lấp hai chỗ mất chương thật của G-043 bằng bản gốc user cung cấp, nạp như Pha 1.
@@ -22,4 +22,4 @@ Lấp hai chỗ mất chương thật của G-043 bằng bản gốc user cung c
 - Bổ sung state_changes thủ công: 2440 thành 9 (Tử Linh được tự do, tặng bí thuật/đan dược, Bảo Hoa giữ kín tin, Hàn Lập tìm bí thuật), 2441 thành 9 (Chân Huyết Thánh Cầm, bị giam/thoát, năm kiếm, hai ngọn núi); thêm item 'Bí thuật ma công và đan dược'.
 
 ## Còn lại
-- Bản dán có thể thiếu vài dòng cuối. state_changes mỏng (chưa chạy bổ sung kiểu G-039). Seq 2420 (in 2427) vẫn mất, chưa có bản nguồn.
+- Bản dán có thể thiếu vài dòng cuối. Seq 2420 (in 2427) vẫn mất, chưa có bản nguồn. Pha 2: chuẩn hoá 'Tử Sắc'/'Ngũ Sắc Khổng Tước', sắp thứ tự theo `inserted_chapters`.
