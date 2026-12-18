@@ -33,7 +33,7 @@ Lấp hai chỗ mất chương thật của G-043 bằng bản gốc user cung c
 - Đối chiếu 4F: các tiêu đề nguồn ngoài ở gốc 1814-1875 đều có sẵn ở seq 1750-1807 (in 1756-1813); không mất nội dung, G-036 giữ nguyên. In 2247, 2285, 2200 đã xác minh đủ.
 
 - Đợt 3: hetushu (bản Trung) xác nhận 1229, 2144, 15, 2223, 2225, 2247, 2285, 2200; ghi `overrides.json` → `goc_numbers` (số gốc cho 17 seq gộp/lệch). Kiểm trên bản in: Hắc la/Tề Thiên La (seq 1749-1750), Ma Dơi (2) trong seq 1871, Thí dược thỏ (seq 22), Kích Đấu gộp trong seq 262: đều có, không thiếu.
-- Số gốc cho mọi seq: `tools/build_goc_map.py` (DP căn chỉnh tên với `muc_luc_goc.txt`, mốc cứng `goc_numbers`) → `data/audit/goc_map.json`; thêm mốc seq 430 = gốc 439-442 (Quỷ Vương 1-4). Không cần agent ngoài cho seq 1323-1325 (= gốc 1385-1387). Còn 4 seq conf none (445, 446, 1404, 1513).
+- Số gốc cho mọi seq: `tools/build_goc_map.py` (DP căn chỉnh tên với `muc_luc_goc.txt`, mốc cứng `goc_numbers`) → `data/audit/goc_map.json`; thêm mốc seq 430 = gốc 439-443 (Quỷ Vương 1-5); mọi số gốc 1-2446 đều có seq nhận. Không cần agent ngoài cho seq 1323-1325 (= gốc 1385-1387). Còn 4 seq conf none (445, 446, 1404, 1513).
 - Đợt 2 (bao-cao-2.md): lưu `data/audit/muc_luc_goc.txt`; chương in 2223 đã đủ câu "Bảo Hoa liếc mắt về phía lão già rồi lạnh nhạt trả lời."; xác nhận Ma Dơi gộp 1876-1877, Kinh hồn định = gốc 24, Chiến huống = gốc 265+266. Số gốc các chương gộp D1-D11 có tên và câu đầu trong báo cáo (chưa nạp vào overrides).
 
 ## Còn lại
