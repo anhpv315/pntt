@@ -2,15 +2,19 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-17
+updated: 2026-12-18
 branch: main
-task: Rà soát toàn bộ kết quả Pha 1 trước Pha 2 (lỗi từng lô, liên kết lô kề, đối chiếu nguồn)
+task: Nạp hai chương mất (in 2247, 2285) do user cung cấp, trích xuất như Pha 1
 state: DONE
-stopped_at: Pha 1 xong 404/404 lô; rà soát, bổ sung state_changes, pntt-audit A/B1/B2 và sửa dữ liệu theo B2 đều xong; 0 lỗi nghiêm trọng, 0 quote lệch
+stopped_at: Đã nạp seq 2440 (in 2247) và 2441 (in 2285), trích xuất xong; 406/406 lô, 0 lỗi nghiêm trọng; chưa commit
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-17-review-phase1.md
+changelog: agent-logs/changelogs/2026-12-18-insert-missing-chapters.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-18 — Nạp chương mất 2247 và 2285
+- Xong: `data/chapters/2440.txt` (in 2247, Tâm Tư Của Tử Linh) và `2441.txt` (in 2285, Cuộc chiến với Tu La Thù (4)); `overrides.json` → `inserted_chapters` (after_seq 2240 và 2277); thêm vào `index.json` và manifest; trích xuất 2 lô bằng Sonnet; `check_extract.py` 406/406, 0 lỗi.
+- Pha 2: thứ tự truyện của seq 2440 và 2441 lấy từ `inserted_chapters.after_seq`, không phải số seq.
 
 ### ✅ 2026-12-17 — Rà soát toàn bộ Pha 1
 - Xong: kiểm máy móc, kiểm liên kết, sửa 365 mục, chạy lại 2105-2109/2348-2353/2354-2359, phát hiện và loại khối lặp seq 1808-1870 (G-036).

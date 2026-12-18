@@ -1,0 +1,409 @@
+{
+ "batch": "2440-2440",
+ "chapters": [
+  {
+   "seq": 2440,
+   "title": "Tâm Tư Của Tử Linh (số in: Chương 2247, chương chèn giữa seq 2240 và 2241)",
+   "summary": "Hàn Lập gặp Lam Dĩnh ở Quảng Nguyên Trai, nhờ liên hệ Tử Linh và đưa bản đồ kho báu Khấp Linh để nhờ tìm. Năm ngày sau gặp Tử Linh, báo Lục Cực đã chết; Tử Linh hỏi khả năng phi thăng rồi quyết ở lại Ma giới tu luyện.",
+   "key_points": [
+    "Hàn Lập đã Đại Thừa",
+    "Đưa bản đồ Khấp Linh cho Lam Dĩnh",
+    "Lục Cực và hóa thân đã chết",
+    "Hàn Lập nắm chắc phi thăng 4 thành",
+    "Tử Linh ở lại Ma giới"
+   ],
+   "time_marker": "sau một chén trà; năm ngày sau"
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Nối tiếp cuối seq 2240: Lam Dĩnh nói 'người đến là khách quý', Hàn Lập vào sảnh gặp Lam Dĩnh.",
+  "ends_mid_scene": false,
+  "ending_note": "Cuộc nói chuyện với Tử Linh đã xong; nối đầu seq 2241 (Tử Linh chọn ở lại Ma giới)."
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn huynh",
+    "Hàn đạo hữu",
+    "tiền bối"
+   ],
+   "gender": "nam",
+   "race": "Nhân tộc",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Đã tiến giai Đại Thừa; đến Quảng Nguyên Trai đón Tử Linh, nhờ tìm kho báu Khấp Linh; nắm chắc phi thăng 4 thành.",
+   "identity_hints": [
+    "lão tổ Đại Thừa",
+    "vừa trở ra từ Thủy ấn",
+    "từng hai lần vào Ma giới"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Lam Dĩnh",
+   "aliases": [
+    "Lam cô nương",
+    "cô gái mặc áo gai",
+    "tiểu muội"
+   ],
+   "gender": "nữ",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Người của Quảng Nguyên Trai, quen cũ của Hàn Lập, từng có ân với hắn; nhận tìm kho báu Khấp Linh.",
+   "identity_hints": [
+    "mặc áo gai",
+    "Quảng Nguyên Trai",
+    "có tin tức nhanh nhạy"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Tử Linh",
+   "aliases": [],
+   "gender": "nữ",
+   "race": "thân có Chân Ma khí (gốc Nhân tộc)",
+   "origin": "",
+   "age_note": "",
+   "appearance": "diễm lệ vô song",
+   "personality": "",
+   "description": "Khổ tu ở nơi bí mật, từng tu ma công của Lục Cực; quyết định ở lại Ma giới tu luyện.",
+   "identity_hints": [
+    "quen Hàn Lập",
+    "từng sợ bị Lục Cực luyện thành hóa thân",
+    "muốn phi thăng"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Minh Trùng Mẫu",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Bị coi là đại kiếp nạn của Ma giới; bị Bảo Hoa, Hàn Lập và những người khác liên thủ giết chết trong Thủy ấn (chỉ được nhắc đến).",
+   "identity_hints": [
+    "đại kiếp nạn Ma giới",
+    "chết trong Thủy ấn"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Bảo Hoa",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Cùng Hàn Lập và vài người giết Minh Trùng Mẫu; không để lộ tin Lục Cực chết (chỉ được nhắc đến).",
+   "identity_hints": [
+    "đồng hành Hàn Lập ở Thủy ấn"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Lục Cực",
+   "aliases": [],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Đã chết; tất cả đại hóa thân cũng bị tiêu diệt; từng nói thể chất Tử Linh hợp ma công Ma giới (chỉ được nhắc đến).",
+   "identity_hints": [
+    "chủ ma công Tử Linh tu",
+    "muốn luyện Tử Linh thành hóa thân"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  },
+  {
+   "name": "Khấp Linh Thánh tổ",
+   "aliases": [
+    "Khấp Linh"
+   ],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Thánh tổ Ma giới, chủ nhân bản đồ kho báu (chỉ được nhắc đến).",
+   "identity_hints": [
+    "bí tàng trong lời đồn"
+   ],
+   "named": true,
+   "first_chapter": 2440
+  }
+ ],
+ "creatures": [],
+ "locations": [
+  {
+   "name": "Quảng Nguyên Trai",
+   "type": "cửa hàng/thế lực thông tin",
+   "parent": "Ma giới",
+   "description": "Sảnh lớn tầng ba là nơi Hàn Lập gặp Lam Dĩnh và Tử Linh.",
+   "first_chapter": 2440
+  },
+  {
+   "name": "Thủy ấn",
+   "type": "bí cảnh",
+   "parent": "",
+   "description": "Nơi diễn ra hai trận đại chiến làm Ma giới khiếp sợ; Minh Trùng Mẫu bị giết ở đây.",
+   "first_chapter": 2440
+  },
+  {
+   "name": "Ma giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi Tử Linh chọn ở lại tu luyện.",
+   "first_chapter": 2440
+  },
+  {
+   "name": "Linh giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi Hàn Lập định đưa Tử Linh về; Tử Linh từ chối.",
+   "first_chapter": 2440
+  },
+  {
+   "name": "Tiên giới",
+   "type": "giới",
+   "parent": "",
+   "description": "Nơi Hàn Lập muốn phi thăng đến.",
+   "first_chapter": 2440
+  }
+ ],
+ "factions": [
+  {
+   "name": "Quảng Nguyên Trai",
+   "type": "thương hội",
+   "leader": "Lam Dĩnh",
+   "description": "Được xưng là không gì không biết; nhận giúp tìm bí tàng Khấp Linh.",
+   "first_chapter": 2440
+  }
+ ],
+ "items": [
+  {
+   "name": "Bản đồ kho báu Khấp Linh",
+   "type": "bản đồ",
+   "grade": "",
+   "effects": "Chỉ vị trí bí tàng của Khấp Linh Thánh tổ; gồm bốn vật lớn bằng bàn tay.",
+   "owner": "Hàn Lập (đưa cho Quảng Nguyên Trai nhờ tìm)",
+   "first_chapter": 2440
+  }
+ ],
+ "techniques": [
+  {
+   "name": "ma công của Lục Cực",
+   "type": "ma công",
+   "levels": "",
+   "effects": "Tử Linh tu nhiều năm; gây ma khí trong cơ thể.",
+   "owner": "Tử Linh",
+   "first_chapter": 2440
+  }
+ ],
+ "realms": [
+  {
+   "name": "Đại Thừa",
+   "path": "tu tiên",
+   "description": "Hàn Lập đã tiến giai; Tử Linh dự định tiến vào ở Ma giới.",
+   "first_chapter": 2440
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Chân Ma khí",
+   "category": "thuật ngữ",
+   "definition": "Ma khí trong cơ thể Tử Linh; trừ bỏ sẽ có thể làm suy giảm tu vi, nhưng khôi phục thể chất Nhân tộc.",
+   "first_chapter": 2440
+  },
+  {
+   "term": "Hóa thân (của Lục Cực)",
+   "category": "thuật ngữ",
+   "definition": "Người bị Lục Cực luyện hóa thành hóa thân; các đại hóa thân đã bị tiêu diệt.",
+   "first_chapter": 2440
+  },
+  {
+   "term": "Phi thăng Tiên giới",
+   "category": "quy tắc",
+   "definition": "Hạ giới tu sĩ phi thăng thành tiên nhân chân chính; chưa phi thăng thì có thể bỏ mình vì thiên kiếp.",
+   "first_chapter": 2440
+  }
+ ],
+ "events": [
+  {
+   "name": "Hàn Lập gặp Lam Dĩnh và đưa bản đồ Khấp Linh",
+   "type": "hội kiến",
+   "chapter_start": 2440,
+   "chapter_end": 2440,
+   "location": "Quảng Nguyên Trai",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "nhờ vả"
+    },
+    {
+     "name": "Lam Dĩnh",
+     "role": "nhận lời"
+    }
+   ],
+   "cause": "Hàn Lập muốn gặp Tử Linh và tìm kho báu",
+   "outcome": "Lam Dĩnh hẹn liên hệ Tử Linh, nhận tìm bí tàng",
+   "consequences": [
+    "Hàn Lập ở lại mấy ngày"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "sau một chén trà",
+   "open_at_start": true,
+   "open_at_end": false,
+   "kind": "explicit"
+  },
+  {
+   "name": "Hàn Lập nói chuyện với Tử Linh",
+   "type": "đối thoại",
+   "chapter_start": 2440,
+   "chapter_end": 2440,
+   "location": "Quảng Nguyên Trai",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": ""
+    },
+    {
+     "name": "Tử Linh",
+     "role": ""
+    }
+   ],
+   "cause": "Hàn Lập muốn đưa Tử Linh về Linh giới",
+   "outcome": "Tử Linh quyết ở lại Ma giới; Hàn Lập đưa bí thuật và đan dược",
+   "consequences": [
+    "Tử Linh tu ma công ở Ma giới"
+   ],
+   "winner": "",
+   "methods": "",
+   "time_marker": "năm ngày sau",
+   "open_at_start": false,
+   "open_at_end": false,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Bản đồ kho báu Khấp Linh",
+   "entity_type": "item",
+   "attribute": "owner",
+   "old_value": "Hàn Lập",
+   "new_value": "Quảng Nguyên Trai (Lam Dĩnh) giữ để tìm",
+   "chapter": 2440,
+   "note": "Hàn Lập đưa bản đồ nhờ tìm bí tàng",
+   "quote": "Ta muốn mượn lực lượng của Quảng Nguyên Trai giúp đỡ",
+   "kind": "inferred"
+  },
+  {
+   "entity": "Tử Linh",
+   "entity_type": "character",
+   "attribute": "location",
+   "old_value": "",
+   "new_value": "ở lại Ma giới tu luyện",
+   "chapter": 2440,
+   "note": "Từ chối về Linh giới",
+   "quote": "ta vẫn thấy nếu bản thân muốn thành công, thì ở Ma giới là tốt nhất",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Lục Cực",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "đã chết",
+   "chapter": 2440,
+   "note": "Các đại hóa thân đều bị tiêu diệt",
+   "quote": "tất cả các đại hóa thân đều đã bị tiêu diệt",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "other",
+   "old_value": "nắm chắc phi thăng 2 thành",
+   "new_value": "nắm chắc 4 thành",
+   "chapter": 2440,
+   "note": "Có thêm cơ duyên ở Thủy ấn",
+   "quote": "ta lại có thêm hai thành nữa",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Minh Trùng Mẫu",
+   "entity_type": "creature",
+   "attribute": "status",
+   "old_value": "sống",
+   "new_value": "bị giết",
+   "chapter": 2440,
+   "note": "Bởi Bảo Hoa, Hàn Lập và người khác trong Thủy ấn",
+   "quote": "bị Bảo Hoa cùng mấy người Hàn đạo hữu liên thủ giết chết",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Đại Thừa",
+   "chapter": 2440,
+   "note": "Lão tổ Đại Thừa",
+   "quote": "đã trở thành một lão tổ Đại Thừa",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Lam Dĩnh",
+   "relation": "thành viên",
+   "target": "Quảng Nguyên Trai",
+   "start_chapter": 2440,
+   "end_chapter": null,
+   "note": "đứng đầu/đại diện",
+   "quote": "Quảng Nguyên Trai các ngươi chắc cũng đã biết",
+   "kind": "inferred"
+  }
+ ],
+ "plot_threads": [
+  {
+   "title": "Bí tàng Khấp Linh",
+   "type": "mục tiêu",
+   "description": "Hàn Lập đưa bản đồ cho Quảng Nguyên Trai nhờ tìm vị trí bí tàng.",
+   "opened_chapter": null,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  },
+  {
+   "title": "Tử Linh tu luyện ở Ma giới để phi thăng",
+   "type": "mục tiêu",
+   "description": "Tử Linh quyết ở lại Ma giới, hẹn gặp lại Hàn Lập sau.",
+   "opened_chapter": 2440,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
+}

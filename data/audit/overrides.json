@@ -63,8 +63,7 @@
   "1867": "Khối lặp: seq 1808-1870 (số in 1814-1875, nhiều file gộp như 1813, 1815, 1833) là bản sao của seq 1871-1951 (số in 1876-1957). Giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 (in 1958) và chương cuối in 2446. Cuối seq 1807 (ném Kình Thiên cự chu) nối liền đầu 'Ma Dơi' nên không mất nội dung. Quét: tools/find_dup_chapters.py; seq 1823 là bản dịch khác của 1894 'Giằng co'.",
   "1868": "Khối lặp: seq 1808-1870 (số in 1814-1875, nhiều file gộp như 1813, 1815, 1833) là bản sao của seq 1871-1951 (số in 1876-1957). Giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 (in 1958) và chương cuối in 2446. Cuối seq 1807 (ném Kình Thiên cự chu) nối liền đầu 'Ma Dơi' nên không mất nội dung. Quét: tools/find_dup_chapters.py; seq 1823 là bản dịch khác của 1894 'Giằng co'.",
   "1869": "Khối lặp: seq 1808-1870 (số in 1814-1875, nhiều file gộp như 1813, 1815, 1833) là bản sao của seq 1871-1951 (số in 1876-1957). Giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 (in 1958) và chương cuối in 2446. Cuối seq 1807 (ném Kình Thiên cự chu) nối liền đầu 'Ma Dơi' nên không mất nội dung. Quét: tools/find_dup_chapters.py; seq 1823 là bản dịch khác của 1894 'Giằng co'.",
-  "1870": "Khối lặp: seq 1808-1870 (số in 1814-1875, nhiều file gộp như 1813, 1815, 1833) là bản sao của seq 1871-1951 (số in 1876-1957). Giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 (in 1958) và chương cuối in 2446. Cuối seq 1807 (ném Kình Thiên cự chu) nối liền đầu 'Ma Dơi' nên không mất nội dung. Quét: tools/find_dup_chapters.py; seq 1823 là bản dịch khác của 1894 'Giằng co'."
-  ,
+  "1870": "Khối lặp: seq 1808-1870 (số in 1814-1875, nhiều file gộp như 1813, 1815, 1833) là bản sao của seq 1871-1951 (số in 1876-1957). Giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 (in 1958) và chương cuối in 2446. Cuối seq 1807 (ném Kình Thiên cự chu) nối liền đầu 'Ma Dơi' nên không mất nội dung. Quét: tools/find_dup_chapters.py; seq 1823 là bản dịch khác của 1894 'Giằng co'.",
   "2420": "Thân bài trùng 100% seq 2419 (chỉ khác dòng tiêu đề: in 2427 'Trảm Tiên (Trung)' vs in 2426 '(Thượng)'). Nội dung thật của phần Trung bị MẤT khỏi nguồn. Cuối 2419 Mã Lương vừa nổi giận khi Trảm Nguyên Tiên Kiếm vỡ; đầu 2421 (Hạ) Hàn Lập đã nói 'chính là thân thể Hỏa Linh' và đang giao chiến với Hỏa Tu Tử/quái giao => hở một đoạn. Mọi suy luận về đoạn mất là suy diễn, cần đánh dấu nghi ngờ."
  },
  "label_typos": {
@@ -196,6 +195,24 @@
     1016
    ],
    "note": "Xem ghi chú seq 975 (cùng hiện tượng)."
+  }
+ },
+ "inserted_chapters": {
+  "2440": {
+   "printed": 2247,
+   "title": "Tâm Tư Của Tử Linh",
+   "position": "giữa seq 2240 và 2241",
+   "after_seq": 2240,
+   "source": "user cung cấp 2026-12-18",
+   "note": "Lấp chỗ mất chương in 2247 (G-043/G-033). Khoá seq đặt cuối chuỗi (2440) để không đánh số lại; thứ tự truyện = sau seq 2240, trước 2241. Bản dán có thể thiếu vài dòng cuối."
+  },
+  "2441": {
+   "printed": 2285,
+   "title": "Cuộc chiến với Tu La Thù (4)",
+   "position": "giữa seq 2277 và 2279",
+   "after_seq": 2277,
+   "source": "user cung cấp 2026-12-18",
+   "note": "Lấp chỗ mất chương in 2285 (G-043/G-034). Thứ tự truyện = sau seq 2277 (2278 là bản sao, skip), trước 2279. Bản dán dừng ở cảnh Hàn Lập nhíu mày, có thể thiếu đoạn cuối."
   }
  }
 }

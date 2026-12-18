@@ -1,0 +1,257 @@
+{
+ "batch": "2441-2441",
+ "chapters": [
+  {
+   "seq": 2441,
+   "title": "Cuộc chiến với Tu La Thù (4)",
+   "summary": "Hàn Lập biến thành Ngũ Sắc Khổng Tước đấu với lão già họ Dịch, bị thần thông Cố Hóa Thiên Địa và hai cự trảo năm màu giam giữ. Hắn hiện bản thể Tử Kim Cự Viên, đập nát cột sáng ngọc lưu ly và hai cự trảo, rồi ném hai ngọn núi nhỏ xanh đen vào lão giả đã hóa nửa người nửa chim. Năm thanh trường kiếm của lão chặn đứng hai ngọn núi, khiến Hàn Lập nhíu mày.",
+   "key_points": [
+    "Hàn Lập hóa Ngũ Sắc Khổng Tước nhờ luyện hóa Chân Huyết Thánh Cầm; lão già họ Dịch nhận ra",
+    "Lão già họ Dịch dùng Ngũ Sắc Thần Quang và Cố Hóa Thiên Địa giam Hàn Lập",
+    "Hàn Lập hiện Cự Viên vàng tím, phá cột sáng và cự trảo",
+    "Lão già họ Dịch biến thành nửa người nửa chim, năm thanh trường kiếm chặn hai ngọn núi"
+   ],
+   "time_marker": ""
+  }
+ ],
+ "boundary": {
+  "opens_mid_scene": true,
+  "opening_note": "Chương chèn bổ sung (số in 2285), nằm giữa seq 2277 và seq 2279. Nối tiếp cuối seq 2277 (lão già họ Dịch vừa hiện Ngũ Sắc Khổng Tước, Hàn Lập đối đầu); mở giữa trận Hàn Lập đấu lão già họ Dịch.",
+  "ends_mid_scene": true,
+  "ending_note": "Nối sang đầu seq 2279 (phần 5 của trận đánh). Bản dán dừng ở cảnh Hàn Lập nhíu mày trước năm thanh trường kiếm chặn hai ngọn núi, nên có thể thiếu đoạn cuối."
+ },
+ "characters": [
+  {
+   "name": "Hàn Lập",
+   "aliases": [
+    "Hàn mỗ",
+    "Tử Kim Cự Viên do Hàn Lập biến thành"
+   ],
+   "gender": "",
+   "race": "",
+   "origin": "",
+   "age_note": "",
+   "appearance": "",
+   "personality": "",
+   "description": "Biến thành Ngũ Sắc Khổng Tước rồi Cự Viên vàng tím để đấu lão già họ Dịch; đã tiến cấp Đại Thừa.",
+   "identity_hints": [
+    "nhân vật chính",
+    "đối đầu lão già họ Dịch ở trận Tu La Thù"
+   ],
+   "named": true,
+   "first_chapter": 2441
+  },
+  {
+   "name": "lão già họ Dịch",
+   "aliases": [
+    "lão phu",
+    "Ngũ Sắc Khổng Tước đối diện"
+   ],
+   "gender": "nam",
+   "race": "Ngũ Quang Tộc (theo ngữ cảnh)",
+   "origin": "",
+   "age_note": "",
+   "appearance": "Dạng đầu chim Khổng Tước thân người, mặc cẩm bào, lưng đeo năm thanh trường kiếm màu khác nhau.",
+   "personality": "",
+   "description": "Lão giả tộc Ngũ Sắc Khổng Tước, dùng Ngũ Sắc Thần Quang, Cố Hóa Thiên Địa, sau biến thành nửa người nửa chim đeo năm kiếm.",
+   "identity_hints": [
+    "đối thủ của Hàn Lập",
+    "có thể biến Khổng Tước",
+    "gọi mình là lão phu"
+   ],
+   "named": true,
+   "first_chapter": 2441
+  }
+ ],
+ "creatures": [
+  {
+   "name": "Ngũ Sắc Khổng Tước",
+   "type": "linh thú",
+   "description": "Linh Cầm cực lớn; lão già họ Dịch hiện thân này, Hàn Lập cũng biến hóa thành một con khác.",
+   "abilities": "hào quang năm màu, lông cánh hóa mũi tên, cự trảo, cột sáng ngọc lưu ly",
+   "owner": "lão già họ Dịch",
+   "first_chapter": 2441
+  },
+  {
+   "name": "Tử Kim Cự Viên",
+   "type": "khác",
+   "description": "Vượn lớn mấy chục trượng toàn thân vàng tím, Hàn Lập biến thành; sau lớn tới ba bốn trăm trượng với phù văn bạc.",
+   "abilities": "nắm đấm to như núi nhỏ, bàn tay lông lá vàng tím phá cột sáng bằng máu thịt, ném núi",
+   "owner": "Hàn Lập",
+   "first_chapter": 2441
+  },
+  {
+   "name": "Sơn Nhạc Cự Viên",
+   "type": "yêu thú",
+   "description": "Lão già họ Dịch ngỡ bản thể Hàn Lập là loài này rồi phủ nhận (chỉ được nhắc đến).",
+   "abilities": "",
+   "owner": "",
+   "first_chapter": 2441
+  }
+ ],
+ "locations": [],
+ "factions": [
+  {
+   "name": "Ngũ Quang Tộc",
+   "type": "tộc",
+   "leader": "",
+   "description": "Tộc của Ngũ Sắc Khổng Tước; Hàn Lập nói với đối thủ 'nhất Tộc của đạo hữu'; lão già họ Dịch gọi Chân Huyết Thánh Cầm là của bổn tộc.",
+   "first_chapter": 2441
+  }
+ ],
+ "items": [
+  {
+   "name": "Chân Huyết Thánh Cầm",
+   "type": "tinh huyết",
+   "grade": "",
+   "effects": "Hàn Lập luyện hóa một ít để biến hóa thành thân thể Thánh Cầm (Ngũ Sắc Khổng Tước).",
+   "owner": "Hàn Lập (đã luyện hóa một ít)",
+   "first_chapter": 2441
+  },
+  {
+   "name": "hai ngọn núi nhỏ xanh và đen",
+   "type": "bảo vật",
+   "grade": "",
+   "effects": "Cao khoảng một trượng, ném ra lớn lên hơn trăm trượng, hóa quang cầu xanh đen với sức ép khiến cả Đại Thừa kỳ khó thở.",
+   "owner": "Hàn Lập",
+   "first_chapter": 2441
+  },
+  {
+   "name": "năm thanh trường kiếm của lão già họ Dịch",
+   "type": "pháp bảo",
+   "grade": "",
+   "effects": "Óng ánh năm màu khác nhau, thuấn di tới trước mặt lão, chặn đứng hai ngọn núi.",
+   "owner": "lão già họ Dịch",
+   "first_chapter": 2441
+  }
+ ],
+ "techniques": [
+  {
+   "name": "Ngũ Sắc Thần Quang",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Lông cánh Khổng Tước hóa mũi tên năm màu xuyên phá sóng ánh sáng.",
+   "owner": "lão già họ Dịch",
+   "first_chapter": 2441
+  },
+  {
+   "name": "Thần Quang Thuật",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Hàn Lập dùng khi biến Khổng Tước, hóa sóng ánh sáng năm màu; lão già họ Dịch cho là bản nhái.",
+   "owner": "Hàn Lập",
+   "first_chapter": 2441
+  },
+  {
+   "name": "Cố Hóa Thiên Địa",
+   "type": "thần thông",
+   "levels": "",
+   "effects": "Hiện phù văn năm màu như cấm chế giam cầm, hai cự trảo năm màu đè xuống; bị Cự Viên đánh vỡ.",
+   "owner": "lão già họ Dịch",
+   "first_chapter": 2441
+  },
+  {
+   "name": "biến hóa Ngũ Sắc Khổng Tước của Hàn Lập",
+   "type": "thuật biến hóa",
+   "levels": "",
+   "effects": "Hàn Lập hóa thành Khổng Tước nhờ luyện hóa Chân Huyết Thánh Cầm.",
+   "owner": "Hàn Lập",
+   "first_chapter": 2441
+  }
+ ],
+ "realms": [
+  {
+   "name": "Đại Thừa kỳ",
+   "path": "tu tiên",
+   "description": "Hàn Lập đã tiến cấp Đại Thừa; sức ép hai ngọn núi khiến cả tồn tại Đại Thừa kỳ khó thở.",
+   "first_chapter": 2441
+  }
+ ],
+ "concepts": [],
+ "events": [
+  {
+   "name": "Hàn Lập đấu lão già họ Dịch: Khổng Tước đối Khổng Tước, Cự Viên đối năm kiếm",
+   "type": "chiến đấu",
+   "chapter_start": 2441,
+   "chapter_end": 2441,
+   "location": "",
+   "participants": [
+    {
+     "name": "Hàn Lập",
+     "role": "đối thủ, biến Khổng Tước rồi Cự Viên"
+    },
+    {
+     "name": "lão già họ Dịch",
+     "role": "đối thủ, biến Khổng Tước rồi nửa người nửa chim"
+    }
+   ],
+   "cause": "Hàn Lập muốn luận bàn với kẻ Ngũ Sắc Khổng Tước",
+   "outcome": "Hàn Lập thoát Cố Hóa Thiên Địa bằng Cự Viên; hai ngọn núi bị năm thanh trường kiếm chặn đứng, chưa phân thắng bại",
+   "consequences": [],
+   "winner": "",
+   "methods": "Ngũ Sắc Thần Quang, Thần Quang Thuật, Cố Hóa Thiên Địa, cột sáng ngọc lưu ly, nắm đấm Cự Viên, hai ngọn núi nhỏ xanh đen, năm trường kiếm",
+   "time_marker": "",
+   "open_at_start": true,
+   "open_at_end": true,
+   "kind": "explicit"
+  }
+ ],
+ "state_changes": [
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "other",
+   "old_value": "hình người",
+   "new_value": "Ngũ Sắc Khổng Tước",
+   "chapter": 2441,
+   "note": "biến hóa bằng Chân Huyết Thánh Cầm",
+   "quote": "cũng biến thành một con Linh Cầm cực lớn",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "other",
+   "old_value": "Ngũ Sắc Khổng Tước",
+   "new_value": "Cự Viên vàng tím (Tử Kim Cự Viên)",
+   "chapter": 2441,
+   "note": "",
+   "quote": "hiện ra một con Vượn lớn cỡ mấy chục trượng",
+   "kind": "explicit"
+  },
+  {
+   "entity": "lão già họ Dịch",
+   "entity_type": "character",
+   "attribute": "other",
+   "old_value": "Ngũ Sắc Khổng Tước",
+   "new_value": "nửa người nửa chim, đầu Khổng Tước thân người",
+   "chapter": 2441,
+   "note": "",
+   "quote": "lại biến thành nửa người nửa chim trông vô cùng quỷ dị",
+   "kind": "explicit"
+  },
+  {
+   "entity": "Hàn Lập",
+   "entity_type": "character",
+   "attribute": "cultivation",
+   "old_value": "",
+   "new_value": "Đại Thừa",
+   "chapter": 2441,
+   "note": "chỉ nhắc đã tiến cấp",
+   "quote": "Sau khi tiến cấp Đại Thừa, thân thể hóa thân Cự Viên của mình",
+   "kind": "explicit"
+  }
+ ],
+ "relations": [],
+ "plot_threads": [
+  {
+   "title": "Năm thanh trường kiếm của lão già họ Dịch chặn hai ngọn núi",
+   "type": "bí ẩn",
+   "description": "Năm kiếm thuấn di chặn đứng hai ngọn núi của Hàn Lập; Hàn Lập kinh ngạc, chưa rõ nguyên lý.",
+   "opened_chapter": 2441,
+   "resolved_chapter": null,
+   "resolution": "",
+   "status": "open"
+  }
+ ]
+}
