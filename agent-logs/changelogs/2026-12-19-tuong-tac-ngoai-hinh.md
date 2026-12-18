@@ -2,7 +2,7 @@
 
 date: 2026-12-19
 state: DONE
-commit: -
+commit: aded8c6
 
 ## Mục tiêu
 1. Trang Quan hệ: bấm đường nối giữa 2 người → xem mọi lần gặp, tương tác của 2 nhân vật.

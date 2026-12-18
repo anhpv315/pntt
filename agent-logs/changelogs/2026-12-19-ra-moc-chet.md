@@ -2,7 +2,7 @@
 
 date: 2026-12-19
 state: IN_PROGRESS
-commit: -
+commit: aded8c6
 
 ## Mục tiêu
 Kiểm tra ngẫu nhiên Cực Âm tổ sư cho thấy nhãn 'độ chắc thấp' sai và chữ 'chết'/'tử vong' lặp → rà toàn bộ mốc chết.

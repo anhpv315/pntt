@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: IN_PROGRESS
-commit: -
+commit: aded8c6
 
 ## Mục tiêu
 Trang `/truyen-thua` vẽ chuỗi đổi chủ cho 232 vật, phần lớn là vật liệu, đan dược, phù hàng loạt, loài thú, vật nhiều phần.
