@@ -68,6 +68,58 @@ def batch_start(b):
 PROFILE_FIELDS = ("description", "appearance", "personality", "origin", "age_note", "identity_hints")
 
 
+def assign_stable_ids(chars):
+    """Giữ id ổn định giữa các lần chạy: ghép nhân vật mới với id cũ (data/pha2/characters.json lần trước) theo số
+    lượt nhắc (lô, tên) trùng nhiều nhất — gộp giữ id nhân vật chính, tách ra nhận id mới tiếp sau id lớn nhất.
+    Không có file cũ thì đánh số theo thứ hạng như trước."""
+    path = os.path.join(ROOT, "data/pha2/characters.json")
+    old = []
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            old = json.load(f).get("characters", [])
+    if not old:
+        for k, c in enumerate(chars, 1):
+            c["id"] = f"c{k:05d}"
+        return
+    owner = {}
+    for oc in old:
+        for m in oc.get("mentions", []):
+            owner.setdefault((m["batch"], m["name"]), oc["id"])
+    pairs = []
+    for i, c in enumerate(chars):
+        cnt = Counter(owner[(m["batch"], m["name"])] for m in c["mentions"] if (m["batch"], m["name"]) in owner)
+        pairs += [(n, i, oid) for oid, n in cnt.items()]
+    used_new, used_old = set(), set()
+    for n, i, oid in sorted(pairs, key=lambda x: (-x[0], x[1], x[2])):
+        if i in used_new or oid in used_old:
+            continue
+        chars[i]["id"] = oid
+        used_new.add(i)
+        used_old.add(oid)
+    nxt = max(int(oc["id"][1:]) for oc in old) + 1
+    for i, c in enumerate(chars):
+        if i not in used_new:
+            c["id"] = f"c{nxt:05d}"
+            nxt += 1
+    # id cũ không còn (nhân vật đã gộp) -> id nhận nhiều lượt nhắc của nó nhất; web chuyển hướng 301
+    redir_path = os.path.join(ROOT, "data/pha2/char_redirects.json")
+    redir = {}
+    if os.path.exists(redir_path):
+        with open(redir_path, encoding="utf-8") as f:
+            redir = json.load(f).get("redirects", {})
+    for oid in sorted({oc["id"] for oc in old} - used_old):
+        best = max(((n, chars[i]["id"]) for n, i, o in pairs if o == oid), default=None)
+        if best:
+            redir[oid] = best[1]
+    new_ids = {c["id"] for c in chars}
+    redir = {k: v for k, v in redir.items() if k not in new_ids and v in new_ids}
+    with open(redir_path, "w", encoding="utf-8") as f:
+        json.dump({"_doc": "id nhân vật đã bị gộp -> id hiện tại (B3 assign_stable_ids)", "redirects": redir},
+                  f, ensure_ascii=False, indent=1)
+    print("id ổn định: giữ", len(used_new), "| id mới", len(chars) - len(used_new),
+          "| id cũ không dùng", len({oc["id"] for oc in old} - used_old))
+
+
 def main():
     with open(os.path.join(ROOT, "data/audit/overrides.json"), encoding="utf-8") as f:
         skip = set(int(s) for s in json.load(f)["skip_seq"])
@@ -328,8 +380,7 @@ def main():
     order_idx = sorted(range(len(chars)), key=lambda i: (-chars[i]["n_batches"], chars[i]["first_ro"]))
     chars = [chars[i] for i in order_idx]
     profiles = [profiles[i] for i in order_idx]
-    for k, c in enumerate(chars, 1):
-        c["id"] = f"c{k:05d}"
+    assign_stable_ids(chars)
 
     os.makedirs(os.path.join(ROOT, "data/pha2"), exist_ok=True)
     with open(os.path.join(ROOT, "data/pha2/characters.json"), "w", encoding="utf-8") as f:

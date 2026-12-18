@@ -84,9 +84,42 @@ class Linker:
         return best[0]
 
 
+FIXES = []
+
+
+def apply_fixes(scs, batch):
+    """Áp data/audit/owner_fixes.json lên danh sách state_changes của một lô (set/drop/replace/insert)."""
+    out = []
+    for f in FIXES:
+        if f["op"] == "insert" and f["batch"] == batch:
+            FIXES_USED.add(id(f))
+            out.extend({"entity": f["entity"], "entity_type": "item", "attribute": "owner", "chapter": f["seq"], **r}
+                       for r in f["records"])
+    for sc in scs:
+        hit = [f for f in FIXES if f["op"] != "insert" and norm(f["entity"]) == norm(sc.get("entity") or "") and f["seq"] == sc.get("chapter")
+               and unicodedata.normalize("NFC", f["new_contains"]).lower() in unicodedata.normalize("NFC", sc.get("new_value") or "").lower() and sc.get("attribute") == f.get("attribute", "owner")]
+        if not hit:
+            out.append(sc)
+            continue
+        f = hit[0]
+        FIXES_USED.add(id(f))
+        if f["op"] == "set":
+            out.append({**sc, **f["fields"]})
+        elif f["op"] == "replace":
+            out.extend({**sc, **r} for r in f["records"])
+    return out
+
+
+FIXES_USED = set()
+
+
 def main():
     with open(os.path.join(ROOT, "data/audit/overrides.json"), encoding="utf-8") as f:
         skip = set(int(s) for s in json.load(f)["skip_seq"])
+    fp = os.path.join(ROOT, "data/audit/owner_fixes.json")
+    if os.path.exists(fp):
+        with open(fp, encoding="utf-8") as f:
+            FIXES[:] = [{"new_contains": "", **x} for x in json.load(f)["fixes"]]
     con = sqlite3.connect(os.path.join(ROOT, "data/pntt.db"))
     ro = dict(con.execute("SELECT seq, read_order FROM chapters"))
     alias = {r[0]: r[1:] for r in con.execute("SELECT raw, realm_id, stage_rank, reliable FROM realm_alias")}
@@ -160,7 +193,7 @@ def main():
                     con.execute("INSERT INTO event_participants VALUES(?,?,?,?)",
                                 (eid, pt["name"], L.link(pt["name"], b, s), pt.get("role")))
             n["events"] += 1
-        for sc in d.get("state_changes", []):
+        for sc in apply_fixes(d.get("state_changes", []), b):
             s = sc.get("chapter")
             if s in skip or s not in ro:
                 continue
@@ -252,6 +285,7 @@ def main():
 
     q = lambda sql: con.execute(sql).fetchone()[0]
     print("nạp:", dict(n))
+    print("owner_fixes áp:", len(FIXES_USED), "/", len(FIXES), "| KHÔNG khớp:", [f["entity"] + "@" + str(f["seq"]) for f in FIXES if id(f) not in FIXES_USED])
     print("nối tên:", dict(L.stats))
     print("nối sự kiện qua ranh giới:", dict(joined))
     print("quan hệ theo nhóm:", dict(con.execute("SELECT rel_group, count(*) FROM relations GROUP BY 1").fetchall()))

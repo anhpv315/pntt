@@ -33,14 +33,14 @@ const T = {
   khac: { label: 'Khác', color: '#a7b0bf', w: 1.5, dash: '3 5' }
 };
 const ORDER = ['su', 'than', 'dong', 'thu', 'khac'];
-/* Mỗi nhóm một cung trên elip (độ, trục y hướng xuống) */
+/* Mỗi nhóm một múi (độ, trục y hướng xuống): các tia thẳng từ tâm tới khung chữ nhật */
 const SEC = { su: [198, 270], than: [270, 342], thu: [342, 414], khac: [54, 126], dong: [126, 198] };
 /* Ghi chú trích xuất, không phải vai trò */
 const META = /nhắc đến|nhắc tới|không rõ|suy luận|gián tiếp/i;
 const INV = { 'sư phụ': 'đệ tử', 'đệ tử': 'sư phụ', 'cha mẹ': 'con', 'con': 'cha mẹ', 'chủ sở hữu': 'thuộc quyền', 'thành viên': 'có thành viên' };
 const SMALL = matchMedia('(max-width: 1000px)').matches;
 const CAP = SMALL ? 10 : 16, SECCAP = SMALL ? 3 : 5;
-const grp = g => (g in SEC ? g : 'khac');
+const grp = g => (g in T ? g : 'khac');
 const key = (a, b) => (a < b ? a + '|' + b : b + '|' + a);
 const nameOf = id => (P[id] ? P[id].n : id);
 
@@ -138,17 +138,53 @@ function measure() {
   ry = Math.max(60, cy - nh / 2 - 4);
   stepH = Math.max(80, innerHeight * 0.12);
   scrolly.style.height = Math.round(steps.length * stepH + innerHeight) + 'px';
+  drawZones();
 }
+
+/* Vùng nền mờ: khung chữ nhật chia thành 5 múi bằng các tia thẳng từ tâm (đúng múi SEC mà node được xếp vào); nhãn đặt sát biên ngoài, để thấy vì sao các liên kết cùng loại dồn về một góc */
+const zg = document.createElementNS(NS, 'g');
+zg.setAttribute('aria-hidden', 'true');
+svg.insertBefore(zg, svg.firstChild);
+function drawZones() {
+  const hx = W / 2 - 2, hy = (H - FOOT) / 2 - 2, f = n => n.toFixed(1);
+  const hit = (a, k = 1) => { const t = rectT(a, hx, hy) * k; return [cx + t * Math.cos(RAD(a)), cy + t * Math.sin(RAD(a))]; };
+  const corners = [Math.atan2(hy, hx), Math.atan2(hy, -hx), Math.atan2(-hy, -hx), Math.atan2(-hy, hx)].map(r => (r * 180 / Math.PI + 360) % 360);
+  const L = cx - hx, R = cx + hx, B = cy + hy, Tp = cy - hy, ch = 22, gp = 10;
+  zg.innerHTML = ORDER.map(g => {
+    const [a0, a1] = SEC[g], t = T[g];
+    const inside = corners.map(c => (c < a0 ? c + 360 : c)).filter(c => c > a0 + 0.01 && c < a1 - 0.01).sort((p, q) => p - q);
+    const poly = [[cx, cy], ...[a0, ...inside, a1].map(a => hit(a))].map(p => f(p[0]) + ',' + f(p[1])).join(' ');
+    /* nhãn dạng chip ở góc khung: Sư môn trên-trái, Thân tình trên-phải, Đồng minh dưới-trái, Kẻ thù dưới-phải, Khác giữa đáy */
+    const cw = Math.round(t.label.length * 7 + 24);
+    const [bx, by] = { su: [L + gp, Tp + gp], than: [R - gp - cw, Tp + gp], dong: [L + gp, B - gp - ch], thu: [R - gp - cw, B - gp - ch], khac: [cx - cw / 2, B - gp - ch] }[g];
+    return `<polygon points="${poly}" fill="${t.color}" fill-opacity=".03"/>`
+      + `<rect x="${f(bx)}" y="${f(by)}" width="${cw}" height="${ch}" rx="11" fill="${t.color}" fill-opacity=".1" stroke="${t.color}" stroke-opacity=".35"/>`
+      + `<text x="${f(bx + cw / 2)}" y="${f(by + ch / 2)}" text-anchor="middle" dominant-baseline="central" fill="${t.color}" fill-opacity=".8" font-size="12" font-weight="600">${esc(t.label)}</text>`;
+  }).join('')
+    /* ranh giới: nét mảnh đi thẳng từ tâm rồi mờ dần, dừng lửng ở 90% quãng tới khung */
+    + ORDER.map((g, n) => {
+      const a = SEC[g][0], [x2, y2] = hit(a, 0.9);
+      return `<defs><linearGradient id="zl${n}" gradientUnits="userSpaceOnUse" x1="${f(cx)}" y1="${f(cy)}" x2="${f(x2)}" y2="${f(y2)}"><stop offset="0" stop-color="#9aa3b2" stop-opacity=".16"/><stop offset="1" stop-color="#9aa3b2" stop-opacity="0"/></linearGradient></defs>`
+        + `<line x1="${f(cx)}" y1="${f(cy)}" x2="${f(x2)}" y2="${f(y2)}" stroke="url(#zl${n})" stroke-width="1.2"/>`;
+    }).join('')
+    + `<rect x="${f(cx - hx)}" y="${f(cy - hy)}" width="${f(2 * hx)}" height="${f(2 * hy)}" rx="10" fill="none" stroke="#334055" stroke-opacity=".35"/>`;
+}
+
+const RAD = d => d * Math.PI / 180;
+/* khoảng cách từ tâm tới khung chữ nhật (nửa rộng hx, nửa cao hy) theo hướng góc a (độ) */
+const rectT = (a, hx, hy) => Math.min(hx / (Math.abs(Math.cos(RAD(a))) || 1e-9), hy / (Math.abs(Math.sin(RAD(a))) || 1e-9));
+const STRIP = 28;   // chừa dải sát biên; node chỉ dàn trong elip nội tiếp phần còn lại, các góc dành cho nhãn
 
 function slots(items) {
   const g = {}, pos = {};
   items.forEach(o => (g[o.r.g] = g[o.r.g] || []).push(o));
+  const hx = W / 2 - nw / 2 - STRIP, hy = (H - FOOT) / 2 - nh / 2 - STRIP;
   Object.keys(g).forEach(t => {
     const L = g[t], [a0, a1] = SEC[t], m = 8, span = a1 - a0 - 2 * m;
     L.forEach((o, j) => {
-      const a = (a0 + m + (j + 0.5) * span / L.length) * Math.PI / 180;
-      const f = L.length > 3 && j % 2 ? 0.66 : 1;
-      pos[o.x] = { x: cx + rx * f * Math.cos(a), y: cy + ry * f * Math.sin(a) };
+      const a = a0 + m + (j + 0.5) * span / L.length;
+      const f = L.length > 3 && j % 2 ? 0.62 : 1;   // so le vào trong khi nhóm đông
+      pos[o.x] = { x: cx + Math.max(40, hx) * f * Math.cos(RAD(a)), y: cy + Math.max(40, hy) * f * Math.sin(RAD(a)) };
     });
   });
   return relax(pos);
@@ -300,11 +336,12 @@ function renderTimeline() {
 /* ---------- cột phải: chi tiết đối tượng ở giữa ---------- */
 function renderDetail(swap) {
   const id = view.center, p = P[id] || { n: id }, cut = view.cut;
-  const rl = latest(p.rl, cut), af = latest(p.af, cut), pr = latest(p.p, cut);
+  const rl = latest(p.rl, cut), af = latest(p.af, cut), pr = latest(p.p, cut), lk = latest(p.lk, cut);
   const facts = [
     rl && ['Cảnh giới', rl[1] + (rl[2] && rl[2] !== rl[1] ? ' · ' + rl[2] : '') + ` (ch. ${fmt(rl[0])})`],
     af && ['Thân phận, thế lực', af[1] + ` (ch. ${fmt(af[0])})`],
     pr && ['Mô tả', pr[1]],
+    ['Ngoại hình', lk ? lk[1] + ` (ch. ${fmt(lk[0])})` : 'Không có mô tả'],
     ['Xuất hiện', `lần đầu ch. ${fmt(p.f)}` + [p.g, p.r].filter(Boolean).map(v => ' · ' + v).join('')]
   ].filter(Boolean);
   const inGraph = new Set(view.items.map(o => o.x));
@@ -320,12 +357,95 @@ function renderDetail(swap) {
   const keepTop = swap ? 0 : detail.scrollTop;
   detail.innerHTML = `${trail.length > 1 ? `<div class="crumbs">${crumbs}</div><button class="reset" data-reset="1">Về Hàn Lập</button>` : ''}
 <div><h2>${esc(p.n)}</h2><a class="open" href="/nhan-vat/${encodeURIComponent(id)}">Mở trang nhân vật →</a>${p.a && p.a.length ? `<div class="al">Còn gọi: ${p.a.map(esc).join(', ')}</div>` : ''}</div>
-${p.d && p.d <= cut ? `<div class="dead">Tử vong ch. ${fmt(p.d)}${p.dn ? ': ' + esc(p.dn) : ''}</div>` : ''}
+${p.d && p.d <= cut ? `<div class="dead">Đã chết ở ch. ${fmt(p.d)}${p.dn ? ': ' + esc(p.dn) : ''}</div>` : ''}
 <div class="kv">${facts.map(f => `<div><small>${f[0]}</small><p>${esc(f[1])}</p></div>`).join('')}</div>
 <div class="kv"><div><small>Quan hệ · ${view.all.length} người</small><p class="muted">${esc(view.note)}. Viền màu: đang có trên đồ thị. Bấm tên để đưa vào giữa.</p></div></div>
 ${groups || '<p class="muted">Chưa có quan hệ nào tới chương này.</p>'}`;
   detail.scrollTop = keepTop;
   if (swap) { detail.classList.remove('swap'); void detail.offsetWidth; detail.classList.add('swap'); }
+}
+
+/* ---------- đường nối: bấm để xem mọi lần gặp / tương tác của 2 người ---------- */
+let hot = null, pairOn = null, pairSeq = 0;
+function lineAt(ev) {
+  const C = view && nodes.get(view.center);
+  if (!C) return null;
+  const b = stage.getBoundingClientRect(), px = ev.clientX - b.left, py = ev.clientY - b.top;
+  let best = null, bd = 9;
+  nodes.forEach(n => {
+    if (n === C || n.to < 0.5 || n.o < 0.5) return;
+    const dx = n.x - C.x, dy = n.y - C.y, l2 = dx * dx + dy * dy || 1;
+    const t = Math.max(0, Math.min(1, ((px - C.x) * dx + (py - C.y) * dy) / l2));
+    const d = Math.hypot(px - C.x - t * dx, py - C.y - t * dy);
+    if (d < bd) { bd = d; best = n; }
+  });
+  return best;
+}
+function markLine(n, on) {
+  if (!n) return;
+  const r = view.items.find(o => o.x === n.id);
+  const w = r ? T[r.r.g].w : 1.5;
+  n.line.setAttribute('stroke-width', on ? w + 3 : w);
+}
+function setHot(n) {
+  if (hot === n) return;
+  if (hot && (!pairOn || hot.id !== pairOn.b)) markLine(hot, false);
+  hot = n;
+  if (n) markLine(n, true);
+  stage.style.cursor = n ? 'pointer' : '';
+}
+stage.addEventListener('mousemove', e => setHot(e.target.closest('.nd') ? null : lineAt(e)));
+stage.addEventListener('mouseleave', () => setHot(null));
+stage.addEventListener('click', e => {
+  if (e.target.closest('.nd')) return;
+  const n = lineAt(e);
+  if (n) showPair(view.center, n.id);
+});
+
+const GMAP = { su: 'su', than: 'than', dong: 'dong', thu: 'thu' };
+async function showPair(a, b) {
+  const seq = ++pairSeq, cut = view.cut;
+  if (pairOn) { const o = nodes.get(pairOn.b); if (o) markLine(o, false); }
+  pairOn = { a, b, cut };
+  const nb = nodes.get(b);
+  if (nb) markLine(nb, true);
+  detail.innerHTML = `<button class="reset" data-unpair="1">← ${esc(nameOf(a))}</button><p class="muted">Đang nạp các lần tương tác…</p>`;
+  let d;
+  try {
+    const res = await fetch(`/api/cap.json?a=${encodeURIComponent(a)}&b=${encodeURIComponent(b)}`, { credentials: 'same-origin' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    d = await res.json();
+  } catch (err) {
+    if (seq === pairSeq) detail.insertAdjacentHTML('beforeend', `<p class="muted">Không nạp được (${esc(err.message)}).</p>`);
+    return;
+  }
+  if (seq !== pairSeq || !pairOn) return;
+  const shown = d.items.filter(x => x.goc <= cut), later = d.items.length - shown.length;
+  const nEv = shown.filter(x => x.k === 'ev').length, nRel = shown.length - nEv;
+  const li = x => {
+    if (x.k === 'ev') {
+      const roles = [x.ra && `${esc(d.a.name)}: ${esc(x.ra)}`, x.rb && `${esc(d.b.name)}: ${esc(x.rb)}`].filter(Boolean).join(' · ');
+      const loc = x.loc ? ` · tại ${x.loc_url ? `<a href="${esc(x.loc_url)}">${esc(x.loc)}</a>` : esc(x.loc)}` : '';
+      return `<li class="pev"><span class="when">ch. ${fmt(x.goc)}</span><div><b>${esc(x.name)}</b>${x.type ? `<em> · ${esc(x.type)}</em>` : ''}`
+        + `${roles ? `<small>${roles}</small>` : ''}${x.outcome ? `<p>${esc(x.outcome)}</p>` : ''}${loc ? `<small>${loc.slice(3)}</small>` : ''}</div></li>`;
+    }
+    const t = T[GMAP[x.group] || 'khac'];
+    const head = x.rel && x.rel !== x.note ? `<b style="color:${t.color}">${esc(x.rel)}</b>${x.note ? ' · ' + esc(x.note) : ''}` : `<b style="color:${t.color}">${esc(x.note || x.rel || 'liên quan')}</b>`;
+    return `<li class="prel" style="--c:${t.color}"><span class="when">ch. ${fmt(x.goc)}</span><div><span class="tag">Quan hệ</span> ${head}`
+      + `${x.quote ? `<q>${esc(x.quote)}</q>` : ''}${x.inferred ? '<small>suy luận</small>' : ''}</div></li>`;
+  };
+  detail.innerHTML = `<button class="reset" data-unpair="1">← ${esc(nameOf(a))}</button>
+<div><small class="pk">Tương tác 2 người</small><h2 class="ph2"><button type="button" data-pick="${esc(a)}">${esc(d.a.name)}</button> <span>⇄</span> <button type="button" data-pick="${esc(b)}">${esc(d.b.name)}</button></h2></div>
+<p class="muted">${nEv} sự kiện cùng tham gia · ${nRel} ghi nhận quan hệ · tính tới ch. ${fmt(cut)}${later ? ` (còn ${later} mục sau mốc này, cuộn tiếp để xem)` : ''}</p>
+${shown.length ? `<ol class="plist">${shown.map(li).join('')}</ol>` : '<p class="muted">Chưa có ghi nhận nào tới chương này.</p>'}`;
+  detail.scrollTop = 0;
+  detail.classList.remove('swap'); void detail.offsetWidth; detail.classList.add('swap');
+}
+function closePair() {
+  if (!pairOn) return;
+  const o = nodes.get(pairOn.b);
+  pairOn = null; pairSeq++;
+  if (o) markLine(o, false);
 }
 
 function renderHint() {
@@ -342,7 +462,9 @@ function renderHint() {
 function render(base, stagger) {
   view = makeView();
   apply(base, stagger);
-  renderDetail(view.center !== shownCenter);
+  const keepPair = pairOn && pairOn.a === view.center && view.items.some(o => o.x === pairOn.b);
+  if (keepPair) { markLine(nodes.get(pairOn.b), true); if (view.cut !== pairOn.cut) showPair(pairOn.a, pairOn.b); }
+  else { closePair(); renderDetail(view.center !== shownCenter); }
   shownCenter = view.center;
   renderTimeline();
   renderHint();
@@ -386,9 +508,10 @@ layer.addEventListener('click', e => {
   if (b && !b.classList.contains('c')) pick(b.dataset.id);
 });
 detail.addEventListener('click', e => {
-  const b = e.target.closest('[data-pick],[data-crumb],[data-reset]');
+  const b = e.target.closest('[data-pick],[data-crumb],[data-reset],[data-unpair]');
   if (!b) return;
-  if (b.dataset.pick) { if (b.dataset.pick !== view.center) pick(b.dataset.pick); }
+  if (b.dataset.unpair) { closePair(); renderDetail(true); }
+  else if (b.dataset.pick) { if (b.dataset.pick !== view.center) { closePair(); pick(b.dataset.pick); } else { closePair(); renderDetail(true); } }
   else if (b.dataset.crumb !== undefined) pick(focus.trail[+b.dataset.crumb]);
   else pick(HL);
 });
@@ -400,6 +523,30 @@ addEventListener('scroll', () => {
   requestAnimationFrame(() => { queued = false; onScroll(); });
 }, { passive: true });
 
+/* Chú thích hướng dẫn: cuộn vào đồ thị (tiêu đề đã khuất) thì bay xuống đáy cột trái, dưới phần chú thích đường nét */
+const tipTop = $('gtip'), tipSide = $('gtip-side');
+let tipOn = false;
+function syncTip() {
+  const on = scrolly.getBoundingClientRect().top <= 0 && !small.matches;
+  if (on === tipOn) return;
+  tipOn = on;
+  if (on) {
+    const a = tipTop.getBoundingClientRect(), b = tipSide.getBoundingClientRect();
+    tipSide.style.transition = 'none';
+    tipSide.style.transform = reduce ? 'none' : `translate(${Math.round(a.left - b.left)}px, ${Math.round(8 - b.top)}px)`;
+    tipSide.style.opacity = reduce ? '1' : '0.9';
+    tipSide.getBoundingClientRect();
+    tipSide.style.transition = reduce ? 'none' : 'transform .75s cubic-bezier(.2,.8,.2,1)';
+    tipSide.style.transform = 'none';
+    tipSide.style.opacity = '1';
+  } else {
+    tipSide.style.transition = 'opacity .25s';
+    tipSide.style.opacity = '0';
+  }
+}
+addEventListener('scroll', syncTip, { passive: true });
+addEventListener('resize', syncTip);
+
 const ro = new ResizeObserver(() => {
   measure();
   if (view) { view = makeView(); apply(0, 0); }
@@ -408,11 +555,21 @@ ro.observe(stage);
 
 measure();
 onScroll();
+syncTip();
 const start = decodeURIComponent(location.hash.slice(1));
 if (start && start !== HL && P[start]) {
-  /* Mở từ trang nhân vật: arc ở đầu trang thường chưa có người này, nên nhảy tới arc cuối họ đã có quan hệ (tính lũy kế = đầy đủ nhất) */
-  let ai = ARCS.length - 1;
-  while (ai > 0 && !around(start, ARCS[ai].ch1).length) ai--;
+  /* Mở từ trang nhân vật: nhảy tới arc người này có nhiều bản ghi quan hệ NHẤT trong chính arc đó (bằng nhau lấy arc sớm hơn).
+     Không dùng quan hệ lũy kế: lũy kế thì arc cuối luôn thoả, ai cũng bị đưa tới arc cuối. */
+  let ai = -1, best = 0;
+  ARCS.forEach((a, i) => {
+    let n = 0;
+    for (const x of nbr.get(start) || []) { const r = relAt(start, x, a.ch1, a.ch0); if (r) n += r.n; }
+    if (n > best) { best = n; ai = i; }
+  });
+  if (ai < 0) {                                   /* không có quan hệ trong arc nào: arc cuối có quan hệ lũy kế */
+    ai = ARCS.length - 1;
+    while (ai > 0 && !around(start, ARCS[ai].ch1).length) ai--;
+  }
   scrollTo({ top: scrolly.getBoundingClientRect().top + scrollY + arcStart[ai] * stepH + 2, behavior: 'instant' });
   onScroll();
   focus = null;

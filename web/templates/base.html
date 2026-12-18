@@ -6,19 +6,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap&amp;subset=vietnamese">
-<link rel="stylesheet" href="/static/site.css">
+<link rel="stylesheet" href="{{ asset('site.css') }}">
 {% block head %}{% endblock %}
 </head>
 <body class="{% block body_class %}{% endblock %}" data-snap="{{ 'off' if path in ('/', '/quan-he') else 'on' }}">
 <header class="top">
   <a class="brand" href="/">PNTTWIKI <span>- Bách khoa toàn thư</span></a>
   <nav class="nav" aria-label="Menu chính">
-    {% set navs = [('/', 'Hành trình'), ('/canh-gioi', 'Cảnh giới'), ('/dong-thoi-gian', 'Dòng thời gian'), ('/quan-he', 'Quan hệ'), ('/truyen-thua', 'Truyền thừa')] %}
+    {% set navs = [('/', 'Hành trình'), ('/quan-he', 'Quan hệ'), ('/dong-thoi-gian', 'Dòng thời gian'), ('/canh-gioi', 'Cảnh giới')] %}
     {% for href, label in navs %}
     <a href="{{ href }}" {% if (href == '/' and path == '/') or (href != '/' and path.startswith(href)) %}aria-current="page"{% endif %}>{{ label }}</a>
     {% endfor %}
-    {% set refs = [('/nhan-vat', 'Nhân vật', 'Danh sách và trang từng người'), ('/thuc-the', 'Thực thể', 'Địa danh, thế lực, vật phẩm, công pháp, linh thú, linh trùng'), ('/arc', 'Arc', 'Các giai đoạn truyện, chương từng arc')] %}
-    {% set in_ref = path.startswith('/nhan-vat') or path.startswith('/thuc-the') or path.startswith('/arc') %}
+    {% set refs = [('/nhan-vat', 'Nhân vật', 'Danh sách và trang từng người'), ('/thuc-the', 'Thực thể', 'Địa danh, thế lực, vật phẩm, công pháp, linh thú, linh trùng'), ('/arc', 'Arc', 'Các giai đoạn truyện, chương từng arc'), ('/truyen-thua', 'Truyền thừa', 'Bảo vật, bí kíp độc nhất và những lần đổi chủ')] %}
+    {% set in_ref = path.startswith('/nhan-vat') or path.startswith('/thuc-the') or path.startswith('/arc') or path.startswith('/truyen-thua') %}
     <details class="navgrp">
       <summary{% if in_ref %} aria-current="page"{% endif %}>Tra cứu</summary>
       <div class="navmenu">
@@ -77,7 +77,23 @@
   let shown = false;
   const upd = () => { const v = scrollY > innerHeight * 0.9; if (v !== shown) { shown = v; btn.hidden = !v; } };
   addEventListener('scroll', upd, { passive: true }); upd();
-  btn.addEventListener('click', () => { scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); bar.querySelector('a, button, input')?.focus({ preventScroll: true }); });
+  /* lên đầu trang nhanh: thời gian cố định ~0,35 s dù trang dài đến đâu (smooth mặc định chậm theo quãng đường); người dùng cuộn tay thì dừng */
+  let raf = 0;
+  const toTop = () => {
+    cancelAnimationFrame(raf);
+    const y0 = scrollY;
+    if (reduce || y0 < 2) { scrollTo(0, 0); return; }
+    const t0 = performance.now(), D = Math.min(380, 180 + y0 / 40);
+    const stop = () => { cancelAnimationFrame(raf); removeEventListener('wheel', stop); removeEventListener('touchstart', stop); };
+    addEventListener('wheel', stop, { passive: true, once: true }); addEventListener('touchstart', stop, { passive: true, once: true });
+    const step = now => {
+      const k = Math.min(1, (now - t0) / D);
+      scrollTo(0, Math.round(y0 * Math.pow(1 - k, 3)));
+      if (k < 1) raf = requestAnimationFrame(step); else stop();
+    };
+    raf = requestAnimationFrame(step);
+  };
+  btn.addEventListener('click', () => { toTop(); bar.querySelector('a, button, input')?.focus({ preventScroll: true }); });
 
   if (document.body.dataset.snap === 'on' && bar) {
     const long = () => document.documentElement.scrollHeight > innerHeight * 1.8;
@@ -213,6 +229,6 @@
   try { sessionStorage.setItem('title:' + location.pathname + location.search, (document.querySelector('h1') || {}).textContent || document.title); } catch (e) {}
 }
 </script>
-<script src="/static/suggest.js"></script>
+<script src="{{ asset('suggest.js') }}"></script>
 {% block scripts %}{% endblock %}
 </body></html>

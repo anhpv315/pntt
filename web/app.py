@@ -30,6 +30,17 @@ app.mount('/static', StaticFiles(directory=os.path.join(HERE, 'static')), name='
 tpl = Jinja2Templates(directory=os.path.join(HERE, 'templates'))
 tpl.env.filters['so'] = lambda n: '' if n is None else f'{n:,}'.replace(',', '.')
 tpl.env.globals['ETYPES'] = db.ETYPES
+
+
+def asset(name):
+    """URL file tĩnh kèm ?v=<mtime> để trình duyệt tải bản mới sau mỗi lần sửa/deploy."""
+    try:
+        return f"/static/{name}?v={int(os.path.getmtime(os.path.join(HERE, 'static', name)))}"
+    except OSError:
+        return f'/static/{name}'
+
+
+tpl.env.globals['asset'] = asset
 tpl.env.globals['contact_email'] = CONTACT_EMAIL
 tpl.env.globals['read_url'] = lambda n: READ_URL.replace('{n}', str(int(n))) if READ_URL and n else ''
 tpl.env.globals['read_site'] = urlsplit(READ_URL).hostname or '' if READ_URL else ''
@@ -127,6 +138,8 @@ def suggest(request: Request, q: str = '', loai: str = ''):
 def character(request: Request, cid: str, sk: str = '1'):
     _, L = progress(request)
     d = db.character(cid, L, int_arg(sk))
+    if not d and cid in db.char_redirects():                    # id cũ của nhân vật đã gộp
+        return RedirectResponse(f'/nhan-vat/{db.char_redirects()[cid]}', status_code=301)
     if not d or d.get('locked'):
         return gone(request, d, d['name'] if d else '')
     return page(request, 'char.html', **d)
@@ -221,6 +234,15 @@ def graph_data(request: Request):
     n, _ = progress(request)
     return Response(db.graph_json(n), media_type='application/json',
                     headers={'Cache-Control': 'private, max-age=300', 'Vary': 'Cookie'})
+
+
+@app.get('/api/cap.json')
+def pair_data(request: Request, a: str = '', b: str = ''):
+    _, L = progress(request)
+    r = db.pair(a, b, L)
+    if r is None:
+        return JSONResponse({'error': 'not found'}, status_code=404)
+    return JSONResponse(r, headers={'Cache-Control': 'private, max-age=300', 'Vary': 'Cookie'})
 
 
 @app.exception_handler(404)

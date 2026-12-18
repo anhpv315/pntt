@@ -2048,6 +2048,56 @@
    "seq_to": 2446,
    "evidence": "p2/p5: seq 2385-2387 'Nguyệt tiên tử' là Nam Cung Uyển; Văn Tư Nguyệt cũng gọi vậy ở seq 423-623",
    "part": "manual"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Minh Trùng Mẫu",
+    "Minh Nhất"
+   ],
+   "confidence": "high",
+   "evidence": "seq 2227: 'Các ngươi cứ tưởng là đánh bại được Minh Nhất... Lúc này Minh Nhị ta sẽ đến' — Minh Nhất là bé gái hóa thân nguyên thần của Minh Trùng Mẫu",
+   "part": "death_review_2026-12-19"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Càn lão ma",
+    "Càn tiểu tử"
+   ],
+   "confidence": "high",
+   "evidence": "seq 1180 Hướng Chi Lễ gọi Càn lão ma (Âm La Tông) là 'Càn tiểu tử'; seq 1171/1174 cùng sự việc",
+   "part": "death_review_2026-12-19"
+  },
+  {
+   "kind": "merge",
+   "names": [
+    "Thạch Tâm lão tổ",
+    "Thạch Tâm"
+   ],
+   "confidence": "high",
+   "evidence": "cùng một Đại Thừa tộc Vân Cương, chết trong Thủy Ấn (seq 2247)",
+   "part": "death_review_2026-12-19"
+  },
+  {
+   "kind": "split",
+   "from_character": "Phong lão quái",
+   "names": [
+    "Phong Tà"
+   ],
+   "confidence": "high",
+   "evidence": "Phong lão quái chết seq 1517 (không gian tiết điểm); Phong Tà (seq 1938-2106) là lão quái Ma tộc bị nhốt trong Trấn Ma Tỏa cùng Xa Kỵ Cung",
+   "part": "death_review_2026-12-19"
+  },
+  {
+   "kind": "split",
+   "from_character": "Thiên Diệu Linh Hoàng",
+   "names": [
+    "linh hoàng"
+   ],
+   "confidence": "high",
+   "evidence": "Thiên Diệu tọa hóa seq 1696 (xác nhận 1728/1730); 'linh hoàng' seq 1958 là Linh hoàng mới — nữ tu Hợp Thể trung kỳ đoạt ngôi (seq 1770)",
+   "part": "death_review_2026-12-19"
   }
  ],
  "conflicts": [

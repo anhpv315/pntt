@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% from '_m.html' import ch, ref, rel_groups, pager, back %}
+{% from '_m.html' import ch, ref, rel_groups, pager, back, look_row %}
 {% block title %}{{ c.name }}{% endblock %}
 {% block main %}
 <header class="ph">
@@ -8,7 +8,7 @@
   {% if aliases %}<p class="aka">Còn gọi: {{ aliases[:14]|join(', ') }}{% if aliases|length > 14 %}…{% endif %}</p>{% endif %}
   <p class="tags">
     {% if c.gender %}<span>{{ c.gender }}</span>{% endif %}
-    {% if c.race %}<span>{{ c.race }}</span>{% endif %}
+    {% if c.race %}<span>{{ 'nhân vật' if c.race == 'người' else c.race }}</span>{% endif %}
     {% if realms %}<span class="gold">{{ realms[-1].name }}</span>{% endif %}
     {% if death %}<span class="dead">Đã mất</span>{% endif %}
     <a class="btn ghost" href="/quan-he#{{ c.id }}">Xem trên mạng quan hệ</a>
@@ -16,7 +16,7 @@
 </header>
 
 {% if death %}
-<p class="dead-box">Tử vong ở {{ ch(death.goc) }}{% if death.note %}: {{ death.note }}{% endif %}{% if death.low %} <span class="muted">(độ chắc thấp: còn được nhắc nhiều chương sau)</span>{% endif %}</p>
+<p class="dead-box">Đã chết ở {{ ch(death.goc) }}{% if death.note %}: {{ death.note }}{% endif %}{% if death.low %} <span class="muted">(không chắc chắn)</span>{% endif %}</p>
 {% endif %}
 
 <div class="cols">
@@ -25,7 +25,7 @@
     <h2>Hồ sơ tới chương {{ N|so }}</h2>
     <dl class="dl">
       {% if profile.description %}<div><dt>Mô tả</dt><dd>{{ profile.description }}</dd></div>{% endif %}
-      {% if profile.appearance %}<div><dt>Ngoại hình</dt><dd>{{ profile.appearance }}</dd></div>{% endif %}
+      {{ look_row(looks) }}
       {% if profile.personality %}<div><dt>Tính cách</dt><dd>{{ profile.personality }}</dd></div>{% endif %}
       {% if profile.origin %}<div><dt>Xuất thân</dt><dd>{{ profile.origin }}</dd></div>{% endif %}
       {% if profile.age_note %}<div><dt>Tuổi</dt><dd>{{ profile.age_note }}</dd></div>{% endif %}

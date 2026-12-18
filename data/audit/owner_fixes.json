@@ -1,0 +1,812 @@
+{
+ "_note": "Sửa bản ghi state_changes khi nạp (B5), không đụng data/extract. Khớp theo norm(entity) + seq (+ new_contains, + attribute mặc định 'owner'). op: set (fields) | drop | replace (records, mặc định lấy các trường còn thiếu từ bản ghi gốc). Nguồn: Opus rà 2026-12-18 (G-061).",
+ "fixes": [
+  {
+   "entity": "Huyền Thiên Như Ý Nhận",
+   "seq": 1952,
+   "new_contains": "Hắc Ngạc",
+   "op": "drop",
+   "why": "ghi sai người: Hàn Lập không đưa cho Hắc Ngạc; Bảo Hoa mới đưa (thay bằng 2 bản ghi bên dưới)"
+  },
+  {
+   "entity": "Huyền Thiên Như Ý Nhận",
+   "seq": 1952,
+   "new_contains": "Bảo Hoa",
+   "op": "replace",
+   "why": "Hàn Lập -> Bảo Hoa (đòi lại) rồi Bảo Hoa -> Hắc Ngạc",
+   "records": [
+    {
+     "old_value": "Hàn Lập",
+     "new_value": "Bảo Hoa",
+     "quote": "bay về phía bạch bào nữ tử",
+     "note": "Bảo Hoa đòi lại tàn phiến",
+     "kind": "explicit"
+    },
+    {
+     "old_value": "Bảo Hoa",
+     "new_value": "Hắc Ngạc",
+     "quote": "khẩu Như Ý Nhận tàn phiến này ta ban cho ngươi",
+     "note": "Bảo Hoa ban cho",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Như Ý nhận tàn phiến",
+   "seq": 1590,
+   "new_contains": "Huyết tý",
+   "op": "drop",
+   "why": "Thánh tổ ban mảnh khác cho Huyết tý/Đa nhãn ma, không thuộc chuỗi mảnh ma viên trộm -> Hàn Lập -> Bảo Hoa"
+  },
+  {
+   "entity": "Huyền thiên tàn nhận",
+   "seq": 1923,
+   "new_contains": "kim thân",
+   "op": "set",
+   "why": "kim thân là thân của Hàn Lập, không phải chủ khác",
+   "fields": {
+    "new_value": "Hàn Lập (kim thân cầm giữ)"
+   }
+  },
+  {
+   "entity": "Đại na di lệnh",
+   "seq": 267,
+   "op": "set",
+   "why": "thiếu chủ trước: linh bảo của Băng Phách tiên tử (ch.269 hài cốt ngũ sắc; ch.1081)",
+   "fields": {
+    "old_value": "Băng Phách tiên tử (khai phái tổ sư)"
+   }
+  },
+  {
+   "entity": "kiếm phù",
+   "seq": 90,
+   "op": "set",
+   "why": "note gắn nhãn lỗi '[trích không khớp nguồn]'",
+   "fields": {
+    "note": "cắt đứt sự liên hệ, cướp đi quyền khống chế"
+   }
+  },
+  {
+   "entity": "Quỷ La Phiên",
+   "seq": 754,
+   "op": "set",
+   "why": "new_value là mô tả, chuẩn hoá để nối chuỗi với ch.909",
+   "fields": {
+    "new_value": "Hắc bào nhân (trưởng lão Âm La Tông)"
+   }
+  },
+  {
+   "entity": "Quỷ La Phiên",
+   "seq": 909,
+   "op": "set",
+   "why": "chủ trước chính là trưởng lão Âm La Tông ở ch.754",
+   "fields": {
+    "old_value": "Hắc bào nhân (trưởng lão Âm La Tông)"
+   }
+  },
+  {
+   "entity": "Tử Ngôn đỉnh",
+   "seq": 1923,
+   "new_contains": "thoát khống chế",
+   "op": "drop",
+   "why": "'thoát khống chế, bay đi' không phải chủ"
+  },
+  {
+   "entity": "Tử Ngôn đỉnh",
+   "seq": 1921,
+   "new_contains": "tế luyện",
+   "op": "set",
+   "why": "new_value là mô tả",
+   "fields": {
+    "new_value": "Huyết Quang thánh tổ",
+    "note": "chiếm, tế luyện lại"
+   }
+  },
+  {
+   "entity": "Huyền thiên tàn nhận",
+   "seq": 1574,
+   "new_contains": "vừa mới thu được",
+   "op": "drop",
+   "why": "cùng sự kiện với ch.1593 (ma viên -> Hàn Lập, kể lại); bản ghi này làm chuỗi đảo thứ tự"
+  },
+  {
+   "entity": "Nguyên Từ Sơn",
+   "seq": 1195,
+   "op": "set",
+   "why": "nối chủ trước với 'Tinh Cung (đặt trong cấm địa Thánh Sơn)' ở ch.1163",
+   "fields": {
+    "old_value": "Tinh Cung (đặt trong cấm địa Thánh Sơn)"
+   }
+  },
+  {
+   "entity": "Tử Vân Đấu",
+   "seq": 718,
+   "new_contains": "Trọng Thần Sư",
+   "op": "drop",
+   "why": "đảo thứ tự: Hàn Lập giao Ngân Nguyệt trước, rồi Ngân Nguyệt mới bị bắt (thay bằng bản ghi ở dưới)"
+  },
+  {
+   "entity": "Tử Vân Đấu",
+   "seq": 718,
+   "new_contains": "Ngân Nguyệt (tạm)",
+   "op": "replace",
+   "why": "đúng thứ tự: Hàn Lập -> Ngân Nguyệt (tạm) -> Trọng Thần Sư (tạm)",
+   "records": [
+    {
+     "old_value": "Hàn Lập",
+     "new_value": "Ngân Nguyệt (tạm)",
+     "quote": "Tử Vân Đấu giao cho ngươi sử dụng",
+     "note": "Hàn Lập giao cho Ngân Nguyệt dùng",
+     "kind": "explicit"
+    },
+    {
+     "old_value": "Ngân Nguyệt",
+     "new_value": "Trọng Thần Sư (tạm)",
+     "quote": "một tay cầm Tử Thành Đâu",
+     "note": "bị bắt",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hư Thiên đỉnh",
+   "seq": 1711,
+   "op": "insert",
+   "batch": "1707-1712",
+   "why": "thiếu bước: Hàn Lập trả đỉnh cho Huyết Linh (ch.1711)",
+   "records": [
+    {
+     "old_value": "Hàn Lập",
+     "new_value": "Huyết Linh (huyết hồn hóa thân của Băng Phách)",
+     "quote": "sau khi trả lại Hư Thiên đỉnh cho nàng",
+     "note": "đổi lấy Ngọc Ma Hoa, Bát Giao Nhận và ba nghìn vạn linh thạch",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hư Thiên đỉnh",
+   "seq": 2199,
+   "new_contains": "Hàn Lập",
+   "op": "replace",
+   "why": "thiếu bước Huyết Hồn mang đỉnh về Hứa gia (ch.2199 Hứa Thiên Vũ kể)",
+   "records": [
+    {
+     "old_value": "Huyết Linh (huyết hồn hóa thân của Băng Phách)",
+     "new_value": "Hứa gia",
+     "quote": "Huyết Hồn tiền bối nửa năm trước thân chịu trọng thương bỗng nhiên phản hồi",
+     "note": "Huyết Hồn mang đỉnh về Hứa gia",
+     "kind": "explicit"
+    },
+    {
+     "old_value": "Hứa gia",
+     "new_value": "Hàn Lập",
+     "quote": "đưa Hư Thiên đỉnh thành lễ vật dâng tặng cho tiền bối",
+     "note": "dâng làm lễ vật theo lệnh Huyết Hồn",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hư Thiên đỉnh",
+   "seq": 2339,
+   "op": "drop",
+   "why": "lời nhắc lại giao dịch cũ, không phải lần đổi chủ mới"
+  },
+  {
+   "entity": "Ngọc như ý",
+   "seq": 681,
+   "new_contains": "Vưu",
+   "op": "set",
+   "why": "vật khác: ngọc như ý của tu sĩ họ Vưu",
+   "fields": {
+    "entity": "Ngọc như ý của tu sĩ họ Vưu"
+   }
+  },
+  {
+   "entity": "Ngọc Như Ý",
+   "seq": 943,
+   "new_contains": "Nguyên",
+   "op": "set",
+   "why": "vật khác: Ngọc Như Ý khắc độc của đại hán họ Nguyên",
+   "fields": {
+    "entity": "Ngọc Như Ý khắc độc của đại hán họ Nguyên"
+   }
+  },
+  {
+   "entity": "Nghịch Tinh Bàn",
+   "seq": 1455,
+   "op": "set",
+   "why": "bản phỏng chế (tiêu hao) của Khương lão giả, khác Nghịch Tinh Bàn thật của Linh Lung",
+   "fields": {
+    "entity": "Nghịch Tinh Bàn phỏng chế của Khương lão giả"
+   }
+  },
+  {
+   "entity": "Thánh chuyên",
+   "seq": 2031,
+   "op": "set",
+   "why": "khối thứ tư (entity riêng); trích dẫn có trong nguồn",
+   "fields": {
+    "entity": "Thánh Chuyên thứ tư",
+    "quote": "Bàn tay màu vàng cầm lấy Thánh Chuyên",
+    "note": "Cướp"
+   }
+  },
+  {
+   "entity": "Âm La phiên",
+   "seq": 848,
+   "op": "set",
+   "why": "văn bản ghi 'Quỷ La phiên đen nhẻm xuất hiện ở trong tay nguyên anh'",
+   "fields": {
+    "entity": "Quỷ La Phiên",
+    "old_value": "Hắc bào nhân (trưởng lão Âm La Tông)",
+    "new_value": "Hàn Lập (giao đệ nhị Nguyên Anh luyện hóa)",
+    "kind": "inferred",
+    "quote": "Quỷ La phiên đen nhẻm xuất hiện ở trong tay nguyên anh",
+    "note": "đoạt từ trưởng lão Âm La Tông (sưu hồn), giao đệ nhị Nguyên Anh"
+   }
+  },
+  {
+   "entity": "Âm La phiên",
+   "seq": 850,
+   "op": "set",
+   "why": "cùng cây Quỷ La Phiên ở ch.848",
+   "fields": {
+    "entity": "Quỷ La Phiên"
+   }
+  },
+  {
+   "entity": "Vạn Linh Huyết Tỷ",
+   "seq": 2364,
+   "op": "set",
+   "why": "thanh niên áo đen là Mã Lương (ch.2400: 'Vạn Linh Huyết Tỷ của ta')",
+   "fields": {
+    "new_value": "Mã Lương (thanh niên áo đen)"
+   }
+  },
+  {
+   "entity": "Vạn Linh Huyết Tỷ",
+   "seq": 2413,
+   "op": "set",
+   "why": "không phải đổi chủ: Mã Lương vẫn giữ",
+   "fields": {
+    "old_value": ""
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 135,
+   "new_contains": "Trường Xuân",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "Trường Xuân công",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 352,
+   "new_contains": "năm phi đao",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "năm phi đao trắng",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 352,
+   "new_contains": "Hồng tuyến",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "Hồng tuyến độn quang châm",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Phiền tu sĩ",
+   "seq": 350,
+   "new_contains": "Hàn Tinh",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "Hàn Tinh nhận",
+    "entity_type": "item",
+    "new_value": "Phiền tu sĩ"
+   }
+  },
+  {
+   "entity": "Hô lão ma",
+   "seq": 1187,
+   "new_contains": "quyển trục",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "quyển trục núi Thúy phong",
+    "entity_type": "item",
+    "new_value": "Hô lão ma"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 1516,
+   "new_contains": "thạch phiến",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "thạch phiến địa chỉ động phủ",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 1516,
+   "new_contains": "bản đồ",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "bản đồ Vân Thành",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 1608,
+   "new_contains": "dị bảo",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "dị bảo do thanh niên họ Ông ban",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Hàn Lập",
+   "seq": 2080,
+   "new_contains": "ngũ sắc",
+   "op": "set",
+   "why": "bản ghi đảo chiều: entity là người, chủ là vật",
+   "fields": {
+    "entity": "ngũ sắc tinh thạch",
+    "entity_type": "item",
+    "new_value": "Hàn Lập"
+   }
+  },
+  {
+   "entity": "Tuyết Tinh châu",
+   "seq": 858,
+   "new_contains": "Cố thống lĩnh",
+   "op": "drop",
+   "why": "đảo thứ tự: Giang Kiếm Anh trộm từ Cửu Tiên cung trước, rồi mới tới Cố thống lĩnh (bản ghi này được chèn lại đúng thứ tự ở dưới)"
+  },
+  {
+   "entity": "Tuyết Tinh châu",
+   "seq": 858,
+   "new_contains": "Giang Kiếm Anh",
+   "op": "replace",
+   "why": "đảo thứ tự: Giang Kiếm Anh trộm từ Cửu Tiên cung trước, rồi mới tới Cố thống lĩnh",
+   "records": [
+    {},
+    {
+     "old_value": "Giang Kiếm Anh",
+     "new_value": "Cố thống lĩnh",
+     "quote": "một tay cầm lấy miếng tuyết tinh châu",
+     "note": "Cố thống lĩnh cầm lấy",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Huyết Ma kiếm",
+   "seq": 699,
+   "new_contains": "Hàn Lập",
+   "op": "drop",
+   "why": "đảo thứ tự và sai người đưa: sư tỷ (băng lãnh nữ tử) -> Nam Cung Uyển -> Hàn Lập (bản ghi này được chèn lại đúng thứ tự ở dưới)"
+  },
+  {
+   "entity": "Huyết Ma kiếm",
+   "seq": 699,
+   "new_contains": "Nam Cung Uyển",
+   "op": "replace",
+   "why": "đảo thứ tự và sai người đưa: sư tỷ (băng lãnh nữ tử) -> Nam Cung Uyển -> Hàn Lập",
+   "records": [
+    {},
+    {
+     "old_value": "Nam Cung Uyển",
+     "new_value": "Hàn Lập",
+     "quote": "lưu lại cho chàng dùng lúc vạn nhất nhé",
+     "note": "Nam Cung Uyển đưa cho Hàn Lập",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Phi đao của Hồ Nguyệt",
+   "seq": 497,
+   "new_contains": "Cố tiền bối",
+   "op": "drop",
+   "why": "đảo thứ tự: Hàn Lập lấy từ Hồ Nguyệt trước, rồi mới tặng hai tiền bối (bản ghi này được chèn lại đúng thứ tự ở dưới)"
+  },
+  {
+   "entity": "Phi đao của Hồ Nguyệt",
+   "seq": 497,
+   "new_contains": "Hàn Lập",
+   "op": "replace",
+   "why": "đảo thứ tự: Hàn Lập lấy từ Hồ Nguyệt trước, rồi mới tặng hai tiền bối",
+   "records": [
+    {},
+    {
+     "old_value": "Hàn Lập",
+     "new_value": "Cố tiền bối và Kiền tiền bối",
+     "quote": "kính tặng cho hai vị tiền bối",
+     "note": "tặng làm hối lộ",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hoa Lam Cổ Bảo",
+   "seq": 718,
+   "new_contains": "Trọng Thần Sư",
+   "op": "drop",
+   "why": "đảo thứ tự: Hàn Lập giao Ngân Nguyệt trước, Trọng Thần Sư đoạt sau (bản ghi này được chèn lại đúng thứ tự ở dưới)"
+  },
+  {
+   "entity": "Hoa Lam Cổ Bảo",
+   "seq": 718,
+   "new_contains": "Ngân Nguyệt (tạm)",
+   "op": "replace",
+   "why": "đảo thứ tự: Hàn Lập giao Ngân Nguyệt trước, Trọng Thần Sư đoạt sau",
+   "records": [
+    {},
+    {
+     "old_value": "Ngân Nguyệt",
+     "new_value": "Trọng Thần Sư (tạm)",
+     "quote": "một tay dẫn theo Hoa Lam Cổ Bảo",
+     "note": "bị đoạt",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hoa Lam Cổ Bảo",
+   "seq": 749,
+   "new_contains": "Hàn Lập",
+   "op": "set",
+   "why": "'Mộ Lan nhân' trả lại chính là phía Nhạc Thượng Sư đang giữ",
+   "fields": {
+    "old_value": "Nhạc Thượng Sư (phía Mộ Lan hoàn trả)"
+   }
+  },
+  {
+   "entity": "Tử Thành Đâu",
+   "seq": 749,
+   "new_contains": "Hàn Lập",
+   "op": "set",
+   "why": "'Mộ Lan nhân' trả lại chính là phía Trọng Thần Sư đang giữ",
+   "fields": {
+    "old_value": "Trọng Thần Sư (phía Mộ Lan hoàn trả)"
+   }
+  },
+  {
+   "entity": "noãn dương bảo ngọc",
+   "seq": 61,
+   "op": "set",
+   "why": "vợ Mặc đại phu là Nghiêm thị",
+   "fields": {
+    "new_value": "Nghiêm thị (vợ Mặc đại phu)"
+   }
+  },
+  {
+   "entity": "Noãn dương bảo ngọc",
+   "seq": 117,
+   "op": "set",
+   "why": "'Mặc phủ' là Nghiêm thị đưa cho tâm phúc",
+   "fields": {
+    "old_value": "Nghiêm thị (Mặc phủ)"
+   }
+  },
+  {
+   "entity": "Thiên Quỷ Môn",
+   "seq": 1892,
+   "op": "set",
+   "why": "Ma tộc đầu trọc là Mễ (ch.1886)",
+   "fields": {
+    "old_value": "Mễ (Ma tộc đầu trọc)"
+   }
+  },
+  {
+   "entity": "Càn khôn tháp",
+   "seq": 833,
+   "op": "set",
+   "new_contains": "",
+   "why": "chưa đủ chứng cứ là cùng Càn Khôn Tháp của Yến gia (ch.242); tạm suy luận là cùng vật, đánh dấu không chắc chắn",
+   "fields": {
+    "kind": "inferred",
+    "note": "suy luận: có thể cùng Càn Khôn Tháp Yến gia đem làm phần thưởng ở ch.242 — chưa chắc chắn"
+   }
+  },
+  {
+   "entity": "Dẫn hồn chung",
+   "seq": 119,
+   "op": "set",
+   "new_contains": "",
+   "why": "note: 'tạm giao để sai khiến Khúc Hồn' — giữ hộ, không phải đổi chủ",
+   "fields": {
+    "new_value": "Tôn Nhị Cẩu (tạm giữ hộ)"
+   }
+  },
+  {
+   "entity": "linh thị",
+   "seq": 1522,
+   "op": "drop",
+   "new_contains": "",
+   "why": "Hàn Lập chỉ đề nghị tặng, Giáp Thiên Mộc chưa nhận — không có đổi chủ"
+  },
+  {
+   "entity": "Hắc Phong kỳ",
+   "seq": 998,
+   "op": "set",
+   "new_contains": "",
+   "why": "hắc bào nữ tử chỉ 'tạm thời nghe lệnh'; chủ trước là Lung Mộng (trấn áp ma hồn)",
+   "fields": {
+    "old_value": "Lung Mộng (dùng trấn áp ma hồn)",
+    "new_value": "hắc bào nữ tử (tạm điều khiển)"
+   }
+  },
+  {
+   "entity": "Hắc Phong Kỳ",
+   "seq": 1029,
+   "op": "set",
+   "new_contains": "",
+   "why": "thiếu chủ trước; suy luận: phần tàn cờ trấn áp ma hồn ở Lung Mộng — không chắc chắn",
+   "fields": {
+    "old_value": "Lung Mộng (dùng trấn áp ma hồn)",
+    "kind": "inferred"
+   }
+  },
+  {
+   "entity": "Dư Tử Đồng",
+   "seq": 57,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "thân xác chết",
+   "why": "thân xác đã bị Mặc đại phu giết từ trước; nguyên thần chỉ chết hoàn toàn ở ch.60",
+   "fields": {
+    "new_value": "bị Mặc đại phu hạ độc; thân xác đã mất, nguyên thần còn"
+   }
+  },
+  {
+   "entity": "Khuê Linh",
+   "seq": 982,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "tọa hóa",
+   "why": "'tọa hóa' là của Hàn Lập, không phải Khuê Linh (phát hiện chết sai)",
+   "fields": {
+    "new_value": "được hứa trả tự do khi Hàn Lập hết thọ nguyên hoặc phi thăng Linh Giới"
+   }
+  },
+  {
+   "entity": "bé gái",
+   "seq": 2227,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "chết",
+   "why": "'bé gái' = hóa thân nguyên thần của Minh Trùng Mẫu; ch.2227 chỉ nguyên thần bị giết, Hàn Lập: 'đối phương vẫn chưa chết hẳn'; chết thật ở ch.2236",
+   "fields": {
+    "new_value": "nguyên thần bị Hàn Lập và Bảo Hoa giết, bản thể chưa chết hẳn"
+   }
+  },
+  {
+   "entity": "Thiên Nha Thánh tổ",
+   "seq": 2106,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "hóa thân chết",
+   "why": "ch.2106 chỉ hóa thân chết",
+   "fields": {
+    "new_value": "hóa thân ngã xuống, bản thể không bị tổn hại"
+   }
+  },
+  {
+   "entity": "Minh Nhất",
+   "seq": 2227,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "chết",
+   "why": "Minh Nhất là hóa thân của Minh Trùng Mẫu",
+   "fields": {
+    "new_value": "hóa thân nguyên thần bị giết, bản thể Minh Trùng Mẫu chưa chết"
+   }
+  },
+  {
+   "entity": "Vạn Phong",
+   "seq": 2273,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "phân thân tự bạo",
+   "why": "ch.2273: 'tự bạo cũng không phải bản thể của hắn'",
+   "fields": {
+    "new_value": "phân thân hy sinh (trong thể không có Nguyên Anh), bản thể còn"
+   }
+  },
+  {
+   "entity": "Huyết Sát",
+   "seq": 2375,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "hóa thân bị chém chết",
+   "why": "ch.2376 Bích Ảnh: 'kẻ ngã xuống thực sự không phải là bản thể'",
+   "fields": {
+    "new_value": "hóa thân bị chém, bản thể bình yên nhưng nguyên khí đại thương"
+   }
+  },
+  {
+   "entity": "Hiên Cửu Linh",
+   "seq": 2416,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "tự bạo một cánh tay",
+   "why": "ch.2416 chỉ tự bạo một cánh tay",
+   "fields": {
+    "new_value": "hy sinh một cánh tay để hạ một Chân Tiên"
+   }
+  },
+  {
+   "entity": "Hàn Ly",
+   "seq": 1180,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "bị Hàn Lập giết",
+   "why": "mốc chết sai; chết thật ở seq 1070",
+   "fields": {
+    "new_value": "nhắc lại: đã mất từ ch. 1070"
+   }
+  },
+  {
+   "entity": "Hàn Ly",
+   "seq": 1070,
+   "op": "insert",
+   "batch": "1065-1070",
+   "why": "mốc chết đúng (Opus rà 2026-12-19, đối chiếu chương)",
+   "records": [
+    {
+     "entity_type": "character",
+     "attribute": "status",
+     "old_value": "",
+     "new_value": "chết: Hàn Lập sưu hồn rồi diệt Nguyên Anh",
+     "quote": "chiếc ngọc bình chứa Hàn Ly thượng nhân nguyên anh nằm lăn bên cạnh, nắp đã bị mở",
+     "note": "",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Điệp tiên tử",
+   "seq": 2145,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "chết",
+   "why": "mốc chết sai; chết thật ở seq 2088",
+   "fields": {
+    "new_value": "nhắc lại: đã mất từ ch. 2088"
+   }
+  },
+  {
+   "entity": "Điệp tiên tử",
+   "seq": 2088,
+   "op": "insert",
+   "batch": "2087-2092",
+   "why": "mốc chết đúng (Opus rà 2026-12-19, đối chiếu chương)",
+   "records": [
+    {
+     "entity_type": "character",
+     "attribute": "status",
+     "old_value": "",
+     "new_value": "chết cùng Lũng gia lão tổ trong vụ tự bạo của Ngụy Tiên Khôi lỗi ở Ma giới",
+     "quote": "Về phần Lũng gia lão tổ cùng vũ y nữ tử nguyên bản vẫn đứng phụ cận Hàn Lập",
+     "note": "",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Bích Ảnh",
+   "seq": 2389,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "vẫn lạc",
+   "why": "mốc chết sai; chết thật ở seq 2380",
+   "fields": {
+    "new_value": "nhắc lại: đã mất từ ch. 2380"
+   }
+  },
+  {
+   "entity": "Bích Ảnh",
+   "seq": 2380,
+   "op": "insert",
+   "batch": "2377-2381",
+   "why": "mốc chết đúng (Opus rà 2026-12-19, đối chiếu chương)",
+   "records": [
+    {
+     "entity_type": "character",
+     "attribute": "status",
+     "old_value": "",
+     "new_value": "chết: ngã xuống trong trận diệt Hung Ma tại thành của mình",
+     "quote": "Cường giả Đại Thừa của mấy Đại tông môn do Huyết Cốt Môn cầm đầu, vậy mà tất cả đều đã ngã xuống",
+     "note": "",
+     "kind": "inferred"
+    }
+   ]
+  },
+  {
+   "entity": "Thạch Tâm",
+   "seq": 2258,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "đã chết",
+   "why": "mốc chết sai; chết thật ở seq 2247",
+   "fields": {
+    "new_value": "nhắc lại: đã mất từ ch. 2247"
+   }
+  },
+  {
+   "entity": "Thạch Tâm",
+   "seq": 2247,
+   "op": "insert",
+   "batch": "2244-2249",
+   "why": "mốc chết đúng (Opus rà 2026-12-19, đối chiếu chương)",
+   "records": [
+    {
+     "entity_type": "character",
+     "attribute": "status",
+     "old_value": "",
+     "new_value": "đã chết bên trong phong ấn thượng cổ (Thủy Ấn) ở Ma giới",
+     "quote": "cuối cùng không phải hắn đã chết bên trong phong ấn thượng cổ à?",
+     "note": "",
+     "kind": "explicit"
+    }
+   ]
+  },
+  {
+   "entity": "Hồng Vân",
+   "seq": 1359,
+   "attribute": "status",
+   "op": "set",
+   "new_contains": "đã chết",
+   "why": "mốc chết sai; chết thật ở seq 1358",
+   "fields": {
+    "new_value": "nhắc lại: đã mất từ ch. 1358"
+   }
+  },
+  {
+   "entity": "Hồng Vân",
+   "seq": 1358,
+   "op": "insert",
+   "batch": "1354-1359",
+   "why": "mốc chết đúng (Opus rà 2026-12-19, đối chiếu chương)",
+   "records": [
+    {
+     "entity_type": "character",
+     "attribute": "status",
+     "old_value": "",
+     "new_value": "đã chết từ xa xưa: bị chân huyết phản phệ, phát điên tự bạo",
+     "quote": "Hồng Vân đại trưởng lão sáng tạo ra Kinh Trập thần công, sau cùng lại phát điên mà chết",
+     "note": "",
+     "kind": "explicit"
+    }
+   ]
+  }
+ ]
+}

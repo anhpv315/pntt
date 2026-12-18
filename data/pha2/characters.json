@@ -1,6 +1,6 @@
 {
  "_doc": "B3 lớp tự động. Xem tools/pha2_b3_characters.py.",
- "count": 3633,
+ "count": 3632,
  "characters": [
   {
    "name": "Hàn Lập",
@@ -7139,6 +7139,133 @@
    "id": "c00029"
   },
   {
+   "name": "Càn lão ma",
+   "names": [
+    "Càn lão ma",
+    "Càn tiểu tử",
+    "Kiền lão ma"
+   ],
+   "aliases": [
+    "Kiền huynh",
+    "lão ma",
+    "Kiền mỗ",
+    "Kiền đạo hữu",
+    "Âm La tông đại trưởng lão",
+    "Kiền lão",
+    "Đại trưởng lão",
+    "đại trưởng lão",
+    "Càn lão ma",
+    "Càn huynh",
+    "Càn đạo hữu",
+    "Kiền Lão Ma"
+   ],
+   "first_ro": 964,
+   "last_ro": 1180,
+   "n_batches": 19,
+   "n_mentions": 19,
+   "gender": "nam",
+   "race": "nhân tộc",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "0963-0968",
+     "name": "Kiền lão ma",
+     "first_chapter": 964
+    },
+    {
+     "batch": "0969-0974",
+     "name": "Kiền lão ma",
+     "first_chapter": 969
+    },
+    {
+     "batch": "0975-0975",
+     "name": "Kiền lão ma",
+     "first_chapter": 975
+    },
+    {
+     "batch": "0976-0976",
+     "name": "Kiền lão ma",
+     "first_chapter": 976
+    },
+    {
+     "batch": "0977-0981",
+     "name": "Kiền lão ma",
+     "first_chapter": 978
+    },
+    {
+     "batch": "0982-0987",
+     "name": "Kiền lão ma",
+     "first_chapter": 982
+    },
+    {
+     "batch": "0994-0998",
+     "name": "Kiền lão ma",
+     "first_chapter": 994
+    },
+    {
+     "batch": "1010-1014",
+     "name": "Kiền lão ma",
+     "first_chapter": 1012
+    },
+    {
+     "batch": "0988-0993",
+     "name": "Càn lão ma",
+     "first_chapter": 988
+    },
+    {
+     "batch": "0999-1003",
+     "name": "Càn lão ma",
+     "first_chapter": 1002
+    },
+    {
+     "batch": "1026-1031",
+     "name": "Càn lão ma",
+     "first_chapter": 1031
+    },
+    {
+     "batch": "1032-1037",
+     "name": "Càn lão ma",
+     "first_chapter": 1032
+    },
+    {
+     "batch": "1059-1064",
+     "name": "Càn lão ma",
+     "first_chapter": 1063
+    },
+    {
+     "batch": "1065-1070",
+     "name": "Càn lão ma",
+     "first_chapter": 1067
+    },
+    {
+     "batch": "1101-1106",
+     "name": "Càn lão ma",
+     "first_chapter": 1104
+    },
+    {
+     "batch": "1161-1166",
+     "name": "Càn lão ma",
+     "first_chapter": 1166
+    },
+    {
+     "batch": "1167-1172",
+     "name": "Càn lão ma",
+     "first_chapter": 1168
+    },
+    {
+     "batch": "1173-1178",
+     "name": "Càn lão ma",
+     "first_chapter": 1174
+    },
+    {
+     "batch": "1179-1184",
+     "name": "Càn tiểu tử",
+     "first_chapter": 1180
+    }
+   ],
+   "id": "c00031"
+  },
+  {
    "name": "Nam Lũng Hầu",
    "names": [
     "Nam Lũng Hầu"
@@ -7259,127 +7386,6 @@
     }
    ],
    "id": "c00030"
-  },
-  {
-   "name": "Càn lão ma",
-   "names": [
-    "Càn lão ma",
-    "Kiền lão ma"
-   ],
-   "aliases": [
-    "Kiền huynh",
-    "lão ma",
-    "Kiền mỗ",
-    "Kiền đạo hữu",
-    "Âm La tông đại trưởng lão",
-    "Kiền lão",
-    "Đại trưởng lão",
-    "đại trưởng lão",
-    "Càn lão ma",
-    "Càn huynh",
-    "Càn đạo hữu",
-    "Kiền Lão Ma"
-   ],
-   "first_ro": 964,
-   "last_ro": 1174,
-   "n_batches": 18,
-   "n_mentions": 18,
-   "gender": "nam",
-   "race": "nhân tộc",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "0963-0968",
-     "name": "Kiền lão ma",
-     "first_chapter": 964
-    },
-    {
-     "batch": "0969-0974",
-     "name": "Kiền lão ma",
-     "first_chapter": 969
-    },
-    {
-     "batch": "0975-0975",
-     "name": "Kiền lão ma",
-     "first_chapter": 975
-    },
-    {
-     "batch": "0976-0976",
-     "name": "Kiền lão ma",
-     "first_chapter": 976
-    },
-    {
-     "batch": "0977-0981",
-     "name": "Kiền lão ma",
-     "first_chapter": 978
-    },
-    {
-     "batch": "0982-0987",
-     "name": "Kiền lão ma",
-     "first_chapter": 982
-    },
-    {
-     "batch": "0994-0998",
-     "name": "Kiền lão ma",
-     "first_chapter": 994
-    },
-    {
-     "batch": "1010-1014",
-     "name": "Kiền lão ma",
-     "first_chapter": 1012
-    },
-    {
-     "batch": "0988-0993",
-     "name": "Càn lão ma",
-     "first_chapter": 988
-    },
-    {
-     "batch": "0999-1003",
-     "name": "Càn lão ma",
-     "first_chapter": 1002
-    },
-    {
-     "batch": "1026-1031",
-     "name": "Càn lão ma",
-     "first_chapter": 1031
-    },
-    {
-     "batch": "1032-1037",
-     "name": "Càn lão ma",
-     "first_chapter": 1032
-    },
-    {
-     "batch": "1059-1064",
-     "name": "Càn lão ma",
-     "first_chapter": 1063
-    },
-    {
-     "batch": "1065-1070",
-     "name": "Càn lão ma",
-     "first_chapter": 1067
-    },
-    {
-     "batch": "1101-1106",
-     "name": "Càn lão ma",
-     "first_chapter": 1104
-    },
-    {
-     "batch": "1161-1166",
-     "name": "Càn lão ma",
-     "first_chapter": 1166
-    },
-    {
-     "batch": "1167-1172",
-     "name": "Càn lão ma",
-     "first_chapter": 1168
-    },
-    {
-     "batch": "1173-1178",
-     "name": "Càn lão ma",
-     "first_chapter": 1174
-    }
-   ],
-   "id": "c00031"
   },
   {
    "name": "Nguyên Sát",
@@ -11046,6 +11052,7 @@
   {
    "name": "Minh Trùng Mẫu",
    "names": [
+    "Minh Nhất",
     "Minh Trùng Mẫu"
    ],
    "aliases": [
@@ -11064,7 +11071,7 @@
    "first_ro": 2159,
    "last_ro": 2329,
    "n_batches": 11,
-   "n_mentions": 11,
+   "n_mentions": 12,
    "gender": "nữ",
    "race": "trùng",
    "flags": [],
@@ -11123,6 +11130,11 @@
      "batch": "2388-2392",
      "name": "Minh Trùng Mẫu",
      "first_chapter": 2391
+    },
+    {
+     "batch": "2227-2231",
+     "name": "Minh Nhất",
+     "first_chapter": 2227
     }
    ],
    "id": "c00070"
@@ -11692,84 +11704,6 @@
     }
    ],
    "id": "c00077"
-  },
-  {
-   "name": "Phong lão quái",
-   "names": [
-    "Phong Lão Quái",
-    "Phong Tà",
-    "Phong lão quái"
-   ],
-   "aliases": [
-    "Phong mỗ",
-    "lão giả mặt ngựa",
-    "Phong đạo hữu",
-    "Phong lão quái",
-    "Phong lão",
-    "Phong huynh",
-    "ngoại đảo Phong tiền bối",
-    "Hoà Phong đạo hữu"
-   ],
-   "first_ro": 995,
-   "last_ro": 2043,
-   "n_batches": 10,
-   "n_mentions": 10,
-   "gender": "nam",
-   "race": "nhân tộc",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "0994-0998",
-     "name": "Phong lão quái",
-     "first_chapter": 995
-    },
-    {
-     "batch": "1173-1178",
-     "name": "Phong Lão Quái",
-     "first_chapter": 1178
-    },
-    {
-     "batch": "1179-1184",
-     "name": "Phong lão quái",
-     "first_chapter": 1179
-    },
-    {
-     "batch": "1185-1190",
-     "name": "Phong lão quái",
-     "first_chapter": 1185
-    },
-    {
-     "batch": "1197-1202",
-     "name": "Phong Lão Quái",
-     "first_chapter": 1200
-    },
-    {
-     "batch": "1517-1523",
-     "name": "Phong lão quái",
-     "first_chapter": 1517
-    },
-    {
-     "batch": "1936-1940",
-     "name": "Phong Tà",
-     "first_chapter": 1938
-    },
-    {
-     "batch": "1953-1958",
-     "name": "Phong Tà",
-     "first_chapter": 1956
-    },
-    {
-     "batch": "1959-1964",
-     "name": "Phong Tà",
-     "first_chapter": 1960
-    },
-    {
-     "batch": "2105-2109",
-     "name": "Phong Tà",
-     "first_chapter": 2106
-    }
-   ],
-   "id": "c00078"
   },
   {
    "name": "Thiên Lan thánh thú",
@@ -13372,69 +13306,6 @@
     }
    ],
    "id": "c00100"
-  },
-  {
-   "name": "Thiên Diệu Linh Hoàng",
-   "names": [
-    "Linh Hoàng",
-    "Linh hoàng tiền nhiệm",
-    "Thiên Diệu Linh Hoàng"
-   ],
-   "aliases": [
-    "Linh Hoàng",
-    "Linh Hoàng đại nhân",
-    "Linh hoàng"
-   ],
-   "first_ro": 1218,
-   "last_ro": 1770,
-   "n_batches": 8,
-   "n_mentions": 8,
-   "gender": "",
-   "race": "Nhân tộc",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "1215-1220",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1218
-    },
-    {
-     "batch": "1274-1280",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1277
-    },
-    {
-     "batch": "1687-1691",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1687
-    },
-    {
-     "batch": "1696-1701",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1696
-    },
-    {
-     "batch": "1724-1729",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1727
-    },
-    {
-     "batch": "1730-1736",
-     "name": "Thiên Diệu Linh Hoàng",
-     "first_chapter": 1730
-    },
-    {
-     "batch": "1348-1353",
-     "name": "Linh Hoàng",
-     "first_chapter": 1353
-    },
-    {
-     "batch": "1767-1772",
-     "name": "Linh hoàng tiền nhiệm",
-     "first_chapter": 1770
-    }
-   ],
-   "id": "c00101"
   },
   {
    "name": "Lôi Lan",
@@ -15868,6 +15739,63 @@
    "id": "c00142"
   },
   {
+   "name": "Phong lão quái",
+   "names": [
+    "Phong Lão Quái",
+    "Phong lão quái"
+   ],
+   "aliases": [
+    "Phong mỗ",
+    "lão giả mặt ngựa",
+    "Phong đạo hữu",
+    "Phong lão",
+    "Phong huynh",
+    "ngoại đảo Phong tiền bối",
+    "Hoà Phong đạo hữu",
+    "Phong lão quái"
+   ],
+   "first_ro": 995,
+   "last_ro": 1517,
+   "n_batches": 6,
+   "n_mentions": 6,
+   "gender": "nam",
+   "race": "nhân tộc",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "0994-0998",
+     "name": "Phong lão quái",
+     "first_chapter": 995
+    },
+    {
+     "batch": "1173-1178",
+     "name": "Phong Lão Quái",
+     "first_chapter": 1178
+    },
+    {
+     "batch": "1179-1184",
+     "name": "Phong lão quái",
+     "first_chapter": 1179
+    },
+    {
+     "batch": "1185-1190",
+     "name": "Phong lão quái",
+     "first_chapter": 1185
+    },
+    {
+     "batch": "1197-1202",
+     "name": "Phong Lão Quái",
+     "first_chapter": 1200
+    },
+    {
+     "batch": "1517-1523",
+     "name": "Phong lão quái",
+     "first_chapter": 1517
+    }
+   ],
+   "id": "c00078"
+  },
+  {
    "name": "Bạch Mộng Hinh",
    "names": [
     "Bạch Mộng Hinh"
@@ -15974,6 +15902,56 @@
     }
    ],
    "id": "c00144"
+  },
+  {
+   "name": "Thiên Diệu Linh Hoàng",
+   "names": [
+    "Thiên Diệu Linh Hoàng"
+   ],
+   "aliases": [
+    "Linh Hoàng",
+    "Linh Hoàng đại nhân"
+   ],
+   "first_ro": 1218,
+   "last_ro": 1730,
+   "n_batches": 6,
+   "n_mentions": 6,
+   "gender": "",
+   "race": "nhân tộc",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "1215-1220",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1218
+    },
+    {
+     "batch": "1274-1280",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1277
+    },
+    {
+     "batch": "1687-1691",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1687
+    },
+    {
+     "batch": "1696-1701",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1696
+    },
+    {
+     "batch": "1724-1729",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1727
+    },
+    {
+     "batch": "1730-1736",
+     "name": "Thiên Diệu Linh Hoàng",
+     "first_chapter": 1730
+    }
+   ],
+   "id": "c00101"
   },
   {
    "name": "Kim Duyệt",
@@ -19883,6 +19861,46 @@
     }
    ],
    "id": "c00227"
+  },
+  {
+   "name": "Phong Tà",
+   "names": [
+    "Phong Tà"
+   ],
+   "aliases": [
+    "Phong mỗ",
+    "Phong lão quái"
+   ],
+   "first_ro": 1875,
+   "last_ro": 2043,
+   "n_batches": 4,
+   "n_mentions": 4,
+   "gender": "nam",
+   "race": "Ma tộc",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "1936-1940",
+     "name": "Phong Tà",
+     "first_chapter": 1938
+    },
+    {
+     "batch": "1953-1958",
+     "name": "Phong Tà",
+     "first_chapter": 1956
+    },
+    {
+     "batch": "1959-1964",
+     "name": "Phong Tà",
+     "first_chapter": 1960
+    },
+    {
+     "batch": "2105-2109",
+     "name": "Phong Tà",
+     "first_chapter": 2106
+    }
+   ],
+   "id": "c03634"
   },
   {
    "name": "Báo Lân thú",
@@ -24109,6 +24127,42 @@
     }
    ],
    "id": "c00339"
+  },
+  {
+   "name": "Thạch Tâm",
+   "names": [
+    "Thạch Tâm",
+    "Thạch Tâm lão tổ"
+   ],
+   "aliases": [
+    "lão Thạch Tâm",
+    "lão tổ Thạch Tâm"
+   ],
+   "first_ro": 2185,
+   "last_ro": 2200,
+   "n_batches": 3,
+   "n_mentions": 3,
+   "gender": "nam",
+   "race": "tộc Vân Cương",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "2244-2249",
+     "name": "Thạch Tâm lão tổ",
+     "first_chapter": 2247
+    },
+    {
+     "batch": "2256-2261",
+     "name": "Thạch Tâm",
+     "first_chapter": 2258
+    },
+    {
+     "batch": "2262-2267",
+     "name": "Thạch Tâm",
+     "first_chapter": 2262
+    }
+   ],
+   "id": "c00613"
   },
   {
    "name": "Anh Nhi",
@@ -30178,6 +30232,36 @@
    "id": "c00530"
   },
   {
+   "name": "Linh Hoàng",
+   "names": [
+    "Linh Hoàng",
+    "Linh hoàng tiền nhiệm"
+   ],
+   "aliases": [
+    "Linh hoàng"
+   ],
+   "first_ro": 1353,
+   "last_ro": 1770,
+   "n_batches": 2,
+   "n_mentions": 2,
+   "gender": "",
+   "race": "Nhân tộc",
+   "flags": [],
+   "mentions": [
+    {
+     "batch": "1348-1353",
+     "name": "Linh Hoàng",
+     "first_chapter": 1353
+    },
+    {
+     "batch": "1767-1772",
+     "name": "Linh hoàng tiền nhiệm",
+     "first_chapter": 1770
+    }
+   ],
+   "id": "c03635"
+  },
+  {
    "name": "hai Thánh tử Thiên Bằng tộc",
    "names": [
     "hai Thánh tử Thiên Bằng tộc"
@@ -32783,35 +32867,6 @@
     }
    ],
    "id": "c00612"
-  },
-  {
-   "name": "Thạch Tâm",
-   "names": [
-    "Thạch Tâm"
-   ],
-   "aliases": [
-    "lão tổ Thạch Tâm"
-   ],
-   "first_ro": 2196,
-   "last_ro": 2200,
-   "n_batches": 2,
-   "n_mentions": 2,
-   "gender": "nam",
-   "race": "",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "2256-2261",
-     "name": "Thạch Tâm",
-     "first_chapter": 2258
-    },
-    {
-     "batch": "2262-2267",
-     "name": "Thạch Tâm",
-     "first_chapter": 2262
-    }
-   ],
-   "id": "c00613"
   },
   {
    "name": "lão già họ Dịch",
@@ -67931,28 +67986,6 @@
    "id": "c02013"
   },
   {
-   "name": "Càn tiểu tử",
-   "names": [
-    "Càn tiểu tử"
-   ],
-   "aliases": [],
-   "first_ro": 1180,
-   "last_ro": 1180,
-   "n_batches": 1,
-   "n_mentions": 1,
-   "gender": "nam",
-   "race": "",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "1179-1184",
-     "name": "Càn tiểu tử",
-     "first_chapter": 1180
-    }
-   ],
-   "id": "c02014"
-  },
-  {
    "name": "Phòng đạo hữu",
    "names": [
     "Phòng đạo hữu"
@@ -101028,28 +101061,6 @@
    "id": "c03339"
   },
   {
-   "name": "Minh Nhất",
-   "names": [
-    "Minh Nhất"
-   ],
-   "aliases": [],
-   "first_ro": 2164,
-   "last_ro": 2164,
-   "n_batches": 1,
-   "n_mentions": 1,
-   "gender": "",
-   "race": "",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "2227-2231",
-     "name": "Minh Nhất",
-     "first_chapter": 2227
-    }
-   ],
-   "id": "c03340"
-  },
-  {
    "name": "Minh Nhị",
    "names": [
     "Minh Nhị"
@@ -101471,30 +101482,6 @@
     }
    ],
    "id": "c03357"
-  },
-  {
-   "name": "Thạch Tâm lão tổ",
-   "names": [
-    "Thạch Tâm lão tổ"
-   ],
-   "aliases": [
-    "lão Thạch Tâm"
-   ],
-   "first_ro": 2185,
-   "last_ro": 2185,
-   "n_batches": 1,
-   "n_mentions": 1,
-   "gender": "",
-   "race": "tộc Vân Cương",
-   "flags": [],
-   "mentions": [
-    {
-     "batch": "2244-2249",
-     "name": "Thạch Tâm lão tổ",
-     "first_chapter": 2247
-    }
-   ],
-   "id": "c03358"
   },
   {
    "name": "thanh niên áo trắng sáu cánh ve",

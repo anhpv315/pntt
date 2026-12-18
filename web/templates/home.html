@@ -25,7 +25,7 @@
 </section>
 <div class="jmini" id="jmini" title="Bản đồ toàn truyện: kéo khung vàng để di chuyển"></div>
 <div class="jfoot">
-  <span><i style="background: #8fb8ff"></i>Người: màu viền theo quan hệ</span>
+  <span><i style="background: #8fb8ff"></i>Nhân vật: màu viền theo quan hệ</span>
   <span><i style="background: #3a2d55"></i>Thế lực</span>
   <span><i style="background: #c8a27a"></i>Vùng đất</span>
   <span><i style="background: #f2c14e"></i>Pháp khí, bảo vật</span>
@@ -53,4 +53,4 @@
 </section>
 <script type="application/json" id="jdata">{{ journey|tojson }}</script>
 {% endblock %}
-{% block scripts %}<script src="/static/journey.js"></script>{% endblock %}
+{% block scripts %}<script src="{{ asset('journey.js') }}"></script>{% endblock %}

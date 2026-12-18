@@ -37,12 +37,12 @@
           {% else %}
           <button type="button" class="lbl" data-ch="{{ ar.goc }}" data-act="{{ ar.act }}" data-from="{{ ar.from }}" data-to="{{ ar.to }}"
                   data-kind="{{ 'inferred' if ar.inferred else 'explicit' }}" data-quote="{{ ar.quote }}" data-url="{{ ar.to_url or '' }}"
-                  aria-label="ch. {{ ar.goc|so }}: {{ ar.from }} sang {{ ar.to }}">ch. {{ ar.goc|so }}<br><span>{{ (ar.act or 'đổi chủ')|truncate(26, True, '…') }}{% if ar.inferred %} · suy ra{% endif %}</span></button><i></i>
+                  aria-label="ch. {{ ar.goc|so }}: {{ ar.from }} sang {{ ar.to }}">ch. {{ ar.goc|so }}<br><span>{{ (ar.act or 'đổi chủ')|truncate(26, True, '…') }}</span></button><i></i>
           {% endif %}
         </li>
       {% endif %}
       <li class="node{% if nd.gap %} gap{% elif nd.hl %} hl{% elif nd.kind == 'x' %} beast{% endif %}">
-        {% if nd.url %}<a href="{{ nd.url }}"><b>{{ nd.name|truncate(40, True, '…') }}</b></a>{% else %}<b>{{ nd.name|truncate(40, True, '…') }}</b>{% endif %}
+        {% if nd.url %}<a href="{{ nd.url }}"><b>{{ nd.name|truncate(40, True, '…') }}</b></a>{% else %}<b{% if nd.full != nd.name %} title="{{ nd.full }}"{% endif %}>{{ nd.name|truncate(40, True, '…') }}</b>{% endif %}
         <small>{% if nd.gap %}chưa có dữ liệu{% elif nd.b %}ch. {{ nd.a|so }}–{{ nd.b|so }}{% elif nd.a %}từ ch. {{ nd.a|so }}{% endif %}</small>
       </li>
     {% endfor %}
@@ -88,8 +88,8 @@
       $('cd-title').textContent = `ch. ${fmt(d.ch)} · ${d.act || 'đổi chủ'}`;
       $('cd-move').textContent = `${d.from} → ${d.to}`;
       $('cd-kind').innerHTML = d.kind === 'explicit'
-        ? 'Độ chắc: <b class="ok">explicit</b>, có trích dẫn trong chương'
-        : 'Độ chắc: <b class="inf">inferred</b>, suy ra từ ngữ cảnh';
+        ? 'Độ chắc: <b class="ok">chắc chắn</b>'
+        : 'Độ chắc: <b class="inf">không chắc chắn</b>';
       $('cd-quote').textContent = d.quote ? `“${d.quote}”` : 'Không có trích dẫn.';
       $('cd-ch').href = '/chuong/' + d.ch; $('cd-ch').textContent = 'Mở chương ' + fmt(d.ch);
       $('cd-to').hidden = !d.url; if (d.url) { $('cd-to').href = d.url; $('cd-to').textContent = 'Trang của ' + d.to; }

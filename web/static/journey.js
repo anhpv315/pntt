@@ -439,7 +439,7 @@ addEventListener('resize', () => { if (innerHeight !== rh) { rh = innerHeight; i
     scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
   };
   addEventListener('wheel', e => {
-    if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    if (e.ctrlKey || e.metaKey || Math.abs(e.deltaY) < Math.abs(e.deltaX) || document.querySelector('dialog[open]')) return;
     const y = scrollY, P = points(), last = P[P.length - 1];
     const down = e.deltaY > 0;
     const target = down ? P.find(p => p > y + 2) : [...P].reverse().find(p => p < y - 2);
@@ -450,7 +450,7 @@ addEventListener('resize', () => { if (innerHeight !== rh) { rh = innerHeight; i
     go(target);
   }, { passive: false });
   addEventListener('keydown', e => {
-    if (e.target.closest('input, textarea, select, [contenteditable]') || e.ctrlKey || e.altKey || e.metaKey) return;
+    if (e.target.closest('input, textarea, select, [contenteditable], dialog') || e.ctrlKey || e.altKey || e.metaKey || document.querySelector('dialog[open]')) return;
     const y = scrollY, P = points(), last = P[P.length - 1];
     const down = ['ArrowDown', 'PageDown', ' '].includes(e.key) && !e.shiftKey && y < last - 2;
     const up = (['ArrowUp', 'PageUp'].includes(e.key) || (e.key === ' ' && e.shiftKey)) && y > 0 && y <= last + 2;

@@ -38,7 +38,8 @@
 <div class="tl" data-n="{{ N }}">
   <div class="tl-bg" aria-hidden="true">
     <div class="tl-cur" hidden><span></span></div>
-    {% for r in regions %}<div class="band{{ loop.index0 % 2 }}" style="left: {{ pc(r.a) }}; width: calc({{ pc(r.b) }} - {{ pc(r.a) }})">{% if (r.b - r.a) / span > 0.06 %}<span>{{ r.name }}</span>{% endif %}</div>{% endfor %}
+    {% for r in arcs %}<div class="band{{ loop.index0 % 2 }}" data-i="{{ loop.index0 }}" style="left: {{ pc(r.a) }}; width: calc({{ pc(r.b + 1 if r.b < N else N) }} - {{ pc(r.a) }})"><span>{{ r.name }}</span></div>{% endfor %}
+    {% for t in ticks[1:-1] %}<i class="grid" style="left: {{ pc(t) }}"></i>{% endfor %}
   </div>
   <div class="tl-head" aria-hidden="true"></div>
   <ul class="tl-rows">
@@ -65,8 +66,10 @@
   </ul>
   <div class="tl-tip" id="tl-tip" role="tooltip" hidden></div>
   <script type="application/json" id="tl-data">{{ tips|tojson }}</script>
+  <script type="application/json" id="tl-ox">{{ {'arcs': arcs, 'regions': regions}|tojson }}</script>
   <div class="tl-axis" aria-hidden="true">
-    {% for t in ticks %}<span style="left: {{ pc(t) }}"{% if loop.last %} class="end"{% elif loop.first %} class="start"{% endif %}>ch. {{ t|so }}</span>{% endfor %}
+    <b class="ttl">Chương (số gốc) →</b>
+    {% for t in ticks %}<span style="left: {{ pc(t) }}" class="{% if loop.last %}end{% elif loop.first %}start{% elif loop.index0 is odd %}odd{% endif %}">{{ t|so }}</span>{% endfor %}
   </div>
 </div>
 
@@ -76,7 +79,7 @@
   {% endfor %}
   <span><b class="dot"></b>đột phá</span>
   <span><svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 2 L12 12 M12 2 L2 12"/></svg>chết</span>
-  <span class="muted">Rê chuột lên thanh để xem chi tiết tại từng chương (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</span>
+  <span class="muted">Nền chia theo arc; rê chuột để làm nổi cột arc và xem chương · arc · vùng đất Hàn Lập đang ở. Rê lên thanh để xem chi tiết nhân vật tại chương đó (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</span>
 </div>
 {% else %}
 <p class="muted">Không có nhân vật nào.</p>
@@ -127,24 +130,33 @@
       tip.hidden = false; place(cx, cy);
     }
     function hide() { tip.hidden = true; key = ''; }
+    const OX = JSON.parse(document.getElementById('tl-ox').textContent), bands = [...bg.querySelectorAll('.band0,.band1')];
+    let onBand = -1;
     function line(x) {
-      cur.hidden = false;
+      cur.hidden = false; tl.classList.add('hov');
       const pct = (x - 1) * 100 / Math.max(1, N - 1);
-      cur.style.left = pct + '%'; cur.classList.toggle('flip', pct > 92);
-      cur.firstChild.textContent = 'ch. ' + fmt(x);
+      cur.style.left = pct + '%'; cur.classList.toggle('flip', pct > 70);
+      /* cột arc dưới con trỏ sáng lên; nhãn: chương · arc · vùng đất Hàn Lập đang ở */
+      const ai = OX.arcs.findIndex(a => x >= a.a && x <= a.b), reg = OX.regions.find(r => x >= r.a && x <= r.b);
+      if (ai !== onBand) { if (onBand >= 0 && bands[onBand]) bands[onBand].classList.remove('on'); if (ai >= 0 && bands[ai]) bands[ai].classList.add('on'); onBand = ai; }
+      cur.firstChild.textContent = 'ch. ' + fmt(x) + (ai >= 0 ? ' · ' + OX.arcs[ai].name : '') + (reg ? ' · ' + reg.name : '');
     }
+    function unline() { cur.hidden = true; tl.classList.remove('hov'); if (onBand >= 0 && bands[onBand]) bands[onBand].classList.remove('on'); onBand = -1; }
     tl.addEventListener('mousemove', e => {
-      const track = e.target.closest('.tl-track');
-      if (!track) { cur.hidden = true; hide(); return; }
+      /* cả vùng nền biểu đồ (kể cả khoảng trống trên/dưới thanh) đều làm nổi cột; tooltip chỉ khi ở trên một dòng */
+      const b = bg.getBoundingClientRect();
+      if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) { unline(); hide(); return; }
       const x = chAt(e.clientX);
       line(x);
+      const track = e.target.closest('.tl-rows li') && e.target.closest('.tl-rows li').querySelector('.tl-track');
+      if (!track) { hide(); return; }
       const bar = track.querySelector('.tl-line'), r = bar.getBoundingClientRect();
       if (e.clientX >= r.left - 6 && e.clientX <= r.right + 6) {
         const d = D[bar.dataset.id];
         show(bar.dataset.id, Math.max(d.a, Math.min(d.b, x)), e.clientX, e.clientY);
       } else hide();
     });
-    tl.addEventListener('mouseleave', () => { cur.hidden = true; hide(); });
+    tl.addEventListener('mouseleave', () => { unline(); hide(); });
     tl.addEventListener('click', e => {
       const bar = e.target.closest('.tl-line');
       if (bar) location.href = '/nhan-vat/' + bar.dataset.id;

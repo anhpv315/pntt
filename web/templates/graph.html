@@ -1,11 +1,16 @@
 {% extends 'base.html' %}
 {% block title %}Mạng quan hệ{% endblock %}
-{% block head %}<link rel="stylesheet" href="/static/graph.css">{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ asset('graph.css') }}">{% endblock %}
 {% block body_class %}gpage{% endblock %}
 {% block main %}
 <div class="gwrap">
+<div class="ghead">
+<div class="gtxt">
 <h1 style="margin: 0; font-size: 28px">Mạng quan hệ theo arc</h1>
 <p style="margin: 8px 0 0; max-width: 860px; font-size: 14px; line-height: 22px; color: #9aa3b2">Hàn Lập luôn ở giữa. Cuộn xuống để đi theo truyện: tới chương nào, những người gắn với ông ở chương đó hiện ra tới đó. Bấm bất kỳ ai để đưa người đó vào giữa và xem toàn bộ quan hệ của họ tới hết arc đang xem. Chỉ gồm những gì xảy ra tới chương {{ N|so }}.</p>
+</div>
+<p class="jhint gtip" id="gtip"><span><svg viewBox="0 0 24 24" aria-hidden="true" class="sc"><rect x="6.5" y="2.5" width="11" height="19" rx="5.5"/><path d="M12 7v4"/></svg>Cuộn chuột</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 7.5-6.2 1.9L10.6 19z"/></svg>Bấm vào từng người</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4"/></svg>Bấm đường nối: tương tác 2 người</span></p>
+</div>
 </div>
 
 <div id="scrolly">
@@ -28,8 +33,9 @@
 <div class="loading" id="loading">Đang nạp dữ liệu…</div>
 </div>
 <aside class="detail" id="detail" aria-live="polite"></aside>
+<p class="jhint gtip side" id="gtip-side" aria-hidden="true"><span><svg viewBox="0 0 24 24" aria-hidden="true" class="sc"><rect x="6.5" y="2.5" width="11" height="19" rx="5.5"/><path d="M12 7v4"/></svg>Cuộn chuột</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 7.5-6.2 1.9L10.6 19z"/></svg>Bấm vào từng người</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4"/></svg>Bấm đường nối: tương tác 2 người</span></p>
 </div>
 </div>
 
 {% endblock %}
-{% block scripts %}<script src="/static/graph.js"></script>{% endblock %}
+{% block scripts %}<script src="{{ asset('graph.js') }}"></script>{% endblock %}

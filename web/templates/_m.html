@@ -50,3 +50,6 @@
 {# Link đọc toàn văn ở trang ngoài (PNTT_READ_URL); wiki không hiện toàn văn #}
 {% macro read(n, label='Đọc ↗') %}{% set u = read_url(n) %}{% if u %}<a class="readx" href="{{ u }}" target="_blank" rel="noopener noreferrer" title="Đọc chương {{ n|so }} tại {{ read_site }} (mở tab mới)">{{ label }}</a>{% endif %}{% endmacro %}
 
+
+{# Ngoại hình: mô tả mới nhất + các mô tả trước đó; luôn hiện nhãn, trống thì ghi "Không có mô tả" #}
+{% macro look_row(looks) %}<div><dt>Ngoại hình</dt><dd>{% if looks %}{{ looks[-1].text }} <span class="when">{{ ch(looks[-1].goc) }}</span>{% if looks|length > 1 %}<details class="looks"><summary>Các mô tả trước ({{ looks|length - 1 }})</summary><ol class="steps">{% for h in looks[:-1]|reverse %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol></details>{% endif %}{% else %}<span class="muted">Không có mô tả</span>{% endif %}</dd></div>{% endmacro %}

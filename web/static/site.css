@@ -48,7 +48,8 @@ h1,h2,h3{line-height:1.15;margin:0}
 .to-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 body:has(.chain-detail:not([hidden])) .to-top{bottom:calc(max(20px,env(safe-area-inset-bottom)) + 190px)}
 /* Hộp thoại "đã đọc đến" */
-.progress-dlg{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 48px);box-sizing:border-box;padding:24px 28px;border-radius:14px;border:1px solid var(--line2);background:#151b26;color:var(--ink);overflow:auto}
+.progress-dlg{width:min(720px,calc(100vw - 32px));max-height:calc(100vh - 48px);box-sizing:border-box;padding:24px 28px;border-radius:14px;border:1px solid var(--line2);background:#151b26;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+html:has(dialog[open]:modal){overflow:hidden}
 .progress-dlg::backdrop{background:rgba(5,8,12,.72)}
 body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);pointer-events:none;user-select:none}
 .progress-dlg h2{margin:0 0 6px;font-size:22px}
@@ -60,7 +61,7 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .pd-crumbs{margin:16px 0 8px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
 .pd-crumbs button{padding:0;border:0;background:none;font:inherit;color:var(--blue);cursor:pointer}
 .pd-crumbs b{color:var(--ink)}
-.pd-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:46vh;overflow:auto}
+.pd-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:46vh;overflow:auto;overscroll-behavior:contain}
 .pd-list.arcs,.pd-list.blocks{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 .pd-list button{width:100%;display:grid;gap:1px;text-align:left;padding:9px 12px;border-radius:8px;border:1px solid transparent;background:#1a2130;color:var(--ink);font:inherit;cursor:pointer}
 .pd-list button:hover,.pd-list button:focus-visible{border-color:var(--gold)}
@@ -261,6 +262,9 @@ a.rung:hover{text-decoration:none;color:#11151d;filter:brightness(1.08)}
 .tl-bg{position:absolute;left:calc(var(--nc) + var(--gap));right:0;top:0;bottom:30px}
 .tl-bg div{position:absolute;top:0;bottom:0;background:#151b26}
 .tl-bg div.band1{background:#18202e}
+.tl-bg div.band0,.tl-bg div.band1{transition:background .15s}
+.tl-bg div.on{background:#24314a;box-shadow:inset 1px 0 0 #8fb8ff55,inset -1px 0 0 #8fb8ff55}
+.tl.hov .tl-bg div.band0>span,.tl.hov .tl-bg div.band1>span{visibility:hidden}
 .tl-bg span{position:absolute;left:8px;right:4px;top:6px;font-size:12px;line-height:16px;color:#d9b98f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tl-head{height:30px}
 .tl-rows{position:relative;list-style:none;margin:0;padding:0 0 12px}
@@ -280,6 +284,9 @@ a.rung:hover{text-decoration:none;color:#11151d;filter:brightness(1.08)}
 .tl-axis span{position:absolute;top:6px;transform:translateX(-50%);font-size:11px;color:var(--dim);white-space:nowrap}
 .tl-axis span.start{transform:none}
 .tl-axis span.end{transform:translateX(-100%)}
+.tl-axis .ttl{position:absolute;top:6px;right:calc(100% + var(--gap));font-size:11px;font-weight:600;color:var(--dim);white-space:nowrap}
+.tl-bg i.grid{position:absolute;top:0;bottom:0;width:1px;background:#ffffff12;pointer-events:none}
+@media (max-width:900px){.tl-axis span.odd{display:none}}
 .tl-line{cursor:pointer}
 .tl-cur{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed rgba(242,193,78,.55);pointer-events:none;z-index:1}
 .tl-cur[hidden]{display:none}
@@ -420,7 +427,7 @@ kbd{display:inline-block;min-width:1.6em;padding:1px 6px;border:1px solid #f2c14
 .journey{cursor:zoom-in;touch-action:pan-y}
 .journey.zoomed{cursor:grab}
 .journey .j-card,.journey .j-fac,.journey .j-tick{cursor:pointer}
-.journey .j-reg,.journey .j-seg{cursor:help}
+.journey .j-reg,.journey .j-seg{cursor:pointer}
 .journey:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .journey.panning,.journey.panning *{cursor:grabbing !important;user-select:none}
 .j-tick.end{color:var(--soft)}
@@ -458,3 +465,6 @@ kbd{display:inline-block;min-width:1.6em;padding:1px 6px;border:1px solid #f2c14
 .legal li{margin:4px 0}
 .legal #en{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
 
+.looks{margin-top:6px}
+.looks summary{cursor:pointer;font-size:12px;color:var(--faint)}
+.looks .steps{margin-top:8px}

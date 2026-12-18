@@ -5,7 +5,8 @@
 - Địa danh: parent theo đa số phiếu (chỉ nhận parent là địa danh đã biết), cắt vòng lặp; world =
   tổ tiên thuộc danh sách giới.
 - Sinh vật trùng tên nhân vật (B3) gắn cờ 'also_character'.
-- Ghép/tách bổ sung: data/audit/entity_merges.json (tuỳ chọn): {"merge":[{"etype","names":[...]}]}.
+- Ghép/tách bổ sung: data/audit/entity_merges.json (tuỳ chọn): {"merge":[{"etype","names":[...]}],
+  "generic":[{"etype","names":[...]}]} (generic: tên mô tả chung gom nhiều vật khác nhau).
 
 Đầu ra: data/pha2/entities.json; DB: entities, entity_names, entity_mentions.
 """
@@ -49,13 +50,18 @@ def main():
     char_keys = {r[0] for r in con.execute("SELECT key FROM character_names WHERE kind='name'")}
 
     extra = defaultdict(dict)  # etype -> key -> canonical key
+    gen_extra = set()  # (etype, key): tên mô tả chung gom nhiều vật khác nhau -> cờ generic
     ep = os.path.join(ROOT, "data/audit/entity_merges.json")
     if os.path.exists(ep):
         with open(ep, encoding="utf-8") as f:
-            for m in json.load(f).get("merge", []):
+            em = json.load(f)
+            for m in em.get("merge", []):
                 ks = [norm(n) for n in m["names"]]
                 for k in ks[1:]:
                     extra[m["etype"]][k] = ks[0]
+            for m in em.get("generic", []):
+                for n in m["names"]:
+                    gen_extra.add((m["etype"], norm(n)))
 
     ents = {}  # (etype, key) -> agg
     for p in glob.glob(os.path.join(ROOT, "data/extract/*.json")):
@@ -125,6 +131,8 @@ def main():
         if et == "item" and GENERIC_ITEM.search(k):
             flags.append("generic")
         if et == "creature" and GENERIC_CREATURE.search(k):
+            flags.append("generic")
+        if (et, k) in gen_extra and "generic" not in flags:
             flags.append("generic")
         if et == "creature" and k in char_keys:
             flags.append("also_character")

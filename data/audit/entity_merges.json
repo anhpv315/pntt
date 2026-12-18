@@ -1,0 +1,54 @@
+{
+ "_note": "Gộp thực thể trùng (B4). names[0] là tên chuẩn. Nguồn: Opus rà truyền thừa 2026-12-18 (G-061).",
+ "merge": [
+  {
+   "etype": "item",
+   "names": [
+    "Huyền Thiên Như Ý Nhận",
+    "Huyền Thiên tàn nhận",
+    "Như Ý nhận tàn phiến"
+   ]
+  },
+  {
+   "etype": "item",
+   "names": [
+    "Nguyên Từ Thần Sơn",
+    "Nguyên Từ Sơn"
+   ]
+  },
+  {
+   "etype": "item",
+   "names": [
+    "Tử Vân Đấu",
+    "Tử Thành Đâu"
+   ]
+  },
+  {
+   "etype": "item",
+   "names": [
+    "Thiên Lôi Trúc",
+    "Thanh Thiên lôi trúc"
+   ]
+  },
+  {
+   "etype": "creature",
+   "names": [
+    "Đề Hồn Thú",
+    "Đề Hồn"
+   ]
+  }
+ ],
+ "generic": [
+  {
+   "etype": "item",
+   "names": [
+    "thẻ ngọc bạc",
+    "bổn mệnh bài",
+    "lệnh bài bạc",
+    "Cấm chế lệnh bài",
+    "bình ngọc trắng"
+   ],
+   "_why": "tên mô tả chung gom nhiều vật khác nhau (đối chiếu chương 2026-12-18): thẻ ngọc bạc ch.2258 (vật làm tin) ≠ ch.2376 (Nguyên Cương Tráo); bổn mệnh bài ch.971 ≠ ch.2423; lệnh bài bạc ch.1728 ≠ ch.2405; cấm chế lệnh bài ch.694 ≠ ch.1254; bình ngọc trắng ch.1425 ≠ ch.2344"
+  }
+ ]
+}

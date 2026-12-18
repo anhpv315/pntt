@@ -89,6 +89,21 @@ class Meta:
                    "JOIN entities e ON e.id = n.entity_id"):
             idx.append((fold(r['name']), r['name'], r['entity_id'], r['etype'], r['first_ro'], r['n_batches'] or 0))
         self.names = idx
+        # tên chủ sở hữu -> id (nhân vật ưu tiên, rồi thế lực/địa danh/sinh vật); tên trùng nhiều id thì bỏ
+        own, amb = {}, set()
+        for f, _n, id_, kind, *_ in idx:
+            if kind not in ('c', 'faction', 'location', 'creature') or len(f) < 2:
+                continue
+            if f in own and own[f] != id_:
+                if own[f][:1] == 'c' and id_[:1] != 'c':
+                    continue
+                if not (id_[:1] == 'c' and own[f][:1] != 'c'):
+                    amb.add(f)
+                    continue
+            own[f] = id_
+        self.owner_ids = {f: i for f, i in own.items() if f not in amb}
+        self.owner_prefix = sorted((f for f, i in self.owner_ids.items() if i[:1] == 'c' and len(f) >= 5),
+                                   key=len, reverse=True)
 
     def limit(self, n):
         """Số chương gốc N -> read_order tối đa L."""
@@ -196,6 +211,61 @@ def relations_of(xid, L):
         out[g].sort(key=lambda x: -x['n'])
     order = list(MAIN_GROUPS) + ['member', 'owner', 'other']
     return [(g, GROUPS.get(g, g), out[g]) for g in order if out.get(g)]
+
+
+@functools.lru_cache(maxsize=None)
+def _has_table(name):
+    return bool(one("SELECT 1 x FROM sqlite_master WHERE type='table' AND name=?", name))
+
+
+def looks(ref_id, L):
+    """Các mô tả ngoại hình / dáng vẻ (khác nhau) tới mốc L, theo chương: nhân vật lấy từ character_profiles,
+    cộng bảng bổ sung `appearances` (B10, cả nhân vật lẫn thực thể) nếu đã nạp."""
+    rows = []
+    if ref_id in meta().named:
+        rows += [(r['ro'], r['appearance']) for r in q(
+            "SELECT ro, appearance FROM character_profiles WHERE char_id=? AND appearance<>'' AND ro<=? ORDER BY ro, batch",
+            ref_id, L)]
+    if _has_table('appearances'):
+        rows += [(r['ro'], r['text']) for r in q(
+            "SELECT ro, text FROM appearances WHERE ref_id=? AND text<>'' AND ro<=? ORDER BY ro", ref_id, L)]
+    rows.sort(key=lambda r: r[0])
+    m = meta()
+    return dedupe([{'goc': m.goc(ro), 'text': t.strip()} for ro, t in rows if t and t.strip()],
+                  lambda x: fold(x['text']).strip(' .'))
+
+
+def pair(a, b, L):
+    """Mọi lần gặp / tương tác giữa 2 nhân vật tới mốc L, theo thứ tự chương: sự kiện cùng tham gia
+    (gộp theo group_id) + bản ghi quan hệ (ghi chú, trích dẫn). None nếu id không hợp lệ hoặc sau mốc."""
+    m = meta()
+    if a == b or not all(x in m.named and visible(x, L) for x in (a, b)):
+        return None
+    items = []
+    for r in q("""SELECT e.id, e.name, e.type, e.start_ro, e.end_ro, e.outcome, e.location, e.location_id,
+                         pa.role ra, pb.role rb, coalesce(e.group_id, e.id) g
+                  FROM events e JOIN event_participants pa ON pa.event_id = e.id AND pa.ref_id = ?
+                                JOIN event_participants pb ON pb.event_id = e.id AND pb.ref_id = ?
+                  WHERE e.start_ro <= ? GROUP BY g ORDER BY e.start_ro, e.id""", a, b, L):
+        loc_url = link_of(r['location_id'])[0] if r['location_id'] else None
+        items.append({'k': 'ev', 'ro': r['start_ro'], 'goc': m.goc(r['start_ro']), 'name': r['name'], 'type': r['type'] or '',
+                      'outcome': r['outcome'] or '', 'ra': r['ra'] or '', 'rb': r['rb'] or '',
+                      'loc': r['location'] or '', 'loc_url': loc_url})
+    seen = set()
+    for r in q("""SELECT * FROM relations WHERE ((source_id=? AND target_id=?) OR (source_id=? AND target_id=?))
+                  AND start_ro <= ? ORDER BY start_ro, id""", a, b, b, a, L):
+        k = (r['relation'], r['note'] or '', r['quote'] or '')
+        if k in seen:
+            continue
+        seen.add(k)
+        items.append({'k': 'rel', 'ro': r['start_ro'], 'goc': m.goc(r['start_ro']), 'group': r['rel_group'],
+                      'rel': _role(r, a), 'note': r['note'] or '', 'quote': r['quote'] or '',
+                      'inferred': r['kind'] == 'inferred'})
+    items.sort(key=lambda x: (x['ro'], x['k'] != 'ev'))
+    for x in items:
+        del x['ro']
+    return {'a': {'id': a, 'name': m.named[a]['name']}, 'b': {'id': b, 'name': m.named[b]['name']},
+            'n_ev': sum(x['k'] == 'ev' for x in items), 'n_rel': sum(x['k'] == 'rel' for x in items), 'items': items}
 
 
 def dedupe(rows, key):
@@ -403,10 +473,12 @@ def timeline(L, N, text='', page=1, sort='nhac', show='', size=40, pick=()):
                              's': [[x['name'], x['a'], x['b']] for x in segs],
                              'ev': dt.get('ev', []), 'aff': dt.get('aff', []), 'loc': dt.get('loc', [])}))
     regions = [r for r in journey(N)['regions'] if r['b'] >= r['a']]
-    step = next(s for s in (50, 100, 200, 300, 500) if N / s <= 6) if N > 50 else 10
-    ticks = [1] + list(range(step, N - step // 3, step)) + [N]
+    arcs = [{'name': x['name'], 'a': x['goc_start'], 'b': min(x['goc_end'], N)}
+            for x in meta().arcs if x['goc_start'] <= N]                     # dải nền = arc (cắt tại N)
+    step = next((s for s in (10, 20, 25, 50, 100, 200, 250, 500, 1000) if N / s <= 12), 1000)
+    ticks = [1] + list(range(step, N - step // 3, step)) + [N]        # ~10-12 vạch số chương gốc
     return {'rows': out, 'tips': {c['id']: c.pop('tip') for c in out},
-            'total': total, 'pages': max(1, -(-total // size)), 'regions': regions, 'ticks': ticks,
+            'total': total, 'pages': max(1, -(-total // size)), 'regions': regions, 'arcs': arcs, 'ticks': ticks,
             'sorts': TL_SORTS, 'shows': TL_SHOWS, 'sort': sort if sort in TL_SORTS else 'nhac',
             'show': None if pick else (show if show in TL_SHOWS else ''),
             'picked': [{'id': x, 'name': m.named[x]['name']} for x in pick]}
@@ -457,12 +529,13 @@ def character(cid, L, ev_page=1):
     dead = c['death_ro'] and c['death_ro'] <= L
     return {
         'c': c, 'aliases': aliases, 'first_goc': m.goc(c['first_ro']), 'profile': latest, 'hints': hints[:12],
+        'looks': looks(cid, L),
         'history': history, 'realms': realm_runs(cid, L), 'aff': aff, 'loc': loc[-1] if loc else None,
         'status': status[-6:], 'items': items, 'rels': relations_of(cid, L),
         'events': [dict(e, goc=m.goc(e['start_ro']), loc_url=link_of(e['location_id'])[0] if e['location_id'] else None)
                    for e in evs],
         'ev_page': ev_page, 'ev_pages': max(1, -(-ev_total // size)), 'ev_total': ev_total,
-        'death': {'goc': m.goc(c['death_ro']), 'note': c['death_note'], 'low': c['death_low']} if dead else None,
+        'death': {'goc': m.goc(c['death_ro']), 'note': death_detail(c['death_note']), 'low': c['death_low']} if dead else None,
     }
 
 
@@ -577,6 +650,9 @@ def places_of(eid, L, first_ro=None):
     return {'first': first, 'homes': homes, 'owners': owners}, evs[::-1][:80]
 
 
+LOOK_ETYPES = ('item', 'creature')      # thực thể có "Ngoại hình" (vật thể, sinh vật)
+
+
 def entity(eid, L):
     m = meta()
     e = one("SELECT * FROM entities WHERE id=?", eid)
@@ -606,40 +682,106 @@ def entity(eid, L):
     evs = [dict(r, goc=m.goc(r['start_ro'])) for r in q(
         "SELECT id, name, type, start_ro, outcome, coalesce(group_id, id) g FROM events WHERE location_id=? "
         "AND start_ro<=? GROUP BY g ORDER BY start_ro DESC LIMIT 60", eid, L)]
-    n_owner = one("SELECT count(*) n FROM state_changes WHERE entity_id=? AND attribute='owner' AND ro<=?", eid, L)['n']
+    n_owner = one("SELECT count(*) n FROM state_changes WHERE entity_id=? AND attribute='owner' AND ro<=?", eid, L)['n'] \
+        if 'heirloom' in (e['flags'] or '') else 0          # chỉ vật truyền thừa (cờ heirloom) mới có nút xem chuỗi
     places, present = places_of(eid, L, e['first_ro']) if e['etype'] != 'location' else ({}, [])
     return {'e': dict(e), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
             'children': children, 'extra': dict(extra), 'hist': hist, 'events': evs, 'rels': relations_of(eid, L),
-            'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present}
+            'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present,
+            'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None}
 
 
 # ---------------------------------------------------------------- arc, chương
 
 # ---------------------------------------------------------------- truyền thừa (chuỗi đổi chủ)
 
+_TEMP = re.compile(r'\b(tam|muon|giu ho|thue|xem)\b')
+
+
+def _temp(value):
+    """Giữ tạm, không phải đổi chủ: ghi chú trong ngoặc có 'tạm', 'mượn', 'giữ hộ', 'thuê', 'xem'."""
+    return any(_TEMP.search(p) for p in re.findall(r'\(([^)]*)\)?', fold(value or '')))
+
+
+_DEAD_LEAD = re.compile(r'^\s*(đã\s+)?(chết|tử vong)(\s+hoàn toàn)?\s*[,:;.\-–]?\s*', re.I)
+
+
+@functools.lru_cache(maxsize=1)
+def char_redirects():
+    """id nhân vật đã gộp -> id hiện tại (bảng char_redirect, B9 nạp từ data/pha2/char_redirects.json)."""
+    try:
+        return {r['old_id']: r['new_id'] for r in q("SELECT old_id, new_id FROM char_redirect")}
+    except sqlite3.OperationalError:                            # DB cũ chưa có bảng (B9)
+        return {}
+
+
+def death_detail(note):
+    """Bỏ chữ 'chết'/'tử vong' ở đầu ghi chú (nhãn đã là 'Đã chết'): 'chết, Nguyên Anh bị nuốt' -> 'Nguyên Anh bị nuốt'."""
+    x = _DEAD_LEAD.sub('', note or '').strip()
+    if x.startswith('(') and x.endswith(')'):
+        x = x[1:-1].strip()
+    return x
+
+
+def owner_id(name):
+    """Tra tên chủ sở hữu (văn bản tự do) ra id: bỏ ghi chú trong ngoặc, khớp đúng tên; không được thì
+    tên nhân vật đứng đầu cụm ('Hàn Lập nhận lại'). Không tra được -> None (hiển thị '?')."""
+    m = meta()
+    x = fold(name or '')
+    core = re.sub(r'\s+', ' ', re.sub(r'\([^)]*\)?', '', x)).strip()
+    for k in (core, x):
+        if k in m.owner_ids:
+            return m.owner_ids[k]
+    for f in m.owner_prefix:
+        if core.startswith(f + ' '):
+            return m.owner_ids[f]
+    return None
+
+
 def _same_owner(a, b):
-    fa, fb = fold(a or ''), fold(b or '')
+    """Cùng chủ: so tên đã bỏ ghi chú trong ngoặc ('Hàn Lập (mượn)' = 'Hàn Lập', 'X (tạm)' = 'X (tạm xem)')."""
+    def core(x):
+        x = fold(x or '')
+        return re.sub(r'\s+', ' ', re.sub(r'\([^)]*\)?', '', x)).strip() or x
+    fa, fb = core(a), core(b)
     return bool(fa and fb) and (fa in fb or fb in fa)
+
+
+def _disp(name, vid):
+    """Tên chủ để hiển thị: không có id mà mô tả dài (> 6 chữ ngoài ngoặc) -> 'danh tính không xác định'."""
+    if not vid and len(re.sub(r'\([^)]*\)?', '', name or '').split()) > 6:
+        return 'danh tính không xác định'
+    return name
 
 
 def _chain(rows, N):
     """Dải truyền thừa từ các bản ghi owner (đã xếp theo ro): nodes + arrows xen kẽ; nút 'gap' khi chủ cũ trong
-    bản ghi sau khác chủ hiện tại (không tự đoán đoạn giữa)."""
+    bản ghi sau khác chủ hiện tại (không tự đoán đoạn giữa). Chỉ tính đổi chủ hoàn toàn: bỏ mượn/giữ tạm."""
     m = meta()
     nodes, arrows = [], []
 
     def node(name, vid, a, gap=False):
+        vid = vid or owner_id(name)
         url = link_of(vid)[0] if vid else None
-        nodes.append({'name': name, 'url': url, 'a': a, 'b': None, 'gap': gap, 'hl': vid == HL,
-                      'kind': (vid or '')[:1]})
+        # chủ không xác định được id: tên gọi thay thế ngắn ('Hắc bào nhân') giữ nguyên; mô tả dài -> 'danh tính không xác định'
+        full, name = name, _disp(name, vid)
+        nodes.append({'name': name, 'full': full, 'url': url, 'a': a, 'b': None, 'gap': gap, 'hl': vid == HL,
+                      'kind': (vid or '')[:1], 'vid': vid})
 
+    temp = []                                                   # người chỉ giữ tạm (mượn, tạm giữ…)
     for r in rows:
         g = m.goc(r['ro'])
         new, vid, old = (r['new_value'] or '').strip(), r['value_id'], (r['old_value'] or '').strip()
+        if _temp(new):                                          # mượn / giữ tạm: không phải đổi chủ
+            temp.append(new)
+            continue
+        if old and (_temp(old) or any(_same_owner(old, t) for t in temp)):
+            old = ''                                            # trả lại từ người giữ tạm: không tạo nút 'chưa rõ'
         cur = nodes[-1] if nodes else None
-        if cur and ((vid and vid == cur.get('vid')) or _same_owner(new, cur['name'])):
+        vid = vid or owner_id(new)
+        if cur and ((vid and vid == cur.get('vid')) or _same_owner(new, cur['full'])):
             continue                                            # vẫn chủ cũ
-        if old and (not cur or not _same_owner(old, cur['name'])):
+        if old and (not cur or not _same_owner(old, cur['full'])):
             if cur:
                 cur['b'] = None
                 arrows.append({'goc': None, 'act': 'chưa rõ', 'gap': True})
@@ -648,22 +790,30 @@ def _chain(rows, N):
         if cur:
             cur['b'] = g
             arrows.append({'goc': g, 'act': (r['note'] or '').strip(), 'gap': False, 'inferred': r['kind'] == 'inferred',
-                           'quote': (r['quote'] or '').strip(), 'from': cur['name'], 'to': new,
+                           'quote': (r['quote'] or '').strip(), 'from': cur['name'], 'to': _disp(new, vid),
                            'to_url': link_of(vid)[0] if vid else None})
         node(new, vid, g)
-        nodes[-1]['vid'] = vid
     return nodes, arrows
 
 
 @functools.lru_cache(maxsize=48)
 def chain_order(N):
-    """Id vật có >= 2 bản ghi đổi chủ tới chương N, xếp theo số lần đổi chủ."""
+    """Id vật truyền thừa (cờ 'heirloom': độc nhất, đổi tay thật; B9 gắn từ data/pha2/heirlooms.json) có ít nhất 1
+    lần đổi chủ hoàn toàn tới chương N, xếp theo số bản ghi đổi chủ."""
     m = meta()
     L = m.limit(N)
     rows = q("""SELECT s.entity_id id, count(*) n FROM state_changes s JOIN entities e ON e.id = s.entity_id
-                WHERE s.attribute='owner' AND s.ro<=? AND e.first_ro<=? AND coalesce(e.flags,'') NOT LIKE '%generic%'
-                GROUP BY s.entity_id HAVING n >= 2 ORDER BY n DESC, e.n_batches DESC""", L, L)
-    return tuple(r['id'] for r in rows if r['id'] in m.entities)
+                WHERE s.attribute='owner' AND s.ro<=? AND e.first_ro<=? AND coalesce(e.flags,'') LIKE '%heirloom%'
+                GROUP BY s.entity_id HAVING n >= 1 ORDER BY n DESC, e.n_batches DESC""", L, L)
+    out = []
+    for r in rows:
+        if r['id'] not in m.entities:
+            continue
+        recs = q("SELECT ro, old_value, new_value, value_id, kind, note, quote FROM state_changes "
+                 "WHERE entity_id=? AND attribute='owner' AND ro<=? ORDER BY ro, id", r['id'], L)
+        if any(not a['gap'] for a in _chain(recs, N)[1]):     # có ít nhất 1 lần đổi chủ hoàn toàn
+            out.append(r['id'])
+    return tuple(out)
 
 
 @functools.lru_cache(maxsize=48)
@@ -693,7 +843,7 @@ def chains(N, text='', etype='', page=1, size=12, only='', pick=()):
         recs = q("SELECT ro, old_value, new_value, value_id, kind, note, quote FROM state_changes "
                  "WHERE entity_id=? AND attribute='owner' AND ro<=? ORDER BY ro, id", i, L)
         nodes, arrows = _chain(recs, N)
-        if len(nodes) < 2:
+        if not any(not a['gap'] for a in arrows):
             continue
         e = one("SELECT name, etype, type FROM entities WHERE id=?", i)
         out.append({'id': i, 'name': e['name'], 'etype': e['etype'], 'type': e['type'] or ETYPES.get(e['etype'], ''),
@@ -948,6 +1098,15 @@ class _GraphAll:
             L_ = self.prof[r['char_id']]
             if r['char_id'] in named and (not L_ or L_[-1][1] != r['description']):
                 L_.append((r['ro'], r['description']))
+        self.look = defaultdict(list)
+        rows = [(r['char_id'], r['ro'], r['appearance']) for r in q(
+            "SELECT char_id, ro, appearance FROM character_profiles WHERE appearance<>'' ORDER BY char_id, ro, batch")]
+        if _has_table('appearances'):
+            rows += [(r['ref_id'], r['ro'], r['text']) for r in q("SELECT ref_id, ro, text FROM appearances WHERE text<>''")]
+        for cid, ro, t in sorted(rows, key=lambda r: (r[0], r[1])):
+            L_ = self.look[cid]
+            if cid in named and (not L_ or L_[-1][1] != t):
+                L_.append((ro, t))
         self.realm = defaultdict(list)
         for r in q("SELECT entity_id, ro, realm_id, new_value FROM state_changes WHERE attribute='cultivation' "
                    "AND reliable=1 AND realm_id IS NOT NULL ORDER BY ro, id"):
@@ -993,8 +1152,9 @@ def graph_json(N):
         if c['death_ro'] and c['death_ro'] <= L:
             p['d'] = goc(c['death_ro'])
             if c['death_note']:
-                p['dn'] = c['death_note']
+                p['dn'] = death_detail(c['death_note'])
         p['p'] = [[goc(ro), d] for ro, d in G.prof.get(cid, []) if ro <= L]
+        p['lk'] = [[goc(ro), t] for ro, t in G.look.get(cid, []) if ro <= L]
         p['rl'] = [[goc(ro), n, raw] for ro, n, raw in G.realm.get(cid, []) if ro <= L]
         p['af'] = [[goc(ro), v] for ro, v in G.aff.get(cid, []) if ro <= L]
         people[cid] = p

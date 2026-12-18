@@ -28,6 +28,42 @@ DEATH = re.compile(r"(chết|tử vong|vẫn lạc|bỏ mạng|thân tử|tọa 
 NOT_DEATH = re.compile(r"(giả chết|suýt|gần chết|thoát chết|tưởng|đồn|giả|sắp|không chết|chưa chết|tuyên bố|"
                        r"được cho là|cho rằng|nhận định|nghi|tin |có thể|dường như|thực ra|trọng thương|"
                        r"chỉ còn nguyên anh|nguyên thần|bị bắt)", re.I)
+# trạng thái sau khi chết vẫn mang nghĩa đã chết / di hài (không phải dấu hiệu còn sống)
+POST_DEATH = re.compile(r"(hài cốt|thi thể|di vật|tro|xác|vong hồn|tàn hồn|bị chôn|ngã xuống|bị diệt|diệt sát|sát diệt|"
+                        r"bị hủy|bị huỷ|tàn thi|hồn phi|huyết sát thi|mất tin)", re.I)
+REVIVE = re.compile(r"(hồi phục|sống lại|tỉnh lại|phục sinh|hồi sinh)", re.I)
+PASSIVE_ROLE = re.compile(r"(^\s*$|bị |nạn nhân|hài cốt|thi thể|nhắc|hồi tưởng|chứa)", re.I)
+
+
+_ovp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/audit/death_overrides.json")
+DEATH_OVERRIDES = ({k: v for k, v in json.load(open(_ovp, encoding="utf-8")).items() if not k.startswith("_")}
+                   if os.path.exists(_ovp) else {})
+
+
+def death_low(con, cid, death_ro, kind, gap=10):
+    """Cái chết 'không chắc chắn': bản ghi suy luận, hoặc >= 2 dấu hiệu còn sống cách mốc chết > gap chương
+    (trạng thái không mang nghĩa chết, vị trí, cảnh giới, thế lực, vai trò chủ động trong sự kiện).
+    Chỉ được nhắc tên về sau (hồi tưởng) KHÔNG tính."""
+    ov = DEATH_OVERRIDES.get(cid)
+    if ov is not None:                                          # kết luận sau khi đối chiếu chương
+        return not ov["sure"]
+    if kind == "inferred":
+        return True
+    for (nv,) in con.execute("select new_value from state_changes where entity_id=? and ro>? and attribute='status'",
+                             (cid, death_ro)):
+        if REVIVE.search(nv or ""):                             # chết rồi lại hồi phục: không chắc chắn
+            return True
+    n = 0
+    for attr, nv in con.execute("select attribute, new_value from state_changes where entity_id=? and ro>? and "
+                                "attribute in ('status','location','cultivation','affiliation')", (cid, death_ro + gap)):
+        if attr == "status" and (DEATH.search(nv or "") or POST_DEATH.search(nv or "")):
+            continue
+        n += 1
+    for (role,) in con.execute("select coalesce(p.role,'') from event_participants p join events e on e.id=p.event_id "
+                               "where p.ref_id=? and e.start_ro>?", (cid, death_ro + gap)):
+        if not PASSIVE_ROLE.search(role):
+            n += 1
+    return n >= 2
 
 
 def compact(d):
@@ -99,7 +135,7 @@ def main():
         status[eid].append(compact(dict(ch=ch(ro), value=nv)))
         if (eid not in death and nv and DEATH.search(nv) and not NOT_DEATH.search(nv)
                 and not (audit and "death_wrong" in audit)):
-            death[eid] = (ch(ro), nv)
+            death[eid] = (ch(ro), nv, ro, kind)
     profile = defaultdict(list)
     seen = defaultdict(set)
     for cid, ro, d, ap, pe, og, age, hints in q(
@@ -120,7 +156,7 @@ def main():
             id=cid, name=r[1], aliases=names[cid], ch_first=ch(r[2]), ch_last=ch(r[3]), batches=r[4],
             mentions=r[5], gender=r[6], race=r[7], flags=r[8],
             death_ch=death[cid][0] if cid in death else None, death_note=death[cid][1] if cid in death else None,
-            death_conf="low" if cid in death and (ch(r[3]) or 0) > death[cid][0] + 100 else None,
+            death_conf="low" if cid in death and death_low(con, cid, death[cid][2], death[cid][3]) else None,
             profile=profile[cid], realms=cult[cid], affiliations=aff[cid], status=status[cid])))
     chars.sort(key=lambda c: -c.get("batches", 0))
     sizes["characters.json"] = dump("characters.json", chars)

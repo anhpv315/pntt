@@ -2,15 +2,42 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-18
+updated: 2026-12-19
 branch: web-wiki
-task: Web wiki PNTTWIKI (SSR từ data/pntt.db): dựng web, deploy https://pnttwiki.io.vn
+task: Web: tương tác 2 người khi bấm đường nối ở Quan hệ + mục Ngoại hình cho nhân vật/vật thể
 state: DONE
-stopped_at: Đã deploy công khai pnttwiki.io.vn (container pntt-wiki sau Caddy thuyengiay), có trang /dmca; còn gap bảo mật/tải G-059, nội dung DMCA G-060
+stopped_at: Xong local: /api/cap.json + panel cặp, Ngoại hình (bảng appearances 310 đối tượng); chưa deploy
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-18-web-wiki-deploy.md
+changelog: agent-logs/changelogs/2026-12-19-tuong-tac-ngoai-hinh.md
 <!-- STATUS:END -->
+
+## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
+- [ ] **K1 — Thiết kế icon**: logo PNTTWIKI, icon nhân vật (theo giới tính/chủng tộc/vai trò), icon thực thể (5 loại: địa danh, thế lực, vật phẩm, công pháp, sinh vật; có thể chia nhỏ theo `type`). Dùng thống nhất ở menu, danh sách, đồ thị Quan hệ, Hành trình.
+- [ ] **K2 — "Phòng thủ" (vỏ bọc hợp thức, tránh vi phạm bản quyền)**: thêm trang nội dung/giới thiệu (về dự án, mục đích bách khoa – phân tích – hỏi đáp, nguồn, liên hệ, điều khoản, quyền riêng tư), làm rõ site không đăng toàn văn; cơ chế khoá nội dung (chỉ tóm tắt/dữ kiện, giới hạn trích đoạn, khoá theo yêu cầu bản quyền). Gồm cả G-060 (nội dung `/dmca` chưa khớp site).
+- [ ] **K3 — An toàn, bảo mật**: chống sao chép hàng loạt (crawl/scrape: rate limit theo IP, chặn bot, giới hạn API JSON), chống chỉnh sửa/giả mạo (site chỉ đọc, CSP, toàn vẹn tài nguyên tĩnh), chống tấn công (DoS, header bảo mật, cập nhật phụ thuộc, giám sát log). Nối tiếp G-059.
+
+### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình
+- [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)
+- [x] Ngoại hình: nhãn luôn hiện ("Không có mô tả" khi trống) ở trang nhân vật, trang vật phẩm/sinh vật, cột chi tiết Quan hệ; mới nhất + "Các mô tả trước" (`db.looks`, macro `look_row`)
+- [x] Trích xuất bổ sung ngoại hình (16 subagent Sonnet, B10): 350 mô tả cho 310 đối tượng → bảng `appearances`; chạy lại sau B9
+- [ ] Deploy lại ⏸ chờ user
+
+### 🚧 2026-12-18 — Sửa trang Truyền thừa (G-061)
+- [x] Cờ `heirloom`: `data/pha2/heirlooms.json` (44 vật, Opus rà 232 vật) → B9 `mark_heirlooms` → `web/db.py::chain_order` chỉ lấy vật có cờ; `entity()` chỉ có `n_owner` cho vật có cờ
+- [x] Nhãn độ chắc: "chắc chắn / không chắc chắn", bỏ " · suy ra" khỏi mũi tên (`web/templates/chain.html`)
+- [x] Con trỏ `pointer` thay `help` ở Hành trình (`.j-reg/.j-seg`) và nút trung tâm biểu đồ Quan hệ (`.nd.c`)
+- [x] 20 vật UNSURE: đã duyệt, đều loại (lý do trong `heirlooms.json`)
+- [x] Lỗi dữ liệu Opus tìm: `data/audit/entity_merges.json` (5 cặp gộp, B4) + `data/audit/owner_fixes.json` (14 sửa, B5 `apply_fixes`); chạy lại B4→B5→B6→B8→B7→B9, B6 không lỗi; phần còn lại G-062
+- [x] Rà kỹ G-062 theo văn bản chương: Hư Thiên Đỉnh đủ chuỗi, tách vật gộp nhầm, 5 tên `generic`, 9 bản ghi đảo chiều, 0 nút 'chưa rõ' giữa chuỗi, `_same_owner` bỏ ngoặc; `owner_fixes.json` 47 sửa; heirloom 44 tên (+Bình Sơn Ấn, −Đại Diễn Quyết)
+- [x] Quy ước: truyền thừa chỉ tính đổi chủ hoàn toàn (bỏ mượn/giữ tạm), chủ không rõ hiện '?', chưa chắc → suy luận + 'không chắc chắn'; còn 36 chuỗi
+- [x] G-063: quy tắc 'không chắc chắn' cho cái chết (`death_low`), sửa 3 phát hiện chết sai, 'Đã chết ở ch.', thẻ 'nhân vật'
+- [x] Local chạy bằng venv tạm scratchpad (venv cũ đã mất) ⏸ chờ user chốt tạo `.venv` cố định
+- [x] Rà 139 mốc chết (Opus): 23 sửa, gộp 3 / tách 2 nhân vật; B3 id ổn định + chuyển hướng id đã gộp (G-064); còn 132 mốc chết
+- [x] Menu: Hành trình · Quan hệ · Dòng thời gian · Cảnh giới; Truyền thừa vào Tra cứu
+- [x] G-066: Quan hệ mở từ trang nhân vật nhảy đúng arc; file tĩnh có `?v=mtime`
+- [x] Dòng thời gian: tiêu đề trục 'Chương (số gốc) →', ~10-12 vạch, lưới dọc; nền chia theo 10 arc (thay 22 dải vùng đất), rê chuột làm nổi cột arc + nhãn 'ch. X · arc · vùng đất Hàn Lập'
+- [ ] Deploy lại DB + code (`deploy/deploy.sh`) ⏸ chờ user
 
 ### ✅ 2026-12-18 — Web wiki (SSR)
 Quyết định: SSR bằng Python FastAPI + Jinja2, đọc thẳng `data/pntt.db` (mở `mode=ro&immutable=1`), 1 worker, cache trong tiến trình; không Redis/Postgres. "Đã đọc đến chương N" lưu cookie, máy chủ chỉ trả dữ liệu ≤ N. Đổi giao diện = sửa template/CSS + restart, không build. Máy chủ: `deploy/SERVER.md` (Docker, container riêng `pntt-wiki`, thêm `pntt.caddy`, nạp lại bằng `caddy reload`). Rủi ro: G-054.
