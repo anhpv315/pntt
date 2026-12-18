@@ -9,7 +9,7 @@
 </header>
 
 <div class="lad-wrap">
-  <div class="lad">
+  <div class="lad" style="--top: {{ total - 1 }}">
   {% for w in worlds %}
     <section class="lad-world{% if not w.open %} locked{% endif %}" aria-label="{{ w.name if w.open else 'Giới chưa xuất hiện' }}">
       <div class="lad-label">
@@ -65,6 +65,27 @@
 {
   /* Đổi bậc không tải lại trang: lấy HTML bậc mới, thay khối .lad-wrap, giữ vị trí cuộn + focus. */
   let wrap = document.querySelector('.lad-wrap'), busy = 0;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Lần đầu vào trang: các bậc leo dần từ thấp lên cao tuần tự: bậc hiện -> số nhân vật của bậc đó đếm xong -> nghỉ 200ms -> bậc kế tiếp (920ms/bậc, khớp --step trong site.css) */
+  if (wrap && !still) {
+    wrap.classList.add('intro');
+    wrap.querySelector('.lad').classList.add('intro');
+    wrap.querySelectorAll('.lad-rungs li').forEach(li => {
+      const b = li.querySelector('.rung-n b');
+      if (!b) return;
+      const end = parseInt(b.textContent.replace(/\D/g, ''), 10);
+      if (!(end > 0)) return;
+      const delay = 416 + (+li.style.getPropertyValue('--i') || 0) * 920, dur = 384, t0 = performance.now() + delay;
+      b.textContent = '0';
+      const step = now => {
+        const k = Math.min(1, Math.max(0, (now - t0) / dur)), e = 1 - Math.pow(1 - k, 3);
+        b.textContent = Math.round(end * e).toLocaleString('vi-VN');
+        if (k < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+    setTimeout(() => wrap.classList.remove('intro'), 10800);
+  }
   async function show(href, fromKey) {
     const my = ++busy;
     try {
@@ -75,6 +96,7 @@
       if (!fresh || my !== busy) return;
       const y = scrollY;
       wrap.replaceWith(fresh); wrap = fresh;
+      if (!still) wrap.querySelector('.lad-side').classList.add('swap');
       scrollTo(0, y);
       history.replaceState(history.state, '', href);
       const on = wrap.querySelector('.rung.on');

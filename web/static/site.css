@@ -188,15 +188,16 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 /* Cảnh giới: thang bậc (design/mockup/ladder.html) */
 .lad-wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,26vw,440px);gap:20px;align-items:start}
 .lad{border-radius:12px;overflow:hidden;background:#151b26}
-.lad-world{position:relative;display:grid;grid-template-columns:minmax(150px,17%) minmax(0,1fr);padding:8px 0}
+.lad-world{position:relative;display:grid;grid-template-columns:minmax(220px,25%) minmax(0,1fr);padding:8px 0}
 .lad-world:nth-child(even){background:#18202e}
 .lad-label{padding:8px 20px;display:grid;align-content:start;gap:2px}
 .lad-label b{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
 .lad-label small{font-size:13px;line-height:18px;color:var(--dim)}
 .lad-world.locked .lad-label b{color:var(--faint)}
 .lad-rungs{list-style:none;margin:0;padding:0 12px 0 0;display:grid;gap:8px}
-.lad-rungs li{display:flex;align-items:center;gap:14px;padding-left:calc(var(--i) * 4.6%)}
-.rung{flex:0 0 max(240px,44%);min-width:0;height:52px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;border-radius:6px;background:var(--c);color:#11151d}
+/* Bậc cùng bề rộng, thụt dần bằng margin; bậc cao nhất (--top) + dòng số (~190px) vừa khít mép phải */
+.lad-rungs li{display:flex;align-items:center;gap:14px}
+.rung{flex:0 0 calc(100% - var(--top, 9) * 4.2% - 190px);min-width:200px;margin-left:calc(var(--i) * 4.2%);height:52px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;border-radius:6px;background:var(--c);color:#11151d}
 .rung b{font-size:16px;font-weight:700;white-space:nowrap}
 .rung span{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 a.rung:hover{text-decoration:none;color:#11151d;filter:brightness(1.08)}
@@ -206,6 +207,23 @@ a.rung:hover{text-decoration:none;color:#11151d;filter:brightness(1.08)}
 .rung-n{font-size:13px;color:var(--soft);white-space:nowrap}
 .rung-n b{font-size:15px;color:#fff}
 .lad-rungs a.on + .rung-n{color:#fff;font-weight:700}
+/* Xuất hiện lần đầu (class .intro do JS gắn, đổi bậc bằng fetch không chạy lại): leo từ bậc thấp nhất lên */
+.lad.intro .lad-world{animation:lad-bg .4s ease-out both}
+.lad.intro .lad-label{animation:lad-fade .48s ease-out .12s both}
+/* Tuần tự: bậc trượt vào (.32s) -> số nhân vật hiện + đếm (.4s) -> nghỉ (.2s) -> bậc tiếp theo; --step = tổng ba pha */
+.lad.intro{--step:920ms}
+.lad.intro .lad-rungs li > .rung{animation:lad-rise .32s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(96ms + var(--i) * var(--step))}
+.lad.intro .lad-rungs li > .rung-n{animation:lad-count .2s ease-out both;animation-delay:calc(416ms + var(--i) * var(--step))}
+.lad.intro .rung.on{animation-name:lad-rise,lad-glow;animation-duration:.32s,.96s;animation-delay:calc(96ms + var(--i) * var(--step)),calc(416ms + var(--i) * var(--step))}
+.lad-wrap.intro .lad-side,.lad-side.swap{animation:lad-fade-up .4s ease-out both}
+.lad-wrap.intro .lad-side{animation-delay:.2s}
+@keyframes lad-rise{from{opacity:0;transform:translate(-28px,14px) scale(.96)}}
+@keyframes lad-fade{from{opacity:0}}
+@keyframes lad-count{from{opacity:0;transform:translateX(-8px)}}
+@keyframes lad-bg{from{background-color:transparent}}
+@keyframes lad-fade-up{from{opacity:0;transform:translateY(10px)}}
+@keyframes lad-glow{0%{outline-color:transparent;box-shadow:0 0 0 0 var(--c)}40%{box-shadow:0 0 18px 2px var(--c)}100%{box-shadow:0 0 0 0 transparent}}
+@media (prefers-reduced-motion:reduce){.lad.intro *,.lad-wrap.intro .lad-side,.lad-side.swap{animation:none!important}}
 .lad-side{position:sticky;top:16px;padding:20px;border-radius:12px;border:1px solid var(--line2);background:#151b26}
 .lad-side h2{display:flex;align-items:center;gap:10px;margin:0;font-size:20px}
 .lad-side h2 i{width:14px;height:14px;border-radius:3px}
@@ -231,7 +249,7 @@ a.rung:hover{text-decoration:none;color:#11151d;filter:brightness(1.08)}
 .lad-chips.above a{border-color:var(--line2);color:var(--soft)}
 .lad-hl{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 @media (max-width:1000px){.lad-wrap{grid-template-columns:1fr}.lad-side{position:static}}
-@media (max-width:700px){.lad-world{grid-template-columns:1fr}.lad-rungs{padding:0 12px}.lad-rungs li{padding-left:calc(var(--i) * 3%)}}
+@media (max-width:700px){.lad-world{grid-template-columns:1fr}.lad-rungs{padding:0 12px}.rung{flex-basis:calc(100% - var(--top, 9) * 3% - 160px);margin-left:calc(var(--i) * 3%)}}
 /* Nhân vật: ô lọc có gợi ý + thẻ người đã chọn */
 .filter.suggest,.find.suggest{position:relative}
 .find .sug{left:auto;right:0;width:min(420px,calc(100vw - 32px));text-align:left}
