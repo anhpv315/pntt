@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: DONE
-commit: -
+commit: 280c824
 
 ## Mục tiêu
 Dựng web wiki SSR (FastAPI + Jinja2) đọc `data/pntt.db`, chạy thử trên máy trước khi deploy.

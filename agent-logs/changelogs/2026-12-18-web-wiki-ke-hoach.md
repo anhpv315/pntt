@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: DONE
-commit: -
+commit: 280c824
 
 ## Mục tiêu
 Chọn cách làm web wiki từ dữ liệu Pha 2 và kiểm tra máy chủ deploy của user.

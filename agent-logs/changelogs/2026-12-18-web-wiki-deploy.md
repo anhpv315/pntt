@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: DONE
-commit: -
+commit: 280c824
 
 ## Mục tiêu
 Đưa PNTTWIKI lên máy chủ với tên miền pnttwiki.io.vn; thêm trang bản quyền/DMCA; gọn mục "Nơi xuất hiện" ở trang thực thể.
