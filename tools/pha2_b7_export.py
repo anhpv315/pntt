@@ -6,7 +6,7 @@ Nhân vật cách gọi chung (flags generic) không xuất thành nút; chỉ c
 Đầu ra data/viz/:
   meta.json        arcs, realms, chapters [ch, read_order, title, arc]
   journey.json     Hàn Lập: đoạn cảnh giới, vùng đất, thế lực; bạn đồng hành; vật phẩm sở hữu
-  characters.json  nhân vật tên riêng: tên gọi, ch đầu/cuối, cảnh giới, thế lực, trạng thái, ch chết
+  characters.json  nhân vật tên riêng: tên gọi, ch đầu/cuối, hồ sơ theo lô (profile), cảnh giới, thế lực, trạng thái, ch chết
   relations.json   cạnh quan hệ giữa hai nhân vật tên riêng
   events.json      sự kiện + mạch truyện
   items.json       chuỗi đổi chủ vật phẩm/sinh vật
@@ -100,6 +100,20 @@ def main():
         if (eid not in death and nv and DEATH.search(nv) and not NOT_DEATH.search(nv)
                 and not (audit and "death_wrong" in audit)):
             death[eid] = (ch(ro), nv)
+    profile = defaultdict(list)
+    seen = defaultdict(set)
+    for cid, ro, d, ap, pe, og, age, hints in q(
+            "select char_id, ro, description, appearance, personality, origin, age_note, identity_hints "
+            "from character_profiles order by char_id, ro, batch"):
+        if cid not in named:
+            continue
+        rec = compact(dict(ch=ch(ro), description=d, appearance=ap, personality=pe, origin=og, age=age,
+                           hints=json.loads(hints) if hints else None))
+        key = tuple((k, str(v)) for k, v in rec.items() if k != "ch")
+        if key in seen[cid]:
+            continue
+        seen[cid].add(key)
+        profile[cid].append(rec)
     chars = []
     for cid, r in named.items():
         chars.append(compact(dict(
@@ -107,7 +121,7 @@ def main():
             mentions=r[5], gender=r[6], race=r[7], flags=r[8],
             death_ch=death[cid][0] if cid in death else None, death_note=death[cid][1] if cid in death else None,
             death_conf="low" if cid in death and (ch(r[3]) or 0) > death[cid][0] + 100 else None,
-            realms=cult[cid], affiliations=aff[cid], status=status[cid])))
+            profile=profile[cid], realms=cult[cid], affiliations=aff[cid], status=status[cid])))
     chars.sort(key=lambda c: -c.get("batches", 0))
     sizes["characters.json"] = dump("characters.json", chars)
 
@@ -261,6 +275,7 @@ def main():
     sizes["entities.json"] = dump("entities.json", idx)
 
     # ---------- báo cáo ----------
+    print(f"có hồ sơ {sum(1 for c in chars if c.get('profile'))}, mục hồ sơ {sum(len(c.get('profile', [])) for c in chars)}")
     print(f"nhân vật tên riêng {len(chars)}, có cảnh giới {sum(1 for c in chars if c.get('realms'))}, "
           f"có ch chết {len(death)}")
     print(f"quan hệ {len(rels)}, sự kiện {len(events)}, mạch truyện {len(threads)}, vật có chuỗi chủ {len(items)}")

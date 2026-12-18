@@ -6,10 +6,10 @@ updated: 2026-12-18
 branch: main
 task: Pha 2 — hợp nhất dữ liệu và nạp SQLite (B0-B8)
 state: DONE
-stopped_at: Xong B0-B8: data/pntt.db có bảng arcs (10 arc), data/viz/ có 7 file JSON cho 5 góc nhìn; B6 0 lỗi
+stopped_at: Xong B0-B8 + lọc rác diễn đàn ở B1 + hồ sơ nhân vật (character_profiles); B6 0 lỗi; dữ liệu đủ cho wiki tra cứu
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-18-pha2-b7-b8.md
+changelog: agent-logs/changelogs/2026-12-18-pha2-loc-rac-ho-so.md
 <!-- STATUS:END -->
 
 ### ✅ 2026-12-18 — Pha 2
@@ -25,7 +25,8 @@ Quy mô vào: 3.785 tên nhân vật, 1.861 địa danh, 942 thế lực, 4.521 
 - Chạy lại toàn bộ: B0 → B1 → B2 → B3 → B4 → B5 → B6 → B8 → B7 (B3 trước B4 vì B4 đọc tên nhân vật). Dùng `python` (không phải `python3`) + `PYTHONIOENCODING=utf-8`.
 - [x] B7 `tools/pha2_b7_export.py` → `data/viz/` (không commit): meta, journey, characters, relations, events, items, entities; mọi bản ghi có `ch` = số gốc. Hạn chế: G-052.
 - [x] B8 `tools/pha2_b8_arcs.py` + `data/pha2/arcs.json` (định nghĩa tay) → bảng `arcs` 10 arc + `chapters.arc_id`: Thất Huyền Môn 1-146, Hoàng Phong Cốc -349, Loạn Tinh Hải -593, Lạc Vân Tông -898, Đại Tấn và phi thăng -1261, Thiên Uyên Thành -1420, Các đại lục Linh giới -1749, Hợp Thể và Ma kiếp -2010, Ma giới -2142, Đại Thừa và phi thăng -2446.
-- Tồn đọng sau Pha 2 (kiểm tra 2026-12-18): (1) lọc rác diễn đàn trong `chapters.text` ở B1 (G-006, G-022); (2) có thể dời arc cuối theo Quyển 11 = gốc 2176 (G-052); (3) chuẩn hoá địa danh/vật phẩm, phân lại quan hệ "khác", duyệt `death_ch` (G-051, G-052); (4) đóng các gap Pha 2 đã xử lý nhưng còn mở: G-002, G-036, G-041, G-043, G-044, G-045, G-047, phần nhân vật của G-011/G-018.
+- ✅ 2026-12-18: lọc rác diễn đàn ở B1 (`clean_text`, 2.736 dòng) và nạp hồ sơ nhân vật (`character_profiles`, `profile` trong characters.json) — G-006, G-053 đóng.
+- Tồn đọng sau Pha 2: (2) có thể dời arc cuối theo Quyển 11 = gốc 2176 (G-052); (3) chuẩn hoá địa danh/vật phẩm, phân lại quan hệ "khác", duyệt `death_ch` (G-051, G-052); (4) đóng các gap Pha 2 đã xử lý nhưng còn mở: G-002, G-036, G-041, G-043, G-044, G-045, G-047, phần nhân vật của G-011/G-018.
 
 ### ✅ 2026-12-18 — Bổ sung nguồn ngoài: in 15, 1229, 2223, 2225 (+ số gốc)
 - Ghi `goc_numbers` vào overrides.json; G-048 đóng. Pha 1 + bổ sung nguồn hoàn tất, sẵn sàng Pha 2.

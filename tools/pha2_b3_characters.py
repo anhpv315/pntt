@@ -12,7 +12,8 @@ Luật:
     gộp với tên riêng, không suy đoán.
 
 Đầu ra: data/pha2/characters.json, data/pha2/b3_review.json,
-        DB: characters, character_names, character_mentions.
+        DB: characters, character_names, character_mentions,
+            character_profiles (hồ sơ từng lô: mô tả, ngoại hình, tính cách, xuất thân… theo ro; G-053).
 """
 import glob
 import json
@@ -64,6 +65,9 @@ def batch_start(b):
     return int(b.split("-")[0])
 
 
+PROFILE_FIELDS = ("description", "appearance", "personality", "origin", "age_note", "identity_hints")
+
+
 def main():
     with open(os.path.join(ROOT, "data/audit/overrides.json"), encoding="utf-8") as f:
         skip = set(int(s) for s in json.load(f)["skip_seq"])
@@ -91,7 +95,8 @@ def main():
                 "generic": is_generic(key, c.get("named")), "first_chapter": fc, "ro": ro[fc],
                 "aliases": [a for a in (c.get("aliases") or []) if isinstance(a, str) and a.strip()],
                 "description": c.get("description", ""), "hints": c.get("identity_hints") or [],
-                "gender": c.get("gender", ""), "race": c.get("race", "")})
+                "gender": c.get("gender", ""), "race": c.get("race", ""),
+                "profile": {k: c.get(k) for k in PROFILE_FIELDS}})
         for sc in d.get("state_changes", []):
             ch = sc.get("chapter")
             if sc.get("attribute") != "status" or ch in skip or ch not in ro or sc.get("kind") != "explicit":
@@ -298,6 +303,7 @@ def main():
         comps[find(gid)].append(gid)
 
     chars = []
+    profiles = []      # song song với chars, chỉ ghi DB
     for root, gids in comps.items():
         idxs = [i for gid in gids for i in groups[gid]["mentions"]]
         ms = [mentions[i] for i in idxs]
@@ -318,7 +324,10 @@ def main():
             "flags": sorted(flags),
             "mentions": [{"batch": m["batch"], "name": m["name"], "first_chapter": m["first_chapter"]} for m in ms],
         })
-    chars.sort(key=lambda c: (-c["n_batches"], c["first_ro"]))
+        profiles.append(sorted(ms, key=lambda m: (m["ro"], m["batch"])))
+    order_idx = sorted(range(len(chars)), key=lambda i: (-chars[i]["n_batches"], chars[i]["first_ro"]))
+    chars = [chars[i] for i in order_idx]
+    profiles = [profiles[i] for i in order_idx]
     for k, c in enumerate(chars, 1):
         c["id"] = f"c{k:05d}"
 
@@ -330,6 +339,7 @@ def main():
         json.dump(review, f, ensure_ascii=False, indent=1)
 
     con.executescript("""
+    DROP TABLE IF EXISTS character_profiles;
     DROP TABLE IF EXISTS character_mentions; DROP TABLE IF EXISTS character_names; DROP TABLE IF EXISTS characters;
     CREATE TABLE characters(id TEXT PRIMARY KEY, name TEXT, first_ro INTEGER, last_ro INTEGER, n_batches INTEGER,
       n_mentions INTEGER, gender TEXT, race TEXT, flags TEXT);
@@ -337,7 +347,11 @@ def main():
     CREATE INDEX character_names_key ON character_names(key);
     CREATE TABLE character_mentions(char_id TEXT REFERENCES characters(id), batch TEXT, name TEXT, first_chapter INTEGER);
     CREATE INDEX character_mentions_batch ON character_mentions(batch, name);
+    CREATE TABLE character_profiles(char_id TEXT REFERENCES characters(id), batch TEXT, name TEXT, ro INTEGER,
+      description TEXT, appearance TEXT, personality TEXT, origin TEXT, age_note TEXT, identity_hints TEXT);
+    CREATE INDEX character_profiles_char ON character_profiles(char_id, ro);
     """)
+    n_prof = 0
     for c in chars:
         con.execute("INSERT INTO characters VALUES(?,?,?,?,?,?,?,?,?)", (c["id"], c["name"], c["first_ro"], c["last_ro"],
                     c["n_batches"], c["n_mentions"], c["gender"], c["race"], ",".join(c["flags"])))
@@ -345,7 +359,20 @@ def main():
         con.executemany("INSERT INTO character_names VALUES(?,?,?,?)", rows)
         con.executemany("INSERT INTO character_mentions VALUES(?,?,?,?)",
                         [(c["id"], m["batch"], m["name"], m["first_chapter"]) for m in c["mentions"]])
+    for c, ms in zip(chars, profiles):
+        for m in ms:
+            pf = m["profile"]
+            txt = lambda k: (pf.get(k) or "").strip() if isinstance(pf.get(k), str) else ""
+            hints = [h.strip() for h in (pf.get("identity_hints") or []) if isinstance(h, str) and h.strip()]
+            vals = (txt("description"), txt("appearance"), txt("personality"), txt("origin"), txt("age_note"))
+            if not any(vals) and not hints:
+                continue
+            con.execute("INSERT INTO character_profiles VALUES(?,?,?,?,?,?,?,?,?,?)",
+                        (c["id"], m["batch"], m["name"], m["ro"], *vals,
+                         json.dumps(hints, ensure_ascii=False) if hints else None))
+            n_prof += 1
     con.commit()
+    print(f"character_profiles: {n_prof} dòng")
 
     gen = [c for c in chars if "generic" in c["flags"]]
     prop = [c for c in chars if "generic" not in c["flags"]]
