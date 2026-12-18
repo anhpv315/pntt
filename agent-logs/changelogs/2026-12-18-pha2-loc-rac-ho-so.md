@@ -2,7 +2,7 @@
 
 date: 2026-12-18
 state: DONE
-commit: -
+commit: 5d3894e
 
 ## Mục tiêu
 Chuẩn bị dữ liệu cho web wiki: văn bản chương sạch cho tìm toàn văn (G-006, G-022) và trang nhân vật có mô tả (G-053).
