@@ -69,15 +69,15 @@ def tips(content, t):
         w = math.hypot(x4 - x1, y4 - y1); nx, ny = (x4 - x1) / w, (y4 - y1) / w      # ngang thân
         P = lambda d, h: (tx + ux * d + nx * h, ty + uy * d + ny * h)
         f = lambda pts: ' '.join(f'{a:.1f} {b:.1f}' for a, b in pts)
-        # ngọn thuôn dài: đốt dưới hẹp dần (.5w → .24w), đốt trên vuốt nhọn và cong nhẹ về một bên
+        # ngọn thuôn dài: đốt dưới hẹp dần vừa phải (.5w → .34w), đốt trên vuốt nhọn và cong nhẹ về một bên
         L1, L2 = 62, 92
         lean = w * .9
-        seg1 = [P(0, -w / 2), P(L1, -w * .24), P(L1, w * .24), P(0, w / 2)]
-        seg2 = [P(L1, -w * .22), P(L1 + L2 * .35, -w * .17), P(L1 + L2 * .7, -w * .08 + lean * .35), P(L1 + L2, lean),
-                P(L1 + L2 * .7, w * .06 + lean * .35), P(L1 + L2 * .35, w * .15), P(L1, w * .22)]
+        seg1 = [P(0, -w / 2), P(L1, -w * .34), P(L1, w * .34), P(0, w / 2)]
+        seg2 = [P(L1, -w * .32), P(L1 + L2 * .35, -w * .21), P(L1 + L2 * .7, -w * .08 + lean * .35), P(L1 + L2, lean),
+                P(L1 + L2 * .7, w * .06 + lean * .35), P(L1 + L2 * .35, w * .19), P(L1, w * .32)]
         for pts in (seg1, seg2):
             out.append(f'<path d="M{f(pts[:1])} L{f(pts[1:])}Z" fill="url(#{grad})" stroke="{t["bbEdge"]}" stroke-width="1" stroke-linejoin="round"></path>')
-        for d, k in ((0, .5), (L1, .24)):
+        for d, k in ((0, .5), (L1, .34)):
             (a, b), (c, e) = P(d, -w * k - 1.2), P(d, w * k + 1.2)
             out.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{e:.1f}" stroke="{t["bbNode"]}" stroke-width="2.6" stroke-linecap="round"></line>')
         up = math.degrees(math.atan2(uy, ux))
