@@ -6,7 +6,7 @@ updated: 2026-12-19
 branch: web-wiki
 task: K5 — theme sáng Ngọc giản (mặc định) + switch sang theme tối Ma hoá
 state: DONE
-stopped_at: Đã áp 2 theme vào web (biến CSS theo data-theme, switch lưu cookie, nền hiệu ứng); chạy thử local mọi trang 200, chụp 2 theme OK; chưa deploy
+stopped_at: 2 theme đã áp vào web và deploy prod 2026-12-19 (pnttwiki.io.vn), các trang 200, cookie theme render đúng
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
@@ -22,7 +22,7 @@ changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
   - 2026-12-19 user chốt: sáng Ngọc giản là mặc định + nút chuyển sang tối "Ma hoá" (cảm giác hắc hoá, không giữ nền xanh-xám cũ). K1 để sau. Thiết kế chờ góp ý: canvas BarW7tySfP1Mk4z9Mqhytw. Phải gom ~300 màu ghi cứng (site.css, graph.css, journey.js, template) về biến trước.
   - ✅ 2026-12-19 user DUYỆT màu cảnh giới (dùng chung 2 theme, mỗi bậc 1 màu đặc, ánh mặt ngọc trên sáng/dưới tối + viền sáng + quầng cùng màu; bậc chưa đạt mờ, không quầng): Phàm nhân `#f4f6f4` · Luyện Khí `#1fb35a` · Trúc Cơ `#0c9a88` · Kết Đan `#0a7fc8` · Nguyên Anh `#1d4ce0` · Hoá Thần `#6a1fd6` · Luyện Hư `#b80f8e` · Hợp Thể `#d8121c` · Đại Thừa `#f5b000`.
   - ✅ 2026-12-19 user TẠM CHỐT bộ Ngọc giản: Ngọc giản nền giấy cũ khô `#f4f1ea` + texture SVG (feTurbulence 3 lớp) + bóng viền inset nâu khô (100px .50 / 26px .38), thẻ `#fcfbf8`, menu lục mực `#17372f`, nhấn ngọc bích; nền trang có 2 khóm trúc màu Thanh Trúc + sét vàng bám thân.
-  - ✅ 2026-12-19 Áp vào web (chưa deploy): token 2 theme ở đầu `web/static/site.css` (`:root,[data-theme=ngoc]` / `[data-theme=ma]`, cảnh giới `--r0..--r9` + chữ `--ri0..--ri9`); server đọc cookie `theme` (`web/app.py::page`) nên không nháy màu; switch + lớp nền (`.tex`, `.stage`, `.fx`, `.motes`) ở `base.html`; hình nền sinh bằng `python3 design/k5-theme/build_fx.py` → `web/static/fx/`. JS (Hành trình, Quan hệ) dùng `var(--…)` nên đổi theme không cần vẽ lại. Việc còn treo: G-068.
+  - ✅ 2026-12-19 Áp vào web, deploy prod cùng ngày (`deploy.sh --no-db`): token 2 theme ở đầu `web/static/site.css` (`:root,[data-theme=ngoc]` / `[data-theme=ma]`, cảnh giới `--r0..--r9` + chữ `--ri0..--ri9`); server đọc cookie `theme` (`web/app.py::page`) nên không nháy màu; switch + lớp nền (`.tex`, `.stage`, `.fx`, `.motes`) ở `base.html`; hình nền sinh bằng `python3 design/k5-theme/build_fx.py` → `web/static/fx/`. JS (Hành trình, Quan hệ) dùng `var(--…)` nên đổi theme không cần vẽ lại. Việc còn treo: G-068.
   - ✅ 2026-12-19 user DUYỆT thiết kế cả 2 theme — thông số cuối xem changelog `2026-12-19-k5-thiet-ke-theme.md`, nguồn `design/k5-theme/Page.dc.html` (object `t` = token mỗi theme).
   - (lịch sử) Ma hoá (theo ảnh phim Ma đạo tranh phong, 2026-12-19): nền lam đen `#0b0c11`, ánh dung nham đỏ từ đáy + xoáy vòng đỏ, khói lam tím (feTurbulence), tàn lửa bay; thẻ giáp sắt `#14151c`, chữ bạc `#ece6e2`, tiêu đề/logo vàng phù văn `#e8b04a`, nhấn huyết hoả `#ff4a2a`, liên kết `#ff7a5a`; trúc nền đổi sang huyết trúc viền đỏ + sét cam. Chờ góp ý.
 
