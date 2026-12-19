@@ -99,14 +99,17 @@ h1,h2,h3{line-height:1.15;margin:0}
 .nav .navmenu a[aria-current] b{color:var(--hi)}
 .find{flex:1 1 150px;display:flex;justify-content:flex-end}
 .filter input{height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line2);background:var(--field);color:var(--ink);font-size:16px}
-.find input,.read input{height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-ink);font-size:16px}
+.find input{height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-ink);font-size:16px}
 .find input::placeholder{color:var(--bar-soft);opacity:.8}
-.find input{width:min(100%,300px);min-width:0}
+.find{position:relative}
+.find input{width:min(100%,300px);min-width:0;padding-left:38px}
+.find-ic{position:absolute;top:11px;left:calc(100% - min(100%,300px));width:18px;height:18px;margin-left:12px;fill:none;stroke:var(--bar-soft);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+.find:focus-within .find-ic{stroke:var(--nav-ink)}
 @media (max-width:1500px){.brand span{display:none}}
-.read{display:flex;align-items:center;gap:8px;padding:4px 6px 4px 12px;border-radius:10px;font-size:14px;color:var(--bar-soft)}
-.read input{width:5.5em;height:34px;text-align:right;font-variant-numeric:tabular-nums}
-.read-open{padding:0;border:0;background:none;font:inherit;color:var(--bar-soft);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
-.read-open:hover{color:var(--bar-ink)}
+/* "Đã đọc đến N": bấm mở hộp thoại nhập/chọn chương (chọn là lưu luôn) */
+.read{flex:none;display:inline-flex;align-items:baseline;gap:6px;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-soft);font:inherit;font-size:14px;cursor:pointer;transition:border-color .2s,box-shadow .2s;line-height:36px}
+.read b{font-size:15px;font-weight:700;color:var(--bar-ink);font-variant-numeric:tabular-nums}
+.read:hover{border-color:var(--nav-line);box-shadow:0 0 10px var(--bar-hov);color:var(--bar-ink)}
 /* Nút lên đầu trang */
 .to-top{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:40;width:44px;height:44px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid var(--line2);background:var(--card-c);color:var(--soft);cursor:pointer;box-shadow:var(--pop-sh)}
 .to-top[hidden]{display:none}
@@ -137,10 +140,8 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .pd-list.chs button{grid-template-columns:52px minmax(0,1fr);align-items:baseline;gap:10px}
 .pd-list.chs span{font-size:13px;color:var(--soft)}
 .pd-all{margin-top:16px;display:flex;justify-content:flex-end}
-.read button,.btn{height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--btn-line);background:var(--btn);color:var(--btn-ink);font-size:14px;font-weight:600;cursor:pointer;transition:box-shadow .2s}
-.btn:hover,.read button:hover{box-shadow:var(--btn-hov);color:var(--btn-ink);text-decoration:none}
-.read .read-open{height:auto;padding:0;border:0;background:none;box-shadow:none;font-weight:400;color:var(--bar-soft)}
-.read .read-open:hover{color:var(--bar-ink)}
+.btn{height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--btn-line);background:var(--btn);color:var(--btn-ink);font-size:14px;font-weight:600;cursor:pointer;transition:box-shadow .2s}
+.btn:hover{box-shadow:var(--btn-hov);color:var(--btn-ink);text-decoration:none}
 .btn.ghost{background:var(--card-c);color:var(--ink);border-color:var(--line2);font-weight:500;display:inline-flex;align-items:center;height:32px;font-size:13px}
 
 /* Khung trang */
@@ -440,7 +441,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 2p
 @media (max-width:900px){
   .cols,.hero{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:repeat(2,auto)}
-  .find{flex-basis:100%;justify-content:stretch}.find input{width:100%}
+  .find{flex-basis:100%;justify-content:stretch}.find input{width:100%}.find-ic{left:0}
   .events li{grid-template-columns:minmax(0,1fr);gap:2px}
   .lstep b{font-size:11px}.lstep span,.lstep a{display:none}
 }

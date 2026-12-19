@@ -36,16 +36,11 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
     </details>
   </nav>
   <form class="find suggest" action="/tim" role="search" data-mode="go" data-kind="">
+    <svg class="find-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
     <input name="q" value="{{ q if q is defined and path == '/tim' else '' }}" placeholder="Tìm nhân vật, vật phẩm, chương…" aria-label="Tìm kiếm">
     <ul class="sug" hidden></ul>
   </form>
-  <form class="read" action="/doc-den">
-    <button type="button" class="read-open" data-open-progress title="Chọn chương theo arc" aria-haspopup="dialog">Đã đọc đến</button>
-    <input id="ch" name="ch" aria-label="Đã đọc đến chương" type="number" min="1" max="{{ max_goc }}" value="{{ N }}" inputmode="numeric">
-    <span>/ {{ max_goc|so }}</span>
-    <input type="hidden" name="next" value="{{ full_path }}">
-    <button>Lưu</button>
-  </form>
+  <button type="button" class="read" data-open-progress aria-haspopup="dialog" title="Đổi chương đã đọc: nhập số hoặc chọn theo arc">Đã đọc đến <b>{{ N|so }}</b></button>
   <button type="button" class="theme-sw" id="theme-sw" role="switch" aria-checked="{{ 'true' if theme == 'ma' else 'false' }}" aria-label="Giao diện tối Huyết Ma" title="Đổi giao diện Thanh Trúc / Huyết Ma">
     <span class="t-ngoc">Thanh Trúc</span><span class="t-ma">Huyết Ma</span>
     <span class="knob" aria-hidden="true"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" fill="none"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" stroke="none"/></svg></span>
@@ -54,7 +49,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 <dialog class="progress-dlg" id="progress-dlg" aria-labelledby="pd-title"{% if ask_progress %} data-auto{% endif %}>
   <form method="dialog" class="pd-x-form"><button class="pd-x" aria-label="Đóng"{% if ask_progress %} hidden{% endif %}>×</button></form>
   <h2 id="pd-title">Bạn đã đọc đến chương nào?</h2>
-  <p class="muted">Wiki chỉ hiện những gì xảy ra tới chương đó, để không lộ nội dung phía sau. Có thể đổi lại bất cứ lúc nào ở ô "Đã đọc đến" trên cùng.</p>
+  <p class="muted">Wiki chỉ hiện những gì xảy ra tới chương đó, để không lộ nội dung phía sau. Đổi lại bất cứ lúc nào bằng nút "Đã đọc đến" trên cùng: nhập số hoặc chọn chương là lưu luôn.</p>
   <form class="pd-direct" action="/doc-den">
     <label for="pd-ch">Nhập số chương</label>
     <input id="pd-ch" name="ch" type="number" min="1" max="{{ max_goc }}" inputmode="numeric" required placeholder="vd 350">
@@ -219,7 +214,12 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
     });
     list.addEventListener('click', e => { const b = e.target.closest('[data-arc]'); if (b) list.dataset.arc = b.dataset.arc; }, true);
     if (auto) dlg.addEventListener('cancel', e => e.preventDefault());   // lần đầu: phải chọn
-    const open = () => { showArcs(); dlg.showModal(); document.getElementById('pd-ch').focus(); };
+    const open = () => {
+      showArcs(); dlg.showModal();
+      const inp = document.getElementById('pd-ch');
+      if (!auto) inp.value = {{ N }};   // mở lại: điền sẵn chương đang đọc, gõ đè là đổi
+      inp.focus(); inp.select();
+    };
     document.querySelectorAll('[data-open-progress]').forEach(b => b.addEventListener('click', open));
     if (auto) open();
   }
