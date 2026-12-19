@@ -31,6 +31,7 @@ changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
 - 3 trục: `lineage` (Nhân/Ma/Yêu/Phật/Tiên/Quỷ/Chân linh/Linh/Dị tộc), `world` (giới xuất xứ), `tier` 1–9 (Pháp khí → Hỗn độn chí bảo, + `grade_sub`, `natal`); sinh vật thêm `ckind`. Mỗi trục có `*_src` (name/type/grade/desc/owner/arc…) để biết độ tin cậy.
 - Kết quả luật: hệ có ~77% item, ~76% công pháp, ~72% sinh vật (phần lớn item/công pháp dựa `owner`, yếu); `world` ~88% theo arc lần đầu xuất hiện; `tier` gán 1128 vật phẩm.
 - Đợt A (LLM, user cho phép subagent): 1028 thực thể nhãn yếu có n_batches ≥ 2, 7 subagent Sonnet → `data/audit/b11/result_A01..A07.json` (high 300 / med 496 / low 232; subagent hầu như không mở chương, chỉ theo mô tả). Sửa tay Chưởng Thiên Bình (`result_Z_manual.json`, G-070). Đã ghép vào `entity_class` (`*_src = llm`, cột `conf`, `note`).
+- Đã commit ba6c508 (script + kết quả; DB `pntt.db` không theo git — chạy lại `python3 tools/pha2_b11_classify.py` để dựng bảng `entity_class`).
 - Còn lại: đợt B (~5.000 thực thể chỉ xuất hiện 1 lô, `pha2_b11_tasks.py B`) ⏸ chờ user; sau đó điều chỉnh giao diện (lọc/nhãn theo hệ, giới, phẩm cấp).
 
 ### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình

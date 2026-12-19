@@ -2,7 +2,7 @@
 
 date: 2026-12-19
 state: IN_PROGRESS
-commit: -
+commit: ba6c508
 
 ## Mục tiêu
 Bổ sung phân loại còn thiếu từ Pha 1 (G-069): hệ (ma/yêu/nhân/tiên…), giới xuất xứ, thang phẩm cấp bảo vật. Không trích xuất lại Pha 1, không đổi schema v3.
