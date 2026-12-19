@@ -69,25 +69,30 @@ def tips(content, t):
         w = math.hypot(x4 - x1, y4 - y1); nx, ny = (x4 - x1) / w, (y4 - y1) / w      # ngang thân
         P = lambda d, h: (tx + ux * d + nx * h, ty + uy * d + ny * h)
         f = lambda pts: ' '.join(f'{a:.1f} {b:.1f}' for a, b in pts)
-        L1, L2 = 46, 44
-        seg1 = [P(0, -w / 2), P(L1, -w * .34), P(L1, w * .34), P(0, w / 2)]
-        seg2 = [P(L1, -w * .3), P(L1 + L2 * .7, -w * .12), P(L1 + L2, 0), P(L1 + L2 * .7, w * .12), P(L1, w * .3)]
+        # ngọn thuôn dài: đốt dưới hẹp dần (.5w → .24w), đốt trên vuốt nhọn và cong nhẹ về một bên
+        L1, L2 = 62, 92
+        lean = w * .9
+        seg1 = [P(0, -w / 2), P(L1, -w * .24), P(L1, w * .24), P(0, w / 2)]
+        seg2 = [P(L1, -w * .22), P(L1 + L2 * .35, -w * .17), P(L1 + L2 * .7, -w * .08 + lean * .35), P(L1 + L2, lean),
+                P(L1 + L2 * .7, w * .06 + lean * .35), P(L1 + L2 * .35, w * .15), P(L1, w * .22)]
         for pts in (seg1, seg2):
-            out.append(f'<path d="M{f(pts[:1])} L{f(pts[1:])}Z" fill="url(#{grad})" stroke="{t["bbEdge"]}" stroke-width="1"></path>')
-        for d, k in ((0, .5), (L1, .36)):
-            (a, b), (c, e) = P(d, -w * k - 1.5), P(d, w * k + 1.5)
-            out.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{e:.1f}" stroke="{t["bbNode"]}" stroke-width="3" stroke-linecap="round"></line>')
+            out.append(f'<path d="M{f(pts[:1])} L{f(pts[1:])}Z" fill="url(#{grad})" stroke="{t["bbEdge"]}" stroke-width="1" stroke-linejoin="round"></path>')
+        for d, k in ((0, .5), (L1, .24)):
+            (a, b), (c, e) = P(d, -w * k - 1.2), P(d, w * k + 1.2)
+            out.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{e:.1f}" stroke="{t["bbNode"]}" stroke-width="2.6" stroke-linecap="round"></line>')
         up = math.degrees(math.atan2(uy, ux))
-        for d, rot, ln, col in ((L1 - 4, up - 48, 40, 'bbLeafA'), (L1 + 2, up + 52, 34, 'bbLeafB'), (L1 + L2 * .55, up - 22, 26, 'bbLeafB'), (L1 + L2 * .45, up + 30, 22, 'bbLeafA')):
-            x, y = P(d, 0); q = ln * .3
-            out.append(f'<g transform="translate({x:.1f} {y:.1f}) rotate({rot:.0f})"><path d="M0 0 Q{q:.1f} -3.6 {ln} 0 Q{q:.1f} 3.6 0 0Z" fill="{t[col]}" stroke="{t["bbEdge"]}" stroke-width=".7"></path>'
+        # lá non so le, lệch về một phía, dài ngắn khác nhau (không đối xứng)
+        for d, h, rot, ln, wd, col in ((L1 - 3, -w * .2, up - 64, 46, 4.2, 'bbLeafA'), (L1 + 26, -w * .15, up - 34, 30, 3.4, 'bbLeafB'),
+                                       (L1 + 11, w * .18, up + 41, 24, 3.0, 'bbLeafB'), (L1 + L2 * .62, lean * .3, up - 15, 17, 2.4, 'bbLeafA')):
+            x, y = P(d, h); q = ln * .32
+            out.append(f'<g transform="translate({x:.1f} {y:.1f}) rotate({rot:.0f})"><path d="M0 0 Q{q:.1f} -{wd} {ln} 0 Q{q:.1f} {wd} 0 0Z" fill="{t[col]}" stroke="{t["bbEdge"]}" stroke-width=".7"></path>'
                        f'<line x1="2" y1="0" x2="{ln * .85:.1f}" y2="0" stroke="{t["bbVein"]}" stroke-width=".45" opacity=".7"></line></g>')
     return content + ''.join(out)
 
 
-# Ngọc giản: 2 khóm trúc (Thanh Trúc Phong Vân Kiếm) + sét vàng bám thân; khung nới lên trên 70 cho phần ngọn
-save('bamboo-r.svg', (0, -70, 360, 530), 40, tips(fill(inner(block(r'width="330" height="422"')), LIGHT), LIGHT), CRACK)
-save('bamboo-l.svg', (0, -70, 360, 530), 40, tips(fill(inner(block(r'width="240" height="307"')), LIGHT), LIGHT), CRACK)
+# Ngọc giản: 2 khóm trúc (Thanh Trúc Phong Vân Kiếm) + sét vàng bám thân; khung nới lên trên 160 cho phần ngọn
+save('bamboo-r.svg', (0, -160, 360, 620), 40, tips(fill(inner(block(r'width="330" height="422"')), LIGHT), LIGHT), CRACK)
+save('bamboo-l.svg', (0, -160, 360, 620), 40, tips(fill(inner(block(r'width="240" height="307"')), LIGHT), LIGHT), CRACK)
 # Ngọc giản: 7 tia sét nhỏ (mỗi file một hình; nhịp chớp đặt ở CSS)
 for k in range(7):
     save(f'strike-{k + 1}.svg', (0, 0, 120, 170), 30, inner(block(r'<svg class="strike"', k)))
