@@ -4,20 +4,27 @@
 project: pntt
 updated: 2026-12-19
 branch: web-wiki
-task: Web: tương tác 2 người khi bấm đường nối ở Quan hệ + mục Ngoại hình cho nhân vật/vật thể
+task: K5 — theme sáng Ngọc giản (mặc định) + switch sang theme tối Ma hoá
 state: DONE
-stopped_at: Đã deploy prod (commit 9bc2c13 + DB có bảng appearances): tương tác 2 người, Ngoại hình
+stopped_at: Đã áp 2 theme vào web (biến CSS theo data-theme, switch lưu cookie, nền hiệu ứng); chạy thử local mọi trang 200, chụp 2 theme OK; chưa deploy
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-19-tuong-tac-ngoai-hinh.md
+changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
 <!-- STATUS:END -->
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
 - [ ] **K1 — Thiết kế icon**: logo PNTTWIKI, icon nhân vật (theo giới tính/chủng tộc/vai trò), icon thực thể (5 loại: địa danh, thế lực, vật phẩm, công pháp, sinh vật; có thể chia nhỏ theo `type`). Dùng thống nhất ở menu, danh sách, đồ thị Quan hệ, Hành trình.
+  - 2026-12-19 user giao: icon pháp bảo phải tái hiện màu **Thanh Trúc Phong Vân Kiếm** (theo ảnh phim): thân kiếm lục lam sẫm `#0f3a40`, đốt trúc tối `#16302b`, viền phát sáng ngọc lục neon `#2fe3a0` (lõi sáng `#9dffd6`), quầng sáng lục `#1fbf8a` mờ, tia lửa/chuôi vàng đồng `#d9b45a`, chuôi đồng sẫm `#3a2f1c`.
 - [ ] **K2 — "Phòng thủ" (vỏ bọc hợp thức, tránh vi phạm bản quyền)**: thêm trang nội dung/giới thiệu (về dự án, mục đích bách khoa – phân tích – hỏi đáp, nguồn, liên hệ, điều khoản, quyền riêng tư), làm rõ site không đăng toàn văn; cơ chế khoá nội dung (chỉ tóm tắt/dữ kiện, giới hạn trích đoạn, khoá theo yêu cầu bản quyền). Gồm cả G-060 (nội dung `/dmca` chưa khớp site).
 - [ ] **K3 — An toàn, bảo mật**: chống sao chép hàng loạt (crawl/scrape: rate limit theo IP, chặn bot, giới hạn API JSON), chống chỉnh sửa/giả mạo (site chỉ đọc, CSP, toàn vẹn tài nguyên tĩnh), chống tấn công (DoS, header bảo mật, cập nhật phụ thuộc, giám sát log). Nối tiếp G-059.
 - [ ] **K4 — Service monitor + thống kê**: theo dõi dịch vụ (uptime, lỗi 5xx, thời gian phản hồi, CPU/RAM container, cảnh báo khi sập) và thống kê tương tác người dùng (lượt xem theo trang/nhân vật/thực thể, tìm kiếm, bấm đồ thị Quan hệ, mốc "đã đọc đến", nguồn truy cập). Ưu tiên tự host, nhẹ (máy chủ 1 vCPU/1,4 GB, G-054), tôn trọng riêng tư (không lưu IP thô, có ghi ở trang quyền riêng tư của K2).
-- [ ] **K5 — Đổi theme theo không khí phim Phàm Nhân Tu Tiên**: thay bảng màu tối xanh-xám hiện tại bằng bộ màu gợi đúng vibe tu tiên: xanh lục (núi rừng, linh thảo), màu gỗ (đình đài, hộp gỗ, giá sách), ngà của giấy cũ / ngọc giản (nền nội dung, thẻ), tia sét vàng hoặc xanh (Thiên Lôi, điểm nhấn, trạng thái chọn/hover). Áp dụng nhất quán: biến màu trong `site.css`/`graph.css`, màu cảnh giới, màu nhóm quan hệ, nền Hành trình/Dòng thời gian; giữ độ tương phản đọc được (WCAG AA) và kiểm tra lại các màu dữ liệu. Liên quan K1 (icon, logo cùng phong cách).
+- [x] ✅ **K5 — Đổi theme theo không khí phim Phàm Nhân Tu Tiên**: thay bảng màu tối xanh-xám hiện tại bằng bộ màu gợi đúng vibe tu tiên: xanh lục (núi rừng, linh thảo), màu gỗ (đình đài, hộp gỗ, giá sách), ngà của giấy cũ / ngọc giản (nền nội dung, thẻ), tia sét vàng hoặc xanh (Thiên Lôi, điểm nhấn, trạng thái chọn/hover). Áp dụng nhất quán: biến màu trong `site.css`/`graph.css`, màu cảnh giới, màu nhóm quan hệ, nền Hành trình/Dòng thời gian; giữ độ tương phản đọc được (WCAG AA) và kiểm tra lại các màu dữ liệu. Liên quan K1 (icon, logo cùng phong cách).
+  - 2026-12-19 user chốt: sáng Ngọc giản là mặc định + nút chuyển sang tối "Ma hoá" (cảm giác hắc hoá, không giữ nền xanh-xám cũ). K1 để sau. Thiết kế chờ góp ý: canvas BarW7tySfP1Mk4z9Mqhytw. Phải gom ~300 màu ghi cứng (site.css, graph.css, journey.js, template) về biến trước.
+  - ✅ 2026-12-19 user DUYỆT màu cảnh giới (dùng chung 2 theme, mỗi bậc 1 màu đặc, ánh mặt ngọc trên sáng/dưới tối + viền sáng + quầng cùng màu; bậc chưa đạt mờ, không quầng): Phàm nhân `#f4f6f4` · Luyện Khí `#1fb35a` · Trúc Cơ `#0c9a88` · Kết Đan `#0a7fc8` · Nguyên Anh `#1d4ce0` · Hoá Thần `#6a1fd6` · Luyện Hư `#b80f8e` · Hợp Thể `#d8121c` · Đại Thừa `#f5b000`.
+  - ✅ 2026-12-19 user TẠM CHỐT bộ Ngọc giản: Ngọc giản nền giấy cũ khô `#f4f1ea` + texture SVG (feTurbulence 3 lớp) + bóng viền inset nâu khô (100px .50 / 26px .38), thẻ `#fcfbf8`, menu lục mực `#17372f`, nhấn ngọc bích; nền trang có 2 khóm trúc màu Thanh Trúc + sét vàng bám thân.
+  - ✅ 2026-12-19 Áp vào web (chưa deploy): token 2 theme ở đầu `web/static/site.css` (`:root,[data-theme=ngoc]` / `[data-theme=ma]`, cảnh giới `--r0..--r9` + chữ `--ri0..--ri9`); server đọc cookie `theme` (`web/app.py::page`) nên không nháy màu; switch + lớp nền (`.tex`, `.stage`, `.fx`, `.motes`) ở `base.html`; hình nền sinh bằng `python3 design/k5-theme/build_fx.py` → `web/static/fx/`. JS (Hành trình, Quan hệ) dùng `var(--…)` nên đổi theme không cần vẽ lại. Việc còn treo: G-068.
+  - ✅ 2026-12-19 user DUYỆT thiết kế cả 2 theme — thông số cuối xem changelog `2026-12-19-k5-thiet-ke-theme.md`, nguồn `design/k5-theme/Page.dc.html` (object `t` = token mỗi theme).
+  - (lịch sử) Ma hoá (theo ảnh phim Ma đạo tranh phong, 2026-12-19): nền lam đen `#0b0c11`, ánh dung nham đỏ từ đáy + xoáy vòng đỏ, khói lam tím (feTurbulence), tàn lửa bay; thẻ giáp sắt `#14151c`, chữ bạc `#ece6e2`, tiêu đề/logo vàng phù văn `#e8b04a`, nhấn huyết hoả `#ff4a2a`, liên kết `#ff7a5a`; trúc nền đổi sang huyết trúc viền đỏ + sét cam. Chờ góp ý.
 
 ### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình
 - [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)

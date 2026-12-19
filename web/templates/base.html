@@ -1,15 +1,18 @@
 <!DOCTYPE html>
-<html lang="vi"><head>
+<html lang="vi" data-theme="{{ theme }}"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="{{ '#0d0e12' if theme == 'ma' else '#15322b' }}">
 <title>{% block title %}{% endblock %} · PNTTWIKI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap&amp;subset=vietnamese">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@700&amp;display=swap&amp;subset=vietnamese">
 <link rel="stylesheet" href="{{ asset('site.css') }}">
 {% block head %}{% endblock %}
 </head>
 <body class="{% block body_class %}{% endblock %}" data-snap="{{ 'off' if path in ('/', '/quan-he') else 'on' }}">
+<div class="tex" aria-hidden="true"></div>
+<div class="motes" aria-hidden="true">{% for x, y, sz, d in [(6,92,4,0),(14,70,3,2.1),(22,96,5,4.3),(33,82,3,1.2),(47,94,4,5.6),(58,76,3,3.1),(66,90,5,0.7),(74,84,3,6.2),(83,95,4,2.8),(91,72,3,4.9),(39,60,3,7.1),(88,55,4,1.6)] %}<i style="left: {{ x }}%; top: {{ y }}%; --s: {{ sz }}px; animation-delay: {{ d }}s"></i>{% endfor %}</div>
 <header class="top">
   <a class="brand" href="/">PNTTWIKI <span>- Bách khoa toàn thư</span></a>
   <nav class="nav" aria-label="Menu chính">
@@ -39,6 +42,10 @@
     <input type="hidden" name="next" value="{{ full_path }}">
     <button>Lưu</button>
   </form>
+  <button type="button" class="theme-sw" id="theme-sw" role="switch" aria-checked="{{ 'true' if theme == 'ma' else 'false' }}" aria-label="Giao diện tối Ma hoá" title="Đổi giao diện Ngọc giản / Ma hoá">
+    <span class="t-ngoc">Ngọc giản</span><span class="t-ma">Ma hoá</span>
+    <span class="knob" aria-hidden="true"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" fill="none"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" stroke="none"/></svg></span>
+  </button>
 </header>
 <dialog class="progress-dlg" id="progress-dlg" aria-labelledby="pd-title"{% if ask_progress %} data-auto{% endif %}>
   <form method="dialog" class="pd-x-form"><button class="pd-x" aria-label="Đóng"{% if ask_progress %} hidden{% endif %}>×</button></form>
@@ -61,6 +68,8 @@
   <script type="application/json" id="pd-arcs">{{ arcs_all|tojson }}</script>
 </dialog>
 <button type="button" class="to-top" id="to-top" aria-label="Lên đầu trang" title="Lên đầu trang" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10 L8 5 L13 10"/></svg></button>
+<div class="stage">
+<div class="fx" aria-hidden="true"><i class="ngoc bb-r"></i><i class="ngoc bb-l"></i>{% for k in range(1, 8) %}<i class="ngoc st st{{ k }}"></i>{% endfor %}<i class="ma sl-r"></i><i class="ma sl-l"></i></div>
 <main class="page">
 {% block main %}{% endblock %}
 </main>
@@ -68,7 +77,19 @@
   Dữ liệu trích tự động từ truyện, chưa duyệt tay hết. Mọi trang chỉ hiện những gì xảy ra tới chương {{ N|so }}.
   <nav class="foot-links" aria-label="Thông tin"><a href="/dmca">Bản quyền &amp; DMCA</a></nav>
 </footer>
+</div>
 <script>
+{
+  /* Switch theme: đổi data-theme ngay, lưu cookie để server render đúng theme lần sau (không nháy màu) */
+  const sw = document.getElementById('theme-sw'), root = document.documentElement;
+  sw.addEventListener('click', () => {
+    const ma = root.dataset.theme !== 'ma';
+    root.dataset.theme = ma ? 'ma' : 'ngoc';
+    sw.setAttribute('aria-checked', String(ma));
+    document.querySelector('meta[name=theme-color]').content = ma ? '#0d0e12' : '#15322b';
+    document.cookie = 'theme=' + (ma ? 'ma' : 'ngoc') + '; path=/; max-age=' + 400 * 86400 + '; samesite=lax';
+  });
+}
 {
   /* Nút lên đầu trang (hiện khi đã cuộn quá ~1 màn hình) + cuộn bắt điểm qua thanh menu cho trang dài
      (như trang Hành trình: từ đầu trang lăn xuống một nấc thì trượt tới chỗ menu vừa khuất; ở đó lăn lên thì về 0). */

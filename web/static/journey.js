@@ -11,14 +11,15 @@ const mini = document.getElementById('jmini');
 const J = JSON.parse(document.getElementById('jdata').textContent);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const N = Math.max(2, J.N), MINSPAN = 20, SWEEP = 2.4;
-const REALM = { 'Phàm nhân': '#9aa3b2', 'Luyện Khí': '#7fa7d6', 'Trúc Cơ': '#6fc3d0', 'Kết Đan': '#6fd3a8', 'Nguyên Anh': '#a8d86f',
-  'Hóa Thần': '#e6d45a', 'Luyện Hư': '#f2b04a', 'Hợp Thể': '#f28a5a', 'Đại Thừa': '#f2789a' };
-const WORLD = { 'Nhân giới': '#151b26', 'Linh giới': '#18202e', 'Ma giới': '#211a26', 'Tiên giới': '#1d2536', 'Thánh giới': '#1d2536' };
-const GROUP = { su: '#8fb8ff', than: '#ff8fc8', dong: '#6fd39a', thu: '#ff6b6b', member: '#f2c14e', owner: '#f2c14e', other: '#a7b0bf' };
+/* Màu lấy từ biến CSS của theme (site.css) nên đổi theme không cần vẽ lại */
+const REALM_I = ['Phàm nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa'];
+const realmIdx = name => { const i = REALM_I.indexOf(name); return i < 0 ? 9 : i; };
+const WORLD = { 'Nhân giới': 'var(--w-nhan)', 'Linh giới': 'var(--w-linh)', 'Ma giới': 'var(--w-ma)', 'Tiên giới': 'var(--w-tien)', 'Thánh giới': 'var(--w-tien)' };
+const GROUP = { su: 'var(--su)', than: 'var(--than)', dong: 'var(--dong)', thu: 'var(--thu)', member: 'var(--gold)', owner: 'var(--gold)', other: 'var(--other)' };
 const fmt = n => Math.round(n).toLocaleString('vi-VN');
-const thingColor = t => t.etype === 'technique' ? ['#ff7b7b', '#2c1b1f'] : t.etype === 'creature'
-  ? (/trùng/i.test(t.type) ? ['#ff9a5c', '#2c1d14'] : ['#6fd39a', '#15281e'])
-  : t.etype === 'location' ? ['#c8a27a', '#2a2218'] : ['#f2c14e', '#2a2414'];
+const tone = k => [`var(--t-${k})`, `var(--t-${k}-bg)`];
+const thingColor = t => tone(t.etype === 'technique' ? 'tech' : t.etype === 'creature' ? (/trùng/i.test(t.type) ? 'bug' : 'beast')
+  : t.etype === 'location' ? 'place' : 'item');
 
 let lo = 1, hi = N;                 // khung đang xem
 let intro = !reduce;                // lần đầu: vạch quét
@@ -134,7 +135,7 @@ function draw(cards = true, pop = false) {
     if (w.b < lo || w.a > hi) return;
     const [a, b] = seg(w.a, w.b);
     const band = el('div', 'j-band', { left: a + 'px', width: Math.max(2, b - a) + 'px', height: g.yAxis + 'px',
-      background: WORLD[w.name] || '#151b26', animationDelay: sweepD(a) + 's' });
+      background: WORLD[w.name] || 'var(--w-nhan)', animationDelay: sweepD(a) + 's' });
     if (b - a > 70) band.appendChild(el('span', 'j-world', null, w.name));
     box.appendChild(band);
     if (i && w.a >= lo) {
@@ -171,7 +172,8 @@ function draw(cards = true, pop = false) {
   J.realms.forEach((r, i) => {
     if (r.b < lo || r.a > hi) return;
     const [a, b] = seg(r.a, r.b), w = b - a;
-    const s = el('div', 'j-seg', { left: a + 'px', width: Math.max(2, w) + 'px', background: REALM[r.name] || '#c99af2' },
+    const ri = realmIdx(r.name);
+    const s = el('div', 'j-seg', { left: a + 'px', width: Math.max(2, w) + 'px', background: `var(--r${ri})`, color: `var(--ri${ri})` },
       w > 70 ? r.name : w > 34 ? r.name.split(' ')[0].slice(0, 4) + '.' : '');
     const first = i === 0 && lo <= 1.5, last = i === J.realms.length - 1 && hi >= N - 0.5;
     s.style.borderRadius = `${first ? 15 : 0}px ${last ? 15 : 0}px ${last ? 15 : 0}px ${first ? 15 : 0}px`;
@@ -208,7 +210,7 @@ function draw(cards = true, pop = false) {
       const top = g.yRail - 26 - (lane + 1) * (g.PH + g.gap) + g.gap, x = X(it.at), c = GROUP[it.g] || GROUP.other;
       const stem = el('div', 'j-stem up', { left: x + 'px', top: (top + g.PH) + 'px', height: (g.yRail - top - g.PH) + 'px', background: c, animationDelay: sweepD(x) + 's' });
       const card = el('a', 'j-card', { left: (cx - g.PW / 2) + 'px', top: top + 'px', width: g.PW + 'px', height: g.PH + 'px',
-        borderColor: c, background: '#1a2638', animationDelay: (sweepD(x) + 0.15) + 's' });
+        borderColor: c, background: 'var(--card-c)', animationDelay: (sweepD(x) + 0.15) + 's' });
       card.href = '/nhan-vat/' + encodeURIComponent(it.id);
       card.appendChild(el('b', null, null, it.name));
       card.appendChild(el('span', null, null, (it.role || 'đồng hành') + (zoomed ? ` · ${it.k} lần` : '') + (it.dead ? ' · mất ch. ' + fmt(it.dead) : '')));
@@ -301,7 +303,7 @@ function drawMini() {
   const mw = mini.clientWidth, mx = ch => PAD + (ch - 1) / (N - 1) * (mw - 2 * PAD);
   J.realms.forEach(r => {
     const a = mx(r.a), b = mx(Math.min(r.b + 1, N));
-    mini.appendChild(el('div', 'jm-seg', { left: a + 'px', width: Math.max(1, b - a) + 'px', background: REALM[r.name] || '#c99af2' }));
+    mini.appendChild(el('div', 'jm-seg', { left: a + 'px', width: Math.max(1, b - a) + 'px', background: `var(--r${realmIdx(r.name)})` }));
   });
   J.arcs.forEach(a => mini.appendChild(el('div', 'jm-tick', { left: mx(a.a) + 'px' })));
   const win = el('div', 'jm-win', { left: mx(lo) + 'px', width: Math.max(6, mx(hi) - mx(lo)) + 'px' });

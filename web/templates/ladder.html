@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
-{% set COLOR = {'pham': '#9aa3b2', 'luyen_khi': '#7fa7d6', 'truc_co': '#6fc3d0', 'ket_dan': '#6fd3a8', 'nguyen_anh': '#a8d86f',
-  'hoa_than': '#e6d45a', 'luyen_hu': '#f2b04a', 'hop_the': '#f28a5a', 'dai_thua': '#f2789a', 'chan_tien': '#c39bff'} %}
+{# màu cảnh giới: biến --r0..--r9 (chữ trên thanh --ri0..--ri9) trong site.css, chung 2 theme #}
+{% set RI = {'pham': 0, 'luyen_khi': 1, 'truc_co': 2, 'ket_dan': 3, 'nguyen_anh': 4, 'hoa_than': 5, 'luyen_hu': 6, 'hop_the': 7, 'dai_thua': 8, 'chan_tien': 9} %}
 {% block title %}Cảnh giới{% endblock %}
 {% block main %}
 <header class="ph">
@@ -20,7 +20,7 @@
       {% for r in w.rungs %}
         <li style="--i: {{ r.i }}">
           {% if r.seen %}
-          <a class="rung{% if r.id == sel.id %} on{% endif %}" href="/canh-gioi?bac={{ r.id }}" style="--c: {{ COLOR[r.id] }}"{% if r.id == sel.id %} aria-current="true"{% endif %}>
+          <a class="rung{% if r.id == sel.id %} on{% endif %}" href="/canh-gioi?bac={{ r.id }}" style="--c: var(--r{{ RI[r.id] }}); --ri: var(--ri{{ RI[r.id] }})"{% if r.id == sel.id %} aria-current="true"{% endif %}>
             <b>{{ r.name }}</b><span>{% if r.first %}lần đầu · ch. {{ r.first|so }}{% elif r.i == 0 %}khởi điểm{% endif %}</span>
           </a>
           <span class="rung-n">{% if r.reach %}<b>{{ r.reach|so }}</b> nhân vật đạt tới{% elif r.i %}chưa có ghi chép{% endif %}</span>
@@ -35,7 +35,7 @@
   </div>
 
   <aside class="lad-side" aria-label="Chi tiết bậc {{ sel.name }}">
-    <h2><i style="background: {{ COLOR[sel.id] }}"></i>{{ sel.name }}</h2>
+    <h2><i style="--c: var(--r{{ RI[sel.id] }}); background: var(--c)"></i>{{ sel.name }}</h2>
     <p class="muted">Bậc {{ sel.i + 1 }}/{{ total }} · {{ sel.world }}{% if sel.first %} · lần đầu ch. {{ sel.first|so }}{% endif %}</p>
     {% if sel.i %}
     <dl class="lad-stats">

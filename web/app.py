@@ -66,6 +66,7 @@ def page(request, name, code=200, **ctx):
     n, L = progress(request)
     m = db.meta()
     ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path,
+               theme='ma' if request.cookies.get('theme') == 'ma' else 'ngoc',
                full_path=request.url.path + (('?' + request.url.query) if request.url.query else ''),
                arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies,
                arcs_all=[{'id': a['id'], 'ord': a['ord'], 'name': a['name'], 'world': a['world'],

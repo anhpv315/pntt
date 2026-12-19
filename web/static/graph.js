@@ -26,11 +26,11 @@ $('loading').remove();
 
 const P = D.people, HL = D.center, ARCS = D.arcs;
 const T = {
-  su: { label: 'Sư môn', color: '#8fb8ff', w: 2, dash: '' },
-  than: { label: 'Thân tình', color: '#ff8fc8', w: 3, dash: '' },
-  dong: { label: 'Đồng minh', color: '#6fd39a', w: 3, dash: '1 6' },
-  thu: { label: 'Kẻ thù', color: '#ff6b6b', w: 2, dash: '7 6' },
-  khac: { label: 'Khác', color: '#a7b0bf', w: 1.5, dash: '3 5' }
+  su: { label: 'Sư môn', color: 'var(--su)', w: 2, dash: '' },
+  than: { label: 'Thân tình', color: 'var(--than)', w: 3, dash: '' },
+  dong: { label: 'Đồng minh', color: 'var(--dong)', w: 3, dash: '1 6' },
+  thu: { label: 'Kẻ thù', color: 'var(--thu)', w: 2, dash: '7 6' },
+  khac: { label: 'Khác', color: 'var(--other)', w: 1.5, dash: '3 5' }
 };
 const ORDER = ['su', 'than', 'dong', 'thu', 'khac'];
 /* Mỗi nhóm một múi (độ, trục y hướng xuống): các tia thẳng từ tâm tới khung chữ nhật */
@@ -157,17 +157,17 @@ function drawZones() {
     /* nhãn dạng chip ở góc khung: Sư môn trên-trái, Thân tình trên-phải, Đồng minh dưới-trái, Kẻ thù dưới-phải, Khác giữa đáy */
     const cw = Math.round(t.label.length * 7 + 24);
     const [bx, by] = { su: [L + gp, Tp + gp], than: [R - gp - cw, Tp + gp], dong: [L + gp, B - gp - ch], thu: [R - gp - cw, B - gp - ch], khac: [cx - cw / 2, B - gp - ch] }[g];
-    return `<polygon points="${poly}" fill="${t.color}" fill-opacity=".03"/>`
-      + `<rect x="${f(bx)}" y="${f(by)}" width="${cw}" height="${ch}" rx="11" fill="${t.color}" fill-opacity=".1" stroke="${t.color}" stroke-opacity=".35"/>`
-      + `<text x="${f(bx + cw / 2)}" y="${f(by + ch / 2)}" text-anchor="middle" dominant-baseline="central" fill="${t.color}" fill-opacity=".8" font-size="12" font-weight="600">${esc(t.label)}</text>`;
+    return `<polygon points="${poly}" style="fill:${t.color}" fill-opacity=".03"/>`
+      + `<rect x="${f(bx)}" y="${f(by)}" width="${cw}" height="${ch}" rx="11" style="fill:${t.color};stroke:${t.color}" fill-opacity=".1" stroke-opacity=".35"/>`
+      + `<text x="${f(bx + cw / 2)}" y="${f(by + ch / 2)}" text-anchor="middle" dominant-baseline="central" style="fill:${t.color}" fill-opacity=".8" font-size="12" font-weight="600">${esc(t.label)}</text>`;
   }).join('')
     /* ranh giới: nét mảnh đi thẳng từ tâm rồi mờ dần, dừng lửng ở 90% quãng tới khung */
     + ORDER.map((g, n) => {
       const a = SEC[g][0], [x2, y2] = hit(a, 0.9);
-      return `<defs><linearGradient id="zl${n}" gradientUnits="userSpaceOnUse" x1="${f(cx)}" y1="${f(cy)}" x2="${f(x2)}" y2="${f(y2)}"><stop offset="0" stop-color="#9aa3b2" stop-opacity=".16"/><stop offset="1" stop-color="#9aa3b2" stop-opacity="0"/></linearGradient></defs>`
+      return `<defs><linearGradient id="zl${n}" gradientUnits="userSpaceOnUse" x1="${f(cx)}" y1="${f(cy)}" x2="${f(x2)}" y2="${f(y2)}"><stop offset="0" style="stop-color:var(--dim)" stop-opacity=".16"/><stop offset="1" style="stop-color:var(--dim)" stop-opacity="0"/></linearGradient></defs>`
         + `<line x1="${f(cx)}" y1="${f(cy)}" x2="${f(x2)}" y2="${f(y2)}" stroke="url(#zl${n})" stroke-width="1.2"/>`;
     }).join('')
-    + `<rect x="${f(cx - hx)}" y="${f(cy - hy)}" width="${f(2 * hx)}" height="${f(2 * hy)}" rx="10" fill="none" stroke="#334055" stroke-opacity=".35"/>`;
+    + `<rect x="${f(cx - hx)}" y="${f(cy - hy)}" width="${f(2 * hx)}" height="${f(2 * hy)}" rx="10" fill="none" style="stroke:var(--line2)" stroke-opacity=".35"/>`;
 }
 
 const RAD = d => d * Math.PI / 180;
@@ -258,7 +258,7 @@ function setRel(n, r) {
   n.el.lastChild.textContent = r.sub;
   n.el.title = nameOf(n.id) + ' · ' + r.label + (r.note ? ' (' + r.note + ')' : '');
   n.el.setAttribute('aria-label', 'Đưa ' + nameOf(n.id) + ' vào giữa');
-  n.line.setAttribute('stroke', t.color);
+  n.line.style.stroke = t.color;
   n.line.setAttribute('stroke-width', t.w);
   if (t.dash) n.line.setAttribute('stroke-dasharray', t.dash); else n.line.removeAttribute('stroke-dasharray');
 }
@@ -353,7 +353,7 @@ function renderDetail(swap) {
   const trail = focus ? focus.trail : [HL];
   const crumbs = trail.map((x, j) => j < trail.length - 1
     ? `<button class="crumb" data-crumb="${j}">${esc(nameOf(x))}</button><span style="padding: 0 4px">›</span>`
-    : `<b style="color: #ffffff; padding: 4px 2px">${esc(nameOf(x))}</b>`).join('');
+    : `<b style="color: var(--hi); padding: 4px 2px">${esc(nameOf(x))}</b>`).join('');
   const keepTop = swap ? 0 : detail.scrollTop;
   detail.innerHTML = `${trail.length > 1 ? `<div class="crumbs">${crumbs}</div><button class="reset" data-reset="1">Về Hàn Lập</button>` : ''}
 <div><h2>${esc(p.n)}</h2><a class="open" href="/nhan-vat/${encodeURIComponent(id)}">Mở trang nhân vật →</a>${p.a && p.a.length ? `<div class="al">Còn gọi: ${p.a.map(esc).join(', ')}</div>` : ''}</div>

@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% from '_m.html' import pager, suggest_input, picks %}
-{% set TONE = {'item': '#f2b04a', 'technique': '#ff8a8a', 'creature': '#f28a5a'} %}
+{% set TONE = {'item': 'var(--t-item)', 'technique': 'var(--t-tech)', 'creature': 'var(--t-bug)'} %}
 {% block title %}Truyền thừa{% endblock %}
 {% block main %}
 <header class="ph">
@@ -22,7 +22,7 @@
 <div class="chains">
 {% for it in items %}
   {% set ii = loop.index0 %}
-  <section class="chain{% if it.id == vat %} on{% endif %}" style="--t: {{ TONE.get(it.etype, '#f2b04a') }}" aria-label="Truyền thừa {{ it.name }}">
+  <section class="chain{% if it.id == vat %} on{% endif %}" style="--t: {{ TONE.get(it.etype, 'var(--t-item)') }}" aria-label="Truyền thừa {{ it.name }}">
     <div class="chain-head">
       <a href="/thuc-the/{{ it.id }}"><b>{{ it.name }}</b></a>
       <small><span>{{ it.type }}</span> · {{ it.moves }} lần đổi chủ</small>

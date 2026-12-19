@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảng màu hai theme</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2e6b48}a:hover{color:#245fa8}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1120px; box-sizing: border-box; padding: 48px 56px; background: #ddd8cf; font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #2a2118; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; flex-direction: column; gap: 6px">
+    <h1 style="margin: 0; font-family: 'Noto Serif', serif; font-size: 36px; font-weight: 700">PNTTWIKI — hai theme</h1>
+    <p style="margin: 0; font-size: 15px; color: #4a3f33">Sáng mặc định là Ngọc giản; nút trên thanh menu chuyển sang Ma hoá. Số bên cạnh mỗi màu chữ là độ tương phản trên thẻ (cần ≥ 4,5).</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; flex-grow: 1">
+    <sc-for list="{{ themes }}" as="th" hint-placeholder-count="2">
+      <section style="border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 22px; background: {{ th.bgImg }}; color: {{ th.ink }}; box-shadow: 0 0 0 1px {{ th.line }}, {{ th.innerSh }}">
+        <div style="display: flex; flex-direction: column; gap: 4px">
+          <h2 style="margin: 0; font-family: 'Noto Serif', serif; font-size: 26px; font-weight: 700; text-shadow: {{ th.glow }}">{{ th.name }}</h2>
+          <p style="margin: 0; font-size: 14px; color: {{ th.dim }}">{{ th.mood }}</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 12px">
+          <sc-for list="{{ th.sw }}" as="s" hint-placeholder-count="12">
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <div style="height: 46px; border-radius: 8px; background: {{ s.c }}; box-shadow: inset 0 0 0 1px {{ th.line }}"></div>
+              <div style="font-size: 13px; font-weight: 600; line-height: 1.3">{{ s.n }}</div>
+              <div style="font-size: 12px; color: {{ th.dim }}; font-variant-numeric: tabular-nums">{{ s.c }} {{ s.cr }}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <h3 style="margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: {{ th.dim }}">Nhóm quan hệ (màu + kiểu nét)</h3>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px 18px">
+            <sc-for list="{{ th.rel }}" as="g" hint-placeholder-count="5">
+              <div style="display: flex; align-items: center; gap: 8px; font-size: 14px">
+                <svg width="38" height="10" aria-hidden="true"><line x1="1" y1="5" x2="37" y2="5" stroke="{{ g.c }}" stroke-width="{{ g.w }}" stroke-dasharray="{{ g.d }}" stroke-linecap="round"></line></svg>
+                <span style="color: {{ g.c }}; font-weight: 600">{{ g.n }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <h3 style="margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: {{ th.dim }}">Cảnh giới — mỗi bậc một sắc ngọc: bạch → lục → lam → tử → huyết → hoàng</h3>
+          <div style="display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 4px">
+            <sc-for list="{{ th.realm }}" as="r" hint-placeholder-count="9">
+              <div style="display: flex; flex-direction: column; gap: 5px">
+                <div style="height: 16px; border-radius: 3px; background: {{ r.c }}; box-shadow: {{ r.g }}"></div>
+                <div style="font-size: 11px; line-height: 1.25; color: {{ th.soft }}">{{ r.n }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <h3 style="margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: {{ th.dim }}">Thành phần</h3>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+            <button type="button" style="font: inherit; font-size: 14px; font-weight: 600; min-height: 40px; padding: 0 18px; border-radius: 8px; border: 0; background: {{ th.btn }}; color: {{ th.btnInk }}">Lưu</button>
+            <button type="button" style="font: inherit; font-size: 14px; min-height: 40px; padding: 0 16px; border-radius: 8px; background: transparent; color: {{ th.ink }}; border: 1px solid {{ th.line2 }}">Đã đọc đến</button>
+            <a href="#" style="font-size: 14px; font-weight: 600; color: {{ th.link }}; text-decoration: underline; text-underline-offset: 3px">Lệ Phi Vũ</a>
+            <span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 6px; background: {{ th.selBg }}; color: {{ th.selInk }}; box-shadow: inset 0 -2px 0 {{ th.bolt }}">Mục đang chọn</span>
+          </div>
+          <div style="font-size: 13px; padding: 10px 14px; border-radius: 8px; background: {{ th.lockBg }}; color: {{ th.soft }}; box-shadow: inset 0 0 0 1px {{ th.line2 }}">Mục này xảy ra sau chương bạn đã đọc. <b style="color: {{ th.link }}">Mở khoá</b></div>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1120}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const RN = ['Phàm nhân', 'Luyện Khí', 'Trúc Cơ', 'Kết Đan', 'Nguyên Anh', 'Hóa Thần', 'Luyện Hư', 'Hợp Thể', 'Đại Thừa'];
+    const rel = (cs) => [['Sư môn', 2, ''], ['Thân tình', 3, ''], ['Đồng minh', 3, '1 6'], ['Kẻ thù', 2, '7 6'], ['Khác', 1.5, '3 5']]
+      .map((g, i) => ({ n: g[0], w: g[1], d: g[2], c: cs[i] }));
+    const REALM_BARS = ['linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#f4f6f4, #f4f6f4)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#1fb35a, #1fb35a)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#0c9a88, #0c9a88)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#0a7fc8, #0a7fc8)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#1d4ce0, #1d4ce0)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#6a1fd6, #6a1fd6)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#b80f8e, #b80f8e)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#d8121c, #d8121c)', 'linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 45%, rgba(0,0,0,.18)), linear-gradient(#f5b000, #f5b000)'];
+    const REALM_GLOWS = ['inset 0 0 0 1px rgba(255,255,255,.95), 0 0 0 1px #b9c2bc, 0 0 8px rgba(255,255,255,1), 0 0 18px rgba(255,255,255,.7)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #157d3e, 0 0 8px rgba(31,179,90,0.9), 0 0 18px rgba(31,179,90,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #086b5f, 0 0 8px rgba(12,154,136,0.9), 0 0 18px rgba(12,154,136,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #07588c, 0 0 8px rgba(10,127,200,0.9), 0 0 18px rgba(10,127,200,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #14359c, 0 0 8px rgba(29,76,224,0.9), 0 0 18px rgba(29,76,224,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #4a1595, 0 0 8px rgba(106,31,214,0.9), 0 0 18px rgba(106,31,214,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #800a63, 0 0 8px rgba(184,15,142,0.9), 0 0 18px rgba(184,15,142,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #970c13, 0 0 8px rgba(216,18,28,0.9), 0 0 18px rgba(216,18,28,0.45)', 'inset 0 0 0 1px rgba(255,255,255,.55), 0 0 0 1px #ab7b00, 0 0 8px rgba(245,176,0,0.9), 0 0 18px rgba(245,176,0,0.45)'];
+    const realm = (cs, gs) => RN.map((n, i) => ({ n, c: cs[i], g: gs[i] }));
+    const light = {
+      name: 'Ngọc giản — sáng', mood: 'Giấy cũ khô ngả nâu, mực lục, ngọc bích, ánh lục Chưởng Thiên Bình, vàng thư pháp',
+      innerSh: 'inset 0 0 80px rgba(100,76,54,.48), inset 0 0 20px rgba(85,64,44,.34)', bgImg: 'radial-gradient(ellipse at 50% 42%, rgba(250,246,238,.45), transparent 45%), #f4f1ea', glow: 'none',
+      ink: '#15302a', soft: '#2f4c45', dim: '#46625a', line: '#cfc3ad', line2: '#b3a58c',
+      btn: '#23735a', btnInk: '#fcfbf8', link: '#1f6a52', bolt: '#3fcf8e', selBg: '#ebe6dc', selInk: '#15302a', lockBg: '#f6f3ed',
+      sw: [
+        { n: 'Nền trang (giấy cũ khô)', c: '#f4f1ea', cr: '' }, { n: 'Thẻ (giấy sáng)', c: '#fcfbf8', cr: '' },
+        { n: 'Thanh menu (lục mực)', c: '#17372f', cr: '' }, { n: 'Viền (mép giấy)', c: '#cfc3ad', cr: '' },
+        { n: 'Mực xanh (chữ chính)', c: '#15302a', cr: '13,4' }, { n: 'Chữ phụ', c: '#2f4c45', cr: '8,9' },
+        { n: 'Chữ mờ', c: '#46625a', cr: '6,3' }, { n: 'Chữ rất mờ', c: '#4a655e', cr: '5,8' },
+        { n: 'Ngọc bích (nhấn)', c: '#1f6a52', cr: '5,9' }, { n: 'Lục đậm (tiêu đề)', c: '#1d5550', cr: '8,1' },
+        { n: 'Ánh lục bình (hover/chọn)', c: '#3fcf8e', cr: 'nền' }, { n: 'Vàng thư pháp', c: '#c9a24a', cr: 'nền' }
+      ],
+      rel: rel(['#2a5fa0', '#a3336c', '#4d6e12', '#b3261e', '#57625e']),
+      realm: realm(REALM_BARS, REALM_GLOWS)
+    };
+    const dark = {
+      name: 'Ma hoá — tối', mood: 'Lam đen như giáp sắt, huyết hoả dung nham, tàn lửa bay, xoáy ma khí tím, vàng phù văn',
+      bgImg: 'radial-gradient(ellipse 90% 50% at 50% 108%, rgba(235,58,20,.38), rgba(140,22,10,.16) 40%, transparent 72%), radial-gradient(ellipse 70% 45% at 50% -8%, rgba(95,50,120,.14), transparent 70%), #08090c',
+      glow: '0 0 20px rgba(255,74,42,.55)', innerSh: 'inset 0 0 100px rgba(40,4,3,.75), inset 0 0 30px rgba(135,20,10,.45)',
+      ink: '#ece6e2', soft: '#c9c2c0', dim: '#a19a9a', line: '#2a2226', line2: '#3a2c2e',
+      btn: 'linear-gradient(#d8361f, #8e140c)', btnInk: '#fff4ee', link: '#ff7a5a', bolt: '#ff4a2a', selBg: '#2a1512', selInk: '#ffd9c8', lockBg: '#120f14',
+      sw: [
+        { n: 'Nền trang (đen ám đỏ)', c: '#0a0809', cr: '' }, { n: 'Thẻ (than chì)', c: '#18191f', cr: '' },
+        { n: 'Thanh menu', c: '#15161c', cr: '' }, { n: 'Viền', c: '#26272e', cr: '' },
+        { n: 'Chữ chính (bạc)', c: '#ece6e2', cr: '14,7' }, { n: 'Chữ phụ', c: '#c9c2c0', cr: '10,4' },
+        { n: 'Chữ mờ', c: '#a19a9a', cr: '6,6' }, { n: 'Chữ rất mờ', c: '#8f8888', cr: '5,2' },
+        { n: 'Huyết hoả (nhấn, hover)', c: '#ff4a2a', cr: 'nền' }, { n: 'Tàn lửa (liên kết)', c: '#ff7a5a', cr: '7,1' },
+        { n: 'Vàng lõi kiếm (tiêu đề)', c: '#ffde70', cr: '13,3' }, { n: 'Ma khí tím (nền xoáy)', c: '#5f3278', cr: 'nền' }
+      ],
+      rel: rel(['#7da6ff', '#e58ac4', '#6fcf97', '#ff5a5f', '#a3958f']),
+      realm: realm(REALM_BARS, REALM_GLOWS)
+    };
+    return { themes: [light, dark] };
+  }
+}
+</script>
+</body>
+</html>

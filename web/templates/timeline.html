@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% from '_m.html' import pager %}
-{% set COLOR = {'Chưa rõ': '#4a5468', 'Phàm nhân': '#9aa3b2', 'Luyện Khí': '#7fa7d6', 'Trúc Cơ': '#6fc3d0', 'Kết Đan': '#6fd3a8',
-  'Nguyên Anh': '#a8d86f', 'Hóa Thần': '#e6d45a', 'Luyện Hư': '#f2b04a', 'Hợp Thể': '#f28a5a', 'Đại Thừa': '#f2789a', 'cao': '#c39bff'} %}
+{% set COLOR = {'Chưa rõ': 'var(--r-unk)', 'Phàm nhân': 'var(--r0)', 'Luyện Khí': 'var(--r1)', 'Trúc Cơ': 'var(--r2)', 'Kết Đan': 'var(--r3)',
+  'Nguyên Anh': 'var(--r4)', 'Hóa Thần': 'var(--r5)', 'Luyện Hư': 'var(--r6)', 'Hợp Thể': 'var(--r7)', 'Đại Thừa': 'var(--r8)', 'cao': 'var(--r9)'} %}
 {% set span = (N - 1) if N > 1 else 1 %}
 {% macro pc(x) %}{{ '%.3f'|format((x - 1) * 100 / span) }}%{% endmacro %}
 {% set pick_ids = picked|map(attribute='id')|list %}
