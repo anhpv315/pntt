@@ -35,3 +35,4 @@ Bổ sung phân loại còn thiếu từ Pha 1 (G-069): hệ (ma/yêu/nhân/tiê
 - Giao diện: bộ lọc 4 trục (đếm theo các trục còn lại), nhãn trên thẻ và trang chi tiết; ảnh chụp 2 theme OK (Hệ Nhân dùng màu trung tính để không lẫn Ma ở theme tối).
 - Phát hiện: G-071 (tên gọi khác của nhân vật vẫn lộ theo first_ro cả nhân vật).
 - Chưa deploy (cần DB): chờ user.
+- Góp ý user: bộ lọc chỉ ở đúng tab (c825422); bỏ hệ "Linh" — trùng trục Nhóm và dễ lẫn Chân linh: linh thú → Yêu, linh trùng/kỳ trùng → trống hệ (bước cuối B11).

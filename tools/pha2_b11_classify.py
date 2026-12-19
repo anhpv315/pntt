@@ -1,8 +1,9 @@
 """Pha 2 - B11: phân loại vật phẩm / công pháp / sinh vật (G-069) bằng luật từ khoá.
 
 Ba trục, ghi vào bảng riêng `entity_class` (không sửa `entities`, nên chạy lại B4 không mất):
-- lineage (hệ): Nhân | Ma | Yêu | Phật | Tiên | Quỷ | Chân linh | Linh | Dị tộc | (rỗng = không rõ)
-    · Linh = linh thú/linh trùng/kỳ trùng/linh vật (không thuộc yêu/ma); Dị tộc = chủ là tộc Linh giới khác.
+- lineage (hệ): Nhân | Ma | Yêu | Phật | Tiên | Quỷ | Chân linh | Dị tộc | (rỗng = không rõ / trung tính)
+    · Dị tộc = tộc Linh giới khác. Không có hệ "Linh": linh thú -> Yêu, linh trùng/kỳ trùng -> trống
+      (đã thể hiện ở trục ckind). Luật/LLM vẫn có thể ra "Linh" ở bước giữa, bước cuối quy đổi.
 - world (giới xuất xứ): Nhân giới | Linh giới | Ma giới | Tiên giới | Minh giới
     · ưu tiên: nêu rõ trong dữ liệu > suy từ phẩm cấp/hệ > giới nơi xuất hiện lần đầu (arc).
 - tier (chỉ vật phẩm, thang bảo vật): 1 Pháp khí, 2 Pháp bảo, 3 Cổ bảo, 4 Phỏng chế linh bảo,
@@ -407,6 +408,19 @@ def main():
             rec["conf"], rec["note"] = r.get("conf"), (r.get("note") or "")[:120]
         rec["_name"], rec["_type"], rec["_nb"] = name, typ, nb
         out.append(rec)
+
+    # Bỏ hệ "Linh" (user chốt 2026-12-19): đó là NHÓM sinh vật (trục ckind), không phải đạo thống.
+    # linh thú -> Yêu (yêu thú thuần dưỡng; tên mang dấu hiệu chân linh -> Chân linh); còn lại (linh trùng,
+    # kỳ trùng, hỏa điểu từ linh hỏa, khí linh…) -> trống hệ.
+    for r in out:
+        if r["lineage"] != "Linh":
+            continue
+        if r["etype"] == "creature" and r["ckind"] == "linh thú":
+            chan = hits(LINEAGE_RX[5][1], norm(r["_name"]) + " ; " + norm(r["_type"]))
+            r["lineage"] = "Chân linh" if chan else "Yêu"
+        else:
+            r["lineage"] = None
+        r["lineage_src"] = (r["lineage_src"] or "") + "+bo_linh"
 
     reveal(con, out, arc_world)
 

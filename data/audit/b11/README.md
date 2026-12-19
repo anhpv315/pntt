@@ -19,7 +19,7 @@ Với MỖI thẻ, trả về:
 - `lineage` (hệ / đạo thống — bản chất của nó, KHÔNG phải chủng tộc người đang giữ):
   `Nhân` (công pháp/bảo vật của tu sĩ nhân tộc, chính đạo hay phổ thông) · `Ma` (ma công, ma bảo, ma đạo, Ma tộc, ma thú)
   · `Yêu` (yêu thú, yêu tộc, yêu thuật) · `Phật` · `Tiên` (tiên giới, tiên gia, tiên khí) · `Quỷ` (quỷ đạo, âm hồn, luyện thi, Minh giới)
-  · `Chân linh` (chân linh và huyết mạch chân linh) · `Linh` (CHỈ sinh vật: linh thú, linh trùng, kỳ trùng, linh vật)
+  · `Chân linh` (chân linh và huyết mạch chân linh) · `Linh` (CHỈ sinh vật: linh thú, linh trùng, kỳ trùng, linh vật — 2026-12-19: bước ghép quy đổi linh thú → Yêu, còn lại → trống hệ)
   · `Dị tộc` (tộc khác ở Linh giới: Thiên Bằng, Mộc tộc, Giác Xi, Linh tộc, Phi Linh, Nhung tộc, Đột Ngột nhân…)
   · `null` nếu là vật/thuật trung tính (vd linh thạch, túi trữ vật, thuật thông dụng mọi tộc đều dùng) hoặc không đủ dữ kiện.
   Lưu ý: Hàn Lập là nhân tộc nhưng tu cả ma công (Phạm Thánh Chân Ma Công → `Ma`); ma đạo tu sĩ nhân tộc ở Thiên Nam

@@ -550,7 +550,7 @@ def character(cid, L, ev_page=1):
 
 # ---------------------------------------------------------------- phân loại (B11, bảng entity_class)
 
-LINEAGES = ['Nhân', 'Ma', 'Yêu', 'Phật', 'Tiên', 'Quỷ', 'Chân linh', 'Linh', 'Dị tộc']
+LINEAGES = ['Nhân', 'Ma', 'Yêu', 'Phật', 'Tiên', 'Quỷ', 'Chân linh', 'Dị tộc']
 WORLD_ORDER = ['Nhân giới', 'Linh giới', 'Ma giới', 'Minh giới', 'Tiên giới']
 TIER_NAMES = {1: 'Pháp khí', 2: 'Pháp bảo', 3: 'Cổ bảo', 4: 'Phỏng chế linh bảo', 5: 'Linh bảo',
               6: 'Thông thiên linh bảo', 7: 'Huyền thiên chi bảo', 8: 'Tiên khí', 9: 'Hỗn độn chí bảo'}

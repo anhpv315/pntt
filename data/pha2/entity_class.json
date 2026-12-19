@@ -275,15 +275,11 @@
    "lineage": [
     [
      "Yêu",
-     345
-    ],
-    [
-     "Linh",
-     283
+     487
     ],
     [
      "?",
-     245
+     386
     ],
     [
      "Ma",
@@ -317,7 +313,11 @@
    "lineage_src": [
     [
      "llm",
-     1146
+     869
+    ],
+    [
+     "llm+bo_linh",
+     277
     ],
     [
      "name",
@@ -325,11 +325,19 @@
     ],
     [
      "ckind",
-     32
+     31
+    ],
+    [
+     "type+bo_linh",
+     5
     ],
     [
      "type",
-     10
+     5
+    ],
+    [
+     "ckind+bo_linh",
+     1
     ]
    ],
    "world": [
@@ -421,8 +429,8 @@
    "_name": "Phệ Kim Trùng",
    "_type": "linh trùng",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": null,
+   "lineage_src": "llm+bo_linh",
    "world": "Nhân giới",
    "world_src": "llm",
    "tier": null,
@@ -486,8 +494,8 @@
    "_name": "Đề Hồn Thú",
    "_type": "linh thú",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": "Yêu",
+   "lineage_src": "llm+bo_linh",
    "world": "Nhân giới",
    "world_src": "llm",
    "tier": null,
@@ -590,8 +598,8 @@
    "_name": "Báo Lân Thú",
    "_type": "linh thú",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": "Yêu",
+   "lineage_src": "llm+bo_linh",
    "world": "Linh giới",
    "world_src": "llm",
    "tier": null,
@@ -707,8 +715,8 @@
    "_name": "Lục Dực Sương Công",
    "_type": "linh trùng",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": null,
+   "lineage_src": "llm+bo_linh",
    "world": "Nhân giới",
    "world_src": "llm",
    "tier": null,
@@ -772,8 +780,8 @@
    "_name": "Phệ Kim Trùng Vương",
    "_type": "linh trùng",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": null,
+   "lineage_src": "llm+bo_linh",
    "world": "Nhân giới",
    "world_src": "llm",
    "tier": null,
@@ -1045,8 +1053,8 @@
    "_name": "Phệ Linh Hỏa Điểu",
    "_type": "linh thú",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": null,
+   "lineage_src": "llm+bo_linh",
    "world": "Linh giới",
    "world_src": "llm",
    "tier": null,
@@ -1760,8 +1768,8 @@
    "_name": "Minh Trùng Mẫu",
    "_type": "linh trùng",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "type",
+   "lineage": null,
+   "lineage_src": "type+bo_linh",
    "world": "Ma giới",
    "world_src": "desc",
    "tier": null,
@@ -2358,8 +2366,8 @@
    "_name": "Huyết Ngọc Tri Chu",
    "_type": "linh trùng",
    "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
+   "lineage": null,
+   "lineage_src": "llm+bo_linh",
    "world": "Nhân giới",
    "world_src": "llm",
    "tier": null,
