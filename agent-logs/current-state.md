@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-19
 branch: web-wiki
 task: B11 — phân loại vật phẩm/công pháp/sinh vật (hệ, giới, phẩm cấp) + bộ lọc/nhãn trên web
-state: IN_PROGRESS
-stopped_at: Dữ liệu + web xong ở local (TestClient + ảnh chụp 2 theme OK), đã chạy lại B4→B11 (gộp Chưởng Thiên Bình, id ổn định); chưa deploy
-next: Deploy prod kèm DB (`deploy/deploy.sh`, không `--no-db`) khi user đồng ý, rồi kiểm tra /thuc-the?loai=item trên prod
-blocker: chờ user cho phép deploy
+state: DONE
+stopped_at: Đã deploy prod 2026-12-19 (code + DB); prod OK: bộ lọc đúng tab, redirect i00338→i00097, không lộ nhãn/tên ở ch. 30
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-19-b11-phan-loai-thuc-the.md
 <!-- STATUS:END -->
 

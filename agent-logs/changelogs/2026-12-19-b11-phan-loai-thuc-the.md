@@ -1,7 +1,7 @@
 # B11 — Phân loại vật phẩm, công pháp, sinh vật
 
 date: 2026-12-19
-state: IN_PROGRESS
+state: DONE
 commit: ba6c508, 6cc3f7e, d573089
 
 ## Mục tiêu
@@ -36,3 +36,4 @@ Bổ sung phân loại còn thiếu từ Pha 1 (G-069): hệ (ma/yêu/nhân/tiê
 - Phát hiện: G-071 (tên gọi khác của nhân vật vẫn lộ theo first_ro cả nhân vật).
 - Chưa deploy (cần DB): chờ user.
 - Góp ý user: bộ lọc chỉ ở đúng tab (c825422); bỏ hệ "Linh" — trùng trục Nhóm và dễ lẫn Chân linh: linh thú → Yêu, linh trùng/kỳ trùng → trống hệ (bước cuối B11).
+- Deploy prod 2026-12-19 (`deploy/deploy.sh`, có DB; macOS: `PNTT_KEY=~/.ssh/thuyengiay_ed25519` + shim `sha256sum`). Kiểm tra prod: bộ lọc đúng tab, `pham=6` 13 mục, 301 i00338→i00097, ch. 30 không lộ "Chưởng Thiên"/"chí bảo"/"Hỗn độn".
