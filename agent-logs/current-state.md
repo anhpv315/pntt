@@ -6,7 +6,7 @@ updated: 2026-12-19
 branch: web-wiki
 task: K5 — theme sáng Ngọc giản (mặc định) + switch sang theme tối Ma hoá
 state: DONE
-stopped_at: 2 theme đã áp vào web và deploy prod 2026-12-19 (pnttwiki.io.vn), các trang 200, cookie theme render đúng
+stopped_at: 2 theme (Thanh Trúc / Huyết Ma) + sửa sau góp ý (switch, thanh cuộn, header gọn) đã deploy prod 2026-12-19, kiểm tra prod OK
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
