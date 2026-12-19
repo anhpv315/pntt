@@ -2,7 +2,7 @@
 
 date: 2026-12-19
 state: DONE
-commit: -
+commit: 5fdfbde
 
 ## Mục tiêu
 Đổi giao diện PNTTWIKI theo không khí phim: theme sáng **Ngọc giản** (mặc định) và theme tối **Ma hoá**, chuyển bằng switch trên thanh menu. Thiết kế trước trên canvas để user góp ý, rồi mới áp vào code.
