@@ -1,0 +1,4395 @@
+[
+{
+"id": "x00001",
+"etype": "creature",
+"name": "Phệ Kim Trùng",
+"type": "linh trùng",
+"n_batches": 121,
+"generic": false,
+"chapters": [
+381,
+385,
+391,
+405,
+413,
+416
+],
+"owners": [
+"Hàn Lập",
+"Hàn Lập; Thiên Lan thánh điện cũng có",
+"Hàn Lập (sau khi luyện thành yêu thi); trước là trưởng lão/Quế tiên sư Đột Ngột",
+"Linh Lung"
+],
+"notes": [
+"Kỳ trùng hạng 12 trùng bảng, tụ thành cầu bạc, ăn gần như mọi thứ trừ ngọc và gỗ · nuốt ma hỏa, hóa mũi tên bạc",
+"Kỳ trùng thượng cổ hạng mười hai Kỳ trùng bảng, ngủ say dưới Tiểu Hoàn Đảo, Hàn Lập bắt được vài trăm con. · mạnh nhờ số lượng khổng lồ",
+"Hàng vạn con, vỏ bạc xuất hiện đốm vàng, nuôi bằng Nghê Thường Thảo, cắn nuốt nhau tiến hóa.",
+"Kỳ trùng Hàn Lập nuôi, hàng vạn con, cắn nuốt nhau để tiến hóa; kim ban chiếm gần nửa thân."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00002",
+"etype": "creature",
+"name": "Đề Hồn Thú",
+"type": "linh thú",
+"n_batches": 55,
+"generic": false,
+"chapters": [
+429,
+431,
+451,
+452,
+481,
+504
+],
+"owners": [
+"Hàn Lập",
+"người áo đen",
+"Tử Linh tiên tử",
+"Nguyên Dao"
+],
+"notes": [
+"Hầu nhỏ lông xanh, mũi lớn, tế luyện bằng bí thuật huyết tế · hút hồn quỷ vào bụng luyện hóa",
+"Thú phun ánh sáng hút ác quỷ vào bụng. · phun ánh sáng hút quỷ",
+"Dị thú hấp hồn hóa quỷ, Nguyên Dao giao cho Hàn Lập, đang ngủ trong túi linh thú. · hấp hồn hóa quỷ",
+"(chỉ được nhắc đến) Có thể điều khiển bằng Minh Hồn Châu."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00003",
+"etype": "creature",
+"name": "Báo Lân Thú",
+"type": "linh thú",
+"n_batches": 34,
+"generic": false,
+"chapters": [
+1259,
+1266,
+1312,
+1384,
+1385,
+1441
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Báo biến dị có chút huyết mạch kì lân, bị linh tộc bắt ở Lạc nhật chi mộ, bị Hàn Lập giam hơn mười năm rồi khuất phục. · trưởng thành thực lực ngang Nguyên anh",
+"Được Hàn Lập thu vào vòng tay trữ vật.",
+"Báo nhỏ mắt xanh, thân pháp cực nhanh, thân cứng hơn sắt thép; nhiễm tật ngủ ngày của Đề Hồn thú. · truy tìm vật/người trong vòng trăm vạn dặm bằng thần thức cảm ứng, bất kể cấm chế",
+"Tiểu thú nhỏ như mèo, hoa văn vàng, Hàn Lập thu phục; hấp nạp băng sát chi khí của hơn ngàn băng sát yêu vật, thân nổi bạch sắc oánh quang. · cảm ứng băng sát yêu vật, tiếng rống kinh động yêu vật dưới băng, trảo mang"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00004",
+"etype": "creature",
+"name": "Lục Dực Sương Công",
+"type": "linh trùng",
+"n_batches": 24,
+"generic": false,
+"chapters": [
+646,
+650,
+710,
+760,
+828,
+844
+],
+"owners": [
+"Hàn Lập",
+"Liễu Ngọc"
+],
+"notes": [
+"Kỳ trùng xếp hạng 18 trên bảng, thượng cổ linh trùng có huyết thống chân long băng; ở ấu trùng là rết bay đen có hai cánh trắng; trưởng thành mọc sáu cánh. · phun hàn khí băng sương, trưởng thành bao trùm trăm dặm",
+"Rết thổ hàn khí, có hàn khí càng mạnh khi thu nạp ma diễm. · thổ hàn khí",
+"Sinh vật phun hàn khí giúp Hàn Lập luyện Tử La cực hỏa. · phun hàn khí",
+"Ngô công sáu cánh, hình thể gấp đôi, đẻ 24 trứng đông băng · phun hàn khí"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00005",
+"etype": "creature",
+"name": "Phệ Kim Trùng Vương",
+"type": "linh trùng",
+"n_batches": 19,
+"generic": false,
+"chapters": [
+1455,
+1695,
+1798,
+1802,
+1997,
+2242
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Truyền thuyết, chưa ai bồi dưỡng thành; có thể khiến cả chân tiên lùi bước (chỉ được nhắc đến).",
+"Thanh Nguyên Tử nói khiến Chân Tiên cũng phải tránh ba bước, đối với Hàn Lập quá hư vô",
+"Trùng vương sinh ra từ lượng lớn Phệ Kim trùng thành thục, lời đồn khiến chân tiên cũng tránh. · rất lợi hại",
+"Trùng Vương Hàn Lập muốn đào tạo, chưa thành."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00006",
+"etype": "creature",
+"name": "Phệ Linh Hỏa Điểu",
+"type": "linh thú",
+"n_batches": 15,
+"generic": false,
+"chapters": [
+1313,
+1432,
+1439,
+1459,
+1462,
+1480
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hỏa điểu trong ngân sắc hỏa diễm từ phệ linh thiên hỏa, đã luyện hóa, cần pháp lực duy trì; được để ẩn dưới đất làm phục binh. · theo sát chủ, mai phục",
+"Hỏa điểu bạc hóa từ ngân sắc hỏa cầu, nuốt lôi châu, ẩn trên cây đại thụ ngoài lối vào. · phệ linh hỏa",
+"Hỏa điểu ngân sắc to hơn một xích, phun hơn mười lôi châu rồi nuốt lại; nhập vào người Hàn Lập. · phun lôi châu, phối hợp Đề Hồn Thú",
+"Hỏa điểu bạc do Hàn Lập phun ra từ Phệ Linh Thiên Hỏa, dùng luyện hóa đá. · Luyện hóa nóng cực"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00008",
+"etype": "creature",
+"name": "Kim Mao Cự Viên",
+"type": "khác",
+"n_batches": 12,
+"generic": false,
+"chapters": [
+1741,
+1888,
+1912,
+1923,
+1940,
+2084
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Yêu Viên lông vàng, mặc giáp bạc, mắt lam, cao ba bốn trượng tới ba mươi trượng; hình thái của Hàn Lập hóa trang (suy ra). · ngân sắc hỏa diễm xé hư không, quyền đại thủ",
+"Hình thái kim viên cao trăm trượng của Hàn Lập, mắt lam, cầm hai ngọn núi. · Ném sơn phong, Ích Tà Thần Lôi, quyền kim",
+"Hình thái Sơn Nhạc Cự Viên của Hàn Lập, lông vàng kim, cầm cực sơn. · thần lực, phun cột sáng xanh, mười đạo kiếm quang",
+"Hình thái cự viên lông vàng cao hơn trăm trượng của Hàn Lập. · nguyên từ thần quang, tiếng rống chấn động"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00009",
+"etype": "creature",
+"name": "Ngũ Tử Đồng Tâm Ma",
+"type": "khác",
+"n_batches": 11,
+"generic": false,
+"chapters": [
+976,
+984,
+1033,
+1063,
+1066,
+1078
+],
+"owners": [
+"Hàn Lập",
+"Kiền lão ma"
+],
+"notes": [
+"Năm hóa thân bạch ảnh của Kiền lão ma, phun hôi khí, hút tinh huyết; có thể hợp nhất thành bạch sắc cự ảnh cao mấy trượng. · Thuấn di, phun ma khí, hợp thể, hóa bạch mãng nuốt địch",
+"Năm bộ xương cao hai trượng của Kiền lão ma, có thể hợp thể thành cự khô lâu; nghi luyện từ thi cốt tu sĩ Nguyên Anh. · lân hỏa bích diễm, quang mạc phòng hộ, uế âm ma khí, hóa ma vô hình tái tụ, cốt đao",
+"Năm khô lâu ma do Càn lão ma luyện, mỗi con Nguyên Anh sơ kỳ, có thể liên thủ hợp thể; bị Hàn Lập thu phục bằng bí thuật khống ma, cất trong bình đen. · liên thủ hợp thể ma công, chống được Nguyên Anh hậu kỳ",
+"Năm bộ xương hình người trắng như ngọc, tứ chi khảm ngân hoàn, có thể hóa thành năm quỷ đầu; thần thông đủ đối phó tu sĩ Nguyên Anh hậu kỳ. · phun ma khí, hóa quỷ đầu tấn công"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00011",
+"etype": "creature",
+"name": "Cự Viên",
+"type": "khác",
+"n_batches": 10,
+"generic": false,
+"chapters": [
+519,
+746,
+1461,
+1652,
+1876,
+2279
+],
+"owners": [
+"Hàn Lập",
+"Ma tộc"
+],
+"notes": [
+"Canh giữ các cửa vòm trong động phủ.",
+"Mười mấy khôi lỗi cự viên dùng làm mồi nhử, phun quang trụ. · Quang trụ nhiều màu",
+"Cách gọi khác của kim viên trong lời thoại.",
+"Hình dạng biến thân cự viên của Hàn Lập, lông vàng nhạt, răng nanh bén. · Ném Nguyên từ thần sơn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00012",
+"etype": "creature",
+"name": "khôi lỗi thú",
+"type": "khác",
+"n_batches": 9,
+"generic": false,
+"chapters": [
+308,
+318,
+321,
+357,
+386,
+390
+],
+"owners": [
+"Hàn Lập",
+"Mẫn chấp sự"
+],
+"notes": [
+"Cơ quan thú Hàn Lập dùng. · chiến đấu",
+"Bốn con khôi lỗi của Hàn Lập, mắt lạnh, phun cột sáng · phun cột sáng công kích",
+"Khôi lỗi của Hàn Lập, công kích bằng cột sáng và tên ánh sáng; lục soát xác.",
+"Bốn con khôi lỗi thú của Hàn Lập, mỗi con phun một cột sáng. · phun cột sáng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00014",
+"etype": "creature",
+"name": "Mặc Giao",
+"type": "yêu thú",
+"n_batches": 8,
+"generic": false,
+"chapters": [
+202,
+204,
+210,
+225,
+430,
+507
+],
+"owners": [
+"Lão giả họ Chung",
+"thanh sam trung niên nhân"
+],
+"notes": [
+"Ban đầu giống Hắc lân mãng, lột da hóa giao trắng bậc hai, có sừng đen và móng trắng · Phun hắc thủy, phun chất lỏng tím ăn mòn pháp khí, lột da hồi phục",
+"Ác giao thủy thuộc tính, Hùng Giao mới tiến hóa bậc hai, bị giết · phun dung dịch màu tím, thân cứng",
+"Nguồn tài liệu Hàn Lập thu được ở cấm địa (chỉ được nhắc đến)",
+"Ác giao cấp hai, ngang Trúc Cơ hậu kỳ, đã bị Hàn Lập giết, tài liệu dùng luyện khí."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00015",
+"etype": "creature",
+"name": "Sư Cầm Thú",
+"type": "yêu thú",
+"n_batches": 8,
+"generic": false,
+"chapters": [
+960,
+963,
+970,
+996,
+999,
+1006
+],
+"owners": [
+"người nọ (ngày xưa)",
+"Không Huyền đạo sĩ (trước kia)"
+],
+"notes": [
+"Thượng cổ hung cầm đầu sư tử, mình ưng, bốn cánh, thân cứng như tinh thiết; thần thông mạnh hơn Nguyên anh hậu kì ba phần; bị Đại trưởng lão Diệp gia chém bị thương chân và bỏ chạy. · ẩn nặc trong tử vụ, phun vòng tử qua",
+"Thượng cổ hung cầm xuất hiện trên Côn Ngô Sơn (chỉ được nhắc đến).",
+"Quái điểu bốn cánh đầu sư tử thân chim ưng, thượng cổ hung cầm sánh Nguyên Anh hậu kỳ; từng bị đại trưởng lão Diệp gia chém nửa thân nay đã hồi phục; bị giam trong Khốn Linh trận, liên thủ với ngân sí dạ xoa. · ẩn thân, ",
+"Năm xưa là thất cấp linh cầm do Không Huyền đạo sĩ nuôi, nay đã tiến giai thập cấp yêu thú; đi cùng Ngân Sí dạ xoa."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00016",
+"etype": "creature",
+"name": "Huyết Ngọc Tri Chu",
+"type": "linh trùng",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+341,
+389,
+405,
+441,
+454,
+481
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tên Bạch Tri chu trong ngọc giản kỳ trùng, xếp ngoài hạng 100",
+"Hai con nhện của Hàn Lập, sau thành cấp bốn đỉnh phong, thân trong suốt như ngọc (còn gọi Huyết ngọc tri thù, Bạch ngọc tri thù).",
+"Hai con nuôi trong động phủ của Hàn Lập.",
+"Nhện to bằng cối xay, tơ của nó là bằng chứng Cực Âm tìm Hàn Lập; theo Thanh Dịch là linh thú tốt nhất để lấy Hư Thiên đỉnh. · phun tơ; có thể tự bạo"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00017",
+"etype": "creature",
+"name": "Huyết Ngọc Tri Thù",
+"type": "linh trùng",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+386,
+396,
+466,
+473,
+477,
+504
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hai con nhện, khắc tinh của Phệ Kim Trùng; cũng gọi Huyết ngọc tri chu; thăng cấp nhờ Tự Linh Hoàn.",
+"Hàn Lập mang theo hai con, phun lưới nhện trắng trói yêu thi · phun lưới nhện",
+"Nhện thân trong suốt như thuỷ tinh, yêu thú cấp bốn đỉnh phong sắp lên cấp năm; khi cuồng bạo hoá đỏ máu. · phun thù ti trắng sữa không bị Kiền Lam Băng Diễm thiêu, kéo Hư Thiên đỉnh",
+"Nhện lớn cặp thư hùng, phun thù võng; con thứ nhất bị chém đứt đôi, sau bị Huyền Cốt luyện thành yêu thi Tri Thù; con thứ hai được Hàn Lập thả. · phun thù võng kéo Hư Thiên Đỉnh, cuồng bạo"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00018",
+"etype": "creature",
+"name": "khôi lỗi cự viên",
+"type": "khác",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+440,
+554,
+620,
+782,
+1279,
+1460
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Mười con khỉ lớn khôi lỗi.",
+"Hơn mười khôi lỗi hình vượn lớn canh giữ đảo, cấp cao. · chặn người xâm nhập",
+"Khôi lỗi bưng trà, sức tương đương Trúc Cơ Trung Kỳ. · một kiểu công kích",
+"Mấy khôi lỗi vượn lớn mang bình độc Bích Cưu dẫn dụ Tử Vân hạt, mất liên lạc sau đó."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00019",
+"etype": "creature",
+"name": "Kim Ti Tằm",
+"type": "linh trùng",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+442,
+445,
+455,
+462,
+466,
+504
+],
+"owners": [
+"Vạn Thiên Minh",
+"Hàn Lập",
+"Vạn Thiên Minh; sau là Hàn Lập (ba con)"
+],
+"notes": [
+"Linh thú của Vạn Thiên Minh, kém Tri Chu trong việc lấy Hư Thiên đỉnh.",
+"Linh thú của Vạn Thiên Minh dùng để đoạt Hư Thiên đỉnh.",
+"(chỉ được nhắc đến) Của Vạn Thiên Minh.",
+"Tằm lục bích dài vài trượng phun tơ vàng vào động lam quang. · tơ vàng khiến Hư Thiên Đỉnh chớp sáng"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00020",
+"etype": "creature",
+"name": "Hỏa Thiềm thú",
+"type": "yêu thú",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+775,
+783,
+786,
+822,
+836,
+982
+],
+"owners": [],
+"notes": [
+"Cổ thú mục tiêu của chuyến đi, ở nơi có Bắc cực nguyên quang (chỉ được nhắc đến); có thể là hỏa thiềm biến dị.",
+"Thượng cổ kỳ thú dạng cóc khổng lồ đỏ lửa, ở sào huyệt có hồ dung nham dưới chân núi đỏ; linh trí không cao. · hỏa cầu, hỏa đạn giả yêu đan, quang thuẫn Hỏa thuộc tính liên miên, Hỏa độn, hồi phục nhờ dung nham",
+"Cổ thú có bất diệt chi thể, ở sào huyệt chân núi gần hồ dung nham. · đầu và thân tự phục hồi, tản hồng quang",
+"Yêu thú có Yêu Đan dùng giải độc chú"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00021",
+"etype": "creature",
+"name": "Thổ Giáp Long",
+"type": "linh thú",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+898,
+932,
+937,
+962,
+973,
+1157
+],
+"owners": [
+"Hàn Lập",
+"Nam Cung Uyển"
+],
+"notes": [
+"Yêu thú cấp bảy hi hữu, thân phủ đất vàng, đầu như chuột, linh trí cao · phòng ngự, thổ độn, tìm thiên tài địa bảo, hóa viên đạn đá",
+"Bị Hàn Lập thi triển cấm chế, nhốt vào thú phòng trong Thiên Cơ Phủ.",
+"Yêu thú thất cấp màu vàng giống tê tê, có lân giáp, bị Hàn Lập bắt mấy năm trước, nay khuất phục làm linh thú của hắn. · linh trí cao, hiểu tiếng người",
+"Linh thú trong túi linh thú của Hàn Lập, cảm ứng tấm bia đá Côn Ngô là bảo vật. · cảm ứng bảo vật"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00022",
+"etype": "creature",
+"name": "Băng Phượng",
+"type": "linh thú",
+"n_batches": 7,
+"generic": false,
+"chapters": [
+1042,
+1055,
+1283,
+1517,
+1755,
+1756
+],
+"owners": [
+"Hàn Lập",
+"Băng hải yêu tộc",
+"Băng Phượng"
+],
+"notes": [
+"Thượng cổ Băng Phượng cấp mười, huyết mạch thượng cổ linh thú, được đại trưởng lão hai đời trước gặp ở sâu trong băng hải; đủ sức chống hơn phân nửa tu sĩ Tiểu Cực cung.",
+"Băng tuyết phượng hoàng toàn thân như bạch ngọc, lớn hơn mười trượng, do ngân sam nữ tử hóa thành; hậu duệ Thiên địa Linh thú, gần như có quá nửa thần thông Hóa Thần. · ngưng băng sơn trăm trượng, băng thương, hóa gió tu",
+"Từng hỗ trợ Hàn Lập vượt không gian phong bạo trong không gian tiết điểm (chỉ được nhắc đến). · thần thông không gian thiên phú",
+"Đã tiến giai Hóa thần kỳ, cùng Hàn Lập vào không gian tiết điểm. · thần thông không gian, xé rách không gian"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00024",
+"etype": "creature",
+"name": "Ngân Nguyệt",
+"type": "linh thú",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+613,
+633,
+682,
+685,
+691,
+767
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Yêu hồ gốc Ngân Lang tộc, đi theo Hàn Lập · thổ độn, huyễn thuật Thiên Hồ Mê Linh Đại Pháp, hóa thân tiểu lang/tiểu hồ",
+"Thân tiểu hồ trắng của Ngân Nguyệt · thổ độn, huyễn thuật",
+"Tiểu hồ trắng của Hàn Lập, ẩn trong tay áo. · lẻn vào lầu các",
+"Khí linh hồ trắng, thuộc Ngân Nguyệt Lang Tộc theo lời nó. · độn thuật thần diệu, mang đồ ra khỏi hộp mà không bị phát hiện"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00025",
+"etype": "creature",
+"name": "Linh Tê Khổng Tước",
+"type": "linh thú",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+972,
+975,
+1001,
+1006,
+1010,
+1015
+],
+"owners": [
+"thanh niên họ Từ",
+"Cát Thiên Hào"
+],
+"notes": [
+"Khổng tước ngũ sắc, ngũ sắc linh quang trời sinh ngăn cách thiên địa linh khí, dùng mở đường qua khe nứt phong ấn. · ngũ sắc linh quang cách ly linh khí",
+"Khổng tước ngũ sắc, được triệu ra để truy đuổi Hàn Lập.",
+"Thượng cổ linh cầm, còn gọi Ngũ Sắc Khổng Tước; theo Cổ Ma thì đạo hạnh còn thấp, chưa trưởng thành. · ngũ sắc linh quang, làm ác phong lặng đi",
+"Thượng cổ linh cầm khổng tước ngũ sắc; ngũ sắc linh quang làm lộ chỗ ẩn của Tứ Tán, khắc chế kim ba của Sư Cầm Thú; cuối cùng chứa Nguyên Anh của thanh niên họ Từ. · ngũ sắc linh quang, lông đuôi bắn ra phá tử vụ, độn th"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00026",
+"etype": "creature",
+"name": "Minh Lôi Thú",
+"type": "yêu thú",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+1426,
+1431,
+1437,
+1443,
+1454,
+1792
+],
+"owners": [
+"Phù Du tộc (canh giữ)"
+],
+"notes": [
+"Thú hình sói lớn, lưng có vảy, sừng bạc, mắt vàng, tứ chi quấn hồ quang bạc; do trưởng lão Phù Du tộc để lại trông Minh Hà thần nhũ, có một đôi. · nuốt lôi điện, trảo mang xanh, ngân hà, ảnh độn thuật, điện võng, phá Thu",
+"Hung thú sống nhiều vạn năm, độc giác phát điện hồ, có thể hóa hình người; ở đây có hai con, canh giữ Thần Trì. · lôi điện, ép Phệ Kim Trùng ra khỏi bụng, độc giác thành lôi chùy, thần thông hắc động, hắc sắc quang trận",
+"Thú mạnh tương đương Hợp Thể đỉnh phong, thân phủ ngân hồ quang. Có hai con ở cung điện dưới; con thứ ba ở cửa động thực ra là Đề Hồn Thú giả dạng. · phóng lôi, ngân hồ",
+"Hai đầu ở sào huyệt Minh Hà chi địa, từng bị Hàn Lập thoát khỏi miệng."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00027",
+"etype": "creature",
+"name": "Ám thú vương",
+"type": "yêu thú",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+1617,
+1621,
+1664,
+1676,
+1690,
+1967
+],
+"owners": [],
+"notes": [
+"Ám thú lông vàng, dài hơn một trượng, mắt đen như mực, chỉ huy ám thú thành niên; có hai con khác nhau trong lô này. · Thân thể mạnh hơn Thạch Côn, tiếng hú áp chế ám thú, thần niệm áp đảo",
+"Kim sắc ám thú, thủ lĩnh bầy ám thú, dẫn mười mấy Tam mục ám thú đuổi theo mục tiêu. · điều khiển bầy thú",
+"Dị thú thân dài một trượng, kim quang, mắt đen; từng gặp ở Ám Thú sâm lâm, bị thương cháy đen và ngắn đuôi, bị dị thú khác đuổi. · Kim sắc phong nhận",
+"Kim sắc cự lang Hợp Thể Kỳ, có bí thuật huyết độn thoát thân; bị giết, yêu đan bị Hàn Lập thu. · kim mang xuyên cấm chế, bí thuật huyết độn thoát thân hai lần"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00028",
+"etype": "creature",
+"name": "Bát Túc Ma Tích",
+"type": "yêu thú",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+2013,
+2040,
+2046,
+2049,
+2058,
+2061
+],
+"owners": [
+"đại gia tộc Huyễn Dạ thành",
+"Bạch gia",
+"Hàn Lập",
+"các đại gia tộc Huyễn Dạ thành"
+],
+"notes": [
+"Thằn lằn tám chân, ma thú quý hiếm ở Huyễn Khiếu sa mạc, gần bị giết sạch · Không bay, chạy nhanh như gió trong sa mạc, không bị áp chế",
+"Ma thú dùng làm vật cưỡi xuyên Huyễn Khiếu sa mạc; các đại gia tộc Huyễn Dạ thành không bán cho người ngoài (chỉ được nhắc đến).",
+"Ma thú tám chân, có ma hạch, cốt, huyết nhục luyện đan; có thể tự do vào Huyễn Khiếu Sa Mạc · ra vào sa mạc tự nhiên, dùng làm vật cưỡi",
+"Ma thú giống thằn lằn khổng lồ, vảy đen, tám chân, dài năm trượng, khí tức khoảng Kim Đan; Bạch gia có ba mươi con. · chạy nhanh trong sa mạc, hấp thu nhiệt, yên bạc tạo màn sáng chắn bão cát"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Ma giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00029",
+"etype": "creature",
+"name": "Hoàng Kim Cự Giải",
+"type": "khác",
+"n_batches": 6,
+"generic": false,
+"chapters": [
+2130,
+2139,
+2159,
+2228,
+2359,
+2360
+],
+"owners": [
+"Giải Đạo Nhân",
+"Hàn Lập",
+"Hàn Lập (bị thu phục theo lời đồn; đòi lục dịch)"
+],
+"notes": [
+"Cua vàng khổng lồ vài trăm trượng, hình thật của Giải Đạo Nhân, từ Ma Nguyên Hải. · quang cầu vàng trên hai càng, một kích phá Lục Tuyệt Thanh Lôi trận",
+"Hình thái cua vàng khổng lồ của Giải Đạo Nhân, phủ lưới sấm chớp bạc. · sấm chớp bạc",
+"Cua vàng lớn như núi, tức Giải Đạo Nhân (Ngụy Tiên Bảo), tu vi giảm so với Đại Thừa ở Ma Nguyên Hải. · sấm chớp, lưới điện, lôi trận",
+"Pháp thân con cua vàng khổng lồ của Giải Đạo Nhân phủ sấm chớp. · phóng cầu điện, lưới điện"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Ma giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00030",
+"etype": "creature",
+"name": "Vân sí điểu",
+"type": "linh thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+40,
+61,
+97,
+119,
+178
+],
+"owners": [
+"Hàn Lập",
+"Mặc đại phu"
+],
+"notes": [
+"Chim nhỏ lông vàng của Mặc đại phu, bay rất nhanh, thông linh, dùng giám sát Hàn Lập. · bay cực nhanh, theo dõi",
+"Di thư Mặc đại phu chỉ cách khống chế (chỉ được nhắc đến)",
+"Chim lông vàng rất linh tính, đậu trên đầu Hàn Lập.",
+"Chim thích ăn Hoàng lật hoàn, thông minh, nghe lệnh Hàn Lập · do thám, truyền tin"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00031",
+"etype": "creature",
+"name": "Hỏa Điểu",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+318,
+745,
+1348,
+1371,
+2274
+],
+"owners": [
+"Mạc Giản Ly",
+"Hồng Sa",
+"Mộ Lan thánh cầm",
+"Xích Dung tộc"
+],
+"notes": [
+"Chim lửa trong Chân bảo của Lưu Tĩnh, hóa cự điểu dài một trượng · thuấn di, thiêu rụi Huyết thị",
+"Mấy trăm chim lửa xanh dài một xích do thánh cầm huyễn hóa từ lông. · Tự công kích theo bầy",
+"Hình thái chim lửa của Xích Dung tộc, vết thương hồi phục nhờ hỏa diễm; họ hợp lại thành siêu đại Hỏa Điểu mười trượng. · hỏa diễm, tử diễm, hợp thể",
+"Hình thái hỏa điểu đỏ sẫm của Hồng Sa · hỏa trảo, mũi tên lửa"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00032",
+"etype": "creature",
+"name": "Anh Lý Thú",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+374,
+375,
+412,
+424,
+1097
+],
+"owners": [
+"Lục Liên Điện"
+],
+"notes": [
+"Thủy hệ linh thú, yêu thú cấp sáu sức mạnh gần cấp bảy, phát tiếng trẻ con khóc, ẩn trong sương trắng · Thủy Cương Thần Lôi",
+"Đầu trẻ con, thân cá chép dài trượng, bốn tay cầm cua đỏ, thước san hô lam, châu trắng, vỏ trai bạc · Thủy cương thần lôi (một trong ba đại sát chiêu), tiếng khóc trẻ con",
+"Bị Lục Liên Điện khống chế bằng Kiền Thiên Qua (chỉ được nhắc đến).",
+"(chỉ được nhắc đến) liên quan vụ Miêu và Cổ Trưởng lão muốn diệt khẩu Hàn Lập"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00033",
+"etype": "creature",
+"name": "cự viên khôi lỗi",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+420,
+516,
+553,
+1640,
+1690
+],
+"owners": [
+"Hàn Lập",
+"chủ nhân giọng nam"
+],
+"notes": [
+"Ba bốn chục khôi lỗi hình vượn lớn của Hàn Lập.",
+"Mười khôi lỗi hình vượn lớn tóc đen phát sáng canh động phủ · hai tay bắn hơn trăm cột sáng nhọn",
+"Mười mấy khôi lỗi cự viên của Hàn Lập dùng bố trận · bố trí khí cụ trận pháp theo thần niệm",
+"Khôi lỗi hình cự viên đi theo Hàn Lập · dò xét cấm chế"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00034",
+"etype": "creature",
+"name": "Ngân Lang",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+486,
+1014,
+1015,
+1222,
+1539
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Khí linh của Ngọc Như ý, bướng bỉnh, chưa bị luyện hóa hoàn toàn. · hóa thân tiểu lang đỏ và vàng",
+"Thân thể bị cổ ma thánh tổ chiếm, hóa cự lang hai đầu; Lung Mộng Yêu Phi tranh đoạt nhiều năm. · phun hắc ma khí",
+"Thân thể gốc của Lung Mộng, bị phân thân Nguyên Sát Thánh Tổ chiếm và ma hóa thành cự lang đen, chỉ đầu còn màu bạc; sau đó hóa thành hắc bào nữ tử. · trảo mang, gợn sóng đen phá bảo vật, Thiên Lang Toản, hống làm ngưng ",
+"Được nhắc tới khiến Hàn Lập nhớ Ngân Nguyệt."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khí linh"
+}
+},
+{
+"id": "x00035",
+"etype": "creature",
+"name": "Độc Giao",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+507,
+530,
+732,
+741,
+813
+],
+"owners": [
+"Hàn Lập",
+"Ngụy Vô Nhai"
+],
+"notes": [
+"Giao long đỏ tươi dài trăm trượng, yêu thú cấp tám, có thể hóa hình người đầu giao long; đối đầu cấp chín không yếu thế. · huyết quang, thuấn di, lam quang từ mười ngón tay",
+"Giao long cấp tám. · thủy thuộc tính",
+"Yêu thú cấp tám; tinh hồn giờ dạng tiểu giao đỏ, mất gần hết linh trí. · độc",
+"Bát cấp yêu thú, yêu hồn là nguyên liệu Hàng Linh Phù. · giao độc"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00036",
+"etype": "creature",
+"name": "Liệt Phong Thú",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+524,
+526,
+540,
+547,
+587
+],
+"owners": [],
+"notes": [
+"Sinh sản khi lên cấp tám, chăm ấu thú tới cấp năm mới rời đi.",
+"Loại yêu thú trung gian giữa hải thú và yêu điểu, nổi tiếng tốc độ. · tốc độ như thuấn di, Phong Hỏa Sí, ủ Bích Diễm Tửu",
+"Yêu thú cấp chín, thân trên chim, thân dưới đuôi cá, vảy xanh. · tốc độ cực nhanh",
+"Yêu thú cấp chín thuộc yêu tộc, tức Phong Hi · thanh quang công kích, độn tốc"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00037",
+"etype": "creature",
+"name": "Tuyết Vân Hồ",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+589,
+592,
+600,
+758,
+1142
+],
+"owners": [
+"Ngân Nguyệt"
+],
+"notes": [
+"Hồ nhỏ trắng như tuyết ở Lục Tung chiểu trạch, không phải yêu thú, được nữ đệ tử ưa; một con dị chủng đã tiến hóa thành yêu thú cấp thấp. · chạy nhanh như gió, chui bùn, thích Địa Hoàng Tinh",
+"Hồ trắng mới tiến hóa thành yêu thú, thân bị thi tiêu rồi Ngân Nguyệt đoạt xá; còn gọi Tứ đồng linh hồ · giả chết, độn thổ, ẩn nặc, huyễn thuật, hóa người",
+"Yêu hồ trắng mà nhóm Vương sư huynh định bán; thực chất là thân thể Ngân Nguyệt đoạt xá. · độn thuật",
+"Từng bắt ở ao đầm gần Vân Mộng Sơn"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00038",
+"etype": "creature",
+"name": "hỏa giao",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+712,
+1596,
+1602,
+1621,
+2171
+],
+"owners": [
+"Hứa lão quái",
+"Thạch Côn",
+"Hàn Lập",
+"Quật Diệu"
+],
+"notes": [
+"Cự giao lửa, phình to hơn mười trượng · phun hồng quang, hút hỏa vân",
+"Giao đỏ dài hơn mười trượng do Hứa lão quái hóa ra từ hồ lô, phun ánh sáng hồng quét sạch Cụ phong. · phun ánh sáng hồng, hóa người",
+"Hồ lô đỏ thẫm hóa thành, nuốt thiên địa nguyên khí. · nuốt nguyên khí",
+"Hỏa giao từ khí lửa do chùy của Thạch Côn dẫn hóa."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00039",
+"etype": "creature",
+"name": "Mộ Lan thánh cầm",
+"type": "linh thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+740,
+745,
+827,
+2276,
+2295
+],
+"owners": [
+"Mộ Lan tộc",
+"Mộ Lan thượng sư họ Nhạc"
+],
+"notes": [
+"Khổng tước xanh, cảnh giới ngoài Hóa Thần nhưng chỉ là phân thân linh lực Nguyên Anh, được Mộ Lan tộc cung phụng mấy vạn năm. · Hút địa hỏa linh khí trong mười dặm, yêu hỏa xanh, hỏa điểu từ đăng diễm, cắt giảm nửa uy lự",
+"Cự điểu khổng tước lông lưu ly bao phủ thanh diễm, do cổ đăng triệu hồi; phụ thuộc Nguyên minh đăng, biến mất khi đèn bị đoạt. · Phun thanh diễm, hóa biển lửa xanh, hóa mấy trăm Hỏa Điểu từ lông",
+"Thánh cầm do Mộ Lan thượng sư họ Nhạc triệu hoán trong trận đánh Cổ ma",
+"(nhắc lại) Linh cầm triệu từ cổ đăng ở Nhân giới, thực lực xấp xỉ Hóa Thần kỳ."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00040",
+"etype": "creature",
+"name": "Thiên Tuyệt ma thi",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+766,
+768,
+809,
+810,
+826
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ma thi Hàn Lập sở hữu, được thả vào mật thất nhập thổ.",
+"Ma thi Hàn Lập thu hồi sau khi kiểm tra bình thường.",
+"Luyện thi lông xanh, mặt như khô lâu, khí tức tương đương Nguyên Anh sơ kỳ. · đánh lén bằng trảo mang xanh",
+"Thi tiêu do Hàn Lập bồi luyện, ngực cứng như thép, bị Ma hồn xuyên đầu · trảo ảnh xanh biếc, tiêm trùy tam sắc hóa trùng vân tam sắc"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00041",
+"etype": "creature",
+"name": "Xích Hỏa Giao",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+826,
+896,
+927,
+928,
+936
+],
+"owners": [],
+"notes": [
+"Loài giao hỏa; vảy là tài liệu cần cho Tam Diễm Phiến",
+"Giao thuộc hỏa, vảy dùng luyện Tam diễm phiến; chưa tìm được, đang nghe tin một con Hồng giao ở bờ biển đông bộ Đại Tấn",
+"Ác giao xuất hiện ở Hoa Vân châu; Hàn Lập cần vảy của nó để luyện khôi lỗi.",
+"Hồng giao bát cấp trong đàn ác giao, đã hóa hình nửa người nửa giao, toàn thân vảy đỏ; bản thể là giao long đỏ dài bảy tám trượng. Bị Hàn Lập chém đầu, giao hồn bị bắt. · yêu hỏa, hóa lửa thành dịch thể (long nham), hỏa "
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00043",
+"etype": "creature",
+"name": "Lôi thú",
+"type": "linh thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+1361,
+1366,
+1783,
+1784,
+1789
+],
+"owners": [
+"Ngư điếm chủ",
+"Ngư lão tặc",
+"Điếm chủ họ Ngư (muốn hàng phục)"
+],
+"notes": [
+"Lôi điện chi linh do Điếm chủ thôi sinh; nửa người nửa chim, da xanh, cánh lam, mắt vàng, cầm chùy và dùi; duy nhất, có chút linh trí, tương đương Luyện Hư; sau bị mộc bài phong tinh hồn, thân thể vẫn cử động. · ba thần ",
+"Linh thú bị Ngư lão tặc dùng tinh hạch khống chế, đánh lén Hàn Lập; tinh hồn bị lấy ra · Lôi Điện chi lực",
+"Thú Ngư điếm chủ có, từng được hàng phục bằng Thanh La Quả. · lôi điện",
+"Quái thú sấm sét của Ngư điếm chủ, có lai lịch lớn; sau mọc ba đôi cánh vàng bạc lam; hợp thể vào Cự Cầm rồi đầu bị hủy. · điện hồ tam sắc, thuấn di, thao túng lôi điện pháp tắc"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00045",
+"etype": "creature",
+"name": "tử huyết khôi lỗi",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+1414,
+1421,
+1426,
+1434,
+1437
+],
+"owners": [
+"huyết bào nhân",
+"Địa Huyết lão quái",
+"Địa Huyết"
+],
+"notes": [
+"Khôi lỗi của huyết bào nhân, phóng to gấp mấy trăm lần, tạo Tử Hồng Huyết Phủ.",
+"Khôi lỗi cự nhân tử hồng cao tới nghìn trượng của Địa Huyết lão quái; dùng búa tạo phủ mang bán nguyệt. · búa lớn, phủ mang bán nguyệt",
+"Khôi lỗi của hai huyết bào nhân, phình cao nghìn trượng, dùng búa chém quang mạc. · phình lớn, tay vung phủ ảnh",
+"Khôi lỗi cao hơn hai mươi trượng, sáu mắt, cầm huyết sắc cự phủ. · huyết quang, bắn đoản kiếm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00046",
+"etype": "creature",
+"name": "Thải Phượng",
+"type": "khác",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+1556,
+2093,
+2139,
+2174,
+2235
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hình thái ngũ sắc Hàn Lập biến thành bằng Kinh Chập Thập Nhị Quyết, dài hai trượng · không gian thần thông của Thiên phượng, thanh quang khắc Kim Ô chân hỏa",
+"Chân Linh cường đại được nhắc để so sánh (chỉ được nhắc đến).",
+"Chân Linh, hình ảnh hiện quanh Hàn Lập khi biến thân.",
+"Chân Linh hư ảnh từ Nguyên Anh Hàn Lập."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00047",
+"etype": "creature",
+"name": "Ma viên",
+"type": "yêu thú",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+1566,
+1573,
+1578,
+1953,
+2075
+],
+"owners": [],
+"notes": [
+"Thánh giai ma thú, nguyên thần thoát thân sau khi bị thương, hút khô xác mình để thi triển Sơn Nhạc Cự Viên pháp tướng. · linh mục khám phá ảo thuật, thần lực, tử sắc chiến giáp, ma công",
+"Ma viên thánh giai bị thương nặng, bị Huyệt linh dụ đến; đã chết.",
+"Ma thú mà Hàn Lập từng rời khỏi chỗ ở (chỉ được nhắc đến).",
+"Ma viên Hợp Thể kỳ trộm Huyền Thiên Như Ý tàn phiến, bị người giết chết (chỉ được nhắc đến)"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00048",
+"etype": "creature",
+"name": "Minh Trùng",
+"type": "linh trùng",
+"n_batches": 5,
+"generic": false,
+"chapters": [
+2119,
+2204,
+2205,
+2212,
+2216
+],
+"owners": [],
+"notes": [
+"Con cháu của Minh Trùng Mẫu, thông qua phong ấn lao ra bị diệt. · cắn nuốt năng lượng",
+"Đàn quái trùng hình dạng dữ tợn, nhỏ nhất bằng nắm tay, lớn bằng đứa trẻ, có liên quan Minh Trùng Mẫu, không phải Ma trùng của Ma giới · bay thành mây, nuốt tu sĩ Ma tộc và ma thú",
+"Ma trùng biến dị hung ác, số lượng khổng lồ, hợp lại thành biển trùng, không có linh trí thật sự; có loại lớn mạnh ngang Hợp Thể · sinh sản tăng mấy chục lần, tấn công điên cuồng",
+"Côn trùng thành biển ở quanh Thủy ấn, bình thường dễ bị Ma tộc tinh nhuệ diệt · số lượng vô tận; có loại tự bạo"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Ma giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00049",
+"etype": "creature",
+"name": "Thiên Lan thú",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+354,
+845,
+863,
+1254
+],
+"owners": [
+"Thiên Lan thánh nữ"
+],
+"notes": [
+"Thú trong truyền thuyết được Đột Ngột nhân thờ làm thần bảo hộ.",
+"(chỉ được nhắc đến) Thú truyền thuyết được người Đột Ngột thờ làm hộ tộc thần.",
+"Thánh thú hình ngưu thủ giao long, phân thân giáng xuống giới này, bị Hư Thiên đỉnh bắt · huyễn hóa tạo hư ảnh, sương trắng, yêu hỏa xanh, tiếng gầm làm mất lôi độn",
+"Có bản thể là đại nhân vật ở Linh giới, Hàn Lập không dám chọc (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00050",
+"etype": "creature",
+"name": "hỏa mãng",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+442,
+473,
+869,
+1348
+],
+"owners": [
+"Cực Âm Tổ Sư",
+"Hàn Lập",
+"Thiên Minh",
+"Cực Âm tổ sư"
+],
+"notes": [
+"Linh thú của Cực Âm (theo lời Thanh Dịch), dùng giả vờ không lấy được bảo vật.",
+"Hai con dị chủng giúp kéo Hư Thiên Đỉnh.",
+"Rắn lửa do Hàn Lập hóa từ hỏa cầu của phù lục. · quấn chặt phi xoa",
+"Hỏa long châu hóa thành cự mãng đỏ sẫm dài vài trượng cắn tay Hàn Lập nhưng không làm hắn bị thương. · cắn"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "ckind",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00051",
+"etype": "creature",
+"name": "Giao Long",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+547,
+1797,
+1805,
+2185
+],
+"owners": [],
+"notes": [
+"Giao long tộc trong thâm uyên, cấp tám chín, đi săn tu sĩ Kết Đan họ Lệ · vây công trọng thương Nguyên Anh",
+"Chỉ nhắc làm ví dụ bị Huyết Đường Lang cắn nuốt.",
+"Giao Long tộc là sinh tử đại địch của Chân Ma tộc.",
+"Đa số sinh linh trên Chân Long đảo."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00052",
+"etype": "creature",
+"name": "Cửu Khúc Linh Sâm",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+592,
+619,
+1194,
+2026
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Thiên địa linh vật có hóa thân bạch thỏ (nhắc lại)",
+"Linh vật hóa thân bạch thỏ, bị lấy tham dịch luyện đan, nhờ lục dịch hồi phục nguyên khí. · lấy tham dịch liên tục",
+"Linh vật hoá thành bạch thỏ mắt đỏ, sống trong dược viện Hàn Lập mấy trăm năm, ngủ cạnh Huyền Thiên Tiên Đằng.",
+"Dược linh của Hàn Lập, biến ảo thành Khúc Nhi. · ký phụ chi tiên linh khu, truyền âm"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "ckind",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00054",
+"etype": "creature",
+"name": "Ngân sí dạ xoa",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+951,
+958,
+963,
+970
+],
+"owners": [],
+"notes": [
+"Luyện thi cấp gần kim thân nguyệt thi, ngang tu sĩ Nguyên Anh hậu kỳ; lông xanh, mặt như khỉ vượn, răng nanh dài, mắt bạc không tròng, sau lưng mọc đôi cánh bạc; biết nói tiếng người, ăn thịt đại hán họ Nguyên. · bay bằn",
+"Quái vật ẩn trong Âm Dương quật, bị truyền tống cùng nhóm Hàn Lập; phá vòng giam cầm rồi phong độn trốn đi, lấy theo tinh hóa phi châm và nuốt nguyên anh hắc y mỹ phụ. · sát hồn ti hút linh lực, phong độn, thần thông trê",
+"Quái vật đầy lông, lưng có đôi cánh bạc, mang thi khí, linh trí rất cao, bám theo Diệp gia; Hàn Lập từng giao đấu với nó, theo Hàn Lập là Nguyên Anh hậu kỳ và trong người có cấm chế. · Phong độn thuật mượn gió ẩn hình, q",
+"Vốn là tu sĩ nhân loại tu luyện thân thể thành linh, cánh bạc; bị phong trong Khốn Linh trận, muốn đoạt bổn mệnh bài để rời núi và hấp thụ âm nguyệt tinh hoa tiến hóa thành kim thân nguyệt thi. · ẩn nặc thuật cao minh nh"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00055",
+"etype": "creature",
+"name": "Thạch khôi lỗi",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+968,
+995,
+1894,
+2078
+],
+"owners": [
+"Lũng gia lão tổ",
+"Ỷ Thiên thành"
+],
+"notes": [
+"Khôi lỗi bằng đá hình tẩu thú phi cầm (có thạch hổ khôi lỗi) tuôn ra từ các hành lang trong cự điện, do thiên điện điều khiển. · Thân cứng rắn, phun pháp thuật đơn giản",
+"Khôi lỗi bạch ngọc trong đại trận ở tầng tám trấn ma tháp, tự hồi phục nhờ pháp trận; cầm kim nhận có thần thông diệt ma. · tự ngưng tụ lại, đao khí diệt ma",
+"Lầu các Ỷ Thiên thành hóa thành khôi lỗi đá khổng lồ, chỉ công kích một lần. · ném băng mâu",
+"Hai cự thạch khôi lỗi thượng cổ cao mười trượng, phù văn vàng, bốn tay, tàn phá; dùng được một lần sau hơn mười ngày tế luyện. · đánh quang cầu xanh, tạo tinh thuẫn bạc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00056",
+"etype": "creature",
+"name": "Hỏa Điểu bạc",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+1309,
+2034,
+2285,
+2361
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hoả điểu ngân sắc Hàn Lập phun từ miệng, to bằng nắm tay, nuốt ngân châu rồi chui xuống đất.",
+"Phệ Linh Thiên Hỏa hóa thành chim lửa bạc lớn gần trượng, đã có linh tính. · Thiêu Hấp Ma Nghĩ nhưng bị hút linh lực",
+"Con chim lửa bạc của Hàn Lập, lớn vài chục trượng, uể oải sau trận chiến · nuốt khổng tước, lửa bạc",
+"Chim lửa bạc dài vài chục trượng do quả cầu lửa của Cự Viên hóa thành · Linh diễm thiêu hủy bảo vật, giam cầm hư không"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00057",
+"etype": "creature",
+"name": "Quái Nga",
+"type": "khác",
+"n_batches": 4,
+"generic": false,
+"chapters": [
+1487,
+1491,
+1554,
+1651
+],
+"owners": [],
+"notes": [
+"Quái vật phi nga hai cánh trăm trượng, đầu sư tử trên, đầu cự mãng xanh dưới, hai tinh hồn, cấp Luyện Hư hậu kỳ; bị Hàn Lập giết. · tiếng rống làm máu sôi, sóng dao động vô hình, bất tử chi thân, biến thân, khiên thủy ti",
+"Quái vật bị Hàn Lập giết trước lô; tiếng rống làm tu sĩ nổ tung, yêu lực sánh thượng tộc cửu giai. · tiếng rống làm sôi máu huyết, kiếm quang bẻ cong không gian",
+"Vật kháng độc mạnh được nhắc lại, thân thể từng được Hàn Lập luyện thành tiểu thuẫn · kháng độc",
+"Loài quái nga có hai cánh, Hàn Lập từng dùng cánh luyện phi đao ở hải ngoại (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00060",
+"etype": "creature",
+"name": "phi xà",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+189,
+952,
+2072
+],
+"owners": [
+"hắc y mỹ phụ",
+"Lão giả Ma tộc dẫn đầu",
+"Chung Ngô"
+],
+"notes": [
+"Hai con rắn xanh biếc có hắc văn, giả như vật chết, mở cánh trong suốt, tốc độ ngang La yên bộ · bay, tốc độ cao",
+"Đàn rắn bay dài khoảng một thước, đầu có mào, toàn thân đỏ, phun lửa; bị ngân quang ảo thuật xóa sạch. · phun lửa tạo biển lửa",
+"Cự xà bay của lão giả Ma tộc, co nhỏ thành tiểu xà. · bay"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00061",
+"etype": "creature",
+"name": "huyết quỷ",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+258,
+745,
+1926
+],
+"owners": [
+"Quỷ Linh Môn",
+"Vương Thiền",
+"Huyết Quang thánh tổ"
+],
+"notes": [
+"Quái vật đỏ máu có sừng ngắn, đuôi nhọn, mắt đỏ, sinh ra từ Huyết Vân · sinh liên tục, khoảng ba mươi con",
+"Ác quỷ đỏ cao hơn mười trượng, sừng cong, đuôi ngựa, nanh nhọn, sinh ra từ huyết tế của Vạn hồn đại trận. · Hồi phục tức thì, đánh trúng chân thạch nhân",
+"Tám huyết quỷ trần truồng đầu mọc sừng từ bát quỷ hoàn, mắt xanh, móng sắc, phun huyết vụ. · huyết vụ, trảo"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00062",
+"etype": "creature",
+"name": "Bạch tri thù",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+264,
+265,
+368
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Nhện trắng trong suốt lớn mấy trượng canh truyền tống trận · chịu pháp khí, phun dịch thành mạng nhện",
+"Nhện trong suốt cấp bốn ở hang động; sau khi thoát túi hóa đỏ máu phát cuồng. · mạng nhện bền, móng vuốt sắc, phun chất lỏng trắng",
+"Một đôi được Hàn Lập nuôi trong mật thất động phủ"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00063",
+"etype": "creature",
+"name": "Huyễn Diễm Nga",
+"type": "linh trùng",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+504,
+1236,
+1241
+],
+"owners": [
+"Hoàn Thương Kì",
+"Nghê tiền bối"
+],
+"notes": [
+"Trùng có cánh, hạng 17 bảng kỳ trùng, hình thái tiến hóa của Kim Ti Tằm (chỉ được nhắc đến) · trời sinh biến ảo",
+"Bướm lớn rực rỡ (Huyễn Diễm Phi Nga) do Yêu tộc nuôi; phân thân có thể hóa vô hình, tự bạo thành hôi ti huyễn thuật để nghe lén. · phân thân, huyễn thuật, vô hình",
+"Con bướm/phi nga phát quang đậu trên vai Hoàn Thương Kì; từng nghe trộm ở Lạc Dương. Cũng được viết là Huyền Diễm Nga. · nghe trộm; vỗ cánh phát hào quang, hóa lớn hơn trượng"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00064",
+"etype": "creature",
+"name": "cự quy",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+506,
+1210,
+1338
+],
+"owners": [
+"Thiên Đông Thương Hào"
+],
+"notes": [
+"Rùa khổng lồ gần ngàn trượng, mai đen, đầu như giao long xanh, đuôi bạc; yêu thú cấp bảy độ Hóa Hình Lôi Kiếp để lên cấp tám. · gây sóng gió, chịu lôi kiếp",
+"Rùa khổng lồ cao bốn năm trượng, kéo thùng xe; khi bị tấn công rụt đầu chân làm vật cản phòng thủ. · chở hàng, làm tường phòng ngự",
+"Hơn nghìn cự quy nghỉ trên bờ cát biển đỏ, to nhỏ khác nhau"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00065",
+"etype": "creature",
+"name": "Lưu Ly thú",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+510,
+513,
+1590
+],
+"owners": [],
+"notes": [
+"Hải thú cấp sáu trắng trong suốt dài hơn mười trượng, thích Tam sắc tảo; da dùng luyện hộ giáp. · trường ti trắng sữa, tinh cầu trắng",
+"Yêu thú Hàn Lập giết bằng trận pháp trước ba tu sĩ",
+"Tiểu thú vài thước toả quầng sáng nhiều màu, phá được Thái Nhất Hoá Thanh Phù, đầu lĩnh ma thú mai phục lối ra. · quầng sáng lưu ly phá ẩn thân"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00066",
+"etype": "creature",
+"name": "Đế Hồn Thú",
+"type": "linh thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+552,
+649,
+795
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Thú của thiếu chủ Thanh Dương Môn, tế luyện mới được một nửa, có thể phệ hồn thôn quỷ · phệ hồn thôn quỷ",
+"Linh vật do người luyện chế của Hàn Lập, yếu hơn Mộc Linh Anh (chỉ được nhắc đến).",
+"Tiểu hầu đen cỡ một tấc, biến dị đại hung thú."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00067",
+"etype": "creature",
+"name": "đồng giáp luyện thi",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+737,
+747,
+1174
+],
+"owners": [
+"Âm La Tông"
+],
+"notes": [
+"Thi binh luyện chế của Âm La Tông, dễ luyện; Mộ Lan đòi mang theo thả ra lúc mấu chốt.",
+"Luyện thi của Mộ Lan/Âm La Tông, bị Đề Hồn Thú tiêu diệt gần hết.",
+"Luyện thi của Âm La Tông, hơn một ngàn con được dùng vây giết người Huyết Cốt Môn, thu vào bao da đen. · thi khí, cắn nuốt tu sĩ"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00068",
+"etype": "creature",
+"name": "Ngân giao (Thất long thung)",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+752,
+1554,
+1572
+],
+"owners": [
+"nam tử họ Khuê",
+"Hắc bào nhân"
+],
+"notes": [
+"Bảy con giao long bạc hiện trên bảy cột sáng của Thất long thung. · phun ngân quang phá phòng hộ",
+"Hình thái giao long bạc của nam tử họ Khuê, phun Huyết hồng châu · thuấn di, huyết quang nuốt người",
+"Giao long bạc mà nam tử họ Khuê ký sinh; hóa thân ba hình, có thể thoát thân giao thành Chân long sau hơn vạn năm."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00069",
+"etype": "creature",
+"name": "Cự Mãng ba đầu",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+776,
+1461,
+2299
+],
+"owners": [
+"Tam Toàn đạo nhân"
+],
+"notes": [
+"Cự mãng đen dài năm sáu mươi trượng, ẩn trong sương mù, ba đầu, bị ba người giết; được cho là xà thú biến dị chứ không phải tam thủ ô xà chính hiệu. · phun yêu vụ, hút mạnh, lớp thanh quang hộ thể, nuốt pháp bảo, phun qu",
+"Mãng xà ba đầu, một trong tứ yêu, hay nịnh hót.",
+"Dạng thật của Tam Toàn đạo nhân, ba đầu xanh vàng hồng. · hút nuốt"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00071",
+"etype": "creature",
+"name": "thi lang",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+949,
+954,
+958
+],
+"owners": [
+"Ngân Sí Dạ Xoa"
+],
+"notes": [
+"Quỷ vật sói lông xanh biến dị, cao ba trượng, phun thi hỏa xanh có thể hòa tan băng; bị phi châm Hàn Lập đâm xuyên rồi chạy. Một con cùng loại ở cạnh Ngân sí dạ xoa. · thi hỏa xanh, bắn lục mang từ lông",
+"Cự lang luyện thi, có thể hóa hình người đầu sói lục sắc thu nhỏ; sợ Đề Hồn thú; nuốt viên châu của Dạ Xoa để tăng thi khí. · phun thi hỏa, độn tốc cực nhanh, thổ độn cùng chủ",
+"Bị truyền tống cạnh Hàn Lập, bị Ích Tà Thần lôi đánh trọng thương rồi bị Đề Hồn thú hút sạch thi khí, chết."
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "ckind",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00076",
+"etype": "creature",
+"name": "Sa Trùng Thú",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1212,
+1222,
+1225
+],
+"owners": [
+"cung trang thiếu phụ"
+],
+"notes": [
+"Cự trùng màu vàng cao khoảng một trượng, đầu dẹp, miệng lớn, hai xúc tu bên mép, da dày; sống thành đàn ở Thanh La Sa Mạc. · đi trong bụi cát, cắn xé",
+"Côn trùng hơn trượng, mắt đỏ tươi, từ Thanh La Sa Mạc kéo đến cuốn theo hoàng sắc trần vụ.",
+"Dài bốn năm trượng, thuộc hạ của cung trang thiếu phụ; bị Hàn Lập giết. · phun lục dịch độc ăn mòn"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00079",
+"etype": "creature",
+"name": "Hỏa Phượng",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1311,
+2276,
+2433
+],
+"owners": [
+"Mạc Giản Ly",
+"hồng bào phụ nhân",
+"Du tiên tử"
+],
+"notes": [
+"Hình thái hóa thân của thiếu phụ, bốc yêu diễm đen. · thiêu vũ khí thành tro",
+"Cách gọi khác của Hỏa Điểu của Mạc Giản Ly.",
+"Phượng lửa đỏ đậm lớn do hồng bào phụ nhân hóa thành. · biển lửa"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00080",
+"etype": "creature",
+"name": "Ngũ Trảo Kim Long",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1311,
+2088,
+2414
+],
+"owners": [
+"Lũng Đông",
+"lão già nắm gậy vàng",
+"Lũng gia lão tổ"
+],
+"notes": [
+"Hư ảnh rồng vàng hiện trên chiến giáp Lũng Đông rồi nhập vào người hắn. · tăng độn tốc, hóa huyết vũ vật cản",
+"Dạng biến thân của Lũng gia lão tổ, dài hơn mười trượng, vảy vàng, phun kim châu.",
+"Hư ảnh Chân Long hóa từ gậy vàng của lão già, bị màn gió vàng làm tan."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00081",
+"etype": "creature",
+"name": "Kim Tủy Tinh Trùng",
+"type": "linh trùng",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1341,
+1342,
+1464
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Kỳ vật nửa tinh nửa trùng sống sâu dưới đất trong khoáng thạch, bị bắt thì hóa thành tinh thạch",
+"Tiểu trùng trắng sữa dài hai tấc, ngưng trong tinh thể, nhả kim dịch; thánh dược luyện thể. · kim tủy dùng luyện thể, làm chủ dược đan tăng đạo hạnh, ngưng luyện pháp tướng",
+"Linh trùng cần phối cùng Viêm Kim Tinh để ngưng luyện thực thể pháp tướng."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00082",
+"etype": "creature",
+"name": "huyết khôi lỗi",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1388,
+1435,
+1438
+],
+"owners": [
+"Địa Huyết lão quái",
+"Địa Huyết"
+],
+"notes": [
+"Phân thân khôi lỗi của Địa Huyết, huyết hồng tiểu nhân mặc hồng sắc chiến giáp, thực lực Linh Suất Sơ Kỳ. · huyết sắc quang trụ, huyết đao, huyết sí thuấn di, tụ máu tái sinh",
+"Hai bóng huyết khôi lỗi tế luyện, bị lôi chùy xuyên tan.",
+"Khôi lỗi máu cực mạnh (ngang Hợp Thể kỳ), thuấn di, trảo mang, huyết diễm; xuất hiện đòi bắt Hàn Lập rồi bị nhốt bởi Cửu Cung Thiên Càn Phù. Không rõ có phải tử huyết khôi lỗi. · thuấn di, huyết trảo, huyết diễm, quang c"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00083",
+"etype": "creature",
+"name": "huyết giao",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1389,
+1392,
+2155
+],
+"owners": [
+"Mộc Thanh (chủ nhân)",
+"Mộc Thanh",
+"Huyết mao cự nhân"
+],
+"notes": [
+"Thủ hạ của Mộc Thanh, cao giai Linh Suất Kỳ, dùng tìm huyết thực. · thiên cương huyết lôi",
+"Giao long sắc đỏ, Luyện Hư hậu kỳ, hóa người thành nho sinh; Huyết độc là huyết giao này. Hàn Lập từng giết một huyết giao hóa hình ở Loạn Tinh Hải. · Huyết Hà minh châm, Thiên Cương Huyết Lôi, huyết độn",
+"Giao long máu do Huyết Kha Vô Lượng Ma Công tạo, hơn mười con, tái tạo liên tục. · tấn công, tái ngưng tụ từ huyết khí"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00084",
+"etype": "creature",
+"name": "Hải thú",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": true,
+"chapters": [
+1497,
+2380,
+2389
+],
+"owners": [],
+"notes": [
+"Hải thú ở hải ngoại mà Hàn Lập từng chém (được nhắc đến).",
+"Thú biển mạnh hơn Hoang thú trên đất liền.",
+"Hai bầy Hải Thú cấp thấp cắn xé nhau ở biển Linh Giới rồi chạy khi khí tức khổng lồ bùng lên."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00085",
+"etype": "creature",
+"name": "Vũ giao",
+"type": "linh thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1500,
+1514,
+1562
+],
+"owners": [
+"Giác Xi tộc",
+"Giác Xi Tộc"
+],
+"notes": [
+"Giao có cánh của Giác Xi tộc, ngân sắc/kim sắc, dài hơn mười trượng, dùng để truy tìm; Hàn Lập giết hai con. · Cảm ứng tìm người, bay; cảnh giới Hóa Thần Kỳ",
+"Hàng trăm vũ giao trong đại quân Giác Xi tộc.",
+"Sinh vật của Giác Xi Tộc, được so sánh với vật trong tàn nhận (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00086",
+"etype": "creature",
+"name": "Thiên Ngoại Ma Đầu",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1519,
+1730,
+2175
+],
+"owners": [],
+"notes": [
+"Ma vật gần đạt chân linh, tự sinh ra chiến giáp (chủ cũ của Thiên Ngoại Ma Giáp, nhiều khả năng đã chết).",
+"Bị Đề Hồn Thú một kích diệt sát (chỉ được nhắc đến)",
+"Ảo ảnh quỷ trong các khối cầu đen từ mây kiếp, phát âm thanh làm thần thức hoảng hốt. · Làm thần thức hoảng hốt"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00087",
+"etype": "creature",
+"name": "Ngân Sắc Hỏa Điểu",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1524,
+1886,
+2073
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Chim lửa bạc do Hàn Lập phun ra, nuốt luồng bạch quang của quang vựng rồi trở vào người hắn. · hút bạch quang, làm quang vựng suy yếu",
+"Hỏa Điểu bạc dài hơn trượng, ngưng tụ từ ngân diễm đã thiêu Lực tôn giả, bay quanh đầu Hàn Lập. · hóa thành hỏa cầu khổng lồ lao vào ma nữ",
+"Chim lửa bạc từ ngân diễm của Hàn Lập. · phun ngân diễm, hỏa lãng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00088",
+"etype": "creature",
+"name": "Chi tiên",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1547,
+1583,
+1590
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Linh dược thông linh hóa nhân hình (Nhân hình Chi tiên), đả thương người rồi trốn vào Ma Kim Sơn Mạch; máu gọi là Linh tiên hồng. · độn thổ, độn mộc, Phù quang hóa ảnh, ẩn nặc thuật, xuyên Lôi Vân Đại Trận",
+"Linh vật hình người, mặt xanh biếc, tay chân là xúc tu tím, ôm chiến giáp vàng như khô mộc, toả dược hương; bị Hàn Lập bắt. · có thể thu nhỏ còn nửa thước",
+"Linh vật cùng loại biến hoá ma tiêu, dùng tu luyện thân ngoại hoá thân và ký phụ nguyên thần; tam ma tranh đoạt, nghi rơi vào ngoại lai nhân. · tu luyện thân ngoại hoá thân, ký phụ nguyên thần"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00089",
+"etype": "creature",
+"name": "Phệ Linh hoả điểu",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1584,
+1594,
+1661
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hoả điểu bạc của Hàn Lập, vừa thôn phệ Kim Ô chân hoả nên tiến hoá, to ba mươi trượng, ngân vũ như mũi tên và nuốt huyết diễm. · nuốt hoả diễm, phun bạch hà (Kim Ô chân hoả), ngân vũ",
+"Hoả điểu màu bạc, thân hiện của Phệ Linh Thiên Hoả, không phá được màn nước Ly Thuỷ Châu.",
+"Hoả điểu một trượng, phun ngân diễm · ngân diễm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00090",
+"etype": "creature",
+"name": "Oa oa",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1602,
+1660,
+1673
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Nhân vật được Hàn Lập dùng thần niệm dặn dò khi rời động phủ (không rõ loại).",
+"Khôi lỗi thông linh, hình ngân sắc cự mãng dài vài chục trượng, thượng tộc thất giai, mang hai dị bảo băng thuộc tính · chế trụ quái thú Luyện Hư trung giai, nuốt tinh hồn",
+"Hậu chước của Hàn Lập, hoá thành bạch y nữ tử cầm ngọc phiến và tà áo dài, phóng lam quang và bạch ti. · lam quang, bạch ti trói địch"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00091",
+"etype": "creature",
+"name": "ngân sắc hoả điểu",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1611,
+1652,
+1677
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Chim lửa bạc cao một thước do Hàn Lập hoá ra từ ngân diễm phun ra, dùng làm tan tường băng rồi thu về tay áo. · làm tan băng",
+"Chim lửa bạc do Phệ linh thiên hoả biến thành. · Hoả vũ làm quang hà cửa tán loạn",
+"Hoả điểu bạc do Hàn Lập triệu ra, thôn phệ kim quang Ám thú vương. · thôn phệ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00092",
+"etype": "creature",
+"name": "giao long xanh",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1784,
+2166,
+2410
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hư ảnh giao long trong thân Cự kiếm kim sắc của Hàn Lập.",
+"Giao long hóa từ cơn lốc xanh do thần thông Bách Mạch Luyện Bảo Quyết. · đánh vào cửa đá",
+"Hóa thân kiếm khí của Hàn Lập, phóng ngàn lưỡi kiếm xanh. · kiếm xanh cắt nát bàn tay"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00093",
+"etype": "creature",
+"name": "Tử Văn Phệ Kim Trùng",
+"type": "linh trùng",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1801,
+1926,
+2098
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Mười ba con còn lại sau khi cắn nuốt, bọ cánh cứng lưng kim quang vằn tử kim, bụng trong như hổ phách. · nuốt lôi, lửa đen, ngân hoa; thân cứng như tinh cương; liên thủ chế được Hợp Thể Trung kỳ",
+"Mười ba con bọ cánh cứng tím, phun tử ti xuyên thủng huyết lãng, chống lại phong nhận. · phun tử ti, cánh giáp cứng, quấn lấy địch",
+"Hơn mười con Phệ Kim Trùng loại Tử Văn, được thả cùng Khúc Nhi xuống hồ."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00094",
+"etype": "creature",
+"name": "Già Luân Chiến Ma",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1894,
+1904,
+1909
+],
+"owners": [
+"Ma tộc"
+],
+"notes": [
+"Đoàn chiến ma tinh nhuệ của Ma tộc, đứng sau ma kỵ.",
+"Ma vật hung sát của Ma tộc, tu sĩ phổ thông khó chống. · hung sát",
+"Ma tộc cao cấp ba đầu sáu tay, tu vi thấp nhất Hóa Thần, ẩn thân hóa ma thú cấp thấp rồi công thành. · phun hỏa cầu phong nhận, dùng cự chùy"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00095",
+"etype": "creature",
+"name": "Vạn Tượng Ma Kỵ",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1894,
+1904,
+1909
+],
+"owners": [
+"Ma tộc"
+],
+"notes": [
+"Ma tộc kỵ sĩ cưỡi ma thú, cỡ vạn trượng, giáp đen chống pháp khí; còn gọi vạn trượng ma kỵ. · chém hắc sắc nhận mang, phù trận",
+"Kỵ sĩ Ma tộc mặc giáp cưỡi ma thú, tạo pháp trận khi tiến công (đoạn 1904 còn gọi Vạn Trượng ma kỵ).",
+"Ma thú làm tọa kỵ của Ma tộc trong đội quân ma hoá."
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00097",
+"etype": "creature",
+"name": "Hợp Tức thú",
+"type": "linh thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1909,
+1915,
+1918
+],
+"owners": [
+"phe Nhân tộc",
+"Lâm Loan",
+"Lâm Loan tiên tử (khống chế bằng huyết phù)"
+],
+"notes": [
+"Cự thú đầu dê thân gấu cánh dơi, lông xanh biếc, dài nghìn trượng, một trong tứ đại hung thú (cũng gọi là một trong thập đại mãnh thú), bị phong ấn nhiều năm, nguyên khí đại thương; bị Lâm Loan tiên tử khống chế bằng huy",
+"Cự thú đầu dê thân gấu có cánh dơi, khu sử quái phong, được Lâm Loan điều khiển bằng huyết phù; bị bảo tháp thu. · quái phong, cuồng phong, vân vụ vàng",
+"Linh thú trợ giúp Nhân tộc Hợp thể, một con bị hóa thân Huyết Quang bắt bằng bảo vật."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00099",
+"etype": "creature",
+"name": "Hoàng Lương thạch linh",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+1933,
+1936,
+1962
+],
+"owners": [],
+"notes": [
+"Hình giống cóc, ba mắt (một mắt đỏ giữa đầu), da vàng; lớn bằng con nghé sau hấp thu sấm. · ảo thuật, yêu hỏa vàng, cự hoa nuốt lôi, chuyển hóa lôi điện",
+"Linh vật hình thiềm thừ kim sắc, ba mắt, sống trong địa hỏa hàng vạn năm; bị Hắc Vũ bắt · ảo thuật Hoàng Tuyền địa hỏa, Âm Hàn yêu hỏa, bản mệnh yêu đan, tự bạo",
+"Thiên địa linh vật được Thánh đảo muốn dùng, đã bị bắt rồi biến mất (chỉ được nhắc đến)"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00100",
+"etype": "creature",
+"name": "Ngũ Sắc Thải Phượng",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+2033,
+2074,
+2103
+],
+"owners": [
+"vũ y thiếu nữ",
+"Vũ y thiếu nữ",
+"Hàn Lập"
+],
+"notes": [
+"Hư ảnh phượng ngũ sắc lớn hơn chục trượng do Vũ y thiếu nữ huyễn hóa. · Ẩn vào hư không",
+"Hình thái biến thân của vũ y thiếu nữ. · ngũ sắc hà quang",
+"Biến thân của Hàn Lập dài hơn một trượng · phá hư không"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Ma giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00101",
+"etype": "creature",
+"name": "ma thú kéo xe",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+2040,
+2110,
+2120
+],
+"owners": [
+"Bạch gia",
+"Tử Linh"
+],
+"notes": [
+"Ma thú tựa lộc tựa mã kéo thú xe Bạch gia.",
+"Ma thú kéo thú xa ở Lam Bộc thành (không có tên riêng).",
+"Ma thú da đen như mực hình giống trâu kéo xe của Tử Linh."
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Ma giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00105",
+"etype": "creature",
+"name": "chim lửa bạc",
+"type": "khác",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+2154,
+2161,
+2277
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Chim bạc to mười trượng biến từ ngọn lửa bạc của Hàn Lập, nuốt cột lửa đen. · nuốt Diêm Đô Ma Viêm",
+"Chim lửa lông sáng đôi cánh lửa bạc từ Hàn Lập.",
+"Chim lửa bạc lớn ngang Tử Sắc Khổng Tước, cũng gọi Phệ Linh Hỏa Điểu, không phải thân thật. · lửa bạc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00106",
+"etype": "creature",
+"name": "Ngụy Phệ Kim Trùng Vương",
+"type": "linh trùng",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+2198,
+2203,
+2241
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ba con trùng vàng gần một trượng, hoa văn tím; sức so với Hợp Thể Hậu Kỳ, thân gần như không thể phá hủy; tốc độ nhanh hơn trước. · đuổi giết Hắc Kiêu Vương",
+"Bọ cánh cứng vàng lớn, ba con, Hàn Lập thả đuổi giết Hắc Kiêu Vương · nuốt gần nửa cơ thể Hắc Kiêu Vương",
+"Ba con vàng, vằn tím, đang cắn xé nhau sau khi nuốt tinh hạch để tiến hóa · cắn nuốt"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00107",
+"etype": "creature",
+"name": "Xa Khấp Tử",
+"type": "yêu thú",
+"n_batches": 3,
+"generic": false,
+"chapters": [
+2271,
+2289,
+2294
+],
+"owners": [],
+"notes": [
+"Hung vật thượng cổ Tu La giới, một trong mười hung thú, thành hình từ nghiệt khí hàng tỷ sinh linh, đầu cóc thân bọ cạp, đôi cánh có mặt người · độc khí, nhiếp hồn thuật, hóa sương, độn đất",
+"(chỉ được nhắc đến) Thượng Cổ hung thú trong giới này, Mạc Giản Ly từng suýt rơi vào tay nó",
+"Mãnh thú giảo hoạt, bỏ sào huyệt chạy sau một lần giao thủ với Huyết Nhiên và Hắc Lân"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00109",
+"etype": "creature",
+"name": "Song thủ vụ",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+135,
+244
+],
+"owners": [
+"Yến Vũ, Yến Linh (cưỡi)",
+"Yến gia ở Cô vũ sơn"
+],
+"notes": [
+"Quái điểu hai đầu bốn mắt, lớn bằng trâu nhỏ, lông xám dài, móng như liêm đao · bay",
+"Quái ưng hai đầu lớn, Hàn Lập từng gặp ở Thái Nam hội"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00110",
+"etype": "creature",
+"name": "Ngân giáp giác mãng",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+171,
+209
+],
+"owners": [
+"Lý sư tổ",
+"Lý Hóa Nguyên"
+],
+"notes": [
+"Rắn bạc dài hơn hai mươi trượng, có sừng đen, được nói là Trúc Cơ trung kỳ · bay nhanh hơn ngự khí, hai ngày tới nơi",
+"Mãng thú của Lý sư tổ, chở mọi người về Hoàng phong cốc"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00111",
+"etype": "creature",
+"name": "Huyết Tuyến Giao",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+173,
+208
+],
+"owners": [],
+"notes": [
+"Giao khó bắt, chỉ được nhắc qua nội đan làm vật cược",
+"Giao thú có nội đan bị làm tiền cược (chỉ được nhắc qua nội đan)"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00112",
+"etype": "creature",
+"name": "Hỏa Nha",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+219,
+1077
+],
+"owners": [
+"Hàn Lập",
+"gia tộc Từ lão"
+],
+"notes": [
+"Con chim nhà họ Từ ngẫu nhiên có được, phun yêu hỏa · yêu hỏa dùng luyện khí",
+"Hơn một ngàn con quạ lửa Hàn Lập dùng tấn công."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00113",
+"etype": "creature",
+"name": "Phi thiên ngô công",
+"type": "linh trùng",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+262,
+646
+],
+"owners": [
+"Liễu Ngọc",
+"Lữ Thiên Mông"
+],
+"notes": [
+"Rết sọc vàng đen có cánh xanh, bị ngân ti chém nát · phun độc khí xanh",
+"Cách gọi dân gian của rết bay ấu trùng Lục Dực Sương Công của Liễu Ngọc. · phun băng sương"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00114",
+"etype": "creature",
+"name": "Bọ ngựa",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+336,
+349
+],
+"owners": [
+"Hàn Lập (tài liệu)",
+"tu sĩ Ngự Linh tông (Khúc Hồn), chưa thuần phục sau khi mất thân thể"
+],
+"notes": [
+"bọ ngựa khổng lồ cao khoảng một trượng, màu xám đen, mắt lục quang, có cánh; ngọc giản gọi là Kim bối yêu lang, hạng 73; bị Hàn Lập giết ở ch.340 · hai chi trước như khảm đao chém đôi Bạch Lân thuẫn, bay nhanh hơn Thần P",
+"Bọ ngựa lớn, yêu thú cấp bốn đỉnh giai; tài liệu bị hủy hoàn toàn khi luyện khí."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00115",
+"etype": "creature",
+"name": "Bạch tri chu",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+341,
+349
+],
+"owners": [
+"Hàn Lập (tài liệu)",
+"Hàn Lập"
+],
+"notes": [
+"hai con nhện con nở từ trứng, to bằng nắm tay, trong suốt, Luyện Khí tầng ba bốn; ngọc giản gọi là Huyết Ngọc tri chu",
+"Nhện yêu thú cấp bốn, tài liệu chân và vỏ ngoài dùng luyện khí."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00116",
+"etype": "creature",
+"name": "Yêu thi",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+401,
+466
+],
+"owners": [
+"Cực Âm lão tổ",
+"Cực Âm tổ sư"
+],
+"notes": [
+"Luyện thi xanh biếc mặc giáp sắt đen do Cực Âm luyện, nhanh, chống pháp bảo thông thường · dịch chuyển nhanh, móng tay hắc mang, hắc khí, hồi phục",
+"Xác thi cao lớn, tanh hôi, toàn thân thiết giáp, do Cực Âm luyện. · ẩn thân và canh lối vào"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00117",
+"etype": "creature",
+"name": "Hắc mãng một sừng",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+419,
+1741
+],
+"owners": [
+"lão phụ nhân",
+"Tiêu Sá"
+],
+"notes": [
+"Hai con mãng hắc khí một sừng do Tiêu Sá hóa ra, nuốt hỏa điểu. · thôn phệ",
+"Hắc mãng hóa từ ô quang của lão phụ, phun hoa sen đen hộ thân. · phun hoa sen đen"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00118",
+"etype": "creature",
+"name": "Quỷ Dạ Xoa",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+430,
+431
+],
+"owners": [],
+"notes": [
+"Cương thi lông xanh có sừng, cầm bạch cốt đoản xoa phun quỷ hoả · không sợ Đề Hồn do có thân thể",
+"Loại quỷ trong quỷ vụ."
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00119",
+"etype": "creature",
+"name": "Thiết Hỏa Kiến",
+"type": "linh trùng",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+448,
+452
+],
+"owners": [
+"cấm chế Tinh Cung"
+],
+"notes": [
+"Kiến bay xếp thứ 37 trên kỳ trùng bảng, sống ở nơi nóng có quặng đồng sắt, nay gần tuyệt tích. · phun lửa đen, biến hình tập thể thành trường mâu hoặc kiếm, chống đao thương, sợ thủy và băng pháp thuật; không thể nhận ch",
+"Kiến bay đen, không sợ pháp bảo, phun hắc hỏa; ăn khoáng thạch tạo Luyện tinh; có kiến chúa theo Hàn Lập. · phun hỗn hợp hắc hỏa, kết thành hình người khổng lồ"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00120",
+"etype": "creature",
+"name": "Hàn Giao",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+465,
+466
+],
+"owners": [
+"Phong Bà Tử (mượn cho Vạn Thiên Minh)",
+"Vạn Thiên Minh"
+],
+"notes": [
+"Tiểu giao trắng dài mấy trượng. · chặn kim quang của Man Hồ Tử",
+"Bạch giao phun hàn khí trắng. · phun hàn khí"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00121",
+"etype": "creature",
+"name": "Ly Quy",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+465,
+466
+],
+"owners": [
+"Thiên Duyên Tử (mượn cho Thiên Ngộ Tử)",
+"Thiên Ngộ Tử"
+],
+"notes": [
+"Rùa lớn trong suốt. · chặn kim quang",
+"Cự quy mắt nhỏ xanh biếc phun hàn khí. · phun hàn khí thành sóng, phòng ngự"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00122",
+"etype": "creature",
+"name": "Thanh Cức Điểu",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+465,
+466
+],
+"owners": [
+"Thanh Dịch cư sĩ"
+],
+"notes": [
+"Linh thú của Thanh Dịch cư sĩ, dùng giữ chân Hàn Giao và Ly Quy.",
+"Linh điểu to bằng nắm tay, mỏ sắc cánh cứng, phun lửa xanh. · bầy hơn trăm con, hợp thành cột lửa xanh"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00123",
+"etype": "creature",
+"name": "Lôi Bằng điểu",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+531,
+533
+],
+"owners": [],
+"notes": [
+"Chim cực nhanh, Phong Hi tìm được bộ xương của một con thượng cổ (chỉ được nhắc đến). · phi độn lôi tốc, lôi quang điện hỏa",
+"Hoang dã kỳ điểu, tốc độ ngạo thị thiên hạ, đã chết (chỉ còn cốt sí). · lôi thuộc tính, tốc độ"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00124",
+"etype": "creature",
+"name": "Âm thú",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+565,
+568
+],
+"owners": [],
+"notes": [
+"Yêu thú nơi âm minh, thường tấn công thôn và người ngoài.",
+"Thú sinh ra từ âm khí, thích giết người, giết không hết, đa số có độc; đôi khi có thú tinh trong đầu."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00125",
+"etype": "creature",
+"name": "Hỏa Lân thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+565,
+570
+],
+"owners": [],
+"notes": [
+"Quái thú dài vài trượng, vảy đỏ sậm, răng nhọn.",
+"Yêu thú nhỏ yếu bị thôn dân giết dọc đường, cho một thú tinh nhỏ."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00126",
+"etype": "creature",
+"name": "Mộc Linh Anh",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+631,
+643
+],
+"owners": [
+"Hàn Lập (bắt được)",
+"Ngự Linh Tông"
+],
+"notes": [
+"Linh anh hung hãn hình tiểu nhân lục sắc, có thể cắn nuốt tinh hồn tu sĩ cấp thấp · phân liệt tái hợp, chiếm thân",
+"Linh Anh hệ mộc do Ngự Linh Tông luyện chế, hình yêu anh màu lục, hung hãn, từng tự sinh thần trí; đang bị Hàn Lập giam. · dung hợp với tu sĩ hệ mộc để thay Nguyên Anh; từng cắn nuốt nguyên anh"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00127",
+"etype": "creature",
+"name": "Cự Vượn Khôi Lỗi",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+659,
+1340
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Khôi lỗi cự vượn trong Túi trữ vật của Hàn Lập, kém xa khôi lỗi thú của Thiên Tinh.",
+"Khôi lỗi hình cự vượn, Nguyên Anh thứ hai có thể nhập vào"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00128",
+"etype": "creature",
+"name": "Tam Sắc Phệ Kim Trùng",
+"type": "linh trùng",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+671,
+911
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Đàn trùng nuôi trong túi linh thú, hóa trùng vân, giáp trùng hoặc trùng tráo. · tạo giáp, trùng tráo chống băng tinh",
+"Giáp trùng của Hàn Lập, hơn mười con được giấu trong viên cầu giả làm cổ bảo. · Cắn xé, tấn công bất ngờ"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00130",
+"etype": "creature",
+"name": "Hỏa Thiềm cổ thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+706,
+769
+],
+"owners": [],
+"notes": [
+"Cổ thú sống vạn năm trong Trụy Ma Cốc, hang gần di hài cổ tu sĩ. · Thiên Lân Yêu Hỏa, hỏa độc",
+"Cổ thú trông coi di hài tu sĩ thượng cổ trong Trụy Ma Cốc. · nội đan hữu ích cho Hàn Lập và Nam Cung Uyển"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00131",
+"etype": "creature",
+"name": "Thiên Hổ Thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+739,
+741
+],
+"owners": [
+"Điền Chung"
+],
+"notes": [
+"Đầu hổ mình ưng phủ lông vũ, phi hành quý hiếm ở thảo nguyên Mộ Lan; hai con ở Kết Đan Hậu Kỳ · pháp thuật thổ và phong, thuấn di",
+"Hai con thuấn di, bám Hàn Lập, bị giết. · thuấn di, quang đạn, yêu đan vàng"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00132",
+"etype": "creature",
+"name": "Khôi lỗi ác quỷ",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+770,
+780
+],
+"owners": [
+"Thiên Tinh chân nhân",
+"đạo sĩ áo bào tro"
+],
+"notes": [
+"Hai thượng cổ khôi lỗi cao hai trượng sánh Nguyên Anh, của đạo sĩ áo bào tro. · thu nhỏ vào tay áo",
+"Hai khôi lỗi ác quỷ thời thượng cổ luyện từ Hồn Thạch, thực lực Nguyên Anh Sơ Kỳ."
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00133",
+"etype": "creature",
+"name": "thiên lý ly",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+776,
+788
+],
+"owners": [
+"Nam Lũng Hầu"
+],
+"notes": [
+"Chim vàng kim của Nam Lũng Hầu dùng thử sương mù, bị nuốt. · bay ngàn dặm, tìm linh dược",
+"Chim nhỏ màu vàng kim do Nam Lũng Hầu thuần dưỡng, dùng để dò tìm. · tìm kiếm tung tích trong vài chục dặm"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00134",
+"etype": "creature",
+"name": "cự quy khôi lỗi",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+812,
+816
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hơn chục con Khôi Lỗi rùa lớn của Hàn Lập · băng trùy, quang trụ băng thuộc tính, hàn khí",
+"Rùa khôi lỗi phun băng trùy và quang trụ lam sắc. · phun quang trụ băng hàn, băng trùy"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khôi lỗi"
+}
+},
+{
+"id": "x00135",
+"etype": "creature",
+"name": "Hạo Dương Điểu",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+826,
+898
+],
+"owners": [
+"Nhạc Dương cung"
+],
+"notes": [
+"Loài chim; nữ tu ở Nhạc Dương cung từng nuôi một con (chỉ được nhắc đến)",
+"Linh cầm hỏa của Nhạc Dương cung, có lông đuôi hỏa linh; cũng ghi Hạo Thiên điểu do bản dịch · hỏa cầu, lông đỏ hóa hồng quang"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00136",
+"etype": "creature",
+"name": "viên thứu",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+850,
+852
+],
+"owners": [],
+"notes": [
+"Yêu cầm nhị cấp, đầu vượn thân chim, cánh dài hơn hai trượng, có cánh tay vượn; thù dai, hiếm gặp trên thảo nguyên · móng vỡ đá tan vàng, tiếng rú mê hoặc linh hồn",
+"Yêu cầm dạng vượn có cánh bị đánh chết, xương cánh móng được bộ lạc chia."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00137",
+"etype": "creature",
+"name": "Ô phượng",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+894,
+934
+],
+"owners": [
+"Khô Trúc lão nhân",
+"một tiền bối hải ngoại"
+],
+"notes": [
+"Linh cầm hỏa thuộc tính, một nhánh của hỏa phượng, huyết mạch thượng cổ; có người hải ngoại thuần dưỡng; bị quận chúa nhổ trộm lông đuôi",
+"Thượng cổ linh cầm được Khô Trúc đảo nuôi, hiện là thất cấp linh cầm, đang chuẩn bị tiến giai."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00138",
+"etype": "creature",
+"name": "quỷ vương",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+941,
+1443
+],
+"owners": [
+"mỹ phụ đầu bạc"
+],
+"notes": [
+"Lời đồn về quỷ vật cực mạnh trong cùng Âm Dương Quật, tương đương Nguyên Anh hậu kỳ, chưa ai thấy.",
+"Tám quỷ vương của mỹ phụ đầu bạc, nhập thể thành chiến giáp, hóa âm khí hỗ trợ. · hóa chiến giáp, quái chùy"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00139",
+"etype": "creature",
+"name": "Âm Quỷ",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+945,
+1415
+],
+"owners": [],
+"notes": [
+"Quỷ vật nhỏ do âm khí ngưng kết, không có linh trí, liên tục tấn công trong Âm Dương Quật; có loại độc giác âm quỷ. · hung hãn, không sợ chết",
+"Thi thể có linh tính trong Minh Hà, phun bạch sắc thủy tiễn, miệng có độc, không rời Minh Hà quá xa. · nuốt pháp thuật, thủy tiễn gây chết cứng"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00140",
+"etype": "creature",
+"name": "Chí Dương Hỏa Nha",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+975,
+1044
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hỏa điểu cỡ nắm tay, xấu xí, đỏ sậm, do địa hỏa chi tinh tiểu đỉnh hấp thu biến ảo; không kém hỏa thuộc tính linh cầm. · phun lửa, bay lượn theo thần niệm",
+"Hơn một ngàn quạ lửa đỏ đậm do Thông Linh Hỏa Đỉnh điều khiển, khắc chế âm tà. · thiêu hủy khói độc và độc châm"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "ckind",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00141",
+"etype": "creature",
+"name": "Tuyết Hống thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1042,
+1043
+],
+"owners": [],
+"notes": [
+"Yêu thú cấp năm sáu, sống thành bầy; vạn năm huyền băng nằm trong sào huyệt của chúng. Từng đuổi đánh trọng thương một đệ tử phát hiện ra nơi này.",
+"Yêu thú năm sáu cấp, trắng như tuyết, giống sư tử, sống trong hố băng; bảy tám con bị Hàn Lập chém chết."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00142",
+"etype": "creature",
+"name": "Song vĩ nhân diện hạt",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1062,
+1157
+],
+"owners": [
+"Bạch Mộng Hinh"
+],
+"notes": [
+"Bọ cạp hai đuôi, bốn cánh, hoa văn trên lưng giống mặt người, đứng thứ 29 trên bảng linh trùng; con này còn là ấu trùng, được nuôi trong bảo kính. · độn thuật cực nhanh nhờ bốn cánh, hai độc câu cứng rắn chứa kịch độc, m",
+"Bò cạp mặt người hai đuôi; độc câu của nó được Hàn Lập luyện thành pháp bảo."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00144",
+"etype": "creature",
+"name": "Ngũ tử ma",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1083,
+1252
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Năm ma của Hàn Lập, có thể hợp thể (ngũ ma hợp thể); tham gia hợp lực khu động pháp trận Hư Thiên Điện. · ngũ ma hợp thể",
+"Có sinh linh nên sợ thiên kiếp không dám ra (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00145",
+"etype": "creature",
+"name": "Thiên Sát Ma Thi",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1133,
+1143
+],
+"owners": [
+"đệ nhị Nguyên Anh"
+],
+"notes": [
+"Ma thi bị Cổ Ma hư hại, tự khôi phục, hoạt động theo bản năng; bị đệ nhị Nguyên Anh đoạt xá. · thi khí",
+"Thân thể do đệ nhị Nguyên Anh điều khiển; bị ma hóa, mọc thi mao, hắc giáp phiến, mắt đỏ; có thân thể bất diệt; bị Tam Sắc Hỏa Diễm luyện hóa hơn nửa. · tái sinh chi, phun hắc quang trụ, sức mạnh lớn"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "ckind",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00146",
+"etype": "creature",
+"name": "Ngũ Ma",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1161,
+1197
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Năm con quỷ hình xa luân mặt quỷ, bị cấm chế của Hàn Lập khống chế; nuốt ba đầu khô lâu và toàn bộ Cốt Phiên, ma khí tăng. · Ngũ Sắc Hàn Diễm (cực hàn), Hôi Bạch Sắc Ma Diễm khắc chế ma khí Lam thị Song Ma, hóa ma phong",
+"Năm quỷ đầu mặt xanh từ ma phong xám trắng, không sợ hỏa diễm. · cắn xé thân thể, ma khí khắc yêu tinh"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00147",
+"etype": "creature",
+"name": "Thái Âm Hỏa Điểu",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1190,
+1191
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Xích hồng tiểu điểu do Thái Âm Chân Hỏa biến thành, ở trong cơ thể Hàn Lập. · khắc chế và cắn nuốt hỏa sát linh",
+"Hoả điểu do Thái Âm Chân Hoả hoá thành, một trong Tam đại chân linh chi hoả; từng thôn phệ hàn khí vạn niên huyền ngọc ở Huyền Ngọc động Tiểu Cực Cung. · chí âm, vào dung nham không trở ngại; phun hàn khí; nuốt Tuyết Tin"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00148",
+"etype": "creature",
+"name": "Toan Lang Thú",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1209,
+1222
+],
+"owners": [
+"kỵ sĩ Thiên Đông Thương Hào"
+],
+"notes": [
+"Cự lang làm thú cưỡi của kỵ sĩ Thiên Đông Thương Hào.",
+"Tọa kỵ của một số kỵ sĩ thủ thành."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00149",
+"etype": "creature",
+"name": "Địa Giao",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1217,
+1230
+],
+"owners": [],
+"notes": [
+"Yêu thú cấp thấp bị nhóm luyện thể sĩ của Bảo đại ca giết, lấy gân làm Địa Giao Cân.",
+"(chỉ được nhắc đến) Loài giao có gân được Hàn Lập mua để chế roi da bạc."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00150",
+"etype": "creature",
+"name": "Tham Linh",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1218,
+1727
+],
+"owners": [],
+"notes": [
+"Cự quy viễn cổ, trên lưng xây Huyền Vũ Thành, di động trên biển; là trận nhãn của siêu đại pháp trận.",
+"Thượng cổ thần quy kế thừa huyết mạch chân linh Huyền Vũ, có thể tiến hóa thành Huyền Vũ đại thành; ba ngàn năm mới thôn thổ nhật nguyệt tinh hoa một ngày, thường chìm trong bùn ngủ say; (chỉ được nhắc đến). · thủy thổ t"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00151",
+"etype": "creature",
+"name": "Độc Giác Cự Lang",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1221,
+1222
+],
+"owners": [
+"Thiên Đông Thương Hành"
+],
+"notes": [
+"Thú cưỡi, được vệ binh và hộ vệ dùng để cưỡi chạy.",
+"Tọa kỵ chiến lang được nhân loại Linh giới thuần dưỡng từ nhỏ, giá đắt; Thiên Đông Thương Hành có hơn năm mươi con."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00152",
+"etype": "creature",
+"name": "Báo Cầm Thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1222,
+1223
+],
+"owners": [],
+"notes": [
+"Yêu cầm thân ưng đầu báo, cánh một vàng một trắng, mắt tử hồng, cỡ một xích; sinh ra đã là yêu thú cấp một; thân có kịch độc. · tạo lục sắc yêu vụ, bắn yêu vũ; cả đàn ngưng yêu vụ thành một cự yêu cầm đâm sập tường thành",
+"Nhóm yêu cầm liên thủ tung một kích uy lực lớn ở An Viễn Thành."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00153",
+"etype": "creature",
+"name": "yêu lang",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": true,
+"chapters": [
+1222,
+1387
+],
+"owners": [],
+"notes": [
+"Lang thú thanh sắc có linh trí lẫn trong cự lang biến dị, có thể thu nhỏ thân hình, bay lơ lửng; chỉ huy hàng ngàn lang thú. · thanh sắc trảo mang, độn quang",
+"Bầy sói yêu cấp thấp."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00154",
+"etype": "creature",
+"name": "lang thú (Hạo Lang thú)",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1223,
+2018
+],
+"owners": [],
+"notes": [
+"Bầy sói vây Đại Nhi và luyện thể sĩ hộ tống.",
+"Đám lang thú thuộc thú triều Hạo Lang."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00155",
+"etype": "creature",
+"name": "cự lang",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1227,
+1250
+],
+"owners": [
+"Triệu thành chủ",
+"đội thương hào Hỏa lão"
+],
+"notes": [
+"Tọa kỵ của Triệu thành chủ, lồng lên khi bị thi khí kích thích; bị con rối đánh chết.",
+"Đội kỵ sỹ cưỡi cự lang vũ trang; có con biến dị lông trắng."
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "ckind",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00156",
+"etype": "creature",
+"name": "Thượng Cổ Cự Nhân",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1231,
+1245
+],
+"owners": [],
+"notes": [
+"Người khổng lồ cao hơn mười trượng, theo lời đồn từng xuất hiện ở vùng giáp ranh.",
+"Chủng tộc linh trí thấp, ăn tạp; trưởng thành có thần thông ngang Luyện Hư sơ kỳ, có thể ganh Hợp Thể."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00157",
+"etype": "creature",
+"name": "Linh tộc",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1231,
+2024
+],
+"owners": [],
+"notes": [
+"Bộ tộc thần bí, theo lời đồn từng có người thấy nhân thủ của họ ở vùng giáp ranh.",
+"Nhóm Hàn Lập mong gặp ở đấu giá, được nhắc cùng Lũng gia lão tổ (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00159",
+"etype": "creature",
+"name": "Cự Tích Dịch",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1297,
+1300
+],
+"owners": [],
+"notes": [
+"Thằn lằn cao năm sáu chục trượng, màu bích lục, đốm đen như đồng tiền, hai sừng đỏ như san hô; có thể là biến dị Cổ Thú, thực lực cỡ Luyện Hư; nghi đã phá Linh Vân Chu. · lưỡi dài trong suốt cực nhanh, sừng bắn quang trụ",
+"Con thằn lằn khổng lồ biến dị Cổ Thú, cấp Luyện Hư, canh giữ Chi Long Quả; có hai quái giác trên đầu, lưỡi xuyên thủng khôi lỗi. · phun xích hồng, phóng lông thành thúy mang, đuôi quét, thuấn di, hồng hà phòng thủ"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00160",
+"etype": "creature",
+"name": "quái điểu hai đầu",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1297,
+2009
+],
+"owners": [],
+"notes": [
+"Quái điểu óng vàng dài hơn trăm trượng, linh khí không kém Lôi Quy, bay đi không để ý Linh Vân Chu.",
+"Giống ma cầm bay lượn trên cứ điểm Ma tộc"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00161",
+"etype": "creature",
+"name": "cự trùng",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1298,
+2433
+],
+"owners": [],
+"notes": [
+"Bảy tám con cự trùng như tằm lớn hai trượng, phát quang nhiều màu, bị Cự Tích Dịch nuốt hết.",
+"Con trùng dài trăm trượng ở sa mạc đỏ, trong bụng có ngân bài; bị Hàn Lập đánh nát."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00162",
+"etype": "creature",
+"name": "Hắc phượng",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1304,
+1318
+],
+"owners": [
+"Tiểu Hồng"
+],
+"notes": [
+"Chân thân hắc phượng hoàng dài ba bốn trượng của Tiểu Hồng. · tiếng phượng minh, hắc hỏa",
+"Chân thân của Tiểu Hồng, cao gần trượng, dùng hắc diễm và không gian thần thông. · không gian thần thông, hắc sắc hỏa diễm"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00163",
+"etype": "creature",
+"name": "mộc viên thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1310,
+1312
+],
+"owners": [
+"Mộc Tộc"
+],
+"notes": [
+"Chiến thú Mộc Tộc nghiên cứu ngàn năm, hóa từ cây cối, mấy ngàn con cầm binh khí vây khu đồi. · biến từ cây thành vượn",
+"Vượn gỗ cao bảy tám trượng cầm hoàng sắc đại côn, linh trí mơ hồ đã mở; loại lông trắng/ngân sắc bị Đại Canh Kiếm Trận giết."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00164",
+"etype": "creature",
+"name": "Ma Ảnh",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1320,
+1923
+],
+"owners": [
+"Huyết Quang hóa thân",
+"Lũng gia tu sĩ"
+],
+"notes": [
+"Mười ma ảnh đỏ đậm từ huyết thư, bất kể công kích vật lý hay lửa nước; bị Ích tà thần lôi khắc chế.",
+"Ma ưng đầu có sừng, thân nhiều xúc tu do thiếu niên đứng đầu triệu ra từ sau lưng. · xúc tu kéo dài mấy trăm trượng"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "ma thú"
+}
+},
+{
+"id": "x00166",
+"etype": "creature",
+"name": "Hỏa Điểu ngân sắc",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1324,
+1773
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ngân sắc Hỏa Điểu là hình thái của Phệ Linh Thiên Hỏa. · phun ngân diễm",
+"Chim lửa dài hơn thước do ngân sắc hỏa diễm tạo thành quanh Hỏa Đỉnh. · phun ngân diễm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00167",
+"etype": "creature",
+"name": "Ảnh trùng thú",
+"type": "linh trùng",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1327,
+1331
+],
+"owners": [],
+"notes": [
+"Trùng thú sống thành đàn hơn trăm con cạnh sào chân thiềm; khó đối phó, cần thiên đô hoàn lôi trận và người có công pháp khắc chế.",
+"Trùng thú quỷ dị trong sào huyệt Chân Thiềm Thú, phiền phức; hiện thành bóng đen to bằng nắm tay rồi chạy trốn khi trận pháp mất hiệu lực. · ẩn thân bóng đen"
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00168",
+"etype": "creature",
+"name": "Hắc Huyết Nghĩ",
+"type": "linh trùng",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1328,
+1330
+],
+"owners": [],
+"notes": [
+"Kiến máu đen sống thành đàn hơn trăm con, dài một thước, có cánh xanh; thực lực bát cấp yêu thú. Bị dụ bằng Đàn Hạc Hương và tiêu diệt. · phá linh quang hộ thể và hộ thuẫn, máu cực độc",
+"Đàn kiến bị nhóm tu sĩ diệt như giết gà dùng dao mổ trâu."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh trùng"
+}
+},
+{
+"id": "x00169",
+"etype": "creature",
+"name": "Xương Nô",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1334,
+1336
+],
+"owners": [
+"Dạ Xoa Vương (Bất Diệt và Chuyển Luân Vương)",
+"Mộng Tường và Chuyển Luân Vương"
+],
+"notes": [
+"Bán quỷ bán yêu do Dạ Xoa Vương nuôi bằng máu, hình sói tay vượn cánh dơi đỏ tươi, linh trí cao; mỗi Vương thả một con đuổi giết Hàn Lập và Tiêu. · một phần mười đến một phần ba thần thông chủ; huyết vân, huyết ti, độn t",
+"Quái vật huyết sắc, tan thành huyết vụ rồi tái hợp, có linh trí; một con tứ chi nhanh, một con có hai cánh phía sau và hơn mười xúc tu huyết hồng · tái sinh từ huyết quang, múa xúc tu thành huyết cầu đỡ kiếm ti, miễn nhi"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "ckind",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00170",
+"etype": "creature",
+"name": "ngân điểu",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1348,
+1974
+],
+"owners": [
+"Thiên Bằng tộc",
+"Hàn Lập"
+],
+"notes": [
+"Hình thái chim bạc của Thiên Bằng tộc, hóa thân thành lôi điện, dùng Lôi độn thuật. · lôi quang, lôi độn",
+"Con chim bạc hóa từ quả cầu lửa bạc Hàn Lập phun ra, bao cự kiếm bằng ngân diễm. · lửa bạc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00171",
+"etype": "creature",
+"name": "thanh điểu",
+"type": "linh thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1358,
+1607
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hình thái Hàn Lập biến thân bằng thuật Thiên Bằng, phát ra ánh sáng vàng và xanh, có thể phình to hơn trăm trượng. · phong nhận, lôi cầu vàng, độn tốc",
+"Chim xanh lớn kéo linh xa."
+],
+"cur": {
+"lineage": "Linh",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "linh thú"
+}
+},
+{
+"id": "x00173",
+"etype": "creature",
+"name": "Oán viên thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1377,
+1378
+],
+"owners": [
+"nữ tử cưỡi cự hoa đen"
+],
+"notes": [
+"Yêu hầu cao vài thước, đầu bốn tai, cầm thạch mâu tỏa bạch quang, đi kèm Cự linh hoa. · ném thạch mâu/thạch trùy",
+"Yêu vượn lông vàng thẫm, bốn tai, mắt lục hai đồng tử, đã khai linh trí, biết nói; hút hài cốt cự linh hoa. · phun sương làm tan xác, tạo hư ảnh, hóa lục vụ ăn mòn, phá không truy đuổi"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00174",
+"etype": "creature",
+"name": "cự linh hoa",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1377,
+1378
+],
+"owners": [
+"nữ tử chủ nhân hắc cự linh hoa (linh hoa cúng tế)"
+],
+"notes": [
+"Yêu vật trung giai, thường chỉ ở tầng ba, huyễn hóa thành ốc đảo; thân là đóa hoa khổng lồ cánh xám bạc, tâm đỏ máu, hai chân dài; mật hoa là tài liệu luyện đan. · huyễn hóa ốc đảo, nhụy hoa phóng ra tấn công",
+"Cự hoa bị hủy, hài cốt bị Oán viên thú hấp thụ."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "khác"
+}
+},
+{
+"id": "x00175",
+"etype": "creature",
+"name": "băng sát yêu vương",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1383,
+1385
+],
+"owners": [],
+"notes": [
+"Chỉ là lời đồn ở băng sát chi địa.",
+"Yêu vật hiếm của băng sát chi địa, hóa hắc sắc băng phượng; băng sát chi khí tinh thuần. · hàn phong, cự trảo, tái ngưng thân thể"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+},
+{
+"id": "x00176",
+"etype": "creature",
+"name": "Âm giáp huyền quỷ",
+"type": "khác",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1414,
+1419
+],
+"owners": [
+"mỹ phụ tóc bạc",
+"mỹ phụ đầu bạc"
+],
+"notes": [
+"Quỷ binh hắc giáp, da xám, đầu bao quỷ hỏa xanh; tám nghìn quỷ binh đi trước đội ngũ.",
+"Quỷ binh do mỹ phụ đầu bạc bồi dưỡng, mặc âm giáp, hóa âm phong, đóng băng đối thủ; bị cuồng phong của Lục Túc diệt hết. · âm phong, phong nhận, hắc băng"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "quỷ/thi"
+}
+},
+{
+"id": "x00177",
+"etype": "creature",
+"name": "La Hầu Thú",
+"type": "yêu thú",
+"n_batches": 2,
+"generic": false,
+"chapters": [
+1448,
+1449
+],
+"owners": [],
+"notes": [
+"Cự thú hình thể kinh người, thiên địch là Côn Bằng, có không gian độc lập trong thân; có thể đã chết ở Minh Hà chi địa. · nuốt nhật nguyệt",
+"(chỉ được nhắc đến) Hàn Lập nghi quỷ vụ có liên quan tới nó."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": "yêu thú"
+}
+}
+]

@@ -1,0 +1,2411 @@
+{
+ "_doc": "B11. Xem tools/pha2_b11_classify.py.",
+ "stats": {
+  "item": {
+   "n": 3895,
+   "lineage": [
+    [
+     "Nhân",
+     1736
+    ],
+    [
+     "?",
+     1091
+    ],
+    [
+     "Ma",
+     377
+    ],
+    [
+     "Dị tộc",
+     292
+    ],
+    [
+     "Yêu",
+     169
+    ],
+    [
+     "Tiên",
+     83
+    ],
+    [
+     "Quỷ",
+     66
+    ],
+    [
+     "Chân linh",
+     53
+    ],
+    [
+     "Phật",
+     27
+    ],
+    [
+     "Linh",
+     1
+    ]
+   ],
+   "lineage_src": [
+    [
+     "owner",
+     2056
+    ],
+    [
+     "?",
+     815
+    ],
+    [
+     "llm",
+     616
+    ],
+    [
+     "name",
+     258
+    ],
+    [
+     "desc",
+     89
+    ],
+    [
+     "grade",
+     31
+    ],
+    [
+     "type",
+     29
+    ],
+    [
+     "tier",
+     1
+    ]
+   ],
+   "world": [
+    [
+     "Linh giới",
+     1954
+    ],
+    [
+     "Nhân giới",
+     1436
+    ],
+    [
+     "Ma giới",
+     393
+    ],
+    [
+     "Tiên giới",
+     84
+    ],
+    [
+     "?",
+     28
+    ]
+   ],
+   "world_src": [
+    [
+     "arc",
+     2875
+    ],
+    [
+     "llm",
+     616
+    ],
+    [
+     "owner",
+     183
+    ],
+    [
+     "tier/lineage",
+     143
+    ],
+    [
+     "desc",
+     35
+    ],
+    [
+     "grade",
+     28
+    ],
+    [
+     "name",
+     14
+    ],
+    [
+     "type",
+     1
+    ]
+   ],
+   "tier": [
+    [
+     "?",
+     2743
+    ],
+    [
+     "Pháp bảo",
+     672
+    ],
+    [
+     "Pháp khí",
+     284
+    ],
+    [
+     "Cổ bảo",
+     69
+    ],
+    [
+     "Huyền thiên chi bảo",
+     47
+    ],
+    [
+     "Phỏng chế linh bảo",
+     29
+    ],
+    [
+     "Linh bảo",
+     26
+    ],
+    [
+     "Thông thiên linh bảo",
+     18
+    ],
+    [
+     "Hỗn độn chí bảo",
+     5
+    ],
+    [
+     "Tiên khí",
+     2
+    ]
+   ],
+   "natal": 30
+  },
+  "technique": {
+   "n": 1278,
+   "lineage": [
+    [
+     "Nhân",
+     521
+    ],
+    [
+     "?",
+     323
+    ],
+    [
+     "Ma",
+     185
+    ],
+    [
+     "Dị tộc",
+     73
+    ],
+    [
+     "Yêu",
+     65
+    ],
+    [
+     "Quỷ",
+     38
+    ],
+    [
+     "Tiên",
+     29
+    ],
+    [
+     "Chân linh",
+     26
+    ],
+    [
+     "Phật",
+     18
+    ]
+   ],
+   "lineage_src": [
+    [
+     "owner",
+     575
+    ],
+    [
+     "?",
+     291
+    ],
+    [
+     "llm",
+     219
+    ],
+    [
+     "name",
+     122
+    ],
+    [
+     "type",
+     44
+    ],
+    [
+     "desc",
+     27
+    ]
+   ],
+   "world": [
+    [
+     "Linh giới",
+     601
+    ],
+    [
+     "Nhân giới",
+     509
+    ],
+    [
+     "Ma giới",
+     129
+    ],
+    [
+     "Tiên giới",
+     30
+    ],
+    [
+     "?",
+     9
+    ]
+   ],
+   "world_src": [
+    [
+     "arc",
+     932
+    ],
+    [
+     "llm",
+     219
+    ],
+    [
+     "owner",
+     70
+    ],
+    [
+     "tier/lineage",
+     32
+    ],
+    [
+     "desc",
+     13
+    ],
+    [
+     "name",
+     7
+    ],
+    [
+     "type",
+     5
+    ]
+   ]
+  },
+  "creature": {
+   "n": 1248,
+   "lineage": [
+    [
+     "Yêu",
+     366
+    ],
+    [
+     "?",
+     308
+    ],
+    [
+     "Linh",
+     283
+    ],
+    [
+     "Ma",
+     129
+    ],
+    [
+     "Quỷ",
+     73
+    ],
+    [
+     "Chân linh",
+     67
+    ],
+    [
+     "Nhân",
+     13
+    ],
+    [
+     "Dị tộc",
+     7
+    ],
+    [
+     "Tiên",
+     1
+    ],
+    [
+     "Phật",
+     1
+    ]
+   ],
+   "lineage_src": [
+    [
+     "type",
+     475
+    ],
+    [
+     "?",
+     290
+    ],
+    [
+     "name",
+     232
+    ],
+    [
+     "llm",
+     196
+    ],
+    [
+     "ckind",
+     47
+    ],
+    [
+     "desc",
+     8
+    ]
+   ],
+   "world": [
+    [
+     "Linh giới",
+     773
+    ],
+    [
+     "Nhân giới",
+     367
+    ],
+    [
+     "Ma giới",
+     105
+    ],
+    [
+     "Tiên giới",
+     2
+    ],
+    [
+     "Minh giới",
+     1
+    ]
+   ],
+   "world_src": [
+    [
+     "arc",
+     945
+    ],
+    [
+     "llm",
+     196
+    ],
+    [
+     "tier/lineage",
+     56
+    ],
+    [
+     "desc",
+     25
+    ],
+    [
+     "owner",
+     25
+    ],
+    [
+     "name",
+     1
+    ]
+   ],
+   "ckind": [
+    [
+     "yêu thú",
+     359
+    ],
+    [
+     "khác",
+     285
+    ],
+    [
+     "linh thú",
+     153
+    ],
+    [
+     "linh trùng",
+     122
+    ],
+    [
+     "ma thú",
+     108
+    ],
+    [
+     "khôi lỗi",
+     83
+    ],
+    [
+     "quỷ/thi",
+     70
+    ],
+    [
+     "chân linh",
+     65
+    ],
+    [
+     "khí linh",
+     3
+    ]
+   ]
+  }
+ },
+ "sample_top150": [
+  {
+   "_name": "Phệ Kim Trùng",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  },
+  {
+   "_name": "Thanh Trúc Phong Vân Kiếm",
+   "_type": "phi kiếm",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 1,
+   "ckind": null
+  },
+  {
+   "_name": "Hư Thiên Đỉnh",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 6,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Đại Diễn Quyết",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ích Tà Thần Lôi",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Đề Hồn Thú",
+   "_type": "linh thú",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh thú"
+  },
+  {
+   "_name": "Phong Lôi Sí",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 5,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phạm Thánh Chân Ma Công",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên Từ Thần Quang",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Thanh Linh Mục",
+   "_type": "đồng thuật",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thanh Nguyên Kiếm Quyết",
+   "_type": "kiếm quyết",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên Từ Thần Sơn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 3,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Truyền Âm Phù",
+   "_type": "phù",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Báo Lân Thú",
+   "_type": "linh thú",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh thú"
+  },
+  {
+   "_name": "Tam Diễm Phiến",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 4,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Linh Thú Hoàn",
+   "_type": "pháp khí",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "pháp tướng ba đầu sáu tay",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kim Lôi Trúc",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ích Tà Thần Lôi",
+   "_type": "lôi",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kim Khuyết Ngọc Thư",
+   "_type": "ngọc thư",
+   "etype": "item",
+   "lineage": "Tiên",
+   "lineage_src": "grade",
+   "world": "Tiên giới",
+   "world_src": "grade",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Lôi độn thuật",
+   "_type": "độn thuật",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "sưu hồn thuật",
+   "_type": "bí thuật",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Lục Dực Sương Công",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  },
+  {
+   "_name": "cực phẩm linh thạch",
+   "_type": "linh thạch",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Đại Canh Kiếm Trận",
+   "_type": "kiếm trận",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyền Thiên chi bảo",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thần Phong Chu",
+   "_type": "phi hành pháp khí",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 1,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phệ Kim Trùng Vương",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  },
+  {
+   "_name": "Thái Nhất Hóa Thanh Phù",
+   "_type": "phù lục",
+   "etype": "item",
+   "lineage": "Tiên",
+   "lineage_src": "grade",
+   "world": "Tiên giới",
+   "world_src": "grade",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Vương Quyết",
+   "_type": "luyện thể",
+   "etype": "technique",
+   "lineage": "Phật",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Luyện Thần Thuật",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Tiên",
+   "lineage_src": "llm",
+   "world": "Tiên giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "túi trữ vật",
+   "_type": "túi",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Túi linh thú",
+   "_type": "túi",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyền Thiên Trảm Linh Kiếm",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phá Diệt Pháp Mục",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Yêu",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "linh mục thần thông",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Trúc cơ đan",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Canh Tinh",
+   "_type": "tài liệu",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Bát Linh Xích",
+   "_type": "thông thiên linh bảo",
+   "etype": "item",
+   "lineage": "Phật",
+   "lineage_src": "grade",
+   "world": "Linh giới",
+   "world_src": "tier/lineage",
+   "tier": 6,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyết Ảnh Độn",
+   "_type": "độn thuật",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tử La Cực Hỏa",
+   "_type": "hỏa diễm",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Bách Mạch Luyện Bảo Quyết",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyệt quang thạch",
+   "_type": "vật chiếu sáng",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nghê Thường Thảo",
+   "_type": "linh thảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thiên ngoại ma giáp",
+   "_type": "giáp",
+   "etype": "item",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": "thượng phẩm",
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Trường Xuân công",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "La Yên bộ",
+   "_type": "thân pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phong Lôi Sí",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Yêu",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phệ Linh Hỏa Điểu",
+   "_type": "linh thú",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "khác"
+  },
+  {
+   "_name": "lục dịch",
+   "_type": "linh dịch",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Cửu Khúc Linh Sâm",
+   "_type": "linh dược",
+   "etype": "item",
+   "lineage": "Tiên",
+   "lineage_src": "grade",
+   "world": "Tiên giới",
+   "world_src": "grade",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Vạn Lý Phù",
+   "_type": "phù",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "trận kỳ",
+   "_type": "trận kỳ",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "vòng trữ vật",
+   "_type": "trữ vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "khôi lỗi thuật",
+   "_type": "thuật",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phệ Linh Thiên Hỏa",
+   "_type": "linh hỏa",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phạm Thánh Kim Thân",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Niết Bàn Thánh Thể",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Bổ Thiên Đan",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Hồn Châu",
+   "_type": "châu",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ngọc Như Ý",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 3,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "lôi châu",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": "trung phẩm",
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyền Thiên tàn nhận",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thiên nhãn thuật",
+   "_type": "pháp thuật",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thổ Độn Thuật",
+   "_type": "độn thuật",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phong hồn chú",
+   "_type": "chú thuật",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kim Cương Quyết",
+   "_type": "luyện thể",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kiền Lam Băng Diễm",
+   "_type": "dị hỏa",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Dưỡng Hồn Mộc",
+   "_type": "linh mộc",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Quỷ La Phiên",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Quỷ",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thông Thiên Linh Bảo",
+   "_type": "linh bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 6,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "vòng tay trữ vật",
+   "_type": "trữ vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phệ Linh Thiên Hỏa",
+   "_type": "linh hỏa",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên Hợp Ngũ Cực Sơn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kinh Trập Quyết",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phạm Thánh Pháp Tướng",
+   "_type": "pháp tướng",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thiên Phượng",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": "Chân linh",
+   "lineage_src": "name",
+   "world": "Linh giới",
+   "world_src": "tier/lineage",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "chân linh"
+  },
+  {
+   "_name": "Kim Mao Cự Viên",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "khác"
+  },
+  {
+   "_name": "Thất Diễm Phiến",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 6,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Hỗn Độn Vạn Linh Bảng",
+   "_type": "bảng xếp hạng",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ngũ Tử Đồng Tâm Ma",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "quỷ/thi"
+  },
+  {
+   "_name": "Sơn Nhạc Cự Viên",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": "Chân linh",
+   "lineage_src": "ckind",
+   "world": "Linh giới",
+   "world_src": "tier/lineage",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "chân linh"
+  },
+  {
+   "_name": "Hàng Linh Phù",
+   "_type": "phù lục",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Linh Chúc quả",
+   "_type": "linh quả",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Hắc Phong Kỳ",
+   "_type": "thông thiên linh bảo",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 6,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "pháp bàn",
+   "_type": "pháp khí",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": 1,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "trữ vật thủ trạc",
+   "_type": "trữ vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên Từ Thần Quang",
+   "_type": "thần thông",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Hà thần nhũ",
+   "_type": "linh vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Hỏa đạn thuật",
+   "_type": "pháp thuật",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyền Âm đại pháp",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kim Triện Văn",
+   "_type": "văn tự",
+   "etype": "technique",
+   "lineage": "Tiên",
+   "lineage_src": "llm",
+   "world": "Tiên giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Cự Viên",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "khác"
+  },
+  {
+   "_name": "Hoàng long đan",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Đại na di lệnh",
+   "_type": "lệnh bài",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kim Cương Tráo",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Phật",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tịnh Linh Liên",
+   "_type": "linh dược",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Mặc Linh Thánh Thuyền",
+   "_type": "phi thuyền",
+   "etype": "item",
+   "lineage": "Ma",
+   "lineage_src": "grade",
+   "world": "Ma giới",
+   "world_src": "grade",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tịch Tà Thần Lôi",
+   "_type": "lôi pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "linh mục",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kinh Chập Quyết",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "khôi lỗi thú",
+   "_type": "khác",
+   "etype": "creature",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "khôi lỗi"
+  },
+  {
+   "_name": "Minh Trùng Mẫu",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "type",
+   "world": "Ma giới",
+   "world_src": "desc",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  },
+  {
+   "_name": "kim nhận",
+   "_type": "pháp khí",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 1,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Vạn Niên Linh Dịch",
+   "_type": "linh dịch",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Thanh Linh Thủy",
+   "_type": "linh thủy",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ngự Phong Xa",
+   "_type": "phi hành pháp khí",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 1,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nghịch Tinh Bàn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Yêu",
+   "lineage_src": "desc",
+   "world": "Linh giới",
+   "world_src": "grade",
+   "tier": 4,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "nhân hình Khôi Lỗi",
+   "_type": "khôi lỗi",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Giáp Nguyên Phù",
+   "_type": "phù triện",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "trữ vật trạc",
+   "_type": "trữ vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên từ cực sơn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 5,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Trấn Ma Tỏa",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tử Ngôn đỉnh",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 7,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "ma thạch",
+   "_type": "tiền tệ",
+   "etype": "item",
+   "lineage": "Ma",
+   "lineage_src": "name",
+   "world": "Ma giới",
+   "world_src": "desc",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Dị Ma Kim",
+   "_type": "khóang thạch",
+   "etype": "item",
+   "lineage": "Ma",
+   "lineage_src": "llm",
+   "world": "Ma giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tam chuyển trọng nguyên công",
+   "_type": "công pháp",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Khu Trùng Thuật",
+   "_type": "thuật",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tật Phong Cửu Biến",
+   "_type": "thân pháp",
+   "etype": "technique",
+   "lineage": "Yêu",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Minh Thanh Linh Nhãn",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kiền Lam Băng Diễm",
+   "_type": "hàn diễm",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "ngũ sắc hàn diễm",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "thuấn di",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tế Lôi Thuật",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Xuân Lê kiếm trận",
+   "_type": "kiếm trận",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Mặc Giao",
+   "_type": "yêu thú",
+   "etype": "creature",
+   "lineage": "Yêu",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "yêu thú"
+  },
+  {
+   "_name": "Sư Cầm Thú",
+   "_type": "yêu thú",
+   "etype": "creature",
+   "lineage": "Yêu",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "yêu thú"
+  },
+  {
+   "_name": "Kim tủy hoàn",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Định nhan đan",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Long Lân Quả",
+   "_type": "linh quả",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Hư Thiên tàn đồ",
+   "_type": "bản đồ",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ngũ Hành Hoàn",
+   "_type": "cổ bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 3,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Truyền Tống Trận",
+   "_type": "pháp trận",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "hộp ngọc",
+   "_type": "hộp",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Lưỡng Nghi hoàn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Tuyết Tinh Châu",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Nguyên Cương Thuẫn",
+   "_type": "thuẫn",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": 2,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Phá Diệt Pháp Mục",
+   "_type": "pháp mục",
+   "etype": "item",
+   "lineage": "Chân linh",
+   "lineage_src": "grade",
+   "world": "Linh giới",
+   "world_src": "tier/lineage",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Diệt Tiên Châu",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Đằng Long Đan",
+   "_type": "đan dược",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "phi xa",
+   "_type": "phương tiện",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Cực Sơn",
+   "_type": "pháp bảo",
+   "etype": "item",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": 5,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Hỗn độn nhị khí",
+   "_type": "linh vật",
+   "etype": "item",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Linh giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Ẩn Nặc Thuật",
+   "_type": "bí thuật",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "lôi độn",
+   "_type": "độn thuật",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": null,
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thanh Minh Linh Nhãn",
+   "_type": "thần thông",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Kinh Thần Thứ",
+   "_type": "bí thuật thần thức",
+   "etype": "technique",
+   "lineage": "Nhân",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Thái Âm Chân Hỏa",
+   "_type": "chân hỏa",
+   "etype": "technique",
+   "lineage": null,
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
+   "_name": "Huyết Ngọc Tri Chu",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  },
+  {
+   "_name": "Huyết Ngọc Tri Thù",
+   "_type": "linh trùng",
+   "etype": "creature",
+   "lineage": "Linh",
+   "lineage_src": "llm",
+   "world": "Nhân giới",
+   "world_src": "llm",
+   "tier": null,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": "linh trùng"
+  }
+ ]
+}
