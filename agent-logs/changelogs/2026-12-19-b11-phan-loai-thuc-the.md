@@ -1,7 +1,7 @@
 # B11 — Phân loại vật phẩm, công pháp, sinh vật
 
 date: 2026-12-19
-state: IN_PROGRESS
+state: DONE
 commit: ba6c508
 
 ## Mục tiêu
@@ -24,4 +24,7 @@ Bổ sung phân loại còn thiếu từ Pha 1 (G-069): hệ (ma/yêu/nhân/tiê
 - Đợt A LLM: `tools/pha2_b11_tasks.py` (gói việc), `data/audit/b11/README.md` (hướng dẫn subagent), 7 kết quả `result_A*.json` (1028 thẻ, high 300/med 496/low 232); script phân loại ghi đè nhãn luật bằng nhãn LLM. Vật trung tính (linh thạch, túi trữ vật, đan dược, độn thuật…) bỏ hệ thay vì "Nhân" theo chủ.
 - Sửa tay: Chưởng Thiên Bình (5 thực thể bị tách, G-070) → Tiên / Tiên giới / Hỗn độn chí bảo.
 - Sau đợt A: hệ có 2804/3895 item, 955/1278 technique, 940/1248 creature.
-- Việc tiếp: đợt B (thực thể 1 lô) chờ user; rồi hiển thị/lọc trên web.
+- Đợt B (user cho chạy hết): 5043 thực thể 1 lô, 13 subagent, chỉ theo mô tả; high 1151 / med 2554 / low 1338.
+- Quyết định ghép: chỉ `conf high` được nâng `tier` so với luật (soi mẫu thấy subagent gán Linh bảo cho pháp bảo thường của tu sĩ cấp cao: Linh bảo 106 → 20 sau khi siết); item/technique không nhận hệ "Linh".
+- Kết quả LLM khoá theo (etype, tên) thay vì id (id B4 tuần tự, đổi khi gộp). Thêm luật gộp Chưởng Thiên Bình vào `entity_merges.json` (G-070), chưa chạy lại B4.
+- Việc tiếp: giao diện (nhãn/lọc hệ, giới, phẩm cấp); chạy lại B4→B10 khi web rảnh.

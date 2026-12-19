@@ -1,0 +1,9903 @@
+[
+{
+"id": "i01709",
+"etype": "item",
+"name": "đồng bài Tử Mẫu Phong",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1130
+],
+"owners": [
+"Điền Cầm nhi"
+],
+"notes": [
+"mở cấm chế Tử Mẫu Phong"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01710",
+"etype": "item",
+"name": "lệnh bài trưởng lão của Hàn Lập",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1130
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"dùng lấy vật dụng ở tông môn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01711",
+"etype": "item",
+"name": "pháp khí thượng giai Hàn Lập ban cho Điền Cầm nhi",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1130
+],
+"owners": [
+"Điền Cầm nhi"
+],
+"notes": [
+"lệnh bài, phiên, viên châu, phi kiếm, đồng kính... sáu bảy kiện · thượng giai"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01712",
+"etype": "item",
+"name": "lộ tuyến đồ nội cốc",
+"type": "bản đồ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1132
+],
+"owners": [
+"Tống Ngọc"
+],
+"notes": [
+"chỉ lộ tuyến an toàn vào nội cốc Trụy Ma Cốc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01713",
+"etype": "item",
+"name": "phi kiếm và pháp vật của Tống Ngọc tam nữ",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1132
+],
+"owners": [
+"đệ nhị Nguyên Anh"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01714",
+"etype": "item",
+"name": "ngọc bội của Ngân Nguyệt",
+"type": "ngọc bội",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1133
+],
+"owners": [
+"Mộ Phái Linh"
+],
+"notes": [
+"giấu khí tức đệ nhị Nguyên Anh, giúp nhận ra nó"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01715",
+"etype": "item",
+"name": "Quỷ La Phiến",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1133
+],
+"owners": [
+"đệ nhị Nguyên Anh"
+],
+"notes": [
+"hộ chủ, hấp thu ma khí chuyển thành tinh thuần ma khí"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01716",
+"etype": "item",
+"name": "cô mộc linh anh",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1133
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hóa thành đệ nhị Nguyên Anh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01717",
+"etype": "item",
+"name": "thanh sắc tiểu đỉnh",
+"type": "đỉnh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1135
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"nơi Thiên Lan thánh thú cư ngụ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01718",
+"etype": "item",
+"name": "Ly Mộng tinh thạch",
+"type": "tinh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1136
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"luyện pháp khí phóng thích huyễn thuật; Hàn Lập có ba khối"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01719",
+"etype": "item",
+"name": "Chiến Linh Giáp",
+"type": "giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1136
+],
+"owners": [],
+"notes": [
+""
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01720",
+"etype": "item",
+"name": "Huyết Nguyệt",
+"type": "ngọc bàn / trận bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1139
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ngọc bàn trắng cùng Xích Hồng Tiểu Kỳ, nhập tinh huyết hóa vầng trăng máu dẫn đường tìm người"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01721",
+"etype": "item",
+"name": "Xích Hồng Tiểu Kỳ",
+"type": "trận kỳ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1139
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hóa huyết vụ bao ngọc bàn khi thi triển Huyết Nguyệt Mịch Linh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01722",
+"etype": "item",
+"name": "Cổ Bảo",
+"type": "pháp bảo thượng cổ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1141
+],
+"owners": [],
+"notes": [
+"do Thượng Cổ Tu Sĩ để lại trong nội cốc Trụy Ma Cốc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 3,
+"ckind": null
+}
+},
+{
+"id": "i01723",
+"etype": "item",
+"name": "Huyền Cương Thiên Sát trận",
+"type": "trận kỳ trận bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1142
+],
+"owners": [
+"Hàn Lập (giao Khuê Hoán)"
+],
+"notes": [
+"Trận pháp lâm thời tạo ngũ sắc quang hà vây khốn, tự khôi phục khi bị chém"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01724",
+"etype": "item",
+"name": "Ngân Sắc Thuẫn Bài",
+"type": "khiên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1143
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hóa ngân sắc quang mạc phòng hộ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01725",
+"etype": "item",
+"name": "Xích Huyết Kiếm",
+"type": "kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1144
+],
+"owners": [
+"đệ nhị Nguyên Anh"
+],
+"notes": [
+"Bị đệ nhị Nguyên Anh dùng ma khí tự bạo để phá Tam Sắc Hỏa Diễm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01726",
+"etype": "item",
+"name": "hai bình đan dược ngọc bình trắng",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1144
+],
+"owners": [
+"Khuê Hoán"
+],
+"notes": [
+"Hai bình đan hữu ích cho tu vi Trúc Cơ/Kết Đan"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01727",
+"etype": "item",
+"name": "Huyễn Diệt Đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [],
+"notes": [
+"Đột phá bình cảnh"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01728",
+"etype": "item",
+"name": "Âm Nguyên Hoàn",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Tống nữ"
+],
+"notes": [
+"Có ích lớn cho nữ tu xử nữ khi đột phá"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01729",
+"etype": "item",
+"name": "Tử Mẫu Lục Hoàn",
+"type": "cổ bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Liễu Ngọc"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 3,
+"ckind": null
+}
+},
+{
+"id": "i01730",
+"etype": "item",
+"name": "Hoả Xích",
+"type": "cổ bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Liễu Ngọc"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 3,
+"ckind": null
+}
+},
+{
+"id": "i01731",
+"etype": "item",
+"name": "bình đan đột phá bích lục",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Liễu Ngọc"
+],
+"notes": [
+"Đan dùng đột phá bình cảnh do Nguyên Anh lão quái luyện"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01732",
+"etype": "item",
+"name": "phi kiếm vàng",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Liễu Ngọc"
+],
+"notes": [
+"Phi kiếm ánh vàng rực rỡ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01733",
+"etype": "item",
+"name": "ngọc giản bí thuật trắng",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1145
+],
+"owners": [
+"Liễu Ngọc"
+],
+"notes": [
+"Ghi mấy thiên khẩu quyết bí thuật"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01734",
+"etype": "item",
+"name": "Mộc Xích",
+"type": "thước",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1146
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Do đệ nhất Nguyên Anh cầm khi đồng hóa"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01735",
+"etype": "item",
+"name": "kim giác",
+"type": "tài liệu hấp linh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1149
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Sừng Độc Giác Khâu biến dị, có chú văn; hút một lượng linh lực có hạn rồi phóng ra; tài liệu để luyện Hóa Giới Châu hoặc chiến giáp phòng ngự"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01736",
+"etype": "item",
+"name": "ngân sắc tiểu thuẫn",
+"type": "pháp bảo phòng ngự",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1150
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hóa quầng sáng bạc đỡ ngân giao lôi kiếp, tiêu giảm uy lực lôi kiếp"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01737",
+"etype": "item",
+"name": "Hóa Giới Châu",
+"type": "dị bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1151
+],
+"owners": [],
+"notes": [
+"Bài trừ không gian cấm chế, giúp qua không gian tiết điểm; uy năng bằng 1% Hóa Giới Thạch; cần tài liệu hấp linh để luyện"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01738",
+"etype": "item",
+"name": "Huyết chi đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1153
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Trị tổn thương thân thể, tứ chi đứt đoạn có thể mọc lại; Quỷ Linh Môn còn khoảng mười viên, dâng ba viên · tiên đan Quỷ Linh Môn"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "grade",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01739",
+"etype": "item",
+"name": "Huyết hoàn",
+"type": "ma khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1153
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Màu huyết hồng, chứa âm hồn Huyết quỷ; hấp thu huyết khí tăng lực cho huyết quỷ rồi phóng ra đối địch"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01740",
+"etype": "item",
+"name": "Mộc linh châu",
+"type": "tụ linh châu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1153
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Một trong ngũ hành tụ linh châu, hấp thu linh khí mộc thuộc tính, bài xích linh khí khác; hiệu quả hơn linh nhãn vật bình thường với công pháp cùng thuộc tính"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01741",
+"etype": "item",
+"name": "Tụ Linh Châu",
+"type": "dị bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1154
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tràn ngập mộc linh khí, tăng tốc tu luyện công pháp mộc thuộc tính; nhưng là bán thành phẩm thất bại, làm suy yếu cảm ứng linh khí khác, cản trở đột phá bình cảnh của cao giai tu sĩ · thượng cổ dị bảo, tuyệt tích"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01742",
+"etype": "item",
+"name": "Linh Nhãn Thụ",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1157
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tài liệu phụ trợ luyện Mộc Sinh Châu · một trong tam đại linh mộc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01743",
+"etype": "item",
+"name": "Càn Khôn võng",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Hàn Lập (đoạt từ tu sĩ Nghịch Tinh Minh)"
+],
+"notes": [
+"Lưới tơ màu xanh nhốt người, tu sĩ Kết Đan không chém rách được"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01744",
+"etype": "item",
+"name": "Hoàng Sa Tu Di Phiên",
+"type": "cổ bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Hàn Lập (đoạt từ hai tu sĩ Nghịch Tinh Minh, định tặng đệ tử)"
+],
+"notes": [
+"Thuấn di để thoát thân; có thể phun máu để tăng uy lực · cổ bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 3,
+"ckind": null
+}
+},
+{
+"id": "i01745",
+"etype": "item",
+"name": "Phong Hỏa đồng trụ",
+"type": "trận khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Nghịch Tinh Minh"
+],
+"notes": [
+"108 cột (Phong Hỏa trụ) do Vạn Thiên Minh luyện, là nền của Phong Hỏa Thiên Tuyệt trận; 36 cột là bộ phận trọng yếu"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01746",
+"etype": "item",
+"name": "Thiên Phong Xa",
+"type": "xe pháp bảo bằng ngọc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Long lão giả"
+],
+"notes": [
+"Di chuyển tự do và ẩn thân trong Phong Hỏa đại trận, nhanh hơn tu sĩ Nguyên Anh thường"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01747",
+"etype": "item",
+"name": "Thanh La",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Long lão giả"
+],
+"notes": [
+"Long lão giả dùng nó chặt tay mình để thi triển huyết độn (người dịch ghi không rõ là vật gì)"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01748",
+"etype": "item",
+"name": "lệnh bài Tinh Cung khách khanh trưởng lão",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Chứng minh thân phận khách khanh trưởng lão; trong thiên hạ chỉ có một cái"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01749",
+"etype": "item",
+"name": "Xích Hồng Tiểu Cung",
+"type": "cung",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"nhân hình Khôi Lỗi của Hàn Lập"
+],
+"notes": [
+"Bắn ra mưa hỏa tiễn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01751",
+"etype": "item",
+"name": "Xích Hồng Thuẫn bài",
+"type": "khiên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Lục Đạo Cực Thánh"
+],
+"notes": [
+"Hóa thành hộ tráo hỏa hồng, bị Ma Tủy Phi Đao xuyên thủng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01752",
+"etype": "item",
+"name": "Tam Thần Bạch Cốt Phiên (phỏng chế)",
+"type": "tà khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Lục Đạo Cực Thánh"
+],
+"notes": [
+"Luyện từ xương người, đỉnh có ba đầu khô lâu (ngang Nguyên Anh sơ kỳ), nuốt máu thịt để mạnh thêm, phun âm khí và hóa Hắc Giao · bản phỏng chế; bản thật thuộc bảy đại tà khí của Linh Giới"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "grade",
+"tier": 4,
+"ckind": null
+}
+},
+{
+"id": "i01753",
+"etype": "item",
+"name": "Lam Sắc Ngọc Tán",
+"type": "lọng ngọc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Lục Đạo Cực Thánh"
+],
+"notes": [
+"Cản được kim hồ và thanh ti, nhưng bị kiếm vàng của Hàn Lập cắt rách"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01754",
+"etype": "item",
+"name": "ngọc giản lam ghi địa điểm người thân của Lăng Ngọc Linh",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1160
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ghi địa điểm để Hàn Lập đưa người thân của Lăng Ngọc Linh rời Tinh Hải nếu Tinh Cung đại bại"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01755",
+"etype": "item",
+"name": "Cốt Phiên",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1161
+],
+"owners": [
+"Lục Đạo Cực Thánh → bị Ngũ Ma nuốt"
+],
+"notes": [
+"có ba đầu khô lâu phun hắc khí; hung sát khí nặng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01756",
+"etype": "item",
+"name": "Tử Sắc Cự Băng",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1162
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"khối băng tím đóng tàn thi Lục Đạo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01757",
+"etype": "item",
+"name": "Thanh Phong Trúc Vân Kiếm",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1162
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phát kim sắc kiếm khí, hợp thành Kim Sắc Cự Kiếm hóa Kim Giao · sắc bén không dưới đỉnh giai pháp bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01758",
+"etype": "item",
+"name": "túi trữ vật của Lục Đạo Cực Thánh",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1162
+],
+"owners": [
+"Lục Đạo Cực Thánh → Hàn Lập"
+],
+"notes": [
+"có vài món bảo vật và ma đạo điển tịch, không có Lục Cực Chân Ma Công"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "desc",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01759",
+"etype": "item",
+"name": "Phong Hỏa Cự Trụ",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1162
+],
+"owners": [
+"Nghịch Tinh Minh"
+],
+"notes": [
+"mắt trận Phong Hỏa Thiên Tuyệt Đại Trận; bị Hàn Lập chém làm hai"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01760",
+"etype": "item",
+"name": "Lam Sắc Ngọc Câu",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1163
+],
+"owners": [
+"Lăng Ngọc Linh"
+],
+"notes": [
+"hóa lam hồng hộ thân trước Nguyên Từ Thần Sơn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01761",
+"etype": "item",
+"name": "Bạch Ngọc bài",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1163
+],
+"owners": [
+"Lăng Ngọc Linh → Hàn Lập"
+],
+"notes": [
+"mở và đóng cấm chế Ngọc Môn động Nguyên Từ Sơn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01762",
+"etype": "item",
+"name": "Kim Cương Trảo",
+"type": "bảo vật hộ thân",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1163
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tạo màn kim quang hộ thân, không chịu khống chế ngũ hành"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01763",
+"etype": "item",
+"name": "Thiên Trọng Sơn",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1164
+],
+"owners": [],
+"notes": [
+"bảo vật hình núi · phổ thông"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01764",
+"etype": "item",
+"name": "Càn Khôn Đái",
+"type": "không gian bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1165
+],
+"owners": [
+"Thiên Lan thánh thú (bản thể)"
+],
+"notes": [
+"có thể chứa Nguyên Từ Sơn"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01765",
+"etype": "item",
+"name": "giới tử pháp trận",
+"type": "bộ khí cụ bày trận",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1170
+],
+"owners": [
+"Thiên Cơ Các"
+],
+"notes": [
+"biến khe không gian thành dạng giới tử không gian; tốn hơn vạn linh thạch/năm, duy trì hai ba ngàn năm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01766",
+"etype": "item",
+"name": "vạn năm hỏa san hô",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1171
+],
+"owners": [],
+"notes": [
+"chống được phi kiếm khảm canh tinh · cực hiếm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01767",
+"etype": "item",
+"name": "thiền trượng vạn năm hỏa san hô",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1171
+],
+"owners": [
+"Nguyên Trí"
+],
+"notes": [
+"hóa xích giao, cản được Thanh Trúc Phong Vân Kiếm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01768",
+"etype": "item",
+"name": "Phật châu xanh biếc",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1171
+],
+"owners": [
+"Nguyên Trí"
+],
+"notes": [
+"tạo quang mạc lục sắc bảo hộ"
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01769",
+"etype": "item",
+"name": "Tân Long Ngâm",
+"type": "linh tửu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1173
+],
+"owners": [
+"Sán Khổ"
+],
+"notes": [
+"uống một ngụm bằng khổ tu một tháng; kỳ quả ủ rượu đã tuyệt chủng ở nhân giới · thiên địa linh tửu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "desc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01770",
+"etype": "item",
+"name": "kim cương hư ảnh La Hán của Nguyên Trí",
+"type": "hư ảnh bổn mạng pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1173
+],
+"owners": [
+"Nguyên Trí"
+],
+"notes": [
+"hư ảnh La Hán kim thân, có thể phình to"
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01771",
+"etype": "item",
+"name": "ngọc giản bí thuật luyện chế không gian giới tử",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1174
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ghi phương pháp luyện chế không gian giới tử"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01772",
+"etype": "item",
+"name": "phiến lụa vàng (ti võng) của Âm La Tông tông chủ",
+"type": "lụa pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1175
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hóa ti võng trùm hơn mười trượng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01773",
+"etype": "item",
+"name": "Lôi Chấn Tử",
+"type": "châu/viên cầu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1177
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"uy lực rất lớn, phàm nhân chỉ cần ít pháp lực cũng dùng được; Hàn Lập có hai viên (đen từ Phòng tông chủ, đỏ từ Ma Cưu tăng nhân) · thứ phẩm",
+"chứa hỏa linh lực lớn, dán phù triện"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01774",
+"etype": "item",
+"name": "Vạn Nhận Bàn",
+"type": "phỏng chế linh bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1179
+],
+"owners": [
+"Phong lão quái"
+],
+"notes": [
+"Ngọc bàn lục giác, phun ra ba bốn ngàn phi đao màu lam như núi đao. · phỏng chế linh bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 4,
+"ckind": null
+}
+},
+{
+"id": "i01775",
+"etype": "item",
+"name": "Ma Luyện Thiên Nguyên Đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1181
+],
+"owners": [
+"Ma Đà Sơn"
+],
+"notes": [
+"Giúp đột phá Hóa Thần, cảm ứng thiên địa linh khí dễ hơn; chỉ luyện từ linh dược Ma Đà Sơn; Hàn Lập gọi là Ma Nguyên Đan thất truyền từ thượng cổ."
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01776",
+"etype": "item",
+"name": "Ô Phượng Chi Linh",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1183
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hàn Lập dùng luyện chế Tam Diễm Phiến."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01777",
+"etype": "item",
+"name": "quyển trục núi Thúy phong",
+"type": "dị bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1187
+],
+"owners": [
+"Hô lão ma"
+],
+"notes": [
+"hóa mười tám tòa tiểu sơn, hợp thành cự sơn ngàn trượng, phóng yêu hồn Thương Viên · uy lực không kém linh bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01778",
+"etype": "item",
+"name": "Hoả Long Trụ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1191
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tạo vòng bảo hộ hoả thuộc tính trong dung nham, tốn nhiều pháp lực"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01779",
+"etype": "item",
+"name": "Càn Lam Bảo Đỉnh",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1192
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phun Kiền Lam Băng Diễm hoá thành hàn giao"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01780",
+"etype": "item",
+"name": "Ma Tuỷ Phi Đao",
+"type": "phi đao",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1192
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phi đao trong suốt, chém hoả linh nguyên khí đại thương"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01781",
+"etype": "item",
+"name": "dương thuỷ",
+"type": "linh dịch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1193
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tăng tuổi thọ mấy trăm năm; làm Huyền Thiên Tiên Đằng sống lại"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01782",
+"etype": "item",
+"name": "kim khuyết ngọc ngân châm",
+"type": "",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1194
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"có hoa văn hơi giống vân lá Huyền Thiên Tiên Đằng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01783",
+"etype": "item",
+"name": "giao lân thuẫn",
+"type": "thuẫn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1197
+],
+"owners": [
+"Kim Giao Vương"
+],
+"notes": [
+"tạo quầng sáng bảo hộ"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01784",
+"etype": "item",
+"name": "hai kiện giáo ngắn của Phong Hi",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1197
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"bị Hư Thiên Đỉnh hút mất"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01785",
+"etype": "item",
+"name": "Lục sắc tiểu bình",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"thu tinh hồn; tăng phúc linh dược"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01786",
+"etype": "item",
+"name": "Giao Đan thuộc tính Kim",
+"type": "yêu đan",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"luyện thành Đan Linh Căn hệ Kim · thập cấp"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01787",
+"etype": "item",
+"name": "Long Lân Linh Thụ",
+"type": "linh thụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ra Long Lân Quả"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01788",
+"etype": "item",
+"name": "tinh hồn Kim Giao Vương",
+"type": "tinh hồn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tinh hồn thập cấp yêu thú, thu trong Lục sắc tiểu bình"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01789",
+"etype": "item",
+"name": "bộ xương Kim sắc Cốt Giao",
+"type": "xương yêu thú",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"xác Kim Giao Vương"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "type",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01790",
+"etype": "item",
+"name": "túi trữ vật của Phong Hi và Kim Giao Vương",
+"type": "túi trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chứa ngọc giản, Thối Cốt Quyết"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01791",
+"etype": "item",
+"name": "ngọc giản yêu văn của Phong Hi",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1198
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ghi công pháp yêu tu, công hiệu Long Lân Quả, bí thuật cấy trồng Linh Thụ"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01792",
+"etype": "item",
+"name": "Hinh Hương Đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1200
+],
+"owners": [
+"Bích tiên tử"
+],
+"notes": [
+"tẩy tủy, tăng tiến pháp lực"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01793",
+"etype": "item",
+"name": "Hóa Giao Hoàn",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1200
+],
+"owners": [
+"lão giả râu tóc bạc trắng"
+],
+"notes": [
+"giúp mãng/xà tiến hóa thành giao long"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01794",
+"etype": "item",
+"name": "yêu đan Lôi Kình Thú",
+"type": "yêu đan",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1200
+],
+"owners": [
+"Bích tiên tử"
+],
+"notes": [
+"phối dược · lục/thất cấp"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01795",
+"etype": "item",
+"name": "ngọc giản hải đồ Ngũ Long Hải",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1201
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hải đồ khu vực Ngũ Long Hải"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01796",
+"etype": "item",
+"name": "ba kiện bảo vật và đan dược Hàn Lập ban",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1202
+],
+"owners": [
+"ba môn hạ của Hướng Chi Lễ"
+],
+"notes": [
+"thưởng công canh giữ không gian tiết điểm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01797",
+"etype": "item",
+"name": "Hàn Nguyên",
+"type": "bản mệnh tinh nguyên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1203
+],
+"owners": [
+"Băng Phượng"
+],
+"notes": [
+"Dịch kinh tẩy tủy, bình hành âm dương; giải Long Ngâm chi thể."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01798",
+"etype": "item",
+"name": "Bản mệnh Nguyên Thần Đăng",
+"type": "đèn mệnh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1203
+],
+"owners": [],
+"notes": [
+"Cho người ở lại biết sống chết; Hàn Lập và Xa lão yêu không để lại."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01799",
+"etype": "item",
+"name": "Kim Thước Hoàn",
+"type": "viên hoàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1204
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Bảo vật phòng hộ, khi phát động hiện vô số huyễn ảnh; một trong ba bảo vật phòng hộ tốt nhất Hàn Lập thu được."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01800",
+"etype": "item",
+"name": "Xích hồng tiểu kiếm",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1204
+],
+"owners": [
+"Ưng nhãn lão giả"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01801",
+"etype": "item",
+"name": "Kim Chuyên",
+"type": "pháp bảo hình viên gạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1204
+],
+"owners": [
+"Lão giả mày rậm"
+],
+"notes": [
+"Hóa thành cự chuyên mấy trượng ép xuống."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01802",
+"etype": "item",
+"name": "Thiên Thuyền",
+"type": "băng thuyền phòng ngự",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1207
+],
+"owners": [
+"Băng Phượng"
+],
+"notes": [
+"Luyện từ Hàn Nguyên hơn vạn năm, phóng to hơn mười trượng, bảo hộ khi vào tiết điểm."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01803",
+"etype": "item",
+"name": "Minh Hà Chi Hiệt",
+"type": "tà vật cấm chế",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1209
+],
+"owners": [
+"lão giả họ Tính"
+],
+"notes": [
+"Ước thúc được cả Nguyên Anh kỳ tu sĩ."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01804",
+"etype": "item",
+"name": "Kim Oánh Kiếm",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1209
+],
+"owners": [
+"Trương Khuê"
+],
+"notes": [
+"Kiếm khảm trung giai kim thuộc tính linh thạch, phàm nhân đeo bao tay da thú để dùng. · đê giai"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01805",
+"etype": "item",
+"name": "Thanh Tâm Phù",
+"type": "phù triện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1211
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Giảm bớt thống khổ."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01806",
+"etype": "item",
+"name": "Diệt Tiên Lôi",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1211
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hàn Lập giữ hai viên trên người; còn gọi Diệt Tiên Châu, xuất kỳ bất ý có thể làm Hóa Thần kỳ yêu tu bị thương nặng."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "desc",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01807",
+"etype": "item",
+"name": "Bình nhỏ xanh biếc",
+"type": "bình thần bí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1211
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Bình nhỏ màu xanh biếc thần bí, trông bình thường; Hàn Lập giữ trên người."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01808",
+"etype": "item",
+"name": "Tiểu Hồi Xuân Trận",
+"type": "trận pháp linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1213
+],
+"owners": [
+"bốn thiếu nữ"
+],
+"notes": [
+"Bộ tiểu kỳ và trận đồ; tăng sức, xóa mệt cho người trong trận nhưng hút mất hai ba năm thọ nguyên; đã cạn uy năng."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01809",
+"etype": "item",
+"name": "Kim bối cửu hoàn đao",
+"type": "đao",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1216
+],
+"owners": [
+"cửa hàng binh khí"
+],
+"notes": [
+"luyện từ ô thiết, nặng, chém sắt như bùn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01810",
+"etype": "item",
+"name": "Cầu Long Tác",
+"type": "dây trói",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1217
+],
+"owners": [
+"cửa hàng binh khí"
+],
+"notes": [
+"luyện từ tơ vàng, chuyên trói buộc yêu thú"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01811",
+"etype": "item",
+"name": "Nguyệt Hồ Kiếm",
+"type": "nhuyễn kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1217
+],
+"owners": [
+"cửa hàng binh khí"
+],
+"notes": [
+"luyện từ đồng đỏ, nhẹ và cứng · thượng phẩm (phàm)"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01812",
+"etype": "item",
+"name": "linh thạch trung giai xanh nước biển",
+"type": "linh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1217
+],
+"owners": [
+"hán tử họ Bảo"
+],
+"notes": [
+"trung giai"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01813",
+"etype": "item",
+"name": "Bạo Tinh Tiễn",
+"type": "tên nỏ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1221
+],
+"owners": [
+"Thành chủ An Viễn Thành (đặt hàng từ Thiên Đông Thương Hành)"
+],
+"notes": [
+"Có đặc tính giúp bảo vệ tầng không trung chống phi cầm."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01814",
+"etype": "item",
+"name": "Kim Oanh Kiếm",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1222
+],
+"owners": [
+"Trương Khuê"
+],
+"notes": [
+"đoản kiếm màu vàng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01815",
+"etype": "item",
+"name": "linh trạc",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1222
+],
+"owners": [],
+"notes": [
+"linh cụ đeo tay của luyện thể sĩ, có thể đặt linh thạch để kích phát uy năng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01816",
+"etype": "item",
+"name": "linh giới",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1222
+],
+"owners": [],
+"notes": [
+"giới chỉ linh cụ; của quan quân họ Tiếu hóa kiếm ảnh hộ thân · đê giai"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "name",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01817",
+"etype": "item",
+"name": "huyết châu của cung trang thiếu phụ",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1225
+],
+"owners": [
+"cung trang thiếu phụ"
+],
+"notes": [
+"Viên hồng châu dùng huyết vụ dò tìm người còn sống; sau bị con rối nuốt vào."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01818",
+"etype": "item",
+"name": "thi thể Triệu thành chủ",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1225
+],
+"owners": [
+"cung trang thiếu phụ"
+],
+"notes": [
+"Xác Triệu thành chủ bị hắc bào lão giả Minh Thi Cốc hồi phục, rồi bị cung trang thiếu phụ dùng làm con rối phân thân."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01819",
+"etype": "item",
+"name": "ngọc bội tinh hồn",
+"type": "tín vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1226
+],
+"owners": [
+"Hàn Lập (được giao từ Tần Kỳ Quyền, Phan Thanh và đôi nam nữ)"
+],
+"notes": [
+"Chứa một tia tinh hồn đệ tử, giúp trưởng bối truy tìm; bị hủy thì chủ bị tổn thương tâm thần."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01820",
+"etype": "item",
+"name": "Thất Diệp Âm Huyết Chi Thảo",
+"type": "linh thảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1226
+],
+"owners": [],
+"notes": [
+"Tăng khả năng Kết Đan; được yêu thú bảo vệ bằng cấm chế kim hành."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01821",
+"etype": "item",
+"name": "Truyền Thừa Châu",
+"type": "bảo vật truyền thừa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1228
+],
+"owners": [
+"Đại Nhi"
+],
+"notes": [
+"Truyền kinh nghiệm, bí thuật, trí nhớ của tiền bối Hắc Phượng Tộc cho hậu bối."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01822",
+"etype": "item",
+"name": "Kim Giao Kiếm",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1229
+],
+"owners": [
+"Phạm bàn tử"
+],
+"notes": [
+"rút kiếm có tiếng long ngâm, kim mang hóa thành tiểu giao vàng; thân kiếm dài ba thước, chuôi khảm ba linh thạch khác màu · đỉnh cấp linh cụ, có khả năng hóa khí thành hình"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01823",
+"etype": "item",
+"name": "Kim Cương Quyết",
+"type": "công pháp luyện thể",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1230
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"xem mục techniques"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01824",
+"etype": "item",
+"name": "Huyết Âm Chi Thảo",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1230
+],
+"owners": [],
+"notes": [
+""
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01825",
+"etype": "item",
+"name": "Xác Lục Dực Sương Công",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1231
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"xác côn trùng cực cứng, ngân tiên toàn lực cũng không hư tổn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01826",
+"etype": "item",
+"name": "Thiên Nguyên Vũ Cụ",
+"type": "bộ linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1232
+],
+"owners": [
+"Thiên Nguyên Thánh Hoàng (nay được đưa ra đấu giá)"
+],
+"notes": [
+"năm kiện dùng cùng lúc, tăng sức mạnh theo thân thể luyện thể sĩ; của Thiên Nguyên Thánh Hoàng · đỉnh bậc tinh phẩm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01827",
+"etype": "item",
+"name": "Hắc Vân Kiếm",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1232
+],
+"owners": [
+"Điền Hưng"
+],
+"notes": [
+"mua bằng mười khối trung giai linh thạch · đê giai"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01828",
+"etype": "item",
+"name": "Khối khoáng thạch màu xám",
+"type": "linh cụ tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1233
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tài liệu linh cụ biến dị hiếm, hình chữ nhật màu tro ảm đạm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01829",
+"etype": "item",
+"name": "Ngân Tâm Thạch",
+"type": "linh cụ tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1234
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"miếng đá bạc nhạt cỡ nắm tay; Hàn Lập và nữ họ Lữ cùng muốn mua"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01830",
+"etype": "item",
+"name": "Trường Thương",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1235
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Cán đen, thân xám bạc, chuôi gắn tinh thạch xanh; kích hoạt linh lực tinh thạch để phóng ra. Bị kiếm ti phá hủy."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01831",
+"etype": "item",
+"name": "chiến giáp",
+"type": "linh cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1235
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Chiến giáp xám tro, hóa hôi sắc vân vụ chắn kiếm ti; bị hủy."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01832",
+"etype": "item",
+"name": "Hồi Thần Huyết",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1235
+],
+"owners": [
+"tên phản nghịch Linh Tộc"
+],
+"notes": [
+"Còn gọi Thần Huyết (có chỗ viết Hồi Thần Quyết); báu vật Ngũ Hành Linh Tộc bị phản nghịch mang đi, chứa bí mật của Linh tộc."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01833",
+"etype": "item",
+"name": "Vạn Hồn Ti",
+"type": "",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1236
+],
+"owners": [],
+"notes": [
+"Hoàng Lương Linh Quân tưởng hôi ti là Vạn Hồn Ti, thực ra là huyễn thuật."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01834",
+"etype": "item",
+"name": "phật châu đen",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1236
+],
+"owners": [
+"đầu đà"
+],
+"notes": [
+"Hóa hắc vân hộ thân."
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01835",
+"etype": "item",
+"name": "thiên giới linh thạch",
+"type": "linh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1236
+],
+"owners": [],
+"notes": [
+"Thưởng một trăm vạn khối cho người tìm được tên Linh Tộc."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01836",
+"etype": "item",
+"name": "ngọc Thiên Thi",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1237
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Giúp thân thể Hàn Lập cứng như pháp bảo."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01837",
+"etype": "item",
+"name": "Ích Độc Đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1237
+],
+"owners": [
+"nhóm luyện thể sĩ Nhân tộc"
+],
+"notes": [
+"Kháng độc vụ quái xà."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01838",
+"etype": "item",
+"name": "Thái Ất ngân tinh chi",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1239
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ăn vào thân thể mọc vảy ngân tinh, không sợ thủy hỏa đao thương; kém Kim Cương Quyết."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01839",
+"etype": "item",
+"name": "phệ hỏa châu",
+"type": "bản thể",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1240
+],
+"owners": [
+"Phệ Viêm"
+],
+"notes": [
+"Bản thể của Phệ Viêm, cắn nuốt thần niệm."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01840",
+"etype": "item",
+"name": "Huyết Dương Đan",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1243
+],
+"owners": [],
+"notes": [
+"Luyện từ Thần Huyết; Nguyên Anh ăn tăng trăm năm khổ tu."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01841",
+"etype": "item",
+"name": "Phệ Viêm xích hồng bảo châu",
+"type": "bảo châu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1243
+],
+"owners": [
+"Phệ Viêm"
+],
+"notes": [
+"Bị hòa tan vào hỏa điểu của Hàn Lập."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01842",
+"etype": "item",
+"name": "Tị Thủy Ngọc Tê Giác",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1244
+],
+"owners": [
+"Lam thành chủ"
+],
+"notes": [
+"Thần kỳ, có ích khi vào Chích Quang Đàm (theo lời đồn)."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01843",
+"etype": "item",
+"name": "Khăn Gấm Xích Hồng",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1245
+],
+"owners": [
+"Cung trang thiếu phụ"
+],
+"notes": [
+"Hóa màn hào quang hộ thân."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01844",
+"etype": "item",
+"name": "Bạch Ngọc Đại Ấn",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1246
+],
+"owners": [
+"Hoàng Lương linh quân"
+],
+"notes": [
+"Nguyên Anh tế ra, hóa lớn nện xuống, hấp thụ linh khí tăng uy lực."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01845",
+"etype": "item",
+"name": "thạch bổng Linh Sa",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1246
+],
+"owners": [
+"Độc Nhãn Cự Nhân"
+],
+"notes": [
+"Dài bằng nửa thân Cự Nhân, cực nặng."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01846",
+"etype": "item",
+"name": "Linh Sa",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1246
+],
+"owners": [],
+"notes": [
+"Tài liệu truyền thuyết nặng hơn tinh thiết cùng thể tích."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01847",
+"etype": "item",
+"name": "bạch sắc Đại Ấn",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1247
+],
+"owners": [
+"Hoàng Lương Linh Quân"
+],
+"notes": [
+"phóng to che trời, gọi là Ngọc Ấn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01848",
+"etype": "item",
+"name": "Thạch Bổng",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1247
+],
+"owners": [
+"Cự Nhân"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01849",
+"etype": "item",
+"name": "Vạn Hi Uế Thổ",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1247
+],
+"owners": [
+"Thiên Khuê Lang Vương"
+],
+"notes": [
+"tìm được trong thi thể Cự Nhân"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01850",
+"etype": "item",
+"name": "Vạn Hi Yêu Tháp",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1247
+],
+"owners": [
+"Thiên Khuê Lang Vương"
+],
+"notes": [
+"bài danh Hỗn Độn Vạn Linh Bảng"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01851",
+"etype": "item",
+"name": "bát ngọc màu lam",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1247
+],
+"owners": [
+"tên Linh Tộc phản nghịch"
+],
+"notes": [
+"bảo vệ tiểu bình, mất linh tính khi chủ chết"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01852",
+"etype": "item",
+"name": "ngũ sắc ngọc phủ",
+"type": "búa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1248
+],
+"owners": [
+"Hoàng Lương Linh Quân"
+],
+"notes": [
+"ngưng tụ từ quang hà, lôi minh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01853",
+"etype": "item",
+"name": "Thiên Tiên Châu",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1249
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hai viên hồng hắc tạo lốc xoáy"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01854",
+"etype": "item",
+"name": "Linh Giới Thủ Trạc",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1250
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "name",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01855",
+"etype": "item",
+"name": "phù triện tím",
+"type": "phù triện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1252
+],
+"owners": [
+"Thiên Uyên Vệ"
+],
+"notes": [
+"hóa quang nhân lôi điện mười trượng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01857",
+"etype": "item",
+"name": "trung giai linh thạch",
+"type": "linh thạch",
+"n_batches": 1,
+"generic": true,
+"chapters": [
+1253
+],
+"owners": [],
+"notes": [
+"năm xưa dùng một lần để truyền tống Thiên Nam tới Loạn Tinh Hải · trung giai"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01858",
+"etype": "item",
+"name": "Thanh Minh chiến giáp",
+"type": "chiến giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1253
+],
+"owners": [
+"Thanh Minh Vệ"
+],
+"notes": [
+"giáp màu xanh của Thanh Minh Vệ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01859",
+"etype": "item",
+"name": "Kim giáp",
+"type": "chiến giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1253
+],
+"owners": [
+"Kim Giáp Thiên Uyên Vệ"
+],
+"notes": [
+"giáp vàng của Kim Giáp Thiên Uyên Vệ, cao cấp nhất trong các màu giáp"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01860",
+"etype": "item",
+"name": "ngọc bội Thanh Minh Vệ số năm mươi sáu",
+"type": "lệnh bài thân phận",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1255
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ngọc bội xanh khắc Ngân Khoa Văn và số năm mươi sáu, chứng nhận chức Thanh Minh Vệ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01861",
+"etype": "item",
+"name": "ngọc giản bản đồ Thiên Uyên Thành",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1255
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ghi bản đồ thành để nghiên cứu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01862",
+"etype": "item",
+"name": "trữ vật thủ trạc của Triệu Vô Quy",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1255
+],
+"owners": [
+"Triệu Vô Quy"
+],
+"notes": [
+"lấy ngọc bội và ngọc giản ra"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01863",
+"etype": "item",
+"name": "Hắc quang thiết bài",
+"type": "thiết bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1256
+],
+"owners": [
+"lão giả nhỏ gầy"
+],
+"notes": [
+"bài nộp ở Ngọc Khuyết Các để đánh dấu số trên bản đồ linh địa"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01864",
+"etype": "item",
+"name": "vòng tay trữ vật của lão giả nhỏ gầy",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1256
+],
+"owners": [
+"Thanh bào trung niên"
+],
+"notes": [
+"được Thanh bào trung niên kiểm tra và thu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01865",
+"etype": "item",
+"name": "Ngân Tiên Chi",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1256
+],
+"owners": [
+"Kim bàn tử"
+],
+"notes": [
+"tỏa ngân quang và hương thơm; đủ đổi một chỗ linh địa · bốn ngàn năm (thiếu vài trăm năm)"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01866",
+"etype": "item",
+"name": "hộp gấm ngọc bội xanh",
+"type": "hộp đựng",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1256
+],
+"owners": [
+"Kim bàn tử"
+],
+"notes": [
+"đựng Ngân Tiên Chi, làm từ khối ngọc bội xanh lớn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01867",
+"etype": "item",
+"name": "hộp ngọc trắng của Hàn Lập",
+"type": "hộp đựng",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1257
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hàn Lập định dâng đổi linh địa nhưng được miễn, thu lại"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01868",
+"etype": "item",
+"name": "ngọc bội chọn linh địa của Hàn Lập",
+"type": "ngọc bội",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1257
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"dùng đánh dấu chọn linh địa trên bình phong"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01869",
+"etype": "item",
+"name": "Linh bảo của Hàn Lập",
+"type": "linh bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1257
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hàn Lập mang theo Linh bảo (nhắc ở ch1257) · Linh bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "tier/lineage",
+"tier": 5,
+"ckind": null
+}
+},
+{
+"id": "i01870",
+"etype": "item",
+"name": "Thượng cổ bảo vật của Kim bàn tử",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1258
+],
+"owners": [
+"Kim bàn tử"
+],
+"notes": [
+"bảo vật thượng cổ, nghe đồn uy lực ngang Linh bảo; Kim bàn tử nói chỉ dùng phòng thân"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 3,
+"ckind": null
+}
+},
+{
+"id": "i01871",
+"etype": "item",
+"name": "Kim liên",
+"type": "kiếm trận/pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1259
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"72 phi kiếm hóa kim liên, có thể gộp thành đóa lớn hơn mười trượng."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01872",
+"etype": "item",
+"name": "Đoạn Tâm Pháp Luân",
+"type": "pháp luân",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1259
+],
+"owners": [
+"Hán tử họ Ông"
+],
+"notes": [
+"Ngân luân bằng Lê Kim Sa, thần thông cắt chém; bị Kim liên phá vỡ. · Linh bảo"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "tier/lineage",
+"tier": 5,
+"ckind": null
+}
+},
+{
+"id": "i01873",
+"etype": "item",
+"name": "Lê Kim Sa",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1260
+],
+"owners": [
+"Hán tử họ Ông"
+],
+"notes": [
+"Tài liệu hiếm vùng man hoang dùng luyện Đoạn Tâm Pháp Luân."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01874",
+"etype": "item",
+"name": "Lam Tinh Sa",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1260
+],
+"owners": [
+"Hán tử họ Ông"
+],
+"notes": [
+"Lam sa do Ông hán tử tự tế luyện, biến thành vân sa và nham thạch; bị Hư Thiên Đỉnh hút một phần."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01875",
+"etype": "item",
+"name": "khôi lỗi xanh biếc của Hán tử họ Ông",
+"type": "khôi lỗi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1260
+],
+"owners": [
+"Hán tử họ Ông"
+],
+"notes": [
+"Khôi lỗi người cao hai trượng, da xanh biếc trong suốt, to dần khi bước đi, lực quyền kinh người."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01876",
+"etype": "item",
+"name": "tấm ngân phù của Hán tử họ Ông",
+"type": "phù",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1260
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Phù triện bạc hóa thành Hắc sắc cự lang; sau khi bị diệt còn lại ảm đạm, Hàn Lập thu giữ."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01877",
+"etype": "item",
+"name": "Thanh Minh Bội",
+"type": "ngọc bội",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1262
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ngọc bội xanh của Hàn Lập, được rót dấu hiệu linh địa."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01878",
+"etype": "item",
+"name": "Mê Thiên Ngũ Sắc Phiên",
+"type": "phiên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1263
+],
+"owners": [
+"Công Dương Kĩ"
+],
+"notes": [
+"Ẩn tung chí bảo, điên đảo ngũ hành, hóa vật vô hình. · chí bảo"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01879",
+"etype": "item",
+"name": "Huyền Thiên Linh Căn",
+"type": "linh căn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1264
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Các đoạn linh căn chiết từ Tiên Đằng, đều chết cùng cây."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01880",
+"etype": "item",
+"name": "kim kiếm truyền thư",
+"type": "phù truyền tin",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1266
+],
+"owners": [],
+"notes": [
+"tiểu kiếm vàng mang ngọc giản lệnh nhiệm vụ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01881",
+"etype": "item",
+"name": "Tuyết Bạch Phi Kiếm",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1269
+],
+"owners": [
+"Hứa tiên tử"
+],
+"notes": [
+"hóa Băng Kiếm mấy trượng, thuấn di chém · bổn mạng pháp bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01882",
+"etype": "item",
+"name": "Bạch sắc hồ lô",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1269
+],
+"owners": [
+"Trác Trùng"
+],
+"notes": [
+"khắc Ngân Khoa Văn, bắt giữ dị tộc dưới cấp Chân Linh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01883",
+"etype": "item",
+"name": "Băng Tinh Kiếm",
+"type": "phi kiếm bổn mạng pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"Hứa tiên tử"
+],
+"notes": [
+"Cực hàn, băng phong; được Phệ Linh Thiên Hỏa gia trì hoá ngân sắc hỏa điểu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01884",
+"etype": "item",
+"name": "Bích Nhãn Chân Thiềm Cổ Thú Linh Huyết",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [],
+"notes": [
+"Chủ liệu của Chân Thiềm Dịch · cực hiếm, từ Man Hoang"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01885",
+"etype": "item",
+"name": "Thiên niên kim chi",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"Hàn Lập (mua)"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01886",
+"etype": "item",
+"name": "Hoàng Kim Thảo",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [],
+"notes": [
+"Tài liệu phương thuốc Hàn Lập thiếu · năm ngàn năm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01887",
+"etype": "item",
+"name": "Khôi Lỗi Phù",
+"type": "phù triện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [],
+"notes": [
+"Triệu hồi người bị phong ấn làm khôi lỗi, có thể phục chế tu vi công pháp người dùng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01888",
+"etype": "item",
+"name": "Thiên Lôi Thành Mộc",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Mộc linh khí và lôi lực cuồng bạo, bên trong có lôi văn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01889",
+"etype": "item",
+"name": "Càn Nguyên Đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"lão giả bán Thiên Lôi Thành Mộc (đang luyện)"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01890",
+"etype": "item",
+"name": "hạt giống linh dược và ấu thảo",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hạt giống/ấu thảo Man Hoang để nuôi trong tiểu bình"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01891",
+"etype": "item",
+"name": "phù triện và tài liệu Ngân Đẩu Văn",
+"type": "phù triện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1270
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Phù triện nghiên cứu, tài liệu luyện Ngân Đẩu Văn phù"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01892",
+"etype": "item",
+"name": "Kim Châu",
+"type": "lôi vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1271
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Viên châu vàng mang lôi văn, lôi lực bất ổn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01893",
+"etype": "item",
+"name": "Lục Ba Nhận",
+"type": "phi đao bổn mạng pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1271
+],
+"owners": [
+"Ải Tử"
+],
+"notes": [
+"Hoá độc giác lục giao; bị Hoàng Bảo gia cường bằng linh phù"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01894",
+"etype": "item",
+"name": "Độc Mãng Lệnh",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1274
+],
+"owners": [
+"người mua vô danh"
+],
+"notes": [
+"khu sử tinh phách ba Cổ Mãng, tương đương ba Nguyên Anh · dị bảo"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01897",
+"etype": "item",
+"name": "Man Hoang dị quả màu tím",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1275
+],
+"owners": [],
+"notes": [
+"giá gần ngàn vạn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01898",
+"etype": "item",
+"name": "Kim Phủ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1275
+],
+"owners": [
+"Hà đạo hữu"
+],
+"notes": [
+"đại phủ kim quang"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01899",
+"etype": "item",
+"name": "Tam sắc Thanh Kiếp Hỏa",
+"type": "hỏa diễm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1275
+],
+"owners": [
+"Hà đạo hữu"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01900",
+"etype": "item",
+"name": "Tuyết Giao Thảo",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1276
+],
+"owners": [
+"Xích lão giả"
+],
+"notes": [
+"mười vạn một ngàn năm, giá 700 vạn · vạn năm linh thảo"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01901",
+"etype": "item",
+"name": "Vạn Năm Linh Thảo",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1276
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"thuốc dẫn/phụ trợ cho mọi linh đan Hóa Thần trở lên"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01902",
+"etype": "item",
+"name": "Bình Hải Qua",
+"type": "linh bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1276
+],
+"owners": [
+"tu sĩ xa lạ"
+],
+"notes": [
+"giáo ngắn lam sắc · Thông Thiên Linh Bảo, Hỗn Độn Vạn Linh Bảng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "tier/lineage",
+"tier": 6,
+"ckind": null
+}
+},
+{
+"id": "i01903",
+"etype": "item",
+"name": "Âm Dương Hóa Cực Quyết ngọc giản",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1277
+],
+"owners": [
+"người giọng lười biếng"
+],
+"notes": [
+"ghi pháp quyết Âm Dương Hóa Cực Quyết"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01904",
+"etype": "item",
+"name": "Tử Phong Tán",
+"type": "linh bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1278
+],
+"owners": [
+"Kim lão ma"
+],
+"notes": [
+"dù tím bao người truyền tống/độn đi · Linh Bảo"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "tier/lineage",
+"tier": 5,
+"ckind": null
+}
+},
+{
+"id": "i01905",
+"etype": "item",
+"name": "bát giác pháp bàn",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1278
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"thu tín hiệu Vạn Lung Châu, hiện quang mạc định vị"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01906",
+"etype": "item",
+"name": "cây quạt nhỏ ngũ sắc",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1278
+],
+"owners": [
+"Minh lão quái"
+],
+"notes": [
+"độn thổ trong ngũ sắc thải vân"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i01907",
+"etype": "item",
+"name": "miếng da thú màu hồng",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1280
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tài liệu Hàn Lập luyện chế cùng phấn mạt"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01908",
+"etype": "item",
+"name": "Bạch ngọc cốt thủ",
+"type": "pháp bảo luyện từ xương người",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1284
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ma trảo Ngọc Cốt Nhân Ma, có kim sắc phù văn, từng thông linh; ngón cái giấu ngọc bài"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01910",
+"etype": "item",
+"name": "ngọc giản Thác Thiên Ma Công",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1285
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"khẩu quyết Thác Thiên Ma Công, màu hồng nhạt"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01911",
+"etype": "item",
+"name": "Lôi Phù",
+"type": "phù",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1286
+],
+"owners": [
+"Nhạc đạo hữu"
+],
+"notes": [
+"phóng lôi điện khắc chế Ảnh Tộc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01912",
+"etype": "item",
+"name": "Tứ Phương Cẩm Mạt",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1287
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hóa vạn ngân ti có lôi hồ, vây khốn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01913",
+"etype": "item",
+"name": "Cốt giới",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1287
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"năm chiếc nhẫn xương năm màu phun hàn diễm ngũ sắc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01914",
+"etype": "item",
+"name": "Già Quang Bội",
+"type": "bội",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1288
+],
+"owners": [],
+"notes": [
+"che giấu thân phận khi vào Thái Huyền Điện"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01915",
+"etype": "item",
+"name": "ngọc bài công trạng",
+"type": "ngọc bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1288
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ghi công trạng để vào Thiên Nghiễm Điện nghe giảng đạo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01916",
+"etype": "item",
+"name": "vạn năm Huyền Ngọc",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1290
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"vạn năm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01919",
+"etype": "item",
+"name": "Thiên Mộc Mộng La Lung Tráo",
+"type": "cấm chế/bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1292
+],
+"owners": [
+"Mộc Linh Tộc"
+],
+"notes": [
+"tu sĩ trên Hóa Thần tiến vào sẽ bại lộ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01920",
+"etype": "item",
+"name": "Hóa Vô Thuẫn",
+"type": "huyền thiên linh bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1294
+],
+"owners": [],
+"notes": [
+"(chỉ được nhắc đến) Bị chủ nhân mang chạy trốn trên ba đại lục vạn năm trong bách tộc đại chiến trước · bài danh đệ tứ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "tier/lineage",
+"tier": 7,
+"ckind": null
+}
+},
+{
+"id": "i01921",
+"etype": "item",
+"name": "Tứ Thần Hương",
+"type": "linh hương",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1294
+],
+"owners": [
+"Thiên Nguyên Thánh Hoàng"
+],
+"notes": [
+"Khắc chế Ảnh Tộc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01922",
+"etype": "item",
+"name": "Ngọc Bát",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1294
+],
+"owners": [
+"Thiên Nguyên Thánh Hoàng"
+],
+"notes": [
+"Thanh sắc ngọc bát phun thanh hà thu Tử Ảnh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01923",
+"etype": "item",
+"name": "Bích Ngọc Tỳ Bà",
+"type": "cổ bảo phỏng chế",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1295
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"Phỏng chế Sá Linh Tỳ Bà, chỉ có thần thông Thạch Hóa · so sánh được với Linh Bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 4,
+"ckind": null
+}
+},
+{
+"id": "i01924",
+"etype": "item",
+"name": "Thập Cự Ma",
+"type": "khôi lỗi/ma vật đang luyện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1297
+],
+"owners": [
+"Thiên Diệu"
+],
+"notes": [
+"Cần xương Lôi Quy làm tài liệu"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01925",
+"etype": "item",
+"name": "Hắc Mộc Bổng",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1297
+],
+"owners": [
+"Thiên Mục Cự Nhân"
+],
+"notes": [
+"Cự bổng"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01926",
+"etype": "item",
+"name": "Chi Long Thảo",
+"type": "linh thảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1298
+],
+"owners": [],
+"notes": [
+"Cây kết Chi Long Quả, cao ba bốn mươi trượng, lá như cự kiếm, nhiều gai"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01928",
+"etype": "item",
+"name": "Ngân Giao Khôi Lỗi",
+"type": "khôi lỗi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1299
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"Hai con, dán Không Minh Phù để đánh lén · tương đương Nguyên Anh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01929",
+"etype": "item",
+"name": "Thanh Bạch vũ sí",
+"type": "đôi cánh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1299
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hiện kèm tiếng sấm sét sau lưng Hàn Lập"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01930",
+"etype": "item",
+"name": "Hắc Mộc Cự Bổng",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1300
+],
+"owners": [
+"Thiên Mục Cự Nhân"
+],
+"notes": [
+"gậy gỗ đen lớn"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01931",
+"etype": "item",
+"name": "tỳ bà phỏng chế Linh Bảo",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1300
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"đàn tỳ bà phát hoàng quang tấn công · phỏng chế Linh Bảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 4,
+"ckind": null
+}
+},
+{
+"id": "i01932",
+"etype": "item",
+"name": "bạch kim Đoản Qua",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1300
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"hai cái hóa giao long trắng chém xuống"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01933",
+"etype": "item",
+"name": "hoàng kim chiến giáp / Hoàng Sắc Đồng Giáp Phù",
+"type": "giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1300
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"giáp lân phiến vàng phủ toàn thân kèm cánh đồng, hình thành từ phù"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01934",
+"etype": "item",
+"name": "cự đồng sí",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1300
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"đôi cánh lớn màu đồng cho độn thuật tạo tàn ảnh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01935",
+"etype": "item",
+"name": "Bích Linh Mộc",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1301
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tài liệu thượng cấp luyện khí Mộc thuộc tính, thủy hỏa bất xâm, khắc pháp trận, luyện linh chu phi toa · vạn năm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01936",
+"etype": "item",
+"name": "phi xa thanh sắc",
+"type": "phi xa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1301
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"phi xa nhanh nhưng dễ gây chú ý"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01937",
+"etype": "item",
+"name": "đan hoàn xích hồng",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1301
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"linh đan hồi nguyên khí"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01938",
+"etype": "item",
+"name": "Long Dung quả",
+"type": "linh quả",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1303
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"từng cải tạo thân thể Hàn Lập"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01939",
+"etype": "item",
+"name": "hồng ti",
+"type": "pháp bảo thần thông",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1303
+],
+"owners": [
+"Tử Vân thượng nhân"
+],
+"notes": [
+"tơ đỏ từ tay áo lão đạo, chặt đứt vẫn phục hồi"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01940",
+"etype": "item",
+"name": "huyết kiếm đầu rồng thân phượng",
+"type": "kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1304
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"kiếm dài ba thước đỏ như máu, vô thanh tức diệt thanh ảnh, phân rã thành tinh huyết thu vào tay"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01941",
+"etype": "item",
+"name": "yêu đan của Bạch mi thanh niên",
+"type": "yêu đan",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1304
+],
+"owners": [
+"Bạch mi thanh niên"
+],
+"notes": [
+"châu đen khổ tu nhiều năm, tự bạo gây hắc quang"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01942",
+"etype": "item",
+"name": "ngọc bài xanh khảm châu",
+"type": "ngọc bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1304
+],
+"owners": [
+"Tiểu Hồng"
+],
+"notes": [
+"ngọc bài xanh khảm viên châu bị hủy, Tiểu Hồng bắn vỡ"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01943",
+"etype": "item",
+"name": "bình thuốc đỏ sậm",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1305
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+"đan đỏ tươi uống hồi phục"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01944",
+"etype": "item",
+"name": "tiểu đao trong suốt",
+"type": "đao",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1305
+],
+"owners": [
+"Tử Vân thượng nhân"
+],
+"notes": [
+"dài nửa xích, đao mang như tuyết phá quang hoàn"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01945",
+"etype": "item",
+"name": "năm khô lâu cốt giới",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1305
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"năm nhẫn xương gọi năm bộ khô lâu phun cực hàn chi diễm hợp ngũ sắc diễm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01946",
+"etype": "item",
+"name": "Thất Thần Thứ",
+"type": "thần thông thần hồn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1305
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"công kích thần thức, chỉ hiệu quả khi bất ngờ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01947",
+"etype": "item",
+"name": "dược bình",
+"type": "bình ngọc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1307
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ba cổ văn, có cấm chế; chỉ mở khi hoàn thành nhiệm vụ, nếu cố mở thì đan dược hỏng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01948",
+"etype": "item",
+"name": "quang bào",
+"type": "pháp bào",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1307
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phát lôi quang vàng bạc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01949",
+"etype": "item",
+"name": "Định Phong Châu",
+"type": "ngọc châu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1308
+],
+"owners": [
+"nhóm Hàn Lập"
+],
+"notes": [
+"nuốt vào tạo ánh sáng trong suốt chống phong nhận trong Nhất Tuyến Thiên"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01950",
+"etype": "item",
+"name": "đồng xiên",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1308
+],
+"owners": [
+"cự viên lục mao"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01952",
+"etype": "item",
+"name": "pháp bàn tam giác",
+"type": "pháp bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1309
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phun bạch ti chỉ hướng cây cổ thụ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01953",
+"etype": "item",
+"name": "ngọc giản tình báo",
+"type": "ngọc giản",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1310
+],
+"owners": [],
+"notes": [
+"ghi chép tình báo; bị yêu trùng phá nát"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01954",
+"etype": "item",
+"name": "ngũ sắc đan dược",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1311
+],
+"owners": [
+"Lũng Đông"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01955",
+"etype": "item",
+"name": "đao hồng quang",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1311
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"phát đao quang trăm trượng đốt mộc viên"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01956",
+"etype": "item",
+"name": "mộc mâu",
+"type": "vũ khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1311
+],
+"owners": [
+"mộc linh"
+],
+"notes": [
+"nổ thành thanh mang"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01957",
+"etype": "item",
+"name": "tinh thể như bảo thạch",
+"type": "tinh thể",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1311
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01958",
+"etype": "item",
+"name": "Phượng Linh hoàn",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1314
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"chữa thương; còn ít (có chỗ viết Phong Linh hoàn)"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01959",
+"etype": "item",
+"name": "Bách Thánh hoàn",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1314
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"chữa nội thương"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01960",
+"etype": "item",
+"name": "Hồi Linh thủy",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1314
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"chữa thương"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01961",
+"etype": "item",
+"name": "pháp bàn truyền tống của Diệp Dĩnh",
+"type": "pháp bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1314
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"truyền ngọc giản tình báo về Thiên Uyên Thành, dùng một lần"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01962",
+"etype": "item",
+"name": "khôi lỗi mộc điểu",
+"type": "khôi lỗi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1314
+],
+"owners": [
+"Diệp Sở"
+],
+"notes": [
+"phóng lớn hơn mười trượng, chở người bay cực nhanh"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01963",
+"etype": "item",
+"name": "Kim Đao",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1316
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"đao quang hơn trăm trượng"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01964",
+"etype": "item",
+"name": "trữ vật thủ trạc của Tiểu Hồng",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1318
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Vòng tay trữ vật bị Hàn Lập thu."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01965",
+"etype": "item",
+"name": "ti võng",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1318
+],
+"owners": [
+"Tiểu Hồng"
+],
+"notes": [
+"Lưới tơ của Tiểu Hồng, bị kiếm quang chém tan."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01966",
+"etype": "item",
+"name": "hắc sắc hoạ trục",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1318
+],
+"owners": [
+"Lũng gia tu sĩ"
+],
+"notes": [
+"Tranh trục đen do một tu sĩ Lũng gia thúc dục."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01967",
+"etype": "item",
+"name": "72 phi kiếm vàng",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1319
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"72 phi kiếm hợp thành cự kiếm vàng dài hơn mười trượng; dùng bày đại canh kiếm trận và đại nguyên kiếm trận."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01968",
+"etype": "item",
+"name": "huyết thư",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1320
+],
+"owners": [
+"Lũng gia tu sĩ"
+],
+"notes": [
+"Sách huyết của Lũng gia, lật trang bắn ra mười ma ảnh."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01969",
+"etype": "item",
+"name": "trống nhỏ đỏ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1320
+],
+"owners": [
+"Lũng gia tu sĩ"
+],
+"notes": [
+"Trống làm chướng khí hóa quỷ phong đỏ."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01970",
+"etype": "item",
+"name": "thước lam",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1320
+],
+"owners": [
+"Lũng gia tu sĩ"
+],
+"notes": [
+"Thước vẽ ra quái vật tám vòi."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01971",
+"etype": "item",
+"name": "năm loại dị bảo của Diệp Dĩnh",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1320
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"Năm loại quang hà."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01972",
+"etype": "item",
+"name": "hộp ngọc viêm ngọc",
+"type": "hộp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1321
+],
+"owners": [
+"Diệp Sở"
+],
+"notes": [
+"Hộp ngọc đỏ làm bằng viêm ngọc, giữ linh khí của lông phượng."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01973",
+"etype": "item",
+"name": "viêm ngọc",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1321
+],
+"owners": [],
+"notes": [
+"Ngọc đỏ có hoa văn lửa, tỏa hơi nóng. · sánh ngang huyền ngọc vạn năm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01976",
+"etype": "item",
+"name": "hồ lô tím",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1321
+],
+"owners": [
+"Diệp Dĩnh"
+],
+"notes": [
+"Hồ lô tím nhỏ của Diệp Dĩnh phun lam quang thu chân long huyết."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01977",
+"etype": "item",
+"name": "Vọng tiên đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1321
+],
+"owners": [],
+"notes": [
+"Hàn Lập nhắc làm vật có thể đổi."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01978",
+"etype": "item",
+"name": "Cửu tâm chi linh",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1321
+],
+"owners": [],
+"notes": [
+"Hàn Lập nhắc làm vật có thể đổi."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01979",
+"etype": "item",
+"name": "huyền ngọc vạn năm",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1322
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Dùng làm hộp ngọc trong suốt như băng của Hàn Lập."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01980",
+"etype": "item",
+"name": "lưới xanh thúy mang",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1322
+],
+"owners": [
+"Diệp Sở"
+],
+"notes": [
+"Lưới xanh Diệp Sở thu nhỏ Hắc Phượng."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01981",
+"etype": "item",
+"name": "đai lưng bạc",
+"type": "phục sức",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1323
+],
+"owners": [
+"Ngân giai mộc linh"
+],
+"notes": [
+"Đai lưng bạc của ngân giai mộc linh."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01982",
+"etype": "item",
+"name": "mộc giáp của mộc linh",
+"type": "giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1323
+],
+"owners": [
+"Ngân giai mộc linh"
+],
+"notes": [
+"Giáp gỗ xanh biếc, mọc mũi nhọn bạc, bắn thành mũi tên."
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01983",
+"etype": "item",
+"name": "huyết tinh ma hà kiếm",
+"type": "",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1324
+],
+"owners": [],
+"notes": [
+"nơi/lần phi kiếm Hàn Lập tự bạo trước đó (văn bản không rõ)"
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01984",
+"etype": "item",
+"name": "ngũ sắc quang hoàn",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1324
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"vòng ngũ sắc trói chậm cự nhân"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01985",
+"etype": "item",
+"name": "trữ vật trạc của Tiểu Hồng",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1326
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chứa tài liệu yêu thú, cực phẩm linh thạch, đan dược, Hắc Viêm đan"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01986",
+"etype": "item",
+"name": "cực phẩm linh thạch phong thuộc tính",
+"type": "linh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1326
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"màu trắng sữa, kích phát Tai Bằng Chi Vũ · cực phẩm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01987",
+"etype": "item",
+"name": "Tai Bằng Chi Vũ",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1326
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"đã dung nhập Phong Lôi Sí; văn bản còn gọi Man Bằng Chi Vũ, Lý Bằng Chi Vũ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01988",
+"etype": "item",
+"name": "dịch cóc",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1326
+],
+"owners": [],
+"notes": [
+"giúp tu sĩ Hóa Thần hậu kỳ tăng tu vi; chính là chân thiềm linh huyết"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01989",
+"etype": "item",
+"name": "chu thiên tâm hoa",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1328
+],
+"owners": [],
+"notes": [
+"được quần thú thủ hộ; vợ chồng Chúc lấy"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01990",
+"etype": "item",
+"name": "Đàn Hạc Hương",
+"type": "hương",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1328
+],
+"owners": [
+"Chúc tiền bối"
+],
+"notes": [
+"hấp dẫn Hắc Huyết Nghĩ"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01991",
+"etype": "item",
+"name": "Bách Chướng Nghịch Quang Phiên",
+"type": "phiên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1329
+],
+"owners": [
+"Tiêu tiên tử"
+],
+"notes": [
+"ẩn hình, che cả Minh Thanh Linh Mục nhưng không giấu được thần niệm; văn bản còn gọi Bác Trận Mê Quang Phiên"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01992",
+"etype": "item",
+"name": "lư hương bích lục đàn hương",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1330
+],
+"owners": [
+"thanh niên họ Chúc"
+],
+"notes": [
+"lò hương bị Chúc thu lại thành hoàng quang"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01993",
+"etype": "item",
+"name": "phù triện màu tím",
+"type": "phù",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1330
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Hàn Lập vỗ lên người để ẩn thân"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01994",
+"etype": "item",
+"name": "hỏa hồng tiểu kiếm",
+"type": "phi kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1331
+],
+"owners": [
+"mỹ diễm nữ tử"
+],
+"notes": [
+"kiếm đỏ dài một thước dùng chém một Huyền Qua Thú"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01995",
+"etype": "item",
+"name": "ngọc xích đỏ đậm",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1332
+],
+"owners": [
+"Tiêu tiên tử"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01996",
+"etype": "item",
+"name": "hai cây tiểu phiên của vợ chồng Chúc",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1333
+],
+"owners": [
+"thanh niên họ Chúc và mỹ diễm nữ tử"
+],
+"notes": [
+"hợp thành quang tráo lam hồng chắn đao mang, sau đó tự nổ hóa cơn lốc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i01997",
+"etype": "item",
+"name": "Thiên Tâm Hoa",
+"type": "linh dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1333
+],
+"owners": [],
+"notes": [
+"linh dược Chúc nhắc tới, Hàn Lập không có thời gian tìm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01998",
+"etype": "item",
+"name": "thi thể Bích Mục Chân Thiềm",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1333
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i01999",
+"etype": "item",
+"name": "ngọc thuyền ngũ sắc",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1333
+],
+"owners": [
+"Tiêu tiên tử"
+],
+"notes": [
+"hóa quái giao năm đầu, dùng độn tốc ngũ sắc"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02000",
+"etype": "item",
+"name": "Nhật Quang Bội",
+"type": "ngọc bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1334
+],
+"owners": [
+"Tiêu tiên tử"
+],
+"notes": [
+"tạo quang tráo chí dương che thần niệm, ngay cả Dạ Xoa Vương Hợp Thể đại thành cũng không xâm phạm âm thầm được"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02001",
+"etype": "item",
+"name": "ba mươi sáu tiểu phiên",
+"type": "trận phiên",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1335
+],
+"owners": [
+"Tiêu tiên tử"
+],
+"notes": [
+"phình to hơn mười trượng, vây hai Xương Nô"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02002",
+"etype": "item",
+"name": "trường bào kim ngân nhị sắc",
+"type": "pháp y thần thông",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1335
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"bao hồ quang lôi kim ngân, chặn một phần đòn trảo"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02003",
+"etype": "item",
+"name": "pháp bàn Kim Triện Văn",
+"type": "pháp bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1336
+],
+"owners": [
+"nữ tử họ Tiêu"
+],
+"notes": [
+"khắc Kim Triện Văn, tạo kim cầu dẫn quang trận truyền tống"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02004",
+"etype": "item",
+"name": "ba mươi sáu cự phiên",
+"type": "trận kỳ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1336
+],
+"owners": [
+"nữ tử họ Tiêu"
+],
+"notes": [
+"phát ba mươi sáu quang trụ tạo quang trận"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02005",
+"etype": "item",
+"name": "quang trận truyền tống",
+"type": "pháp trận",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1336
+],
+"owners": [
+"nữ tử họ Tiêu"
+],
+"notes": [
+"truyền tống cự ly cực xa; vỡ sau khi dùng"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02006",
+"etype": "item",
+"name": "Phàm Nhân Phong Lôi Sí",
+"type": "cánh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1337
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hai cánh sau lưng, độn đi và thuấn di"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02007",
+"etype": "item",
+"name": "pháp bàn trắng rạn vỡ",
+"type": "pháp bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1337
+],
+"owners": [
+"Dạ Xoa Vương"
+],
+"notes": [
+"còn một tia Chân Linh Chi Khí"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02009",
+"etype": "item",
+"name": "khai linh đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1337
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"giúp có thể mở linh trí"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02010",
+"etype": "item",
+"name": "quy xác xanh",
+"type": "xác rùa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1337
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chịu được một quyền của Hàn Lập, quy văn ẩn đạm ngân"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02011",
+"etype": "item",
+"name": "ba quy xác ngân văn",
+"type": "xác rùa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1338
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"văn bạc, kiếm khí xuyên các độ sâu khác nhau"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02012",
+"etype": "item",
+"name": "Châm Thiềm huyết",
+"type": "tinh huyết",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1339
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"dịch trắng bạc, lấy trong bình ngọc; sau này luyện Châm Thiềm dịch"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02013",
+"etype": "item",
+"name": "chín thi thể Châm Thiềm thú",
+"type": "xác thú",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1339
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"lấy tinh huyết Châm Thiềm để luyện Châm Thiềm dịch; dán phù để không thối rữa"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02014",
+"etype": "item",
+"name": "Châm Thiềm dịch",
+"type": "dịch luyện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1340
+],
+"owners": [],
+"notes": [
+"luyện từ Châm Thiềm huyết (chưa luyện)"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02015",
+"etype": "item",
+"name": "linh dịch lục dịch thần bí",
+"type": "linh dịch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1341
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"truyền vào Huyền Thiên Quả Thực"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02016",
+"etype": "item",
+"name": "Huyền Thiên Tiên Mộc",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1341
+],
+"owners": [],
+"notes": [
+"(chỉ được nhắc đến) Hàn Lập có tư liệu từ Nhân giới"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Nhân giới",
+"world_src": "desc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02017",
+"etype": "item",
+"name": "pháp bàn tám góc",
+"type": "pháp bàn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1341
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hiện màn sáng bạc báo yêu vật đến"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02018",
+"etype": "item",
+"name": "ba tia sáng đỏ",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1341
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"trói yêu vật, hóa vòng lửa đỏ thiêu thành tro"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02019",
+"etype": "item",
+"name": "Kim Mẫu San Hô Sa",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1342
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"cát tử kim, luyện vào huyết nhục để cường thân · cực phẩm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02020",
+"etype": "item",
+"name": "Huyền Thiết tinh",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1343
+],
+"owners": [],
+"notes": [
+"nền đất động phủ Bảo Quang"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02021",
+"etype": "item",
+"name": "Thiên Huyền Trọng Kim",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1343
+],
+"owners": [],
+"notes": [
+"vật liệu nặng nhất trong tin đồn (chỉ được nhắc đến)"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02022",
+"etype": "item",
+"name": "đầu giao long của Bảo Quang tôn giả",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1343
+],
+"owners": [],
+"notes": [
+"thủ cấp giao long xanh cấp tám, Hàn Lập ném ra dọa bốn yêu"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02023",
+"etype": "item",
+"name": "linh thạch thượng đẳng",
+"type": "linh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1345
+],
+"owners": [],
+"notes": [
+"vị đại nhân cần bốn viên bốn thuộc tính để phá chướng ngại · thượng đẳng"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02024",
+"etype": "item",
+"name": "Thanh quang mộc",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1347
+],
+"owners": [
+"Thiên Bằng tộc"
+],
+"notes": [
+"một loại cống phẩm"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02025",
+"etype": "item",
+"name": "bình ngọc xanh chứa tiên đan áp chế nô ngân",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1347
+],
+"owners": [],
+"notes": [
+"tiên đan thưởng áp chế nô ngân cho bốn yêu"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02026",
+"etype": "item",
+"name": "tinh hạch Thiên Bằng tộc",
+"type": "vật dẫn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1348
+],
+"owners": [
+"Thiên Minh"
+],
+"notes": [
+"cho Thông linh chi phong phân biệt khí tức Thiên Bằng"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02027",
+"etype": "item",
+"name": "hồ lô đỏ của Thiên Minh",
+"type": "bình hồ lô",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1348
+],
+"owners": [
+"Thiên Minh"
+],
+"notes": [
+"thả linh phong"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02028",
+"etype": "item",
+"name": "mộc bài của Phong Khiếu",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1350
+],
+"owners": [
+"Phong Khiếu rồi Hàn Lập"
+],
+"notes": [
+"cho Hàn Lập tham quan Thánh địa trừ cấm địa"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02029",
+"etype": "item",
+"name": "bản đồ ống trúc Quý Tân quán",
+"type": "ngọc giản dạng ống trúc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1351
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hiện địa đồ Thánh thành khi rót thần niệm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02030",
+"etype": "item",
+"name": "tinh thể trên đỉnh Phong Linh tháp",
+"type": "thủy tinh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1351
+],
+"owners": [
+"Thiên Bằng tộc"
+],
+"notes": [
+"tỏa hào quang bảy màu giam hắc khí, nổ ra thành vòng nhật bảy sắc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02032",
+"etype": "item",
+"name": "hắc minh vụ",
+"type": "hắc khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1352
+],
+"owners": [],
+"notes": [
+"mùi nấm mốc quỷ dị, tỏa ra từ Phong Linh tháp"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02034",
+"etype": "item",
+"name": "thánh khí Thiên Bằng tộc",
+"type": "thánh khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1353
+],
+"owners": [
+"đại trưởng lão"
+],
+"notes": [
+"nhìn thấu mọi biến ảo và chân nguyên"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02035",
+"etype": "item",
+"name": "Chu Linh",
+"type": "linh thụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1355
+],
+"owners": [],
+"notes": [
+"mỗi cây chỉ kết một quả Thanh La; hái quả xong mất linh khí"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02036",
+"etype": "item",
+"name": "lưu quang mộc",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1355
+],
+"owners": [],
+"notes": [
+"bán vô hạn, ba vạn linh thạch mỗi"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02037",
+"etype": "item",
+"name": "hài cốt phượng vĩ cầm",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1355
+],
+"owners": [],
+"notes": [
+"thu mua một khối"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02038",
+"etype": "item",
+"name": "đoản bổng màu đỏ",
+"type": "đạo cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1355
+],
+"owners": [
+"thủ vệ trung niên canh cột đá"
+],
+"notes": [
+"dùng để đăng tin trên cột đá"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02039",
+"etype": "item",
+"name": "tử tiên mộc",
+"type": "linh mộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1356
+],
+"owners": [
+"chưởng quầy Vạn Lôi Phường"
+],
+"notes": [
+"chỉ có ở nơi sâu trong địa uyên"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02040",
+"etype": "item",
+"name": "u minh liên",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1356
+],
+"owners": [],
+"notes": [
+"điều kiện thứ nhất đổi Thanh La quả; Hàn Lập cho là tin đồn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02041",
+"etype": "item",
+"name": "hắc ám huyết tinh",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1356
+],
+"owners": [],
+"notes": [
+"điều kiện thứ nhất đổi Thanh La quả; Hàn Lập cho là tin đồn"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02042",
+"etype": "item",
+"name": "Côn Bằng xá lợi",
+"type": "xá lợi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1357
+],
+"owners": [
+"Thiên Bằng tộc"
+],
+"notes": [
+"xá lợi các đại trưởng lão Thiên Bằng tộc, mười mấy viên; phục xuống để khống chế Côn Bằng chi lực và huyễn hóa Thiên Bằng chi thân"
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02043",
+"etype": "item",
+"name": "xá lợi của Hồng Vân",
+"type": "xá lợi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1358
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chứa Côn Bằng chi lực, thần niệm Hồng Vân và sát khí; mang Kinh chập quyết"
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02044",
+"etype": "item",
+"name": "hoa sen đỏ như máu",
+"type": "pháp vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1358
+],
+"owners": [
+"Tư trưởng lão"
+],
+"notes": [
+"Tư trưởng lão thả ra để dung hợp chân huyết vào Hàn Lập"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02045",
+"etype": "item",
+"name": "lá chuối màu xanh biếc",
+"type": "pháp vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1358
+],
+"owners": [
+"mỹ phụ Thiên Bằng tộc"
+],
+"notes": [
+"hóa sợi tơ lục vào hoa sen khi dung hợp"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02046",
+"etype": "item",
+"name": "chân thiềm thủy",
+"type": "linh dịch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1359
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phụ trợ tu luyện của Hàn Lập"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02048",
+"etype": "item",
+"name": "Tu Di Động Thiên đồ",
+"type": "bảo vật không gian",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1360
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"đưa người vào không gian trong tranh; mở cổng ra ngoài; kích nguyên khí mô phỏng lôi · bản có tỳ vết, một trong ba bản lỗi trong mười bản của Ngũ quang tộc"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02049",
+"etype": "item",
+"name": "tranh cổ treo tường",
+"type": "tranh",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1360
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"cổng vào Tu Di Động Thiên; hóa tro sau khi ra"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02050",
+"etype": "item",
+"name": "băng tâm tinh",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1360
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"thù lao hứa cho một trong ba người"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02051",
+"etype": "item",
+"name": "tử quang thiết",
+"type": "vật liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1360
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"thù lao hứa cho một trong ba người"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02052",
+"etype": "item",
+"name": "hộp gỗ thù lao",
+"type": "hộp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1360
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"có cấm chế nhỏ; hai hộp thành dẫn lôi châu, hộp của Hàn Lập chứa vật huyễn hóa"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02053",
+"etype": "item",
+"name": "cột đồng (tám mươi mốt cột)",
+"type": "trận cụ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1361
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"cột đồng vàng khắc yêu thú, lập đại trận nhốt Lôi thú"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02054",
+"etype": "item",
+"name": "kinh thạch",
+"type": "khóang thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1362
+],
+"owners": [
+"Điếm chủ họ Ngư (chưa trả)"
+],
+"notes": [
+"một lượng lớn hứa thêm"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02055",
+"etype": "item",
+"name": "năm chủy thủ hắc tinh",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1363
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"cắm vào tứ chi và tim Lôi thú, hút lôi điện, phong lôi lực"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02056",
+"etype": "item",
+"name": "mộc bài xanh biếc",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1363
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"kéo và phong ấn tinh hồn Lôi thú bằng lục ti"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02057",
+"etype": "item",
+"name": "lôi bào kim sắc",
+"type": "pháp bào",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1364
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"bao hộp, hấp thu vụ nổ dẫn lôi châu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02058",
+"etype": "item",
+"name": "bảy mươi hai tiểu kiếm",
+"type": "kiếm",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1364
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"bay quanh thân Hàn Lập"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02059",
+"etype": "item",
+"name": "bì đại xanh",
+"type": "túi da",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1365
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"đựng cực phẩm linh thạch đền bù"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02060",
+"etype": "item",
+"name": "bình thuốc và hai viên bích lục đan",
+"type": "đan dược",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1365
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"Điếm chủ uống trước khi đổi dung mạo"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02061",
+"etype": "item",
+"name": "Truyền Tống Trận dưới đất",
+"type": "trận pháp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1365
+],
+"owners": [
+"Điếm chủ họ Ngư"
+],
+"notes": [
+"Điếm chủ định dùng để rời Thánh thành"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02062",
+"etype": "item",
+"name": "Hộp gỗ đỏ lá xanh",
+"type": "hộp phong ấn",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1366
+],
+"owners": [
+"Thiên Bằng tộc"
+],
+"notes": [
+"chứa quyển trục Thiên Bằng chi thệ phó quyển; lá xanh trấn áp"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02063",
+"etype": "item",
+"name": "Gương đồng của Kim Duyệt",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1367
+],
+"owners": [
+"Kim Duyệt"
+],
+"notes": [
+"đập vỡ hư ảnh chim lớn"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02065",
+"etype": "item",
+"name": "Xá lợi côn bằng",
+"type": "xá lợi",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1367
+],
+"owners": [],
+"notes": [
+"dung nhập chân huyết"
+],
+"cur": {
+"lineage": "Phật",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02066",
+"etype": "item",
+"name": "Thiên Bằng tộc điển tịch",
+"type": "điển tịch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1367
+],
+"owners": [
+"Thiên Bằng tộc"
+],
+"notes": [
+"Nội dung thệ ước độc nhất giống điển tịch"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02067",
+"etype": "item",
+"name": "Hồ lô vàng ba tấc",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1371
+],
+"owners": [
+"Lôi Lan"
+],
+"notes": [
+"bắn điện quang tím làm lôi điện của Lôi Lan mạnh hơn"
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02068",
+"etype": "item",
+"name": "Hắc sắc tiểu phong",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1371
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ngọn núi nhỏ đen, hóa lớn hơn mười trượng để phòng hộ, ô quang xóa vết ăn mòn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02069",
+"etype": "item",
+"name": "ống trúc pháp quyết Tứ Sát hóa giáp thuật",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1373
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chứa pháp quyết Tứ Sát hóa giáp thuật bằng cổ văn lục sắc"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02070",
+"etype": "item",
+"name": "mật Cự linh hoa",
+"type": "tài liệu luyện đan",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1377
+],
+"owners": [
+"Hàn Lập, Lôi Lan, Bạch Bích"
+],
+"notes": [
+"tài liệu tuyệt hảo để luyện đan, mùi thơm mát"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02071",
+"etype": "item",
+"name": "Vô cực bài",
+"type": "pháp khí ngọc bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1378
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hộ thân, ẩn chứa khí tức, xác định phương vị"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i02072",
+"etype": "item",
+"name": "vạn niên huyết ngư",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1380
+],
+"owners": [
+"lão phụ nhân"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02073",
+"etype": "item",
+"name": "viên bàn ngân sắc",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1382
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+""
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02074",
+"etype": "item",
+"name": "mộc điểu",
+"type": "bảo vật phi hành",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1382
+],
+"owners": [
+"Hoàng Phong Tộc"
+],
+"notes": [
+"cự điểu kim quang chở ba người Hoàng Phong Tộc"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02075",
+"etype": "item",
+"name": "Hỗn Nguyên Hồ",
+"type": "chí bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1383
+],
+"owners": [
+"Tần Hiểu"
+],
+"notes": [
+"thao túng hỗn nguyên lực đối địch, tốn hỗn nguyên tinh thạch · một trong tam đại chí bảo Dạ Lục Tộc"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02076",
+"etype": "item",
+"name": "hỗn nguyên tinh thạch",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1383
+],
+"owners": [],
+"notes": [
+"dùng để thúc dục Hỗn Nguyên Hồ"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02077",
+"etype": "item",
+"name": "Lạc Hồn Chung",
+"type": "bảo vật trong tộc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1383
+],
+"owners": [
+"Vưu sư đệ"
+],
+"notes": [
+"phát động vô thanh vô hình, Linh Suất Kỳ cũng khó chống"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02078",
+"etype": "item",
+"name": "bình ngọc màu trắng",
+"type": "pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1385
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"phun thanh hà hút băng sát chi khí của băng sát yêu vương"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i02079",
+"etype": "item",
+"name": "băng sát chi khí của băng sát yêu vương",
+"type": "nguyên liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1385
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"tinh thuần, dùng luyện đan/luyện khí/bí thuật"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02080",
+"etype": "item",
+"name": "Tam Giác Linh Xa",
+"type": "phi hành pháp khí",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1386
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"chở người, phi độn nhanh"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i02081",
+"etype": "item",
+"name": "huyết châu",
+"type": "pháp khí liên lạc",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1389
+],
+"owners": [
+"Địa Huyết"
+],
+"notes": [
+"truyền âm, truyền thần niệm"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 1,
+"ckind": null
+}
+},
+{
+"id": "i02082",
+"etype": "item",
+"name": "hắc sắc trúc đồng",
+"type": "",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1389
+],
+"owners": [
+"Huyết Độc"
+],
+"notes": [
+"ghi vị trí và ngoại hình mục tiêu"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02083",
+"etype": "item",
+"name": "hắc sắc linh vũ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1390
+],
+"owners": [
+"Hắc Linh tộc"
+],
+"notes": [
+"phun Kim Ô Linh Hỏa"
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02084",
+"etype": "item",
+"name": "lục sắc ngọc bài",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1390
+],
+"owners": [
+"Tần Hiểu"
+],
+"notes": [
+"phòng ngự lục quang"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02085",
+"etype": "item",
+"name": "hủ diệp thụ",
+"type": "cây",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1392
+],
+"owners": [],
+"notes": [
+"Cây mọc quanh thủy đàm."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02086",
+"etype": "item",
+"name": "Huyết Hà minh châm",
+"type": "pháp bảo/thần thông",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1392
+],
+"owners": [
+"huyết giao"
+],
+"notes": [
+"Kim châm máu của huyết giao đánh lén, chưa bao giờ thất thủ nhưng bị thân thể Hàn Lập chặn."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02087",
+"etype": "item",
+"name": "sát thủ cương",
+"type": "khác",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1393
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Vật/thủ đoạn của Hàn Lập, được nhắc cùng kim trùng khi tính phần thắng huyết giao (chỉ được nhắc đến)."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02088",
+"etype": "item",
+"name": "kim sắc cự hoa",
+"type": "linh hoa",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1394
+],
+"owners": [
+"Mộc Thanh"
+],
+"notes": [
+"Đóa kim hoa lớn Mộc Thanh dùng làm chỗ ngồi, ở giữa hiện kim sắc viên kính (gương) để liên lạc."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02089",
+"etype": "item",
+"name": "Âm Sát Trà",
+"type": "trà",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1395
+],
+"owners": [
+"Mộc Thanh"
+],
+"notes": [
+"Trà đen luyện từ tám mươi mốt loại kỳ độc, có lợi cho thần thức, không hại người."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02090",
+"etype": "item",
+"name": "mộc tiên cốt mộc tủy tửu",
+"type": "rượu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1396
+],
+"owners": [
+"Mộc Tiên Cốc"
+],
+"notes": [
+"Rượu luyện từ tủy vạn niên linh mộc, dưỡng thần."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02091",
+"etype": "item",
+"name": "kim sắc viên kính",
+"type": "gương",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1396
+],
+"owners": [
+"Mộc Thanh"
+],
+"notes": [
+"Gương tròn hiện giữa kim hoa của Mộc Thanh, dùng truyền âm với Lục Túc."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02092",
+"etype": "item",
+"name": "tiêu ký",
+"type": "cấm chế",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1398
+],
+"owners": [
+"bốn yêu vương"
+],
+"notes": [
+"Bốn loại tiêu ký (hôi ti, hắc khí, lục quang, huyết vụ) cấy vào người Hàn Lập, khiến chạy trốn rất khó."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02093",
+"etype": "item",
+"name": "thiên kiếp chi lôi",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1401
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"thanh sắc thiên lôi thu từ tiểu thiên kiếp thứ hai, dùng luyện lôi châu"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02094",
+"etype": "item",
+"name": "ống trúc bí thuật Linh Thị",
+"type": "điển tịch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1403
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"ghi bí thuật luyện chế Linh Thị và phương pháp tế luyện"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02095",
+"etype": "item",
+"name": "Minh Ấn Phù Trận",
+"type": "phù trận",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1404
+],
+"owners": [
+"huyết lão quái"
+],
+"notes": [
+"phù trận trên khôi giáp Tử Huyết khôi lỗi, phối hợp Ích Tà Thần Lôi"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02096",
+"etype": "item",
+"name": "hộp vàng nhạt dán phù (chứa Linh Thị)",
+"type": "trữ vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1404
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hộp có phù văn, Hàn Lập niêm phong các Linh Thị nhận được"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02097",
+"etype": "item",
+"name": "Kim Minh",
+"type": "phù trận",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1405
+],
+"owners": [
+"huyết lão quái"
+],
+"notes": [
+"làm chiến giáp cực cứng, chống pháp bảo thường; chia ba tầng"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02098",
+"etype": "item",
+"name": "Ảnh Quý Lỗi",
+"type": "phù triện",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1405
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"hóa khôi lỗi hai mươi đến năm mươi phần trăm thực lực, chỉ tác dụng với Luyện Hư Sơ Kỳ; Hàn Lập mang theo một cái"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02099",
+"etype": "item",
+"name": "da Phong Hỏa Thú",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1405
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"luyện phù triện khôi lỗi, tăng tỉ lệ thành công và uy lực"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02100",
+"etype": "item",
+"name": "tài liệu trân quý luyện Quý Lỗi",
+"type": "tài liệu",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1405
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"huyết lão quái tặng Hàn Lập"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02102",
+"etype": "item",
+"name": "Ích Tà Chiến Giáp",
+"type": "chiến giáp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1409
+],
+"owners": [
+"Huyết lão quái"
+],
+"notes": [
+"Hàn Lập luyện cho Huyết lão quái, mang theo Linh Thị để khống chế"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02103",
+"etype": "item",
+"name": "mộc hạp Dưỡng Hồn Mộc",
+"type": "hộp",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1410
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"mộc hạp cháy đen luyện từ Dưỡng Hồn Mộc, chứa châu đen hiện chữ truyền tin"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02104",
+"etype": "item",
+"name": "Phê Huyết Thực",
+"type": "linh dược / huyết thực",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1412
+],
+"owners": [
+"Mộc Thanh"
+],
+"notes": [
+"khiến Kinh Không Ma mê man mấy tháng; điều chế theo phương của Lục Túc · vạn năm"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02105",
+"etype": "item",
+"name": "tam giác lệnh bài",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1413
+],
+"owners": [
+"Lục Túc"
+],
+"notes": [
+"Lệnh bài đen hình tam giác thả xích hồng lôi hỏa."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02106",
+"etype": "item",
+"name": "pháp bảo hình toa",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1413
+],
+"owners": [
+"Lục Túc"
+],
+"notes": [
+"Bảo vật lam sắc hình toa hóa lam hồng."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02107",
+"etype": "item",
+"name": "huyết hồng viên châu",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1413
+],
+"owners": [
+"Mộc Thanh"
+],
+"notes": [
+"Ba châu đỏ hóa huyết sắc hỏa lôi."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02108",
+"etype": "item",
+"name": "tám thanh sắc tiểu kỳ",
+"type": "trận kỳ",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1413
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Trận kỳ lôi thuộc tính từ lôi phù, tạo trận bát lôi môn."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02109",
+"etype": "item",
+"name": "Tử Hồng Huyết Phủ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1414
+],
+"owners": [
+"Tử Huyết Khôi Lỗi"
+],
+"notes": [
+"Rìu huyết do Tử Huyết Khôi Lỗi tạo, dùng chém mặt nước."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02110",
+"etype": "item",
+"name": "chuông nhỏ màu đen",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1414
+],
+"owners": [
+"mỹ phụ tóc bạc"
+],
+"notes": [
+"Chuông cổ kính không trọn vẹn, tạo thông đạo màu đen, tiếng chuông đuổi quỷ ảnh."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02111",
+"etype": "item",
+"name": "Minh Linh chi tinh",
+"type": "tinh thạch",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1415
+],
+"owners": [
+"Lục Túc"
+],
+"notes": [
+"Tinh thạch nhũ bạch cỡ trứng chim lấy từ Minh Hà chi linh, giúp vượt các ải sau."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02112",
+"etype": "item",
+"name": "hắc bạch viên cầu",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1418
+],
+"owners": [
+"Nghiên Lệ và Nguyên Dao"
+],
+"notes": [
+"Hạt châu đen trắng hợp nhất của hai nàng, dẫn đường thoát quỷ vụ."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02113",
+"etype": "item",
+"name": "Đề Hồn",
+"type": "linh thú",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1419
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"định gọi ra từ Linh Thú Hoàn"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02114",
+"etype": "item",
+"name": "kim chùy",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1420
+],
+"owners": [
+"tử giáp võ tướng"
+],
+"notes": [
+"hai đại chùy của tử giáp võ tướng, hóa hơn trăm hư ảnh"
+],
+"cur": {
+"lineage": "Dị tộc",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02115",
+"etype": "item",
+"name": "Âm Vân túi",
+"type": "túi pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1422
+],
+"owners": [
+"mỹ phụ đầu bạc"
+],
+"notes": [
+"chứa tám quỷ vương để tĩnh dưỡng"
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02116",
+"etype": "item",
+"name": "âm thủy quỳ tinh",
+"type": "linh vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1424
+],
+"owners": [
+"Khương tiền bối"
+],
+"notes": [
+"hơn mười vạn năm mới hình thành, khó tìm ở Linh giới · bảo vật quý hiếm"
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "desc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02117",
+"etype": "item",
+"name": "nhãn châu mãnh thú",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1425
+],
+"owners": [
+"Lục Túc"
+],
+"notes": [
+"Viên châu đen luyện từ mắt mãnh thú, nhiếp hồn dị bảo để khống chế thần thức; thứ ba trong bộ thử liệt nhãn châu."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02118",
+"etype": "item",
+"name": "Càn Khôn phiên",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1426
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Tiểu phiên bạc, hóa khí hắc bạch và Thái Cực đồ, hộ thân dễ dùng, mạnh hơn thông thiên linh bảo vài lần theo mỹ phụ."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02119",
+"etype": "item",
+"name": "ma phần chi vật",
+"type": "bảo vật",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1426
+],
+"owners": [],
+"notes": [
+"Thi thể ma đầu ngoại lai bị Phù Du tộc đánh chết, có bộ phận tự thông linh; Mộc Thanh rất muốn."
+],
+"cur": {
+"lineage": "Ma",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02120",
+"etype": "item",
+"name": "lệnh bài tiếp dẫn",
+"type": "lệnh bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1429
+],
+"owners": [],
+"notes": [
+"Lệnh bài giúp vào vùng thần trì không bị Minh Lôi thú công kích."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02121",
+"etype": "item",
+"name": "áo của Bạch Quỷ",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1431
+],
+"owners": [
+"Bạch Quỷ"
+],
+"notes": [
+"Áo hóa quang tráo chặn Nhiếp Hồn Thần Quang."
+],
+"cur": {
+"lineage": "Quỷ",
+"lineage_src": "name",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02122",
+"etype": "item",
+"name": "Nguyên Giáp Phù",
+"type": "phù lục",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1432
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Học từ ngọc thư tàn trang, luyện ra ba tấm; hai tấm áp vào nhau hóa hai kim giáp hư ảnh nhập bóng Hàn Lập (truyện còn gọi Giáp Nguyên Phù)."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02123",
+"etype": "item",
+"name": "ngọc bài trắng Cửu Cung đồ",
+"type": "ngọc bài",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1432
+],
+"owners": [
+"Hàn Lập"
+],
+"notes": [
+"Ngọc bài trắng khắc Cửu Cung đồ, nứt dày đặc."
+],
+"cur": {
+"lineage": "Nhân",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+},
+{
+"id": "i02124",
+"etype": "item",
+"name": "viên châu thủy tinh",
+"type": "pháp bảo",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1433
+],
+"owners": [
+"quỷ vật ẩn trong lục khí"
+],
+"notes": [
+"Viên châu trong suốt, biến mất, hiện hai bóng nhân ảnh; có linh tính."
+],
+"cur": {
+"lineage": null,
+"lineage_src": null,
+"world": "Linh giới",
+"world_src": "arc",
+"tier": 2,
+"ckind": null
+}
+},
+{
+"id": "i02125",
+"etype": "item",
+"name": "huyết phù cấm chế",
+"type": "cấm chế",
+"n_batches": 1,
+"generic": false,
+"chapters": [
+1434
+],
+"owners": [
+"Địa Huyết lão quái"
+],
+"notes": [
+"Tà thuật khống chế Nguyên Dao Nguyên Lệ; phá bằng Ích Tà Thần Lôi hoặc Phệ Linh Thiên Hỏa."
+],
+"cur": {
+"lineage": "Yêu",
+"lineage_src": "owner",
+"world": "Linh giới",
+"world_src": "arc",
+"tier": null,
+"ckind": null
+}
+}
+]

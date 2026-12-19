@@ -214,11 +214,21 @@ def main():
         race_of.setdefault(norm(name), race)
 
     # nhãn do subagent rà (data/audit/b11/result_*.json) ghi đè nhãn luật
+    # Khoá theo (etype, tên chuẩn hoá), không theo id: id do B4 cấp tuần tự, đổi khi B4 gộp/tách thực thể.
+    b11 = os.path.join(ROOT, "data", "audit", "b11")
+    card_key = {}
+    for f in glob.glob(os.path.join(b11, "tasks_*.json")):
+        for c in json.load(open(f, encoding="utf-8")):
+            card_key[c["id"]] = (c["etype"], norm(c["name"]))
     llm = {}
-    for f in sorted(glob.glob(os.path.join(ROOT, "data", "audit", "b11", "result_*.json"))):
+    for f in sorted(glob.glob(os.path.join(b11, "result_*.json"))):
         for r in json.load(open(f, encoding="utf-8")):
-            if r.get("id"):
-                llm[r["id"]] = r
+            key = (r["etype"], norm(r["name"])) if r.get("name") else card_key.get(r.get("id"))
+            if key:
+                llm[key] = r
+    aliases = {}
+    for eid_, et_, n_ in con.execute("select entity_id, etype, name from entity_names"):
+        aliases.setdefault(eid_, []).append((et_, norm(n_)))
     LIN_OK = {"Nhân", "Ma", "Yêu", "Phật", "Tiên", "Quỷ", "Chân linh", "Linh", "Dị tộc"}
     WORLD_OK = {"Nhân giới", "Linh giới", "Ma giới", "Tiên giới", "Minh giới"}
 
@@ -313,9 +323,12 @@ def main():
             if w:
                 rec["world"], rec["world_src"] = w, "arc"
         rec["conf"], rec["note"] = None, None
-        r = llm.get(eid)
+        r = llm.get((et, norm(name))) or next(
+            (llm[k] for k in aliases.get(eid, []) if k in llm), None)
         if r:
             lin = r.get("lineage")
+            if lin == "Linh" and et != "creature":
+                lin = None
             if lin is None or lin in LIN_OK:
                 rec["lineage"], rec["lineage_src"] = lin, "llm"
             w = r.get("world")
@@ -323,7 +336,12 @@ def main():
                 rec["world"], rec["world_src"] = w, "llm"
             if et == "item":
                 t = r.get("tier")
-                rec["tier"] = t if t in TIER_NAMES else None
+                t = t if t in TIER_NAMES else None
+                # Chỉ conf high mới được NÂNG phẩm cấp so với luật (subagent hay đoán "pháp bảo của
+                # tu sĩ cấp cao = linh bảo"); med/low giữ cấp luật, luật chưa có thì tối đa Pháp bảo.
+                if r.get("conf") != "high" and t and t > (rec["tier"] or 0):
+                    t = rec["tier"] or min(t, 2)
+                rec["tier"] = t
                 rec["tier_src"] = "llm"
                 rec["grade_sub"] = r.get("grade_sub") if rec["tier"] in (1, 2) else None
                 rec["natal"] = 1 if r.get("natal") else 0

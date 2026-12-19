@@ -26,13 +26,16 @@ changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
   - ✅ 2026-12-19 user DUYỆT thiết kế cả 2 theme — thông số cuối xem changelog `2026-12-19-k5-thiet-ke-theme.md`, nguồn `design/k5-theme/Page.dc.html` (object `t` = token mỗi theme).
   - (lịch sử) Ma hoá (theo ảnh phim Ma đạo tranh phong, 2026-12-19): nền lam đen `#0b0c11`, ánh dung nham đỏ từ đáy + xoáy vòng đỏ, khói lam tím (feTurbulence), tàn lửa bay; thẻ giáp sắt `#14151c`, chữ bạc `#ece6e2`, tiêu đề/logo vàng phù văn `#e8b04a`, nhấn huyết hoả `#ff4a2a`, liên kết `#ff7a5a`; trúc nền đổi sang huyết trúc viền đỏ + sét cam. Chờ góp ý.
 
-### 🚧 2026-12-19 — B11 phân loại vật phẩm / công pháp / sinh vật (G-069)
+### ✅ 2026-12-19 — B11 phân loại vật phẩm / công pháp / sinh vật (G-069)
 - Chạy song song với K5 (session khác), không đụng file web. Script `tools/pha2_b11_classify.py` → bảng DB `entity_class` (riêng, không sửa `entities`) + `data/pha2/entity_class.json`.
 - 3 trục: `lineage` (Nhân/Ma/Yêu/Phật/Tiên/Quỷ/Chân linh/Linh/Dị tộc), `world` (giới xuất xứ), `tier` 1–9 (Pháp khí → Hỗn độn chí bảo, + `grade_sub`, `natal`); sinh vật thêm `ckind`. Mỗi trục có `*_src` (name/type/grade/desc/owner/arc…) để biết độ tin cậy.
 - Kết quả luật: hệ có ~77% item, ~76% công pháp, ~72% sinh vật (phần lớn item/công pháp dựa `owner`, yếu); `world` ~88% theo arc lần đầu xuất hiện; `tier` gán 1128 vật phẩm.
 - Đợt A (LLM, user cho phép subagent): 1028 thực thể nhãn yếu có n_batches ≥ 2, 7 subagent Sonnet → `data/audit/b11/result_A01..A07.json` (high 300 / med 496 / low 232; subagent hầu như không mở chương, chỉ theo mô tả). Sửa tay Chưởng Thiên Bình (`result_Z_manual.json`, G-070). Đã ghép vào `entity_class` (`*_src = llm`, cột `conf`, `note`).
 - Đã commit ba6c508 (script + kết quả; DB `pntt.db` không theo git — chạy lại `python3 tools/pha2_b11_classify.py` để dựng bảng `entity_class`).
-- Còn lại: đợt B (~5.000 thực thể chỉ xuất hiện 1 lô, `pha2_b11_tasks.py B`) ⏸ chờ user; sau đó điều chỉnh giao diện (lọc/nhãn theo hệ, giới, phẩm cấp).
+- Đợt B: 5043 thực thể 1 lô, 13 subagent Sonnet (chỉ theo mô tả) → `result_B01..B13.json` (high 1151 / med 2554 / low 1338). Subagent hay đoán "pháp bảo tu sĩ cấp cao = linh bảo" → luật ghép: chỉ `conf high` được NÂNG `tier` so với luật (med/low giữ cấp luật, tối đa Pháp bảo); vật phẩm/công pháp không nhận hệ "Linh".
+- Kết quả cuối (6421 thực thể, 6074 có nhãn LLM): item hệ 1913/3895 (còn lại phần lớn là vật trung tính = không hệ), tier 1587 (Pháp khí 480, Pháp bảo 933, Cổ bảo 64, Phỏng chế 26, Linh bảo 20, TTLB 13, Huyền thiên 44, Tiên khí 2, Hỗn độn 5); technique hệ 1066/1278; creature hệ 1003/1248.
+- Kết quả LLM khoá theo (etype, tên) chứ không theo id → chạy lại B4 (id đổi) không mất nhãn. Luật gộp Chưởng Thiên Bình đã ghi vào `data/audit/entity_merges.json`, có hiệu lực ở lần chạy lại B4→B10 (G-070).
+- Việc kế: điều chỉnh giao diện (nhãn/lọc theo hệ, giới, phẩm cấp; xem `entity_class`) — làm sau K5; chạy lại B4→B10 khi web rảnh.
 
 ### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình
 - [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)
