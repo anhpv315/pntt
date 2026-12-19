@@ -15,11 +15,7 @@
 #scrolly{position:relative}
 .sticky{position:sticky;top:0;height:100vh;height:100dvh;box-sizing:border-box;padding:16px clamp(12px,2vw,32px);display:grid;grid-template-columns:clamp(190px,13vw,230px) minmax(0,1fr) clamp(280px,21vw,370px);gap:clamp(12px,1.4vw,24px)}
 /* Dòng thời gian */
-.tl{display:flex;flex-direction:column;gap:10px;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:transparent transparent;overscroll-behavior:contain}
-.tl:hover{scrollbar-color:var(--scroll) transparent}
-.tl::-webkit-scrollbar{width:6px}
-.tl::-webkit-scrollbar-thumb{background:transparent;border-radius:6px}
-.tl:hover::-webkit-scrollbar-thumb{background:var(--scroll)}
+.tl{display:flex;flex-direction:column;gap:10px;min-height:0;overflow:auto;overscroll-behavior:contain}
 .now b{display:block;font-size:30px;line-height:1.1;color:var(--hi);font-variant-numeric:tabular-nums}
 .now span{font-size:13px;color:var(--dim)}
 .now em{font-style:normal;color:var(--gold)}
@@ -56,13 +52,7 @@
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font-size:14px}
 /* Chi tiết */
 .detail{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:14px;padding:16px 14px 16px 18px;border:0;border-radius:14px;background:var(--card);box-shadow:var(--card-sh);
-  scrollbar-width:thin;scrollbar-color:transparent transparent;overscroll-behavior:contain}
-.detail:hover,.detail:focus-within{scrollbar-color:var(--scroll) transparent}
-.detail::-webkit-scrollbar{width:8px}
-.detail::-webkit-scrollbar-track{background:transparent}
-.detail::-webkit-scrollbar-thumb{background:transparent;border-radius:8px;border:2px solid transparent;background-clip:padding-box}
-.detail:hover::-webkit-scrollbar-thumb,.detail:focus-within::-webkit-scrollbar-thumb{background-color:var(--scroll)}
-.detail::-webkit-scrollbar-thumb:hover{background-color:var(--line3)}
+  overscroll-behavior:contain}
 .swap{animation:swap .55s cubic-bezier(.2,.7,.2,1)}
 @keyframes swap{from{opacity:0;transform:translateY(12px)}}
 .detail h2{margin:0;font-size:26px;line-height:1.15;color:var(--head)}

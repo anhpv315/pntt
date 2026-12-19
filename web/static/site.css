@@ -22,7 +22,8 @@
   --dead-bg:#f7e3e0;--dead-ink:#9b1c1c;--dead-line:#d9a29b;--mark:#f3dc8a;--mark-ink:#15302a;
   --hl:#2a5fa0;--hl-bg:#e3ecf6;--beast:#2f7a3a;--beast-bg:#e2efdf;--ok:#1f7a3a;--inf:#8a5a00;
   --violet:#7a4bb8;--violet-ink:#5a2f96;--violet-bg:#ece3f6;--earth:#9a7346;--earth-ink:#6e4f2a;
-  --lift:0 10px 24px rgba(60,45,30,.25);--scroll:rgba(60,45,30,.3);
+  --lift:0 10px 24px rgba(60,45,30,.25);
+  --sb-track:rgba(60,45,30,.04);--sb-thumb:rgba(35,115,90,.3);--sb-hov:rgba(35,115,90,.55);--sb-act:#23735a;
   --su:#2a5fa0;--than:#a3336c;--dong:#4d6e12;--thu:#b3261e;--other:#57625e;
   --t-item:#8a5a00;--t-tech:#b3261e;--t-beast:#2f7a3a;--t-bug:#b4471c;--t-place:#9a7346;
   --t-item-bg:#f6eed3;--t-tech-bg:#f7e3e0;--t-beast-bg:#e2efdf;--t-bug-bg:#f8e6da;--t-place-bg:#f1e8da;
@@ -51,7 +52,8 @@
   --dead-bg:#2a1212;--dead-ink:#ff9b8b;--dead-line:#6a2a24;--mark:#5a3a10;--mark-ink:#fff;
   --hl:#7da6ff;--hl-bg:#16203a;--beast:#6fcf97;--beast-bg:#132219;--ok:#6fcf97;--inf:#f2b04a;
   --violet:#b48cff;--violet-ink:#dcc8ff;--violet-bg:#2e1f45;--earth:#c8a27a;--earth-ink:#d9b98f;
-  --lift:0 10px 24px #000a;--scroll:rgba(161,154,154,.35);
+  --lift:0 10px 24px #000a;
+  --sb-track:rgba(255,255,255,.025);--sb-thumb:rgba(255,122,90,.28);--sb-hov:rgba(255,122,90,.5);--sb-act:#ff4a2a;
   --su:#7da6ff;--than:#e58ac4;--dong:#6fcf97;--thu:#ff5a5f;--other:#a3958f;
   --t-item:#f2c14e;--t-tech:#ff7b7b;--t-beast:#6fd39a;--t-bug:#ff9a5c;--t-place:#c8a27a;
   --t-item-bg:#2a2414;--t-tech-bg:#2c1b1f;--t-beast-bg:#15281e;--t-bug-bg:#2c1d14;--t-place-bg:#2a2218;
@@ -219,7 +221,7 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .chain-head b{font-size:16px}
 .chain-head small{font-size:13px;color:var(--dim)}
 .chain-head small span{color:var(--t)}
-.chain-flow{list-style:none;margin:0;padding:22px 0 4px;display:flex;align-items:center;overflow-x:auto;scrollbar-width:thin}
+.chain-flow{list-style:none;margin:0;padding:22px 0 4px;display:flex;align-items:center;overflow-x:auto}
 .chain-flow .node{flex:0 0 170px;box-sizing:border-box;min-height:64px;display:grid;align-content:center;gap:2px;padding:8px 12px;border-radius:8px;border:1px solid var(--t);background:color-mix(in srgb,var(--t) 9%,var(--card-c))}
 .chain-flow .node b{font-size:14px;line-height:19px;color:var(--ink);font-weight:600}
 .chain-flow .node a:hover b{color:var(--hi)}
@@ -499,7 +501,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 2p
 .jtool{display:flex;align-items:center;gap:14px;margin:0 0 10px}
 .jz{display:flex;gap:4px;flex:none}
 .jz .btn{min-width:40px;height:34px;justify-content:center;font-size:15px}
-.jarcs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+.jarcs{display:flex;gap:6px;overflow-x:auto;padding:2px 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
 .jarcs::after{content:"";flex:none;width:32px}
 .jarc{flex:none;white-space:nowrap;height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line2);background:none;color:var(--soft);font-size:12px;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
 .jarc:hover{border-color:var(--glow);color:var(--hi)}
@@ -557,6 +559,16 @@ kbd{display:inline-block;min-width:1.6em;padding:1px 6px;border:1px solid var(--
 
 /* Ngọc giản: Phàm nhân trắng xám nhẹ để không trùng nền trắng của biểu đồ (Ma hoá giữ trắng) */
 html[data-theme=ngoc]{--r0:#dde1dc}
+
+/* Thanh cuộn (mọi vùng cuộn): rãnh gần như trong suốt, thanh nhạt theo màu nhấn, rê chuột đậm hơn, bấm giữ đậm hẳn.
+   Chrome/Safari dùng ::-webkit-scrollbar (không đặt scrollbar-color ở đây, vì Chrome thấy thuộc tính chuẩn thì bỏ qua
+   ::-webkit-scrollbar và mất trạng thái bấm); Firefox chỉ có thuộc tính chuẩn: thanh mảnh, không đổi màu khi bấm. */
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:var(--sb-track)}
+::-webkit-scrollbar-thumb{min-height:40px;border-radius:12px;border:3px solid transparent;background:var(--sb-thumb) padding-box}
+::-webkit-scrollbar-thumb:hover{background-color:var(--sb-hov)}
+::-webkit-scrollbar-thumb:active{background-color:var(--sb-act);border-width:2px}
+@supports (-moz-appearance:none){*{scrollbar-width:thin;scrollbar-color:var(--sb-thumb) transparent}}
 
 /* K5: switch theme (Ngọc giản <-> Ma hoá) */
 .theme-sw{position:relative;flex:none;width:122px;height:40px;box-sizing:border-box;padding:0 8px 0 38px;border-radius:999px;border:1px solid var(--sw-line);background:var(--sw-track);color:var(--sw-ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .55s,color .55s;box-shadow:inset 0 1px 3px rgba(0,0,0,.25),0 0 12px var(--sw-glow)}
