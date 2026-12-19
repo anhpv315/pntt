@@ -53,3 +53,13 @@
 
 {# Ngoại hình: mô tả mới nhất + các mô tả trước đó; luôn hiện nhãn, trống thì ghi "Không có mô tả" #}
 {% macro look_row(looks) %}<div><dt>Ngoại hình</dt><dd>{% if looks %}{{ looks[-1].text }} <span class="when">{{ ch(looks[-1].goc) }}</span>{% if looks|length > 1 %}<details class="looks"><summary>Các mô tả trước ({{ looks|length - 1 }})</summary><ol class="steps">{% for h in looks[:-1]|reverse %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol></details>{% endif %}{% else %}<span class="muted">Không có mô tả</span>{% endif %}</dd></div>{% endmacro %}
+
+{# nhãn phân loại (B11): hệ, giới, phẩm cấp, nhóm sinh vật; link=True -> mỗi nhãn mở danh sách đã lọc #}
+{% macro cls_tags(c, etype, link=False) %}{% if c %}{% set L = {'Nhân':'nhan','Ma':'ma','Yêu':'yeu','Phật':'phat','Tiên':'tien','Quỷ':'quy','Chân linh':'chanlinh','Linh':'linh','Dị tộc':'ditoc'} %}
+{%- macro one(cls, text, url, tip='') %}{% if link %}<a class="cl {{ cls }}" href="{{ url }}"{% if tip %} title="{{ tip }}"{% endif %}>{{ text }}</a>{% else %}<em class="{{ cls }}"{% if tip %} title="{{ tip }}"{% endif %}>{{ text }}</em>{% endif %}{% endmacro -%}
+{%- set tip = 'Phân loại suy luận, độ tin cậy thấp' if c.low else '' -%}
+{%- if c.tier %}{{ one('t' ~ c.tier, c.tier_name ~ (' · ' ~ c.grade_sub if c.grade_sub else '') ~ (' · bản mệnh' if c.natal else ''), ent_url({'loai': 'item'}, pham=c.tier), tip) }}{% endif -%}
+{%- if c.ckind %}{{ one('ck', c.ckind|capitalize, ent_url({'loai': 'creature'}, nhom=c.ckind), tip) }}{% endif -%}
+{%- if c.lineage %}{{ one('l-' ~ L[c.lineage], 'Hệ ' ~ c.lineage, ent_url({'loai': etype}, he=c.lineage), tip) }}{% endif -%}
+{%- if c.world %}{{ one('w', c.world, ent_url({'loai': etype}, gioi=c.world)) }}{% endif -%}
+{% endif %}{% endmacro %}

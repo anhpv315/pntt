@@ -2,7 +2,7 @@
  "_doc": "B11. Xem tools/pha2_b11_classify.py.",
  "stats": {
   "item": {
-   "n": 3895,
+   "n": 3891,
    "lineage": [
     [
      "?",
@@ -26,7 +26,7 @@
     ],
     [
      "Tiên",
-     76
+     72
     ],
     [
      "Quỷ",
@@ -44,7 +44,7 @@
    "lineage_src": [
     [
      "llm",
-     3724
+     3720
     ],
     [
      "name",
@@ -82,7 +82,7 @@
     ],
     [
      "Tiên giới",
-     65
+     61
     ],
     [
      "?",
@@ -92,7 +92,7 @@
    "world_src": [
     [
      "llm",
-     3724
+     3720
     ],
     [
      "tier/lineage",
@@ -153,12 +153,12 @@
      13
     ],
     [
-     "Hỗn độn chí bảo",
-     5
-    ],
-    [
      "Tiên khí",
      2
+    ],
+    [
+     "Hỗn độn chí bảo",
+     1
     ]
    ],
    "natal": 33
@@ -1432,6 +1432,19 @@
    "ckind": "khác"
   },
   {
+   "_name": "bình nhỏ thần bí",
+   "_type": "bảo vật",
+   "etype": "item",
+   "lineage": "Tiên",
+   "lineage_src": "llm",
+   "world": "Tiên giới",
+   "world_src": "llm",
+   "tier": 9,
+   "grade_sub": null,
+   "natal": 0,
+   "ckind": null
+  },
+  {
    "_name": "Thất Diễm Phiến",
    "_type": "pháp bảo",
    "etype": "item",
@@ -2343,19 +2356,6 @@
   },
   {
    "_name": "Huyết Ngọc Tri Chu",
-   "_type": "linh trùng",
-   "etype": "creature",
-   "lineage": "Linh",
-   "lineage_src": "llm",
-   "world": "Nhân giới",
-   "world_src": "llm",
-   "tier": null,
-   "grade_sub": null,
-   "natal": 0,
-   "ckind": "linh trùng"
-  },
-  {
-   "_name": "Huyết Ngọc Tri Thù",
    "_type": "linh trùng",
    "etype": "creature",
    "lineage": "Linh",

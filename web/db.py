@@ -85,9 +85,16 @@ class Meta:
             c = self.named.get(r['char_id'])
             if c:
                 idx.append((fold(r['name']), r['name'], c['id'], 'c', c['first_ro'], c['n_mentions'] or 0))
-        for r in q("SELECT n.entity_id, n.name, e.etype, e.first_ro, e.n_batches FROM entity_names n "
-                   "JOIN entities e ON e.id = n.entity_id"):
-            idx.append((fold(r['name']), r['name'], r['entity_id'], r['etype'], r['first_ro'], r['n_batches'] or 0))
+        # mốc lộ của TỪNG tên gọi (lần đầu tên đó được nhắc), không phải của cả thực thể: thực thể gộp nhiều
+        # cách gọi (vd 'bình nhỏ thần bí' ~ 'Chưởng Thiên Bình') không được lộ tên gọi sau từ chương đầu
+        self.name_first = {}
+        for r in q("SELECT n.entity_id, n.name, e.etype, e.first_ro, e.n_batches, "
+                   "(SELECT min(c.read_order) FROM entity_mentions m JOIN chapters c ON c.seq = m.first_chapter "
+                   " WHERE m.entity_id = n.entity_id AND m.name = n.name) nro "
+                   "FROM entity_names n JOIN entities e ON e.id = n.entity_id"):
+            first = max(r['first_ro'] or 0, r['nro'] or 0)
+            self.name_first[(r['entity_id'], r['name'])] = first
+            idx.append((fold(r['name']), r['name'], r['entity_id'], r['etype'], first, r['n_batches'] or 0))
         self.names = idx
         # tên chủ sở hữu -> id (nhân vật ưu tiên, rồi thế lực/địa danh/sinh vật); tên trùng nhiều id thì bỏ
         own, amb = {}, set()
@@ -541,7 +548,61 @@ def character(cid, L, ev_page=1):
 
 # ---------------------------------------------------------------- thực thể
 
-def entities_list(L, etype='', text='', page=1, size=60, pick=()):
+# ---------------------------------------------------------------- phân loại (B11, bảng entity_class)
+
+LINEAGES = ['Nhân', 'Ma', 'Yêu', 'Phật', 'Tiên', 'Quỷ', 'Chân linh', 'Linh', 'Dị tộc']
+WORLD_ORDER = ['Nhân giới', 'Linh giới', 'Ma giới', 'Minh giới', 'Tiên giới']
+TIER_NAMES = {1: 'Pháp khí', 2: 'Pháp bảo', 3: 'Cổ bảo', 4: 'Phỏng chế linh bảo', 5: 'Linh bảo',
+              6: 'Thông thiên linh bảo', 7: 'Huyền thiên chi bảo', 8: 'Tiên khí', 9: 'Hỗn độn chí bảo'}
+CKINDS = ['yêu thú', 'ma thú', 'linh thú', 'linh trùng', 'chân linh', 'quỷ/thi', 'khôi lỗi', 'khí linh', 'khác']
+CLS_ETYPES = ('item', 'technique', 'creature')
+# tham số URL -> (khoá nhãn, hàm đọc giá trị từ chuỗi)
+CLS_FILTERS = {'he': 'lineage', 'gioi': 'world', 'pham': 'tier', 'nhom': 'ckind'}
+
+
+@functools.lru_cache(maxsize=1)
+def _cls_all():
+    try:
+        return {r['entity_id']: dict(r) for r in q("SELECT * FROM entity_class")}
+    except sqlite3.OperationalError:                            # DB chưa chạy B11
+        return {}
+
+
+def cls_of(eid, L):
+    """Nhãn phân loại đã lộ tới read_order L: {lineage, world, tier, tier_name, grade_sub, natal, ckind, low}.
+    Mỗi trục có mốc lộ riêng (B11: *_ro) để không lộ trước (vd 'bình nhỏ thần bí' = Hỗn độn chí bảo)."""
+    r = _cls_all().get(eid)
+    if not r:
+        return None
+    ok = lambda k: r[k + '_ro'] is not None and r[k + '_ro'] <= L
+    out = {'lineage': r['lineage'] if r['lineage'] and ok('lineage') else None,
+           'world': r['world'] if r['world'] and ok('world') else None,
+           'tier': r['tier'] if r['tier'] and ok('tier') else None,
+           'ckind': r['ckind'] if r['ckind'] and r['ckind'] != 'khác' else None,
+           'low': r['conf'] == 'low'}
+    out['tier_name'] = TIER_NAMES.get(out['tier'])
+    out['grade_sub'] = r['grade_sub'] if out['tier'] in (1, 2) else None
+    out['natal'] = bool(r['natal']) and bool(out['tier'])
+    return out if any(out[k] for k in ('lineage', 'world', 'tier', 'ckind')) else None
+
+
+def _cls_match(c, flt):
+    for k, v in flt.items():
+        if not v:
+            continue
+        if not c or str(c.get(k) or '') != str(v):
+            return False
+    return True
+
+
+def cls_filters(he='', gioi='', pham='', nhom=''):
+    """Chuẩn hoá tham số lọc phân loại từ URL (giá trị lạ -> bỏ)."""
+    return {'lineage': he if he in LINEAGES else '', 'world': gioi if gioi in WORLD_ORDER else '',
+            'tier': int(pham) if pham.isdigit() and int(pham) in TIER_NAMES else '',
+            'ckind': nhom if nhom in CKINDS else ''}
+
+
+def entities_list(L, etype='', text='', page=1, size=60, pick=(), flt=None):
     m = meta()
     pick = _picks(pick, lambda x: x in m.entities and (m.entities[x][2] or 0) <= L)
     if pick:
@@ -550,16 +611,36 @@ def entities_list(L, etype='', text='', page=1, size=60, pick=()):
         rows = [(eid, e) for eid, e in m.entities.items() if (e[2] or 0) <= L and (not etype or e[1] == etype)]
     if text:
         f = fold(text)
-        ids = {n[2] for n in m.names if n[3] != 'c' and f in n[0]}
+        ids = {n[2] for n in m.names if n[3] != 'c' and f in n[0] and (n[4] or 0) <= L}
         rows = [r for r in rows if r[0] in ids]
     nb = {r['id']: (r['n_batches'] or 0, r['type']) for r in q("SELECT id, n_batches, type FROM entities")}
     if not pick:
         rows.sort(key=lambda r: -nb[r[0]][0])
+    # phân loại: đếm theo từng trục trên tập đã lọc ở các trục KHÁC (chọn một trục không làm mất lựa chọn của nó)
+    flt = {k: v for k, v in (flt or {}).items() if v}
+    facets = {}
+    if not pick and (not etype or etype in CLS_ETYPES):
+        cls = {eid: cls_of(eid, L) for eid, e in rows if e[1] in CLS_ETYPES}
+        for k in ('lineage', 'world', 'tier', 'ckind'):
+            if k == 'tier' and etype not in ('', 'item') or k == 'ckind' and etype != 'creature':
+                continue
+            others = {kk: vv for kk, vv in flt.items() if kk != k}
+            cnt = Counter(c[k] for eid, c in cls.items() if c and c.get(k) and _cls_match(c, others))
+            facets[k] = cnt
+        if flt:
+            rows = [r for r in rows if _cls_match(cls.get(r[0]), flt)]
     total = len(rows)
     rows = rows[(page - 1) * size: page * size]
     return {'rows': [{'id': eid, 'name': e[0], 'etype': ETYPES.get(e[1], e[1]), 'type': nb[eid][1],
-                      'goc': m.goc(e[2])} for eid, e in rows],
+                      'goc': m.goc(e[2]), 'cls': cls_of(eid, L) if e[1] in CLS_ETYPES else None}
+                     for eid, e in rows],
             'total': total, 'pages': max(1, -(-total // size)),
+            'facets': {
+                'lineage': [(v, facets['lineage'][v]) for v in LINEAGES if facets.get('lineage', {}).get(v)],
+                'world': [(v, facets['world'][v]) for v in WORLD_ORDER if facets.get('world', {}).get(v)],
+                'tier': [(t, TIER_NAMES[t], facets['tier'][t]) for t in TIER_NAMES if facets.get('tier', {}).get(t)],
+                'ckind': [(v, facets['ckind'][v]) for v in CKINDS if v != 'khác' and facets.get('ckind', {}).get(v)],
+            },
             'picked': [{'id': x, 'name': m.entities[x][0], 'url': f'/thuc-the/{x}'} for x in pick]}
 
 
@@ -660,7 +741,8 @@ def entity(eid, L):
         return None
     if (e['first_ro'] or 0) > L:
         return {'locked': True, 'name': e['name'], 'goc': m.goc(e['first_ro'])}
-    aliases = [r['name'] for r in q("SELECT name FROM entity_names WHERE entity_id=? AND name<>?", eid, e['name'])]
+    aliases = [r['name'] for r in q("SELECT name FROM entity_names WHERE entity_id=? AND name<>?", eid, e['name'])
+               if m.name_first.get((eid, r['name']), 0) <= L]
     chain, p = [], e['parent_id']
     while p and p in m.entities and len(chain) < 8:
         chain.insert(0, {'url': f'/thuc-the/{p}', 'name': m.entities[p][0]})
@@ -670,7 +752,13 @@ def entity(eid, L):
                 for r in q("SELECT id, name, type FROM entities WHERE parent_id=? AND first_ro<=? ORDER BY n_batches DESC "
                            "LIMIT 120", eid, L)]
     extra = defaultdict(list)
+    try:
+        xro = json.loads(e['extra_ro'] or '{}') if 'extra_ro' in e.keys() else {}
+    except ValueError:
+        xro = {}
     for part in (e['extra'] or '').split('|'):
+        if (xro.get(part) or 0) > L:                        # ghi chú (phẩm cấp, chủ…) lộ ở chương sau
+            continue
         if ':' in part:
             k, v = part.split(':', 1)
             if v and v not in extra[EXTRA_KEYS.get(k, k)]:
@@ -688,7 +776,7 @@ def entity(eid, L):
     return {'e': dict(e), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
             'children': children, 'extra': dict(extra), 'hist': hist, 'events': evs, 'rels': relations_of(eid, L),
             'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present,
-            'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None}
+            'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None, 'cls': cls_of(eid, L)}
 
 
 # ---------------------------------------------------------------- arc, chương
@@ -712,6 +800,15 @@ def char_redirects():
     try:
         return {r['old_id']: r['new_id'] for r in q("SELECT old_id, new_id FROM char_redirect")}
     except sqlite3.OperationalError:                            # DB cũ chưa có bảng (B9)
+        return {}
+
+
+@functools.lru_cache(maxsize=1)
+def ent_redirects():
+    """id thực thể đã gộp -> id hiện tại (bảng ent_redirect, B9 nạp từ data/pha2/ent_redirects.json)."""
+    try:
+        return {r['old_id']: r['new_id'] for r in q("SELECT old_id, new_id FROM ent_redirect")}
+    except sqlite3.OperationalError:
         return {}
 
 
@@ -832,7 +929,7 @@ def chains(N, text='', etype='', page=1, size=12, only='', pick=()):
         ids = [i for i in ids if m.entities[i][1] == etype]
     if text:
         f = fold(text)
-        hit = {n[2] for n in m.names if n[3] != 'c' and f in n[0]}
+        hit = {n[2] for n in m.names if n[3] != 'c' and f in n[0] and (n[4] or 0) <= L}
         ids = [i for i in ids if i in hit]
     if only and only in m.entities and (m.entities[only][2] or 0) <= L:
         ids = [only] + [i for i in ids if i != only]

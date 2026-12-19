@@ -70,6 +70,12 @@ def main():
     if os.path.exists(rp):
         con.executemany("INSERT INTO char_redirect VALUES(?,?)",
                         json.load(open(rp, encoding='utf-8'))['redirects'].items())
+    # id thực thể đã gộp -> id hiện tại (B4 ghi data/pha2/ent_redirects.json)
+    con.executescript("DROP TABLE IF EXISTS ent_redirect; CREATE TABLE ent_redirect(old_id TEXT PRIMARY KEY, new_id TEXT);")
+    rp = os.path.join(ROOT, 'data', 'pha2', 'ent_redirects.json')
+    if os.path.exists(rp):
+        con.executemany("INSERT INTO ent_redirect VALUES(?,?)",
+                        json.load(open(rp, encoding='utf-8'))['redirects'].items())
     con.commit()
 
     con.executescript("""

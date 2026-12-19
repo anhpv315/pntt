@@ -620,3 +620,31 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 .lad-side h2 i{box-shadow:inset 0 0 0 1px rgba(0,0,0,.14),0 0 8px var(--c,transparent)}
 .tl-line i,.j-seg{background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 50%,rgba(0,0,0,.12))!important}
 @media (max-width:900px){.brand{order:-2}.theme-sw{order:-1;margin-left:auto}}
+
+/* phân loại B11: bộ lọc + nhãn (hệ, giới, phẩm cấp, nhóm sinh vật) */
+.facets{display:grid;gap:6px;margin:14px 0 0}
+.facet{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px}
+.facet>b{min-width:72px;color:var(--dim);font-weight:600}
+.facet a{padding:2px 10px;border-radius:999px;border:1px solid var(--line2);background:var(--card-c);color:var(--soft)}
+.facet a:hover{border-color:var(--glow);text-decoration:none}
+.facet a[aria-current]{background:var(--sel-bg);color:var(--sel-ink);border-color:var(--sel-line)}
+.facet a i{font-style:normal;font-size:11px;opacity:.7;margin-left:5px}
+.facet-note{font-size:12px;margin:2px 0 0}
+.cards .cls{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.cls em,.tags a.cl{font-style:normal;font-size:11px;line-height:17px;padding:0 7px;border-radius:999px;border:1px solid currentColor;color:var(--soft);white-space:nowrap}
+.tags a.cl{font-size:13px;line-height:20px;padding:2px 10px}
+.tags a.cl:hover{text-decoration:none;box-shadow:0 0 0 1px currentColor}
+.cl.l-ma,.cls .l-ma{color:var(--thu)}
+.cl.l-yeu,.cls .l-yeu{color:var(--t-beast)}
+.cl.l-phat,.cls .l-phat{color:var(--gold)}
+.cl.l-tien,.cls .l-tien{color:var(--hl)}
+.cl.l-quy,.cls .l-quy{color:var(--violet)}
+.cl.l-chanlinh,.cls .l-chanlinh{color:var(--t-bug)}
+.cl.l-linh,.cls .l-linh{color:var(--beast)}
+.cl.l-ditoc,.cls .l-ditoc{color:var(--earth-ink)}
+.cl.l-nhan,.cls .l-nhan{color:var(--soft)}
+.cl.w,.cls .w{color:var(--dim);border-style:dashed}
+.cl.t3,.cl.t4,.cls .t3,.cls .t4{color:var(--t-item)}
+.cl.t5,.cl.t6,.cl.t7,.cl.t8,.cl.t9,.cls .t5,.cls .t6,.cls .t7,.cls .t8,.cls .t9{color:var(--gold);font-weight:700}
+.cl.t8,.cl.t9,.cls .t8,.cls .t9{background:var(--warn-bg)}
+.cl[title]::after,.cls em[title]::after{content:' ?';opacity:.55}

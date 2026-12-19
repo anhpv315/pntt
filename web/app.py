@@ -156,18 +156,26 @@ def character(request: Request, cid: str, sk: str = '1'):
 
 
 @app.get('/thuc-the', response_class=HTMLResponse)
-def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', chon: str = ''):
+def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', chon: str = '',
+             he: str = '', gioi: str = '', pham: str = '', nhom: str = ''):
     _, L = progress(request)
     loai = loai if loai in db.ETYPES else ''
     p = int_arg(trang)
-    return page(request, 'ent_list.html', loai=loai, q=q, trang=p,
-                **db.entities_list(L, loai, q.strip(), p, pick=ids_arg(chon)))
+    flt = db.cls_filters(he, gioi, pham, nhom)
+    if loai not in ('', 'item'):
+        flt['tier'] = ''
+    if loai != 'creature':
+        flt['ckind'] = ''
+    return page(request, 'ent_list.html', loai=loai, q=q, trang=p, flt=flt,
+                **db.entities_list(L, loai, q.strip(), p, pick=ids_arg(chon), flt=flt))
 
 
 @app.get('/thuc-the/{eid}', response_class=HTMLResponse)
 def entity(request: Request, eid: str):
     _, L = progress(request)
     d = db.entity(eid, L)
+    if not d and eid in db.ent_redirects():                     # id cũ của thực thể đã gộp
+        return RedirectResponse(f'/thuc-the/{db.ent_redirects()[eid]}', status_code=301)
     if not d or d.get('locked'):
         return gone(request, d, d['name'] if d else '')
     return page(request, 'ent.html', **d)
@@ -261,3 +269,13 @@ def not_found(request: Request, exc):
 
 
 tpl.env.globals['quote'] = quote
+
+
+def ent_url(base, **over):
+    """URL /thuc-the giữ các tham số hiện tại (loai, q, bộ lọc phân loại), đè bằng `over` ('' = bỏ)."""
+    d = dict(base, **over)
+    parts = [f'{k}={quote(str(v))}' for k, v in d.items() if v not in ('', None)]
+    return '/thuc-the' + ('?' + '&'.join(parts) if parts else '')
+
+
+tpl.env.globals['ent_url'] = ent_url

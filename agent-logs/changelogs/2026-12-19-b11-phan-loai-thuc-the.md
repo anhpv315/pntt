@@ -1,7 +1,7 @@
 # B11 — Phân loại vật phẩm, công pháp, sinh vật
 
 date: 2026-12-19
-state: DONE
+state: IN_PROGRESS
 commit: ba6c508, 6cc3f7e
 
 ## Mục tiêu
@@ -28,3 +28,10 @@ Bổ sung phân loại còn thiếu từ Pha 1 (G-069): hệ (ma/yêu/nhân/tiê
 - Quyết định ghép: chỉ `conf high` được nâng `tier` so với luật (soi mẫu thấy subagent gán Linh bảo cho pháp bảo thường của tu sĩ cấp cao: Linh bảo 106 → 20 sau khi siết); item/technique không nhận hệ "Linh".
 - Kết quả LLM khoá theo (etype, tên) thay vì id (id B4 tuần tự, đổi khi gộp). Thêm luật gộp Chưởng Thiên Bình vào `entity_merges.json` (G-070), chưa chạy lại B4.
 - Việc tiếp: giao diện (nhãn/lọc hệ, giới, phẩm cấp); chạy lại B4→B10 khi web rảnh.
+
+## Phần 2 — chạy lại B4→B11 và giao diện (2026-12-19)
+- B4 id ổn định + `ent_redirects.json`/`ent_redirect` (B9) + web 301; `entities.extra_ro` (mốc lộ từng ghi chú). Gộp Chưởng Thiên Bình (G-070 đóng). So với DB trước: relations/events/state_changes/participants/appearances/chapter_summaries không đổi số dòng; 39 heirloom giữ nguyên.
+- Chống spoiler: B11 `*_ro` theo trục; web lọc tên gọi khác theo từng tên, `extra` theo mốc. Kiểm tra: ở ch. 30 trang "bình nhỏ thần bí" không lộ "Chưởng Thiên"/"chí bảo"/"Hỗn độn"; tìm "chuong thien" ở ch. 100 rỗng.
+- Giao diện: bộ lọc 4 trục (đếm theo các trục còn lại), nhãn trên thẻ và trang chi tiết; ảnh chụp 2 theme OK (Hệ Nhân dùng màu trung tính để không lẫn Ma ở theme tối).
+- Phát hiện: G-071 (tên gọi khác của nhân vật vẫn lộ theo first_ro cả nhân vật).
+- Chưa deploy (cần DB): chờ user.

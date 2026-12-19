@@ -4,12 +4,12 @@
 project: pntt
 updated: 2026-12-19
 branch: web-wiki
-task: K5 — theme sáng Ngọc giản (mặc định) + switch sang theme tối Ma hoá
-state: DONE
-stopped_at: 2 theme (Thanh Trúc / Huyết Ma) + sửa sau góp ý (switch, thanh cuộn, header gọn, ngọn trúc) đã deploy prod 2026-12-19 (lần 3), kiểm tra prod OK
-next: -
-blocker: -
-changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
+task: B11 — phân loại vật phẩm/công pháp/sinh vật (hệ, giới, phẩm cấp) + bộ lọc/nhãn trên web
+state: IN_PROGRESS
+stopped_at: Dữ liệu + web xong ở local (TestClient + ảnh chụp 2 theme OK), đã chạy lại B4→B11 (gộp Chưởng Thiên Bình, id ổn định); chưa deploy
+next: Deploy prod kèm DB (`deploy/deploy.sh`, không `--no-db`) khi user đồng ý, rồi kiểm tra /thuc-the?loai=item trên prod
+blocker: chờ user cho phép deploy
+changelog: agent-logs/changelogs/2026-12-19-b11-phan-loai-thuc-the.md
 <!-- STATUS:END -->
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
@@ -35,7 +35,9 @@ changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
 - Đợt B: 5043 thực thể 1 lô, 13 subagent Sonnet (chỉ theo mô tả) → `result_B01..B13.json` (high 1151 / med 2554 / low 1338). Subagent hay đoán "pháp bảo tu sĩ cấp cao = linh bảo" → luật ghép: chỉ `conf high` được NÂNG `tier` so với luật (med/low giữ cấp luật, tối đa Pháp bảo); vật phẩm/công pháp không nhận hệ "Linh".
 - Kết quả cuối (6421 thực thể, 6074 có nhãn LLM): item hệ 1913/3895 (còn lại phần lớn là vật trung tính = không hệ), tier 1587 (Pháp khí 480, Pháp bảo 933, Cổ bảo 64, Phỏng chế 26, Linh bảo 20, TTLB 13, Huyền thiên 44, Tiên khí 2, Hỗn độn 5); technique hệ 1066/1278; creature hệ 1003/1248.
 - Kết quả LLM khoá theo (etype, tên) chứ không theo id → chạy lại B4 (id đổi) không mất nhãn. Luật gộp Chưởng Thiên Bình đã ghi vào `data/audit/entity_merges.json`, có hiệu lực ở lần chạy lại B4→B10 (G-070).
-- Việc kế: điều chỉnh giao diện (nhãn/lọc theo hệ, giới, phẩm cấp; xem `entity_class`) — làm sau K5; chạy lại B4→B10 khi web rảnh.
+- Chạy lại B4→B11 (sau K5): B4 giờ cấp **id ổn định** (dùng lại id trong DB cũ; id bị gộp → `data/pha2/ent_redirects.json` → bảng `ent_redirect`, web 301). Gộp Chưởng Thiên Bình: 4 id (i00338, i03258, i03323, i03834) → i00097; mọi bảng khác giữ nguyên số dòng; B6 sạch. Ngoại hình i00338 chuyển sang i00097.
+- Chống spoiler: B11 tính mốc lộ từng trục (`lineage_ro`, `world_ro`, `tier_ro`) — nhãn "nặng" chỉ hiện khi văn bản đã nói rõ (vd bình nhỏ thần bí: Hỗn độn chí bảo lộ ở ro 2356). Web: tên gọi khác lộ theo lần đầu TỪNG tên được nhắc (`Meta.name_first`; trước đây theo thực thể); ghi chú `extra` (phẩm cấp, chủ) lọc theo mốc (`entities.extra_ro`, B4 mới ghi).
+- Web: `/thuc-the` có bộ lọc Phẩm cấp / Nhóm (sinh vật) / Hệ / Giới kèm số đếm, nhãn trên thẻ; trang chi tiết có nhãn bấm được (mở danh sách đã lọc); conf low hiện dấu "?". Code: `web/db.py` (`cls_of`, `cls_filters`, `entities_list(flt=)`, `ent_redirects`), `web/app.py` (`ent_url`), `_m.html::cls_tags`, CSS cuối `site.css`.
 
 ### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình
 - [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)

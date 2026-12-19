@@ -8,6 +8,8 @@
 - Ghép/tách bổ sung: data/audit/entity_merges.json (tuỳ chọn): {"merge":[{"etype","names":[...]}],
   "generic":[{"etype","names":[...]}]} (generic: tên mô tả chung gom nhiều vật khác nhau).
 
+ID ổn định: dùng lại id của DB hiện có; id bị gộp ghi vào data/pha2/ent_redirects.json.
+
 Đầu ra: data/pha2/entities.json; DB: entities, entity_names, entity_mentions.
 """
 import glob
@@ -91,6 +93,8 @@ def main():
                 for f2 in ("grade", "levels", "leader", "owner"):
                     if e.get(f2):
                         a["extra"][f"{f2}:{e[f2]}"] += 1
+                        xr = a.setdefault("extra_ro", {})
+                        xr[f"{f2}:{e[f2]}"] = min(xr.get(f"{f2}:{e[f2]}", ro[fc]), ro[fc])
                 a["ro"].append(ro[fc])
                 a["batches"].add(b)
                 a["mentions"].append((b, e.get("name", "").strip(), fc))
@@ -146,13 +150,53 @@ def main():
                     "first_ro": min(a["ro"]), "last_ro": max(a["ro"]), "n_batches": len(a["batches"]),
                     "flags": flags, "description": desc[0][1][:400] if desc else "",
                     "extra": [x for x, _ in a["extra"].most_common(5)],
+                    "extra_ro": {x: a.get("extra_ro", {}).get(x) for x, _ in a["extra"].most_common(5)},
                     "mentions": [{"batch": b, "name": n, "first_chapter": fc} for b, n, fc in a["mentions"]]})
     pref = {"location": "l", "faction": "f", "item": "i", "technique": "t", "creature": "x"}
     out.sort(key=lambda e: (e["etype"], -e["n_batches"], e["first_ro"]))
-    cnt = Counter()
+    # ID ổn định: dùng lại id của lần chạy trước (URL web, appearances, kết quả subagent đều trỏ theo id).
+    # Thực thể gộp nhiều thực thể cũ -> lấy id của thực thể cũ có n_batches lớn nhất; thực thể mới -> số kế tiếp.
+    old_id, old_nb = {}, {}
+    try:
+        oc = sqlite3.connect(os.path.join(ROOT, "data/pntt.db"))
+        for eid, nb in oc.execute("select id, n_batches from entities"):
+            old_nb[eid] = nb or 0
+        for eid, et, key in oc.execute("select entity_id, etype, key from entity_names"):
+            old_id.setdefault((et, key), set()).add(eid)
+        oc.close()
+    except sqlite3.Error:
+        pass
+    rp = os.path.join(ROOT, "data/pha2/ent_redirects.json")
+    redirects = json.load(open(rp, encoding="utf-8"))["redirects"] if os.path.exists(rp) else {}
+    used, cnt = set(), Counter()
+    nxt = Counter()
+    for eid in old_nb:
+        nxt[eid[0]] = max(nxt[eid[0]], int(eid[1:]))
     for e in out:
+        cand = set()
+        for n in [e["key"]] + [norm(x) for x in e["names"]]:
+            cand |= old_id.get((e["etype"], n), set())
+        cand = sorted(cand - used, key=lambda i: (-old_nb.get(i, 0), i))
         cnt[e["etype"]] += 1
-        e["id"] = f"{pref[e['etype']]}{cnt[e['etype']]:05d}"
+        if cand:
+            e["id"] = cand[0]
+            for o in cand[1:]:              # id cũ bị gộp vào -> web chuyển hướng 301 (B9 nạp ent_redirect)
+                redirects[o] = cand[0]
+        else:
+            p = pref[e["etype"]]
+            nxt[p] += 1
+            e["id"] = f"{p}{nxt[p]:05d}"
+        used.add(e["id"])
+    live = {e["id"] for e in out}
+    redirects = {o: n for o, n in redirects.items() if o not in live}
+    for o in list(redirects):               # rút gọn chuỗi a->b->c thành a->c
+        seen = set()
+        while redirects[o] in redirects and redirects[o] not in seen:
+            seen.add(redirects[o])
+            redirects[o] = redirects[redirects[o]]
+    with open(rp, "w", encoding="utf-8") as f:
+        json.dump({"_doc": "id thực thể đã bị gộp -> id hiện tại (B4, id ổn định)", "redirects": redirects},
+                  f, ensure_ascii=False, indent=1)
     idk = {(e["etype"], e["key"]): e["id"] for e in out}
     for e in out:
         e["parent_id"] = idk.get(("location", e["parent_key"]), "") if e["parent_key"] else ""
@@ -164,16 +208,18 @@ def main():
     con.executescript("""
     DROP TABLE IF EXISTS entity_mentions; DROP TABLE IF EXISTS entity_names; DROP TABLE IF EXISTS entities;
     CREATE TABLE entities(id TEXT PRIMARY KEY, etype TEXT, name TEXT, type TEXT, parent_id TEXT, world TEXT,
-      first_ro INTEGER, last_ro INTEGER, n_batches INTEGER, flags TEXT, description TEXT, extra TEXT);
+      first_ro INTEGER, last_ro INTEGER, n_batches INTEGER, flags TEXT, description TEXT, extra TEXT,
+      extra_ro TEXT);
     CREATE INDEX entities_etype ON entities(etype);
     CREATE TABLE entity_names(entity_id TEXT REFERENCES entities(id), etype TEXT, name TEXT, key TEXT);
     CREATE INDEX entity_names_key ON entity_names(etype, key);
     CREATE TABLE entity_mentions(entity_id TEXT REFERENCES entities(id), batch TEXT, name TEXT, first_chapter INTEGER);
     """)
     for e in out:
-        con.execute("INSERT INTO entities VALUES(?,?,?,?,?,?,?,?,?,?,?,?)", (
+        con.execute("INSERT INTO entities VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)", (
             e["id"], e["etype"], e["name"], e["type"], e["parent_id"], e["world"], e["first_ro"], e["last_ro"],
-            e["n_batches"], ",".join(e["flags"]), e["description"], "|".join(e["extra"])))
+            e["n_batches"], ",".join(e["flags"]), e["description"], "|".join(e["extra"]),
+            json.dumps(e["extra_ro"], ensure_ascii=False)))
         con.executemany("INSERT INTO entity_names VALUES(?,?,?,?)",
                         [(e["id"], e["etype"], n, norm(n)) for n in e["names"]])
         con.executemany("INSERT INTO entity_mentions VALUES(?,?,?,?)",

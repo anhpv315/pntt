@@ -195,6 +195,63 @@ def tier_in(text):
     return best
 
 
+# --- chống spoiler: mốc read_order từ đó mỗi nhãn được phép hiện ---
+REVEAL_TIER = {3: word(r"cổ bảo|thượng cổ"), 4: word(r"phỏng chế"), 5: word(r"linh bảo"),
+               6: word(r"thông thiên"), 7: word(r"huyền thiên"), 8: word(r"tiên khí|tiên bảo"),
+               9: word(r"hỗn độn|chưởng thiên")}
+REVEAL_LIN = {lin: rx for lin, rx in LINEAGE_RX}
+HARMLESS_LIN = {"Nhân", "Dị tộc", "Linh"}
+
+
+def reveal(con, out, arc_world):
+    """Gán lineage_ro / world_ro / tier_ro cho mỗi bản ghi.
+
+    Nhãn vô hại (Pháp khí/Pháp bảo, hệ Nhân/Dị tộc/Linh, giới trùng giới đang diễn ra ở lần nhắc) lộ ở lần nhắc
+    đó; nhãn khác lộ ở lần nhắc sớm nhất mà văn bản Pha 1 của lần nhắc nói rõ (từ khoá); không thấy -> last_ro
+    (người đọc đã qua lần xuất hiện cuối)."""
+    s2ro = dict(con.execute("select seq, read_order from chapters"))
+    span = {i: (a, b) for i, a, b in con.execute("select id, first_ro, last_ro from entities")}
+    raw = {}
+    for p in glob.glob(os.path.join(ROOT, "data", "extract", "*.json")):
+        b = os.path.basename(p)[:-5]
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+        except Exception:
+            continue
+        for key, et in (("items", "item"), ("techniques", "technique"), ("creatures", "creature")):
+            for x in d.get(key) or []:
+                raw[(b, et, (x.get("name") or "").strip())] = norm(" ; ".join(
+                    str(x.get(k) or "") for k in ("name", "type", "grade", "levels", "description", "effects",
+                                                  "abilities", "owner")))
+    ments = {}
+    for eid, b, n, fc in con.execute("select entity_id, batch, name, first_chapter from entity_mentions"):
+        ro = s2ro.get(fc)
+        if ro is not None:
+            ments.setdefault(eid, []).append((ro, b, n))
+    for r in out:
+        eid, et = r["entity_id"], r["etype"]
+        first, last = span.get(eid, (None, None))
+        ms = sorted(ments.get(eid, []))
+
+        def first_hit(ok):
+            for ro, b, n in ms:
+                if ok(ro, raw.get((b, et, n), norm(n))):
+                    return ro
+            return last
+
+        t = r["tier"]
+        r["tier_ro"] = None if not t else first if t <= 2 else first_hit(
+            lambda ro, txt: bool(REVEAL_TIER[t].search(txt)))
+        lin = r["lineage"]
+        r["lineage_ro"] = None if not lin else first if lin in HARMLESS_LIN else first_hit(
+            lambda ro, txt: hits(REVEAL_LIN[lin], STRIP_FIRST.sub(" ", txt)))
+        w = r["world"]
+        wrx = word(norm(w)) if w else None
+        r["world_ro"] = None if not w else first_hit(
+            lambda ro, txt: arc_world(ro) == w or bool(wrx.search(txt))
+            or (w == "Tiên giới" and hits(WORLD_RX[0][1], txt, neg=None)))
+
+
 def main():
     con = sqlite3.connect(DB)
     arcs = con.execute("select ro_start, ro_end, world from arcs order by ro_start").fetchall()
@@ -351,19 +408,21 @@ def main():
         rec["_name"], rec["_type"], rec["_nb"] = name, typ, nb
         out.append(rec)
 
+    reveal(con, out, arc_world)
+
     con.executescript("""
     DROP TABLE IF EXISTS entity_class;
     CREATE TABLE entity_class(entity_id TEXT PRIMARY KEY REFERENCES entities(id), etype TEXT,
       lineage TEXT, lineage_src TEXT, world TEXT, world_src TEXT,
       tier INTEGER, tier_name TEXT, tier_src TEXT, grade_sub TEXT, natal INTEGER, ckind TEXT,
-      conf TEXT, note TEXT);
+      conf TEXT, note TEXT, lineage_ro INTEGER, world_ro INTEGER, tier_ro INTEGER);
     CREATE INDEX entity_class_lin ON entity_class(etype, lineage);
     CREATE INDEX entity_class_tier ON entity_class(tier);
     """)
-    con.executemany("insert into entity_class values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", [
+    con.executemany("insert into entity_class values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", [
         (r["entity_id"], r["etype"], r["lineage"], r["lineage_src"], r["world"], r["world_src"], r["tier"],
          TIER_NAMES.get(r["tier"]), r["tier_src"], r["grade_sub"], r["natal"], r["ckind"], r["conf"],
-         r["note"]) for r in out])
+         r["note"], r["lineage_ro"], r["world_ro"], r["tier_ro"]) for r in out])
     con.commit()
 
     stats = {}

@@ -1,7 +1,8 @@
 {% extends 'base.html' %}
-{% from '_m.html' import pager, suggest_input, picks %}
+{% from '_m.html' import pager, suggest_input, picks, cls_tags %}
 {% block title %}{{ ETYPES[loai] if loai else 'Thực thể' }}{% endblock %}
 {% block main %}
+{% set base = {'loai': loai, 'q': q, 'he': flt.lineage, 'gioi': flt.world, 'pham': flt.tier, 'nhom': flt.ckind} %}
 <header class="ph">
   <h1>{{ ETYPES[loai] if loai else 'Địa danh, thế lực, vật phẩm…' }}</h1>
   <p class="lead">{% if picked %}Đang xem {{ picked|length }} mục đã chọn{% else %}{{ total|so }} mục{% if q %} khớp “{{ q }}”{% endif %}, xuất hiện tới chương {{ N|so }}{% endif %}.</p>
@@ -15,13 +16,26 @@
     <button class="btn">Lọc</button>
   </form>
   {{ picks(picked, '/thuc-the?') }}
+  {% if not picked and (facets.lineage or facets.world or facets.tier or facets.ckind) %}
+  <div class="facets" aria-label="Lọc theo phân loại">
+    {% for key, label, arg in [('tier', 'Phẩm cấp', 'pham'), ('ckind', 'Nhóm', 'nhom'), ('lineage', 'Hệ', 'he'), ('world', 'Giới', 'gioi')] %}
+    {% if facets[key] %}
+    <div class="facet"><b>{{ label }}</b>
+      <a href="{{ ent_url(base, **{arg: '', 'trang': ''}) }}" {% if not flt[key] %}aria-current="true"{% endif %}>Tất cả</a>
+      {% for f in facets[key] %}{% set v = f[0] %}<a href="{{ ent_url(base, **{arg: v}) }}" {% if flt[key]|string == v|string %}aria-current="true"{% endif %}>{{ f[1] if key == 'tier' else (v|capitalize if key == 'ckind' else v) }}<i>{{ f[-1]|so }}</i></a>{% endfor %}
+    </div>
+    {% endif %}
+    {% endfor %}
+    <p class="facet-note muted">Phân loại do máy suy luận từ dữ liệu trích xuất, có thể sai; nhãn chỉ hiện khi truyện đã nói tới (theo chương đang đọc).</p>
+  </div>
+  {% endif %}
 </header>
 <ul class="cards">
 {% for e in rows %}
-  <li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span></a></li>
+  <li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span>{% if e.cls %}<span class="cls">{{ cls_tags(e.cls, '') }}</span>{% endif %}</a></li>
 {% else %}
   <li class="muted">Không có mục nào.</li>
 {% endfor %}
 </ul>
-{{ pager(trang, pages, '/thuc-the?loai=' ~ loai ~ '&q=' ~ quote(q) ~ '&') }}
+{{ pager(trang, pages, ent_url(base) ~ ('&' if '?' in ent_url(base) else '?')) }}
 {% endblock %}
