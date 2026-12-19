@@ -87,6 +87,15 @@ def int_arg(v, default=1):
         return default
 
 
+@app.post('/api/giao-dien')
+def set_theme(request: Request, t: str = 'ngoc'):
+    """Lưu theme bằng cookie do server đặt (bền hơn cookie đặt từ JS, vd Safari giới hạn 7 ngày)."""
+    resp = Response(status_code=204, headers={'Cache-Control': 'no-store'})
+    https = request.headers.get('x-forwarded-proto', request.url.scheme) == 'https'
+    resp.set_cookie('theme', 'ma' if t == 'ma' else 'ngoc', max_age=400 * 86400, samesite='lax', secure=https)
+    return resp
+
+
 @app.get('/doc-den')
 def set_progress(request: Request, ch: str = '', next: str = '/'):
     m = db.meta()

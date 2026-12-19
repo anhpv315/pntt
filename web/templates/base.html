@@ -3,6 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="{{ '#0d0e12' if theme == 'ma' else '#15322b' }}">
+<script>
+/* Theme đã chọn (localStorage) thắng bản server render, phòng khi cookie không tới được server; chạy trước khi vẽ */
+try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 <title>{% block title %}{% endblock %} · PNTTWIKI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,14 +84,25 @@
 </div>
 <script>
 {
-  /* Switch theme: đổi data-theme ngay, lưu cookie để server render đúng theme lần sau (không nháy màu) */
+  /* Switch theme: đổi data-theme ngay; lưu localStorage + cookie (JS và server) để lần tải sau render đúng theme */
   const sw = document.getElementById('theme-sw'), root = document.documentElement;
-  sw.addEventListener('click', () => {
-    const ma = root.dataset.theme !== 'ma';
-    root.dataset.theme = ma ? 'ma' : 'ngoc';
+  const show = () => {
+    const ma = root.dataset.theme === 'ma';
     sw.setAttribute('aria-checked', String(ma));
     document.querySelector('meta[name=theme-color]').content = ma ? '#0d0e12' : '#15322b';
-    document.cookie = 'theme=' + (ma ? 'ma' : 'ngoc') + '; path=/; max-age=' + 400 * 86400 + '; samesite=lax';
+  };
+  const apply = t => {
+    root.dataset.theme = t; show();
+    try { localStorage.setItem('theme', t); } catch (e) {}
+    document.cookie = 'theme=' + t + '; path=/; max-age=' + 400 * 86400 + '; samesite=lax';
+    fetch('/api/giao-dien?t=' + t, { method: 'POST', credentials: 'same-origin', keepalive: true }).catch(() => {});
+  };
+  show();
+  sw.addEventListener('click', () => apply(root.dataset.theme === 'ma' ? 'ngoc' : 'ma'));
+  /* trang lấy lại từ bộ nhớ đệm khi bấm Back/Forward: theo theme đã chọn sau cùng */
+  addEventListener('pageshow', () => {
+    let t = null; try { t = localStorage.getItem('theme'); } catch (e) {}
+    if ((t === 'ma' || t === 'ngoc') && t !== root.dataset.theme) { root.dataset.theme = t; show(); }
   });
 }
 {

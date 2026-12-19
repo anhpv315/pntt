@@ -29,3 +29,10 @@ commit: 5fdfbde
 - Thiết kế có 9 bậc; web còn bậc "Chân Tiên / Độ Kiếp trở lên" → tự chọn vàng sáng `#ffd84d` (G-068).
 - Chữ trên thanh cảnh giới: trắng cho Nguyên Anh→Hợp Thể, đen cho bậc còn lại (Kết Đan đen thuần 4,88:1).
 - Kiểm thử: venv tạm + Playwright dùng Chrome có sẵn; mọi route 200, không lỗi JS, chụp 2 theme các trang chính + mobile 390px; bấm switch → đổi ngay, cookie `theme=ma`, tải lại giữ theme.
+
+## Sửa sau deploy (user góp ý trên prod)
+- Theme bị nhảy về sáng khi chuyển trang (không tái hiện được trên Chrome): lưu thêm localStorage + áp trong `<head>` trước khi vẽ, cookie do server đặt (`POST /api/giao-dien`), đồng bộ lại khi trang lấy từ bộ nhớ đệm (`pageshow`).
+- Switch ngắn lại 122px, chữ căn giữa phần trống, trượt chậm hơn (.55s).
+- Vết chém Ma hoá mờ hơn (phải ~.32, trái ~.2).
+- Ngọc giản: Phàm nhân `#dde1dc` (trắng xám) để không trùng nền trắng của Dòng thời gian; Ma hoá giữ `#f4f6f4`.
+- Biểu đồ Cảnh giới: bỏ viền kép trong thẻ (dải nền xen kẽ che mất viền trong), chỉ còn viền ngoài (`--card-flat`).

@@ -26,6 +26,12 @@ changelog: agent-logs/changelogs/2026-12-19-k5-thiet-ke-theme.md
   - ✅ 2026-12-19 user DUYỆT thiết kế cả 2 theme — thông số cuối xem changelog `2026-12-19-k5-thiet-ke-theme.md`, nguồn `design/k5-theme/Page.dc.html` (object `t` = token mỗi theme).
   - (lịch sử) Ma hoá (theo ảnh phim Ma đạo tranh phong, 2026-12-19): nền lam đen `#0b0c11`, ánh dung nham đỏ từ đáy + xoáy vòng đỏ, khói lam tím (feTurbulence), tàn lửa bay; thẻ giáp sắt `#14151c`, chữ bạc `#ece6e2`, tiêu đề/logo vàng phù văn `#e8b04a`, nhấn huyết hoả `#ff4a2a`, liên kết `#ff7a5a`; trúc nền đổi sang huyết trúc viền đỏ + sét cam. Chờ góp ý.
 
+### 🚧 2026-12-19 — B11 phân loại vật phẩm / công pháp / sinh vật (G-069)
+- Chạy song song với K5 (session khác), không đụng file web. Script `tools/pha2_b11_classify.py` → bảng DB `entity_class` (riêng, không sửa `entities`) + `data/pha2/entity_class.json`.
+- 3 trục: `lineage` (Nhân/Ma/Yêu/Phật/Tiên/Quỷ/Chân linh/Linh/Dị tộc), `world` (giới xuất xứ), `tier` 1–9 (Pháp khí → Hỗn độn chí bảo, + `grade_sub`, `natal`); sinh vật thêm `ckind`. Mỗi trục có `*_src` (name/type/grade/desc/owner/arc…) để biết độ tin cậy.
+- Kết quả luật: hệ có ~77% item, ~76% công pháp, ~72% sinh vật (phần lớn item/công pháp dựa `owner`, yếu); `world` ~88% theo arc lần đầu xuất hiện; `tier` gán 1128 vật phẩm.
+- Còn lại: bước LLM cho phần "?" và nhãn dựa owner/arc ⏸ user chưa cho subagent (đang có session song song); sau đó điều chỉnh giao diện (lọc/nhãn theo hệ, giới, phẩm cấp).
+
 ### ✅ 2026-12-19 — Tương tác 2 người + Ngoại hình
 - [x] Quan hệ: bấm đường nối → cột chi tiết liệt kê mọi sự kiện cùng tham gia (`event_participants`, gộp `group_id`) + ghi nhận quan hệ (note, quote) theo chương, cắt theo mốc đang xem; API `/api/cap.json?a=&b=` (`db.pair`)
 - [x] Ngoại hình: nhãn luôn hiện ("Không có mô tả" khi trống) ở trang nhân vật, trang vật phẩm/sinh vật, cột chi tiết Quan hệ; mới nhất + "Các mô tả trước" (`db.looks`, macro `look_row`)
