@@ -87,6 +87,7 @@
 
 - **G-068** ⚪ 🔓 Web K5 (2026-12-19): (1) Trúc/vết chém trên web mờ hơn canvas (chữ nằm thẳng trên nền) và ẩn ở trang Quan hệ; cần user xem lại độ đậm. (2) Bậc "Chân Tiên / Độ Kiếp trở lên" chưa có trong thiết kế, đang dùng `#ffd84d`. (3) `web/static/fx/*.svg` không có `?v=` như `asset()`: sửa hình phải đổi tên file hoặc chờ cache trình duyệt. (4) Chạy local vẫn cần venv tạm (chưa có `.venv` cố định, xem G-058). User muốn chỉ 1 server local trên port 8000 (không mở thêm port khác để thử).
 - **G-071** 🟠 🔓 Tên gọi khác của NHÂN VẬT (`web/db.py`: chỉ mục `Meta.names` loại "c", lọc danh sách nhân vật dòng ~409/453) vẫn lộ theo `first_ro` của cả nhân vật, không theo lần đầu từng tên → có thể lộ thân phận thật trước chương. Thực thể đã sửa theo từng tên (B11); nhân vật cần `character_mentions` tương tự.
+- **G-072** ⚪ 🔓 Nhãn phân loại B11 (`entity_class`) phần lớn chỉ suy từ mô tả Pha 1, subagent hầu như không mở chương: conf low 1568 (item 1047, technique 307, creature 214), med 3050, high 1452; 347 thực thể chỉ có nhãn luật (không qua LLM). Lỗi hay gặp: suy hệ theo chủ sở hữu (vd đồ của Ma tộc → Ma), giới theo dải chương, phẩm cấp đoán theo cảnh giới chủ (đã chặn: chỉ conf high được nâng tier). Web hiện dấu "?" cho conf low. Cải thiện: rà lại có đối chiếu chương, ưu tiên thực thể nhiều lô và nhãn nặng (tier ≥ 4, Tiên, Chân linh); kết quả ghi `data/audit/b11/result_*.json` (khoá theo etype+tên).
 
 ## Đã đóng
 
