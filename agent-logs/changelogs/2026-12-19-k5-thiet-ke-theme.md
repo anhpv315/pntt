@@ -37,3 +37,4 @@ commit: 5fdfbde
 - Ngọc giản: Phàm nhân `#dde1dc` (trắng xám) để không trùng nền trắng của Dòng thời gian; Ma hoá giữ `#f4f6f4`.
 - Biểu đồ Cảnh giới: bỏ viền kép trong thẻ (dải nền xen kẽ che mất viền trong), chỉ còn viền ngoài (`--card-flat`).
 - Thanh cuộn chung (`site.css`, biến `--sb-*`): rãnh gần như trong suốt, thanh nhạt, rê chuột đậm hơn, bấm giữ đậm hẳn (Ngọc giản nâu gỗ nhạt `#a8875f` theo ý user, Ma hoá xám nhạt `#8f8a88`, user chọn sau khi so với cam trầm). Bỏ `scrollbar-width/color` riêng ở `.tl`, `.detail`, `.chain-flow`, `.jarcs`, vì Chrome thấy thuộc tính chuẩn sẽ bỏ qua `::-webkit-scrollbar` và mất trạng thái bấm. Firefox chỉ nhận thuộc tính chuẩn: thanh mảnh, không đổi màu khi bấm.
+- Đổi tên hiển thị theo ý user: Ngọc giản → **Thanh Trúc**, Ma hoá → **Huyết Ma** (switch, aria-label, title). Giá trị nội bộ giữ nguyên: `data-theme`/cookie `ngoc`, `ma`.

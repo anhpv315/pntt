@@ -46,8 +46,8 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
     <input type="hidden" name="next" value="{{ full_path }}">
     <button>Lưu</button>
   </form>
-  <button type="button" class="theme-sw" id="theme-sw" role="switch" aria-checked="{{ 'true' if theme == 'ma' else 'false' }}" aria-label="Giao diện tối Ma hoá" title="Đổi giao diện Ngọc giản / Ma hoá">
-    <span class="t-ngoc">Ngọc giản</span><span class="t-ma">Ma hoá</span>
+  <button type="button" class="theme-sw" id="theme-sw" role="switch" aria-checked="{{ 'true' if theme == 'ma' else 'false' }}" aria-label="Giao diện tối Huyết Ma" title="Đổi giao diện Thanh Trúc / Huyết Ma">
+    <span class="t-ngoc">Thanh Trúc</span><span class="t-ma">Huyết Ma</span>
     <span class="knob" aria-hidden="true"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" fill="none"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" stroke="none"/></svg></span>
   </button>
 </header>
