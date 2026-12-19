@@ -619,10 +619,10 @@ def entities_list(L, etype='', text='', page=1, size=60, pick=(), flt=None):
     # phân loại: đếm theo từng trục trên tập đã lọc ở các trục KHÁC (chọn một trục không làm mất lựa chọn của nó)
     flt = {k: v for k, v in (flt or {}).items() if v}
     facets = {}
-    if not pick and (not etype or etype in CLS_ETYPES):
+    if not pick and etype in CLS_ETYPES:                        # bộ lọc phân loại chỉ ở đúng tab của nó
         cls = {eid: cls_of(eid, L) for eid, e in rows if e[1] in CLS_ETYPES}
         for k in ('lineage', 'world', 'tier', 'ckind'):
-            if k == 'tier' and etype not in ('', 'item') or k == 'ckind' and etype != 'creature':
+            if k == 'tier' and etype != 'item' or k == 'ckind' and etype != 'creature':
                 continue
             others = {kk: vv for kk, vv in flt.items() if kk != k}
             cnt = Counter(c[k] for eid, c in cls.items() if c and c.get(k) and _cls_match(c, others))

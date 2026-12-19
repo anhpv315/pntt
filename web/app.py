@@ -162,7 +162,9 @@ def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', ch
     loai = loai if loai in db.ETYPES else ''
     p = int_arg(trang)
     flt = db.cls_filters(he, gioi, pham, nhom)
-    if loai not in ('', 'item'):
+    if loai not in db.CLS_ETYPES:                               # Tất cả / Địa danh / Thế lực: không lọc phân loại
+        flt = {k: '' for k in flt}
+    if loai != 'item':
         flt['tier'] = ''
     if loai != 'creature':
         flt['ckind'] = ''
