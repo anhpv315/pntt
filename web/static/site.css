@@ -592,8 +592,8 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 .fx i{position:absolute;display:block;background:no-repeat 0 0/100% 100%}
 .fx .ma,[data-theme=ma] .fx .ngoc{display:none}
 [data-theme=ma] .fx .ma{display:block}
-.fx .bb-r{width:403px;height:495px;right:calc(3% - 37px);top:23px;opacity:.3;background-image:url(fx/bamboo-r.svg);filter:drop-shadow(0 0 6px rgba(47,227,160,.45))}
-.fx .bb-l{width:293px;height:360px;left:calc(1% - 27px);top:403px;opacity:.22;transform:scaleX(-1);background-image:url(fx/bamboo-l.svg);filter:drop-shadow(0 0 6px rgba(47,227,160,.45))}
+.fx .bb-r{width:403px;height:559px;right:calc(3% - 37px);top:-19px;opacity:.3;background-image:url(fx/bamboo-r.svg);filter:drop-shadow(0 0 6px rgba(47,227,160,.45))}
+.fx .bb-l{width:293px;height:407px;left:calc(1% - 27px);top:357px;opacity:.22;transform:scaleX(-1);background-image:url(fx/bamboo-l.svg);filter:drop-shadow(0 0 6px rgba(47,227,160,.45))}
 .fx .st{width:180px;height:230px;margin:-30px 0 0 -30px;opacity:.2;filter:drop-shadow(0 0 3px rgba(255,214,90,.95)) drop-shadow(0 0 10px rgba(63,207,142,.55));animation:strike infinite steps(1,end)}
 .fx .st1{left:8%;top:130px;background-image:url(fx/strike-1.svg);animation-duration:6s}
 .fx .st2{left:30%;top:420px;background-image:url(fx/strike-2.svg);animation-duration:7.5s;animation-delay:2.2s}

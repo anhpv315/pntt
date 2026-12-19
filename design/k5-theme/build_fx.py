@@ -56,9 +56,38 @@ CRACK = ('@keyframes crack{0%,100%{opacity:.35}8%{opacity:1}10%{opacity:.15}13%{
          '.bolt{animation:crack 3.1s infinite}.bolt2{animation:crack 4.3s 1.1s infinite}.bolt3{animation:crack 2.6s .6s infinite}'
          '.flicker{animation:crack 2.2s infinite}')
 
-# Ngọc giản: 2 khóm trúc (Thanh Trúc Phong Vân Kiếm) + sét vàng bám thân
-save('bamboo-r.svg', (0, 0, 360, 460), 40, fill(inner(block(r'width="330" height="422"')), LIGHT), CRACK)
-save('bamboo-l.svg', (0, 0, 360, 460), 40, fill(inner(block(r'width="240" height="307"')), LIGHT), CRACK)
+def tips(content, t):
+    """Ngọn trúc: thiết kế cắt thân ngang ở mép trên; vẽ tiếp 2 đốt thon dần thành mũi nhọn + vòng đốt + vài lá non,
+    theo đúng hướng và bề rộng của từng thân (đọc từ path tô gradient của thân)."""
+    import math
+    out = []
+    for m in re.finditer(r'<path d="M([\d.]+) ([\d.]+) L([\d.]+) ([\d.]+) L([\d.]+) ([\d.]+) L([\d.]+) ([\d.]+)Z" fill="url\(#(bb\w)\)"', content):
+        x1, y1, x2, y2, x3, y3, x4, y4 = map(float, m.groups()[:8]); grad = m.group(9)
+        tx, ty = (x1 + x4) / 2, (y1 + y4) / 2
+        bx, by = (x2 + x3) / 2, (y2 + y3) / 2
+        L = math.hypot(tx - bx, ty - by); ux, uy = (tx - bx) / L, (ty - by) / L      # hướng lên theo thân
+        w = math.hypot(x4 - x1, y4 - y1); nx, ny = (x4 - x1) / w, (y4 - y1) / w      # ngang thân
+        P = lambda d, h: (tx + ux * d + nx * h, ty + uy * d + ny * h)
+        f = lambda pts: ' '.join(f'{a:.1f} {b:.1f}' for a, b in pts)
+        L1, L2 = 46, 44
+        seg1 = [P(0, -w / 2), P(L1, -w * .34), P(L1, w * .34), P(0, w / 2)]
+        seg2 = [P(L1, -w * .3), P(L1 + L2 * .7, -w * .12), P(L1 + L2, 0), P(L1 + L2 * .7, w * .12), P(L1, w * .3)]
+        for pts in (seg1, seg2):
+            out.append(f'<path d="M{f(pts[:1])} L{f(pts[1:])}Z" fill="url(#{grad})" stroke="{t["bbEdge"]}" stroke-width="1"></path>')
+        for d, k in ((0, .5), (L1, .36)):
+            (a, b), (c, e) = P(d, -w * k - 1.5), P(d, w * k + 1.5)
+            out.append(f'<line x1="{a:.1f}" y1="{b:.1f}" x2="{c:.1f}" y2="{e:.1f}" stroke="{t["bbNode"]}" stroke-width="3" stroke-linecap="round"></line>')
+        up = math.degrees(math.atan2(uy, ux))
+        for d, rot, ln, col in ((L1 - 4, up - 48, 40, 'bbLeafA'), (L1 + 2, up + 52, 34, 'bbLeafB'), (L1 + L2 * .55, up - 22, 26, 'bbLeafB'), (L1 + L2 * .45, up + 30, 22, 'bbLeafA')):
+            x, y = P(d, 0); q = ln * .3
+            out.append(f'<g transform="translate({x:.1f} {y:.1f}) rotate({rot:.0f})"><path d="M0 0 Q{q:.1f} -3.6 {ln} 0 Q{q:.1f} 3.6 0 0Z" fill="{t[col]}" stroke="{t["bbEdge"]}" stroke-width=".7"></path>'
+                       f'<line x1="2" y1="0" x2="{ln * .85:.1f}" y2="0" stroke="{t["bbVein"]}" stroke-width=".45" opacity=".7"></line></g>')
+    return content + ''.join(out)
+
+
+# Ngọc giản: 2 khóm trúc (Thanh Trúc Phong Vân Kiếm) + sét vàng bám thân; khung nới lên trên 70 cho phần ngọn
+save('bamboo-r.svg', (0, -70, 360, 530), 40, tips(fill(inner(block(r'width="330" height="422"')), LIGHT), LIGHT), CRACK)
+save('bamboo-l.svg', (0, -70, 360, 530), 40, tips(fill(inner(block(r'width="240" height="307"')), LIGHT), LIGHT), CRACK)
 # Ngọc giản: 7 tia sét nhỏ (mỗi file một hình; nhịp chớp đặt ở CSS)
 for k in range(7):
     save(f'strike-{k + 1}.svg', (0, 0, 120, 170), 30, inner(block(r'<svg class="strike"', k)))
