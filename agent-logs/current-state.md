@@ -6,8 +6,8 @@ updated: 2026-12-20
 branch: web-wiki
 task: Phiên 2026-12-20: G-071, K3 bảo mật, ngoại hình B12, menu 3 góc nhìn, Dòng đời B14 thử, tab, nhóm danh sách, chú thích cuối trang
 state: PAUSED
-stopped_at: Đã deploy prod + commit; Ngân Nguyệt đã đối chiếu (+2 mốc, DB local chưa deploy); đã đo khối lượng rà ngoại hình
-next: user cho phép subagent đợt 1a rà ngoại hình (209 đối tượng, ~2 triệu token), rồi 1b, 2 (+ mở rộng Dòng đời)
+stopped_at: Đã commit 2fd096f (Tra cứu: nền nhóm trong suốt, bộ lọc 1 dòng, icon bỏ lọc); chưa deploy cùng 2 mốc Ngân Nguyệt trong DB local
+next: deploy (code + DB) khi user đồng ý; user cho phép subagent đợt 1a rà ngoại hình (209 đối tượng, ~2 triệu token), rồi 1b, 2
 blocker: chờ user đồng ý chạy subagent (rule 3) và chốt đợt 2 gộp Dòng đời hay không
 changelog: agent-logs/changelogs/2026-12-20-g071-k3-bao-mat.md
 <!-- STATUS:END -->
@@ -27,6 +27,8 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] Chú thích trang (user yêu cầu 2026-12-20): đặt cuối trang, in nghiêng, bắt đầu bằng `**` — class `.page-note` (CSS thêm `** ` bằng `::before`); áp ở Tra cứu, Dòng thời gian (chuyển từ hàng chú giải màu), Tìm kiếm (chuyển từ dưới ô tìm). Chú thích mới sau này dùng `<p class="page-note muted">` ở cuối block main
 - [x] Deploy prod 2026-12-20 (code + DB): trước đó kiểm tra CDP 12 trang × 2 theme không lỗi CSP/JS; bỏ `interest-cohort` khỏi Permissions-Policy (Chrome báo lỗi header). Prod: HSTS, CSP nonce, API 428 khi chưa chọn mốc OK
 - [x] Commit toàn bộ phiên (user yêu cầu 2026-12-20)
+- [x] Tra cứu (user góp ý 2026-12-20, commit 2fd096f): nền nhóm trong suốt (màu chip phủ 11%/17%); bộ lọc xuống dưới Nhóm theo/Sắp xếp, 1 dòng "Lọc theo" với icon phễu, bấm tiêu đề mới xổ lựa chọn (không nền), bấm ngoài/Esc ẩn; icon ↺ bỏ lọc cuối dòng
+- [ ] ⏸ Deploy prod: code 2fd096f + DB (2 mốc Ngân Nguyệt) — chờ user
 - Chạy lại dữ liệu nếu cần: `tools/pha2_b3_characters.py` → `pha2_b12_looks.py load` → `pha2_b13_transforms.py load` → `pha2_b14_life.py load` (kết quả subagent ở `data/audit/b12|b13|b14/`). Nhớ khởi động lại server sau khi thêm bảng mới (`_has_table` cache).
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
