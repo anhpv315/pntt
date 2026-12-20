@@ -1,0 +1,161 @@
+{
+ "id": "c00054",
+ "related_ids": [],
+ "note": "Địa Huyết (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1380,
+  1381,
+  1388,
+  1389,
+  1399,
+  1401,
+  1402,
+  1403,
+  1404,
+  1405,
+  1409,
+  1421,
+  1423,
+  1426,
+  1428,
+  1429,
+  1434,
+  1435,
+  1436,
+  1437,
+  1442,
+  1443,
+  1444,
+  1455,
+  1603
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết lão quái",
+    "first_seq": 1380
+   },
+   {
+    "name": "huyết bào nhân",
+    "first_seq": 1380
+   },
+   {
+    "name": "lão phu",
+    "first_seq": 1380
+   },
+   {
+    "name": "Địa Huyết",
+    "first_seq": 1380
+   },
+   {
+    "name": "huyết lão quái",
+    "first_seq": 1388
+   },
+   {
+    "name": "Địa Huyết đại nhân",
+    "first_seq": 1388
+   },
+   {
+    "name": "huyết đại nhân",
+    "first_seq": 1392
+   },
+   {
+    "name": "Huyết huynh",
+    "first_seq": 1396
+   },
+   {
+    "name": "Huyết đạo hữu",
+    "first_seq": 1396
+   },
+   {
+    "name": "Huyết lão ma",
+    "first_seq": 1399
+   },
+   {
+    "name": "Huyết tiền bối",
+    "first_seq": 1399
+   },
+   {
+    "name": "Trắc yêu vương",
+    "first_seq": 1399
+   },
+   {
+    "name": "huyết đạo hữu",
+    "first_seq": 1399
+   },
+   {
+    "name": "Địa Huyết lão quái",
+    "first_seq": 1399
+   },
+   {
+    "name": "Huyết lão quỷ",
+    "first_seq": 1406
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 1406
+   },
+   {
+    "name": "hai gã huyết bào nhân",
+    "first_seq": 1406
+   },
+   {
+    "name": "Địa Huyết đạo hữu",
+    "first_seq": 1420
+   },
+   {
+    "name": "Địa Huyết huynh",
+    "first_seq": 1434
+   },
+   {
+    "name": "Địa Huyết lão đệ",
+    "first_seq": 1437
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1398
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "vào quang mạc (một thân)",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "ở lại ngoài quang mạc canh giữ (một thân)",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "truy tìm Hàn Lập rồi đi ma phần",
+     "first_seq": 1444,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1434,
+    "kind": "bi_huy",
+    "form": "hóa thân bị diệt",
+    "desc": "Hóa thân Địa Huyết lưu bên ngoài bị kẻ lạ tiêu diệt."
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "id": "c00059",
+ "related_ids": [],
+ "note": "Liễu Thuý Nhi (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1531,
+  1543,
+  1609,
+  1610,
+  1611,
+  1612,
+  1613,
+  1615,
+  1617,
+  1618,
+  1620,
+  1621,
+  1622,
+  1623,
+  1626,
+  1628,
+  1630,
+  1631,
+  1632,
+  1634,
+  1635,
+  1636,
+  1645,
+  1646,
+  1647,
+  1650,
+  1651,
+  1652,
+  1658,
+  1677
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liễu Thuý Nhi",
+    "first_seq": 1608
+   },
+   {
+    "name": "Liễu Thuỷ N",
+    "first_seq": 1608
+   },
+   {
+    "name": "Liễu Thuỷ Nhi",
+    "first_seq": 1608
+   },
+   {
+    "name": "Liễu tiên tử",
+    "first_seq": 1608
+   },
+   {
+    "name": "lam bào nữ tử",
+    "first_seq": 1608
+   },
+   {
+    "name": "nữ tử che mặt",
+    "first_seq": 1608
+   },
+   {
+    "name": "tiểu muội (tự xưng)",
+    "first_seq": 1608
+   },
+   {
+    "name": "áo choàng nữ tử",
+    "first_seq": 1608
+   },
+   {
+    "name": "Liễu Thủy Nhi",
+    "first_seq": 1615
+   },
+   {
+    "name": "Liễu đạo hữu",
+    "first_seq": 1615
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 1615
+   },
+   {
+    "name": "Liễu Thúy Nhi",
+    "first_seq": 1677
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1612
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1608,
+    "value": "đội Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "chạy riêng một hướng khác, hẹn gặp gần cấm chế chi địa",
+     "first_seq": 1628,
+     "n": 1
+    },
+    {
+     "place": "lầu các bị tàn phá cách chiến trường mấy trăm dặm, dùng Ánh ",
+     "first_seq": 1630,
+     "n": 1
+    },
+    {
+     "place": "đi tới phụ cận cấm chế chi địa chờ Thạch Côn",
+     "first_seq": 1631,
+     "n": 1
+    },
+    {
+     "place": "điện phủ đổ nát cách cấm chế hơn ngàn dặm, cùng Hàn Lập",
+     "first_seq": 1632,
+     "n": 1
+    },
+    {
+     "place": "cùng hai người đến phía trên cấm chế chi địa, bày thế tam gi",
+     "first_seq": 1632,
+     "n": 1
+    },
+    {
+     "place": "đài cao truyền tống",
+     "first_seq": 1635,
+     "n": 1
+    },
+    {
+     "place": "thiên điện (đồng ý đi)",
+     "first_seq": 1651,
+     "n": 1
+    },
+    {
+     "place": "thiên điện khác",
+     "first_seq": 1652,
+     "n": 1
+    },
+    {
+     "place": "tách đoàn bằng phi chu, hẹn gặp Hàn Lập ở Vân thành sau mấy ",
+     "first_seq": 1659,
+     "n": 1
+    },
+    {
+     "place": "Vân thành",
+     "first_seq": 1677,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "x00011",
+ "related_ids": [],
+ "note": "Cự Viên (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  516,
+  553,
+  554,
+  578,
+  620,
+  743,
+  744,
+  782,
+  883,
+  1266,
+  1308,
+  1309,
+  1520,
+  1561,
+  1562,
+  1567,
+  1568,
+  1593,
+  1613,
+  1637,
+  1642,
+  1662,
+  1690,
+  1693,
+  1694,
+  1741,
+  1742,
+  1743,
+  1784,
+  1879,
+  1885,
+  1889,
+  1912,
+  1913,
+  1914,
+  1923,
+  1924,
+  1926,
+  1940,
+  1943,
+  1974,
+  1975,
+  1992,
+  1993,
+  2084,
+  2088,
+  2124,
+  2125,
+  2135,
+  2138,
+  2156,
+  2161,
+  2162,
+  2174,
+  2198,
+  2232,
+  2235,
+  2282,
+  2310,
+  2312,
+  2345,
+  2347,
+  2348,
+  2357,
+  2359,
+  2360,
+  2361,
+  2370,
+  2371,
+  2441
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cự Viên",
+    "first_seq": 519
+   },
+   {
+    "name": "cự viên (khôi lỗi)",
+    "first_seq": 746
+   },
+   {
+    "name": "cự viên",
+    "first_seq": 1461
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

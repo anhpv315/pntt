@@ -1,0 +1,287 @@
+[
+ {
+  "key": "khi chi con nguyen than: mot quang cau mau xanh biec",
+  "parts": [
+   {
+    "t": "khi chỉ còn nguyên thần: một quang cầu màu xanh biếc",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "hoa than hac lang (yeu toc hac lang) che giau tuong mao, trong mat loe luc quang",
+  "parts": [
+   {
+    "t": "hóa thân Hắc lang che giấu tướng mạo",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "hóa thân Hắc lang: trong mắt lóe lục quang",
+    "a": "mat2",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "hai cot (nghi la cuc huyen) co nam mau",
+  "parts": [
+   {
+    "t": "hài cốt có năm màu",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "dang nguoi chim toan than bi lam hoa diem bao phu, hai mat loe ngan quang",
+  "parts": [
+   {
+    "t": "dạng người chim toàn thân bị lam hỏa diễm bao phủ",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "hai mắt lóe ngân quang",
+    "a": "mat2",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "dang nguoi: thieu phu trung nien mac lam bao, dung mao binh thuong, than sac lanh nhu bang",
+  "parts": [
+   {
+    "t": "dạng người: thiếu phụ trung niên",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "dạng người: mặc lam bào",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "dạng người: dung mạo bình thường",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "dạng người: thần sắc lạnh như băng",
+    "a": "khi",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "doi canh sau lung dai hon truong, mau trang toa ra kem chut kim quang",
+  "parts": [
+   {
+    "t": "đôi cánh sau lưng dài hơn trượng",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "màu trắng tỏa ra chút kim quang",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi canh mau bach ngan, co tieng loi minh khi hien ra",
+  "parts": [
+   {
+    "t": "đôi cánh màu bạch ngân",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "có tiếng lôi minh khi hiện ra",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "sau khi te luyen lai lan hai: doi canh long mau xanh trang, co dien ho",
+  "parts": [
+   {
+    "t": "sau khi tế luyện lại lần hai: đôi cánh lông màu xanh trắng, có điện hồ",
+    "a": "than",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "sau khi luyen hoa xuong canh loi bang: canh doi mau, hoa thanh doi canh kich co va hinh dang giong nguoi thien bang toc",
+  "parts": [
+   {
+    "t": "sau khi luyện hoá xương cánh lôi bằng: cánh đổi màu, thành đôi cánh cỡ và dáng giống người Thiên Bằng tộc",
+    "a": "than",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "ve sau: cap canh trong suot mau xanh sau lung",
+  "parts": [
+   {
+    "t": "về sau: cặp cánh trong suốt màu xanh sau lưng",
+    "a": "than",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "hinh quat co duoi phien va than phien, co the phong dai them vai thuoc khi quang mang loe len",
+  "parts": [
+   {
+    "t": "hình quạt có đuôi phiến và thân phiến",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "có thể phóng đại thêm vài thước khi quang mang lóe lên",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "tan nhan, mat ngoai khac nhieu ky hieu hoa van go ghe, khong co linh khi, trong nhu do dong nat",
+  "parts": [
+   {
+    "t": "tàn nhận, mặt ngoài khắc nhiều ký hiệu hoa văn gồ ghề",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "không có linh khí, trông như đồ đồng nát",
+    "a": "khac",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "huyen thien hac chuy: mot thanh kiem nho, ngan, mau den",
+  "parts": [
+   {
+    "t": "một thanh kiếm nhỏ, ngắn, màu đen",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "chiec thuyen nho mau trang, xinh xan tinh vi, lo lung cach mat dat vai thuoc",
+  "parts": [
+   {
+    "t": "chiếc thuyền nhỏ màu trắng, xinh xắn tinh vi",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "lơ lửng cách mặt đất vài thước",
+    "a": "khac",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "tui linh thu lap lanh mau den nhat (cua bach dao di)",
+  "parts": [
+   {
+    "t": "túi linh thú lấp lánh màu đen nhạt",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi thi trien, than kiem co the van veo hoa thanh vo so soi to nho mau xanh luc",
+  "parts": [
+   {
+    "t": "khi thi triển: thân kiếm có thể vặn vẹo hóa thành vô số sợi tơ nhỏ màu xanh lục",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "truong kiem mau xanh, duoc ngan van bao phu, sang choi ca mat",
+  "parts": [
+   {
+    "t": "trường kiếm màu xanh, được ngân văn bao phủ",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "sáng chói cả mắt",
+    "a": "khac",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "thanh kiem go mau xanh sam; khi kich phat mat ngoai tuon ra hang loat phu van mau bac",
+  "parts": [
+   {
+    "t": "thanh kiếm gỗ màu xanh sẫm",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "khi kích phát: mặt ngoài tuôn ra hàng loạt phù văn màu bạc",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "vien dan mau lam",
+  "parts": [
+   {
+    "t": "viên đan màu lam",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "vien tu luyen cua han lap hoi nho hon ba vien co san, cac mat khac giong het",
+  "parts": [
+   {
+    "t": "viên tự luyện hơi nhỏ hơn ba viên có sẵn, các mặt khác giống hệt",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khoi quang nho bang hat hach dao, mau vang, hao quang chop dong lien tuc",
+  "parts": [
+   {
+    "t": "khối quặng nhỏ bằng hạt hạch đào, màu vàng",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "hào quang chớp động liên tục",
+    "a": "khac",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "cac khoi kich co khac nhau: khoi lon co hat hanh dao, hai khoi nho bang mot nua; co khoi to bang nam tay",
+  "parts": [
+   {
+    "t": "các khối kích cỡ khác nhau: khối lớn cỡ hạt hạnh đào, hai khối nhỏ bằng một nửa, có khối to bằng nắm tay",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ }
+]

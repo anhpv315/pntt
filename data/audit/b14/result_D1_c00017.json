@@ -1,0 +1,137 @@
+{
+ "id": "c00017",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 586,
+   "title": "Thân phận trong Lạc Vân Tông",
+   "desc": "Nữ tu Trúc Cơ trung kỳ của Lạc Vân Tông, được gọi là sư thúc/sư tỷ, nhận dẫn Hàn Lập đến dược viên; nàng bị gia tộc bức hôn với tu sĩ họ Ngôn.",
+   "place": "Lạc Vân Tông",
+   "quote": "Vị nữ tử xưng là Mộ Phái Linh sư thúc hỏi hắn nguyện ý trông coi dược viên",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 586,
+   "reveal": 586,
+   "title": "Gặp Hàn Lập, dẫn đến dược viên",
+   "desc": "Mộ Phái Linh được giao dẫn Hàn Lập, mở đầu mối quan hệ giữa hai người.",
+   "place": "Thiên Tuyền Phong",
+   "quote": "Vị nữ tử xưng là Mộ Phái Linh sư thúc hỏi hắn nguyện ý trông coi dược viên",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 624,
+   "reveal": 624,
+   "title": "Tự nguyện làm thiếp để thoát hôn ước",
+   "desc": "Bị gia tộc ép gả, nàng thà làm thị thiếp của Hàn Lập; xin ba mươi năm chưa song tu, Hàn Lập đồng ý.",
+   "place": "Lạc Vân Tông",
+   "quote": "thà tình nguyện làm thị thiếp cho tiền bối",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 625,
+   "reveal": 625,
+   "title": "Thành thị thiếp, bị hạ cấm thần thuật",
+   "desc": "Hàn Lập hạ cấm thần thuật, thu nàng làm thiếp; từ đó nàng ở cạnh hắn, được chỉ điểm và dùng đan dược bế quan khổ tu.",
+   "place": "Lạc Vân Tông",
+   "quote": "Về sau Mộ Phái Linh cùng Hàn Lập luôn ở cạnh nhau, được hắn chỉ điểm",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 701,
+   "reveal": 701,
+   "title": "Đột phá Trúc Cơ hậu kỳ",
+   "desc": "Nhờ đan dược của Hàn Lập, nàng tiến vào Trúc Cơ hậu kỳ ở Điền Thiên thành.",
+   "place": "Điền Thiên thành",
+   "quote": "Nửa tháng trước thiếp may mắn đột phá",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 828,
+   "reveal": 828,
+   "title": "Chờ hơn hai mươi năm, nhận sắp đặt Kết đan",
+   "desc": "Hàn Lập về, nàng vẫn chờ ở Tư Phong; hắn hứa giúp tăng tỷ lệ Kết đan nếu nàng tu Điên Phượng Bồi Nguyên Công.",
+   "place": "Tư Phong",
+   "quote": "Phái Linh thân là thị thiếp của công tử lại chịu đại ân của công tử",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 1145,
+   "reveal": 1145,
+   "title": "Đã là tu sĩ Kết Đan kỳ",
+   "desc": "Trong lúc Hàn Lập vắng, nàng kết đan thành công (không kể cảnh); đến chương này được nói rõ là Kết Đan kỳ.",
+   "place": "Lạc Vân Tông",
+   "quote": "Hiện giờ ngươi đã là tu sĩ Kết Đan kỳ",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1133,
+   "reveal": 1133,
+   "title": "Bị đệ nhị Nguyên Anh bắt ở Trụy Ma Cốc",
+   "desc": "Nàng cùng Liễu Ngọc và nữ tử họ Tống đi tìm linh thảo, bị đệ nhị Nguyên Anh của Hàn Lập chiếm ma thi bắt giữ.",
+   "place": "Trụy Ma Cốc",
+   "quote": "kết quả vừa lúc bắt gặp Mộ Phái Linh tam nữ",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 1145,
+   "reveal": 1145,
+   "title": "Được chọn: trả tự do hoặc làm đồ đệ Nam Cung Uyển",
+   "desc": "Hàn Lập cho nàng chọn trả tự do hoặc ở lại làm đồ đệ Nam Cung Uyển; nàng muốn làm thị thiếp thật nhưng bị từ chối, cho thêm vài năm suy nghĩ.",
+   "place": "Tử Mẫu Phong",
+   "quote": "Ý công tử là… muốn đuổi Phái Linh rời khỏi Tử Mẫu Phong sao?",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 1152,
+   "reveal": 1152,
+   "title": "Gọi Nam Cung Uyển là tỷ tỷ, lo việc tông",
+   "desc": "Trong song tu đại điển, nàng xưng Nam Cung tỷ tỷ, được Nam Cung Uyển gọi muội muội, thay Lữ Lạc báo khách đến.",
+   "place": "Lạc Vân Tông",
+   "quote": "Phái Linh muội muội, điển lễ đã xong",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1198,
+   "reveal": 1198,
+   "title": "Rời Lạc Vân Tông cùng Hàn Lập",
+   "desc": "Sau một năm, Hàn Lập biến mất khỏi Lạc Vân Tông cùng Nam Cung Uyển, Mộ Phái Linh và vài đệ tử thân truyền.",
+   "place": "Lạc Vân Tông",
+   "quote": "Cùng biến mất với hắn là Nam Cung Uyển, Mộ Phái Linh và vài đệ tử thân truyền",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 1199,
+   "reveal": 1199,
+   "title": "Chết do tâm ma khi đột phá Nguyên Anh",
+   "desc": "Sắp hết thọ nguyên, nóng lòng đột phá Nguyên Anh, bị tâm ma quấy phá, pháp lực phản phệ mà chết dù có đan dược của Hàn Lập.",
+   "place": "Loạn Tinh Hải",
+   "quote": "bị tâm ma quấy phá, pháp lực phản phệ, ngã xuống mà chết",
+   "conf": "high"
+  }
+ ]
+}

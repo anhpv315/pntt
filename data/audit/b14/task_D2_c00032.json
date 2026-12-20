@@ -1,0 +1,319 @@
+{
+ "id": "c00032",
+ "related_ids": [],
+ "note": "Nguyên Sát (16 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  879,
+  881,
+  902,
+  923,
+  924,
+  925,
+  943,
+  944,
+  964,
+  965,
+  966,
+  967,
+  968,
+  969,
+  970,
+  971,
+  973,
+  976,
+  977,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  993,
+  994,
+  997,
+  998,
+  999,
+  1000,
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1012,
+  1013,
+  1014,
+  1015,
+  1017,
+  1018,
+  1019,
+  1020,
+  1021,
+  1022,
+  1023,
+  1028,
+  1029,
+  1032,
+  1033,
+  1034,
+  1063,
+  1084,
+  1085,
+  1104,
+  1129,
+  1134,
+  1154,
+  1156,
+  1160,
+  1180,
+  1181,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189,
+  1208,
+  1233,
+  1278,
+  1282,
+  1283,
+  1284,
+  1517,
+  1684,
+  1768,
+  1770,
+  1901,
+  1910,
+  1929,
+  1939,
+  1942,
+  1943,
+  1944,
+  1945,
+  1946,
+  1947,
+  1948,
+  1949,
+  1950,
+  1953,
+  1954,
+  1957,
+  1960,
+  1961,
+  2117,
+  2138,
+  2139,
+  2140,
+  2152,
+  2178,
+  2242,
+  2243,
+  2390
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyên Sát thánh tổ",
+    "first_seq": 994
+   },
+   {
+    "name": "cổ ma thánh tổ",
+    "first_seq": 994
+   },
+   {
+    "name": "Cổ Ma thánh tổ",
+    "first_seq": 1004
+   },
+   {
+    "name": "Nguyên Sát",
+    "first_seq": 1004
+   },
+   {
+    "name": "Nguyên Sát Thánh Tổ",
+    "first_seq": 1004
+   },
+   {
+    "name": "bản thánh tổ",
+    "first_seq": 1004
+   },
+   {
+    "name": "hắc bào nữ tử",
+    "first_seq": 1004
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 1004
+   },
+   {
+    "name": "Cổ Ma Thánh Tổ",
+    "first_seq": 1012
+   },
+   {
+    "name": "cổ ma",
+    "first_seq": 1012
+   },
+   {
+    "name": "cự lang hai đầu",
+    "first_seq": 1012
+   },
+   {
+    "name": "song thủ cự lang",
+    "first_seq": 1012
+   },
+   {
+    "name": "cự lang",
+    "first_seq": 1015
+   },
+   {
+    "name": "hắc giáp nữ tử",
+    "first_seq": 1015
+   },
+   {
+    "name": "ma tượng",
+    "first_seq": 1021
+   },
+   {
+    "name": "người khổng lồ trong suốt",
+    "first_seq": 1021
+   },
+   {
+    "name": "Ma Tổ",
+    "first_seq": 1770
+   },
+   {
+    "name": "Nguyên Sát đại nhân",
+    "first_seq": 1939
+   },
+   {
+    "name": "bản tọa",
+    "first_seq": 1939
+   },
+   {
+    "name": "nữ tử cung trang lam",
+    "first_seq": 1939
+   },
+   {
+    "name": "Nguyên Sát Thánh tổ",
+    "first_seq": 1941
+   },
+   {
+    "name": "Nguyên Sát đạo hữu",
+    "first_seq": 1947
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1005
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2138
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2242
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1948,
+    "value": "kết minh với hóa thân Huyết Quang"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đến trên không hố to, phá cấm chế của Hàn Lập",
+     "first_seq": 1940,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "cung điện nước giữa hồ xanh (bản thể đích thân tới Linh giới",
+     "first_seq": 2138,
+     "n": 1
+    },
+    {
+     "place": "rút lui",
+     "first_seq": 2140,
+     "n": 1
+    },
+    {
+     "place": "hang động ven đầm lầy",
+     "first_seq": 2150,
+     "n": 1
+    },
+    {
+     "place": "bay lên trời hướng về Mộc tộc, bị Ngao Khiếu chặn",
+     "first_seq": 2152,
+     "n": 1
+    },
+    {
+     "place": "nơi hoang vắng (bị Bảo Hoa trục xuất)",
+     "first_seq": 2243,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1015,
+    "kind": "doat_xa",
+    "form": "chiếm thân ngân lang, ma hóa",
+    "desc": "Phân thân Cổ Ma thánh tổ chiếm thân cự lang bạc, bộ lông hóa đen."
+   },
+   {
+    "seq": 1021,
+    "kind": "bi_huy",
+    "form": "tan biến",
+    "desc": "Thần niệm Nguyên Sát mất thân thể chứa đựng, biến mất hoàn toàn."
+   }
+  ]
+ }
+}

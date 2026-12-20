@@ -1,0 +1,314 @@
+{
+ "id": "c00006",
+ "related_ids": [],
+ "note": "Nguyên Dao (33 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  370,
+  431,
+  432,
+  433,
+  434,
+  443,
+  450,
+  451,
+  452,
+  453,
+  454,
+  461,
+  483,
+  484,
+  485,
+  548,
+  549,
+  550,
+  551,
+  552,
+  553,
+  557,
+  563,
+  579,
+  1044,
+  1098,
+  1236,
+  1238,
+  1397,
+  1398,
+  1399,
+  1400,
+  1410,
+  1411,
+  1417,
+  1433,
+  1437,
+  1440,
+  1449,
+  1451,
+  1452,
+  1453,
+  1714,
+  1789,
+  1915,
+  2305,
+  2313,
+  2314
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyên Dao",
+    "first_seq": 370
+   },
+   {
+    "name": "Nguyên cô nương",
+    "first_seq": 431
+   },
+   {
+    "name": "Nguyên đạo hữu",
+    "first_seq": 431
+   },
+   {
+    "name": "hắc y nhân",
+    "first_seq": 431
+   },
+   {
+    "name": "họ Nguyễn (tự xưng)",
+    "first_seq": 431
+   },
+   {
+    "name": "nữ tử áo đen",
+    "first_seq": 431
+   },
+   {
+    "name": "tiểu nữ tử",
+    "first_seq": 452
+   },
+   {
+    "name": "đại mỹ nữ",
+    "first_seq": 481
+   },
+   {
+    "name": "yêu nữ",
+    "first_seq": 548
+   },
+   {
+    "name": "Nguyên Dạo",
+    "first_seq": 1406
+   },
+   {
+    "name": "Nguyên muội muội",
+    "first_seq": 1406
+   },
+   {
+    "name": "Nguyên sư muội",
+    "first_seq": 1406
+   },
+   {
+    "name": "Nguyên tiên tử",
+    "first_seq": 1419
+   },
+   {
+    "name": "Dao nhi",
+    "first_seq": 1437
+   },
+   {
+    "name": "Nguyên Dao cô nương",
+    "first_seq": 1799
+   },
+   {
+    "name": "Dao Nhi",
+    "first_seq": 2305
+   },
+   {
+    "name": "Nguyên Dao Tiên Tử",
+    "first_seq": 2313
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 432
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1399
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1789
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2305
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1397,
+    "value": "đi theo Lam đạo hữu (đứng sau mỹ phụ tóc bạc)"
+   },
+   {
+    "seq": 1410,
+    "value": "môn hạ Quỷ Bà"
+   },
+   {
+    "seq": 1453,
+    "value": "đệ tử Khương lão giả"
+   },
+   {
+    "seq": 1789,
+    "value": "nghĩa nữ Thanh Nguyên Tử"
+   },
+   {
+    "seq": 2305,
+    "value": "môn hạ và nghĩa nữ của Thanh Nguyên Tử"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Thạch điện (Hư Thiên Điện)",
+     "first_seq": 454,
+     "n": 1
+    },
+    {
+     "place": "trước thạch tháp nội điện",
+     "first_seq": 460,
+     "n": 1
+    },
+    {
+     "place": "mật thất linh tuyền tầng hai nội điện",
+     "first_seq": 483,
+     "n": 1
+    },
+    {
+     "place": "mặt biển ngoài Hư Thiên điện",
+     "first_seq": 485,
+     "n": 1
+    },
+    {
+     "place": "tiểu sơn trên hoang đảo phía bắc Hoàng Minh Đảo",
+     "first_seq": 548,
+     "n": 1
+    },
+    {
+     "place": "Đảo mộ huyệt yêu thú",
+     "first_seq": 552,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "Mộc Tiên Điện, đứng sau Lam đạo hữu",
+     "first_seq": 1397,
+     "n": 1
+    },
+    {
+     "place": "linh giới (Địa Uyên)",
+     "first_seq": 1410,
+     "n": 1
+    },
+    {
+     "place": "Duyến Thâm Thành",
+     "first_seq": 1411,
+     "n": 1
+    },
+    {
+     "place": "vào thông đạo lam cùng mỹ phụ đầu bạc",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "đứng đờ đẫn ở góc cung điện ngầm",
+     "first_seq": 1433,
+     "n": 1
+    },
+    {
+     "place": "động phủ Khương lão giả",
+     "first_seq": 1451,
+     "n": 1
+    },
+    {
+     "place": "tiểu viện khách trong động phủ Khương lão giả",
+     "first_seq": 1452,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "tầng cao nhất Đài Cao cùng Thanh Nguyên Tử",
+     "first_seq": 2305,
+     "n": 1
+    },
+    {
+     "place": "ở lại Minh Hà chi địa với Thanh Nguyên Tử",
+     "first_seq": 2314,
+     "n": 1
+    },
+    {
+     "place": "Nguyên Hợp Đảo",
+     "first_seq": 2438,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1410,
+    "kind": "bien_the",
+    "form": "Nguyên Dao (nửa người nửa quỷ)",
+    "desc": "Tu Âm Dương Luân Hồi Quyết cùng Nghiên Lệ, thành nửa người nửa quỷ (được kể lại)."
+   }
+  ]
+ }
+}

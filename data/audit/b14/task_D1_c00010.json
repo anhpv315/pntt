@@ -1,0 +1,208 @@
+{
+ "id": "c00010",
+ "related_ids": [],
+ "note": "Thanh Nguyên Tử (26 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1258,
+  1260,
+  1263,
+  1278,
+  1284,
+  1295,
+  1424,
+  1444,
+  1445,
+  1450,
+  1451,
+  1453,
+  1454,
+  1455,
+  1485,
+  1644,
+  1694,
+  1789,
+  1790,
+  1791,
+  1792,
+  1793,
+  1794,
+  1799,
+  1801,
+  2299,
+  2305,
+  2306,
+  2307,
+  2308,
+  2309,
+  2313,
+  2314
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Nguyên Tử",
+    "first_seq": 1295
+   },
+   {
+    "name": "Khương lão giả",
+    "first_seq": 1449
+   },
+   {
+    "name": "Khương mỗ",
+    "first_seq": 1449
+   },
+   {
+    "name": "Khương tiền bối",
+    "first_seq": 1449
+   },
+   {
+    "name": "Thanh Nguyên Tử (một nửa)",
+    "first_seq": 1449
+   },
+   {
+    "name": "lão giả hôi bào",
+    "first_seq": 1449
+   },
+   {
+    "name": "lão giả họ Khương",
+    "first_seq": 1449
+   },
+   {
+    "name": "sư phụ",
+    "first_seq": 1449
+   },
+   {
+    "name": "Thanh Nguyên Từ",
+    "first_seq": 1694
+   },
+   {
+    "name": "Khương đạo hữu",
+    "first_seq": 1789
+   },
+   {
+    "name": "Thanh mỗ",
+    "first_seq": 1789
+   },
+   {
+    "name": "Thanh đại nhân",
+    "first_seq": 1789
+   },
+   {
+    "name": "Khương huynh",
+    "first_seq": 1795
+   },
+   {
+    "name": "Thanh Nguyên tử",
+    "first_seq": 2183
+   },
+   {
+    "name": "Nghĩa phụ",
+    "first_seq": 2305
+   },
+   {
+    "name": "Sư phó",
+    "first_seq": 2305
+   },
+   {
+    "name": "Sư phụ",
+    "first_seq": 2305
+   },
+   {
+    "name": "Sư Phụ",
+    "first_seq": 2307
+   },
+   {
+    "name": "Sư Tôn",
+    "first_seq": 2307
+   },
+   {
+    "name": "Thanh Nguyên Tử đạo hữu",
+    "first_seq": 2307
+   },
+   {
+    "name": "cẩu tặc Thanh Nguyên Tử",
+    "first_seq": 2307
+   },
+   {
+    "name": "Gia sư",
+    "first_seq": 2313
+   },
+   {
+    "name": "Thanh huynh",
+    "first_seq": 2313
+   },
+   {
+    "name": "Thanh đạo hữu",
+    "first_seq": 2313
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1295
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 1451
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1453,
+    "value": "sư phụ của Nguyên Dao"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "sơn cốc kín trong Địa Uyên để độ kiếp",
+     "first_seq": 2305,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1450,
+    "kind": "doat_xa",
+    "form": "Khương lão giả (thân Trường Nguyên Tộc)",
+    "desc": "Bị cường địch vây công mất nhục thân, đoạt xá một người Trường Nguyên Tộc và dung hợp hồn phách, sau luyện thân về hình dáng Nhân tộc."
+   }
+  ]
+ }
+}

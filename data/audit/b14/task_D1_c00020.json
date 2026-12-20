@@ -1,0 +1,312 @@
+{
+ "id": "c00020",
+ "related_ids": [],
+ "note": "Cực Âm tổ sư (23 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  376,
+  399,
+  400,
+  401,
+  402,
+  419,
+  421,
+  424,
+  425,
+  427,
+  428,
+  433,
+  434,
+  440,
+  441,
+  442,
+  443,
+  444,
+  445,
+  446,
+  447,
+  453,
+  454,
+  455,
+  460,
+  464,
+  465,
+  466,
+  467,
+  471,
+  472,
+  475,
+  480,
+  504,
+  505,
+  513,
+  514,
+  636,
+  728,
+  731,
+  744,
+  747,
+  839,
+  840,
+  879,
+  881,
+  964,
+  965,
+  966,
+  967,
+  969,
+  970,
+  973,
+  976,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  1030,
+  1032,
+  1034,
+  1063,
+  1084,
+  1085,
+  1094,
+  1102,
+  1104,
+  1105,
+  1106,
+  1107,
+  1134,
+  1139,
+  1154,
+  1156,
+  1160,
+  1180,
+  1181,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189,
+  1233,
+  1278,
+  1282,
+  1283,
+  1284,
+  1517,
+  1684,
+  1760,
+  1929,
+  1957,
+  1960
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cực Âm lão tổ",
+    "first_seq": 376
+   },
+   {
+    "name": "Cực âm tổ sư",
+    "first_seq": 376
+   },
+   {
+    "name": "gia tổ của Ô Sửu",
+    "first_seq": 376
+   },
+   {
+    "name": "Cực Âm sư tổ",
+    "first_seq": 397
+   },
+   {
+    "name": "Cực Âm tổ sư",
+    "first_seq": 397
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 397
+   },
+   {
+    "name": "Cực Âm lão ma",
+    "first_seq": 424
+   },
+   {
+    "name": "Ô mỗ",
+    "first_seq": 424
+   },
+   {
+    "name": "Cực Âm",
+    "first_seq": 432
+   },
+   {
+    "name": "nghịch đồ Cực Âm",
+    "first_seq": 432
+   },
+   {
+    "name": "Ô đạo hữu",
+    "first_seq": 432
+   },
+   {
+    "name": "Cực Âm Tổ Sư",
+    "first_seq": 440
+   },
+   {
+    "name": "nghịch đồ",
+    "first_seq": 440
+   },
+   {
+    "name": "Ô lão đệ",
+    "first_seq": 440
+   },
+   {
+    "name": "Ô đảo chủ",
+    "first_seq": 440
+   },
+   {
+    "name": "Cực Âm lão quái",
+    "first_seq": 453
+   },
+   {
+    "name": "Huyền Âm",
+    "first_seq": 460
+   },
+   {
+    "name": "vi sư",
+    "first_seq": 466
+   },
+   {
+    "name": "Ô huynh",
+    "first_seq": 466
+   },
+   {
+    "name": "Cực Âm Lão Tổ",
+    "first_seq": 513
+   },
+   {
+    "name": "Điểu đạo hữu",
+    "first_seq": 513
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 400
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 514,
+    "value": "liên thủ với Bích Vân Môn (đạo sĩ họ Tề)"
+   },
+   {
+    "seq": 1102,
+    "value": "Nghịch Tinh Minh (trưởng lão)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "phụ thân vào thân thể Ô Sửu (không phải bản thể)",
+     "first_seq": 399,
+     "n": 1
+    },
+    {
+     "place": "vào truyền tống trận cùng Ô Sửu",
+     "first_seq": 428,
+     "n": 1
+    },
+    {
+     "place": "Huyền Tinh đạo",
+     "first_seq": 447,
+     "n": 1
+    },
+    {
+     "place": "thông đạo tới một toà lầu",
+     "first_seq": 455,
+     "n": 1
+    },
+    {
+     "place": "mật thất ở Hắc Thạch Thành, Kỳ Uyên Đảo",
+     "first_seq": 513,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Bích Linh đảo (trưởng lão, thủ hộ mạch khoáng)",
+     "first_seq": 1102,
+     "n": 1
+    },
+    {
+     "place": "thạch thất ngầm dưới lầu các, Bích Linh đảo",
+     "first_seq": 1104,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 399,
+    "kind": "hoa_than",
+    "form": "phụ thân vào thân Ô Sửu",
+    "desc": "Cực Âm lão tổ đến bằng cách phụ vào thân Ô Sửu, không phải bản thể."
+   }
+  ]
+ }
+}

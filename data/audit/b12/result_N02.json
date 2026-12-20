@@ -1,0 +1,352 @@
+[
+{
+"key": "sau khi luyen hoa: nguyen thach thanh khoi ban thau minh, the tich thu nho hon phan nua",
+"parts": [
+{
+"t": "sau khi luyện hóa: nguyên thạch thành khối bán thấu minh",
+"a": "than",
+"k": "change"
+},
+{
+"t": "sau khi luyện hóa: thể tích thu nhỏ hơn phân nửa",
+"a": "than",
+"k": "change"
+}
+]
+},
+{
+"key": "thuoc troi noi tren khong, khi run len hien vong linh quang bay sac, trong do thay ro tam ao anh linh thu",
+"parts": [
+{
+"t": "thước trôi nổi trên không",
+"a": "than",
+"k": "base"
+},
+{
+"t": "khi run lên: hiện vòng linh quang bảy sắc",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "khi run lên: trong vòng thấy rõ tám ảo ảnh linh thú",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "khi kich phat, quanh thuoc hien ngan lien (sen bac) lon gap may lan, tam ao anh linh thu ro nhu that",
+"parts": [
+{
+"t": "khi kích phát: quanh thước hiện ngân liên (sen bạc) lớn gấp mấy lần",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "khi kích phát: tám ảo ảnh linh thú rõ như thật",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "cay moc thuoc mau xanh biec, hao quang lap lanh chuyen dong, nam trong doan anh sang luc nhat",
+"parts": [
+{
+"t": "cây mộc thước màu xanh biếc",
+"a": "than",
+"k": "base"
+},
+{
+"t": "hào quang lấp lánh chuyển động",
+"a": "than",
+"k": "base"
+},
+{
+"t": "nằm trong đoàn ánh sáng lục nhạt",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "ban phong che: cay quat long luyen bang that sac linh vu, hong quang mo mo",
+"parts": [
+{
+"t": "bản phỏng chế: cây quạt lông luyện bằng thất sắc linh vũ",
+"a": "than",
+"k": "base"
+},
+{
+"t": "hồng quang mờ mờ",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "ban phong che khi kich phat: mat quat tuon vo so phu van do sam",
+"parts": [
+{
+"t": "bản phỏng chế khi kích phát: mặt quạt tuôn vô số phù văn đỏ sậm",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "la dai phu day phu van, ben ngoai mo ho co huyet sac dao dong qua lai",
+"parts": [
+{
+"t": "lá đại phù đầy phù văn",
+"a": "than",
+"k": "base"
+},
+{
+"t": "bên ngoài mơ hồ có huyết sắc dao động qua lại",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "la huyet phu, tren be mat co huyet giao mau do khong ngung di chuyen",
+"parts": [
+{
+"t": "lá huyết phù",
+"a": "than",
+"k": "base"
+},
+{
+"t": "trên bề mặt có huyết giao màu đỏ không ngừng di chuyển",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "la phu luyen sau bang tinh hon xich hoa giao long: tam phu do nhu lua, ky hieu ngoan ngoeo, hoa diem luu dong thanh con hong giao luc an luc hien",
+"parts": [
+{
+"t": "lá phù luyện sau bằng tinh hồn xích hoả giao long: tấm phù đỏ như lửa",
+"a": "than",
+"k": "change"
+},
+{
+"t": "ký hiệu ngoằn ngoèo",
+"a": "than",
+"k": "change"
+},
+{
+"t": "hoả diễm lưu động thành con hồng giao lúc ẩn lúc hiện",
+"a": "than",
+"k": "change"
+}
+]
+},
+{
+"key": "qua toan than mau hoa hong, tren nho duoi to, dinh loe hong quang yeu ot nhu ngon nen do dang chay, toa duoc huong nong dam",
+"parts": [
+{
+"t": "quả toàn thân màu hỏa hồng, trên nhỏ dưới to",
+"a": "than",
+"k": "base"
+},
+{
+"t": "đỉnh lóe hồng quang yếu ớt như ngọn nến đỏ đang cháy",
+"a": "than",
+"k": "base"
+},
+{
+"t": "tỏa dược hương nồng đậm",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "la co den thui, to lon, mat co bung hac mang",
+"parts": [
+{
+"t": "lá cờ đen thui, to lớn",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mặt cờ bùng hắc mang",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "khi bien hoa: hoa thanh cu mang mau den, roi thanh vong gio xoay mo mit nhu vien cau lon nhu lau cac, ben trong vo so loc xoay den xoay tron",
+"parts": [
+{
+"t": "khi biến hoá: hóa thành cự mãng màu đen",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "khi biến hoá: thành vòng gió xoáy mờ mịt như viên cầu lớn như lầu các",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "khi biến hoá: bên trong vô số lốc xoáy đen xoay tròn",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "khi bi cu lang hai dau bao vay trong loc xoay: mot cay co nho den nhanh",
+"parts": [
+{
+"t": "khi bị cự lang hai đầu bao vây trong lốc xoáy: một cây cờ nhỏ đen nhánh",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "sau khi bi dan no: chi con mot nua thanh co, con mot phan co hac quang chop dong",
+"parts": [
+{
+"t": "sau khi bị dẫn nổ: chỉ còn một nửa thanh cờ",
+"a": "than",
+"k": "change"
+},
+{
+"t": "sau khi bị dẫn nổ: một phần có hắc quang chớp động",
+"a": "than",
+"k": "change"
+}
+]
+},
+{
+"key": "hoi quang (anh sang xam) quet qua, trong co hu anh tieu son",
+"parts": [
+{
+"t": "hôi quang (ánh sáng xám) quét qua",
+"a": "than",
+"k": "base"
+},
+{
+"t": "trong có hư ảnh tiểu sơn",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "dang bao vat la mot khoi tieu son mau den",
+"parts": [
+{
+"t": "dạng bảo vật là một khối tiểu sơn màu đen",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "khi te ra: hoa thanh ngon nui cao hon muoi truong, tuon hoi quang tao thanh quang mac",
+"parts": [
+{
+"t": "khi tế ra: hoá thành ngọn núi cao hơn mười trượng",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "khi tế ra: tuôn hôi quang tạo thành quang mạc",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "noi chua than nhu: thuy tri xanh biec, mat nuoc mit mu suong khoi, linh khi dao dat, an an mot tang huyet mang le loi",
+"parts": [
+{
+"t": "nơi chứa thần nhũ: thủy trì xanh biếc",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mặt nước mịt mù sương khói",
+"a": "than",
+"k": "base"
+},
+{
+"t": "linh khí dào dạt",
+"a": "khi",
+"k": "base"
+},
+{
+"t": "ẩn ẩn một tầng huyết mang le lói",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "giot linh thuy to bang nam tay, loe quang mang, ban ra hai dao mau lam mong manh nhu to",
+"parts": [
+{
+"t": "giọt linh thủy to bằng nắm tay",
+"a": "than",
+"k": "base"
+},
+{
+"t": "lóe quang mang",
+"a": "than",
+"k": "base"
+},
+{
+"t": "bắn ra hai đạo màu lam mỏng manh như tơ",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "khi hoa thanh: hai con giap si mau vang kim",
+"parts": [
+{
+"t": "khi hóa thành: hai con giáp sĩ màu vàng kim",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "dang phu: phu trien mau bac",
+"parts": [
+{
+"t": "dạng phù: phù triện màu bạc",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "giap si anh vang ruc ro; mot cam hai thanh kiem nho dai, mot cam mot thanh dao",
+"parts": [
+{
+"t": "giáp sĩ ánh vàng rực rỡ",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "một cầm hai thanh kiếm nhỏ dài",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "một cầm một thanh đao",
+"a": "than",
+"k": "temp"
+}
+]
+}
+]

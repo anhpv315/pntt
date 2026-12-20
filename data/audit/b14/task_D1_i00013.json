@@ -1,0 +1,47 @@
+{
+ "id": "i00013",
+ "related_ids": [],
+ "note": "Thần Phong Chu (20 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  257,
+  272,
+  345
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thần Phong chu",
+    "first_seq": 234
+   },
+   {
+    "name": "Thần phong chu",
+    "first_seq": 240
+   },
+   {
+    "name": "Thần Phong Chu",
+    "first_seq": 257
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

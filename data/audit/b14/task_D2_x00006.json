@@ -1,0 +1,113 @@
+{
+ "id": "x00006",
+ "related_ids": [],
+ "note": "Phệ Linh Hỏa Điểu (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1439,
+  1459,
+  1484,
+  1488,
+  1543,
+  1544,
+  1557,
+  2290
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "phệ linh hỏa điểu",
+    "first_seq": 1313
+   },
+   {
+    "name": "Phệ Linh Hỏa Điểu",
+    "first_seq": 1432
+   },
+   {
+    "name": "Phệ linh hỏa điểu",
+    "first_seq": 1480
+   },
+   {
+    "name": "Phệ Linh hỏa điểu",
+    "first_seq": 1544
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "ẩn dưới lòng đất làm mai phục",
+     "first_seq": 1313,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "ẩn trên đại thụ ngoài lối vào, nuốt lôi châu",
+     "first_seq": 1432,
+     "n": 1
+    },
+    {
+     "place": "nhập vào người Hàn Lập",
+     "first_seq": 1439,
+     "n": 1
+    },
+    {
+     "place": "trong cơ thể Hàn Lập",
+     "first_seq": 1462,
+     "n": 1
+    },
+    {
+     "place": "nhập lại vào trong thân thể Hàn Lập",
+     "first_seq": 1485,
+     "n": 1
+    },
+    {
+     "place": "nhập vào thân Hàn Lập",
+     "first_seq": 1544,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2290,
+    "kind": "tien_hoa",
+    "form": "Phệ Linh Hỏa Điểu (thân trong suốt như thực thể)",
+    "desc": "Sau khi nuốt hàn khí hàn đàm, hỏa điểu lại dị biến, thân hiện dạng trong suốt như thực thể."
+   }
+  ]
+ }
+}

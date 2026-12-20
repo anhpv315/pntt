@@ -1,0 +1,192 @@
+{
+ "id": "c00008",
+ "related_ids": [],
+ "note": "Chu Quả Nhi (32 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2043,
+  2044,
+  2045,
+  2062,
+  2063,
+  2064,
+  2091,
+  2108,
+  2109,
+  2128,
+  2130,
+  2132,
+  2133,
+  2134,
+  2138,
+  2168,
+  2170,
+  2176,
+  2178,
+  2185,
+  2191,
+  2192,
+  2203,
+  2248,
+  2249,
+  2250,
+  2252,
+  2253,
+  2299,
+  2319,
+  2329,
+  2339,
+  2340,
+  2364,
+  2367,
+  2380,
+  2382,
+  2385,
+  2386,
+  2434
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chu Quả Nhi",
+    "first_seq": 2042
+   },
+   {
+    "name": "Chu Quả Tâm",
+    "first_seq": 2042
+   },
+   {
+    "name": "thiếu nữ hoàng sam",
+    "first_seq": 2042
+   },
+   {
+    "name": "thiếu nữ áo vàng",
+    "first_seq": 2042
+   },
+   {
+    "name": "tiểu nha đầu",
+    "first_seq": 2060
+   },
+   {
+    "name": "Quả Nhi",
+    "first_seq": 2108
+   },
+   {
+    "name": "tiểu nha đầu Chu Quả Nhi",
+    "first_seq": 2165
+   },
+   {
+    "name": "Chu sư muội",
+    "first_seq": 2189
+   },
+   {
+    "name": "Chu cô nương",
+    "first_seq": 2199
+   },
+   {
+    "name": "Chu Qủa Nhi",
+    "first_seq": 2297
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 2044
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2387,
+    "value": "đệ tử bí mật của Nam Cung Uyển (được truyền Luân Hồi Tố Nữ Công qua mẹ)"
+   },
+   {
+    "seq": 2388,
+    "value": "đệ tử Nam Cung Uyển"
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "Thánh Linh viện (lầu các Hàn Lập thuê)",
+     "first_seq": 2043,
+     "n": 1
+    },
+    {
+     "place": "đi theo Giải Đạo Nhân",
+     "first_seq": 2109,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "ở lại Mộc Miên thành trong đại chiến",
+     "first_seq": 2148,
+     "n": 1
+    },
+    {
+     "place": "núi gần đó tu luyện riêng",
+     "first_seq": 2168,
+     "n": 1
+    },
+    {
+     "place": "ở nhờ chỗ Hàn Lập",
+     "first_seq": 2192,
+     "n": 1
+    },
+    {
+     "place": "Thánh đảo",
+     "first_seq": 2203,
+     "n": 1
+    },
+    {
+     "place": "Huyết Thiên Đại Lục",
+     "first_seq": 2329,
+     "n": 1
+    },
+    {
+     "place": "ở lại động phủ tạm trong Vạn Nguyệt sơn mạch chờ Hàn Lập",
+     "first_seq": 2340,
+     "n": 1
+    },
+    {
+     "place": "tới chỗ Hàn Lập bằng thuyền tam giác",
+     "first_seq": 2364,
+     "n": 1
+    },
+    {
+     "place": "Tiểu Linh Thiên (trong Lục Hải)",
+     "first_seq": 2382,
+     "n": 1
+    },
+    {
+     "place": "động phủ của mẹ (Thạch Tiêm Vân) trong khu Nhân tộc",
+     "first_seq": 2385,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2043,
+    "kind": "khac",
+    "form": "Chu Quả Nhi (cấm chế được giải)",
+    "desc": "Hàn Lập giải ma văn cấm chế trên người Chu Quả Nhi, linh lực khôi phục."
+   }
+  ]
+ }
+}

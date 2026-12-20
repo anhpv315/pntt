@@ -1,0 +1,211 @@
+{
+ "id": "c00076",
+ "related_ids": [],
+ "note": "Lăng Ngọc Linh (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  492,
+  913,
+  1050,
+  1051,
+  1052,
+  1056,
+  1071,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081,
+  1088,
+  1089,
+  1091,
+  1093,
+  1113,
+  1114,
+  1157,
+  1160,
+  1163,
+  1164,
+  1194,
+  1195,
+  1577,
+  1578,
+  1688,
+  2008,
+  2009,
+  2262,
+  2263,
+  2381,
+  2436
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lăng Ngọc Linh",
+    "first_seq": 492
+   },
+   {
+    "name": "Lăng hộ pháp",
+    "first_seq": 492
+   },
+   {
+    "name": "Lăng sư đệ",
+    "first_seq": 492
+   },
+   {
+    "name": "Lăng đạo hữu",
+    "first_seq": 493
+   },
+   {
+    "name": "Lăng mỗ",
+    "first_seq": 1087
+   },
+   {
+    "name": "Lăng trưởng lão",
+    "first_seq": 1087
+   },
+   {
+    "name": "Ngọc Linh hài tử",
+    "first_seq": 1087
+   },
+   {
+    "name": "Ngọc Linh",
+    "first_seq": 1089
+   },
+   {
+    "name": "Ngọc Linh tiên tử",
+    "first_seq": 1113
+   },
+   {
+    "name": "Lăng nha đầu",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lăng tiên tử",
+    "first_seq": 1160
+   },
+   {
+    "name": "cung chủ",
+    "first_seq": 1160
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lăng cung chủ",
+    "first_seq": 1162
+   },
+   {
+    "name": "Ngọc Linh đạo hữu",
+    "first_seq": 1162
+   },
+   {
+    "name": "thiếp thân",
+    "first_seq": 1162
+   },
+   {
+    "name": "Lăng Cung Chủ",
+    "first_seq": 2436
+   },
+   {
+    "name": "Lăng lão tổ",
+    "first_seq": 2436
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1088
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 2436
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 492,
+    "value": "ngoại sự chấp pháp của Tinh Cung (được gọi hộ pháp)"
+   },
+   {
+    "seq": 1088,
+    "value": "Tinh Cung (trưởng lão)"
+   },
+   {
+    "seq": 1159,
+    "value": "tân cung chủ Tinh Cung"
+   },
+   {
+    "seq": 1160,
+    "value": "cung chủ Tinh Cung (tân nhậm)"
+   },
+   {
+    "seq": 2436,
+    "value": "đứng đầu Tinh Cung, Bạo Loạn Tinh Hải"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "vào Tinh Cung bẩm báo tình hình Nam Minh đảo",
+     "first_seq": 492,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

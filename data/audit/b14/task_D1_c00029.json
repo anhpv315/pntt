@@ -1,0 +1,114 @@
+{
+ "id": "c00029",
+ "related_ids": [],
+ "note": "Lữ Lạc (20 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  653,
+  654,
+  657,
+  660,
+  700,
+  701,
+  703,
+  707,
+  720,
+  721,
+  722,
+  727,
+  728,
+  734,
+  826,
+  827,
+  829,
+  830,
+  1128,
+  1130,
+  1131,
+  1137,
+  1145,
+  1152,
+  1167
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lữ Lạc",
+    "first_seq": 652
+   },
+   {
+    "name": "Lữ sư huynh",
+    "first_seq": 652
+   },
+   {
+    "name": "Lữ trưởng lão",
+    "first_seq": 652
+   },
+   {
+    "name": "trung niên họ Lữ",
+    "first_seq": 652
+   },
+   {
+    "name": "Lữ đạo hữu",
+    "first_seq": 657
+   },
+   {
+    "name": "Cổ sư huynh",
+    "first_seq": 700
+   },
+   {
+    "name": "Lữ huynh",
+    "first_seq": 700
+   },
+   {
+    "name": "Lữ tiền bối",
+    "first_seq": 700
+   },
+   {
+    "name": "Lữ tu sĩ",
+    "first_seq": 700
+   },
+   {
+    "name": "Lữ sư thúc",
+    "first_seq": 726
+   },
+   {
+    "name": "Lữ sư đệ",
+    "first_seq": 834
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 653
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "phụ cận Thiên Thành, Ngu Quốc (dự Giao dịch hội)",
+     "first_seq": 653,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

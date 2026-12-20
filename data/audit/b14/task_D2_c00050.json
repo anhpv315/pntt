@@ -1,0 +1,144 @@
+{
+ "id": "c00050",
+ "related_ids": [],
+ "note": "Kim Việt thiền sư (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1216,
+  1273,
+  1294,
+  1327,
+  1700,
+  1701,
+  1717,
+  1718,
+  1806,
+  1872,
+  1876,
+  1932,
+  1936,
+  1971,
+  1972,
+  1978,
+  1979,
+  1983,
+  1990,
+  1991,
+  1992,
+  1996
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Việt Thiền Sư",
+    "first_seq": 1290
+   },
+   {
+    "name": "Kim Việt trưởng lão",
+    "first_seq": 1290
+   },
+   {
+    "name": "Kim Việt thiền sư",
+    "first_seq": 1700
+   },
+   {
+    "name": "Kim Việt đạo hữu",
+    "first_seq": 1700
+   },
+   {
+    "name": "lão nạp Kim Việt",
+    "first_seq": 1700
+   },
+   {
+    "name": "Kim Việt đại sư",
+    "first_seq": 1806
+   },
+   {
+    "name": "bần tăng",
+    "first_seq": 1806
+   },
+   {
+    "name": "Kim Duyệt đại sư",
+    "first_seq": 1876
+   },
+   {
+    "name": "đại sư",
+    "first_seq": 1971
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 1978
+   },
+   {
+    "name": "Kim Việt Thiên Sư",
+    "first_seq": 1983
+   },
+   {
+    "name": "Kim tiền bối",
+    "first_seq": 1983
+   },
+   {
+    "name": "tăng nhân",
+    "first_seq": 1990
+   },
+   {
+    "name": "Kim đại sư",
+    "first_seq": 2185
+   },
+   {
+    "name": "lão tăng áo vàng",
+    "first_seq": 2185
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1290
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1702,
+    "value": "Trưởng lão hội Thiên Uyên thành"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "c00052",
+ "related_ids": [],
+ "note": "Lục Đạo Cực Thánh (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  446,
+  480,
+  504,
+  505,
+  625,
+  718,
+  728,
+  731,
+  744,
+  747,
+  839,
+  840,
+  879,
+  881,
+  964,
+  965,
+  966,
+  967,
+  969,
+  970,
+  973,
+  976,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  1032,
+  1034,
+  1063,
+  1084,
+  1085,
+  1089,
+  1104,
+  1114,
+  1134,
+  1154,
+  1156,
+  1159,
+  1160,
+  1161,
+  1162,
+  1180,
+  1181,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Đạo",
+    "first_seq": 426
+   },
+   {
+    "name": "Lục Đạo cực thánh",
+    "first_seq": 426
+   },
+   {
+    "name": "Lục đạo cực thánh",
+    "first_seq": 487
+   },
+   {
+    "name": "Lục Cực Thánh Tôn",
+    "first_seq": 557
+   },
+   {
+    "name": "Lục Đạo Cực Thánh",
+    "first_seq": 557
+   },
+   {
+    "name": "Lục Đạo Cực Ma",
+    "first_seq": 1159
+   },
+   {
+    "name": "Bản Tôn",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lục đạo huynh",
+    "first_seq": 1160
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 1160
+   },
+   {
+    "name": "đệ nhất ma tu Loạn Tinh Hải",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lục Đạo lão ma",
+    "first_seq": 1161
+   },
+   {
+    "name": "lão tặc",
+    "first_seq": 1161
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 487,
+    "value": "đồng thời là một trong hai người đứng đầu Nghịch Tinh minh"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1160,
+    "kind": "doat_xa",
+    "form": "Thân xác Vạn Thiên Minh (Vạn môn chủ)",
+    "desc": "Hàn Lập nói Lục Đạo còn sống, đoạt xá thân thể Vạn Thiên Minh và giả làm hắn; Lục Đạo thừa nhận."
+   }
+  ]
+ }
+}

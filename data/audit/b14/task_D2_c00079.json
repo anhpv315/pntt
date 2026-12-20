@@ -1,0 +1,177 @@
+{
+ "id": "c00079",
+ "related_ids": [],
+ "note": "Thiên Lan thánh thú (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1010,
+  1011,
+  1021,
+  1052,
+  1053,
+  1120,
+  1121,
+  1122,
+  1128,
+  1135,
+  1136,
+  1138,
+  1147,
+  1148,
+  1150,
+  1151,
+  1155,
+  1161,
+  1164,
+  1165,
+  1174,
+  1177,
+  1193,
+  1194,
+  1203,
+  1204,
+  1205,
+  1282,
+  1283,
+  1375,
+  1389,
+  1603,
+  2182
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nam đồng",
+    "first_seq": 1120
+   },
+   {
+    "name": "Thiên Giải Thánh Thú",
+    "first_seq": 1120
+   },
+   {
+    "name": "Thiên Lan Thánh Thú",
+    "first_seq": 1120
+   },
+   {
+    "name": "Thiên Lan thú",
+    "first_seq": 1120
+   },
+   {
+    "name": "Thiên Lan đạo hữu",
+    "first_seq": 1120
+   },
+   {
+    "name": "lão phu",
+    "first_seq": 1120
+   },
+   {
+    "name": "đồng tử",
+    "first_seq": 1120
+   },
+   {
+    "name": "Thiên Lan thánh thú",
+    "first_seq": 1135
+   },
+   {
+    "name": "Đồng tử",
+    "first_seq": 1136
+   },
+   {
+    "name": "Thiên lan đạo hữu",
+    "first_seq": 1161
+   },
+   {
+    "name": "hư ảnh Đồng Tử",
+    "first_seq": 1193
+   },
+   {
+    "name": "thánh thú phân thân",
+    "first_seq": 1193
+   },
+   {
+    "name": "Đồng Tử",
+    "first_seq": 1193
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 1122
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "mật thất động phủ Hàn Lập, Tử Mẫu Phong",
+     "first_seq": 1151,
+     "n": 1
+    },
+    {
+     "place": "trong Hư Thiên Đỉnh (bị Hàn Lập cắt liên hệ bên ngoài)",
+     "first_seq": 1194,
+     "n": 1
+    },
+    {
+     "place": "Thiên Sa Đại Lục",
+     "first_seq": 1205,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1121,
+    "kind": "khi_linh",
+    "form": "phân thần có linh trí (trong Hư Thiên Đỉnh)",
+    "desc": "Bị giam trong Hư Thiên Đỉnh hơn trăm năm, linh trí tự khai mở, nhớ lại phần lớn ký ức Linh Giới."
+   },
+   {
+    "seq": 1151,
+    "kind": "hoa_hinh",
+    "form": "đồng tử hình người",
+    "desc": "Sau độ lôi kiếp, thoát kén hóa thành hình người."
+   }
+  ]
+ }
+}

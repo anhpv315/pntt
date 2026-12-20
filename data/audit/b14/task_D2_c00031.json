@@ -1,0 +1,157 @@
+{
+ "id": "c00031",
+ "related_ids": [],
+ "note": "Càn lão ma (19 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  879,
+  881,
+  921,
+  947,
+  958,
+  960,
+  964,
+  965,
+  966,
+  967,
+  969,
+  970,
+  973,
+  976,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  999,
+  1004,
+  1012,
+  1013,
+  1032,
+  1034,
+  1046,
+  1063,
+  1084,
+  1085,
+  1104,
+  1134,
+  1154,
+  1156,
+  1160,
+  1180,
+  1181,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kiền huynh",
+    "first_seq": 964
+   },
+   {
+    "name": "Kiền lão ma",
+    "first_seq": 964
+   },
+   {
+    "name": "Kiền mỗ",
+    "first_seq": 964
+   },
+   {
+    "name": "Âm La tông đại trưởng lão",
+    "first_seq": 964
+   },
+   {
+    "name": "Kiền lão",
+    "first_seq": 969
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 969
+   },
+   {
+    "name": "Đại trưởng lão",
+    "first_seq": 976
+   },
+   {
+    "name": "đại trưởng lão",
+    "first_seq": 978
+   },
+   {
+    "name": "Càn lão ma",
+    "first_seq": 982
+   },
+   {
+    "name": "Kiền đạo hữu",
+    "first_seq": 982
+   },
+   {
+    "name": "Càn huynh",
+    "first_seq": 988
+   },
+   {
+    "name": "Càn đạo hữu",
+    "first_seq": 988
+   },
+   {
+    "name": "Kiền Lão Ma",
+    "first_seq": 988
+   },
+   {
+    "name": "Càn tiểu tử",
+    "first_seq": 1180
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong Côn Ngô Sơn",
+     "first_seq": 965,
+     "n": 1
+    },
+    {
+     "place": "thềm đá tới Côn Ngô điện (hành động riêng)",
+     "first_seq": 973,
+     "n": 1
+    },
+    {
+     "place": "vào trong Bắc Cực Nguyên Quang trong Côn Ngô điện",
+     "first_seq": 979,
+     "n": 1
+    },
+    {
+     "place": "chạy ra bờ cấm chế Bắc Cực Nguyên Quang định thoát ra ngoài",
+     "first_seq": 985,
+     "n": 1
+    },
+    {
+     "place": "đã vào trong phong ấn Côn Ngô Sơn từ trước",
+     "first_seq": 994,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "i00004",
+ "related_ids": [],
+ "note": "Nguyên Từ Thần Sơn (39 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  1093,
+  1160,
+  1163,
+  1164,
+  1165,
+  1194,
+  1195,
+  1199,
+  1248,
+  1251,
+  1269,
+  1305,
+  1306,
+  1318,
+  1342,
+  1343,
+  1382,
+  1416,
+  1438,
+  1459,
+  1462,
+  1483,
+  1488,
+  1492,
+  1493,
+  1499,
+  1503,
+  1504,
+  1510,
+  1566,
+  1567,
+  1574,
+  1584,
+  1586,
+  1621,
+  1622,
+  1646,
+  1667,
+  1672
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyên Từ Thần Sơn",
+    "first_seq": 1160
+   },
+   {
+    "name": "Nguyên Từ Sơn",
+    "first_seq": 1193
+   },
+   {
+    "name": "Nguyên Từ thần sơn",
+    "first_seq": 1305
+   },
+   {
+    "name": "nguyên từ thần sơn",
+    "first_seq": 1318
+   },
+   {
+    "name": "Nguyên từ thần sơn",
+    "first_seq": 1340
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "tạm gửi lại Tinh Cung",
+     "first_seq": 1165,
+     "n": 1
+    },
+    {
+     "place": "trong Xích Hồn Phiên của Hàn Lập",
+     "first_seq": 1195,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "góc mật thất (đang luyện hóa khối đá, chưa thu hồi được)",
+     "first_seq": 1459,
+     "n": 1
+    },
+    {
+     "place": "phong ấn trên tay Hàn Lập",
+     "first_seq": 1462,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1306,
+    "kind": "dung_hop",
+    "form": "Nguyên Từ Thần Sơn dung vào cánh tay Hàn Lập",
+    "desc": "Nguyên Từ thần sơn được dung hợp vào hai cánh tay Hàn Lập cùng Ngũ Tử Đồng Tâm Ma."
+   },
+   {
+    "seq": 1462,
+    "kind": "luyen_lai",
+    "form": "Nguyên Từ Thần Sơn (đã tế luyện lại)",
+    "desc": "Phần mảnh thạch đôn mới thêm chưa tế luyện nên cánh tay quá nặng; Hàn Lập tế luyện lại gần nửa năm thì xong."
+   }
+  ]
+ }
+}

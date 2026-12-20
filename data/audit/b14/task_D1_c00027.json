@@ -1,0 +1,231 @@
+{
+ "id": "c00027",
+ "related_ids": [],
+ "note": "Nghiên Lệ (20 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  370,
+  404,
+  547,
+  551,
+  552,
+  579,
+  694,
+  695,
+  697,
+  698,
+  700,
+  770,
+  868,
+  900,
+  938,
+  1397,
+  1410,
+  1411,
+  1417,
+  1433,
+  1437,
+  1440,
+  1449,
+  1450,
+  1452,
+  1453,
+  2305,
+  2307,
+  2309,
+  2313,
+  2314
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nghiên Lệ",
+    "first_seq": 370
+   },
+   {
+    "name": "Nghiên Lệ sư tỷ",
+    "first_seq": 551
+   },
+   {
+    "name": "Nguyên Lệ sư tỷ",
+    "first_seq": 551
+   },
+   {
+    "name": "Nghiên sư tỷ",
+    "first_seq": 579
+   },
+   {
+    "name": "Nghiên đạo hữu",
+    "first_seq": 1406
+   },
+   {
+    "name": "Nghiên cô nương",
+    "first_seq": 1413
+   },
+   {
+    "name": "Nguyên Lệ",
+    "first_seq": 1433
+   },
+   {
+    "name": "sư tỷ",
+    "first_seq": 1444
+   },
+   {
+    "name": "nha đầu kia",
+    "first_seq": 1455
+   },
+   {
+    "name": "Lệ nhi",
+    "first_seq": 1790
+   },
+   {
+    "name": "Nghiên tiên tử",
+    "first_seq": 1790
+   },
+   {
+    "name": "Nghiên Nhi",
+    "first_seq": 2307
+   },
+   {
+    "name": "tiểu nha đầu",
+    "first_seq": 2307
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1399
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1790
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1397,
+    "value": "đi theo Lam đạo hữu (đứng sau mỹ phụ tóc bạc)"
+   },
+   {
+    "seq": 1410,
+    "value": "môn hạ Quỷ Bà"
+   },
+   {
+    "seq": 1417,
+    "value": "đi cùng Hàn Lập tìm đường thoát"
+   },
+   {
+    "seq": 1791,
+    "value": "ở bên Thanh Nguyên Tử"
+   },
+   {
+    "seq": 2305,
+    "value": "môn hạ (đệ tử) của Thanh Nguyên Tử"
+   },
+   {
+    "seq": 2308,
+    "value": "môn hạ Thanh Nguyên Tử (Đại Thừa)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "Mộc Tiên Điện",
+     "first_seq": 1397,
+     "n": 1
+    },
+    {
+     "place": "linh giới (Địa Uyên)",
+     "first_seq": 1410,
+     "n": 1
+    },
+    {
+     "place": "Duyến Thâm Thành",
+     "first_seq": 1411,
+     "n": 1
+    },
+    {
+     "place": "vào thông đạo lam cùng mỹ phụ đầu bạc",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "ngọc thai trong lòng núi",
+     "first_seq": 1449,
+     "n": 1
+    },
+    {
+     "place": "tiểu viện khách trong động phủ Khương lão giả",
+     "first_seq": 1452,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "ở lại Minh Hà chi địa với Thanh Nguyên Tử",
+     "first_seq": 2314,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1410,
+    "kind": "bien_the",
+    "form": "Nửa người nửa quỷ",
+    "desc": "Nhờ tu Âm Dương Luân Hồi Quyết với âm minh chi khí, Nghiên Lệ và Nguyên Dao thành nửa người nửa quỷ."
+   }
+  ]
+ }
+}

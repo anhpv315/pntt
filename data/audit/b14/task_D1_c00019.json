@@ -1,0 +1,203 @@
+{
+ "id": "c00019",
+ "related_ids": [],
+ "note": "Ngao Khiếu (24 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  869,
+  1020,
+  1282,
+  1603,
+  1702,
+  1962,
+  1963,
+  1964,
+  1965,
+  1966,
+  1999,
+  2000,
+  2139,
+  2140,
+  2141,
+  2142,
+  2143,
+  2145,
+  2147,
+  2152,
+  2165,
+  2192,
+  2196,
+  2199,
+  2240,
+  2246,
+  2247,
+  2297
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngao Khiếu",
+    "first_seq": 1020
+   },
+   {
+    "name": "Ngao Khiếu lão tổ",
+    "first_seq": 1020
+   },
+   {
+    "name": "Ngao Khiếu yêu vương",
+    "first_seq": 1020
+   },
+   {
+    "name": "Thần Sói Ngao Khiếu",
+    "first_seq": 1020
+   },
+   {
+    "name": "lão lang",
+    "first_seq": 1020
+   },
+   {
+    "name": "Khao Khiếu lão tổ tông",
+    "first_seq": 1702
+   },
+   {
+    "name": "Ngao Khiếu tiền bối",
+    "first_seq": 1702
+   },
+   {
+    "name": "lão tổ tông",
+    "first_seq": 1702
+   },
+   {
+    "name": "tổ phụ",
+    "first_seq": 1962
+   },
+   {
+    "name": "Ngao Khiếu đại nhân",
+    "first_seq": 1965
+   },
+   {
+    "name": "Ngao Khiếu Lão Tổ",
+    "first_seq": 2139
+   },
+   {
+    "name": "lão phu",
+    "first_seq": 2139
+   },
+   {
+    "name": "Ngao Khiếu lão quỷ",
+    "first_seq": 2147
+   },
+   {
+    "name": "Ngạo huynh",
+    "first_seq": 2147
+   },
+   {
+    "name": "Ngao tiền bối",
+    "first_seq": 2165
+   },
+   {
+    "name": "gia tổ",
+    "first_seq": 2188
+   },
+   {
+    "name": "Ngao huynh",
+    "first_seq": 2246
+   },
+   {
+    "name": "Ngao đạo hữu",
+    "first_seq": 2246
+   },
+   {
+    "name": "lão tổ Ngao Khiếu",
+    "first_seq": 2262
+   },
+   {
+    "name": "Ngao đại nhân",
+    "first_seq": 2297
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 1962
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Thánh đảo",
+     "first_seq": 1962,
+     "n": 1
+    },
+    {
+     "place": "lầu các linh khí nồng đậm trên Thánh đảo",
+     "first_seq": 1964,
+     "n": 1
+    },
+    {
+     "place": "Thánh đảo (trấn thủ một thời gian)",
+     "first_seq": 1965,
+     "n": 1
+    },
+    {
+     "place": "Thánh Đảo (ở lại dài hạn)",
+     "first_seq": 2000,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "núi nhỏ ở Mộc tộc linh vực",
+     "first_seq": 2139,
+     "n": 1
+    },
+    {
+     "place": "ngọn núi gần chiến trường, ngồi trong pháp trận",
+     "first_seq": 2150,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "c00077",
+ "related_ids": [],
+ "note": "Hợp Hoan lão ma (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  657,
+  742,
+  747,
+  837,
+  839,
+  840,
+  847,
+  1134,
+  1154
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dịch huynh",
+    "first_seq": 730
+   },
+   {
+    "name": "Hợp Hoan lão ma",
+    "first_seq": 730
+   },
+   {
+    "name": "hắc bào đại hán",
+    "first_seq": 730
+   },
+   {
+    "name": "Dịch đạo hữu",
+    "first_seq": 738
+   },
+   {
+    "name": "Dịch mỗ",
+    "first_seq": 739
+   },
+   {
+    "name": "Hợp hoan lão ma",
+    "first_seq": 739
+   },
+   {
+    "name": "Hợp Hoan lão quái vật",
+    "first_seq": 834
+   },
+   {
+    "name": "Hợp Hoan huynh",
+    "first_seq": 840
+   },
+   {
+    "name": "Hợp Hoan",
+    "first_seq": 1134
+   },
+   {
+    "name": "Hợp Hoan Lão Ma",
+    "first_seq": 1134
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 728
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "đá ngầm gần Đại tuyền qua, giám thị ma khí",
+     "first_seq": 839,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

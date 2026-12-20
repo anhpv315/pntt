@@ -1,0 +1,196 @@
+{
+ "id": "c00030",
+ "related_ids": [],
+ "note": "Nam Lũng Hầu (18 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  653,
+  654,
+  655,
+  664,
+  665,
+  666,
+  669,
+  670,
+  674,
+  675,
+  676,
+  680,
+  681,
+  682,
+  683,
+  684,
+  705,
+  765,
+  769,
+  773,
+  775,
+  776,
+  777,
+  779,
+  781,
+  782,
+  783,
+  785,
+  786,
+  788,
+  789,
+  790,
+  791,
+  792,
+  796,
+  797,
+  798,
+  803,
+  804,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  812,
+  813,
+  814,
+  815,
+  816,
+  817,
+  818,
+  819,
+  820,
+  825,
+  826,
+  827,
+  830,
+  834,
+  838
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lũng Hầu",
+    "first_seq": 653
+   },
+   {
+    "name": "Nam Lũng Hầu",
+    "first_seq": 653
+   },
+   {
+    "name": "Quân Hầu",
+    "first_seq": 653
+   },
+   {
+    "name": "Nam Lũng huynh",
+    "first_seq": 664
+   },
+   {
+    "name": "bản hầu",
+    "first_seq": 664
+   },
+   {
+    "name": "Nam Lũng Hậu",
+    "first_seq": 670
+   },
+   {
+    "name": "Nam Lũng đạo hữu",
+    "first_seq": 677
+   },
+   {
+    "name": "bổn hầu",
+    "first_seq": 705
+   },
+   {
+    "name": "Bản hầu",
+    "first_seq": 792
+   },
+   {
+    "name": "Nam Lũng Hầu (thân thể ma hóa)",
+    "first_seq": 798
+   },
+   {
+    "name": "bổn tôn",
+    "first_seq": 798
+   },
+   {
+    "name": "Ma hồn",
+    "first_seq": 806
+   },
+   {
+    "name": "cổ ma",
+    "first_seq": 806
+   },
+   {
+    "name": "Ma hồn hai đầu bốn tay",
+    "first_seq": 810
+   },
+   {
+    "name": "chủ nguyên thần",
+    "first_seq": 810
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 654
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "chạy thoát bằng Vạn Xích Nhất Tuyến",
+     "first_seq": 683,
+     "n": 1
+    },
+    {
+     "place": "nội cốc Trụy Ma Cốc",
+     "first_seq": 781,
+     "n": 1
+    },
+    {
+     "place": "đi cùng Lỗ Vệ Anh tới Huyết chú chi môn",
+     "first_seq": 788,
+     "n": 1
+    },
+    {
+     "place": "đáy thủy đàm trước Huyết chú chi môn",
+     "first_seq": 789,
+     "n": 1
+    },
+    {
+     "place": "đại sảnh dưới lòng đất sau Huyết chú chi môn",
+     "first_seq": 791,
+     "n": 1
+    },
+    {
+     "place": "bay đi khỏi nơi này",
+     "first_seq": 798,
+     "n": 1
+    },
+    {
+     "place": "bay về hướng tiêu ký trên bản đồ Trụy Ma cốc",
+     "first_seq": 810,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 797,
+    "kind": "doat_xa",
+    "form": "Nam Lũng Hầu bị ma vật đoạt xá, thân ma hoá",
+    "desc": "Mở viên bát, ô quang bắn vào mặt; bị thứ trong bát đoạt xá, cánh tay thành quỷ trảo, mắt ngân bạch."
+   }
+  ]
+ }
+}

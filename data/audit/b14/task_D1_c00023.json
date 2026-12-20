@@ -1,0 +1,321 @@
+{
+ "id": "c00023",
+ "related_ids": [],
+ "note": "Huyết Quang (22 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [
+  1380,
+  1381,
+  1389,
+  1428,
+  1429,
+  1434,
+  1437,
+  1442,
+  1443,
+  1444,
+  1455,
+  1471,
+  1558,
+  1564,
+  1583,
+  1584,
+  1588,
+  1589,
+  1590,
+  1592,
+  1683,
+  1684,
+  1699,
+  1706,
+  1741,
+  1742,
+  1743,
+  1744,
+  1755,
+  1761,
+  1762,
+  1763,
+  1764,
+  1766,
+  1767,
+  1768,
+  1769,
+  1770,
+  1805,
+  1806,
+  1807,
+  1871,
+  1874,
+  1879,
+  1880,
+  1881,
+  1884,
+  1892,
+  1898,
+  1900,
+  1901,
+  1902,
+  1903,
+  1914,
+  1917,
+  1918,
+  1919,
+  1920,
+  1921,
+  1923,
+  1924,
+  1927,
+  1942,
+  1943,
+  1944,
+  1945,
+  1946,
+  1947,
+  1948,
+  1949,
+  1953,
+  1954,
+  1957,
+  1962,
+  1964,
+  1965,
+  1983,
+  1984,
+  1985,
+  1986,
+  1987,
+  1988,
+  1990,
+  1991,
+  1992,
+  1993,
+  1996,
+  1997,
+  1999,
+  2000,
+  2004,
+  2006,
+  2007,
+  2012,
+  2018,
+  2019,
+  2020,
+  2024,
+  2033,
+  2059,
+  2060,
+  2061,
+  2062,
+  2063,
+  2064,
+  2067,
+  2070,
+  2074,
+  2075,
+  2079,
+  2080,
+  2082,
+  2083,
+  2084,
+  2085,
+  2086,
+  2087,
+  2088,
+  2089,
+  2093,
+  2094,
+  2095,
+  2100,
+  2106,
+  2108,
+  2116,
+  2125,
+  2129
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Tý",
+    "first_seq": 1558
+   },
+   {
+    "name": "Huyết ảnh",
+    "first_seq": 1564
+   },
+   {
+    "name": "bóng màu đỏ",
+    "first_seq": 1564
+   },
+   {
+    "name": "huyết tý",
+    "first_seq": 1564
+   },
+   {
+    "name": "Huyết bào nhân",
+    "first_seq": 1590
+   },
+   {
+    "name": "Huyết tí",
+    "first_seq": 1590
+   },
+   {
+    "name": "Huyết tý",
+    "first_seq": 1590
+   },
+   {
+    "name": "Huyết Quang Thánh Tổ",
+    "first_seq": 1874
+   },
+   {
+    "name": "Huyết quang lão tổ",
+    "first_seq": 1874
+   },
+   {
+    "name": "Huyết Quang đại nhân",
+    "first_seq": 1879
+   },
+   {
+    "name": "Huyết bào Nam tử",
+    "first_seq": 1879
+   },
+   {
+    "name": "Huyết Quang thánh tổ",
+    "first_seq": 1882
+   },
+   {
+    "name": "Thánh Tổ đại nhân",
+    "first_seq": 1882
+   },
+   {
+    "name": "Thánh tổ",
+    "first_seq": 1892
+   },
+   {
+    "name": "Huyết Quang",
+    "first_seq": 1898
+   },
+   {
+    "name": "Ma tộc thánh tổ",
+    "first_seq": 1914
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 1914
+   },
+   {
+    "name": "huyết tinh thiếu niên",
+    "first_seq": 1914
+   },
+   {
+    "name": "lão tổ",
+    "first_seq": 1914
+   },
+   {
+    "name": "Huyết quang thánh tổ hóa thân",
+    "first_seq": 1924
+   },
+   {
+    "name": "Thánh tổ thánh giới",
+    "first_seq": 1924
+   },
+   {
+    "name": "Huyết Quang Thánh tổ",
+    "first_seq": 1942
+   },
+   {
+    "name": "huyết bào thiếu niên",
+    "first_seq": 1942
+   },
+   {
+    "name": "Huyết Quang đạo hữu",
+    "first_seq": 1983
+   },
+   {
+    "name": "Huyết Quang tiểu tử",
+    "first_seq": 2084
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Thánh Tổ",
+    "first_seq": 1879
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1942,
+    "value": "liên thủ Nguyên Sát đuổi giết Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "tế đàn trong Thánh thành Ma tộc ở Linh Giới",
+     "first_seq": 1874,
+     "n": 1
+    },
+    {
+     "place": "giáng xuống Linh giới trước Ỷ Thiên thành",
+     "first_seq": 1917,
+     "n": 1
+    },
+    {
+     "place": "ẩn vào trong Thải Quang tháp",
+     "first_seq": 1926,
+     "n": 1
+    },
+    {
+     "place": "rút lui, phá không bỏ chạy",
+     "first_seq": 1928,
+     "n": 1
+    },
+    {
+     "place": "Ỷ Thiên thành",
+     "first_seq": 1929,
+     "n": 1
+    },
+    {
+     "place": "ra lệnh mở truyền tống trận đến đại quân thánh tộc",
+     "first_seq": 1929,
+     "n": 1
+    },
+    {
+     "place": "rời đi",
+     "first_seq": 1947,
+     "n": 1
+    }
+   ],
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1953,
+    "kind": "bi_huy",
+    "form": "hóa thân bị Bảo Hoa diệt",
+    "desc": "Ba hóa thân Huyết Quang bị Bảo Hoa truy diệt (bản thể không ở đây)."
+   }
+  ]
+ }
+}

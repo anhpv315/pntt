@@ -1,0 +1,157 @@
+{
+ "id": "c00047",
+ "related_ids": [],
+ "note": "Vương Thiền (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  146,
+  147,
+  148,
+  169,
+  170,
+  227,
+  246,
+  251,
+  254,
+  257,
+  258,
+  259,
+  329,
+  331,
+  355,
+  356,
+  359,
+  665,
+  667,
+  668,
+  674,
+  680,
+  682,
+  683,
+  684,
+  770,
+  771,
+  772,
+  790,
+  794,
+  802,
+  804,
+  1124,
+  1153,
+  1154
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiếu chủ Quỷ Linh môn",
+    "first_seq": 254
+   },
+   {
+    "name": "Thiếu môn chủ",
+    "first_seq": 254
+   },
+   {
+    "name": "Vương Thiền",
+    "first_seq": 254
+   },
+   {
+    "name": "Vương mỗ",
+    "first_seq": 254
+   },
+   {
+    "name": "Thiếu chủ Quỷ Linh Môn",
+    "first_seq": 665
+   },
+   {
+    "name": "Thiếu môn chủ Quỷ Linh Môn",
+    "first_seq": 665
+   },
+   {
+    "name": "Vương Thiên",
+    "first_seq": 670
+   },
+   {
+    "name": "Thiền nhi",
+    "first_seq": 677
+   },
+   {
+    "name": "Thiển nhi",
+    "first_seq": 684
+   },
+   {
+    "name": "khuyển tử",
+    "first_seq": 770
+   },
+   {
+    "name": "Vương sư thúc",
+    "first_seq": 1124
+   },
+   {
+    "name": "Vương Thiền sư điệt",
+    "first_seq": 1153
+   },
+   {
+    "name": "Vương Thiền tiểu tử",
+    "first_seq": 1154
+   },
+   {
+    "name": "Vương sư điệt",
+    "first_seq": 1154
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 257
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 665
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 355,
+    "value": "Quỷ Linh môn (thiếu chủ)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "bên trong Trụy Ma Cốc (truyền tống trước cùng Yến Như Yên và",
+     "first_seq": 772,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

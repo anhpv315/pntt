@@ -1,0 +1,64 @@
+{
+ "id": "i00020",
+ "related_ids": [],
+ "note": "Bát Linh Xích (17 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  996,
+  997,
+  998,
+  1004,
+  1029,
+  1033,
+  1073,
+  1074,
+  1076,
+  1080,
+  1150,
+  1175,
+  1179,
+  1187,
+  1188,
+  1197,
+  1207,
+  1208
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bát Linh Xích",
+    "first_seq": 996
+   },
+   {
+    "name": "Bát Linh xích",
+    "first_seq": 1033
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "biến mất",
+     "first_seq": 1008,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

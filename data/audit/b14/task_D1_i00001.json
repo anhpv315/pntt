@@ -1,0 +1,193 @@
+{
+ "id": "i00001",
+ "related_ids": [],
+ "note": "Thanh Trúc Phong Vân Kiếm (93 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  146,
+  2442
+ ],
+ "summary_mentions": [
+  238,
+  392,
+  404,
+  405,
+  408,
+  491,
+  505,
+  530,
+  599,
+  671,
+  751,
+  785,
+  817,
+  1003,
+  1033,
+  1074,
+  1075,
+  1130,
+  1171,
+  1324,
+  1327,
+  1343,
+  1430,
+  1431,
+  1450,
+  1468,
+  1565,
+  1632,
+  1640,
+  1665,
+  1668,
+  1913,
+  2034,
+  2137,
+  2171,
+  2281
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh trúc phong vân kiếm",
+    "first_seq": 238
+   },
+   {
+    "name": "Thanh Trúc Phong Vân Kiếm",
+    "first_seq": 404
+   },
+   {
+    "name": "Thanh Trúc Phong Vân kiếm",
+    "first_seq": 429
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "chôn trong Thanh La Sa Mạc",
+     "first_seq": 1211,
+     "n": 1
+    },
+    {
+     "place": "trong miệng Hàn Lập",
+     "first_seq": 1301,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "nhập cơ thể Hàn Lập",
+     "first_seq": 1468,
+     "n": 1
+    },
+    {
+     "place": "Hàn Lập thu cất lại, không dùng thử nữa",
+     "first_seq": 1632,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "thu vào thể nội Hàn Lập",
+     "first_seq": 2281,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 430,
+    "kind": "hu_hai",
+    "form": "Thanh Trúc Phong Vân Kiếm (tổn linh tính)",
+    "desc": "Hai thanh kiếm bị Huyền Âm ma khí của yêu hổ làm tổn thương linh tính."
+   },
+   {
+    "seq": 602,
+    "kind": "khi_linh",
+    "form": "Thanh Trúc Phong Vân Kiếm (khí linh Ngân Nguyệt)",
+    "desc": "Ngân Nguyệt nhập vào pháp bảo làm khí linh."
+   },
+   {
+    "seq": 1033,
+    "kind": "khoi_phuc",
+    "form": "Thanh Trúc Phong Vân Kiếm (sạch ma khí)",
+    "desc": "Hàn Lập tế luyện lại hai thanh bị Cổ Ma ma hóa, luyện hết ma khí, kim quang trở lại."
+   },
+   {
+    "seq": 1320,
+    "kind": "hu_hai",
+    "form": "Thanh Trúc Phong Vân Kiếm (hơn chục thanh tổn linh tính)",
+    "desc": "Hơn mười thanh bị tự bạo lan tới, tổn thương linh tính."
+   },
+   {
+    "seq": 1327,
+    "kind": "khoi_phuc",
+    "form": "Thanh Trúc Phong Vân Kiếm (đã tu bổ)",
+    "desc": "Hàn Lập luyện chế từng thanh, khôi phục linh tính."
+   },
+   {
+    "seq": 1661,
+    "kind": "hu_hai",
+    "form": "Thanh Trúc Phong Vân Kiếm (vỡ vụn)",
+    "desc": "Mấy chục khẩu phi kiếm bị khí lãng của tiểu chung làm vỡ vụn thành hư ảo."
+   },
+   {
+    "seq": 2281,
+    "kind": "khoi_phuc",
+    "form": "Thanh Trúc Phong Vân Kiếm (xanh nhạt sáng ngời)",
+    "desc": "Hàn Lập tẩy sạch vết máu bằng hồ quang điện, kiếm trở lại sáng ngời."
+   }
+  ]
+ }
+}

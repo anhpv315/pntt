@@ -1,0 +1,71 @@
+{
+ "id": "i00031",
+ "related_ids": [],
+ "note": "Ngọc Như Ý (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  471,
+  472,
+  474,
+  486,
+  545,
+  561,
+  592,
+  596,
+  597,
+  599,
+  602,
+  842,
+  943,
+  966,
+  975
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngọc như ý",
+    "first_seq": 471
+   },
+   {
+    "name": "Ngọc Như ý",
+    "first_seq": 486
+   },
+   {
+    "name": "Ngọc Như Ý",
+    "first_seq": 545
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "túi trữ vật",
+     "first_seq": 474,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

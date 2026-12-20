@@ -1,0 +1,96 @@
+{
+ "id": "c00074",
+ "related_ids": [],
+ "note": "Thiên Tinh Song Thánh (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  401,
+  408,
+  1089,
+  1090,
+  1091,
+  1093,
+  1112,
+  1113,
+  1114,
+  1115,
+  1159,
+  1164
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên tinh song thánh",
+    "first_seq": 402
+   },
+   {
+    "name": "Thiên Tinh song thánh",
+    "first_seq": 445
+   },
+   {
+    "name": "Thiên Tinh Song Thánh",
+    "first_seq": 1084
+   },
+   {
+    "name": "Song Thánh",
+    "first_seq": 1111
+   },
+   {
+    "name": "hai vị Thánh Tôn Tinh Cung",
+    "first_seq": 1111
+   },
+   {
+    "name": "hai vị cung chủ",
+    "first_seq": 1111
+   },
+   {
+    "name": "Lăng Khiếu Phong",
+    "first_seq": 1114
+   },
+   {
+    "name": "Thánh Tôn",
+    "first_seq": 1114
+   },
+   {
+    "name": "gia phụ mẫu",
+    "first_seq": 1160
+   },
+   {
+    "name": "hai vị lão cung chủ",
+    "first_seq": 1160
+   },
+   {
+    "name": "lệnh tôn",
+    "first_seq": 1160
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

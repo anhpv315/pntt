@@ -1,0 +1,214 @@
+{
+ "id": "c00007",
+ "items": [
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1702,
+   "reveal": 1702,
+   "title": "Dò Ma giới bằng Tinh bàn",
+   "desc": "Mạc Giản Ly, nhân vật lớn của Thánh đảo, mạo hiểm dùng Tinh bàn vào Chân Ma giới, phát hiện Cổ Ma chuẩn bị đại chiến và xâm nhập Linh giới.",
+   "place": "Chân Ma giới",
+   "quote": "mà ngay cả Mạc Giản Ly đại nhân cũng đích thân dùng Tinh bàn mạo hiểm tiến nhập Chân Ma giới một chuyến",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1729,
+   "reveal": 1729,
+   "title": "Bị thương sau chuyến dò Ma giới",
+   "desc": "Diệp Dĩnh kể Mạc tiền bối bị thương; bà tổ của Diệp gia từng là ký danh đệ tử của ông.",
+   "place": "Linh giới",
+   "quote": "Mạc Giản Ly tiền bối bị thương à ?",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1933,
+   "reveal": 1933,
+   "title": "Giao nhiệm vụ bắt Hoàng lương thạch linh",
+   "desc": "Mạc đại nhân ở Thánh đảo giao nhiệm vụ bắt thạch linh vì tinh thạch trong người nó dùng chống ma kiếp.",
+   "place": "Thánh đảo",
+   "quote": "tinh thạch trong cơ thể thạch linh là một vật trọng yếu để nhân tộc chúng ta dùng đối phó với ma kiếp",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1962,
+   "reveal": 1962,
+   "title": "Đi tìm Đại Thừa kỳ các tộc khác",
+   "desc": "Rời Thánh đảo đi tìm Đại Thừa kỳ các tộc cùng bàn đối sách ma kiếp.",
+   "place": "Thánh đảo",
+   "quote": "lúc trước khi Mạc Giản Ly đại nhân rời Thánh đảo đã từng nói muốn đi tìm Đại Thừa kỳ mấy tộc khác",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2144,
+   "reveal": 2144,
+   "title": "Gặp Hàn Lập ở thành Mộc Miên",
+   "desc": "Ngao Khiếu giới thiệu lão tiền bối Nhân tộc tóc bạc Mạc Giản Ly cho Hàn Lập; ông mời uống Tiên Diệp Tửu trong động phủ.",
+   "place": "Mộc Miên thành",
+   "quote": "chính là lão tiền bối của Nhân tộc các ngươi đó",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2147,
+   "reveal": 2147,
+   "title": "Bàn kế đối phó Ma tộc, giao trận nhãn",
+   "desc": "Cùng Ngao Khiếu bàn kế đánh Ma tộc, nhờ Hàn Lập giữ một trong ba trận nhãn Mộc giới đại trận; liên quân xuất phát từ Mộc Miên.",
+   "place": "Mộc Miên thành",
+   "quote": "Ngao Khiếu lão tổ cùng Mạc Giản Ly bắt đầu thương lượng biện pháp cụ thể để đối phó với đại chiến ma tộc",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2165,
+   "reveal": 2165,
+   "title": "Mộc giới đại trận chôn Ma tộc",
+   "desc": "Mộc tộc kích nổ đại trận, Ma tộc bị chôn vùi; Hàn Lập báo bế quan với Mạc Giản Ly và Ngao Khiếu.",
+   "place": "gần thành Mộc Miên",
+   "quote": "Hai tháng sau, lơ lửng trong không trung phía trên một đỉnh núi gần với thành Mộc Miên, Hàn Lập đang nói chuyện gì đó với Mạc Giản Ly",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2246,
+   "reveal": 2246,
+   "title": "Hội ngộ Hàn Lập ở Thánh Đảo",
+   "desc": "Hai tu sĩ Đại Thừa Ngao Khiếu và Mạc Giản Ly đón Hàn Lập trở về Linh giới sau nửa năm.",
+   "place": "Thánh Đảo",
+   "quote": "Họ đúng là lão tổ Ngao Khiếu cùng Mạc Giản Ly.",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 2246,
+   "reveal": 2246,
+   "title": "Đại Thừa kỳ Nhân tộc",
+   "desc": "Được xếp vào hàng tu sĩ Đại Thừa của Nhân tộc, ngang Ngao Khiếu; trước đó đã được gọi là Đại Thừa.",
+   "place": "Thánh Đảo",
+   "quote": "Hàn Lập cũng chẳng khách sao, hắn nhón lấy một trái mơ rồi ngồi đối diện với hai tu sỹ Đại Thừa.",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2247,
+   "reveal": 2247,
+   "title": "Tiết lộ Tam Thanh Lôi Tiêu Phù",
+   "desc": "Mạc Giản Ly nói ra bảo vật ngăn lôi kiếp Đại Thừa nằm ở Linh tộc, mở đường chuyến đi Linh tộc.",
+   "place": "Thánh Đảo",
+   "quote": "Mạc Giản Ly bỗng nhiên mở miệng nói ra tên gọi của bảo vật kia",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2254,
+   "reveal": 2254,
+   "title": "Cùng Hàn Lập lên đường tới Linh tộc",
+   "desc": "Hồi phục, cùng nhóm Hàn Lập đi chiến thuyền tới Linh tộc, vượt Bạo Phong Hải.",
+   "place": "Bạo Phong Hải",
+   "quote": "Ngoài ra còn có thêm Mạc Giản Ly cùng vị lão tổ Hoa Thạc của Yêu tộc nữa.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2258,
+   "reveal": 2258,
+   "title": "Phát uy áp ở núi Phục Linh",
+   "desc": "Cùng Hàn Lập lẻn vào núi Phục Linh, bị Linh tộc phát hiện, bị trói rồi phát uy áp; sau đó gặp Linh Vương ở Tử Khí Đường.",
+   "place": "Phục Linh Sơn",
+   "quote": "Nhưng vẻ mặt của Mạc Giản Ly vẫn lạnh băng giống như không nghe thấy gì",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2260,
+   "reveal": 2260,
+   "title": "Đàm phán Quang Âm Ti với Linh Vương",
+   "desc": "Linh Vương đòi Quang Âm Ti luyện từ tinh hạch Tu La Thù để đổi Lôi Tiêu Phù; Mạc Giản Ly giải thích cho Hàn Lập.",
+   "place": "Tử Khí Đường",
+   "quote": "Linh đạo hữu, rốt cuộc ngươi muốn bọn ta làm chuyện gì?",
+   "conf": "med"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2264,
+   "reveal": 2264,
+   "title": "Vào Tiểu Tu La giới",
+   "desc": "Cùng Hàn Lập và hai Huyết Nhiên qua truyền tống trận núi Phục Linh vào Tiểu Tu La giới.",
+   "place": "Tiểu Tu La giới",
+   "quote": "Hàn Lập, Mạc giản ly cùng với hai gã Huyết Nhiên đang đứng ngay trước một cái pháp trận thật lớn",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2271,
+   "reveal": 2271,
+   "title": "Bị Xa Khấp Tử truy đuổi, Hàn Lập cứu",
+   "desc": "Bị quái vật Xa Khấp Tử truy đuổi lúc lạc nhóm, Hàn Lập dùng Ích Tà thần lôi cứu.",
+   "place": "Tiểu Tu La giới",
+   "quote": "Đây đúng là vị Đại Thừa của Nhân tộc - Mạc Giản Ly.",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2272,
+   "reveal": 2272,
+   "title": "Liên minh bốn Đại Thừa",
+   "desc": "Cùng Hàn Lập, Huyết Nhiên, Hắc Lân hợp tác tìm Tu La Thù lấy tinh hạch.",
+   "place": "Tiểu Tu La giới",
+   "quote": "Ta vốn là truy tìm tung tích của Tu La Thù",
+   "conf": "low"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2285,
+   "reveal": 2285,
+   "title": "Khốn bốn Tu La Thù trưởng thành",
+   "desc": "Dùng pháp trận tạm thời khốn bốn Tu La Thù trưởng thành, trở về chật vật.",
+   "place": "Tiểu Tu La giới",
+   "quote": "Bốn kẻ Tu La Thù trưởng thành kia đã bị ta bố trí tỉ mỉ một pháp trận tạm thời khốn trụ.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2294,
+   "reveal": 2294,
+   "title": "Hội hợp Hàn Lập, đổi Lôi Tiêu Phù",
+   "desc": "Hàn Lập rời Tiểu Tu La giới, hội hợp ông; cả nhóm tới Phục Linh Sơn đổi Tam Thanh Lôi Tiêu Phù.",
+   "place": "Phục Linh Sơn",
+   "quote": "Hàn hiền đệ, ngươi cũng đã trở về an toàn",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2395,
+   "reveal": 2395,
+   "title": "Gặp lại Hàn Lập bàn đối sách Chân Tiên",
+   "desc": "Ông tu luyện gần Thiên Uyên thành, đón Hàn Lập và cùng bàn dùng mồi nhử đối phó nguy cơ Chân Tiên.",
+   "place": "Thiên Uyên thành",
+   "quote": "báo tin cho Mạc Giản Ly vốn đang tu luyện ở gần Thiên Uyên thành",
+   "conf": "med"
+  }
+ ]
+}

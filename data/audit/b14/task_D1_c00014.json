@@ -1,0 +1,195 @@
+{
+ "id": "c00014",
+ "related_ids": [],
+ "note": "Băng Phách tiên tử (25 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1048,
+  1053,
+  1059,
+  1078,
+  1082,
+  1270,
+  1679,
+  1701,
+  1704,
+  1706,
+  1707,
+  1710,
+  1763,
+  1772,
+  1931,
+  2201,
+  2292,
+  2328,
+  2351,
+  2353,
+  2356,
+  2357,
+  2358,
+  2359,
+  2360,
+  2362,
+  2363,
+  2364,
+  2395
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Băng Phách tiên tử",
+    "first_seq": 1052
+   },
+   {
+    "name": "Băng Phách Tiên Tử",
+    "first_seq": 1059
+   },
+   {
+    "name": "Băng Phách tiền bối",
+    "first_seq": 1679
+   },
+   {
+    "name": "Băng Phách đạo hữu",
+    "first_seq": 1679
+   },
+   {
+    "name": "Băng Phách Tiên tử",
+    "first_seq": 1694
+   },
+   {
+    "name": "Băng Phách tổ tiên",
+    "first_seq": 1704
+   },
+   {
+    "name": "tổ tiên",
+    "first_seq": 1704
+   },
+   {
+    "name": "Băng Phách tiên tổ",
+    "first_seq": 1707
+   },
+   {
+    "name": "bản tôn",
+    "first_seq": 1707
+   },
+   {
+    "name": "băng phách",
+    "first_seq": 1931
+   },
+   {
+    "name": "băng phách tổ tiên",
+    "first_seq": 1931
+   },
+   {
+    "name": "Băng Phách",
+    "first_seq": 2181
+   },
+   {
+    "name": "Huyền Hồn Băng Phách",
+    "first_seq": 2199
+   },
+   {
+    "name": "nữ tử áo vàng",
+    "first_seq": 2356
+   },
+   {
+    "name": "Băng phách tiên tử",
+    "first_seq": 2434
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1705
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2356
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Hoang Dã Thế Giới",
+     "first_seq": 1705,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "đã rời đi bằng truyền tống pháp trận ở điện phủ",
+     "first_seq": 2353,
+     "n": 1
+    },
+    {
+     "place": "bị nhốt trong trung khu Thiên Đỉnh Cung",
+     "first_seq": 2356,
+     "n": 1
+    },
+    {
+     "place": "cửa ngoài bên bia lớn",
+     "first_seq": 2358,
+     "n": 1
+    },
+    {
+     "place": "tìm nơi bí ẩn gần đó tu luyện vài năm",
+     "first_seq": 2364,
+     "n": 1
+    },
+    {
+     "place": "ở lại Huyết Thiên đại lục thêm vài năm",
+     "first_seq": 2395,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2363,
+    "kind": "dung_hop",
+    "form": "Băng Phách (thu hồi hóa thân, phong ấn nửa trí nhớ)",
+    "desc": "Băng Phách thu hồi hóa thân Huyết Linh, chỉ hấp thụ tin quan trọng và phong ấn hơn nửa trí nhớ."
+   }
+  ]
+ }
+}

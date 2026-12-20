@@ -5,6 +5,7 @@ Khác B13 (chỉ biến đổi lâu dài): B14 dựng các mốc đời — ki�
 `pre` = trước truyện) và chương TIẾT LỘ (`reveal`, để chống spoiler).
 
   python tools/pha2_b14_life.py tasks   -> data/audit/b14/task_*.json (đợt thử: Hàn Lập 4 phần, Ngân Nguyệt, Phệ Kim Trùng)
+  python tools/pha2_b14_life.py tier D1 [list|N] -> task_D1_<id>.json (D1 >=20 lô | D2 10-19 | D3 5-9 | D4 2-4; N = chỉ N đối tượng đầu)
   python tools/pha2_b14_life.py load    -> kiểm tra data/audit/b14/result_*.json, nạp bảng life_events
 
 Gợi ý trong task (dựng từ DB, có thể sai, subagent phải đối chiếu văn bản): tên gọi + chương đầu, cảnh giới đáng tin,
@@ -41,7 +42,7 @@ def connect():
     return con
 
 
-def tasks():
+def tasks(entries=None):
     con = connect()
     arcs = {r['ord']: dict(r) for r in con.execute("SELECT * FROM arcs")}
     arc_seq = defaultdict(list)
@@ -53,7 +54,7 @@ def tasks():
         for r in con.execute("SELECT * FROM transforms ORDER BY seq"):
             b13[r['subj_id']].append({'seq': r['seq'], 'kind': r['kind'], 'form': r['form'], 'desc': r['descr']})
     os.makedirs(OUT, exist_ok=True)
-    for fname, sid, rel, ords, note in PILOT:
+    for fname, sid, rel, ords, note in (entries or PILOT):
         ids = [sid] + rel
         seqs = sorted(s for o in ords for s in arc_seq[o])
         lo, hi = seqs[0], seqs[-1]
@@ -99,6 +100,33 @@ def tasks():
         with open(os.path.join(OUT, fname), 'w', encoding='utf-8') as f:
             json.dump(task, f, ensure_ascii=False, indent=1)
         print(fname, sid, note, 'seq', lo, '-', hi, '| tóm tắt nhắc:', len(mention), '| tên:', len(names))
+
+
+def tier_entries(tier):
+    """Danh sách đối tượng theo nhóm số lô nhắc tên (user chốt 2026-12-20: làm đầy đủ, nhắc nhiều làm trước).
+    D1 >=20 lô | D2 10-19 | D3 5-9 | D4 2-4. Bỏ đối tượng đã có life_events. Chỉ tính nhân vật (web_char) và
+    thực thể item/creature không generic. Mỗi đối tượng 1 task, các arc giao với [first_ro, last_ro] của đối tượng."""
+    lo, hi = {'D1': (20, 10 ** 6), 'D2': (10, 19), 'D3': (5, 9), 'D4': (2, 4)}[tier]
+    con = connect()
+    done = {r[0] for r in con.execute("SELECT DISTINCT subj_id FROM life_events")} | \
+        {os.path.basename(p)[7:-5] for p in glob.glob(os.path.join(OUT, 'result_*.json'))}
+    arc_rng = {}
+    for r in con.execute("SELECT a.ord, min(c.read_order) a, max(c.read_order) b FROM chapters c JOIN arcs a ON a.id=c.arc_id GROUP BY a.ord"):
+        arc_rng[r['ord']] = (r['a'], r['b'])
+    cand = []
+    for r in con.execute("SELECT w.id, w.name, c.first_ro, c.last_ro, (SELECT count(DISTINCT batch) FROM character_mentions m "
+                         "WHERE m.char_id=w.id) nb FROM web_char w JOIN characters c ON c.id=w.id"):
+        cand.append((r['id'], r['name'], r['first_ro'], r['last_ro'], r['nb']))
+    for r in con.execute("SELECT id, name, first_ro, last_ro, n_batches nb FROM entities WHERE etype IN ('item','creature') "
+                         "AND coalesce(flags,'') NOT LIKE '%generic%'"):
+        cand.append((r['id'], r['name'], r['first_ro'], r['last_ro'], r['nb'] or 0))
+    out = []
+    for sid, name, f, l, nb in sorted(cand, key=lambda x: -x[4]):
+        if sid in done or not (lo <= nb <= hi) or sid == 'c00001':
+            continue
+        ords = [o for o, (a, b) in sorted(arc_rng.items()) if (f or 0) <= b and (l or 10 ** 9) >= a] or list(arc_rng)
+        out.append((f'task_{tier}_{sid}.json', sid, [], ords, f'{name} ({nb} lô): từ chương đầu đến cuối của đối tượng'))
+    return out
 
 
 def load():
@@ -167,6 +195,14 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'tasks':
         tasks()
+    elif cmd == 'tier':
+        ents = tier_entries(sys.argv[2])
+        if len(sys.argv) > 3 and sys.argv[3] == 'list':
+            for e in ents: print(e[1], e[4])
+            print(len(ents), 'đối tượng')
+        else:
+            n = int(sys.argv[3]) if len(sys.argv) > 3 else None
+            tasks(ents[:n] if n else ents)
     elif cmd == 'load':
         load()
     else:

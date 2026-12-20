@@ -1,0 +1,322 @@
+[
+ {
+  "key": "manh khanh, canh tay trang treo nhu ngoc, mai toc loa xoa tren tran",
+  "parts": [
+   {
+    "t": "mảnh khảnh",
+    "a": "dang",
+    "k": "base"
+   },
+   {
+    "t": "cánh tay trắng trẻo như ngọc",
+    "a": "da",
+    "k": "base"
+   },
+   {
+    "t": "mái tóc lòa xòa trên trán",
+    "a": "toc",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khuon mat min mang, doi mat sang",
+  "parts": [
+   {
+    "t": "khuôn mặt mịn màng",
+    "a": "mat",
+    "k": "base"
+   },
+   {
+    "t": "đôi mắt sáng",
+    "a": "mat2",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi bi thuong nang: ca sa kim sac rach vai mieng lon, nhieu dau tay huyet sac sau nua thuoc",
+  "parts": [
+   {
+    "t": "khi bị thương nặng: cà sa kim sắc rách vài miếng lớn",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "khi bị thương nặng: nhiều dấu tay huyết sắc sâu nửa thước",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi bi bat ngo danh bai ma vat: mat xanh le",
+  "parts": [
+   {
+    "t": "khi bị bất ngờ đánh bại ma vật: mặt xanh lè",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "guong mat (hai than huyet bao) bi huyet quang che day, khong thay ve mat",
+  "parts": [
+   {
+    "t": "gương mặt (hai thân huyết bào) bị huyết quang che đậy, không thấy vẻ mặt",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "doi chan tran, buoc ra trong doan bach diem quy di",
+  "parts": [
+   {
+    "t": "đôi chân trần",
+    "a": "khac",
+    "k": "base"
+   },
+   {
+    "t": "bước ra trong đoàn bạch diễm quỷ dị",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "dai han xau xi mac hac bao",
+  "parts": [
+   {
+    "t": "đại hán",
+    "a": "dang",
+    "k": "base"
+   },
+   {
+    "t": "xấu xí",
+    "a": "mat",
+    "k": "base"
+   },
+   {
+    "t": "mặc hắc bào",
+    "a": "y",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "nguyen hinh la bach tho, moi bien thanh nhan hinh chua lau",
+  "parts": [
+   {
+    "t": "nguyên hình là bạch thỏ",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "mới biến thành nhân hình chưa lâu",
+    "a": "dang",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "phap tuong bac mo ho: co gai thanh tu mac ngan giap, vo so canh tay nhu phat quan am nghin tay nghin mat",
+  "parts": [
+   {
+    "t": "pháp tướng bạc mơ hồ: cô gái thanh tú",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "pháp tướng: mặc ngân giáp",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "pháp tướng: vô số cánh tay như Phật Quan Âm nghìn tay nghìn mắt",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "ba tam phu dan tren nguoi, linh quang chot am chot minh",
+  "parts": [
+   {
+    "t": "ba tấm phù dán trên người",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "linh quang chợt ám chợt minh",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "deo vong khac xa van tren canh tay, phong hao quang mau hong",
+  "parts": [
+   {
+    "t": "đeo vòng khắc xà văn trên cánh tay",
+    "a": "y",
+    "k": "base"
+   },
+   {
+    "t": "phóng hào quang màu hồng",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "sau khi dot pha: trang han tu si khoang ba muoi tuoi, dien mao hao hao nhu truoc, nhu tre lai hon muoi tuoi",
+  "parts": [
+   {
+    "t": "sau khi đột phá: tráng hán tu sĩ khoảng ba mươi tuổi",
+    "a": "dang",
+    "k": "change"
+   },
+   {
+    "t": "diện mạo hao hao như trước",
+    "a": "mat",
+    "k": "change"
+   },
+   {
+    "t": "như trẻ lại hơn mười tuổi",
+    "a": "dang",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "trong anh mat an tieu ky hinh hoa sen luc an luc hien; than toa huong nhan nhat nhu dan huong, giong mui thuoc",
+  "parts": [
+   {
+    "t": "trong ánh mắt ẩn tiêu ký hình hoa sen lúc ẩn lúc hiện",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "thân tỏa hương nhàn nhạt như đàn hương, giống mùi thuốc",
+    "a": "khi",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi mat nua thien nua ac, tuong mao ba muoi may tuoi",
+  "parts": [
+   {
+    "t": "đôi mắt nửa thiện nửa ác",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "tướng mạo ba mươi mấy tuổi",
+    "a": "dang",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "sau khi ket dan va dung dinh nhan dan: dung mao mai khoang muoi sau muoi bay",
+  "parts": [
+   {
+    "t": "sau khi kết đan và dùng định nhan đan: dung mạo mãi khoảng mười sáu mười bảy",
+    "a": "mat",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "cung trang thieu phu, hang mi dung dung",
+  "parts": [
+   {
+    "t": "thiếu phụ",
+    "a": "dang",
+    "k": "base"
+   },
+   {
+    "t": "cung trang",
+    "a": "y",
+    "k": "base"
+   },
+   {
+    "t": "hàng mi dựng đứng",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "mac ao den, khi tuc uy nghiem",
+  "parts": [
+   {
+    "t": "mặc áo đen",
+    "a": "y",
+    "k": "base"
+   },
+   {
+    "t": "khí tức uy nghiêm",
+    "a": "khi",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi ra tay, lung sinh them hai canh tay, hac quang thiem dong",
+  "parts": [
+   {
+    "t": "khi ra tay, lưng sinh thêm hai cánh tay",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi ra tay: hắc quang thiểm động",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "doi mat kep tren cai mui nhon",
+  "parts": [
+   {
+    "t": "đôi mắt kép",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "mũi nhọn",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "guong mat xinh dep, than the mem mai",
+  "parts": [
+   {
+    "t": "gương mặt xinh đẹp",
+    "a": "mat",
+    "k": "base"
+   },
+   {
+    "t": "thân thể mềm mại",
+    "a": "dang",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "co the hoa than thanh ky lan mau xanh",
+  "parts": [
+   {
+    "t": "có thể hoá thân thành Kỳ lân màu xanh",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ }
+]

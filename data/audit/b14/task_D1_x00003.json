@@ -1,0 +1,186 @@
+{
+ "id": "x00003",
+ "related_ids": [],
+ "note": "Báo Lân Thú (34 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1259,
+  1312,
+  1313,
+  1384,
+  1385,
+  1386,
+  1388,
+  1389,
+  1441,
+  1458,
+  1478,
+  1484,
+  1510,
+  1624,
+  1663,
+  1677,
+  1690,
+  1709,
+  1942,
+  1967,
+  1968,
+  1977,
+  1978,
+  1993,
+  1995,
+  2032,
+  2073,
+  2096,
+  2098,
+  2123,
+  2124
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Báo Lân Thú",
+    "first_seq": 1259
+   },
+   {
+    "name": "báo lân thú",
+    "first_seq": 1312
+   },
+   {
+    "name": "Báo lân thú",
+    "first_seq": 1484
+   },
+   {
+    "name": "Báo Lân thú",
+    "first_seq": 1539
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "thú thất trong động phủ Hàn Lập",
+     "first_seq": 1263,
+     "n": 1
+    },
+    {
+     "place": "vòng tay trữ vật của Hàn Lập",
+     "first_seq": 1266,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "trữ vật trạc của Hàn Lập (ngủ hồi sức)",
+     "first_seq": 1389,
+     "n": 1
+    },
+    {
+     "place": "Linh Thú Hoàn của Hàn Lập",
+     "first_seq": 1445,
+     "n": 1
+    },
+    {
+     "place": "đi diệt Ô La nhân bên ngoài",
+     "first_seq": 1484,
+     "n": 1
+    },
+    {
+     "place": "vào hắc hoàn",
+     "first_seq": 1513,
+     "n": 1
+    },
+    {
+     "place": "để lại động phủ cùng nguyên thần thứ hai",
+     "first_seq": 1599,
+     "n": 1
+    },
+    {
+     "place": "linh thú hoàn",
+     "first_seq": 1624,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "tuần tra quanh Húc Nhật Phong",
+     "first_seq": 1690,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "đi đuổi Kim Hồ ma tôn",
+     "first_seq": 2032,
+     "n": 1
+    },
+    {
+     "place": "nhập vào thân thể Hàn Lập",
+     "first_seq": 2033,
+     "n": 1
+    },
+    {
+     "place": "trong Tẩy Linh Trì",
+     "first_seq": 2098,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Thánh Đảo bế quan",
+     "first_seq": 2267,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1389,
+    "kind": "tien_hoa",
+    "form": "Báo Lân thú (vệt vàng, đồng tử bạc)",
+    "desc": "Tiến giai trong bạch quang, hư ảnh kim kỳ lân hiện ra; thân thêm vệt vàng, đồng tử thành màu bạc."
+   },
+   {
+    "seq": 1663,
+    "kind": "tien_hoa",
+    "form": "Báo Lân thú (thêm hắc văn)",
+    "desc": "Nuốt yêu đan ám thú ngủ say, tỉnh dậy thêm hắc văn trên người, khí tức nguy hiểm hơn."
+   },
+   {
+    "seq": 1978,
+    "kind": "hoa_hinh",
+    "form": "Báo Lân thú hoá hình người",
+    "desc": "Đã hoá hình, nói chuyện với Hàn Lập, sang mật thất bên cạnh tu luyện."
+   }
+  ]
+ }
+}

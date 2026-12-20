@@ -1,0 +1,150 @@
+{
+ "id": "c00064",
+ "related_ids": [],
+ "note": "Điền Cầm Nhi (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1093,
+  1094,
+  1095,
+  1124,
+  1125,
+  1127,
+  1128,
+  1130,
+  1146,
+  1158,
+  1202,
+  1203,
+  1205,
+  1207,
+  2436
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "khô gầy thiếu nữ",
+    "first_seq": 1089
+   },
+   {
+    "name": "nữ tử Luyện Khí kỳ",
+    "first_seq": 1089
+   },
+   {
+    "name": "Điền Cầm Nhi",
+    "first_seq": 1089
+   },
+   {
+    "name": "Cầm nhi",
+    "first_seq": 1095
+   },
+   {
+    "name": "Đường Cầm Nhi",
+    "first_seq": 1095
+   },
+   {
+    "name": "nha đầu",
+    "first_seq": 1123
+   },
+   {
+    "name": "tiểu sư muội",
+    "first_seq": 1123
+   },
+   {
+    "name": "Cầm Nhi",
+    "first_seq": 1125
+   },
+   {
+    "name": "Điền Cầm nhi",
+    "first_seq": 1130
+   },
+   {
+    "name": "Điền sư điệt",
+    "first_seq": 1130
+   },
+   {
+    "name": "Tiểu sư muội",
+    "first_seq": 1144
+   },
+   {
+    "name": "Điền sư muội",
+    "first_seq": 1144
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 1090
+   },
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 1158
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1167
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1128,
+    "value": "nguyện chính thức bái sư Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "động phủ mới ở Tử Mẫu Phong",
+     "first_seq": 1130,
+     "n": 1
+    },
+    {
+     "place": "tiểu đảo không gian tiết điểm",
+     "first_seq": 1202,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

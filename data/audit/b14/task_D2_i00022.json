@@ -1,0 +1,83 @@
+{
+ "id": "i00022",
+ "related_ids": [],
+ "note": "Nghê Thường Thảo (16 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  346,
+  1358
+ ],
+ "summary_mentions": [
+  389,
+  391,
+  392,
+  508,
+  509,
+  515,
+  897,
+  898
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nghê Thường Thảo",
+    "first_seq": 389
+   },
+   {
+    "name": "Nghê thường thảo",
+    "first_seq": 527
+   },
+   {
+    "name": "Nghê Thường thảo",
+    "first_seq": 847
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "trồng ở trung tâm trận pháp trên vùng san hô đỏ để dụ yêu th",
+     "first_seq": 509,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "cây san hô trong rừng đào (mồi dụ yêu)",
+     "first_seq": 897,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 515,
+    "kind": "khac",
+    "form": "mất tác dụng với tam sắc",
+    "desc": "Không còn tăng sinh sản của tam sắc Phệ Kim Trùng đã tiến hóa."
+   }
+  ]
+ }
+}

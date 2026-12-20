@@ -1,0 +1,53 @@
+{
+ "id": "i00052",
+ "related_ids": [],
+ "note": "Kim Cương Tráo (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  873,
+  874,
+  875,
+  886,
+  981,
+  987,
+  1033,
+  1187
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "kim cương tráo",
+    "first_seq": 873
+   },
+   {
+    "name": "Kim Cương tráo",
+    "first_seq": 886
+   },
+   {
+    "name": "Kim Cương Tráo",
+    "first_seq": 981
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1019,
+    "kind": "bi_huy",
+    "form": "vỡ tan",
+    "desc": "Kim Cương Tráo biến thành quầng sáng rồi vỡ giòn tan."
+   }
+  ]
+ }
+}

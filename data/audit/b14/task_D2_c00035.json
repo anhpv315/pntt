@@ -1,0 +1,145 @@
+{
+ "id": "c00035",
+ "related_ids": [],
+ "note": "Ngân Quang tiên tử (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1806,
+  1876,
+  1881,
+  1882,
+  1883,
+  1884,
+  1885,
+  1886,
+  1887,
+  1888,
+  1891,
+  1892,
+  1895,
+  1903,
+  1904,
+  1906,
+  1915,
+  1972,
+  1986,
+  2186
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Quang tiên tử",
+    "first_seq": 1702
+   },
+   {
+    "name": "Ngân Quang đạo hữu",
+    "first_seq": 1702
+   },
+   {
+    "name": "nữ tử mang mặt nạ bạc",
+    "first_seq": 1702
+   },
+   {
+    "name": "Bạch y nữ tử mang mặt nạ",
+    "first_seq": 1876
+   },
+   {
+    "name": "Ngân Quang Tiên Tử",
+    "first_seq": 1882
+   },
+   {
+    "name": "Ngân quang muội muội",
+    "first_seq": 1895
+   },
+   {
+    "name": "Ngân quang tiên tử",
+    "first_seq": 1895
+   },
+   {
+    "name": "Ngân tiên tử",
+    "first_seq": 1895
+   },
+   {
+    "name": "Ngân đạo hữu",
+    "first_seq": 1986
+   },
+   {
+    "name": "nữ tử đeo mặt nạ bạc",
+    "first_seq": 2185
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1806
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1702,
+    "value": "Trưởng lão hội Thiên Uyên thành (Yêu tộc)"
+   },
+   {
+    "seq": 1806,
+    "value": "Ngân Lang Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đi đến Ỷ Thiên Thành",
+     "first_seq": 1881,
+     "n": 1
+    },
+    {
+     "place": "động quật truyền tống trận dưới lòng đất",
+     "first_seq": 1882,
+     "n": 1
+    },
+    {
+     "place": "tới gần Ỷ Thiên thành cùng Hàn Lập",
+     "first_seq": 1892,
+     "n": 1
+    },
+    {
+     "place": "vào Ỷ Thiên thành",
+     "first_seq": 1896,
+     "n": 1
+    },
+    {
+     "place": "đã trở về Thiên Uyên thành",
+     "first_seq": 1972,
+     "n": 1
+    },
+    {
+     "place": "đại điện tầng cao nhất thạch tháp của Hàn Lập",
+     "first_seq": 1986,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

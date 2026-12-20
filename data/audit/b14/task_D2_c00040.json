@@ -1,0 +1,159 @@
+{
+ "id": "c00040",
+ "related_ids": [],
+ "note": "Hứa tiên tử (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1267,
+  1269,
+  1270,
+  1271,
+  1272,
+  1688,
+  1694,
+  1698,
+  1701,
+  1702,
+  1703,
+  1930,
+  1931,
+  2172,
+  2173,
+  2179,
+  2181,
+  2195,
+  2199
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hứa tiên tử",
+    "first_seq": 1266
+   },
+   {
+    "name": "Hứa nữ tu",
+    "first_seq": 1270
+   },
+   {
+    "name": "Hứa nữ tử",
+    "first_seq": 1270
+   },
+   {
+    "name": "Hứa đạo hữu",
+    "first_seq": 1270
+   },
+   {
+    "name": "lam sam nữ tử",
+    "first_seq": 1698
+   },
+   {
+    "name": "Hứa Thiên Vũ",
+    "first_seq": 1702
+   },
+   {
+    "name": "Thiên Vũ tiên tử",
+    "first_seq": 1702
+   },
+   {
+    "name": "Thiên Vũ đạo hữu",
+    "first_seq": 1702
+   },
+   {
+    "name": "Vũ nhi",
+    "first_seq": 1702
+   },
+   {
+    "name": "Đại Tiểu Thư",
+    "first_seq": 1702
+   },
+   {
+    "name": "Hứa cô cô",
+    "first_seq": 1930
+   },
+   {
+    "name": "Hứa thiên vũ",
+    "first_seq": 1930
+   },
+   {
+    "name": "Hữa đạo hữu",
+    "first_seq": 2199
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1270
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1688
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1688,
+    "value": "Hắc Vệ (dẫn dắt tiểu đội)"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Phong Lâm thành",
+     "first_seq": 1703,
+     "n": 1
+    },
+    {
+     "place": "Hứa gia",
+     "first_seq": 1704,
+     "n": 1
+    },
+    {
+     "place": "căn nhà cổ hoang phế của Hứa gia",
+     "first_seq": 1930,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "động phủ của Hàn Lập",
+     "first_seq": 2181,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

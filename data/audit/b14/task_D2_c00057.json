@@ -1,0 +1,149 @@
+{
+ "id": "c00057",
+ "related_ids": [],
+ "note": "Hắc Ngạc (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1359,
+  2442
+ ],
+ "summary_mentions": [
+  1360,
+  1366,
+  1375,
+  1473,
+  1558,
+  1590,
+  1592,
+  1673,
+  1674,
+  1699,
+  1749,
+  1760,
+  1761,
+  1805,
+  1876,
+  1895,
+  1905,
+  1910,
+  1915,
+  1917,
+  1918,
+  1951,
+  1952,
+  1953,
+  1971,
+  2000,
+  2007,
+  2008,
+  2011,
+  2012,
+  2047,
+  2054,
+  2057,
+  2078,
+  2080,
+  2089,
+  2100,
+  2105,
+  2106,
+  2107,
+  2129,
+  2187,
+  2211,
+  2240,
+  2342,
+  2364,
+  2365
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Uyên ngạc",
+    "first_seq": 1592
+   },
+   {
+    "name": "Hắc ngạc",
+    "first_seq": 1592
+   },
+   {
+    "name": "tiểu ma ngạc",
+    "first_seq": 1592
+   },
+   {
+    "name": "đại hán xấu xí",
+    "first_seq": 1592
+   },
+   {
+    "name": "đầu ma ngạc",
+    "first_seq": 1592
+   },
+   {
+    "name": "Hắc Ngạc",
+    "first_seq": 1951
+   },
+   {
+    "name": "hắc bào đại hán xấu xí",
+    "first_seq": 1951
+   },
+   {
+    "name": "nam tử xấu xí",
+    "first_seq": 1951
+   },
+   {
+    "name": "đại hán",
+    "first_seq": 1953
+   },
+   {
+    "name": "hắc giáp đại hán",
+    "first_seq": 2007
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2012,
+    "value": "thuộc hạ của Bảo Hoa"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [
+    {
+     "place": "Thánh giới",
+     "first_seq": 2011,
+     "n": 1
+    },
+    {
+     "place": "trong tay áo Bảo Hoa dưới dạng cá sấu nhỏ",
+     "first_seq": 2107,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

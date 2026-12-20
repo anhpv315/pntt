@@ -1,0 +1,105 @@
+{
+ "id": "c00075",
+ "related_ids": [],
+ "note": "Thanh Dịch cư sĩ (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  346,
+  361,
+  387,
+  427,
+  442,
+  445,
+  452,
+  453,
+  455,
+  473,
+  487,
+  493,
+  540,
+  549,
+  554,
+  558,
+  568,
+  569,
+  574,
+  575
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nam Hạc đảo Thanh huynh",
+    "first_seq": 424
+   },
+   {
+    "name": "Thanh Dịch cư sĩ",
+    "first_seq": 424
+   },
+   {
+    "name": "Thanh huynh",
+    "first_seq": 424
+   },
+   {
+    "name": "nho sinh lão giả",
+    "first_seq": 424
+   },
+   {
+    "name": "lão giả áo xanh",
+    "first_seq": 433
+   },
+   {
+    "name": "Thanh lão quái",
+    "first_seq": 442
+   },
+   {
+    "name": "Thanh mỗ",
+    "first_seq": 442
+   },
+   {
+    "name": "Thanh đạo hữu",
+    "first_seq": 442
+   },
+   {
+    "name": "Nho sam lão giả",
+    "first_seq": 452
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 452
+   },
+   {
+    "name": "lão giả nho sam",
+    "first_seq": 460
+   },
+   {
+    "name": "Thanh Dịch Cư Sĩ",
+    "first_seq": 558
+   },
+   {
+    "name": "Thanh Dịch lão quỷ",
+    "first_seq": 558
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 424
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

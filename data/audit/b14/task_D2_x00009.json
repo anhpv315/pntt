@@ -1,0 +1,86 @@
+{
+ "id": "x00009",
+ "related_ids": [],
+ "note": "Ngũ Tử Đồng Tâm Ma (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [
+  947,
+  966,
+  984,
+  985,
+  987,
+  1033,
+  1034,
+  1063,
+  1078,
+  1160,
+  1175,
+  1187,
+  1192,
+  1306,
+  1916
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ tử đồng tâm ma",
+    "first_seq": 976
+   },
+   {
+    "name": "ngũ tử đồng tâm ma",
+    "first_seq": 1033
+   },
+   {
+    "name": "Ngũ Tử Đồng Tâm Ma",
+    "first_seq": 1063
+   },
+   {
+    "name": "Ngũ Tử Đồng Tâm ma",
+    "first_seq": 1916
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "cất trong bình đen dán phù",
+     "first_seq": 1034,
+     "n": 1
+    },
+    {
+     "place": "Hắc sắc Ngọc Bình",
+     "first_seq": 1069,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

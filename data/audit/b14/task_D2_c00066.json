@@ -1,0 +1,100 @@
+{
+ "id": "c00066",
+ "related_ids": [],
+ "note": "Lục Túc (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1381,
+  1396,
+  1398,
+  1407,
+  1412,
+  1413,
+  1414,
+  1415,
+  1416,
+  1421,
+  1422,
+  1423,
+  1424,
+  1425,
+  1426,
+  1427,
+  1428,
+  1434,
+  1442,
+  1443,
+  1455,
+  1456
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Túc",
+    "first_seq": 1380
+   },
+   {
+    "name": "Lục Tức",
+    "first_seq": 1380
+   },
+   {
+    "name": "Lục Túc huynh",
+    "first_seq": 1396
+   },
+   {
+    "name": "Lục Túc đạo hữu",
+    "first_seq": 1396
+   },
+   {
+    "name": "thần bí nhân đầu đội áo choàng đen",
+    "first_seq": 1396
+   },
+   {
+    "name": "Lục Túc đại nhân",
+    "first_seq": 1419
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1398
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1423,
+    "value": "xuất thân Phù Du tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "vào thông đạo lam",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "hoang nguyên bạch cốt cùng huyết bào nhân, mỹ phụ đầu bạc",
+     "first_seq": 1442,
+     "n": 1
+    },
+    {
+     "place": "ma phần (cùng Địa Huyết, mỹ phụ đi lấy ma khí)",
+     "first_seq": 1443,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

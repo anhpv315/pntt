@@ -1,0 +1,115 @@
+{
+ "id": "c00062",
+ "related_ids": [],
+ "note": "Tống sư điệt (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  607,
+  723,
+  725,
+  726,
+  735,
+  762,
+  821,
+  1129,
+  1130,
+  1131,
+  1132,
+  1145,
+  1167
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tống sư điệt",
+    "first_seq": 721
+   },
+   {
+    "name": "Tống tiền bối",
+    "first_seq": 721
+   },
+   {
+    "name": "Tống tỷ tỷ",
+    "first_seq": 721
+   },
+   {
+    "name": "nữ tử họ Tống",
+    "first_seq": 721
+   },
+   {
+    "name": "Tống sư muội",
+    "first_seq": 725
+   },
+   {
+    "name": "Tống nữ tử",
+    "first_seq": 735
+   },
+   {
+    "name": "nữ tử họ Tống Bạch Phượng Phong",
+    "first_seq": 1129
+   },
+   {
+    "name": "Tống Ngọc",
+    "first_seq": 1130
+   },
+   {
+    "name": "Tống sư tỷ",
+    "first_seq": 1130
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 1130
+   },
+   {
+    "name": "Tống nữ",
+    "first_seq": 1138
+   },
+   {
+    "name": "Tống sư thúc",
+    "first_seq": 1144
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 726
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1158
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Trụy Ma Cốc",
+     "first_seq": 1129,
+     "n": 1
+    },
+    {
+     "place": "động quật bí mật trong Trụy Ma Cốc (bị giam)",
+     "first_seq": 1133,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

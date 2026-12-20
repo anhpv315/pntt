@@ -1,0 +1,340 @@
+{
+ "id": "c00013",
+ "related_ids": [],
+ "note": "Bảo Hoa (26 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1699,
+  1770,
+  1804,
+  1805,
+  1874,
+  1879,
+  1880,
+  1881,
+  1884,
+  1892,
+  1901,
+  1914,
+  1917,
+  1924,
+  1939,
+  1942,
+  1951,
+  1952,
+  1953,
+  1954,
+  1955,
+  1958,
+  1983,
+  1984,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2024,
+  2063,
+  2064,
+  2067,
+  2074,
+  2080,
+  2081,
+  2087,
+  2089,
+  2090,
+  2091,
+  2092,
+  2093,
+  2094,
+  2095,
+  2100,
+  2101,
+  2104,
+  2105,
+  2106,
+  2107,
+  2108,
+  2116,
+  2125,
+  2126,
+  2128,
+  2129,
+  2130,
+  2131,
+  2132,
+  2133,
+  2137,
+  2149,
+  2150,
+  2156,
+  2157,
+  2158,
+  2207,
+  2209,
+  2211,
+  2212,
+  2213,
+  2214,
+  2215,
+  2216,
+  2217,
+  2222,
+  2223,
+  2224,
+  2225,
+  2226,
+  2227,
+  2228,
+  2230,
+  2231,
+  2232,
+  2233,
+  2234,
+  2236,
+  2237,
+  2239,
+  2240,
+  2429
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bổn tọa",
+    "first_seq": 1773
+   },
+   {
+    "name": "Thánh tổ",
+    "first_seq": 1773
+   },
+   {
+    "name": "bạch y nữ tử (Thánh tổ)",
+    "first_seq": 1773
+   },
+   {
+    "name": "đại nhân",
+    "first_seq": 1773
+   },
+   {
+    "name": "Bảo Hoa Thánh Tổ",
+    "first_seq": 1804
+   },
+   {
+    "name": "Thánh Tổ đại nhân",
+    "first_seq": 1804
+   },
+   {
+    "name": "Thánh chủ",
+    "first_seq": 1804
+   },
+   {
+    "name": "bạch y nữ tử",
+    "first_seq": 1804
+   },
+   {
+    "name": "Bảo Hoa",
+    "first_seq": 1951
+   },
+   {
+    "name": "Bảo Hoa đại nhân",
+    "first_seq": 1951
+   },
+   {
+    "name": "nữ tử mặc váy trắng",
+    "first_seq": 1951
+   },
+   {
+    "name": "bạch bào nữ tử",
+    "first_seq": 1953
+   },
+   {
+    "name": "Bảo Hoa Thánh tổ",
+    "first_seq": 2007
+   },
+   {
+    "name": "Bảo Hoàng thánh hoa",
+    "first_seq": 2007
+   },
+   {
+    "name": "cung trang cô gái",
+    "first_seq": 2007
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 2007
+   },
+   {
+    "name": "chủ nhân (của Hắc Ngạc)",
+    "first_seq": 2012
+   },
+   {
+    "name": "Bảo Hao đại nhân",
+    "first_seq": 2063
+   },
+   {
+    "name": "Bảo Hoa thánh tổ",
+    "first_seq": 2063
+   },
+   {
+    "name": "Ma tộc thánh tổ",
+    "first_seq": 2063
+   },
+   {
+    "name": "bạch trang nữ tử",
+    "first_seq": 2089
+   },
+   {
+    "name": "nữ tử áo trắng",
+    "first_seq": 2089
+   },
+   {
+    "name": "Bảo Hoa tiền bối",
+    "first_seq": 2099
+   },
+   {
+    "name": "Bảo Hoa đạo hữu",
+    "first_seq": 2207
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 1804
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1952,
+    "value": "Thánh tổ Ma tộc (Hàn Lập suy đoán)"
+   },
+   {
+    "seq": 2089,
+    "value": "tiến nhập Thánh Giới, nhắm vào Hàn Lập; thề không ra tay với Nguyên Yểm khi chưa hồi phục pháp lực"
+   },
+   {
+    "seq": 2133,
+    "value": "về ở động phủ thuộc hạ"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "khu vực khác ở Phong Nguyên đại lục tìm linh hoa",
+     "first_seq": 1775,
+     "n": 1
+    },
+    {
+     "place": "hướng về Nhân tộc",
+     "first_seq": 1805,
+     "n": 1
+    },
+    {
+     "place": "đi về phía Nhân tộc tìm linh dược",
+     "first_seq": 1955,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "Thánh giới",
+     "first_seq": 2011,
+     "n": 2
+    },
+    {
+     "place": "rời đi cùng Chu Quả Nhi, đến chờ nơi nhóm Hàn Lập sẽ đến",
+     "first_seq": 2064,
+     "n": 1
+    },
+    {
+     "place": "rời hồ nước",
+     "first_seq": 2078,
+     "n": 1
+    },
+    {
+     "place": "có mặt tại Khổ Linh Đảo từ trước",
+     "first_seq": 2089,
+     "n": 1
+    },
+    {
+     "place": "rời đi cùng Hắc Ngạc bằng hư ảnh hoa thụ",
+     "first_seq": 2105,
+     "n": 1
+    },
+    {
+     "place": "sa mạc, bị hơn trăm Ma tộc hai sừng bao vây",
+     "first_seq": 2106,
+     "n": 1
+    },
+    {
+     "place": "Linh giới",
+     "first_seq": 2108,
+     "n": 1
+    },
+    {
+     "place": "Thánh giới (quay trở lại)",
+     "first_seq": 2126,
+     "n": 1
+    },
+    {
+     "place": "khu vực gần Lam Bộc Hồ (ẩn náu)",
+     "first_seq": 2126,
+     "n": 1
+    },
+    {
+     "place": "biến mất trong quang hà hồng, thoát khỏi trận cùng Hắc Ngạc",
+     "first_seq": 2130,
+     "n": 1
+    },
+    {
+     "place": "rời đi, không còn bên Hàn Lập",
+     "first_seq": 2132,
+     "n": 1
+    },
+    {
+     "place": "ma thuyền",
+     "first_seq": 2133,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "bay vào khe nứt",
+     "first_seq": 2217,
+     "n": 1
+    },
+    {
+     "place": "xuống vực sâu dưới đáy biển",
+     "first_seq": 2230,
+     "n": 1
+    },
+    {
+     "place": "nơi khác",
+     "first_seq": 2237,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

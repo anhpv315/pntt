@@ -1,0 +1,228 @@
+{
+ "id": "c00041",
+ "related_ids": [],
+ "note": "Diệp Dĩnh (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1225,
+  1292,
+  1293,
+  1295,
+  1299,
+  1300,
+  1302,
+  1305,
+  1307,
+  1310,
+  1311,
+  1312,
+  1313,
+  1314,
+  1315,
+  1316,
+  1317,
+  1320,
+  1321,
+  1322,
+  1552,
+  1579,
+  1728,
+  1729,
+  1730,
+  1769,
+  2002,
+  2003,
+  2004,
+  2066,
+  2067,
+  2068,
+  2070,
+  2071,
+  2072,
+  2073,
+  2074,
+  2082,
+  2084,
+  2085,
+  2086
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch bào nữ tử",
+    "first_seq": 1292
+   },
+   {
+    "name": "Bạch bào thiếu nữ",
+    "first_seq": 1292
+   },
+   {
+    "name": "Diệp Dĩnh",
+    "first_seq": 1292
+   },
+   {
+    "name": "Diệp cô nương",
+    "first_seq": 1292
+   },
+   {
+    "name": "Diệp thiếu nữ",
+    "first_seq": 1292
+   },
+   {
+    "name": "Diệp đạo hữu",
+    "first_seq": 1295
+   },
+   {
+    "name": "Tiểu tiên tử",
+    "first_seq": 1295
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 1295
+   },
+   {
+    "name": "Tiếu Sinh Sinh",
+    "first_seq": 1300
+   },
+   {
+    "name": "bạch bào thiếu nữ",
+    "first_seq": 1300
+   },
+   {
+    "name": "Bạch Bào Thiếu Nữ",
+    "first_seq": 1307
+   },
+   {
+    "name": "Diệp muội muội",
+    "first_seq": 1307
+   },
+   {
+    "name": "Diệp tiên tử",
+    "first_seq": 1307
+   },
+   {
+    "name": "cô gái áo bào trắng",
+    "first_seq": 1307
+   },
+   {
+    "name": "thiếu nữ áo bào trắng",
+    "first_seq": 1307
+   },
+   {
+    "name": "Diệp thiếu chủ",
+    "first_seq": 1312
+   },
+   {
+    "name": "thiếu chủ",
+    "first_seq": 1312
+   },
+   {
+    "name": "Dĩnh nhi",
+    "first_seq": 1728
+   },
+   {
+    "name": "tiểu Dĩnh nhi",
+    "first_seq": 1762
+   },
+   {
+    "name": "thiếu nữ vũ y",
+    "first_seq": 2002
+   },
+   {
+    "name": "vũ y thiếu nữ",
+    "first_seq": 2012
+   },
+   {
+    "name": "Diệp Tiên tử",
+    "first_seq": 2340
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1292
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1728
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1321,
+    "value": "thiếu chủ Diệp gia"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "đỉnh cồn cát giữa sa mạc, rồi hóa kim quang rời đi",
+     "first_seq": 1305,
+     "n": 1
+    },
+    {
+     "place": "cùng Diệp Sở cưỡi mộc điểu rời đi",
+     "first_seq": 1322,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "tòa điện phủ xanh biếc tầng sáu Nghênh Tiên Cung (ở cùng Liễ",
+     "first_seq": 1728,
+     "n": 1
+    },
+    {
+     "place": "thạch động mở ở sơn cốc bên kia",
+     "first_seq": 2004,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "Thổ Long Trấn",
+     "first_seq": 2067,
+     "n": 1
+    },
+    {
+     "place": "Thiết Sa lĩnh",
+     "first_seq": 2071,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

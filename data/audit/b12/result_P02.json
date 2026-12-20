@@ -1,0 +1,307 @@
+[
+ {
+  "key": "(dang thiet no) hai ban tay to lon nhu hai toa nui nho",
+  "parts": [
+   {
+    "t": "dạng Thiết Nô: hai bàn tay to lớn như hai tòa núi nhỏ",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "than the mem mai, day dan",
+  "parts": [
+   {
+    "t": "thân thể mềm mại, đầy đặn",
+    "a": "dang",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "sau khi lam thi thiep: khong con lanh lung, khuon mat yeu kieu, song mat luu dong me nguoi",
+  "parts": [
+   {
+    "t": "sau khi làm thị thiếp: không còn lạnh lùng",
+    "a": "khi",
+    "k": "change"
+   },
+   {
+    "t": "sau khi làm thị thiếp: khuôn mặt yêu kiều",
+    "a": "mat",
+    "k": "change"
+   },
+   {
+    "t": "sau khi làm thị thiếp: sóng mắt lưu động mê người",
+    "a": "mat2",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "toc den muot buong xuong vai (thanh ti tren vai)",
+  "parts": [
+   {
+    "t": "tóc đen mượt buông xuống vai (thanh ti trên vai)",
+    "a": "toc",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi mat dep, khuon mat nhu doa hoa no ro khi cuoi",
+  "parts": [
+   {
+    "t": "đôi mắt đẹp",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "khuôn mặt như đóa hoa nở rộ khi cười",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "deo ben hong (eo nho nhan) ngoc boi ho diep mau xanh biec trong suot, dai chi may tac",
+  "parts": [
+   {
+    "t": "eo nhỏ nhắn",
+    "a": "dang",
+    "k": "base"
+   },
+   {
+    "t": "đeo bên hông ngọc bội hồ điệp màu xanh biếc trong suốt, dài chỉ mấy tấc",
+    "a": "y",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "tren dau cai chau thoa",
+  "parts": [
+   {
+    "t": "trên đầu cài châu thoa",
+    "a": "y",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi mat trong treo lanh lung",
+  "parts": [
+   {
+    "t": "đôi mắt trong trẻo lạnh lùng",
+    "a": "mat2",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "toan than tan ra oanh quang mau xanh biec nhat khi buoc di",
+  "parts": [
+   {
+    "t": "toàn thân tản ra oánh quang màu xanh biếc nhạt khi bước đi",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "anh mat sac ben nhu dao kiem khi nho lai thoi oai phong",
+  "parts": [
+   {
+    "t": "khi nhớ lại thời oai phong: ánh mắt sắc bén như đao kiếm",
+    "a": "mat2",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "ban the la con cua lon; khi hien lai dang nguoi, than hinh no trong vo so dao dien quang mau bac nhanh chong khoi phuc dang ve giai doa nhan",
+  "parts": [
+   {
+    "t": "bản thể là con cua lớn",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "khi hiện lại dạng người: thân hình trong vô số đạo điện quang màu bạc nhanh chóng khôi phục dáng vẻ Giải Đọa Nhân",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi ra tay: tren nguoi toa hao quang vang sang ruc, mot quang sang vang day dac bao boc toan than",
+  "parts": [
+   {
+    "t": "khi ra tay: trên người tỏa hào quang vàng sáng rực",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi ra tay: một quầng sáng vàng dày đặc bao bọc toàn thân",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "mac truong bao khong bat mat; khi van phap, vong bao ho mau tim mo ao hien len",
+  "parts": [
+   {
+    "t": "mặc trường bào không bắt mắt",
+    "a": "y",
+    "k": "base"
+   },
+   {
+    "t": "khi vận pháp: vòng bảo hộ màu tím mờ ảo hiện lên",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi bi vay cong: toan than trong tu sac quang trao am dam sap vo, day mo hoi, sac mat tai nhot",
+  "parts": [
+   {
+    "t": "khi bị vây công: toàn thân trong tử sắc quang tráo ảm đạm sắp vỡ",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi bị vây công: đầy mồ hôi",
+    "a": "khac",
+    "k": "temp"
+   },
+   {
+    "t": "khi bị vây công: sắc mặt tái nhợt",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "than the tung la nua nguoi nua quy (cung nguyen dao), sau duoc bi thuat bien doi tro lai than nguoi thuong",
+  "parts": [
+   {
+    "t": "thân thể từng là nửa người nửa quỷ (cùng Nguyên Dao)",
+    "a": "than",
+    "k": "base"
+   },
+   {
+    "t": "sau được bí thuật biến đổi trở lại thân người thường",
+    "a": "than",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "khi ra tay: toan than phat hao quang vang kim, tren canh tay tran va khuon mat co lop vay day dac nhu dong tien",
+  "parts": [
+   {
+    "t": "khi ra tay: toàn thân phát hào quang vàng kim",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi ra tay: trên cánh tay trần và khuôn mặt có lớp vảy dày đặc như đồng tiền",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi phinh to: quan ao nua than tren bay mat, quanh than co vai vong anh sang mau bac xoay quanh",
+  "parts": [
+   {
+    "t": "khi phình to: quần áo nửa thân trên bay mất",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "khi phình to: quanh thân có vài vòng ánh sáng màu bạc xoay quanh",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "sau tran chien: rau toc quan lai, quan ao rach nat, kim lan day nguoi, ve mat hung ac du ton nhu ac than",
+  "parts": [
+   {
+    "t": "sau trận chiến: râu tóc quăn lại",
+    "a": "toc",
+    "k": "temp"
+   },
+   {
+    "t": "sau trận chiến: quần áo rách nát",
+    "a": "y",
+    "k": "temp"
+   },
+   {
+    "t": "sau trận chiến: kim lân đầy người",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "sau trận chiến: vẻ mặt hung ác dữ tợn như ác thần",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi bi ma hoa: than hinh bien doi nhu mang xa, vua nho vua dai",
+  "parts": [
+   {
+    "t": "khi bị ma hóa: thân hình biến đổi như mãng xà, vừa nhỏ vừa dài",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "dang quai vat hai dau: mot lon mot nho, mot truoc mot sau; bon tay dai qua goi; dau truoc co mang tim, tran moc sung trang dai vai tac, mat may van nhu cu",
+  "parts": [
+   {
+    "t": "dạng quái vật hai đầu: một lớn một nhỏ, một trước một sau",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "dạng quái vật: bốn tay dài quá gối",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "dạng quái vật: đầu trước có mảng tím, trán mọc sừng trắng dài vài tấc",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "dạng quái vật: mặt mày vẫn như cũ",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi bi thuong: nguyen anh thu nho hon non nua, dang ve nhu dang hap hoi",
+  "parts": [
+   {
+    "t": "khi bị thương: nguyên anh thu nhỏ hơn non nửa",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi bị thương: dáng vẻ như đang hấp hối",
+    "a": "khi",
+    "k": "temp"
+   }
+  ]
+ }
+]

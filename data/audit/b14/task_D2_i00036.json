@@ -1,0 +1,52 @@
+{
+ "id": "i00036",
+ "related_ids": [],
+ "note": "Quỷ La Phiên (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  754,
+  755,
+  908,
+  912,
+  967,
+  1166,
+  1168,
+  1174
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quỷ La Phiên",
+    "first_seq": 737
+   },
+   {
+    "name": "Quỷ la phiên",
+    "first_seq": 747
+   },
+   {
+    "name": "Quỷ La phiên",
+    "first_seq": 908
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

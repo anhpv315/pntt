@@ -1,0 +1,137 @@
+{
+ "id": "c00034",
+ "related_ids": [],
+ "note": "Vạn Thiên Minh (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  426,
+  444,
+  445,
+  453,
+  464,
+  466,
+  468,
+  469,
+  471,
+  474,
+  475,
+  1159,
+  1160
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Pháp môn môn chủ",
+    "first_seq": 426
+   },
+   {
+    "name": "Vạn Thiên Minh",
+    "first_seq": 426
+   },
+   {
+    "name": "Vạn môn chủ",
+    "first_seq": 426
+   },
+   {
+    "name": "Vạn tông chủ",
+    "first_seq": 426
+   },
+   {
+    "name": "Van lão nhi",
+    "first_seq": 460
+   },
+   {
+    "name": "môn chủ Vạn Pháp môn",
+    "first_seq": 466
+   },
+   {
+    "name": "Bổn môn chủ",
+    "first_seq": 473
+   },
+   {
+    "name": "Vạn huynh",
+    "first_seq": 1160
+   },
+   {
+    "name": "Vạn minh chủ",
+    "first_seq": 1160
+   },
+   {
+    "name": "Vạn đại chưởng môn",
+    "first_seq": 1160
+   },
+   {
+    "name": "Vạn đạo hữu",
+    "first_seq": 1160
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 426
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 426,
+    "value": "môn chủ Vạn Pháp môn"
+   },
+   {
+    "seq": 1159,
+    "value": "minh chủ Nghịch Tinh Minh"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "vào truyền tống trận cùng lão đạo và lão già gầy",
+     "first_seq": 428,
+     "n": 1
+    },
+    {
+     "place": "thông đạo tới một toà lầu",
+     "first_seq": 455,
+     "n": 1
+    },
+    {
+     "place": "trong màn hào quang thạch đài",
+     "first_seq": 464,
+     "n": 1
+    },
+    {
+     "place": "rời tế đài, đi khỏi hang",
+     "first_seq": 466,
+     "n": 1
+    },
+    {
+     "place": "quay lại tế đài cùng đồng bọn chính đạo",
+     "first_seq": 468,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

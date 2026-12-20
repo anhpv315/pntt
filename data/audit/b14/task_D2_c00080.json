@@ -1,0 +1,180 @@
+{
+ "id": "c00080",
+ "related_ids": [],
+ "note": "Tiểu Hồng (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1225,
+  1226,
+  1228,
+  1236,
+  1238,
+  1241,
+  1242,
+  1244,
+  1292,
+  1293,
+  1295,
+  1296,
+  1300,
+  1304,
+  1307,
+  1309,
+  1310,
+  1317,
+  1318,
+  1322,
+  1326,
+  1487,
+  1488,
+  1490,
+  1491,
+  1718,
+  1733,
+  1735,
+  1746,
+  1756,
+  1970,
+  1973
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chu Hồng",
+    "first_seq": 1292
+   },
+   {
+    "name": "Du Hồng",
+    "first_seq": 1292
+   },
+   {
+    "name": "Du tiên tử",
+    "first_seq": 1292
+   },
+   {
+    "name": "Hắc Phượng",
+    "first_seq": 1292
+   },
+   {
+    "name": "Hắc thiếu phụ",
+    "first_seq": 1292
+   },
+   {
+    "name": "thiếu phụ váy đen",
+    "first_seq": 1292
+   },
+   {
+    "name": "Chu tiên tử",
+    "first_seq": 1295
+   },
+   {
+    "name": "Thiếu phụ",
+    "first_seq": 1295
+   },
+   {
+    "name": "Thiếu phụ váy đen",
+    "first_seq": 1295
+   },
+   {
+    "name": "Tiểu tỷ tỷ",
+    "first_seq": 1295
+   },
+   {
+    "name": "Tiểu Hồng",
+    "first_seq": 1301
+   },
+   {
+    "name": "Tiểu tiên tử",
+    "first_seq": 1301
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 1301
+   },
+   {
+    "name": "thiếu phụ Hắc phượng tộc",
+    "first_seq": 1301
+   },
+   {
+    "name": "Du tỷ tỷ",
+    "first_seq": 1307
+   },
+   {
+    "name": "Hồng đạo hữu",
+    "first_seq": 1307
+   },
+   {
+    "name": "thiếu phụ mặc hắc bào",
+    "first_seq": 1307
+   },
+   {
+    "name": "yêu nữ",
+    "first_seq": 1318
+   },
+   {
+    "name": "Tiêu Hồng",
+    "first_seq": 1733
+   },
+   {
+    "name": "tiểu tiên tử",
+    "first_seq": 1971
+   },
+   {
+    "name": "tiểu đạo hữu",
+    "first_seq": 1971
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1292
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1292,
+    "value": "Hắc Phượng Tộc"
+   },
+   {
+    "seq": 1302,
+    "value": "Hắc phượng tộc"
+   },
+   {
+    "seq": 1317,
+    "value": "Hắc Phượng tộc (Yêu Tộc)"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Thiên Uyên thành",
+     "first_seq": 1970,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

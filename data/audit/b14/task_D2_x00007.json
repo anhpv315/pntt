@@ -1,0 +1,78 @@
+{
+ "id": "x00007",
+ "related_ids": [],
+ "note": "Thiên Phượng (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1277,
+  1293,
+  1302,
+  1315,
+  1316,
+  1317,
+  1321,
+  1322,
+  1326,
+  1557,
+  1757,
+  1943,
+  1959,
+  1976,
+  2003,
+  2066
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Phượng",
+    "first_seq": 1245
+   },
+   {
+    "name": "thiên phượng",
+    "first_seq": 1359
+   },
+   {
+    "name": "Thiên phượng",
+    "first_seq": 1959
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

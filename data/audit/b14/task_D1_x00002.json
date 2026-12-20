@@ -1,0 +1,243 @@
+{
+ "id": "x00002",
+ "related_ids": [],
+ "note": "Đề Hồn Thú (55 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  346,
+  2004
+ ],
+ "summary_mentions": [
+  429,
+  451,
+  481,
+  482,
+  537,
+  573,
+  577,
+  578,
+  580,
+  587,
+  608,
+  744,
+  747,
+  755,
+  759,
+  873,
+  874,
+  875,
+  883,
+  886,
+  950,
+  951,
+  952,
+  953,
+  955,
+  958,
+  959,
+  1037,
+  1118,
+  1187,
+  1188,
+  1264,
+  1265,
+  1266,
+  1319,
+  1325,
+  1364,
+  1379,
+  1431,
+  1433,
+  1439,
+  1441,
+  1458,
+  1462,
+  1478,
+  1479,
+  1510,
+  1512,
+  1575,
+  1578,
+  1595,
+  1597,
+  1786,
+  1787,
+  1788,
+  1789
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đề Hồn",
+    "first_seq": 429
+   },
+   {
+    "name": "Đề Hồn thú",
+    "first_seq": 431
+   },
+   {
+    "name": "Đề Hồn Thú",
+    "first_seq": 451
+   },
+   {
+    "name": "Đề hồn thú",
+    "first_seq": 608
+   },
+   {
+    "name": "đề hồn thú",
+    "first_seq": 873
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "đi theo Hàn Lập trong ống tay áo",
+     "first_seq": 573,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "linh thú thất trong động phủ",
+     "first_seq": 587,
+     "n": 1
+    },
+    {
+     "place": "Túi linh thú",
+     "first_seq": 608,
+     "n": 1
+    },
+    {
+     "place": "được Hàn Lập thả ra giữa đám đồng giáp thi",
+     "first_seq": 744,
+     "n": 1
+    },
+    {
+     "place": "túi linh thú Hàn Lập",
+     "first_seq": 747,
+     "n": 1
+    },
+    {
+     "place": "được thả ra, nuốt quỷ đầu của Quỷ la phiên",
+     "first_seq": 755,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong túi linh thú của Hàn Lập",
+     "first_seq": 1188,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Linh Thú hoàn",
+     "first_seq": 1259,
+     "n": 2
+    },
+    {
+     "place": "ở lại canh giữ bảo vật chôn dưới sa mạc",
+     "first_seq": 1211,
+     "n": 1
+    },
+    {
+     "place": "linh thú thất trong động phủ Hàn Lập",
+     "first_seq": 1264,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "linh thú hoàn",
+     "first_seq": 1595,
+     "n": 2
+    },
+    {
+     "place": "Linh Thú Hoàn của Hàn Lập",
+     "first_seq": 1445,
+     "n": 1
+    },
+    {
+     "place": "vào hắc hoàn",
+     "first_seq": 1513,
+     "n": 1
+    },
+    {
+     "place": "bên ngoài, trong mật thất",
+     "first_seq": 1596,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "sắp phải rời Linh giới",
+     "first_seq": 1788,
+     "n": 1
+    },
+    {
+     "place": "Chân Tiên Giới",
+     "first_seq": 1789,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 608,
+    "kind": "tien_hoa",
+    "form": "Đề Hồn Thú lông đen, ấn ác quỷ",
+    "desc": "Phá kén sau tiến hoá: lông đổi sang đen, mũi thêm một lỗ, lưng có đồ án ác quỷ."
+   },
+   {
+    "seq": 1264,
+    "kind": "tien_hoa",
+    "form": "kén đen (đang tiến hoá lần hai)",
+    "desc": "Nuốt Quỷ Vương cùng nhiều hung hồn, đột phá và hoá thành kén đen."
+   },
+   {
+    "seq": 1319,
+    "kind": "tien_hoa",
+    "form": "Đề Hồn Thú ác quỷ ba sừng ba mắt",
+    "desc": "Sau tiến giai, Đề Hồn Thú biến thân thành ác quỷ ba sừng, mắt thứ ba, âm khí dày đặc."
+   },
+   {
+    "seq": 1788,
+    "kind": "khi_linh",
+    "form": "Đề Hồn (khai linh trí, mất khống chế)",
+    "desc": "Sau thức tỉnh Đề Hồn khai mở linh trí, liên hệ tâm thần với Hàn Lập gần như đứt."
+   }
+  ]
+ }
+}

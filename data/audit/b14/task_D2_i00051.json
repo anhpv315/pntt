@@ -1,0 +1,64 @@
+{
+ "id": "i00051",
+ "related_ids": [],
+ "note": "Đại na di lệnh (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  266,
+  267,
+  359,
+  1081
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đại na di lệnh",
+    "first_seq": 267
+   },
+   {
+    "name": "Đại Na Di lệnh",
+    "first_seq": 359
+   },
+   {
+    "name": "đại na di lệnh",
+    "first_seq": 958
+   },
+   {
+    "name": "Đại Na Di Lệnh",
+    "first_seq": 1081
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

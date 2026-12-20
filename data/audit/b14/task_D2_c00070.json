@@ -1,0 +1,132 @@
+{
+ "id": "c00070",
+ "related_ids": [],
+ "note": "Minh Trùng Mẫu (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2146,
+  2204,
+  2206,
+  2207,
+  2209,
+  2217,
+  2218,
+  2222,
+  2223,
+  2225,
+  2226,
+  2227,
+  2228,
+  2229,
+  2231,
+  2232,
+  2233,
+  2234,
+  2235,
+  2236,
+  2238,
+  2241,
+  2338
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Trùng Mẫu",
+    "first_seq": 2222
+   },
+   {
+    "name": "bé gái",
+    "first_seq": 2222
+   },
+   {
+    "name": "con sâu chúa",
+    "first_seq": 2222
+   },
+   {
+    "name": "con sâu keo",
+    "first_seq": 2222
+   },
+   {
+    "name": "con trùng chúa",
+    "first_seq": 2222
+   },
+   {
+    "name": "đứa bé gái",
+    "first_seq": 2222
+   },
+   {
+    "name": "Minh Nhất",
+    "first_seq": 2227
+   },
+   {
+    "name": "Minh Trung Mẫu",
+    "first_seq": 2227
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 2227
+   },
+   {
+    "name": "Minh Trùng Chi Mẫu",
+    "first_seq": 2232
+   },
+   {
+    "name": "Trùng Mẫu",
+    "first_seq": 2232
+   },
+   {
+    "name": "ả",
+    "first_seq": 2232
+   },
+   {
+    "name": "sâu chúa",
+    "first_seq": 2238
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2229,
+    "value": "hợp nhất vào hài cốt Minh Trùng Mẫu"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "trong miệng hài cốt",
+     "first_seq": 2229,
+     "n": 1
+    },
+    {
+     "place": "vực sâu dưới đáy biển, đối đầu Hàn Lập, Bảo Hoa, Giải Đạo Nh",
+     "first_seq": 2231,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2227,
+    "kind": "phan_than",
+    "form": "Hóa thân bé gái (bị giết)",
+    "desc": "Hóa thân nguyên thần bé gái của Minh Trùng Mẫu bị Hàn Lập và Bảo Hoa hợp sức giết; bản thể chưa chết."
+   },
+   {
+    "seq": 2229,
+    "kind": "dung_hop",
+    "form": "Bé gái nhập vào hài cốt Minh Trùng Mẫu",
+    "desc": "Bé gái bị miệng đen dưới tinh thạch nuốt rồi chui vào miệng bộ hài cốt khổng lồ, hợp nhất."
+   }
+  ]
+ }
+}

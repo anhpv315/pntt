@@ -1,0 +1,198 @@
+{
+ "id": "c00015",
+ "related_ids": [],
+ "note": "Lũng gia lão tổ (25 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1742,
+  1743,
+  1744,
+  1756,
+  1761,
+  1762,
+  1763,
+  1764,
+  1766,
+  1767,
+  1768,
+  1769,
+  1806,
+  1807,
+  1871,
+  1882,
+  1883,
+  1903,
+  1999,
+  2000,
+  2004,
+  2007,
+  2012,
+  2018,
+  2019,
+  2020,
+  2033,
+  2060,
+  2061,
+  2070,
+  2075,
+  2079,
+  2080,
+  2082,
+  2083,
+  2084,
+  2085,
+  2086,
+  2088,
+  2118,
+  2145,
+  2211
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lũng gia lão tổ",
+    "first_seq": 1737
+   },
+   {
+    "name": "Lũng lão quái",
+    "first_seq": 1737
+   },
+   {
+    "name": "Lũng đạo hữu",
+    "first_seq": 1737
+   },
+   {
+    "name": "kim diện trung niên tu sĩ",
+    "first_seq": 1737
+   },
+   {
+    "name": "lão quái",
+    "first_seq": 1744
+   },
+   {
+    "name": "Lão tổ Lũng gia",
+    "first_seq": 1763
+   },
+   {
+    "name": "Lũng huynh",
+    "first_seq": 1763
+   },
+   {
+    "name": "Lũng mỗ",
+    "first_seq": 1763
+   },
+   {
+    "name": "lão quái Lũng",
+    "first_seq": 1763
+   },
+   {
+    "name": "Lũng Gia Lão Tổ",
+    "first_seq": 1767
+   },
+   {
+    "name": "Lũng lão ma",
+    "first_seq": 2012
+   },
+   {
+    "name": "Lũng gia lão quái",
+    "first_seq": 2032
+   },
+   {
+    "name": "Lung gia lão tổ",
+    "first_seq": 2060
+   },
+   {
+    "name": "nam tử khuôn mặt vàng nhạt",
+    "first_seq": 2074
+   },
+   {
+    "name": "Lũng lão tổ",
+    "first_seq": 2082
+   },
+   {
+    "name": "đám người Lũng gia lão tổ",
+    "first_seq": 2096
+   },
+   {
+    "name": "Lũng Gia Lão tổ",
+    "first_seq": 2128
+   },
+   {
+    "name": "nhóm người Lũng Gia Lão tổ",
+    "first_seq": 2128
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1737
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đến thạch tháp của Hàn Lập",
+     "first_seq": 1999,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "phá vây Nghĩ hải bằng độc mộc thuyền",
+     "first_seq": 2034,
+     "n": 1
+    },
+    {
+     "place": "Thánh Linh Viện, Huyễn Dạ Thành (thuê lầu các)",
+     "first_seq": 2061,
+     "n": 1
+    },
+    {
+     "place": "tách đường riêng đến Ma Nguyên Hải",
+     "first_seq": 2065,
+     "n": 1
+    },
+    {
+     "place": "sơn cốc Tẩy Linh Trì",
+     "first_seq": 2080,
+     "n": 1
+    },
+    {
+     "place": "bên cạnh Hàn Lập",
+     "first_seq": 2086,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2082,
+    "kind": "phan_than",
+    "form": "Kim Long ngũ trảo từ đỉnh đầu",
+    "desc": "Khi bị Thánh Tổ áp chế, lão tổ mở đầu lâu, thả ra một con Chân Long vàng hóa lớn tới vài chục trượng."
+   }
+  ]
+ }
+}

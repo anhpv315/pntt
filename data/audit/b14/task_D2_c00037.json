@@ -1,0 +1,148 @@
+{
+ "id": "c00037",
+ "related_ids": [],
+ "note": "Nguyên Yểm (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2078,
+  2081,
+  2082,
+  2083,
+  2084,
+  2085,
+  2086,
+  2087,
+  2088,
+  2089,
+  2092,
+  2094,
+  2100,
+  2101,
+  2104,
+  2105,
+  2149,
+  2150,
+  2206,
+  2209,
+  2239,
+  2240,
+  2293,
+  2364,
+  2365,
+  2366,
+  2393,
+  2394,
+  2427,
+  2428
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyên Yểm",
+    "first_seq": 2078
+   },
+   {
+    "name": "Nguyên Yểm thủy tổ",
+    "first_seq": 2078
+   },
+   {
+    "name": "bản thánh tổ",
+    "first_seq": 2078
+   },
+   {
+    "name": "bổn thủy tổ",
+    "first_seq": 2078
+   },
+   {
+    "name": "hắc bào thanh niên",
+    "first_seq": 2078
+   },
+   {
+    "name": "Nguyên Yểm Thánh Tổ",
+    "first_seq": 2082
+   },
+   {
+    "name": "Thánh Tổ ma tộc",
+    "first_seq": 2082
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 2082
+   },
+   {
+    "name": "Nguyên Yểm Thủy Tổ",
+    "first_seq": 2087
+   },
+   {
+    "name": "thanh niên áo đen",
+    "first_seq": 2087
+   },
+   {
+    "name": "Nguyên mỗ",
+    "first_seq": 2093
+   },
+   {
+    "name": "bản Thuỷ Tổ",
+    "first_seq": 2100
+   },
+   {
+    "name": "Nguyên Yêm",
+    "first_seq": 2105
+   },
+   {
+    "name": "Nguyên Yểm đạo hữu",
+    "first_seq": 2212
+   },
+   {
+    "name": "đám người Nguyên Yểm",
+    "first_seq": 2222
+   },
+   {
+    "name": "Nguyên huynh",
+    "first_seq": 2239
+   },
+   {
+    "name": "Nguyên đạo hữu",
+    "first_seq": 2239
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "lôi hải",
+     "first_seq": 2078,
+     "n": 1
+    },
+    {
+     "place": "sơn cốc Tẩy Linh Trì",
+     "first_seq": 2081,
+     "n": 1
+    },
+    {
+     "place": "canh giữ Khổ Linh đảo ngàn năm",
+     "first_seq": 2085,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

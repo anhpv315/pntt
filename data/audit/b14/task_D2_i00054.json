@@ -1,0 +1,62 @@
+{
+ "id": "i00054",
+ "related_ids": [],
+ "note": "Mặc Linh Thánh Thuyền (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2252,
+  2255,
+  2314,
+  2332,
+  2333,
+  2380,
+  2382,
+  2383,
+  2385,
+  2388,
+  2395
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mặc linh thánh thuyền",
+    "first_seq": 2029
+   },
+   {
+    "name": "Mặc Linh Thánh Thuyền",
+    "first_seq": 2242
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "thu lại, thay phi xa",
+     "first_seq": 2334,
+     "n": 1
+    },
+    {
+     "place": "khu cư trú của Nhân tộc, đậu trên dãy núi động phủ Thạch Tiê",
+     "first_seq": 2385,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

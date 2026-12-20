@@ -1,0 +1,46 @@
+{
+ "id": "i00044",
+ "related_ids": [],
+ "note": "Linh Chúc quả (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  724,
+  725,
+  762,
+  763,
+  798,
+  800
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Chúc quả",
+    "first_seq": 724
+   },
+   {
+    "name": "linh chúc quả",
+    "first_seq": 773
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "Trụy Ma Cốc",
+     "first_seq": 724,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

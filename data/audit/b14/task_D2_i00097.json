@@ -1,0 +1,129 @@
+{
+ "id": "i00097",
+ "related_ids": [],
+ "note": "bình nhỏ thần bí (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  22,
+  193,
+  2099,
+  2418,
+  2425,
+  2426,
+  2427,
+  2428
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bình nhỏ thần bí",
+    "first_seq": 22
+   },
+   {
+    "name": "bình nhỏ thần bí thúc dục thảo mộc",
+    "first_seq": 2099
+   },
+   {
+    "name": "Cái bình nhỏ thần bí",
+    "first_seq": 2134
+   },
+   {
+    "name": "lục bình nhỏ",
+    "first_seq": 2416
+   },
+   {
+    "name": "Chưởng Thiên Bình",
+    "first_seq": 2418
+   },
+   {
+    "name": "Chưởng Thiên bình",
+    "first_seq": 2425
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "Hàn Lập lấy ra xem xét",
+     "first_seq": 22,
+     "n": 1
+    },
+    {
+     "place": "Hàn Lập quyết định cất giấu",
+     "first_seq": 26,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [
+    {
+     "place": "chôn ở góc Bách dược viên, che bằng Tàn Phiến",
+     "first_seq": 150,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

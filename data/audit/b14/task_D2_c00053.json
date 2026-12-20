@@ -1,0 +1,84 @@
+{
+ "id": "c00053",
+ "related_ids": [],
+ "note": "Vương Thiên Cổ (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  665,
+  667,
+  668,
+  674,
+  680,
+  683,
+  684,
+  770,
+  790,
+  794,
+  802,
+  804
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhị bá",
+    "first_seq": 665
+   },
+   {
+    "name": "Vương Thiên Cổ",
+    "first_seq": 665
+   },
+   {
+    "name": "Vương huynh",
+    "first_seq": 665
+   },
+   {
+    "name": "Vương môn chủ",
+    "first_seq": 665
+   },
+   {
+    "name": "hắc bào trung niên",
+    "first_seq": 665
+   },
+   {
+    "name": "Vương đạo hữu",
+    "first_seq": 670
+   },
+   {
+    "name": "nhị bá của Vương Thiền",
+    "first_seq": 677
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 680
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 665,
+    "value": "Quỷ Linh Môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bên trong Trụy Ma Cốc (dẫn bảy tám Kết Đan tu sĩ)",
+     "first_seq": 772,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

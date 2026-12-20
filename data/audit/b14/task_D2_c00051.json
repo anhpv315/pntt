@@ -1,0 +1,191 @@
+{
+ "id": "c00051",
+ "related_ids": [],
+ "note": "Mã Lương (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2237,
+  2238,
+  2239,
+  2262,
+  2264,
+  2293,
+  2364,
+  2365,
+  2366,
+  2376,
+  2377,
+  2378,
+  2379,
+  2389,
+  2390,
+  2391,
+  2392,
+  2393,
+  2394,
+  2395,
+  2396,
+  2397,
+  2398,
+  2399,
+  2400,
+  2401,
+  2403,
+  2404,
+  2406,
+  2407,
+  2408,
+  2409,
+  2411,
+  2412,
+  2413,
+  2414,
+  2415,
+  2416,
+  2417,
+  2418,
+  2419,
+  2421,
+  2422,
+  2423,
+  2429,
+  2442
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma sư huynh",
+    "first_seq": 2264
+   },
+   {
+    "name": "Mã Lương",
+    "first_seq": 2264
+   },
+   {
+    "name": "Hung Ma",
+    "first_seq": 2378
+   },
+   {
+    "name": "hắc bào thanh niên",
+    "first_seq": 2378
+   },
+   {
+    "name": "thanh niên áo đen",
+    "first_seq": 2378
+   },
+   {
+    "name": "tên điên từ Tiên Giới",
+    "first_seq": 2378
+   },
+   {
+    "name": "Chân Tiên",
+    "first_seq": 2389
+   },
+   {
+    "name": "Tuyệt Thế Hung Ma",
+    "first_seq": 2389
+   },
+   {
+    "name": "thanh niên gầy yếu",
+    "first_seq": 2389
+   },
+   {
+    "name": "tên điên",
+    "first_seq": 2389
+   },
+   {
+    "name": "Chân tiên",
+    "first_seq": 2393
+   },
+   {
+    "name": "bổn tiên",
+    "first_seq": 2393
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 2393
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 2393
+   },
+   {
+    "name": "bổn Tiên",
+    "first_seq": 2399
+   },
+   {
+    "name": "chân tiên",
+    "first_seq": 2399
+   },
+   {
+    "name": "huyết tế hung ma",
+    "first_seq": 2399
+   },
+   {
+    "name": "Kim Sắc cự nhân",
+    "first_seq": 2411
+   },
+   {
+    "name": "Mã Lưỡng",
+    "first_seq": 2411
+   },
+   {
+    "name": "gã chân tiên",
+    "first_seq": 2411
+   },
+   {
+    "name": "tên thanh niên áo đen",
+    "first_seq": 2411
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Chân Tiên",
+    "first_seq": 2413
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Lôi Minh Đại Lục (truyền tống từ Huyết Nhân Tông)",
+     "first_seq": 2389,
+     "n": 1
+    },
+    {
+     "place": "mất tích",
+     "first_seq": 2391,
+     "n": 1
+    },
+    {
+     "place": "không gian trong tiểu bình xanh",
+     "first_seq": 2394,
+     "n": 1
+    },
+    {
+     "place": "Phong Nguyên đại lục",
+     "first_seq": 2398,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2416,
+    "kind": "khoi_phuc",
+    "form": "Huyết nhục tái sinh",
+    "desc": "Bị lửa chín màu thiêu còn khung xương, mưa xanh khiến huyết nhục mọc lại."
+   }
+  ]
+ }
+}

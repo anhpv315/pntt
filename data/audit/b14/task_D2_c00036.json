@@ -1,0 +1,137 @@
+{
+ "id": "c00036",
+ "related_ids": [],
+ "note": "Thiên Thu thánh nữ (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1736,
+  1742,
+  1743,
+  1767,
+  1768,
+  1769,
+  2005,
+  2007,
+  2012,
+  2013,
+  2061,
+  2079,
+  2080,
+  2082,
+  2195
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Thu",
+    "first_seq": 1736
+   },
+   {
+    "name": "Thiên Thu thánh nữ",
+    "first_seq": 1736
+   },
+   {
+    "name": "hoàng bào nữ tử",
+    "first_seq": 1736
+   },
+   {
+    "name": "Thánh nữ",
+    "first_seq": 1742
+   },
+   {
+    "name": "hoàng bào thiếu nữ",
+    "first_seq": 1742
+   },
+   {
+    "name": "hoàng y thiếu nữ",
+    "first_seq": 1742
+   },
+   {
+    "name": "Thiên Thu Thánh nữ",
+    "first_seq": 1767
+   },
+   {
+    "name": "Thiên Thu đạo hữu",
+    "first_seq": 1767
+   },
+   {
+    "name": "Thánh nữ Linh Tộc",
+    "first_seq": 1767
+   },
+   {
+    "name": "Thiên Thu tiên tử",
+    "first_seq": 2004
+   },
+   {
+    "name": "nữ tử áo bào vàng",
+    "first_seq": 2004
+   },
+   {
+    "name": "Thiên Thu tỷ tỷ",
+    "first_seq": 2061
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2005
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1736,
+    "value": "thánh nữ Khí Linh tộc (đến đấu giá)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Linh tộc",
+     "first_seq": 1769,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "khách điếm cuối cửa ngõ",
+     "first_seq": 2020,
+     "n": 1
+    },
+    {
+     "place": "tách đường riêng đến Ma Nguyên Hải",
+     "first_seq": 2065,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2082,
+    "kind": "nhuc_than",
+    "form": "Cổ kính (bản thể, làm trận nhãn)",
+    "desc": "Bị hắc bào thanh niên chém đôi thân và nguyên thần, thân xác hóa tro, chỉ còn bản thể cổ kính bị đem làm trận nhãn."
+   }
+  ]
+ }
+}

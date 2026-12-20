@@ -1,0 +1,181 @@
+{
+ "id": "c00065",
+ "related_ids": [],
+ "note": "Hắc Phượng Yêu Vương (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1225,
+  1228,
+  1236,
+  1238,
+  1292,
+  1304,
+  1317,
+  1318,
+  1322,
+  1326,
+  1328,
+  1329,
+  1333,
+  1334,
+  1336,
+  1718,
+  1732,
+  1733,
+  1735,
+  1746,
+  1756,
+  2178,
+  2181,
+  2182
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Phương Yêu Vương",
+    "first_seq": 1225
+   },
+   {
+    "name": "Hắc Phượng Yêu Vương",
+    "first_seq": 1225
+   },
+   {
+    "name": "Tiêu tiên tử",
+    "first_seq": 1328
+   },
+   {
+    "name": "Tiếu tiên tử",
+    "first_seq": 1328
+   },
+   {
+    "name": "nữ tu sĩ họ Tiêu",
+    "first_seq": 1328
+   },
+   {
+    "name": "nữ tử họ Tiêu",
+    "first_seq": 1328
+   },
+   {
+    "name": "Tiêu nữ tu",
+    "first_seq": 1330
+   },
+   {
+    "name": "Tiếu đạo hữu",
+    "first_seq": 1330
+   },
+   {
+    "name": "nữ tu họ Tiêu",
+    "first_seq": 1330
+   },
+   {
+    "name": "nữ tử họ Tiếu",
+    "first_seq": 1330
+   },
+   {
+    "name": "Hắc Phượng Vương",
+    "first_seq": 1718
+   },
+   {
+    "name": "Hắc Phượng đạo hữu",
+    "first_seq": 1718
+   },
+   {
+    "name": "Bổn cung",
+    "first_seq": 1732
+   },
+   {
+    "name": "Tiêu Quán",
+    "first_seq": 1732
+   },
+   {
+    "name": "hắc y phụ nhân",
+    "first_seq": 1732
+   },
+   {
+    "name": "Hắc phượng vương",
+    "first_seq": 1737
+   },
+   {
+    "name": "Hắc Phượng Yêu vương",
+    "first_seq": 1970
+   },
+   {
+    "name": "Hắc Phượng",
+    "first_seq": 2178
+   },
+   {
+    "name": "Tiêu đạo hữu",
+    "first_seq": 2178
+   },
+   {
+    "name": "Tiểu Quán",
+    "first_seq": 2178
+   },
+   {
+    "name": "Tiêu Tiên Tử",
+    "first_seq": 2182
+   },
+   {
+    "name": "phụ nhân váy đen",
+    "first_seq": 2182
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1733
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "sơn cốc xa lạ, gặp hai Dạ Xoa Vương",
+     "first_seq": 1333,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "động phủ của Hàn Lập",
+     "first_seq": 2181,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

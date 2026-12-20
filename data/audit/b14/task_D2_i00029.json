@@ -1,0 +1,60 @@
+{
+ "id": "i00029",
+ "related_ids": [],
+ "note": "Bổ Thiên Đan (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  455,
+  473,
+  474,
+  475,
+  477,
+  504,
+  621,
+  1106
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bổ Thiên đan",
+    "first_seq": 427
+   },
+   {
+    "name": "Bổ Thiên Đan",
+    "first_seq": 455
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "bay ra lơ lửng trên động khẩu",
+     "first_seq": 473,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

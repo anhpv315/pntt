@@ -1,0 +1,342 @@
+[
+ {
+  "key": "ban the (khi dich than den): ma nu mac ao giap mau xanh la",
+  "parts": [
+   {
+    "t": "khi đích thân đến: ma nữ",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "áo giáp màu xanh lá",
+    "a": "y",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "than the hien ra tung dom van tu mau den cua ma toc, chop nhay lien tuc",
+  "parts": [
+   {
+    "t": "thân thể hiện từng đốm văn tự màu đen của Ma tộc, chớp nháy liên tục",
+    "a": "than",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "trong doi mat co luc loe huyet mang mau do khung bo, roi bien mat, mat tro lai binh thuong",
+  "parts": [
+   {
+    "t": "trong mắt có lúc lóe huyết mang đỏ khủng bố rồi biến mất",
+    "a": "mat2",
+    "k": "temp"
+   },
+   {
+    "t": "mắt trở lại bình thường",
+    "a": "mat2",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "nguyen anh xuat khieu: hinh tre con tran truong cao khoang hai tac, nguoi trang non, tu quang quan quanh, tuong mao giong het van thien minh, tay cam vien chau tim trong suot",
+  "parts": [
+   {
+    "t": "Nguyên Anh xuất khiếu: hình trẻ con trần truồng cao khoảng hai tấc",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "Nguyên Anh: người trắng nõn",
+    "a": "da",
+    "k": "temp"
+   },
+   {
+    "t": "Nguyên Anh: tử quang quấn quanh",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "Nguyên Anh: tướng mạo giống hệt Vạn Thiên Minh",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "Nguyên Anh: tay cầm viên châu tím trong suốt",
+    "a": "y",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "dung nhan xinh nhu ngoc",
+  "parts": [
+   {
+    "t": "dung nhan xinh như ngọc",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi mat dep sau khoi mat na; hoi tho co mui dan huong",
+  "parts": [
+   {
+    "t": "đôi mắt đẹp sau khối mặt nạ",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "hơi thở có mùi đàn hương",
+    "a": "khi",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "dang thuot tha yeu kieu",
+  "parts": [
+   {
+    "t": "dáng thướt tha yêu kiều",
+    "a": "dang",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi hoa ma: ma khi ngut troi, khuon mat trang nhu noan ngoc hien vai vet ma van toi den, giua mi tam co vien hac chau",
+  "parts": [
+   {
+    "t": "khi hóa ma: ma khí ngút trời",
+    "a": "khi",
+    "k": "temp"
+   },
+   {
+    "t": "khi hóa ma: khuôn mặt trắng như noãn ngọc",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "khi hóa ma: vài vệt ma văn tối đen trên mặt",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi hóa ma: giữa mi tâm có viên hắc châu",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "dang thanh nien khoang do hai muoi tuoi",
+  "parts": [
+   {
+    "t": "dáng thanh niên khoảng hai mươi tuổi",
+    "a": "dang",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "trong mat co kim mang chop dong",
+  "parts": [
+   {
+    "t": "trong mắt có kim mang chớp động",
+    "a": "mat2",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi tu luyen: tren dau xoay mot vong hao quang xanh duong kinh vai thuoc, trong co hu anh nho giong nang ngoi ket quyet",
+  "parts": [
+   {
+    "t": "khi tu luyện: trên đầu xoay vòng hào quang xanh đường kính vài thước",
+    "a": "than",
+    "k": "temp"
+   },
+   {
+    "t": "khi tu luyện: trong hào quang có hư ảnh nhỏ giống nàng ngồi kết quyết",
+    "a": "than",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi bi thuong: sac mat tai nhot di thuong, truoc nguc co vet mau to nhu nam tay, nhu doa hoa nho mau huyet sac",
+  "parts": [
+   {
+    "t": "khi bị thương: sắc mặt tái nhợt dị thường",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "khi bị thương: trước ngực có vệt máu to như nắm tay như đóa hoa nhỏ màu huyết sắc",
+    "a": "khac",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "doi mat sang nhu sao, mat tuoi cuoi",
+  "parts": [
+   {
+    "t": "đôi mắt sáng như sao",
+    "a": "mat2",
+    "k": "base"
+   },
+   {
+    "t": "mặt tươi cười",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi hon me: mat nham nghien, mat phu khi den, hai dau long may co hoa van mau mau an hien theo nhip mach; sau khi tinh sac mat tai nhot di thuong",
+  "parts": [
+   {
+    "t": "khi hôn mê: mắt nhắm nghiền",
+    "a": "mat2",
+    "k": "temp"
+   },
+   {
+    "t": "khi hôn mê: mặt phủ khí đen",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "khi hôn mê: hai đầu lông mày có hoa văn màu máu ẩn hiện theo nhịp mạch",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "sau khi tỉnh sắc mặt tái nhợt dị thường",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "khi nhiem han doc (nu dong): khuon mat nho nhiu dau, co tang mau xanh bao phu, moi hoi phat tim",
+  "parts": [
+   {
+    "t": "khi nhiễm hàn độc: nữ đồng",
+    "a": "dang",
+    "k": "base"
+   },
+   {
+    "t": "khi nhiễm hàn độc: khuôn mặt nhỏ nhíu đau",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "khi nhiễm hàn độc: có tầng màu xanh bao phủ",
+    "a": "mat",
+    "k": "temp"
+   },
+   {
+    "t": "khi nhiễm hàn độc: môi hơi phát tím",
+    "a": "mat",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "hai tram nam sau: mac ngan cam y, tu nu dong thanh thieu nu duyen dang yeu kieu",
+  "parts": [
+   {
+    "t": "hai trăm năm sau: mặc ngân cẩm y",
+    "a": "y",
+    "k": "base"
+   },
+   {
+    "t": "hai trăm năm sau: từ nữ đồng thành thiếu nữ",
+    "a": "dang",
+    "k": "change"
+   },
+   {
+    "t": "hai trăm năm sau: duyên dáng yêu kiều",
+    "a": "dang",
+    "k": "change"
+   }
+  ]
+ },
+ {
+  "key": "hoa than la thieu nu tre trung, than hinh thon tha, kieu mi",
+  "parts": [
+   {
+    "t": "hóa thân thiếu nữ trẻ trung",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "hóa thân: thân hình thon thả",
+    "a": "dang",
+    "k": "temp"
+   },
+   {
+    "t": "hóa thân: kiều mị",
+    "a": "khi",
+    "k": "temp"
+   }
+  ]
+ },
+ {
+  "key": "cap mat hung ton",
+  "parts": [
+   {
+    "t": "cặp mắt hung tợn",
+    "a": "mat2",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "dung mao kieu diem, da trang trong nhu ngoc",
+  "parts": [
+   {
+    "t": "dung mạo kiều diễm",
+    "a": "mat",
+    "k": "base"
+   },
+   {
+    "t": "da trắng trong như ngọc",
+    "a": "da",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "doi moi do mong",
+  "parts": [
+   {
+    "t": "đôi môi đỏ mọng",
+    "a": "mat",
+    "k": "base"
+   }
+  ]
+ },
+ {
+  "key": "khi thay ao trang: phong tu khac, nhu doa hoa sen trang muot no ro",
+  "parts": [
+   {
+    "t": "khi thay áo trắng: phong tư khác",
+    "a": "khi",
+    "k": "temp"
+   },
+   {
+    "t": "khi thay áo trắng: như đóa hoa sen trắng muốt nở rộ",
+    "a": "khi",
+    "k": "temp"
+   },
+   {
+    "t": "khi thay áo trắng: áo trắng",
+    "a": "y",
+    "k": "temp"
+   }
+  ]
+ }
+]

@@ -1,0 +1,397 @@
+{
+ "id": "c00003",
+ "related_ids": [],
+ "note": "Nam Cung Uyển (67 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  146,
+  2442
+ ],
+ "summary_mentions": [
+  165,
+  176,
+  179,
+  196,
+  197,
+  198,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  241,
+  269,
+  270,
+  292,
+  293,
+  355,
+  357,
+  358,
+  396,
+  397,
+  459,
+  521,
+  564,
+  565,
+  566,
+  689,
+  690,
+  691,
+  692,
+  693,
+  694,
+  695,
+  696,
+  697,
+  698,
+  699,
+  700,
+  721,
+  733,
+  749,
+  770,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  813,
+  827,
+  836,
+  844,
+  967,
+  1084,
+  1091,
+  1093,
+  1128,
+  1129,
+  1130,
+  1145,
+  1147,
+  1152,
+  1156,
+  1167,
+  1198,
+  1199,
+  1205,
+  1206,
+  1207,
+  1307,
+  1309,
+  1400,
+  1452,
+  1666,
+  1669,
+  1670,
+  1675,
+  1677,
+  1687,
+  1694,
+  1698,
+  1699,
+  1744,
+  1745,
+  1746,
+  1804,
+  1805,
+  1918,
+  1951,
+  2007,
+  2044,
+  2080,
+  2081,
+  2267,
+  2268,
+  2284,
+  2330,
+  2385,
+  2387,
+  2388,
+  2389,
+  2393,
+  2395,
+  2397,
+  2401
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nam Cung Uyển",
+    "first_seq": 204
+   },
+   {
+    "name": "Nam Cung tiên tử",
+    "first_seq": 204
+   },
+   {
+    "name": "cô gái",
+    "first_seq": 204
+   },
+   {
+    "name": "sư tổ Yểm Nguyệt tông",
+    "first_seq": 204
+   },
+   {
+    "name": "Nam Cung sư thúc",
+    "first_seq": 269
+   },
+   {
+    "name": "nữ tử áo trắng che mặt",
+    "first_seq": 355
+   },
+   {
+    "name": "Nam Cung Bình",
+    "first_seq": 356
+   },
+   {
+    "name": "Nam Cung tiền bối",
+    "first_seq": 356
+   },
+   {
+    "name": "Uyển Nhi",
+    "first_seq": 691
+   },
+   {
+    "name": "Uyển nhi",
+    "first_seq": 691
+   },
+   {
+    "name": "Nam Cung cô nương",
+    "first_seq": 721
+   },
+   {
+    "name": "Nam Cung sư muội",
+    "first_seq": 721
+   },
+   {
+    "name": "Nam Cung muội tử",
+    "first_seq": 749
+   },
+   {
+    "name": "Nam Cung tỷ tỷ",
+    "first_seq": 749
+   },
+   {
+    "name": "bạch y nữ tử",
+    "first_seq": 806
+   },
+   {
+    "name": "Đại trưởng lão Yểm Nguyệt Tông",
+    "first_seq": 806
+   },
+   {
+    "name": "đệ muội",
+    "first_seq": 1128
+   },
+   {
+    "name": "ái thê",
+    "first_seq": 1400
+   },
+   {
+    "name": "Nguyệt tiên tử",
+    "first_seq": 1608
+   },
+   {
+    "name": "Nguyệt đạo hữu",
+    "first_seq": 1666
+   },
+   {
+    "name": "Nguyệt Tiên tử",
+    "first_seq": 2385
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 204
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 689
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1677
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 355,
+    "value": "Yểm Nguyệt tông"
+   },
+   {
+    "seq": 357,
+    "value": "Yểm Nguyệt Tông"
+   },
+   {
+    "seq": 689,
+    "value": "trưởng lão Yểm Nguyệt Tông"
+   },
+   {
+    "seq": 700,
+    "value": "Lạc Vân Tông (đi theo Hàn Lập)"
+   },
+   {
+    "seq": 721,
+    "value": "nghĩa muội Trình sư huynh Lạc Vân Tông"
+   },
+   {
+    "seq": 1152,
+    "value": "đạo lữ song tu của Hàn Lập"
+   },
+   {
+    "seq": 2396,
+    "value": "nữ chủ nhân Thanh Nguyên Cung"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "bên ngoài cấm địa, dẫn đội đệ tử Yểm Nguyệt tông ra trước kh",
+     "first_seq": 207,
+     "n": 1
+    },
+    {
+     "place": "Thiên nguyệt thần chu, cùng Yểm Nguyệt tông rời đi",
+     "first_seq": 208,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "về Lạc Vân Tông (đi trước)",
+     "first_seq": 700,
+     "n": 1
+    },
+    {
+     "place": "trong độc vụ của Ngụy Vô Nhai",
+     "first_seq": 813,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "băng bích cấm địa Lạc Vân Tông (bế quan tu Xá Nữ Thiên Nguyệ",
+     "first_seq": 1130,
+     "n": 1
+    },
+    {
+     "place": "động phủ riêng để tu Xá Nữ Thiên Nguyệt quyết, gần động phủ ",
+     "first_seq": 1152,
+     "n": 1
+    },
+    {
+     "place": "rời Lạc Vân Tông cùng Hàn Lập (bí mật)",
+     "first_seq": 1198,
+     "n": 1
+    },
+    {
+     "place": "tiểu đảo ở Loạn Tinh Hải",
+     "first_seq": 1199,
+     "n": 1
+    },
+    {
+     "place": "đảo Vụ hải, Ngũ Long Hải",
+     "first_seq": 1205,
+     "n": 1
+    },
+    {
+     "place": "Loạn Tinh Hải",
+     "first_seq": 1207,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "tiểu đảo gần đó khôi phục pháp lực",
+     "first_seq": 1670,
+     "n": 1
+    },
+    {
+     "place": "Phục Giao thành",
+     "first_seq": 1680,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "có thể đang lưu lạc ở Tiểu Linh Thiên",
+     "first_seq": 2253,
+     "n": 1
+    },
+    {
+     "place": "Tiểu Linh Thiên",
+     "first_seq": 2387,
+     "n": 1
+    },
+    {
+     "place": "Thanh Nguyên Cung",
+     "first_seq": 2396,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 749,
+    "kind": "bien_the",
+    "form": "nữ đồng tám tuổi, phong trong tường băng",
+    "desc": "Trúng Phong hồn chú, tự dùng hàn khí Luân hồi quyết phong ấn mình, hoá thành nữ đồng."
+   }
+  ]
+ }
+}

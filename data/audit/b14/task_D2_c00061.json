@@ -1,0 +1,112 @@
+{
+ "id": "c00061",
+ "related_ids": [],
+ "note": "Ô Sửu (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  356,
+  376,
+  399,
+  424,
+  441,
+  442,
+  462,
+  470,
+  471,
+  472,
+  475,
+  476,
+  490,
+  551,
+  665,
+  940,
+  1098
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bổn thiếu gia",
+    "first_seq": 376
+   },
+   {
+    "name": "thiếu chủ",
+    "first_seq": 376
+   },
+   {
+    "name": "thiếu đảo chủ",
+    "first_seq": 376
+   },
+   {
+    "name": "Ô Sửu",
+    "first_seq": 376
+   },
+   {
+    "name": "thiếu chủ Cực Âm đảo",
+    "first_seq": 399
+   },
+   {
+    "name": "Thiếu đảo chủ Cực Âm đảo",
+    "first_seq": 424
+   },
+   {
+    "name": "bổn thiếu chủ",
+    "first_seq": 441
+   },
+   {
+    "name": "Ô thiếu chủ",
+    "first_seq": 441
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 376
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 376,
+    "value": "Cực Âm Đảo (thiếu đảo chủ)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Thạch điện (Hư Thiên Điện)",
+     "first_seq": 454,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 399,
+    "kind": "doat_xa",
+    "form": "thân Ô Sửu (bị Cực Âm phụ thân)",
+    "desc": "Cực Âm lão tổ phụ hồn vào thân Ô Sửu, mặt biến thành lão già."
+   }
+  ]
+ }
+}

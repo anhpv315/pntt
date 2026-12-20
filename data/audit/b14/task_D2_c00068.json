@@ -1,0 +1,71 @@
+{
+ "id": "c00068",
+ "related_ids": [],
+ "note": "Đoạn Thiên Nhận (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1512,
+  1531,
+  1532,
+  1646,
+  1681,
+  1682
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "quái nhân",
+    "first_seq": 1531
+   },
+   {
+    "name": "tam trưởng lão",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoàn huynh",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoạn Thiên Nhận",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoạn mỗ",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoạn trưởng lão",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoạn đạo hữu",
+    "first_seq": 1531
+   },
+   {
+    "name": "Đoạn tiền bối",
+    "first_seq": 1608
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1531
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

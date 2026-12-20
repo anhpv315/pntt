@@ -1,0 +1,261 @@
+{
+ "id": "c00024",
+ "related_ids": [],
+ "note": "Mặc đại phu (21 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14,
+  15,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  33,
+  34,
+  40,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  60,
+  61,
+  63,
+  64,
+  67,
+  103,
+  104,
+  109,
+  113,
+  114,
+  116,
+  123,
+  228,
+  234,
+  269,
+  366,
+  650,
+  934,
+  1116,
+  1258,
+  1260,
+  1263,
+  1278,
+  1284,
+  1485,
+  1801,
+  2307
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mặc đại phu",
+    "first_seq": 10
+   },
+   {
+    "name": "Mặc Cư Nhân",
+    "first_seq": 20
+   },
+   {
+    "name": "Mặc lão",
+    "first_seq": 20
+   },
+   {
+    "name": "quỷ thủ",
+    "first_seq": 20
+   },
+   {
+    "name": "Mạc đại phu",
+    "first_seq": 30
+   },
+   {
+    "name": "Mặc lão quỷ",
+    "first_seq": 30
+   },
+   {
+    "name": "Mặc cư nhân",
+    "first_seq": 50
+   },
+   {
+    "name": "sư phụ",
+    "first_seq": 69
+   },
+   {
+    "name": "Mặc hội chủ",
+    "first_seq": 99
+   },
+   {
+    "name": "Mặc sư",
+    "first_seq": 99
+   },
+   {
+    "name": "Quỷ thủ Mặc cư nhân",
+    "first_seq": 99
+   },
+   {
+    "name": "phu quân",
+    "first_seq": 109
+   },
+   {
+    "name": "Mặc Đại Phu",
+    "first_seq": 619
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 29,
+    "value": "cung phụng Thất huyền môn"
+   },
+   {
+    "seq": 58,
+    "value": "vào Thất huyền môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "xuống núi tìm dược tài",
+     "first_seq": 15,
+     "n": 1
+    },
+    {
+     "place": "ra ngoài tìm dược tài",
+     "first_seq": 26,
+     "n": 1
+    },
+    {
+     "place": "về thần thủ cốc",
+     "first_seq": 27,
+     "n": 1
+    },
+    {
+     "place": "vào phòng, ngồi ghế",
+     "first_seq": 28,
+     "n": 1
+    },
+    {
+     "place": "ẩn danh trên núi Thất huyền môn",
+     "first_seq": 29,
+     "n": 1
+    },
+    {
+     "place": "nhà đá mới dựng sau phòng thuốc",
+     "first_seq": 54,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 43,
+    "kind": "bien_the",
+    "form": "lão già bảy mươi",
+    "desc": "Mặc đại phu già đi rõ rệt, như ông lão bảy mươi."
+   },
+   {
+    "seq": 52,
+    "kind": "bien_the",
+    "form": "mỹ nam tử ba mươi tuổi",
+    "desc": "Sau Thất quỷ phệ hồn trẻ lại thành nam tử khoảng ba mươi."
+   },
+   {
+    "seq": 56,
+    "kind": "bi_huy",
+    "form": "đã chết",
+    "desc": "Mặc đại phu chết lặng lẽ."
+   },
+   {
+    "seq": 58,
+    "kind": "bien_the",
+    "form": "lão già (già nhanh)",
+    "desc": "Âm hồn chú phát tác, mỗi ngày già bằng một năm, nhanh thành lão già."
+   }
+  ]
+ }
+}

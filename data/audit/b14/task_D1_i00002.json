@@ -1,0 +1,190 @@
+{
+ "id": "i00002",
+ "related_ids": [],
+ "note": "Hư Thiên Đỉnh (72 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  426,
+  427,
+  445,
+  446,
+  455,
+  465,
+  466,
+  467,
+  468,
+  470,
+  471,
+  473,
+  476,
+  477,
+  478,
+  485,
+  486,
+  505,
+  542,
+  621,
+  836,
+  837,
+  864,
+  865,
+  923,
+  986,
+  987,
+  990,
+  1020,
+  1021,
+  1024,
+  1028,
+  1029,
+  1040,
+  1041,
+  1048,
+  1059,
+  1060,
+  1062,
+  1078,
+  1080,
+  1081,
+  1082,
+  1083,
+  1085,
+  1087,
+  1088,
+  1089,
+  1101,
+  1105,
+  1111,
+  1115,
+  1119,
+  1120,
+  1121,
+  1144,
+  1146,
+  1175,
+  1176,
+  1187,
+  1197,
+  1203,
+  1204,
+  1205,
+  1207,
+  1248,
+  1251,
+  1260,
+  1279,
+  1321,
+  1387,
+  1401,
+  1569,
+  1584,
+  1585,
+  1648,
+  1649,
+  1651,
+  1679,
+  1711,
+  1931,
+  2199,
+  2201,
+  2339,
+  2340,
+  2343
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hư Thiên đỉnh",
+    "first_seq": 426
+   },
+   {
+    "name": "Hư Thiên Đỉnh",
+    "first_seq": 460
+   },
+   {
+    "name": "Hư thiên đỉnh",
+    "first_seq": 1318
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "cất vào túi trữ vật của Hàn Lập",
+     "first_seq": 486,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "phong ấn trong cơ thể Hàn Lập",
+     "first_seq": 837,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong cơ thể Hàn Lập, được Nguyên Anh bao phong",
+     "first_seq": 1204,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "chôn trong Thanh La Sa Mạc",
+     "first_seq": 1211,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

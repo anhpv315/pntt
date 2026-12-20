@@ -1,0 +1,85 @@
+{
+ "id": "i00018",
+ "related_ids": [],
+ "note": "Trúc cơ đan (17 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  1,
+  1207
+ ],
+ "summary_mentions": [
+  133,
+  143,
+  144,
+  145,
+  146,
+  147,
+  149,
+  154,
+  157,
+  165,
+  167,
+  168,
+  169,
+  209,
+  210,
+  211,
+  213,
+  635,
+  1127
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trúc cơ đan",
+    "first_seq": 105
+   },
+   {
+    "name": "Trúc Cơ Đan",
+    "first_seq": 143
+   },
+   {
+    "name": "Trúc Cơ đan",
+    "first_seq": 156
+   },
+   {
+    "name": "Trúc cơ đan (của Trần sư muội)",
+    "first_seq": 165
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "c00018",
+ "related_ids": [],
+ "note": "Lâm Ngân Bình (24 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  582,
+  2004
+ ],
+ "summary_mentions": [
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  813,
+  860,
+  861,
+  863,
+  864,
+  865,
+  908,
+  909,
+  910,
+  911,
+  912,
+  915,
+  917,
+  922,
+  943,
+  972,
+  975,
+  979,
+  1000,
+  1001,
+  1003,
+  1007,
+  1008,
+  1009,
+  1010,
+  1011,
+  1014,
+  1024,
+  1030,
+  1083,
+  1173,
+  1699,
+  1736,
+  1742,
+  1743,
+  1767,
+  1768,
+  1804,
+  1805,
+  1951
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Lan thánh nữ",
+    "first_seq": 718
+   },
+   {
+    "name": "Lâm đạo hữu",
+    "first_seq": 860
+   },
+   {
+    "name": "ngân bào nữ tử",
+    "first_seq": 860
+   },
+   {
+    "name": "Thiên Lan Thánh Nữ",
+    "first_seq": 884
+   },
+   {
+    "name": "Lâm Ngân Bình",
+    "first_seq": 908
+   },
+   {
+    "name": "Lâm cô nương",
+    "first_seq": 908
+   },
+   {
+    "name": "bạch y nữ tử",
+    "first_seq": 908
+   },
+   {
+    "name": "Ngân Bình",
+    "first_seq": 910
+   },
+   {
+    "name": "Thiên Lan Thánh nữ",
+    "first_seq": 922
+   },
+   {
+    "name": "nữ tử trong quầng sáng bạc",
+    "first_seq": 922
+   },
+   {
+    "name": "Lam Ngân Bình",
+    "first_seq": 943
+   },
+   {
+    "name": "thảo nguyên Thánh Nữ",
+    "first_seq": 943
+   },
+   {
+    "name": "Thánh nữ",
+    "first_seq": 975
+   },
+   {
+    "name": "thánh nữ",
+    "first_seq": 979
+   },
+   {
+    "name": "Thiên Lan đại tiên sư",
+    "first_seq": 998
+   },
+   {
+    "name": "Lâm tiên tử",
+    "first_seq": 1004
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 908
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1881,
+    "value": "Thiên Vương Tông"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "Thiên Thủy hà (truy đuổi Hàn Lập)",
+     "first_seq": 861,
+     "n": 1
+    },
+    {
+     "place": "chuẩn bị đi Đại Tấn tìm Hàn Lập đoạt lại thánh thú và đỉnh",
+     "first_seq": 865,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "bước vào Truyền Tống Trận màu đen",
+     "first_seq": 1003,
+     "n": 1
+    },
+    {
+     "place": "tầng thứ chín Trấn Ma Tháp",
+     "first_seq": 1013,
+     "n": 1
+    },
+    {
+     "place": "tầng thứ bảy Trấn Ma Tháp",
+     "first_seq": 1025,
+     "n": 1
+    },
+    {
+     "place": "về thảo nguyên (Thiên Lan Thảo Nguyên)",
+     "first_seq": 1030,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

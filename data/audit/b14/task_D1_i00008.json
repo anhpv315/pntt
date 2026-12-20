@@ -1,0 +1,107 @@
+{
+ "id": "i00008",
+ "related_ids": [],
+ "note": "Kim Lôi Trúc (28 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  346,
+  2442
+ ],
+ "summary_mentions": [
+  404,
+  406,
+  421,
+  431,
+  472,
+  479,
+  560,
+  749,
+  817,
+  841,
+  914,
+  923,
+  1453,
+  1454,
+  1460,
+  1464,
+  1467,
+  1468,
+  1535,
+  1542,
+  1543
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Lôi Trúc",
+    "first_seq": 404
+   },
+   {
+    "name": "Kim Lôi trúc",
+    "first_seq": 431
+   },
+   {
+    "name": "kim lôi trúc",
+    "first_seq": 1606
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "trên bàn trong đại sảnh dưới đất, có Tiểu tu di kim cương tr",
+     "first_seq": 791,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

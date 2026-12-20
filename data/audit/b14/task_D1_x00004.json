@@ -1,0 +1,150 @@
+{
+ "id": "x00004",
+ "related_ids": [],
+ "note": "Lục Dực Sương Công (24 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  582,
+  2442
+ ],
+ "summary_mentions": [
+  646,
+  649,
+  710,
+  760,
+  828,
+  844,
+  898,
+  932,
+  1032,
+  1043,
+  1044,
+  1119,
+  1132,
+  1139,
+  1157,
+  1158,
+  1191,
+  1192,
+  1195,
+  1197,
+  1198,
+  1230,
+  1231,
+  2182,
+  2365
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Dực Sương Công",
+    "first_seq": 646
+   },
+   {
+    "name": "lục dực sương công",
+    "first_seq": 859
+   },
+   {
+    "name": "Lục Dực Sương công",
+    "first_seq": 898
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "thả tản trong sương mù Tuyết Liên sơn canh giữ",
+     "first_seq": 1032,
+     "n": 1
+    },
+    {
+     "place": "thu hồi vào túi linh thú của Hàn Lập",
+     "first_seq": 1045,
+     "n": 1
+    },
+    {
+     "place": "thủ hộ Truyền Tống Trận ở Đại Hạp Cốc",
+     "first_seq": 1158,
+     "n": 1
+    },
+    {
+     "place": "được Hàn Lập thu lại",
+     "first_seq": 1166,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "ở lại canh giữ bảo vật chôn dưới sa mạc",
+     "first_seq": 1211,
+     "n": 1
+    },
+    {
+     "place": "bay đi xa",
+     "first_seq": 1231,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 844,
+    "kind": "tien_hoa",
+    "form": "ấu trùng đã lột xác một lần",
+    "desc": "Ấu trùng Lục Dực Sương Công lột xác một lần, mạnh hơn trước, ngừng phân chia."
+   },
+   {
+    "seq": 1157,
+    "kind": "tan_cap",
+    "form": "Lục Dực Sương Công (sáu cánh, thất cấp đại thành)",
+    "desc": "Tiến hóa đôi cánh thứ hai, đạt thất cấp yêu thú đại thành, dùng được phong tuyết chi lực."
+   },
+   {
+    "seq": 1230,
+    "kind": "dung_hop",
+    "form": "1 con Lục Dực Sương Công (gần Hóa Thần đại thành)",
+    "desc": "Mười hai con hợp thành một con thành thục, hô phong hoán vũ; chưa rõ dung hợp hay cắn nuốt."
+   }
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "id": "c00067",
+ "related_ids": [],
+ "note": "Tiêm Tiêm (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1518,
+  1519,
+  1520,
+  1521,
+  1544,
+  1545,
+  1546,
+  1548,
+  1550,
+  1552,
+  1554,
+  1555,
+  1559,
+  1560,
+  1563,
+  1571,
+  1572,
+  1573,
+  1575,
+  1576,
+  1577,
+  1578,
+  1579,
+  1583,
+  1591,
+  1599
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tiêm Tiêm",
+    "first_seq": 1518
+   },
+   {
+    "name": "nữ tử Tinh tộc",
+    "first_seq": 1518
+   },
+   {
+    "name": "thiếu nữ",
+    "first_seq": 1518
+   },
+   {
+    "name": "Tinh tộc nữ tử Tiêm Tiêm",
+    "first_seq": 1529
+   },
+   {
+    "name": "Tiêm tiên tử",
+    "first_seq": 1544
+   },
+   {
+    "name": "Tiêm đạo hữu",
+    "first_seq": 1544
+   },
+   {
+    "name": "Tinh Tộc nữ tử",
+    "first_seq": 1549
+   },
+   {
+    "name": "Tinh Tộc nữ tử Tiêm Tiêm",
+    "first_seq": 1560
+   },
+   {
+    "name": "Tinh tộc nữ tử",
+    "first_seq": 1599
+   },
+   {
+    "name": "cô gái Tinh tộc",
+    "first_seq": 1599
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 1599
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1518,
+    "value": "Tinh tộc (chủ cửa hàng điển tịch ở Vân Thành)"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "thông đạo sâu dưới đất của Chân linh chi huyệt",
+     "first_seq": 1563,
+     "n": 1
+    },
+    {
+     "place": "Rời Chân linh chi huyệt cùng Hàn Lập, về ngoại vi sơn mạch",
+     "first_seq": 1577,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

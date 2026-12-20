@@ -1,0 +1,184 @@
+{
+ "id": "c00063",
+ "related_ids": [],
+ "note": "Hàn Ly (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  921,
+  947,
+  958,
+  960,
+  992,
+  999,
+  1004,
+  1012,
+  1013,
+  1037,
+  1039,
+  1040,
+  1041,
+  1045,
+  1046,
+  1047,
+  1048,
+  1049,
+  1051,
+  1054,
+  1055,
+  1056,
+  1057,
+  1058,
+  1059,
+  1060,
+  1061,
+  1062,
+  1063,
+  1064,
+  1065,
+  1066,
+  1070,
+  1082,
+  1180,
+  1192
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Ly",
+    "first_seq": 1039
+   },
+   {
+    "name": "Hàn Ly sư huynh",
+    "first_seq": 1039
+   },
+   {
+    "name": "Hàn Ly thượng nhân",
+    "first_seq": 1039
+   },
+   {
+    "name": "Hàn thượng nhân",
+    "first_seq": 1039
+   },
+   {
+    "name": "Sư Tương",
+    "first_seq": 1039
+   },
+   {
+    "name": "Sư mỗ",
+    "first_seq": 1039
+   },
+   {
+    "name": "Sư đạo hữu",
+    "first_seq": 1039
+   },
+   {
+    "name": "đại trưởng lão",
+    "first_seq": 1039
+   },
+   {
+    "name": "Hàn Ly Thượng Nhân",
+    "first_seq": 1045
+   },
+   {
+    "name": "Thi mỗ",
+    "first_seq": 1045
+   },
+   {
+    "name": "Đại trưởng lão",
+    "first_seq": 1045
+   },
+   {
+    "name": "Hàn Ly đạo hữu",
+    "first_seq": 1049
+   },
+   {
+    "name": "Hàn sư huynh",
+    "first_seq": 1049
+   },
+   {
+    "name": "Hàn Kỳ thượng nhân",
+    "first_seq": 1054
+   },
+   {
+    "name": "Hàn Ly chân nhân",
+    "first_seq": 1059
+   },
+   {
+    "name": "Hàn Ly huynh",
+    "first_seq": 1059
+   },
+   {
+    "name": "Hàn Lệ thượng nhân",
+    "first_seq": 1059
+   },
+   {
+    "name": "sư mỗ",
+    "first_seq": 1059
+   },
+   {
+    "name": "Hàn Ly lão nhân",
+    "first_seq": 1065
+   },
+   {
+    "name": "Hàn Ly đại trưởng lão",
+    "first_seq": 1071
+   },
+   {
+    "name": "Đại Trưởng Lão",
+    "first_seq": 1071
+   },
+   {
+    "name": "Hàn Ly trưởng lão",
+    "first_seq": 1168
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1040
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1051
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Huyền Ngọc Động (đáy động)",
+     "first_seq": 1049,
+     "n": 1
+    },
+    {
+     "place": "vào trong khối Huyền Ngọc hàn khí",
+     "first_seq": 1051,
+     "n": 1
+    },
+    {
+     "place": "bình ngọc xanh biếc của Hàn Lập",
+     "first_seq": 1066,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1054,
+    "kind": "bien_the",
+    "form": "tráng hán ba mươi tuổi cao hơn trượng",
+    "desc": "Nhờ hàn diễm tẩy tủy, Hàn Ly trẻ lại thành tráng hán khoảng ba mươi tuổi, thân cao hơn trượng."
+   }
+  ]
+ }
+}

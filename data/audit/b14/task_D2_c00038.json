@@ -1,0 +1,157 @@
+{
+ "id": "c00038",
+ "related_ids": [],
+ "note": "Bạch Dao Di (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  939,
+  940,
+  941,
+  945,
+  946,
+  948,
+  949,
+  950,
+  951,
+  959,
+  961,
+  963,
+  966,
+  967,
+  974,
+  990,
+  991,
+  1036,
+  1037,
+  1038,
+  1039,
+  1041,
+  1042,
+  1043,
+  1044,
+  1045,
+  1046,
+  1050,
+  1055,
+  1073,
+  1137,
+  1138
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Dao Di",
+    "first_seq": 939
+   },
+   {
+    "name": "Dao Di",
+    "first_seq": 939
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 939
+   },
+   {
+    "name": "Bạch đạo hữu",
+    "first_seq": 940
+   },
+   {
+    "name": "thiếp thân",
+    "first_seq": 940
+   },
+   {
+    "name": "bổn cung",
+    "first_seq": 990
+   },
+   {
+    "name": "Bạch Bích Dao",
+    "first_seq": 1036
+   },
+   {
+    "name": "Bạch sư muội",
+    "first_seq": 1036
+   },
+   {
+    "name": "Bạch sư thúc",
+    "first_seq": 1036
+   },
+   {
+    "name": "Bạch tiên tử",
+    "first_seq": 1036
+   },
+   {
+    "name": "Thất muội",
+    "first_seq": 1038
+   },
+   {
+    "name": "Bạch sư tỷ",
+    "first_seq": 1137
+   },
+   {
+    "name": "Bạch sư điệt",
+    "first_seq": 1137
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 939
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 939,
+    "value": "Tiểu Cực cung (ngoại sự trưởng lão)"
+   },
+   {
+    "seq": 1036,
+    "value": "Tiểu Cực cung (trưởng lão, sư thúc)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Âm Dương Quật",
+     "first_seq": 944,
+     "n": 1
+    },
+    {
+     "place": "Côn Ngô sơn",
+     "first_seq": 959,
+     "n": 1
+    },
+    {
+     "place": "một thềm đá cùng lão giả họ Phú",
+     "first_seq": 974,
+     "n": 1
+    },
+    {
+     "place": "băng hải, cùng Hàn Lập đi tìm Huyền Băng Hoa",
+     "first_seq": 1042,
+     "n": 1
+    },
+    {
+     "place": "đi dò xét quanh Bắc Minh đảo",
+     "first_seq": 1043,
+     "n": 1
+    },
+    {
+     "place": "trốn vào cấm chế lam vụ của Hàn Lập ở khe băng",
+     "first_seq": 1044,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

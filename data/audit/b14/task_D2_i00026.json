@@ -1,0 +1,74 @@
+{
+ "id": "i00026",
+ "related_ids": [],
+ "note": "Vạn Lý Phù (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [
+  1114,
+  1157,
+  1160,
+  1181,
+  1314,
+  1431,
+  1507,
+  1521,
+  1528,
+  1544
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Lý Phù",
+    "first_seq": 1114
+   },
+   {
+    "name": "Vạn Lý phù",
+    "first_seq": 1157
+   },
+   {
+    "name": "vạn lý phù",
+    "first_seq": 1314
+   },
+   {
+    "name": "Vạn lý phù",
+    "first_seq": 1507
+   },
+   {
+    "name": "vạn lý phù (ngọc bài)",
+    "first_seq": 1521
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "c00011",
+ "related_ids": [],
+ "note": "Hải Đại Thiếu (26 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1712,
+  1713,
+  1715,
+  1719,
+  1721,
+  1723,
+  1724,
+  1727,
+  1731,
+  1737,
+  1738,
+  1739,
+  1740,
+  1772,
+  1800,
+  1801,
+  1875,
+  1880,
+  1881,
+  1969,
+  1975,
+  1984,
+  1986,
+  2188,
+  2191,
+  2249,
+  2396
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hải lão đệ",
+    "first_seq": 1712
+   },
+   {
+    "name": "Hải đại thiếu",
+    "first_seq": 1712
+   },
+   {
+    "name": "mỹ nam tử",
+    "first_seq": 1712
+   },
+   {
+    "name": "Hải Đại Thiếu",
+    "first_seq": 1713
+   },
+   {
+    "name": "Hải đạo hữu",
+    "first_seq": 1713
+   },
+   {
+    "name": "Hải Nguyệt Thiên",
+    "first_seq": 1730
+   },
+   {
+    "name": "Nguyệt Thiên",
+    "first_seq": 1730
+   },
+   {
+    "name": "sư huynh",
+    "first_seq": 1744
+   },
+   {
+    "name": "Bổn Đại Thiếu",
+    "first_seq": 1770
+   },
+   {
+    "name": "Hải sư huynh",
+    "first_seq": 1770
+   },
+   {
+    "name": "Bản Đại Thiếu",
+    "first_seq": 1800
+   },
+   {
+    "name": "Nhị sư đệ",
+    "first_seq": 1800
+   },
+   {
+    "name": "Hải sư đệ",
+    "first_seq": 1801
+   },
+   {
+    "name": "Đại Hải Thiếu",
+    "first_seq": 2188
+   },
+   {
+    "name": "tên đệ tử có Ẩn Lôi linh căn",
+    "first_seq": 2247
+   },
+   {
+    "name": "Cổ Nguyệt Thiên",
+    "first_seq": 2396
+   },
+   {
+    "name": "Hải Đại Thiểu",
+    "first_seq": 2396
+   },
+   {
+    "name": "Nguyệt thiên",
+    "first_seq": 2396
+   },
+   {
+    "name": "Hải Đại Thiêu",
+    "first_seq": 2401
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 1712
+   },
+   {
+    "realm": "Luyện thể",
+    "first_seq": 1716
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1772
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 2191
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1721,
+    "value": "theo hầu Hàn Lập, chờ thử thách để bái sư"
+   },
+   {
+    "seq": 1731,
+    "value": "đệ tử ký danh của Hàn Lập"
+   },
+   {
+    "seq": 1800,
+    "value": "thu nhận đệ tử (môn nhân)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đồng hành Hàn Lập đến Huyền Vũ cảnh dự Vạn bảo đại hội",
+     "first_seq": 1712,
+     "n": 1
+    },
+    {
+     "place": "động phủ Nhạc Hoa tiên tử",
+     "first_seq": 1717,
+     "n": 1
+    },
+    {
+     "place": "tầng năm Nghênh Tiên Cung",
+     "first_seq": 1723,
+     "n": 1
+    },
+    {
+     "place": "sẽ đi Thiên Uyên thành",
+     "first_seq": 1744,
+     "n": 1
+    },
+    {
+     "place": "Thiên Uyên thành",
+     "first_seq": 1758,
+     "n": 1
+    },
+    {
+     "place": "động phủ của Hàn Lập",
+     "first_seq": 1772,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

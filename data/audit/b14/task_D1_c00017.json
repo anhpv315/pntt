@@ -1,0 +1,192 @@
+{
+ "id": "c00017",
+ "related_ids": [],
+ "note": "Mộ Phái Linh (24 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  586,
+  603,
+  619,
+  622,
+  623,
+  624,
+  625,
+  653,
+  654,
+  663,
+  700,
+  701,
+  750,
+  760,
+  827,
+  828,
+  829,
+  1116,
+  1129,
+  1130,
+  1133,
+  1137,
+  1139,
+  1145,
+  1146,
+  1152,
+  1182,
+  1183,
+  1189,
+  1198,
+  1199
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộ Phái Linh",
+    "first_seq": 586
+   },
+   {
+    "name": "Mộ sư thúc",
+    "first_seq": 586
+   },
+   {
+    "name": "Mộ sư tỷ",
+    "first_seq": 586
+   },
+   {
+    "name": "Mộ sư muội",
+    "first_seq": 603
+   },
+   {
+    "name": "nữ tử họ Mộ",
+    "first_seq": 603
+   },
+   {
+    "name": "Mộ sư điệt",
+    "first_seq": 619
+   },
+   {
+    "name": "Mộ cô nương",
+    "first_seq": 624
+   },
+   {
+    "name": "Phái Linh",
+    "first_seq": 624
+   },
+   {
+    "name": "thị thiếp của Hàn Lập",
+    "first_seq": 700
+   },
+   {
+    "name": "Mạc đạo hữu",
+    "first_seq": 750
+   },
+   {
+    "name": "thị thiếp",
+    "first_seq": 760
+   },
+   {
+    "name": "Mộ muội muội",
+    "first_seq": 1130
+   },
+   {
+    "name": "Mộ Phái Linh sư tỷ",
+    "first_seq": 1137
+   },
+   {
+    "name": "Phái Linh muội muội",
+    "first_seq": 1152
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 586
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 829
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 624,
+    "value": "đồng ý làm thiếp Hàn Lập, hẹn ba mươi năm chưa song tu"
+   },
+   {
+    "seq": 625,
+    "value": "thiếp của Hàn Lập"
+   },
+   {
+    "seq": 653,
+    "value": "thị thiếp của Hàn Lập"
+   },
+   {
+    "seq": 828,
+    "value": "thị thiếp của Hàn Lập, giữ Tư Phong chờ hơn hai mươi năm"
+   },
+   {
+    "seq": 1129,
+    "value": "thị thiếp của Hàn Lập"
+   },
+   {
+    "seq": 1152,
+    "value": "nghĩa muội của Nam Cung Uyển"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "Tử Phong động phủ, bế quan trong thạch thất",
+     "first_seq": 627,
+     "n": 1
+    },
+    {
+     "place": "về cùng Lữ Lạc",
+     "first_seq": 667,
+     "n": 1
+    },
+    {
+     "place": "cùng Hàn Lập đi cực tây bằng Ngự Phong Xa",
+     "first_seq": 760,
+     "n": 1
+    },
+    {
+     "place": "Tư Phong",
+     "first_seq": 829,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Trụy Ma Cốc (ngoại cốc)",
+     "first_seq": 1129,
+     "n": 1
+    },
+    {
+     "place": "động quật bí mật trong Trụy Ma Cốc (bị giam)",
+     "first_seq": 1133,
+     "n": 1
+    },
+    {
+     "place": "rời Lạc Vân Tông cùng Hàn Lập (bí mật)",
+     "first_seq": 1198,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

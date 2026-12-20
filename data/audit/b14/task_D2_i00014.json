@@ -1,0 +1,80 @@
+{
+ "id": "i00014",
+ "related_ids": [],
+ "note": "Thái Nhất Hóa Thanh Phù (19 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1243,
+  1280,
+  1281,
+  1299,
+  1312,
+  1313,
+  1432,
+  1580,
+  1590,
+  1671,
+  1947,
+  2072,
+  2256,
+  2268
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thái Nhất Hóa Thanh Phù",
+    "first_seq": 1243
+   },
+   {
+    "name": "Thái nhất hóa thanh phù",
+    "first_seq": 1492
+   },
+   {
+    "name": "Thái Nhất Hoá Thanh Phù",
+    "first_seq": 1560
+   },
+   {
+    "name": "Thái Nhất Hóa Thanh phù",
+    "first_seq": 1947
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

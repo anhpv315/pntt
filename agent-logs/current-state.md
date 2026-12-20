@@ -4,13 +4,20 @@
 project: pntt
 updated: 2026-12-20
 branch: web-wiki
-task: Phiên 2026-12-20: G-071, K3 bảo mật, ngoại hình B12, menu 3 góc nhìn, Dòng đời B14 thử, tab, nhóm danh sách, chú thích cuối trang
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 xong (37), D2 xong 48/95; ngoại hình 1a/1b/2 xong
 state: PAUSED
-stopped_at: Đã deploy prod 2026-12-20 (code 2fd096f + DB có 2 mốc Ngân Nguyệt), kiểm tra prod OK
-next: user cho phép subagent đợt 1a rà ngoại hình (209 đối tượng, ~2 triệu token), rồi 1b, 2
-blocker: chờ user đồng ý chạy subagent (rule 3) và chốt đợt 2 gộp Dòng đời hay không
-changelog: agent-logs/changelogs/2026-12-20-g071-k3-bao-mat.md
+stopped_at: Tạm dừng theo yêu cầu user sau lượt D2 thứ 2; DB local có 1916 mốc (quote 1671 mốc khớp), chưa deploy
+next: Chạy tiếp D2 (còn 47: bắt đầu c00053, theo `tier D2 list`), rồi D3 (232), D4 (934); xem lại mô tả mỏng của bảo vật
+blocker: -
+changelog: agent-logs/changelogs/2026-12-20-b15-ngoai-hinh-1a.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-20 — B15 rà ngoại hình đợt 1a + kế hoạch Dòng đời đầy đủ
+- [x] Công cụ: `tools/pha2_b15_scan.py` (list/tasks), `tools/b15_prompt.md`, `tools/check_b15.py`; kết quả `data/audit/appearance/{task,out}_1a_*.json`, nạp bằng `pha2_b10_appearance.py` rồi `pha2_b12_looks.py tasks` → agent gắn nhãn (ghi `result_N01..N06`, không đè result cũ) → `load`
+- [x] Đợt 1a: 163 đối tượng, 68 có mô tả, quote 130/130 khớp; B12 +127 mô tả; DB local đã nạp (chưa deploy)
+- [x] 1b: 409 đối tượng, 201 có mô tả, quote 282/282; B12 +282 mô tả (result_M01..M12)
+- [x] 2: 210 đối tượng, 152 có thông tin mới, quote 287/287; B10 đã nạp. B12 xong sau khi hết giới hạn 5 giờ (result_P01..P14, 285 mô tả), đã nạp → Dòng đời D1 (>=20 lô, ~40) → D2 (10–19, 95) → D3 (5–9, 232) → D4 (2–4, 934); mỗi đợt chạy thử 3–5 đối tượng trước; user chốt làm Dòng đời đầy đủ, ưu tiên đối tượng nhắc nhiều
+- Lưu ý: B12 `tasks` ghi đè task_01..06 cũ (git giữ bản cũ); đặt tên result mới khác result_NN
 
 ### 🚧 2026-12-20 — G-071, K3, ngoại hình, menu, Dòng đời, tab, nhóm danh sách (đã deploy, chưa commit)
 Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái để làm tiếp:
@@ -147,3 +154,15 @@ Quy mô vào: 3.785 tên nhân vật, 1.861 địa danh, 942 thế lực, 4.521 
 
 ### ✅ 2026-11-20 — Khởi tạo agent-logs
 - Chuyển nội dung `PROGRESS.md` sang `agent-logs/` theo chuẩn trong `CLAUDE.md`.
+
+### 🚧 2026-12-20 — Dòng đời D1 (công cụ + chạy thử)
+- `tools/pha2_b14_life.py tier D1 [list|N]` dựng `task_D1_<id>.json` (D1 >=20 lô 40 đối tượng; D2 10–19, D3 5–9, D4 2–4); kết quả `result_D1_<id>.json`, nạp bằng `load` (rebuild life_events từ mọi result_*.json).
+- Thử 3: Nam Cung Uyển 31 mốc (~121k token), Đề Hồn Thú 19 mốc (~78k), Phong Lôi Sí 8 mốc (~55k, mỏng). Ước D1 đầy đủ ~3,4 triệu token.
+- Cảnh báo hints: `summary_mentions` lẫn nhân vật cùng tên khác (sư tỷ Nam Cung Uyển ở seq 770–813, Tần Tố Nhi giả dạng); agent đã tự loại, cần dặn rõ trong prompt D1.
+
+### 🚧 2026-12-20 — Dòng đời B14: D1 + nửa D2
+- [x] D1 (>=20 lô): 40 đối tượng gồm 3 thử; D2 lượt 1–2: 48 đối tượng. Kết quả `data/audit/b14/result_D1_*`, `result_D2_*`; kiểm quote bằng `tools/check_b14.py` (0 sai)
+- Cách chạy: `pha2_b14_life.py tier D2 N` tạo task_D2_*; mỗi agent Sonnet làm 2 đối tượng, 12 agent/lượt (tránh giới hạn 5 giờ); xong → `check_b14.py` → `pha2_b14_life.py load`; resume bằng cách chạy `tier D2 list` (tự bỏ đối tượng đã có result)
+- Prompt `tools/b14_prompt.md` đã thêm mục "Bổ sung (đợt D)": cảnh báo hint lẫn tên, bảo vật đọc kỹ, tránh chương trùng
+- Chương trùng không có trong DB (vd 1829–1870, 1813, 2420): dùng seq có trong bảng chapters; đã sửa tay i00012 (1848→1929)
+- Nhóm gộp "Huyền Thiên chi bảo", "Thông Thiên Linh Bảo", "Túi linh thú" là khái niệm chung, không phải 1 vật (xem G-079)

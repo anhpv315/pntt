@@ -1,0 +1,275 @@
+{
+ "id": "c00042",
+ "related_ids": [],
+ "note": "Huyết Phách (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1688,
+  1694,
+  1695,
+  1696,
+  1697,
+  1698,
+  1701,
+  1704,
+  1706,
+  1707,
+  1709,
+  1710,
+  1711,
+  1716,
+  1718,
+  1719,
+  1725,
+  1726,
+  1756,
+  1759,
+  1767,
+  1769,
+  1806,
+  1876,
+  1881,
+  1882,
+  1883,
+  1884,
+  1885,
+  1886,
+  1887,
+  1888,
+  1891,
+  1892,
+  1895,
+  1898,
+  1903,
+  1904,
+  1906,
+  1915,
+  1916,
+  1925,
+  1930,
+  1931,
+  1972,
+  1976,
+  1979,
+  1986,
+  2002,
+  2003,
+  2004,
+  2008,
+  2009,
+  2066,
+  2067,
+  2068,
+  2070,
+  2071,
+  2139,
+  2145,
+  2182,
+  2186,
+  2199,
+  2200,
+  2201,
+  2269,
+  2274,
+  2281,
+  2300,
+  2307,
+  2315,
+  2318,
+  2319,
+  2320,
+  2321,
+  2329,
+  2333,
+  2334,
+  2338,
+  2339,
+  2340,
+  2341,
+  2342,
+  2343,
+  2344,
+  2345,
+  2346,
+  2347,
+  2349,
+  2350,
+  2356,
+  2358,
+  2360,
+  2361,
+  2362,
+  2363,
+  2385,
+  2387
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cung trang nữ tử",
+    "first_seq": 1710
+   },
+   {
+    "name": "Huyết Linh",
+    "first_seq": 1710
+   },
+   {
+    "name": "Huyết hồn của Băng Phách",
+    "first_seq": 1710
+   },
+   {
+    "name": "Huyết Linh đại nhân",
+    "first_seq": 1930
+   },
+   {
+    "name": "Huyết Linh đạo hữu",
+    "first_seq": 1930
+   },
+   {
+    "name": "băng phách tiên tử huyết hồn biến thành huyết linh hóa thân",
+    "first_seq": 1930
+   },
+   {
+    "name": "bản tiên tử",
+    "first_seq": 1930
+   },
+   {
+    "name": "Huyết Hồn",
+    "first_seq": 2199
+   },
+   {
+    "name": "Huyết Hồn tiền bối",
+    "first_seq": 2199
+   },
+   {
+    "name": "Huyết Phách",
+    "first_seq": 2199
+   },
+   {
+    "name": "Huyết Phách đạo hữu",
+    "first_seq": 2300
+   },
+   {
+    "name": "Tiên Tử",
+    "first_seq": 2307
+   },
+   {
+    "name": "nữ tử áo đen",
+    "first_seq": 2307
+   },
+   {
+    "name": "Huyết đạo hữu",
+    "first_seq": 2330
+   },
+   {
+    "name": "hóa thân Huyết Linh",
+    "first_seq": 2356
+   },
+   {
+    "name": "khối hóa thân Huyết Phách",
+    "first_seq": 2356
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1711
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2308
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2300,
+    "value": "đi cùng Hàn Lập"
+   },
+   {
+    "seq": 2315,
+    "value": "khách khanh Hách Liên Thương Minh"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "ngoài thánh thành",
+     "first_seq": 1930,
+     "n": 1
+    },
+    {
+     "place": "động quật sâu dưới lòng đất",
+     "first_seq": 1931,
+     "n": 1
+    },
+    {
+     "place": "hướng về thành nhỏ nơi Hứa thiên vũ chờ",
+     "first_seq": 1931,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "mất tích",
+     "first_seq": 2181,
+     "n": 1
+    },
+    {
+     "place": "Huyết Thiên Đại Lục",
+     "first_seq": 2329,
+     "n": 1
+    },
+    {
+     "place": "thành Huyết Hạc (dự định)",
+     "first_seq": 2332,
+     "n": 1
+    },
+    {
+     "place": "sơn mạch Vạn Nguyệt",
+     "first_seq": 2334,
+     "n": 1
+    },
+    {
+     "place": "trong Thiên Đỉnh cung",
+     "first_seq": 2342,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1710,
+    "kind": "phan_than",
+    "form": "hóa thân Huyết Linh (huyết thân)",
+    "desc": "Huyết hồn của Băng Phách được Hứa gia đánh thức, ngưng tụ thành hóa thân Huyết Linh bằng huyết thân."
+   },
+   {
+    "seq": 2363,
+    "kind": "dung_hop",
+    "form": "dung nhập vào Băng Phách",
+    "desc": "Huyết Phách hóa thành chùm sáng máu dung nhập vào bản thể Băng Phách, không còn bóng dáng."
+   }
+  ]
+ }
+}

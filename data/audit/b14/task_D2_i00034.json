@@ -1,0 +1,85 @@
+{
+ "id": "i00034",
+ "related_ids": [],
+ "note": "Kiền Lam Băng Diễm (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  346,
+  2004
+ ],
+ "summary_mentions": [
+  467,
+  472,
+  626,
+  627,
+  673,
+  829,
+  835,
+  836,
+  837,
+  1040,
+  1069,
+  1077,
+  1078,
+  1082,
+  1105,
+  1190,
+  1705
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kiền Lam Băng Diễm",
+    "first_seq": 467
+   },
+   {
+    "name": "kiền lam băng diễm",
+    "first_seq": 479
+   },
+   {
+    "name": "Kiền lam băng diễm",
+    "first_seq": 853
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

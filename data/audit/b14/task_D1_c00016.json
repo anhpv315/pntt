@@ -1,0 +1,290 @@
+{
+ "id": "c00016",
+ "related_ids": [],
+ "note": "Khúc Hồn (24 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  1,
+  866
+ ],
+ "summary_mentions": [
+  50,
+  51,
+  54,
+  60,
+  62,
+  63,
+  77,
+  79,
+  80,
+  81,
+  85,
+  86,
+  88,
+  90,
+  97,
+  99,
+  101,
+  119,
+  124,
+  144,
+  145,
+  146,
+  147,
+  148,
+  150,
+  169,
+  170,
+  216,
+  330,
+  333,
+  334,
+  335,
+  336,
+  338,
+  339,
+  343,
+  344,
+  345,
+  359,
+  360,
+  368,
+  369,
+  370,
+  371,
+  372,
+  373,
+  378,
+  379,
+  380,
+  381,
+  382,
+  384,
+  385,
+  386,
+  387,
+  389,
+  390,
+  395,
+  396,
+  399,
+  401,
+  403,
+  405,
+  409,
+  415,
+  417,
+  419,
+  420,
+  477,
+  518,
+  615,
+  622,
+  643,
+  713,
+  743,
+  759
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiết Nô",
+    "first_seq": 50
+   },
+   {
+    "name": "cự hán",
+    "first_seq": 50
+   },
+   {
+    "name": "Cự hán thiết nô",
+    "first_seq": 60
+   },
+   {
+    "name": "Khúc Hồn",
+    "first_seq": 60
+   },
+   {
+    "name": "thiết nô",
+    "first_seq": 60
+   },
+   {
+    "name": "Khúc Hồn đại nhân",
+    "first_seq": 119
+   },
+   {
+    "name": "Khúc đại nhân",
+    "first_seq": 330
+   },
+   {
+    "name": "tu sĩ Ngự Linh tông",
+    "first_seq": 335
+   },
+   {
+    "name": "vị tu sĩ Ngự Linh tông",
+    "first_seq": 335
+   },
+   {
+    "name": "luyện thi",
+    "first_seq": 364
+   },
+   {
+    "name": "Khúc tiền bối",
+    "first_seq": 369
+   },
+   {
+    "name": "Khúc đạo hữu",
+    "first_seq": 369
+   },
+   {
+    "name": "sư thúc",
+    "first_seq": 369
+   },
+   {
+    "name": "sư huynh Khúc Hồn",
+    "first_seq": 409
+   },
+   {
+    "name": "Khúc sư thúc",
+    "first_seq": 432
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 333
+   },
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 334
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 339
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 334,
+    "value": "tu sĩ Linh Thú sơn (giả)"
+   },
+   {
+    "seq": 335,
+    "value": "Ngự Linh tông (Thiên Đô quốc)"
+   },
+   {
+    "seq": 370,
+    "value": "sư thúc của Hàn Lập (giả)"
+   },
+   {
+    "seq": 384,
+    "value": "có linh hoàn đỏ (thân phận hoàn) ở lâu dài Thiên Tinh Thành"
+   },
+   {
+    "seq": 419,
+    "value": "bị Tiêu Sá chiếm điều khiển, đánh lén Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "dưới chân Lạc Nhật Phong (ẩn nấp)",
+     "first_seq": 83,
+     "n": 1
+    },
+    {
+     "place": "ở lại xe ngựa ngoài thôn",
+     "first_seq": 97,
+     "n": 1
+    },
+    {
+     "place": "ở Tứ bình bang",
+     "first_seq": 124,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [
+    {
+     "place": "núi phía tây Gia Nguyên thành, cách trăm dặm",
+     "first_seq": 330,
+     "n": 1
+    },
+    {
+     "place": "đỉnh núi nhỏ, bãi loạn thạch",
+     "first_seq": 333,
+     "n": 1
+    },
+    {
+     "place": "động phủ của Hàn Lập ở Thái Nhạc sơn mạch",
+     "first_seq": 341,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [
+    {
+     "place": "căn phòng đá hoang trên cô đảo",
+     "first_seq": 360,
+     "n": 1
+    },
+    {
+     "place": "Ngưng Thúy Đảo (yêu thú đảo), thạch ốc truyền tống",
+     "first_seq": 387,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 336,
+    "kind": "doat_xa",
+    "form": "Khúc Hồn (nguyên thần tu sĩ Ngự Linh tông)",
+    "desc": "Tu sĩ Ngự Linh tông bị trọng thương, nguyên thần xuất khiếu nhập vào thi thể cương thi không có nguyên thần."
+   },
+   {
+    "seq": 369,
+    "kind": "phan_than",
+    "form": "phân thân Hàn Lập (Khúc Hồn)",
+    "desc": "Hàn Lập tế luyện Khúc Hồn thành phân thân, đưa phân thần vào thân thể."
+   },
+   {
+    "seq": 419,
+    "kind": "doat_xa",
+    "form": "thân Khúc Hồn bị Tiêu Sá chiếm",
+    "desc": "Khúc Hồn bị Huyết Linh Toản, Hỗn Nguyên Bát tập kích, bị Tiêu Sá nhập thể và Hàn Lập mất quyền khống chế."
+   },
+   {
+    "seq": 419,
+    "kind": "phan_than",
+    "form": "phân thần thu hồi về Hàn Lập",
+    "desc": "Hàn Lập niệm chữ Thu, thu phân thần từ Thiên Linh Cái Khúc Hồn về bản thể."
+   },
+   {
+    "seq": 420,
+    "kind": "bien_the",
+    "form": "thiếu niên mi thanh mục tú (Tiêu Sá)",
+    "desc": "Tiêu Sá hợp bạch cốt vào thân Khúc Hồn, thân thể co lại thành thiếu niên mi thanh mục tú."
+   }
+  ]
+ }
+}

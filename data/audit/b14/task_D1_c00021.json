@@ -1,0 +1,113 @@
+{
+ "id": "c00021",
+ "related_ids": [],
+ "note": "Ngụy Vô Nhai (23 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  694,
+  703,
+  732,
+  733,
+  771,
+  772,
+  790,
+  794,
+  795,
+  801,
+  803,
+  804,
+  811,
+  812,
+  813,
+  817,
+  838,
+  839,
+  840,
+  843,
+  1134,
+  1135,
+  1167
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngụy Vô Nhai",
+    "first_seq": 694
+   },
+   {
+    "name": "Đại trưởng lão Cửu Quốc Minh",
+    "first_seq": 720
+   },
+   {
+    "name": "Ngụy huynh",
+    "first_seq": 731
+   },
+   {
+    "name": "Ngụy đạo hữu",
+    "first_seq": 731
+   },
+   {
+    "name": "Ngụy tiền bối",
+    "first_seq": 824
+   },
+   {
+    "name": "Ngụy đại tu sĩ",
+    "first_seq": 834
+   },
+   {
+    "name": "Ngụy mỗ",
+    "first_seq": 1134
+   },
+   {
+    "name": "thanh sam lão giả",
+    "first_seq": 1134
+   },
+   {
+    "name": "Cửu Quốc Minh đại trưởng lão",
+    "first_seq": 1167
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 730
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 694,
+    "value": "thái thượng trưởng lão của Cửu Quốc Minh"
+   },
+   {
+    "seq": 771,
+    "value": "hợp tác tạm với Quỷ Linh Môn (đồng hành nhập cốc)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "không gian xám",
+     "first_seq": 803,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

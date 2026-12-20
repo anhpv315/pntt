@@ -1,0 +1,159 @@
+{
+ "id": "c00044",
+ "related_ids": [],
+ "note": "Lục Cực (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1880,
+  1944,
+  1949,
+  1950,
+  1954,
+  1955,
+  1957,
+  1958,
+  1962,
+  1965,
+  1999,
+  2003,
+  2008,
+  2009,
+  2011,
+  2078,
+  2081,
+  2089,
+  2090,
+  2091,
+  2099,
+  2100,
+  2116,
+  2117,
+  2125,
+  2126,
+  2127,
+  2129,
+  2131,
+  2132,
+  2133,
+  2145,
+  2181,
+  2195,
+  2196,
+  2206,
+  2239,
+  2240,
+  2427,
+  2429,
+  2440
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Cực",
+    "first_seq": 1939
+   },
+   {
+    "name": "Lục Cực tỷ tỷ",
+    "first_seq": 1949
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 1949
+   },
+   {
+    "name": "nữ giáp sĩ",
+    "first_seq": 1949
+   },
+   {
+    "name": "hắc giáp nữ tử",
+    "first_seq": 1954
+   },
+   {
+    "name": "Lục Cực Thánh Tổ",
+    "first_seq": 2116
+   },
+   {
+    "name": "Lục Cực Thủy Tổ",
+    "first_seq": 2116
+   },
+   {
+    "name": "Lục Cực Thủy tổ",
+    "first_seq": 2116
+   },
+   {
+    "name": "Lục Cực thánh tổ",
+    "first_seq": 2125
+   },
+   {
+    "name": "Lục cực",
+    "first_seq": 2125
+   },
+   {
+    "name": "Thủy Tổ",
+    "first_seq": 2129
+   },
+   {
+    "name": "hóa thân của Lục Cực",
+    "first_seq": 2129
+   },
+   {
+    "name": "thiếu nữ trẻ trung",
+    "first_seq": 2129
+   },
+   {
+    "name": "thiếu nữ trong sương mù",
+    "first_seq": 2239
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "hắc quan",
+     "first_seq": 1949,
+     "n": 1
+    },
+    {
+     "place": "chạy trốn khỏi Bảo Hoa cùng Nguyên Sát",
+     "first_seq": 1954,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "Lam Bộc Hồ (hóa thân Hợp Thể hậu kỳ)",
+     "first_seq": 2127,
+     "n": 1
+    },
+    {
+     "place": "hóa thân bỏ đi",
+     "first_seq": 2132,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

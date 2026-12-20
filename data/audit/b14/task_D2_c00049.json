@@ -1,0 +1,139 @@
+{
+ "id": "c00049",
+ "related_ids": [],
+ "note": "Liễu Ngọc (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  631,
+  637,
+  647,
+  648,
+  649,
+  650,
+  750,
+  1129,
+  1130,
+  1132,
+  1137,
+  1141,
+  1144,
+  1145,
+  1166,
+  1167
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liễu Ngọc",
+    "first_seq": 631
+   },
+   {
+    "name": "Liễu sư muội",
+    "first_seq": 643
+   },
+   {
+    "name": "Liễu sư thúc",
+    "first_seq": 643
+   },
+   {
+    "name": "nữ tử họ Liễu",
+    "first_seq": 643
+   },
+   {
+    "name": "Liễu Mi",
+    "first_seq": 650
+   },
+   {
+    "name": "Liễu sư điệt",
+    "first_seq": 650
+   },
+   {
+    "name": "Liểu Ngọc",
+    "first_seq": 760
+   },
+   {
+    "name": "Liễu tỷ tỷ",
+    "first_seq": 1130
+   },
+   {
+    "name": "nha đầu Liễu Ngọc",
+    "first_seq": 1130
+   },
+   {
+    "name": "Liễu Ngọc sư tỷ",
+    "first_seq": 1137
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 650
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 649,
+    "value": "Lạc Vân Tông (ký danh đệ tử Hàn Lập)"
+   },
+   {
+    "seq": 650,
+    "value": "Lạc Vân Tông, đệ tử Hàn Lập"
+   },
+   {
+    "seq": 1129,
+    "value": "ký danh đệ tử Hàn Lập"
+   },
+   {
+    "seq": 1145,
+    "value": "đệ tử chính thức của Hàn Lập, đại diện xử lý tông vụ"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "đi Nguyên Vũ Quốc tìm Mộc Linh Anh",
+     "first_seq": 631,
+     "n": 1
+    },
+    {
+     "place": "tĩnh thất động phủ Hàn Lập, Khê Quốc",
+     "first_seq": 647,
+     "n": 1
+    },
+    {
+     "place": "động phủ riêng tại Bạch Phượng Phong, Lạc Vân Tông",
+     "first_seq": 650,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Trụy Ma Cốc (ngoại cốc)",
+     "first_seq": 1129,
+     "n": 1
+    },
+    {
+     "place": "động quật bí mật trong Trụy Ma Cốc (bị giam)",
+     "first_seq": 1133,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

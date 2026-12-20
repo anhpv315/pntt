@@ -1,0 +1,223 @@
+{
+ "id": "c00026",
+ "related_ids": [],
+ "note": "Hướng Chi Lễ (20 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  146,
+  1687
+ ],
+ "summary_mentions": [
+  171,
+  172,
+  188,
+  207,
+  342,
+  926,
+  927,
+  943,
+  963,
+  964,
+  995,
+  1024,
+  1025,
+  1026,
+  1027,
+  1030,
+  1179,
+  1180,
+  1181,
+  1182,
+  1185,
+  1186,
+  1188,
+  1189,
+  1200,
+  1201,
+  1202,
+  1517,
+  1518,
+  1680,
+  1683,
+  1684
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hướng Chi Lễ",
+    "first_seq": 171
+   },
+   {
+    "name": "Hướng Tính lão giả",
+    "first_seq": 171
+   },
+   {
+    "name": "Hướng sư huynh",
+    "first_seq": 171
+   },
+   {
+    "name": "Hướng huynh",
+    "first_seq": 188
+   },
+   {
+    "name": "Hướng hoạt đầu",
+    "first_seq": 207
+   },
+   {
+    "name": "lão hoạt đầu",
+    "first_seq": 207
+   },
+   {
+    "name": "Lý sư huynh",
+    "first_seq": 926
+   },
+   {
+    "name": "Lý sư điệt",
+    "first_seq": 926
+   },
+   {
+    "name": "lão giả (ở tàng kinh các)",
+    "first_seq": 928
+   },
+   {
+    "name": "thần bí tiểu lão đầu",
+    "first_seq": 963
+   },
+   {
+    "name": "tiểu lão nhi",
+    "first_seq": 963
+   },
+   {
+    "name": "Hướng lão quỷ",
+    "first_seq": 995
+   },
+   {
+    "name": "tiểu lão đầu",
+    "first_seq": 1024
+   },
+   {
+    "name": "Tiểu Lão Nhi (tự xưng)",
+    "first_seq": 1026
+   },
+   {
+    "name": "lão phu (tự xưng)",
+    "first_seq": 1026
+   },
+   {
+    "name": "Hướng lão nhân",
+    "first_seq": 1179
+   },
+   {
+    "name": "Hướng mỗ",
+    "first_seq": 1179
+   },
+   {
+    "name": "Tây Linh Sơn Hướng tiền bối",
+    "first_seq": 1179
+   },
+   {
+    "name": "Hướng lão quái",
+    "first_seq": 1200
+   },
+   {
+    "name": "Hướng sư tổ",
+    "first_seq": 1200
+   },
+   {
+    "name": "Hướng đạo hữu",
+    "first_seq": 1200
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 943
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1517
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 188,
+    "value": "liên minh tạm với Mông huynh và Lý đạo trưởng"
+   },
+   {
+    "seq": 926,
+    "value": "Thiên Phù môn (phụ trách tàng kinh các, xưng Lý sư điệt)"
+   },
+   {
+    "seq": 1517,
+    "value": "người giúp việc của chủ khách sạn Thạch Kiền tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "vùng giữa Nam Cương và Châu giao",
+     "first_seq": 943,
+     "n": 1
+    },
+    {
+     "place": "thạch đình trong Côn Ngô Sơn",
+     "first_seq": 963,
+     "n": 1
+    },
+    {
+     "place": "vào trong phong ấn Côn Ngô Sơn",
+     "first_seq": 995,
+     "n": 1
+    },
+    {
+     "place": "không gian tiết điểm (Ngũ Long Hải)",
+     "first_seq": 1200,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "Vân thành",
+     "first_seq": 1517,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

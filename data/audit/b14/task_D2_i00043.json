@@ -1,0 +1,70 @@
+{
+ "id": "i00043",
+ "related_ids": [],
+ "note": "Hàng Linh Phù (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  346,
+  1358
+ ],
+ "summary_mentions": [
+  576,
+  660,
+  734,
+  737,
+  741,
+  818,
+  863,
+  926,
+  954,
+  1208
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàng linh phù",
+    "first_seq": 576
+   },
+   {
+    "name": "Hàng Linh Phù",
+    "first_seq": 734
+   },
+   {
+    "name": "hàng linh phù",
+    "first_seq": 863
+   },
+   {
+    "name": "Hàng Linh phù",
+    "first_seq": 925
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

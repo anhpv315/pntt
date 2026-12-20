@@ -1,0 +1,325 @@
+{
+ "id": "c00009",
+ "related_ids": [],
+ "note": "Băng Phượng (27 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1052,
+  1053,
+  1055,
+  1057,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081,
+  1082,
+  1083,
+  1085,
+  1202,
+  1203,
+  1205,
+  1206,
+  1207,
+  1208,
+  1219,
+  1385,
+  1755,
+  1756,
+  1757,
+  1969,
+  1970,
+  1971,
+  1975,
+  1976,
+  1984,
+  1986,
+  2000,
+  2191,
+  2230,
+  2250,
+  2365,
+  2366,
+  2376,
+  2377,
+  2379,
+  2389,
+  2390,
+  2391,
+  2392,
+  2397,
+  2398,
+  2401,
+  2404,
+  2406,
+  2408,
+  2409,
+  2410
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Băng Phượng",
+    "first_seq": 1050
+   },
+   {
+    "name": "Ngân sam nữ tử",
+    "first_seq": 1050
+   },
+   {
+    "name": "Phượng tiên tử",
+    "first_seq": 1050
+   },
+   {
+    "name": "Phượng đạo hữu",
+    "first_seq": 1050
+   },
+   {
+    "name": "bản đảo chủ",
+    "first_seq": 1050
+   },
+   {
+    "name": "Băng Hải Cung Chủ",
+    "first_seq": 1077
+   },
+   {
+    "name": "Băng Hải chi chủ",
+    "first_seq": 1077
+   },
+   {
+    "name": "ngân bào nữ tử",
+    "first_seq": 1077
+   },
+   {
+    "name": "ngân sam nữ tử",
+    "first_seq": 1077
+   },
+   {
+    "name": "nữ tử áo bạc",
+    "first_seq": 1077
+   },
+   {
+    "name": "ngân y nữ tử",
+    "first_seq": 1202
+   },
+   {
+    "name": "Băng Phượng tiên tử",
+    "first_seq": 1203
+   },
+   {
+    "name": "Ngân y nữ tử",
+    "first_seq": 1203
+   },
+   {
+    "name": "bổn Cung",
+    "first_seq": 1203
+   },
+   {
+    "name": "Băng Phượng sư cô",
+    "first_seq": 1770
+   },
+   {
+    "name": "Băng sư cô",
+    "first_seq": 1770
+   },
+   {
+    "name": "Phượng Tiên tử",
+    "first_seq": 1773
+   },
+   {
+    "name": "Phượng sư cô",
+    "first_seq": 1969
+   },
+   {
+    "name": "Băng Phượng đạo hữu",
+    "first_seq": 1971
+   },
+   {
+    "name": "Băng Phương",
+    "first_seq": 2191
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 1052
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1203
+   },
+   {
+    "realm": "Hóa Hình",
+    "first_seq": 1756
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1976
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2250
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1757,
+    "value": "theo Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "ngoài trận Tiểu Cực Cung (Bắc Minh đảo)",
+     "first_seq": 1052,
+     "n": 1
+    },
+    {
+     "place": "Hư Thiên Điện",
+     "first_seq": 1081,
+     "n": 1
+    },
+    {
+     "place": "rời thạch ốc bằng thần thông không gian",
+     "first_seq": 1081,
+     "n": 1
+    },
+    {
+     "place": "tiểu đảo canh giữ không gian tiết điểm (vướng cấm chế Điền C",
+     "first_seq": 1202,
+     "n": 1
+    },
+    {
+     "place": "ở lại tiểu đảo Vụ hải một thời gian",
+     "first_seq": 1203,
+     "n": 1
+    },
+    {
+     "place": "không gian tiết điểm (cùng Hàn Lập)",
+     "first_seq": 1207,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "mật thất Cửu Tiên Sơn của Hàn Lập",
+     "first_seq": 1757,
+     "n": 1
+    },
+    {
+     "place": "động phủ của Hàn Lập",
+     "first_seq": 1770,
+     "n": 1
+    },
+    {
+     "place": "Thiên Uyên Thành",
+     "first_seq": 1805,
+     "n": 1
+    },
+    {
+     "place": "Đâu Nguyên các (bị mời đi tụ hội)",
+     "first_seq": 1969,
+     "n": 1
+    },
+    {
+     "place": "về nơi ở của Hàn Lập cùng Hàn Lập",
+     "first_seq": 1975,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "khu vực hoang dã",
+     "first_seq": 2191,
+     "n": 1
+    },
+    {
+     "place": "khu hoang dã",
+     "first_seq": 2249,
+     "n": 1
+    },
+    {
+     "place": "trốn trong lòng ngọn núi nhỏ gần thành",
+     "first_seq": 2376,
+     "n": 1
+    },
+    {
+     "place": "Lôi Minh Đại Lục (truyền tống nhầm)",
+     "first_seq": 2389,
+     "n": 1
+    },
+    {
+     "place": "Phong Nguyên Đại Lục (truyền tống xuyên đại lục)",
+     "first_seq": 2391,
+     "n": 1
+    },
+    {
+     "place": "theo Hách Liên Thương Minh",
+     "first_seq": 2398,
+     "n": 1
+    },
+    {
+     "place": "được truyền tống đi cùng Lục Dực",
+     "first_seq": 2408,
+     "n": 1
+    },
+    {
+     "place": "đến mắt trận của Hàn Lập",
+     "first_seq": 2409,
+     "n": 1
+    },
+    {
+     "place": "rời đi về Nhân tộc",
+     "first_seq": 2410,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1756,
+    "kind": "khoi_phuc",
+    "form": "Băng Phượng (giải phong ấn)",
+    "desc": "Hàn Lập đánh tan phong ấn trong cơ thể, nàng thoát lồng băng."
+   }
+  ]
+ }
+}

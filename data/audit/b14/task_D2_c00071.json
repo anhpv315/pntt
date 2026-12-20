@@ -1,0 +1,133 @@
+{
+ "id": "c00071",
+ "related_ids": [],
+ "note": "Minh Tôn (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2315,
+  2316,
+  2318,
+  2319,
+  2326,
+  2328,
+  2329,
+  2391,
+  2392,
+  2397,
+  2398,
+  2400,
+  2402,
+  2403,
+  2404,
+  2405,
+  2406,
+  2407,
+  2408,
+  2412,
+  2413,
+  2414,
+  2415,
+  2416,
+  2417,
+  2423,
+  2424
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Tôn",
+    "first_seq": 2316
+   },
+   {
+    "name": "Minh đạo hữu",
+    "first_seq": 2316
+   },
+   {
+    "name": "Minh đại trưởng lão",
+    "first_seq": 2318
+   },
+   {
+    "name": "Tổng chấp sự đại nhân",
+    "first_seq": 2318
+   },
+   {
+    "name": "hồng phát lão giả",
+    "first_seq": 2318
+   },
+   {
+    "name": "Minh huynh",
+    "first_seq": 2325
+   },
+   {
+    "name": "Minh đại nhân",
+    "first_seq": 2325
+   },
+   {
+    "name": "người chủ sự Thương Minh",
+    "first_seq": 2325
+   },
+   {
+    "name": "tổng chấp sự",
+    "first_seq": 2325
+   },
+   {
+    "name": "Minh tôn",
+    "first_seq": 2330
+   },
+   {
+    "name": "Minh tôn đạo hữu",
+    "first_seq": 2330
+   },
+   {
+    "name": "Minh Tổn",
+    "first_seq": 2391
+   },
+   {
+    "name": "đại nhân tổng chấp sự",
+    "first_seq": 2391
+   },
+   {
+    "name": "Minh mỗ",
+    "first_seq": 2393
+   },
+   {
+    "name": "lão giả tóc đỏ",
+    "first_seq": 2393
+   },
+   {
+    "name": "Minh Tộn",
+    "first_seq": 2400
+   },
+   {
+    "name": "gã Minh Tôn khác",
+    "first_seq": 2417
+   },
+   {
+    "name": "gã Minh Tôn kia",
+    "first_seq": 2417
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "chạy trốn khỏi Linh Vực bằng cầu vồng lam",
+     "first_seq": 2416,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

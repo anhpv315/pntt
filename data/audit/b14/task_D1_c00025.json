@@ -1,0 +1,243 @@
+{
+ "id": "c00025",
+ "related_ids": [],
+ "note": "Hoàng Kim Cự Giải (21 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2082,
+  2086,
+  2087,
+  2103,
+  2104,
+  2106,
+  2109,
+  2128,
+  2129,
+  2130,
+  2131,
+  2134,
+  2136,
+  2138,
+  2139,
+  2140,
+  2142,
+  2144,
+  2150,
+  2153,
+  2155,
+  2157,
+  2158,
+  2159,
+  2162,
+  2163,
+  2168,
+  2170,
+  2176,
+  2178,
+  2180,
+  2183,
+  2185,
+  2192,
+  2202,
+  2203,
+  2204,
+  2206,
+  2208,
+  2217,
+  2219,
+  2220,
+  2222,
+  2224,
+  2228,
+  2230,
+  2231,
+  2234,
+  2235,
+  2236,
+  2359,
+  2360,
+  2362,
+  2363,
+  2384,
+  2405,
+  2418,
+  2419,
+  2422,
+  2427,
+  2428,
+  2429,
+  2438,
+  2439
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giải tiền bối",
+    "first_seq": 2104
+   },
+   {
+    "name": "Giải đạo nhân",
+    "first_seq": 2104
+   },
+   {
+    "name": "Giải Đạo Nhân",
+    "first_seq": 2105
+   },
+   {
+    "name": "Hoàng Kim Cự Giải",
+    "first_seq": 2105
+   },
+   {
+    "name": "Ngụy Tiên Khôi lỗi",
+    "first_seq": 2105
+   },
+   {
+    "name": "con cự giải khôi lỗi",
+    "first_seq": 2105
+   },
+   {
+    "name": "Giả Đạo Nhân",
+    "first_seq": 2128
+   },
+   {
+    "name": "Giải huynh",
+    "first_seq": 2128
+   },
+   {
+    "name": "Giải Đọa Nhân",
+    "first_seq": 2128
+   },
+   {
+    "name": "Giải đạo hữu",
+    "first_seq": 2128
+   },
+   {
+    "name": "Hoàng Kim Thánh Giải",
+    "first_seq": 2128
+   },
+   {
+    "name": "Ngụy Tiên Khôi Lỗi",
+    "first_seq": 2141
+   },
+   {
+    "name": "Hoàng Kim Giải",
+    "first_seq": 2147
+   },
+   {
+    "name": "con khôi lỗi Ngụy Tiên",
+    "first_seq": 2153
+   },
+   {
+    "name": "Thánh Giải",
+    "first_seq": 2159
+   },
+   {
+    "name": "Giải sư bá",
+    "first_seq": 2189
+   },
+   {
+    "name": "Giải Đạo nhân",
+    "first_seq": 2222
+   },
+   {
+    "name": "Giải đạo huynh",
+    "first_seq": 2222
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2134
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2144
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2140,
+    "value": "tạm đi cùng Hàn Lập theo giao dịch"
+   },
+   {
+    "seq": 2142,
+    "value": "coi Hàn Lập là chủ vô thức"
+   },
+   {
+    "seq": 2144,
+    "value": "ký khế ước đi theo Hàn Lập"
+   },
+   {
+    "seq": 2192,
+    "value": "đi theo Hàn Lập đến khi Hàn Lập qua khảo nghiệm"
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "tách khỏi Hàn Lập, mang Chu Quả Nhi đi",
+     "first_seq": 2109,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "đi cùng Hàn Lập",
+     "first_seq": 2144,
+     "n": 1
+    },
+    {
+     "place": "nhà trên đám mây xanh ở trận nhãn thứ hai",
+     "first_seq": 2150,
+     "n": 1
+    },
+    {
+     "place": "chặn hai Yêu Vương cách mấy vạn dặm",
+     "first_seq": 2178,
+     "n": 1
+    },
+    {
+     "place": "điện thi đấu (Thiên Uyên thành)",
+     "first_seq": 2189,
+     "n": 1
+    },
+    {
+     "place": "đi tu bổ một mắt trận trong cung điện ngầm cùng Hàn Lập",
+     "first_seq": 2217,
+     "n": 1
+    },
+    {
+     "place": "rời đi hội họp nhóm khác theo Hàn Lập",
+     "first_seq": 2221,
+     "n": 1
+    },
+    {
+     "place": "Linh Thú Hoàn của Hàn Lập",
+     "first_seq": 2236,
+     "n": 1
+    },
+    {
+     "place": "vào tay áo Hàn Lập",
+     "first_seq": 2363,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "i00024",
+ "related_ids": [],
+ "note": "lục dịch (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  22,
+  23,
+  25,
+  151,
+  160,
+  218,
+  389,
+  404,
+  405,
+  504,
+  733,
+  1265,
+  2103,
+  2131
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "lục dịch (giọt dịch xanh biếc)",
+    "first_seq": 14
+   },
+   {
+    "name": "lục dịch",
+    "first_seq": 22
+   },
+   {
+    "name": "Lục dịch",
+    "first_seq": 158
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "nằm trong cái bình xanh",
+     "first_seq": 14,
+     "n": 1
+    },
+    {
+     "place": "pha vào chén nước cho thỏ uống",
+     "first_seq": 22,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": "i00050",
+ "related_ids": [],
+ "note": "Hoàng long đan (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  1,
+  581
+ ],
+ "summary_mentions": [
+  27,
+  33,
+  137,
+  151,
+  290
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng long đan",
+    "first_seq": 26
+   },
+   {
+    "name": "Hoàng Long Đan",
+    "first_seq": 290
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

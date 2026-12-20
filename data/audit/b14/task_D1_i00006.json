@@ -1,0 +1,72 @@
+{
+ "id": "i00006",
+ "related_ids": [],
+ "note": "Tam Diễm Phiến (32 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  826,
+  894,
+  896,
+  922,
+  937,
+  942,
+  956,
+  957,
+  974,
+  975,
+  976,
+  980,
+  985,
+  986,
+  1000,
+  1017,
+  1028,
+  1044,
+  1045,
+  1064,
+  1074,
+  1081,
+  1103,
+  1142,
+  1143,
+  1172,
+  1175,
+  1187
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tam Diễm Phiến",
+    "first_seq": 826
+   },
+   {
+    "name": "Tam diễm phiến",
+    "first_seq": 894
+   },
+   {
+    "name": "Tam Diễm phiến",
+    "first_seq": 971
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

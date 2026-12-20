@@ -1,0 +1,146 @@
+{
+ "id": "c00055",
+ "related_ids": [],
+ "note": "Mộc Thanh (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1381,
+  1389,
+  1395,
+  1396,
+  1399,
+  1400,
+  1401,
+  1402,
+  1406,
+  1407,
+  1408,
+  1409,
+  1411,
+  1412,
+  1413,
+  1414,
+  1419,
+  1420,
+  1421,
+  1422,
+  1423,
+  1426,
+  1434,
+  1435,
+  1436,
+  1437,
+  1438,
+  1442,
+  1445,
+  1446
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộc Thanh",
+    "first_seq": 1381
+   },
+   {
+    "name": "Mộc thanh đạo hữu",
+    "first_seq": 1389
+   },
+   {
+    "name": "Mộc tiên tử",
+    "first_seq": 1389
+   },
+   {
+    "name": "Mộc đạo hữu",
+    "first_seq": 1394
+   },
+   {
+    "name": "chủ nhân (của huyết độc)",
+    "first_seq": 1394
+   },
+   {
+    "name": "hắc ảnh nữ tử",
+    "first_seq": 1394
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 1394
+   },
+   {
+    "name": "yêu nữ Mộc Thanh",
+    "first_seq": 1394
+   },
+   {
+    "name": "Mộc Thanh muội muội",
+    "first_seq": 1406
+   },
+   {
+    "name": "Mộc muội muội",
+    "first_seq": 1406
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 1406
+   },
+   {
+    "name": "Mộc Thanh tiên tử",
+    "first_seq": 1413
+   },
+   {
+    "name": "Mộc tiền bối",
+    "first_seq": 1419
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1398
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1442,
+    "value": "tách khỏi nhóm, một mình truy tìm Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "tầng hai Địa Uyên (truyền tống đuổi Hàn Lập)",
+     "first_seq": 1394,
+     "n": 1
+    },
+    {
+     "place": "Mộc Tiên Điện (hẹn họp ba yêu vương khác)",
+     "first_seq": 1396,
+     "n": 1
+    },
+    {
+     "place": "vào thông đạo lam",
+     "first_seq": 1428,
+     "n": 1
+    },
+    {
+     "place": "sơn cốc âm khí loãng",
+     "first_seq": 1445,
+     "n": 1
+    },
+    {
+     "place": "đuổi theo hướng Hàn Lập rời đi",
+     "first_seq": 1446,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "c00069",
+ "related_ids": [],
+ "note": "Thạch Côn (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1360,
+  1366,
+  1375,
+  1473,
+  1558,
+  1609,
+  1610,
+  1611,
+  1612,
+  1615,
+  1617,
+  1618,
+  1619,
+  1620,
+  1621,
+  1628,
+  1630,
+  1632,
+  1634,
+  1636,
+  1645,
+  1646,
+  1647,
+  1648,
+  1650,
+  1651,
+  1652,
+  1658,
+  1673,
+  1674,
+  1677
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thạch Côn",
+    "first_seq": 1608
+   },
+   {
+    "name": "Thạch huynh",
+    "first_seq": 1608
+   },
+   {
+    "name": "Thạch mỗ",
+    "first_seq": 1608
+   },
+   {
+    "name": "Thạch đạo hữu",
+    "first_seq": 1608
+   },
+   {
+    "name": "đại hán",
+    "first_seq": 1608
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1612
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1608,
+    "value": "đội Hàn Lập"
+   },
+   {
+    "seq": 1608,
+    "value": "đồ đệ Đoạn Thiên Nhận"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "chạy riêng một hướng khác, hẹn gặp gần cấm chế chi địa",
+     "first_seq": 1628,
+     "n": 1
+    },
+    {
+     "place": "đến điện phủ đổ nát gặp Hàn Lập và Liễu Thuý Nhi",
+     "first_seq": 1632,
+     "n": 1
+    },
+    {
+     "place": "cùng hai người đến phía trên cấm chế chi địa, bày thế tam gi",
+     "first_seq": 1632,
+     "n": 1
+    },
+    {
+     "place": "đài cao truyền tống",
+     "first_seq": 1635,
+     "n": 1
+    },
+    {
+     "place": "thiên điện (định đi)",
+     "first_seq": 1651,
+     "n": 1
+    },
+    {
+     "place": "thiên điện khác",
+     "first_seq": 1652,
+     "n": 1
+    },
+    {
+     "place": "tách đoàn, độn đi riêng",
+     "first_seq": 1659,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

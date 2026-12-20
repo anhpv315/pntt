@@ -1,0 +1,71 @@
+{
+ "id": "i00016",
+ "related_ids": [],
+ "note": "Túi linh thú (18 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  346,
+  1687
+ ],
+ "summary_mentions": [
+  451,
+  872,
+  875,
+  1037,
+  1188,
+  1211,
+  1231
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Túi linh thú",
+    "first_seq": 528
+   },
+   {
+    "name": "túi linh thú",
+    "first_seq": 766
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Hàn Lập mang theo",
+     "first_seq": 1231,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

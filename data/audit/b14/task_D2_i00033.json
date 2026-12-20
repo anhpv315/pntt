@@ -1,0 +1,77 @@
+{
+ "id": "i00033",
+ "related_ids": [],
+ "note": "Huyền Thiên tàn nhận (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [
+  1574,
+  1590,
+  1624,
+  1652,
+  1662,
+  1891,
+  1923,
+  1952
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền thiên tàn nhận",
+    "first_seq": 1574
+   },
+   {
+    "name": "Huyền Thiên Như Ý nhận",
+    "first_seq": 1590
+   },
+   {
+    "name": "Như Ý nhận tàn phiến",
+    "first_seq": 1590
+   },
+   {
+    "name": "Huyền Thiên tàn nhận",
+    "first_seq": 1593
+   },
+   {
+    "name": "Huyền Thiên Tàn Nhận",
+    "first_seq": 1686
+   },
+   {
+    "name": "Huyền Thiên Như Ý Nhận",
+    "first_seq": 1952
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1593,
+    "kind": "khoi_phuc",
+    "form": "Huyền Thiên tàn nhận (nguyên vẹn, ký hiệu kim sắc)",
+    "desc": "Hàn Lập dùng pháp tướng rót kim quang, tàn nhận hồi phục phần thiếu."
+   }
+  ]
+ }
+}

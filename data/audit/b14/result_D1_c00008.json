@@ -1,0 +1,247 @@
+{
+ "id": "c00008",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 2044,
+   "title": "Đến từ Tiểu Linh Thiên",
+   "desc": "Chu Quả Nhi vốn là người Nhân tộc ở Tiểu Linh Thiên, mẹ là Lăng Phi Tiên, tu Tố Nữ Luân Hồi công mẹ truyền.",
+   "place": "Tiểu Linh Thiên",
+   "quote": "Gia mẫu tên là Lăng Phi Tiên, vẻ mặt giống ta năm phần.",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": true,
+   "at": null,
+   "reveal": 2044,
+   "title": "Nguyên Anh đang ở giai đoạn Luân Hồi",
+   "desc": "Trước khi bị bắt đã tu đến Nguyên Anh, đang ở giai đoạn Luân Hồi của Tố Nữ công.",
+   "place": "",
+   "quote": "Vãn bối đã tu luyện đến cảnh giới Nguyên Anh",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": true,
+   "at": null,
+   "reveal": 2044,
+   "title": "Rơi vết nứt không gian vào Ma giới",
+   "desc": "Bị người đuổi giết, vô tình rơi vào vết nứt không gian nên lạc đến Ma giới.",
+   "place": "Ma giới",
+   "quote": "vô tình rơi vào vết nứt không gian mới đến được Ma Giới, đến từ Tiểu Linh Thiên.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2042,
+   "reveal": 2042,
+   "title": "Hàn Lập mua lại tại Vạn Nô tháp",
+   "desc": "Bị làm nô lệ cấm chế tu vi ở Vạn Nô tháp, Hàn Lập chọn mua rồi cứu đi bất chấp hai ma Luyện Hư.",
+   "place": "Huyễn Dạ thành",
+   "quote": "cô gái này bán như thế nào, ta muốn nàng!",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2043,
+   "reveal": 2043,
+   "title": "Giải ma văn cấm chế, tự xưng Chu Quả Tâm",
+   "desc": "Tại Thánh Linh viện, Hàn Lập giải ma văn cấm chế cho nàng; nàng khai tên Chu Quả Tâm.",
+   "place": "Thánh Linh viện",
+   "quote": "Vãn bối gọi Chu Quả Tâm",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2044,
+   "reveal": 2044,
+   "title": "Bị Hàn Lập sưu hồn",
+   "desc": "Hàn Lập phong pháp lực, dùng đồng thuật và sưu hồn, biết nguồn gốc Tiểu Linh Thiên của nàng.",
+   "place": "Huyễn Dạ thành",
+   "quote": "Tố Nữ Luân Hồi công là do gia mẫu truyền thụ!",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2045,
+   "reveal": 2045,
+   "title": "Làm tỳ nữ cho Hàn Lập",
+   "desc": "Hàn Lập hạ cấm chế, bắt nàng làm tỳ nữ trong thời gian ở Huyễn Dạ thành.",
+   "place": "Huyễn Dạ thành",
+   "quote": "trước hết ngươi cứ làm tỳ nữ cho ta rồi tính sau",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2063,
+   "reveal": 2063,
+   "title": "Giao cho Lâm gia lão tổ đưa về Linh giới",
+   "desc": "Hàn Lập giao nàng cho Lâm đạo hữu để đưa về Linh giới; phi chu bị Bảo Hoa chặn đánh.",
+   "place": "Huyễn Dạ thành",
+   "quote": "Hàn huynh đã mang ngươi giao cho ta thì ta sẽ đưa ngươi an toàn về Linh giới.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2064,
+   "reveal": 2064,
+   "title": "Bị Bảo Hoa thánh tổ bắt",
+   "desc": "Lâm gia lão tổ bị giết, Chu Quả Nhi bị Bảo Hoa mang đi làm con tin.",
+   "place": "",
+   "quote": "Đúng là Chu Quả Nhi với vẻ mặt rất hoảng sợ.",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2091,
+   "reveal": 2091,
+   "title": "Được Bảo Hoa trả lại",
+   "desc": "Bảo Hoa trả Chu Quả Nhi hôn mê để đổi linh dược với Hàn Lập.",
+   "place": "",
+   "quote": "Đúng là Chu Quả Nhi!",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2109,
+   "reveal": 2109,
+   "title": "Theo Hàn Lập và Giải Đạo Nhân",
+   "desc": "Hàn Lập giao nàng cho Giải đạo nhân trông coi khi một mình vào Lam Bộc thành; nàng đi cùng hai người.",
+   "place": "Lam Bộc hồ",
+   "quote": "Nếu tiền bối đã phân phó, Quả Nhi xin tuân mệnh.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2130,
+   "reveal": 2130,
+   "title": "Nhận ra Thái Huyền Cương Mộc",
+   "desc": "Nàng nhận ra linh mộc đặc hữu của Tiểu Linh Thiên do Bảo Hoa đưa ra.",
+   "place": "",
+   "quote": "đây chính là loại linh mộc chỉ có ở Tiêu Linh Thiên của ta",
+   "conf": "med"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2168,
+   "reveal": 2168,
+   "title": "Tu luyện riêng ở núi gần nơi Hàn Lập độ kiếp",
+   "desc": "Trong lúc Hàn Lập đột phá Đại Thừa, nàng tu luyện riêng ở ngọn núi gần đó rồi cùng quan sát.",
+   "place": "",
+   "quote": "nó đã rời động phủ đến một ngọn núi gần đây để tu luyện một mình",
+   "conf": "low"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2176,
+   "reveal": 2176,
+   "title": "Canh giữ thân thể Hàn Lập",
+   "desc": "Khi Hàn Lập vào Tâm Ma Kiếp, nàng cùng Ngân Nguyệt, Giải Đạo Nhân canh giữ từ xa.",
+   "place": "",
+   "quote": "Ngân Nguyệt đứng sóng vai với Chu Quả Nhi",
+   "conf": "low"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2185,
+   "reveal": 2185,
+   "title": "Có mặt cùng Hàn Lập ở Thiên Uyên thành",
+   "desc": "Nàng đứng cùng Giải đạo nhân, Ngân Nguyệt trước mặt Hàn Lập sau khi Hàn Lập tiến Đại Thừa.",
+   "place": "Thiên Uyên thành",
+   "quote": "Giải đạo nhân, Ngân Nguyệt, Chu Quả Nhi đang đứng trước mặt Hàn Lập",
+   "conf": "low"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2203,
+   "reveal": 2203,
+   "title": "Ở lại Thánh đảo khi Hàn Lập vào Ma giới",
+   "desc": "Hàn Lập vào Ma giới cùng Giải Đạo Nhân, Ngân Nguyệt, để nàng ở lại; nàng không vui nhưng không dám cãi.",
+   "place": "Thánh đảo",
+   "quote": "Chu Quả Nhi nghe thấy vậy, hai môi mím lại.",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2253,
+   "reveal": 2253,
+   "title": "Dò lối vào Tiểu Linh Thiên",
+   "desc": "Cùng Hàn Lập dùng đài tế và kính xanh tìm đường vào Tiểu Linh Thiên ở Ti Nam Cổ Đàn.",
+   "place": "Mật Vân Hung Lâm",
+   "quote": "Chu Quả Nhi cùng với Ngân Nguyệt đứng ở bên nghe được cũng liền tỏ vẻ hồ hởi.",
+   "conf": "low"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2329,
+   "reveal": 2329,
+   "title": "Truyền tống tới Huyết Thiên Đại Lục",
+   "desc": "Cùng Hàn Lập, Huyết Phách, Hoa Thạch lão tổ truyền tống tới Huyết Thiên Đại Lục.",
+   "place": "Huyết Thiên Đại Lục",
+   "quote": "Trong số đó tự nhiên có hai người Huyết Phách và Chu Quả Nhi.",
+   "conf": "med"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2382,
+   "reveal": 2382,
+   "title": "Trở về Tiểu Linh Thiên (Lục Hải)",
+   "desc": "Cùng Hàn Lập chui qua cự thạch và quầng sáng bảy màu vào Tiểu Linh Thiên, nhận ra đang ở Lục Hải.",
+   "place": "Lục Hải",
+   "quote": "Quả Nhi, đây đúng là Tiểu Linh Thiên rồi.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2386,
+   "reveal": 2386,
+   "title": "Đoàn tụ mẹ Thạch Tiêm Vân",
+   "desc": "Về động phủ gặp mẹ, người truyền công pháp cho nàng; mẹ đã tiến Luyện Hư.",
+   "place": "Tiểu Linh Thiên",
+   "quote": "Công pháp này là vãn bối tự mình truyền thụ cho tiểu nữ",
+   "conf": "high"
+  },
+  {
+   "type": "kiep_truoc",
+   "pre": true,
+   "at": null,
+   "reveal": 2387,
+   "title": "Công pháp truyền ngầm từ Nam Cung Uyển",
+   "desc": "Nam Cung Uyển ngầm truyền Luân Hồi Tố Nữ Công cho nàng qua mẹ vì mang tinh hạch Chân Linh, không thể thu đồ công khai.",
+   "place": "Tiểu Linh Thiên",
+   "quote": "thiếp đã lặng lẽ truyền thụ công pháp thông qua mẹ của nha đầu này",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2388,
+   "reveal": 2388,
+   "title": "Chính thức thành đệ tử Nam Cung Uyển",
+   "desc": "Nam Cung Uyển chính thức thu nàng làm đệ tử; nàng ở lại Cự thuyền.",
+   "place": "Cự thuyền",
+   "quote": "Chu Quả Nhi được Nam Cung Uyển chính thức thu làm đệ tử",
+   "conf": "high"
+  }
+ ]
+}

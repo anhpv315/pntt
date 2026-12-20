@@ -1,0 +1,73 @@
+{
+ "id": "i00030",
+ "related_ids": [],
+ "note": "Minh Hồn Châu (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  346,
+  1687
+ ],
+ "summary_mentions": [
+  451,
+  452,
+  552,
+  587,
+  588,
+  1265,
+  1379
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Hồn châu",
+    "first_seq": 451
+   },
+   {
+    "name": "Minh Hồn Châu",
+    "first_seq": 452
+   },
+   {
+    "name": "Minh hồn châu",
+    "first_seq": 608
+   },
+   {
+    "name": "minh hồn châu",
+    "first_seq": 951
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

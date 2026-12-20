@@ -1,0 +1,247 @@
+{
+ "id": "i00022",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 389,
+   "title": "Mọc trên rạn san hô Loạn Tinh Hải",
+   "desc": "Linh thảo không quá hiếm, tìm thấy trên các rạn san hô ở Loạn Tinh Hải.",
+   "place": "Loạn Tinh Hải",
+   "quote": "Trên các rạn san hộ tại Loạn Tinh Hải đều có thể tìm thấy vật này.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": true,
+   "at": null,
+   "reveal": 389,
+   "title": "Được phát hiện là \"Dụ Yêu Thảo\"",
+   "desc": "Từ thuở xưa có người vô ý phát hiện tác dụng dụ yêu thú, gây chấn động tu tiên giới.",
+   "place": "Loạn Tinh Hải",
+   "quote": "Lúc ấy cũng không biết là vị tu tiên giả nào vô ý phát hiện được.",
+   "conf": "med"
+  },
+  {
+   "type": "danh_xung",
+   "pre": true,
+   "at": null,
+   "reveal": 389,
+   "title": "Tên \"Dụ Yêu Thảo\" rồi trở lại tên cũ",
+   "desc": "Sau khi tu sĩ bỏ ý định, tên Dụ Yêu Thảo khôi phục thành Nghê Thường Thảo.",
+   "place": "Loạn Tinh Hải",
+   "quote": "tên gọi “Dụ Yêu Thảo” sau khi các tu sĩ từ bỏ không lâu đã khôi phục lại thành “Nghê Thường Thảo”",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 389,
+   "reveal": 389,
+   "title": "Hàn Lập mua về thí nghiệm",
+   "desc": "Biết ngọc giản ghi, Hàn Lập mua một đám Nghê Thường Thảo ở phường thị về động phủ thử với lục dịch.",
+   "place": "Loạn Tinh Hải",
+   "quote": "từ trong phường thị thu mua một đám Nghê Thường Thảo về bên trong động phủ của mình làm thí nghiệm",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 389,
+   "reveal": 389,
+   "title": "Trồng dụ yêu thú ở Hồng hô đảo",
+   "desc": "Hàn Lập dời cây con trăm năm tuổi sang rạn san hô trung tâm, nhỏ lục dịch để dụ yêu thú.",
+   "place": "Hồng hô đảo",
+   "quote": "đem cây con Nghê Thường Thảo dời sang đó",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": false,
+   "at": 390,
+   "reveal": 390,
+   "title": "Giới hạn tuổi ba trăm năm",
+   "desc": "Cây bốn trăm năm dụ tới yêu thú cấp sáu Kê quan giao, Hàn Lập rút ra chỉ nên thôi thúc đến ba trăm năm.",
+   "place": "Loạn Tinh Hải",
+   "quote": "Nghê Thường Thảo tốt nhất chỉ thôi thúc cho đến khi nó đạt đến ba trăm năm tuổi là được",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 391,
+   "reveal": 391,
+   "title": "Phệ Kim Trùng lao vào ăn",
+   "desc": "Thử ném vào trùng thất, đám Phệ Kim Trùng xông tới gặm sạch Nghê Thường Thảo.",
+   "place": "Loạn Tinh Hải",
+   "quote": "cả đám đều nhằm phía Nghê Thường Thảo đang phát ra khí tức cổ quái mà xông tới",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 392,
+   "reveal": 392,
+   "title": "Giải quyết việc nuôi Phệ Kim Trùng",
+   "desc": "Cho Phệ Kim Trùng ăn đều mỗi tháng khiến chúng hung dữ, cắn nuốt nhau và đẻ trứng.",
+   "place": "",
+   "quote": "Không nghĩ tới lại may mắn giải quyết được vấn đề nuôi dưỡng Phệ Kim Trùng.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 407,
+   "reveal": 407,
+   "title": "Số trùng lớn, thảo không đủ",
+   "desc": "Khi trùng lên đến mấy vạn con, một chút Nghê Thường Thảo khó khiến chúng đẻ trứng tiến hoá nữa.",
+   "place": "",
+   "quote": "chỉ với một chút Nghê Thường Thảo thật sự khó có thể làm cho chúng nó đẻ trứng lần nữa để tiến hóa",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 508,
+   "reveal": 508,
+   "title": "Thử với Kim Ti Tằm: trứng chết",
+   "desc": "Kim Ti Tằm ăn Nghê Thường Thảo có đẻ trứng nhưng đều là trứng chết.",
+   "place": "",
+   "quote": "đích xác là có sinh trứng, nhưng số trắng này đều là trứng chết",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 509,
+   "reveal": 509,
+   "title": "Trồng giữa trận pháp dụ yêu đan",
+   "desc": "Hàn Lập bày bốn pháp trận trên vùng san hô rồi trồng thảo ở trung tâm để dụ yêu thú lấy đan.",
+   "place": "Loạn Tinh Hải",
+   "quote": "cẩn thận đem Nghê Thường Thảo trồng ở trung tâm trận pháp",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 509,
+   "reveal": 509,
+   "title": "Cây ba trăm năm dụ yêu thú Ô Long",
+   "desc": "Từng dùng cây ba trăm năm dẫn tới yêu thú Ô Long cấp sáu bảy, suýt mất mạng, phải bỏ trận bỏ chạy.",
+   "place": "Loạn Tinh Hải",
+   "quote": "dùng Nghê Thường Thảo ba trăm năm dẫn tới yêu thú Ô Long cấp sáu bảy gì đó",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 511,
+   "reveal": 511,
+   "title": "Thu hồi sau khi săn Lưu Ly Thú",
+   "desc": "Sau khi giết Lưu Ly Thú, Hàn Lập thu trận cụ và Nghê Thường Thảo.",
+   "place": "Loạn Tinh Hải",
+   "quote": "xoay người đem khí cụ bố trận đảo san hô phụ cận cùng Nghê Thường Thảo thu vào",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": false,
+   "at": 515,
+   "reveal": 515,
+   "title": "Mất tác dụng với tam sắc Phệ Kim Trùng",
+   "desc": "Tam sắc Phệ Kim Trùng ăn không còn biến hoá, thảo mất khả năng tăng sinh sản với trùng đã tiến hoá.",
+   "place": "",
+   "quote": "Nghê Thường Thảo đã mất đi khả năng tăng cao số lượng sinh sản kì diệu đối với Phệ Kim Trùng đã tiến hóa",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 527,
+   "reveal": 527,
+   "title": "Vô dụng với yêu thú cấp tám",
+   "desc": "Hàn Lập tiếc vì thảo không còn tác dụng với yêu thú cấp tám.",
+   "place": "Loạn Tinh Hải",
+   "quote": "Nghê thường thảo đối với yêu thú cấp tám thì đã không còn có tác dụng",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 650,
+   "reveal": 650,
+   "title": "Dùng thúc Lục Dực Sương Công",
+   "desc": "Có đám rết, Hàn Lập dùng Nghê Thường Thảo thúc sinh trưởng, đoán cũng hữu dụng như với Phệ Kim Trùng.",
+   "place": "Lạc Vân Tông",
+   "quote": "dùng Nghê Thường Thảo tiến hành thúc dục sinh trưởng",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 844,
+   "reveal": 844,
+   "title": "Ấu trùng Sương Công lớn chậm",
+   "desc": "Ấu trùng Lục Dực Sương Công ăn thảo nhiều năm nhưng chỉ lột xác một lần, lớn rất chậm.",
+   "place": "",
+   "quote": "Ấu trùng Lục Dực Sương Công trải qua mấy năm không ngừng ăn Nghê Thường Thảo",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 847,
+   "reveal": 847,
+   "title": "Mang theo, bị trưởng lão Đột Ngột gặp",
+   "desc": "Vì thảo thôi thục bằng san hô mang theo tiện, Hàn Lập chủ quan không bố trí ẩn hình nên bị lộ.",
+   "place": "Bộ lạc Đột Ngột",
+   "quote": "Bởi vỉ Nghê Thường thảo dùng san hô để thôi thục khi mang theo bên mình khá tiện",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 897,
+   "reveal": 897,
+   "title": "Mười ba lá làm mồi dụ Hạo dương điểu",
+   "desc": "Cùng Đại Diễn thần quân, Hàn Lập trồng cây mười ba lá trên san hô giữa rừng đào để dụ yêu thú cấp bảy.",
+   "place": "Thiên Nhạc sơn mạch",
+   "quote": "một gốc linh thảo mỏng manh có mười ba lá",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 898,
+   "reveal": 898,
+   "title": "Dụ Hạo Thiên điểu và Thổ Giáp long",
+   "desc": "Hai yêu thú lao xuống nhắm vào thảo, Thổ Giáp long trúng bẫy hàn khí của mười hai Lục Dực Sương Công.",
+   "place": "Thiên Nhạc sơn mạch",
+   "quote": "Mục tiêu đúng là Nghê Thường Thảo phía dưới.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1086,
+   "reveal": 1086,
+   "title": "Không dụ nổi yêu thú cấp tám",
+   "desc": "Yêu thú cấp tám đã hoá hình, mở linh trí nên Nghê Thường Thảo không dụ được.",
+   "place": "Loạn Tinh Hải",
+   "quote": "dùng Nghê Thường Thảo cũng không cách nào dụ tới",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1291,
+   "reveal": 1291,
+   "title": "Nuôi hơn vạn Phệ Kim Trùng đủ điều kiện",
+   "desc": "Nhờ Nghê Thường Thảo nuôi hơn vạn Phệ Kim Trùng, Hàn Lập đã đủ điều kiện để tiến hoá hoàn toàn.",
+   "place": "Thiên Uyên Thành",
+   "quote": "Hắn đã dùng Nghê Thường Thảo nuôi hơn vạn con Phệ Kim Trùng",
+   "conf": "med"
+  }
+ ]
+}

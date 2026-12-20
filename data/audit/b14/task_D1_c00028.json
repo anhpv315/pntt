@@ -1,0 +1,170 @@
+{
+ "id": "c00028",
+ "related_ids": [],
+ "note": "Man Hồ Tử (20 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  346,
+  1358
+ ],
+ "summary_mentions": [
+  412,
+  413,
+  414,
+  424,
+  426,
+  427,
+  444,
+  445,
+  446,
+  455,
+  461,
+  462,
+  463,
+  464,
+  465,
+  466,
+  467,
+  469,
+  471,
+  473,
+  474,
+  475,
+  869,
+  942,
+  963,
+  969,
+  977,
+  978,
+  996,
+  997,
+  998,
+  1004,
+  1005,
+  1022,
+  1105,
+  1106,
+  1107,
+  1116,
+  1117,
+  1119,
+  1120,
+  1268,
+  1269
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Man Hồ Tử",
+    "first_seq": 424
+   },
+   {
+    "name": "Man huynh",
+    "first_seq": 424
+   },
+   {
+    "name": "Man mỗ",
+    "first_seq": 424
+   },
+   {
+    "name": "quái nhân",
+    "first_seq": 424
+   },
+   {
+    "name": "bổn đảo chủ",
+    "first_seq": 435
+   },
+   {
+    "name": "Man đạo hữu",
+    "first_seq": 442
+   },
+   {
+    "name": "Man Hô tử",
+    "first_seq": 452
+   },
+   {
+    "name": "Man Hồ tử",
+    "first_seq": 452
+   },
+   {
+    "name": "đại gia",
+    "first_seq": 473
+   },
+   {
+    "name": "Man sư",
+    "first_seq": 1116
+   },
+   {
+    "name": "gia sư",
+    "first_seq": 1116
+   },
+   {
+    "name": "sư phó",
+    "first_seq": 1116
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 427
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "vào truyền tống trận cùng Thanh Dịch cư sĩ",
+     "first_seq": 428,
+     "n": 1
+    },
+    {
+     "place": "đại hạp cốc",
+     "first_seq": 444,
+     "n": 1
+    },
+    {
+     "place": "Thạch điện (Hư Thiên Điện)",
+     "first_seq": 454,
+     "n": 1
+    },
+    {
+     "place": "chạy khỏi Hư Thiên Điện qua thềm đá, bị đám Nguyên Anh đuổi ",
+     "first_seq": 475,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1107,
+    "kind": "bi_huy",
+    "form": "Tọa hóa",
+    "desc": "Man Hồ Tử, chỉ còn Nguyên Anh, tọa hóa."
+   }
+  ]
+ }
+}

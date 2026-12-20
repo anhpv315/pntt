@@ -1,0 +1,58 @@
+{
+ "id": "i00045",
+ "related_ids": [],
+ "note": "Hắc Phong Kỳ (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  998,
+  999,
+  1003,
+  1004,
+  1005,
+  1014,
+  1022,
+  1025,
+  1029,
+  1033,
+  1165
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Phong Kỳ",
+    "first_seq": 977
+   },
+   {
+    "name": "Hắc Phong kỳ",
+    "first_seq": 998
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "biến mất",
+     "first_seq": 1008,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1029,
+    "kind": "hu_hai",
+    "form": "Hắc Phong Kỳ (hơn nửa bị phá, còn linh tính)",
+    "desc": "Linh bảo bị phá hủy hơn nửa, Hàn Lập thu nửa còn lại, linh tính chưa mất hết."
+   }
+  ]
+ }
+}

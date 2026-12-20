@@ -1,0 +1,106 @@
+{
+ "id": "c00039",
+ "related_ids": [],
+ "note": "Thiên Nguyên Thánh Hoàng (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1212,
+  1232,
+  1236,
+  1294,
+  1701,
+  1711,
+  1712,
+  1717,
+  1718,
+  1719,
+  1728,
+  1805,
+  1976
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nho Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Thiên Nguyên Thánh Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Thánh Hoàng",
+    "first_seq": 1229
+   },
+   {
+    "name": "Thiên Nguyên huynh",
+    "first_seq": 1294
+   },
+   {
+    "name": "Trung niên nho sinh",
+    "first_seq": 1294
+   },
+   {
+    "name": "Thánh hoàng",
+    "first_seq": 1717
+   },
+   {
+    "name": "người mặc nho bào trắng",
+    "first_seq": 1717
+   },
+   {
+    "name": "bổn hoàng",
+    "first_seq": 1718
+   },
+   {
+    "name": "nho sinh mặc áo bào trắng",
+    "first_seq": 1718
+   },
+   {
+    "name": "Thiên Nguyên",
+    "first_seq": 1726
+   },
+   {
+    "name": "Thiên Nguyên Thánh hoàng",
+    "first_seq": 1735
+   },
+   {
+    "name": "Thiên Nguyên thánh hoàng",
+    "first_seq": 1737
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1717
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

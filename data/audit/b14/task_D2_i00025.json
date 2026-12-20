@@ -1,0 +1,100 @@
+{
+ "id": "i00025",
+ "related_ids": [],
+ "note": "Cửu Khúc Linh Sâm (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  346,
+  1687
+ ],
+ "summary_mentions": [
+  425,
+  434,
+  435,
+  436,
+  438,
+  439,
+  477,
+  488,
+  504,
+  587,
+  618,
+  619,
+  1643
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cửu khúc linh sâm",
+    "first_seq": 425
+   },
+   {
+    "name": "Cửu Khúc Linh Sâm",
+    "first_seq": 434
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "ẩn trong tiểu thạch sơn",
+     "first_seq": 436,
+     "n": 1
+    },
+    {
+     "place": "giấu bản thể trong hốc đá",
+     "first_seq": 437,
+     "n": 1
+    },
+    {
+     "place": "trồng ở trung tâm dược viên trong động phủ, bọc đất và cấm c",
+     "first_seq": 504,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "tiểu dược viên trong động phủ của Hàn Lập",
+     "first_seq": 587,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 440,
+    "kind": "dung_hop",
+    "form": "Hóa thân nhập lại bản thể",
+    "desc": "Hóa thân thỏ trắng tiếp xúc bản thể nên tự nhập vào bản thể."
+   }
+  ]
+ }
+}

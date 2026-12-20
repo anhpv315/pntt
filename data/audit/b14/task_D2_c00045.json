@@ -1,0 +1,132 @@
+{
+ "id": "c00045",
+ "related_ids": [],
+ "note": "Hoa Thạch lão tổ (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2252,
+  2254,
+  2299,
+  2329,
+  2339,
+  2340,
+  2364,
+  2367,
+  2380,
+  2382,
+  2398,
+  2404
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoa Thạc",
+    "first_seq": 2252
+   },
+   {
+    "name": "Hoa Thạch",
+    "first_seq": 2252
+   },
+   {
+    "name": "lão tổ Hoa Thạch",
+    "first_seq": 2252
+   },
+   {
+    "name": "Hoa Thạch lão tổ",
+    "first_seq": 2297
+   },
+   {
+    "name": "Hóa Thạch lão tổ",
+    "first_seq": 2316
+   },
+   {
+    "name": "Hoa huynh",
+    "first_seq": 2330
+   },
+   {
+    "name": "Hoa Thạch Lão Tổ",
+    "first_seq": 2364
+   },
+   {
+    "name": "Thạch lão tổ",
+    "first_seq": 2382
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2254
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2252,
+    "value": "bị Hàn Lập buộc làm người dẫn đường tìm đài tế"
+   },
+   {
+    "seq": 2254,
+    "value": "theo Hàn Lập (tự nhận nửa đệ tử)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Mặc Linh Thánh Thuyền (bị bắt lên)",
+     "first_seq": 2252,
+     "n": 1
+    },
+    {
+     "place": "Thánh Đảo",
+     "first_seq": 2254,
+     "n": 1
+    },
+    {
+     "place": "ở lại nơi ở cùng mười hai Hương Nữ",
+     "first_seq": 2319,
+     "n": 1
+    },
+    {
+     "place": "Huyết Thiên Đại Lục",
+     "first_seq": 2329,
+     "n": 1
+    },
+    {
+     "place": "ở lại động phủ tạm trong Vạn Nguyệt sơn mạch chờ Hàn Lập",
+     "first_seq": 2340,
+     "n": 1
+    },
+    {
+     "place": "tới chỗ Hàn Lập bằng thuyền tam giác",
+     "first_seq": 2364,
+     "n": 1
+    },
+    {
+     "place": "Tiểu Linh Thiên (đi theo Mặc Linh Thánh Thuyền qua thông đạo",
+     "first_seq": 2382,
+     "n": 1
+    },
+    {
+     "place": "rời Mặc Linh Thánh Thuyền đi sưu tập tài liệu Tiểu Linh Thiê",
+     "first_seq": 2388,
+     "n": 1
+    },
+    {
+     "place": "rời đi",
+     "first_seq": 2398,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

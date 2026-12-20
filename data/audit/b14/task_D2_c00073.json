@@ -1,0 +1,131 @@
+{
+ "id": "c00073",
+ "related_ids": [],
+ "note": "Yến Như Yên (10 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  253,
+  254,
+  255,
+  355,
+  356,
+  357,
+  447,
+  665,
+  667,
+  668,
+  674,
+  679,
+  728,
+  734,
+  770,
+  772,
+  893,
+  914,
+  948,
+  950,
+  953,
+  954,
+  955,
+  959,
+  1056,
+  1057,
+  1155,
+  1156
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Như Yên",
+    "first_seq": 252
+   },
+   {
+    "name": "Yên nhi",
+    "first_seq": 252
+   },
+   {
+    "name": "Yến Nhi",
+    "first_seq": 252
+   },
+   {
+    "name": "Yến Như Yên",
+    "first_seq": 252
+   },
+   {
+    "name": "Yên tiểu thư",
+    "first_seq": 254
+   },
+   {
+    "name": "mỹ phụ",
+    "first_seq": 665
+   },
+   {
+    "name": "Yên Như Yên",
+    "first_seq": 670
+   },
+   {
+    "name": "Yến đạo hữu",
+    "first_seq": 677
+   },
+   {
+    "name": "Yến tiên tử",
+    "first_seq": 1154
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 665
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1154
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 665,
+    "value": "Quỷ Linh Môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "id": "c00033",
+ "related_ids": [],
+ "note": "Huyền Cốt lão ma (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  397,
+  401,
+  402,
+  421,
+  424,
+  425,
+  427,
+  432,
+  433,
+  434,
+  435,
+  436,
+  437,
+  438,
+  439,
+  440,
+  443,
+  445,
+  446,
+  454,
+  455,
+  460,
+  461,
+  463,
+  469,
+  470,
+  471,
+  472,
+  474,
+  475,
+  476,
+  477,
+  478,
+  479,
+  480,
+  481,
+  482,
+  485,
+  498,
+  504,
+  505,
+  514,
+  653,
+  728,
+  729,
+  731,
+  738,
+  744,
+  747,
+  831,
+  832,
+  834,
+  835,
+  839,
+  840
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Cốt",
+    "first_seq": 424
+   },
+   {
+    "name": "Huyền Cốt lão ma",
+    "first_seq": 424
+   },
+   {
+    "name": "Huyền Cốt thượng nhân",
+    "first_seq": 424
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 424
+   },
+   {
+    "name": "lão quái Huyền Cốt",
+    "first_seq": 432
+   },
+   {
+    "name": "thanh niên áo xanh",
+    "first_seq": 432
+   },
+   {
+    "name": "Huyền Cốt Thượng Nhân",
+    "first_seq": 438
+   },
+   {
+    "name": "lão quái",
+    "first_seq": 438
+   },
+   {
+    "name": "Huyền Cốt lão quỷ",
+    "first_seq": 446
+   },
+   {
+    "name": "bản thương nhân",
+    "first_seq": 479
+   },
+   {
+    "name": "bản thượng nhân",
+    "first_seq": 479
+   },
+   {
+    "name": "lão ma Huyền Cốt",
+    "first_seq": 479
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 425
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "vào truyền tống trận",
+     "first_seq": 428,
+     "n": 1
+    },
+    {
+     "place": "ẩn trốn gần đó",
+     "first_seq": 440,
+     "n": 1
+    },
+    {
+     "place": "Thạch điện (Hư Thiên Điện)",
+     "first_seq": 454,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

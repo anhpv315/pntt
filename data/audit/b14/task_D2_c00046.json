@@ -1,0 +1,193 @@
+{
+ "id": "c00046",
+ "related_ids": [],
+ "note": "Lệ Phi Vũ (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  17,
+  18,
+  19,
+  20,
+  21,
+  23,
+  32,
+  33,
+  34,
+  35,
+  36,
+  38,
+  40,
+  42,
+  68,
+  72,
+  73,
+  75,
+  76,
+  78,
+  79,
+  82,
+  83,
+  84,
+  86,
+  95,
+  97,
+  161,
+  910
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lệ Phi Vũ",
+    "first_seq": 20
+   },
+   {
+    "name": "Lệ sư huynh",
+    "first_seq": 20
+   },
+   {
+    "name": "Lệ đại sư huynh",
+    "first_seq": 32
+   },
+   {
+    "name": "Lê Phi Vũ",
+    "first_seq": 69
+   },
+   {
+    "name": "Lệ hộ pháp",
+    "first_seq": 69
+   },
+   {
+    "name": "Lệ đại đường chủ",
+    "first_seq": 69
+   },
+   {
+    "name": "Lệ Đường chủ",
+    "first_seq": 79
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 20,
+    "value": "đệ tử của một hộ pháp bình thường (Thất huyền môn)"
+   },
+   {
+    "seq": 32,
+    "value": "Thất tuyệt đường (đệ tử tu luyện)"
+   },
+   {
+    "seq": 42,
+    "value": "hộ pháp Thất Huyền môn"
+   },
+   {
+    "seq": 73,
+    "value": "phó đường chủ Ngoại nhận đường"
+   },
+   {
+    "seq": 82,
+    "value": "cải trang Đoạn Thủy môn (giả)"
+   },
+   {
+    "seq": 86,
+    "value": "Thất huyền môn, tham gia tử đấu"
+   },
+   {
+    "seq": 95,
+    "value": "được hứa chức Phó Đường chủ Ngoại nhận đường"
+   },
+   {
+    "seq": 97,
+    "value": "đệ tử Vương Tuyệt Sở, Đường chủ Ngoại nhận đường"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "về nhà điều dưỡng, hẹn lấy thuốc ở cốc khẩu",
+     "first_seq": 21,
+     "n": 1
+    },
+    {
+     "place": "về nhanh để thử thuốc",
+     "first_seq": 23,
+     "n": 1
+    },
+    {
+     "place": "đi cùng đội đàm phán tới Lạc sa pha",
+     "first_seq": 75,
+     "n": 1
+    },
+    {
+     "place": "Lạc Nhật Phong",
+     "first_seq": 83,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

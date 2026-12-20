@@ -1,0 +1,134 @@
+{
+ "id": "c00060",
+ "related_ids": [],
+ "note": "Lệnh Hồ lão tổ (11 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  251,
+  252,
+  253,
+  254,
+  342,
+  343,
+  376,
+  399,
+  400,
+  631,
+  632,
+  633,
+  634,
+  635,
+  667,
+  701,
+  703,
+  704,
+  770,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  813
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lệnh Hồ lão tổ",
+    "first_seq": 342
+   },
+   {
+    "name": "bất lão ông",
+    "first_seq": 342
+   },
+   {
+    "name": "cẩm y lão giả",
+    "first_seq": 342
+   },
+   {
+    "name": "lão tổ",
+    "first_seq": 342
+   },
+   {
+    "name": "Lệnh Hồ lão quái",
+    "first_seq": 652
+   },
+   {
+    "name": "Lệnh Hồ lão quỷ",
+    "first_seq": 652
+   },
+   {
+    "name": "Lệnh Hồ Lão Tổ",
+    "first_seq": 667
+   },
+   {
+    "name": "Lệnh Hồ đạo hữu",
+    "first_seq": 701
+   },
+   {
+    "name": "Lệnh Hồ sư bá",
+    "first_seq": 766
+   },
+   {
+    "name": "Lệnh Hồ tổ sư",
+    "first_seq": 766
+   },
+   {
+    "name": "lão tổ Hoàng Phong Cốc",
+    "first_seq": 770
+   },
+   {
+    "name": "Lệnh Hồ Lão tổ",
+    "first_seq": 806
+   },
+   {
+    "name": "Lệnh Hồ lão giả",
+    "first_seq": 806
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 342
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "bay đến bên cạnh bạch y nữ tử, liên thủ",
+     "first_seq": 807,
+     "n": 1
+    },
+    {
+     "place": "trong độc vụ của Ngụy Vô Nhai",
+     "first_seq": 813,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

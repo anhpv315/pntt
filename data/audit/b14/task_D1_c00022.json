@@ -1,0 +1,146 @@
+{
+ "id": "c00022",
+ "related_ids": [],
+ "note": "Lý Hóa Nguyên (22 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  146,
+  1358
+ ],
+ "summary_mentions": [
+  171,
+  172,
+  173,
+  174,
+  193,
+  208,
+  209,
+  210,
+  216,
+  228,
+  233,
+  234,
+  235,
+  236,
+  240,
+  241,
+  242,
+  243,
+  269,
+  270,
+  275,
+  298,
+  366,
+  650,
+  688,
+  934,
+  1116,
+  1258,
+  1260,
+  1263,
+  1278,
+  1284
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lý Hoa Nguyên",
+    "first_seq": 206
+   },
+   {
+    "name": "Lý Hóa Nguyên",
+    "first_seq": 206
+   },
+   {
+    "name": "Lý sư thúc",
+    "first_seq": 206
+   },
+   {
+    "name": "Lý sư tổ",
+    "first_seq": 206
+   },
+   {
+    "name": "sư phụ",
+    "first_seq": 228
+   },
+   {
+    "name": "Lý sư phó",
+    "first_seq": 230
+   },
+   {
+    "name": "sư phó",
+    "first_seq": 230
+   },
+   {
+    "name": "sư tôn",
+    "first_seq": 230
+   },
+   {
+    "name": "Lý tiên sư",
+    "first_seq": 275
+   },
+   {
+    "name": "gia sư",
+    "first_seq": 275
+   },
+   {
+    "name": "Lý tiên sinh",
+    "first_seq": 281
+   },
+   {
+    "name": "vị sư phó",
+    "first_seq": 295
+   },
+   {
+    "name": "Lý sư đệ",
+    "first_seq": 688
+   },
+   {
+    "name": "áo bào trắng nho sinh",
+    "first_seq": 1215
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Lục Ba động",
+     "first_seq": 234,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

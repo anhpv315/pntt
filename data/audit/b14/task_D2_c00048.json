@@ -1,0 +1,102 @@
+{
+ "id": "c00048",
+ "related_ids": [],
+ "note": "Tân Như Âm (13 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  273,
+  274,
+  346,
+  347,
+  348,
+  352,
+  627,
+  634,
+  635,
+  1069,
+  1093,
+  1094,
+  1095,
+  1126,
+  1127,
+  1128
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Như Âm",
+    "first_seq": 273
+   },
+   {
+    "name": "Tân Như Âm",
+    "first_seq": 273
+   },
+   {
+    "name": "Tân cô nương",
+    "first_seq": 273
+   },
+   {
+    "name": "Tân đạo hữu",
+    "first_seq": 273
+   },
+   {
+    "name": "Âm nhi",
+    "first_seq": 273
+   },
+   {
+    "name": "quả phụ Tân thị",
+    "first_seq": 346
+   },
+   {
+    "name": "Tân Âm Như",
+    "first_seq": 405
+   },
+   {
+    "name": "Tần Như Âm",
+    "first_seq": 627
+   },
+   {
+    "name": "Tân tiểu thư",
+    "first_seq": 634
+   },
+   {
+    "name": "Tân tiền bối",
+    "first_seq": 1126
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "c00043",
+ "related_ids": [],
+ "note": "Bạch Quả Nhi (14 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1699,
+  1714,
+  1715,
+  1716,
+  1719,
+  1720,
+  1721,
+  1733,
+  1758,
+  1770,
+  1771,
+  1772,
+  1800,
+  1801,
+  1804,
+  1805,
+  1945,
+  1951,
+  1966,
+  1967,
+  1985,
+  2044,
+  2045,
+  2062,
+  2063,
+  2064,
+  2080,
+  2081,
+  2091,
+  2108,
+  2109,
+  2128,
+  2130,
+  2132,
+  2133,
+  2134,
+  2138,
+  2168,
+  2170,
+  2176,
+  2178,
+  2185,
+  2191,
+  2192,
+  2203,
+  2248,
+  2249,
+  2250,
+  2252,
+  2253,
+  2299,
+  2319,
+  2329,
+  2339,
+  2340,
+  2364,
+  2367,
+  2380,
+  2381,
+  2382,
+  2385,
+  2386,
+  2434
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Quả Nhi",
+    "first_seq": 1714
+   },
+   {
+    "name": "Ngân Hạnh Nhi",
+    "first_seq": 1714
+   },
+   {
+    "name": "Quá Nhi",
+    "first_seq": 1714
+   },
+   {
+    "name": "Quả Nhi",
+    "first_seq": 1714
+   },
+   {
+    "name": "Ngân hạnh nhi",
+    "first_seq": 1719
+   },
+   {
+    "name": "nữ đồng",
+    "first_seq": 1719
+   },
+   {
+    "name": "tiểu nha đầu",
+    "first_seq": 1719
+   },
+   {
+    "name": "Bạch Quả nhi",
+    "first_seq": 1758
+   },
+   {
+    "name": "Bạch tiên tử",
+    "first_seq": 1770
+   },
+   {
+    "name": "ngân cẩm y thiếu nữ",
+    "first_seq": 1770
+   },
+   {
+    "name": "bạch y nữ tử",
+    "first_seq": 1800
+   },
+   {
+    "name": "sư cô",
+    "first_seq": 1800
+   },
+   {
+    "name": "Bạch sư muội",
+    "first_seq": 1801
+   },
+   {
+    "name": "con bé Bạch Quả Nhi",
+    "first_seq": 2191
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 1770
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1771
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1801
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 2199
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1721,
+    "value": "đệ tử ký danh của Hàn Lập"
+   },
+   {
+    "seq": 1759,
+    "value": "ký danh đệ tử Hàn Lập"
+   },
+   {
+    "seq": 1766,
+    "value": "đệ tử của Hàn Lập (gọi sư tôn)"
+   },
+   {
+    "seq": 2199,
+    "value": "môn hạ đệ tử của Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "động phủ của Hàn Lập",
+     "first_seq": 1771,
+     "n": 1
+    },
+    {
+     "place": "du ngoạn Nhân tộc",
+     "first_seq": 1773,
+     "n": 1
+    },
+    {
+     "place": "động phủ Hàn Lập",
+     "first_seq": 1774,
+     "n": 1
+    },
+    {
+     "place": "gần Thiên Uyên thành",
+     "first_seq": 1800,
+     "n": 1
+    },
+    {
+     "place": "Huyền Vũ Hoàng Thành",
+     "first_seq": 1801,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "ra ngoài du lịch cùng một đám người",
+     "first_seq": 2191,
+     "n": 1
+    },
+    {
+     "place": "thành Thiên Uyên (đi khu hoang dã rèn luyện)",
+     "first_seq": 2249,
+     "n": 1
+    },
+    {
+     "place": "khu hoang dã",
+     "first_seq": 2252,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

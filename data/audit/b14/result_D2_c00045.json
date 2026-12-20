@@ -1,0 +1,225 @@
+{
+ "id": "c00045",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 2252,
+   "title": "Yêu tu Thủy tộc, lão tổ vùng Yêu tộc",
+   "desc": "Hoa Thạch là yêu tu Thủy tộc Hợp Thể Kỳ, tự xưng lão tổ, có nhà riêng ở khu vực lãnh địa Yêu tộc, cưỡi con trăn xanh.",
+   "place": "Lãnh địa Yêu tộc",
+   "quote": "Đứa tiểu bối nào dám đến nghịch ngợm nhà của lão tổ Hoa Thạch ta?",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2252,
+   "reveal": 2252,
+   "title": "Bị Hàn Lập bắt làm người dẫn đường",
+   "desc": "Hàn Lập cùng Ngân Nguyệt, Chu Quả Nhi trên Mặc Linh Thánh Thuyền sai khôi lỗi bắt Hoa Thạch, phong pháp lực, buộc dẫn đường tìm đài tế.",
+   "place": "Mật Vân Hung Lâm",
+   "quote": "Tại hạ là Hoa Thạch xin ra mắt các vị đạo hữu.",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2253,
+   "reveal": 2253,
+   "title": "Dẫn đường đến đài tế",
+   "desc": "Hoa Thạch kính cẩn dẫn đường tới tòa đài tế ở trung tâm rừng Mật Vân Hung Lâm rồi theo lệnh Hàn Lập.",
+   "place": "Mật Vân Hung Lâm",
+   "quote": "Hoa Thạch, ngươi dẫn đến đây là được.",
+   "conf": "med"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 2254,
+   "reveal": 2254,
+   "title": "Được mang về Thánh Đảo làm tùy tùng",
+   "desc": "Hàn Lập thấy Hoa Thạch giỏi thần thông dưới nước nên mang về Thánh Đảo, hắn mừng rỡ đi theo.",
+   "place": "Thánh Đảo",
+   "quote": "mang theo hắn về Thánh Đảo đi",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 2254,
+   "reveal": 2254,
+   "title": "Đột phá Hợp Thể Trung Kỳ",
+   "desc": "Nhờ Hàn Lập ban đan dược và chỉ bảo, nửa năm sau Hoa Thạch phá được bình cảnh sơ kỳ Hợp Thể.",
+   "place": "Thánh Đảo",
+   "quote": "Chỉ mới nửa năm gã đột phá thành công tu vi sơ kỳ",
+   "conf": "med"
+  },
+  {
+   "type": "danh_xung",
+   "pre": false,
+   "at": 2254,
+   "reveal": 2254,
+   "title": "Tự nhận nửa đệ tử của Hàn Lập",
+   "desc": "Vì cảm kích, Hoa Thạch dần tự nhận mình là một nửa đệ tử của Hàn Lập; sau gọi Hàn Lập là Hàn sư.",
+   "place": "Thánh Đảo",
+   "quote": "gã bắt đầu dần dần tự nhận mình là một nửa đệ tử của Hàn Lập",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2299,
+   "reveal": 2299,
+   "title": "Rời đảo cùng Hàn Lập đi xa",
+   "desc": "Hàn Lập đặt tên Thanh Nguyên Cung rồi dẫn Chu Quả Nhi, Hoa Thạch lên Cự Thuyền lên đường.",
+   "place": "Thanh Nguyên Cung",
+   "quote": "Hoa Thạch, Chu Qủa Nhi, lên đường thôi.",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2319,
+   "reveal": 2319,
+   "title": "Ở lại với mười hai Hương Nữ",
+   "desc": "Hàn Lập dặn Hoa Thạch cùng mười hai Hương Nữ ở lại, chỉ đem Huyết Phách và Chu Quả Nhi đi.",
+   "place": "Hương thị trấn",
+   "quote": "Hàn Lập liền dặn dò để Hoa Thạch lão tổ cũng mười hai Hương Nữ ở lại",
+   "conf": "med"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2329,
+   "reveal": 2329,
+   "title": "Đến Huyết Thiên Đại Lục",
+   "desc": "Hoa Thạch cùng nhóm truyền tống tới Huyết Thiên Đại Lục, đi lấy ngọc giản giúp cả bọn.",
+   "place": "Huyết Thiên Đại Lục",
+   "quote": "Ngọc giản này tất nhiên không phải do hắn tự đi lấy, mà là Hoa Thạch lão tổ đi lấy về cho cả bọn.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2330,
+   "reveal": 2330,
+   "title": "Hóa cự mãng đen đối đầu nữ tử lạnh lùng",
+   "desc": "Hoa Thạch phóng hắc khí hóa cự mãng đen nhìn thẳng cô gái lạnh lùng, nghe Huyết Phách giải thích mới thu lại.",
+   "place": "Huyết Thiên Đại Lục",
+   "quote": "Hoa Thạch lão tổ cảm thấy lời Huyết Phách nói có lý nên mới đem cự mãng vừa biến ảo ra thu lại",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2333,
+   "reveal": 2333,
+   "title": "Điều khiển khôi lỗi bằng lệnh bài",
+   "desc": "Hoa Thạch dùng pháp khí lệnh bài thu khôi lỗi đầy trời về cự thuyền theo lệnh Hàn Lập.",
+   "place": "Mặc Linh Thánh Thuyền",
+   "quote": "Hoa Thạch lão tổ đáp ứng một tiếng, sau đó lấy ra một kiện pháp khí hình lệnh bài",
+   "conf": "med"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2340,
+   "reveal": 2340,
+   "title": "Ở lại động phủ Vạn Nguyệt chờ Hàn Lập",
+   "desc": "Hàn Lập vào Thiên Đỉnh Cung bằng Hư Thiên đỉnh, dặn Hoa Thạch và Chu Quả Nhi ở lại động phủ.",
+   "place": "Vạn Nguyệt sơn mạch",
+   "quote": "Hoa Thạch, ngươi và Chu Quả Nhi ở lại nơi này",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2367,
+   "reveal": 2367,
+   "title": "Điều khiển phi thuyền tới Thiên Mã thành",
+   "desc": "Hoa Thạch bấm pháp quyết lái phi thuyền chuyển hướng, theo Hàn Lập tới Thiên Mã thành rồi qua tiểu giới.",
+   "place": "Thiên Mã thành",
+   "quote": "Hoa Thạch lão tổ dù có chút kinh ngạc, nhưng bàn tay vội vàng bấm pháp quyết",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2367,
+   "reveal": 2367,
+   "title": "Thay phiên canh gác trước đại chiến",
+   "desc": "Trước cuộc chiến cường giả, Hàn Lập dặn Chu Quả Nhi và Hoa Thạch thay phiên đợi lệnh bên ngoài.",
+   "place": "Cứ điểm gần Minh giới",
+   "quote": "căn dặn Chu Quả Nhi cùng Hoa Thạch lão tổ thay phiên nhau ở bên ngoài đợi lệnh",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2377,
+   "reveal": 2377,
+   "title": "Nhận tìm cửa vào dưới biển, gọi Hàn sư",
+   "desc": "Hoa Thạch nhận việc tìm cửa vào dưới nước, tự xưng đệ tử, gọi Hàn Lập là Hàn sư.",
+   "place": "Biển",
+   "quote": "đối với đệ tử mà nói, thế giới dưới nước cũng giống như lục địa mà thôi",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2381,
+   "reveal": 2381,
+   "title": "Giải thích tọa độ đáy biển cho Đồ Giảo",
+   "desc": "Hàn Lập giới thiệu Hoa Thạch là linh thú trong nước đã tu luyện thành công; hắn giải thích tọa độ từ Thượng cổ Tế Đàn.",
+   "place": "Biển",
+   "quote": "Hoa Thạch là linh thú trong nước đã tu luyện thành công",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 2382,
+   "reveal": 2382,
+   "title": "Cùng Đồ Giảo xác định cửa vào, vào Tiểu Linh Thiên",
+   "desc": "Hoa Thạch cùng Đồ Giảo đo tính ra cửa vào, rồi theo lệnh đưa Thánh Thuyền cùng khôi lỗi vào Tiểu Linh Thiên.",
+   "place": "Tiểu Linh Thiên",
+   "quote": "Hoa Thạch mang Thánh Thuyền cùng với đám khôi lỗi theo vào sau",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2388,
+   "reveal": 2388,
+   "title": "Đi sưu tập tài liệu Tiểu Linh Thiên",
+   "desc": "Hàn Lập sai Hoa Thạch dẫn khôi lỗi rời Thánh Thuyền sưu tập tài liệu chỉ Tiểu Linh Thiên mới có.",
+   "place": "Tiểu Linh Thiên",
+   "quote": "Hàn Lập để cho Hoa Thạch lão tổ mang theo một đám Khôi Lỗi rời khỏi Mặc Linh Thánh Thuyền",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2398,
+   "reveal": 2398,
+   "title": "Rời Nguyên Hợp đảo theo lệnh truyền âm",
+   "desc": "Đang tu luyện ở Thiên Điện Thanh Nguyên cung, nghe truyền âm của Hàn Lập, Hoa Thạch rời Nguyên Hợp đảo.",
+   "place": "Nguyên Hợp đảo",
+   "quote": "Hoa Thạch lão tổ cũng vội vàng rời khỏi Nguyên Hợp đảo.",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2404,
+   "reveal": 2404,
+   "title": "Báo cáo chuyện gặp Băng Phượng",
+   "desc": "Hoa Thạch bẩm báo Hàn Lập chuyện gặp Băng Phượng; Lục Dực làm mồi dụ theo thỏa thuận của Minh Tôn.",
+   "place": "Thanh Nguyên Cung",
+   "quote": "bẩm báo cho Hàn Lập những điều khi hắn gặp Băng Phượng",
+   "conf": "high"
+  }
+ ]
+}

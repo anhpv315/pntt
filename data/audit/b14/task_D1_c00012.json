@@ -1,0 +1,194 @@
+{
+ "id": "c00012",
+ "related_ids": [],
+ "note": "Khí Linh Tử (26 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1712,
+  1713,
+  1715,
+  1719,
+  1721,
+  1723,
+  1724,
+  1731,
+  1737,
+  1738,
+  1739,
+  1740,
+  1741,
+  1744,
+  1800,
+  1801,
+  1966,
+  1967,
+  1969,
+  1975,
+  1984,
+  1986,
+  2191,
+  2249,
+  2252
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khí Linh Tử",
+    "first_seq": 1712
+   },
+   {
+    "name": "tiểu đạo sĩ",
+    "first_seq": 1712
+   },
+   {
+    "name": "tiểu đạo sĩ Khí Linh Tử",
+    "first_seq": 1724
+   },
+   {
+    "name": "sư đệ",
+    "first_seq": 1744
+   },
+   {
+    "name": "Khí Linh tử",
+    "first_seq": 1757
+   },
+   {
+    "name": "Khí Linh Tử sư huynh",
+    "first_seq": 1772
+   },
+   {
+    "name": "Khí Linh Tử sư đệ",
+    "first_seq": 1772
+   },
+   {
+    "name": "Đại sư huynh",
+    "first_seq": 1800
+   },
+   {
+    "name": "đạo sĩ hoàng bào",
+    "first_seq": 1800
+   },
+   {
+    "name": "đại sư huynh",
+    "first_seq": 1801
+   },
+   {
+    "name": "đồ nhi",
+    "first_seq": 1984
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 1712
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1772
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1773
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 2191
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1721,
+    "value": "theo hầu Hàn Lập, chờ thử thách để bái sư"
+   },
+   {
+    "seq": 1731,
+    "value": "đệ tử ký danh của Hàn Lập"
+   },
+   {
+    "seq": 1744,
+    "value": "sẽ gia nhập đội vệ binh thủ thành Thiên Uyên thành"
+   },
+   {
+    "seq": 1773,
+    "value": "cao cấp vệ sĩ Thiên Uyên Thành"
+   },
+   {
+    "seq": 1800,
+    "value": "thu nhận đệ tử để kế thừa Vụ Hải Quan"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đồng hành Hàn Lập đến Huyền Vũ cảnh dự Vạn bảo đại hội",
+     "first_seq": 1712,
+     "n": 1
+    },
+    {
+     "place": "tầng năm Nghênh Tiên Cung",
+     "first_seq": 1723,
+     "n": 1
+    },
+    {
+     "place": "Nghênh Tiên cung tầng chín",
+     "first_seq": 1739,
+     "n": 1
+    },
+    {
+     "place": "chỗ ở của Hàn Lập, sẽ đi Thiên Uyên thành",
+     "first_seq": 1744,
+     "n": 1
+    },
+    {
+     "place": "Thiên Uyên thành",
+     "first_seq": 1758,
+     "n": 1
+    },
+    {
+     "place": "bế quan nơi bí ẩn",
+     "first_seq": 1764,
+     "n": 1
+    },
+    {
+     "place": "động phủ Hàn Lập",
+     "first_seq": 1774,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "thành Thiên Uyên",
+     "first_seq": 2249,
+     "n": 1
+    },
+    {
+     "place": "khu hoang dã",
+     "first_seq": 2252,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

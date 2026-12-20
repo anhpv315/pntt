@@ -1,0 +1,127 @@
+{
+ "id": "c00058",
+ "related_ids": [],
+ "note": "Khúc Nhi (12 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1359,
+  2442
+ ],
+ "summary_mentions": [
+  1541,
+  1606,
+  1643,
+  1651,
+  1665,
+  1666,
+  1667,
+  1733,
+  1945,
+  1947,
+  1966,
+  1967,
+  2026,
+  2027,
+  2098,
+  2162,
+  2381
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cửu Khúc Linh Tham (nguyên thần)",
+    "first_seq": 1606
+   },
+   {
+    "name": "Khúc Nhi",
+    "first_seq": 1606
+   },
+   {
+    "name": "Khúc nhi",
+    "first_seq": 1606
+   },
+   {
+    "name": "nữ đồng",
+    "first_seq": 1606
+   },
+   {
+    "name": "nha đầu Khúc nhi",
+    "first_seq": 1651
+   },
+   {
+    "name": "tiểu nha đầu",
+    "first_seq": 1665
+   },
+   {
+    "name": "nha đầu Khúc Nhi",
+    "first_seq": 1947
+   },
+   {
+    "name": "Cửu Khúc Linh Sâm",
+    "first_seq": 2026
+   },
+   {
+    "name": "Khúc Hồn",
+    "first_seq": 2103
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Hình",
+    "first_seq": 1606
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "dược viên, chui xuống đất",
+     "first_seq": 1606,
+     "n": 1
+    },
+    {
+     "place": "trong người Hàn Lập",
+     "first_seq": 1651,
+     "n": 1
+    },
+    {
+     "place": "trong tay áo Hàn Lập",
+     "first_seq": 1669,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1606,
+    "kind": "hoa_hinh",
+    "form": "Khúc Nhi (nữ đồng)",
+    "desc": "Sau khi bình giải, luân hồi, gần năm sau nguyên thần từ thỏ trắng biến thành nữ đồng, mở linh trí, được đặt tên Khúc Nhi."
+   }
+  ]
+ }
+}
