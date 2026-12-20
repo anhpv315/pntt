@@ -621,9 +621,25 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 @media (max-width:900px){.brand{order:-2}.theme-sw{order:-1;margin-left:auto}}
 
 /* phân loại B11: bộ lọc + nhãn (hệ, giới, phẩm cấp, nhóm sinh vật) */
-.facets{display:grid;gap:6px;margin:14px 0 0}
-.facet{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px}
-.facet>b{min-width:72px;color:var(--dim);font-weight:600}
+.facets{margin:12px 0 0}
+/* bộ lọc: 1 dòng tiêu đề, bấm tiêu đề mới xổ hàng lựa chọn bên dưới (groups.js) */
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:13px}
+.fbar>b{margin-right:4px;font-weight:600;color:var(--dim)}
+.fbtn{font:inherit;cursor:pointer;padding:4px 10px 4px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--soft);background:var(--card-c)}
+.fbtn::after{content:"";display:inline-block;width:11px;height:11px;margin:0 0 -1px 7px;background:currentColor;opacity:.65;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 2h14l-5.5 6.5V14l-3-1.5v-4z'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 2h14l-5.5 6.5V14l-3-1.5v-4z'/%3E%3C/svg%3E") center/contain no-repeat}
+.fbtn[aria-expanded=true]::after,.fbtn[data-on]::after{display:none}
+.fbtn:hover{border-color:var(--glow)}
+.fbtn[aria-expanded=true]{border-color:var(--sel-line)}
+.fbtn[data-on]{background:var(--sel-bg);color:var(--sel-ink);border-color:var(--sel-line)}
+.fbtn em{font-style:normal;font-weight:600}
+.facet{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;margin-top:8px}
+/* nút bỏ lọc: chỉ icon, không viền/nền; chỉ hiện khi đang có bộ lọc */
+.freset{display:inline-block;width:18px;height:18px;margin-left:8px;color:var(--soft);background:currentColor;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.3 6.6A8 8 0 1 1 4 12' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M2.6 2.8 3.1 10.2 10.3 8.6Z' fill='black'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.3 6.6A8 8 0 1 1 4 12' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M2.6 2.8 3.1 10.2 10.3 8.6Z' fill='black'/%3E%3C/svg%3E") center/contain no-repeat}
+.freset:hover{color:var(--sel-line)}
+.facet[hidden]{display:none}
 .facet a{padding:2px 10px;border-radius:999px;border:1px solid var(--line2);background:var(--card-c);color:var(--soft)}
 .facet a:hover{border-color:var(--glow);text-decoration:none}
 .facet a[aria-current]{background:var(--sel-bg);color:var(--sel-ink);border-color:var(--sel-line)}
@@ -778,15 +794,16 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 @keyframes grp-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.cards li.grp-new{animation:none}}
 /* Bảng màu nhóm: 4 sắc tự nhiên xen ấm/lạnh — xanh tre, nâu gỗ, nước biếc, đỏ lửa — xoay vòng.
-   --gbg nền khối (nhạt / tối pha màu), --gch chip đậm chữ trắng (tương phản ≥ 4.5:1), --gbd viền khối. */
-:root,[data-theme=ngoc]{--g1bg:#f0f4ec;--g2bg:#f6f1ea;--g3bg:#ecf4f3;--g4bg:#f8efea}
-[data-theme=ma]{--g1bg:#141a12;--g2bg:#1b1611;--g3bg:#111a1a;--g4bg:#1e1411}
+   nền khối = --gch trong suốt (--g-a), --gch chip đậm chữ trắng (tương phản ≥ 4.5:1), --gbd viền khối. */
+/* nền nhóm = màu chip đậm phủ trong suốt (thấy nền giấy/hoạ tiết bên dưới), không dùng màu nhạt đặc */
+:root,[data-theme=ngoc]{--g-a:11%}
+[data-theme=ma]{--g-a:17%}
 :root{--g1ch:#4a7337;--g2ch:#7d5634;--g3ch:#20706b;--g4ch:#b2441e}
-.grp-box{--gbg:var(--g1bg);--gch:var(--g1ch)}
-.grp-box:nth-child(4n+2){--gbg:var(--g2bg);--gch:var(--g2ch)}
-.grp-box:nth-child(4n+3){--gbg:var(--g3bg);--gch:var(--g3ch)}
-.grp-box:nth-child(4n+4){--gbg:var(--g4bg);--gch:var(--g4ch)}
-.grp-box{background:var(--gbg);border-color:color-mix(in srgb,var(--gch) 32%,transparent)}
+.grp-box{--gch:var(--g1ch)}
+.grp-box:nth-child(4n+2){--gch:var(--g2ch)}
+.grp-box:nth-child(4n+3){--gch:var(--g3ch)}
+.grp-box:nth-child(4n+4){--gch:var(--g4ch)}
+.grp-box{background:color-mix(in srgb,var(--gch) var(--g-a),transparent);border-color:color-mix(in srgb,var(--gch) 32%,transparent)}
 .grp-label{background:var(--gch);border-color:var(--gch);color:#fff}
 .grp-label i{color:#fff;opacity:.8}
 

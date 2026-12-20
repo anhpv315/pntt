@@ -13,22 +13,30 @@
     <button class="btn">Lọc</button>
   </form>
   {{ picks(picked, '/thuc-the?') }}
-  {% if not picked and (facets.lineage or facets.world or facets.tier or facets.ckind) %}
-  <div class="facets" aria-label="Lọc theo phân loại">
-    {% for key, label, arg in [('tier', 'Phẩm cấp', 'pham'), ('ckind', 'Nhóm', 'nhom'), ('lineage', 'Hệ', 'he'), ('world', 'Giới', 'gioi')] %}
-    {% if facets[key] %}
-    <div class="facet"><b>{{ label }}</b>
-      <a href="{{ ent_url(base, **{arg: '', 'trang': ''}) }}" {% if not flt[key] %}aria-current="true"{% endif %}>Tất cả</a>
-      {% for f in facets[key] %}{% set v = f[0] %}<a href="{{ ent_url(base, **{arg: v}) }}" {% if flt[key]|string == v|string %}aria-current="true"{% endif %}>{{ f[1] if key == 'tier' else (v|capitalize if key == 'ckind' else v) }}<i>{{ f[-1]|so }}</i></a>{% endfor %}
-    </div>
-    {% endif %}
-    {% endfor %}
-  </div>
-  {% endif %}
   {% if not picked %}
   <div class="arrange">
     <div class="seg" role="group" aria-label="Nhóm theo"><b>Nhóm theo</b>{% for k, v in gopts %}<a href="{{ ent_url(base, theo=('' if loop.first else k), trang='') }}"{% if group == k %} aria-current="true"{% endif %}>{{ v }}</a>{% endfor %}</div>
     <div class="seg" role="group" aria-label="Sắp xếp"><b>Sắp xếp</b>{% for k, v in sorts %}<a href="{{ ent_url(base, xep=('' if loop.first else k), trang='') }}"{% if sort == k %} aria-current="true"{% endif %}>{{ v }}</a>{% endfor %}</div>
+  </div>
+  {% endif %}
+  {% if not picked and (facets.lineage or facets.world or facets.tier or facets.ckind) %}
+  {% set FKEYS = [('tier', 'Phẩm cấp', 'pham'), ('ckind', 'Nhóm', 'nhom'), ('lineage', 'Hệ', 'he'), ('world', 'Giới', 'gioi')] %}
+  <div class="facets">
+    <div class="fbar" role="group" aria-label="Lọc theo phân loại"><b>Lọc theo</b>
+      {%- for key, label, arg in FKEYS %}{% if facets[key] %}
+      <button type="button" class="fbtn" aria-expanded="false" aria-controls="f-{{ key }}"{% if flt[key] %} data-on{% endif %}>{{ label }}
+        {%- for f in facets[key] %}{% if flt[key] and flt[key]|string == f[0]|string %}: <em>{{ f[1] if key == 'tier' else (f[0]|capitalize if key == 'ckind' else f[0]) }}</em>{% endif %}{% endfor %}</button>
+      {%- endif %}{% endfor %}
+      {%- if flt.tier or flt.ckind or flt.lineage or flt.world %}
+      <a class="freset" href="{{ ent_url(base, pham='', nhom='', he='', gioi='', trang='') }}" title="Bỏ mọi bộ lọc" aria-label="Bỏ mọi bộ lọc"></a>
+      {%- endif %}
+    </div>
+    {% for key, label, arg in FKEYS %}{% if facets[key] %}
+    <div class="facet" id="f-{{ key }}" hidden>
+      <a href="{{ ent_url(base, **{arg: '', 'trang': ''}) }}" {% if not flt[key] %}aria-current="true"{% endif %}>Tất cả</a>
+      {% for f in facets[key] %}{% set v = f[0] %}<a href="{{ ent_url(base, **{arg: v}) }}" {% if flt[key]|string == v|string %}aria-current="true"{% endif %}>{{ f[1] if key == 'tier' else (v|capitalize if key == 'ckind' else v) }}<i>{{ f[-1]|so }}</i></a>{% endfor %}
+    </div>
+    {% endif %}{% endfor %}
   </div>
   {% endif %}
 </header>

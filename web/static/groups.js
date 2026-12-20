@@ -91,3 +91,27 @@
   let t;
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => boxes.forEach(b => b._layout()), 120); });
 })();
+
+// Bộ lọc (Tra cứu): 1 dòng tiêu đề "Lọc theo …"; bấm tiêu đề mới hiện hàng lựa chọn bên dưới, mỗi lần 1 hàng; Esc hoặc bấm ra ngoài thì ẩn.
+(() => {
+  const btns = [...document.querySelectorAll('.fbtn')];
+  if (!btns.length) return;
+  const show = (btn, on) => {
+    btn.setAttribute('aria-expanded', on);
+    document.getElementById(btn.getAttribute('aria-controls')).hidden = !on;
+  };
+  for (const b of btns) b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-expanded') !== 'true';
+    btns.forEach(x => show(x, x === b && on));
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const b = btns.find(x => x.getAttribute('aria-expanded') === 'true');
+    if (b) { show(b, false); b.focus(); }
+  });
+  // bấm ra ngoài (không phải tiêu đề bộ lọc, không phải hàng lựa chọn đang mở) -> ẩn
+  document.addEventListener('click', e => {
+    if (e.target.closest('.fbtn, .facet')) return;
+    btns.forEach(x => x.getAttribute('aria-expanded') === 'true' && show(x, false));
+  });
+})();
