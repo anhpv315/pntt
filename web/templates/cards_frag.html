@@ -1,0 +1,1 @@
+{% from '_m.html' import ent_card, char_card %}{% for x in rows %}{{ ent_card(x) if kind == 'e' else char_card(x) }}{% endfor %}

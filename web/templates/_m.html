@@ -52,7 +52,17 @@
 
 
 {# Ngoại hình: mô tả mới nhất + các mô tả trước đó; luôn hiện nhãn, trống thì ghi "Không có mô tả" #}
-{% macro look_row(looks) %}<div><dt>Ngoại hình</dt><dd>{% if looks %}{{ looks[-1].text }} <span class="when">{{ ch(looks[-1].goc) }}</span>{% if looks|length > 1 %}<details class="looks"><summary>Các mô tả trước ({{ looks|length - 1 }})</summary><ol class="steps">{% for h in looks[:-1]|reverse %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol></details>{% endif %}{% else %}<span class="muted">Không có mô tả</span>{% endif %}</dd></div>{% endmacro %}
+{% macro look_ch(x) %}<a class="lk-ch" href="/chuong/{{ x.goc }}" title="Nguồn ch. {{ x.goc|so }}: {{ x.src }}">(ch.&nbsp;{{ x.goc|so }})</a>{% endmacro %}
+{% macro look_row(looks) %}<div><dt>Ngoại hình</dt><dd>{% if looks and looks.stages %}{% set cur = looks.stages[-1] %}
+<p class="look-sum"><b class="look-stage">{{ cur.stage }}</b> · {{ cur.look }} <a class="lk-ch" href="/chuong/{{ cur.goc }}" title="{{ cur.quote }}">(ch.&nbsp;{{ cur.goc|so }})</a></p>
+{% if looks.stages|length > 1 %}<details class="looks"><summary>Theo giai đoạn ({{ looks.stages|length }})</summary><ol class="steps look-stages">{% for x in looks.stages %}<li{% if loop.last %} class="now"{% endif %}><span class="when">{{ ch(x.goc) }}</span> <b>{{ x.stage }}</b> — {{ x.look }}{% if x.quote %}<blockquote class="tf-q">“{{ x.quote }}”</blockquote>{% endif %}</li>{% endfor %}</ol></details>{% endif %}
+{%- if looks.sum %}<details class="looks"><summary>Mô tả chung</summary><p class="look-sum">{% for g in looks.sum %}{% set outer = loop %}{% for x in g %}{{ x.t }} {{ look_ch(x) }}{% if not loop.last %}, {% endif %}{% endfor %}{{ '.' if outer.last else '; ' }}{% endfor %}</p></details>{% endif %}
+{%- if looks.raw|length > 1 %}<details class="looks"><summary>Các mô tả gốc ({{ looks.raw|length }})</summary><ol class="steps">{% for h in looks.raw|reverse %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol></details>{% endif %}
+{%- elif looks and looks.sum %}<p class="look-sum">
+{%- for g in looks.sum %}{% set outer = loop %}{% for x in g %}{% set t = (x.t[:1]|upper ~ x.t[1:]) if outer.first and loop.first else x.t %}{{ t }}{% if loop.last or loop.nextitem.goc != x.goc %} {{ look_ch(x) }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}{{ '.' if outer.last else '; ' }}{% endfor -%}
+</p>{% if looks.temp %}<details class="looks"><summary>Biến hình / cải trang ({{ looks.temp|length }})</summary><ol class="steps">{% for x in looks.temp %}<li><span class="when">{{ ch(x.goc) }}</span> {{ x.t }}</li>{% endfor %}</ol></details>{% endif %}
+{%- if looks.raw|length > 1 %}<details class="looks"><summary>Các mô tả gốc ({{ looks.raw|length }})</summary><ol class="steps">{% for h in looks.raw|reverse %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol></details>{% endif %}
+{%- else %}<span class="muted">Không có mô tả</span>{% endif %}</dd></div>{% endmacro %}
 
 {# nhãn phân loại (B11): hệ, giới, phẩm cấp, nhóm sinh vật; link=True -> mỗi nhãn mở danh sách đã lọc #}
 {% macro cls_tags(c, etype, link=False) %}{% if c %}{% set L = {'Nhân':'nhan','Ma':'ma','Yêu':'yeu','Phật':'phat','Tiên':'tien','Quỷ':'quy','Chân linh':'chanlinh','Linh':'linh','Dị tộc':'ditoc'} %}
@@ -63,3 +73,81 @@
 {%- if c.lineage %}{{ one('l-' ~ L[c.lineage], 'Hệ ' ~ c.lineage, ent_url({'loai': etype}, he=c.lineage), tip) }}{% endif -%}
 {%- if c.world %}{{ one('w', c.world, ent_url({'loai': etype}, gioi=c.world)) }}{% endif -%}
 {% endif %}{% endmacro %}
+{% macro tf_block(tf) %}{% if tf %}
+  <section class="block tf">
+    <h2>Tiến hoá &amp; biến đổi <span class="count">{{ tf.steps|length }}</span></h2>
+    <ol class="chain-flow tf-flow" style="--t: var(--link)" aria-label="Sơ đồ biến đổi">
+    {% for nd in tf.nodes %}
+      {% if not loop.first %}{% set s = tf.steps[loop.index0 - 1] %}
+      <li class="arrow{% if s.low %} inf{% endif %}"><a class="lbl" href="/chuong/{{ s.goc }}" title="{{ s.desc }}">ch. {{ s.goc|so }}<br><span>{{ s.kind }}</span></a><i></i></li>
+      {% endif %}
+      <li class="node{% if loop.last %} now{% endif %}"><b{% if nd|length > 48 %} title="{{ nd }}"{% endif %}>{{ nd|truncate(48, True, '…') }}</b><small>{% if loop.first %}ban đầu{% elif loop.last %}hiện tại{% endif %}</small></li>
+    {% endfor %}
+    </ol>
+    <ol class="steps tf-steps">
+    {% for s in tf.steps %}
+      <li><span class="when">{{ ch(s.goc) }}</span> <b class="tf-k tf-{{ s.k }}">{{ s.kind }}</b> {{ s.desc or s.form }}
+        {%- if s.rel %} <span class="muted">· liên quan:</span> {% if s.rel_url %}<a href="{{ s.rel_url }}">{{ s.rel }}</a>{% else %}{{ s.rel }}{% endif %}{% endif %}
+        {%- if s.cause %}<br><small class="muted">Nguyên nhân: {{ s.cause }}</small>{% endif %}
+        {%- if s.quote %}<blockquote class="tf-q">“{{ s.quote }}”</blockquote>{% endif %}
+        {%- if s.low %} <small class="muted">(không chắc chắn)</small>{% endif %}</li>
+    {% endfor %}
+    </ol>
+  </section>
+{% endif %}{% endmacro %}
+{% macro life_block(life) %}{% if life %}
+  <section class="block life">
+    <h2>Dòng đời <span class="count">{{ life.n_main }} mốc chính · {{ life.n }} mốc</span></h2>
+    {% if life.n > life.n_main %}<label class="life-tg"><input type="checkbox" class="life-all"{% if life.n <= 40 %} checked{% endif %}> Hiện cả các sự kiện ({{ life.n - life.n_main }})</label>{% endif %}
+    {% for b in life.bands %}
+    <div class="life-sec{% if b.minor_only %} minor-only{% endif %}">
+    <h3 class="life-band{% if b.key == 'pre' %} pre{% endif %}">{% if b.url %}<a href="{{ b.url }}">{{ b.name }}</a> <small>ch. {{ b.a|so }}–{{ b.b|so }}</small>{% else %}{{ b.name }}{% endif %}</h3>
+    <ol class="life-list">
+      {% for it in b['items'] %}
+      <li class="life-it {{ 'al' if it.i % 2 == 0 else 'ar' }}{% if it.minor %} minor{% else %} {{ 'ml' if it.m % 2 == 0 else 'mr' }}{% endif %} lt-{{ it.k }}">
+        {% set more = it.desc or it.quote %}
+        <{{ 'details' if more else 'div' }} class="life-card{% if more %} has-more{% endif %}">
+          {% if more %}<summary>{% endif %}
+          <p class="life-meta"><b class="life-k">{{ it.type }}</b>
+            {%- if it.goc %} <a class="lk-ch" href="/chuong/{{ it.goc }}">ch.&nbsp;{{ it.goc|so }}</a>{% endif %}
+            {%- if it.reveal %} <a class="lk-ch" href="/chuong/{{ it.reveal }}" title="Chương văn bản cho biết điều này">(lộ ở ch.&nbsp;{{ it.reveal|so }})</a>{% endif %}
+            {%- if it.low %} <span class="muted">· không chắc chắn</span>{% endif %}</p>
+          <b class="life-t">{{ it.title }}</b>
+          {% if it.place %}<p class="life-place">{% if it.place_url %}<a href="{{ it.place_url }}">{{ it.place }}</a>{% else %}{{ it.place }}{% endif %}</p>{% endif %}
+          {% if more %}</summary>
+          <div class="life-more">
+            {% if it.desc %}<p class="life-d">{{ it.desc }}</p>{% endif %}
+            {% if it.quote %}<blockquote class="tf-q">“{{ it.quote }}”</blockquote>{% endif %}
+          </div>{% endif %}
+        </{{ 'details' if more else 'div' }}>
+      </li>
+      {% endfor %}
+    </ol>
+    </div>
+    {% endfor %}
+  </section>
+{% endif %}{% endmacro %}
+{% macro tabbar(defs, label) %}
+    <div class="tabbar">
+      <button type="button" class="tab-arr tab-prev" aria-label="Tab trước">‹</button>
+      <div class="tablist" role="tablist" aria-label="{{ label }}">
+        {% for key, name, count in defs %}<button type="button" role="tab" id="tab-{{ key }}" data-key="{{ key }}" aria-controls="tp-{{ key }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ name }}{% if count %} <span class="count">{{ count }}</span>{% endif %}</button>{% endfor %}
+      </div>
+      <button type="button" class="tab-arr tab-next" aria-label="Tab sau">›</button>
+    </div>
+{% endmacro %}
+{% macro ent_card(e) %}<li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span>{% if e.cls %}<span class="cls">{{ cls_tags(e.cls, '') }}</span>{% endif %}</a></li>{% endmacro %}
+{% macro char_card(c) %}<li><a href="/nhan-vat/{{ c.id }}"><b>{{ c.name }}{% if c.dead %} <em class="chip-dead">Đã mất</em>{% endif %}</b>
+    <span>{{ c.gender or '' }}{% if c.race and c.race != 'người' %} · {{ c.race }}{% endif %} · từ ch. {{ c.goc|so }}</span></a></li>{% endmacro %}
+{#- Nhóm khi xem: mỗi nhóm 1 khung; thu gọn hiện 1 hàng mục nổi bật + ô "Xem thêm" (static/groups.js);
+    thu gọn hiện 4 hàng; mở rộng tải toàn bộ nhóm từ frag_base ~ quote(nhãn). Không JS: hiện đủ các mục gửi sẵn. #}
+{% macro grp_boxes(groups, kind, frag_base, empty='Không có mục nào.') %}<div class="grp-boxes">
+{%- for gr in groups %}
+  <section class="grp-box{% if not gr.label %} plain{% endif %}" data-grp data-n="{{ gr.n }}"{% if gr.label %} data-frag="{{ frag_base }}{{ quote(gr.label) }}"{% endif %}>
+    {% if gr.label %}<div class="grp-head"><div class="grp-label" role="heading" aria-level="2">{{ gr.label }} <i>{{ gr.n|so }}</i></div>
+      <span class="grp-hint" aria-hidden="true"><kbd>Esc</kbd> hoặc bấm ra ngoài để thu gọn</span></div>{% endif %}
+    <ul class="cards">{% for x in gr.rows %}{{ ent_card(x) if kind == 'e' else char_card(x) }}{% endfor %}
+      {%- if gr.label and gr.n > 1 %}<li class="grp-more" hidden><button type="button" aria-expanded="false"><span class="gm-open">Xem thêm <b></b></span><span class="gm-close">Thu gọn</span></button></li>{% endif %}</ul>
+  </section>
+{%- else %}<p class="muted">{{ empty }}</p>{% endfor %}
+</div>{% endmacro %}

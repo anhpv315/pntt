@@ -1,0 +1,3487 @@
+[
+{
+"key": "cao hai truong, giap do mau, hai dau bon tay",
+"parts": [
+{
+"t": "cao hai trượng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "giáp đỏ máu",
+"a": "than",
+"k": "base"
+},
+{
+"t": "hai đầu bốn tay",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "cao bon nam truong, ba mat, hai bua lon, giap xanh gai den",
+"parts": [
+{
+"t": "cao bốn năm trượng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "ba mắt",
+"a": "than",
+"k": "base"
+},
+{
+"t": "hai búa lớn",
+"a": "y",
+"k": "base"
+},
+{
+"t": "giáp xanh gai đen",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "chien giap do, mat cung mang giap",
+"parts": [
+{
+"t": "chiến giáp đỏ",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt cũng mang giáp",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mat mo ao trong mong",
+"parts": [
+{
+"t": "mặt mờ ảo trong mộng",
+"a": "mat",
+"k": "temp"
+}
+]
+},
+{
+"key": "cao lon, tuan mi, mot sung bac tren dau",
+"parts": [
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tuấn mĩ",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "một sừng bạc trên đầu",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "toc dai do dam, hai mat nhu mat ca, vay ca nhan nhat ben ma",
+"parts": [
+{
+"t": "tóc dài đỏ đậm",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "hai mắt như mắt cá",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "vảy cá nhàn nhạt bên má",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "tuan my, doan giac trang tren dau",
+"parts": [
+{
+"t": "tuấn mỹ",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "đoản giác trắng trên đầu",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "mat ca, hoa minh nguoi dau ca cuc lon",
+"parts": [
+{
+"t": "mắt cá",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "hóa mình người đầu cá cực lớn",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "mac tao bao, canh xam tro, cam long dau quai truong",
+"parts": [
+{
+"t": "mặc tạo bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cánh xám tro",
+"a": "than",
+"k": "base"
+},
+{
+"t": "cầm long đầu quải trượng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "my phu mac ao choang trang, canh ngu sac sau lung",
+"parts": [
+{
+"t": "mỹ phụ",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "áo choàng trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cánh ngũ sắc sau lưng",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "bi suong trang bao, khong thay dung mao",
+"parts": [
+{
+"t": "bị sương trắng bao",
+"a": "khac",
+"k": "temp"
+},
+{
+"t": "không thấy dung mạo",
+"a": "mat",
+"k": "temp"
+}
+]
+},
+{
+"key": "da mau co dong, cao lon, nua than duoi la ran",
+"parts": [
+{
+"t": "da màu cổ đồng",
+"a": "da",
+"k": "base"
+},
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "nửa thân dưới là rắn",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "tuong doi de nhin, mem mai",
+"parts": [
+{
+"t": "tương đối dễ nhìn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mềm mại",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "voc nguoi day dan, dung mao diem le",
+"parts": [
+{
+"t": "vóc người đầy đặn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "dung mạo diễm lệ",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mat binh thuong, than thon tha, mac hong bao",
+"parts": [
+{
+"t": "mặt bình thường",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "thân thon thả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc hồng bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "da tim nhat, mat ngan, nua than duoi ret",
+"parts": [
+{
+"t": "da tím nhạt",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt ngân",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "nửa thân dưới rết",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "da tim nhat, mat dam kim",
+"parts": [
+{
+"t": "da tím nhạt",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt đạm kim",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "nua tren nguoi da tim nhat, mat hac luc, toc dai, chien giap den; nua duoi ret hon chuc chan",
+"parts": [
+{
+"t": "nửa trên người da tím nhạt",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt hắc lục",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "tóc dài",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "chiến giáp đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "nửa dưới rết hơn chục chân",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "bien than cao sau bay truong, sung do nua thuoc, da lan phien do sam",
+"parts": [
+{
+"t": "biến thân: cao sáu bảy trượng",
+"a": "dang",
+"k": "temp"
+},
+{
+"t": "biến thân: sừng đỏ nửa thước",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "biến thân: da lân phiến đỏ sẫm",
+"a": "da",
+"k": "temp"
+}
+]
+},
+{
+"key": "da vang nhat, mat vang, sung trong suot co mot tac",
+"parts": [
+{
+"t": "da vàng nhạt",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt vàng",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "sừng trong suốt cỡ một tấc",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "sac mat tai nhot, hai chan xich loa",
+"parts": [
+{
+"t": "sắc mặt tái nhợt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "hai chân xích lõa",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "khoang hai muoi tuoi, hoang sac cung trang",
+"parts": [
+{
+"t": "khoảng hai mươi tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "hoàng sắc cung trang",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "thanh nien mac cam bao, long may tho den, khuon mat ngay thang",
+"parts": [
+{
+"t": "thanh niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc cẩm bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "lông mày thô đen",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "khuôn mặt ngay thẳng",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "dai han rau quai non, than hinh cao lon",
+"parts": [
+{
+"t": "đại hán",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "râu quai nón",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "thân hình cao lớn",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "trung nien mac ao bao, mat dai nho, mat trang, mui ung",
+"parts": [
+{
+"t": "trung niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc áo bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mắt dài nhỏ",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "mặt trắng",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mũi ưng",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "troc dau, khuon mat hung ac, da tay xam trang",
+"parts": [
+{
+"t": "trọc đầu",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "khuôn mặt hung ác",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "da tay xám trắng",
+"a": "da",
+"k": "base"
+}
+]
+},
+{
+"key": "giong y tran xao thien, than thai lanh lung, mac ao lam",
+"parts": [
+{
+"t": "giống y Trần Xảo Thiến",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "thần thái lạnh lùng",
+"a": "khi",
+"k": "base"
+},
+{
+"t": "mặc áo lam",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "tuan tu",
+"parts": [
+{
+"t": "tuấn tú",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "kho gay, co cap sung trang",
+"parts": [
+{
+"t": "khô gầy",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "có cặp sừng trắng",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "rau dai, thap be",
+"parts": [
+{
+"t": "râu dài",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "thấp bé",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "giap si cao lon mang mat na vang",
+"parts": [
+{
+"t": "giáp sĩ cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mang mặt nạ vàng",
+"a": "y",
+"k": "temp"
+}
+]
+},
+{
+"key": "voc nguoi thuot tha, mat day bich luc lan phien",
+"parts": [
+{
+"t": "vóc người thướt tha",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặt đầy bích lục lân phiến",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "co hai cai dau",
+"parts": [
+{
+"t": "có hai cái đầu",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "ho ly tim nua thuoc, vay bac tren mui va tai; dang nguoi la be gai sau bay tuoi, da trang, toc tet nhieu bim tim",
+"parts": [
+{
+"t": "hồ ly tím nửa thước",
+"a": "than",
+"k": "base"
+},
+{
+"t": "vảy bạc trên mũi và tai",
+"a": "than",
+"k": "base"
+},
+{
+"t": "dạng người: bé gái sáu bảy tuổi",
+"a": "dang",
+"k": "temp"
+},
+{
+"t": "dạng người: da trắng",
+"a": "da",
+"k": "temp"
+},
+{
+"t": "dạng người: tóc tết nhiều bím tím",
+"a": "toc",
+"k": "temp"
+}
+]
+},
+{
+"key": "da vang vot, mac tao bao, cao lon khoi ngo",
+"parts": [
+{
+"t": "da vàng vọt",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mặc tạo bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cao lớn khôi ngô",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "thanh nien chan tran, ao bao trang, trong hai bay hai tam tuoi, dung mao binh thuong",
+"parts": [
+{
+"t": "thanh niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "chân trần",
+"a": "y",
+"k": "base"
+},
+{
+"t": "áo bào trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "trông hai bảy hai tám tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "dung mạo bình thường",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "ve mat xanh sam, mac da thu mau tim cua mot quai thu vo danh",
+"parts": [
+{
+"t": "vẻ mặt xanh sẫm",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mặc da thú màu tím của một quái thú vô danh",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "trung nien nam tu mac ngan bao, dung mao thanh tu, anh mat nhu han bang",
+"parts": [
+{
+"t": "trung niên nam tử",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc ngân bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "dung mạo thanh tú",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "ánh mắt như hàn băng",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "mat che khan, dang dieu uyen chuyen",
+"parts": [
+{
+"t": "mặt che khăn",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "dáng điệu uyển chuyển",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "truong bao den, mat na trang",
+"parts": [
+{
+"t": "trường bào đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt nạ trắng",
+"a": "y",
+"k": "temp"
+}
+]
+},
+{
+"key": "toc bac trang, mat nhu thanh nien, mac cam bao",
+"parts": [
+{
+"t": "tóc bạc trắng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "mặt như thanh niên",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mặc cẩm bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "ao bao trang, tam hai bay hai tam tuoi (ch.1602); da trang hon hai muoi tuoi (ch.1607)",
+"parts": [
+{
+"t": "áo bào trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "tầm hai bảy hai tám tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "da trắng",
+"a": "da",
+"k": "base"
+},
+{
+"t": "hơn hai mươi tuổi",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "lao ba toc vang, mat day nep nhan sau, mi mat gan nhu khong mo",
+"parts": [
+{
+"t": "lão bà",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tóc vàng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "mặt đầy nếp nhăn sâu",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mí mắt gần như không mở",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "rau den dai",
+"parts": [
+{
+"t": "râu đen dài",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "da xanh",
+"parts": [
+{
+"t": "da xanh",
+"a": "da",
+"k": "base"
+}
+]
+},
+{
+"key": "den thui",
+"parts": [
+{
+"t": "đen thui",
+"a": "da",
+"k": "base"
+}
+]
+},
+{
+"key": "dang nguoi thuot tha, doi non trang che mat, bi tang tinh quang che chan",
+"parts": [
+{
+"t": "dáng người thướt tha",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "đội nón trắng che mặt",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "bị tầng tinh quang che chắn",
+"a": "khac",
+"k": "temp"
+}
+]
+},
+{
+"key": "khoang nam muoi tuoi, giap xanh, cuoi cu lang co canh",
+"parts": [
+{
+"t": "khoảng năm mươi tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "giáp xanh",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cưỡi cự lang có cánh",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "hoang bao, tu vi luyen hu ky",
+"parts": [
+{
+"t": "hoàng bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "dau tam giac, thap be",
+"parts": [
+{
+"t": "đầu tam giác",
+"a": "than",
+"k": "base"
+},
+{
+"t": "thấp bé",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "dung mao binh thuong, canh tay tho to",
+"parts": [
+{
+"t": "dung mạo bình thường",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "cánh tay thô to",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "beo lun, chien giap den",
+"parts": [
+{
+"t": "béo lùn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "chiến giáp đen",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "cao gay nhu thay kho",
+"parts": [
+{
+"t": "cao gầy như thây khô",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "mot sung mau vang",
+"parts": [
+{
+"t": "một sừng màu vàng",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "hon hai muoi tuoi, hoang bao, tran co ba sung ngan mau vang",
+"parts": [
+{
+"t": "hơn hai mươi tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "hoàng bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "trán có ba sừng ngắn màu vàng",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "thanh nien mot sung vang tren dau",
+"parts": [
+{
+"t": "thanh niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "một sừng vàng trên đầu",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "cao lon, lan phien phu da, doi sung lam sac loan",
+"parts": [
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "lân phiến phủ da",
+"a": "than",
+"k": "base"
+},
+{
+"t": "đôi sừng lam sắc loan",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "lao gia bach bao, doi thanh giac, rau",
+"parts": [
+{
+"t": "lão giả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "bạch bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "đôi thanh giác",
+"a": "than",
+"k": "base"
+},
+{
+"t": "râu",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "trung nien my phu, doi tieu giac xanh biec",
+"parts": [
+{
+"t": "trung niên mỹ phụ",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "đôi tiểu giác xanh biếc",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "bach dien, lam bao",
+"parts": [
+{
+"t": "bạch diện",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "lam bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "sung vang, tre",
+"parts": [
+{
+"t": "sừng vàng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "trẻ",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "long bich luc, dau giong lang soi",
+"parts": [
+{
+"t": "lông bích lục",
+"a": "than",
+"k": "base"
+},
+{
+"t": "đầu giống lang sói",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "than hinh to lon gap doi khi bien than, tay vuot sac",
+"parts": [
+{
+"t": "khi biến thân: thân hình to lớn gấp đôi",
+"a": "dang",
+"k": "temp"
+},
+{
+"t": "tay vuốt sắc",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "long mao bao phu toan than, tren tran co not ruoi xanh",
+"parts": [
+{
+"t": "lông mao bao phủ toàn thân",
+"a": "than",
+"k": "base"
+},
+{
+"t": "trên trán có nốt ruồi xanh",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mac chien giap mau do dam, long mao phu than",
+"parts": [
+{
+"t": "mặc chiến giáp màu đỏ đậm",
+"a": "y",
+"k": "base"
+},
+{
+"t": "lông mao phủ thân",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "long den nhu than",
+"parts": [
+{
+"t": "lông đen như than",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "long trang nhu tuyet",
+"parts": [
+{
+"t": "lông trắng như tuyết",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "dau doi non rong vanh",
+"parts": [
+{
+"t": "đầu đội nón rộng vành",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "ao choang xam, deo cu nhan cao hon nguoi boc da thu vang, mang huyet quang sat khi",
+"parts": [
+{
+"t": "áo choàng xám",
+"a": "y",
+"k": "base"
+},
+{
+"t": "đeo cự nhận cao hơn người bọc da thú vàng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mang huyết quang sát khí",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "mui nhon, mac bi giap",
+"parts": [
+{
+"t": "mũi nhọn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mặc bì giáp",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "rau toc trang xoa",
+"parts": [
+{
+"t": "râu trắng xoá",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tóc trắng xoá",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "khuon mat giong nguoi, am tram",
+"parts": [
+{
+"t": "khuôn mặt giống người",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "âm trầm",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "hoang bao, mat tim nhat",
+"parts": [
+{
+"t": "hoàng bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt tím nhạt",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mat quy nanh dai, bien thanh mat huong chi le va ho lao ma",
+"parts": [
+{
+"t": "mặt quỷ nanh dài",
+"a": "than",
+"k": "base"
+},
+{
+"t": "biến thành mặt Hướng Chi Lễ và Hô lão ma",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "han tu xau xi mac giap y do tham",
+"parts": [
+{
+"t": "hán tử",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "xấu xí",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mặc giáp y đỏ thẫm",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "co nhan sac",
+"parts": [
+{
+"t": "có nhan sắc",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "giap do",
+"parts": [
+{
+"t": "giáp đỏ",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "dai han mat xanh",
+"parts": [
+{
+"t": "đại hán",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mắt xanh",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "khuon mat gay om, ao giap vang",
+"parts": [
+{
+"t": "khuôn mặt gầy ốm",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "áo giáp vàng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "than anh mo ho",
+"parts": [
+{
+"t": "thân ảnh mơ hồ",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "toc trang xoa, dao bao",
+"parts": [
+{
+"t": "tóc trắng xóa",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "đạo bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mat thanh tu, ao bao trang, dap kiem lon mau trang",
+"parts": [
+{
+"t": "mặt thanh tú",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "áo bào trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "đạp kiếm lớn màu trắng",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "rau toc trang muot",
+"parts": [
+{
+"t": "râu trắng muốt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tóc trắng muốt",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "nhan anh mo ho co that sac linh quang von quanh",
+"parts": [
+{
+"t": "nhân ảnh mơ hồ",
+"a": "khac",
+"k": "temp"
+},
+{
+"t": "thất sắc linh quang vờn quanh",
+"a": "khac",
+"k": "temp"
+}
+]
+},
+{
+"key": "nhan anh duoi bach quang",
+"parts": [
+{
+"t": "nhân ảnh dưới bạch quang",
+"a": "khac",
+"k": "temp"
+}
+]
+},
+{
+"key": "mac ao trang, mat cung nhac",
+"parts": [
+{
+"t": "mặc áo trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt cứng nhắc",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "nho sinh, tung dut mot canh tay da moc lai",
+"parts": [
+{
+"t": "nho sinh",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "từng đứt một cánh tay đã mọc lại",
+"a": "khac",
+"k": "change"
+}
+]
+},
+{
+"key": "mac giap do",
+"parts": [
+{
+"t": "mặc giáp đỏ",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "da trang nhu tuyet, mat den sang, ao trang",
+"parts": [
+{
+"t": "da trắng như tuyết",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt đen sáng",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "áo trắng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "da ngam, xau xi, hung ac, cao lon, co duoi vay",
+"parts": [
+{
+"t": "da ngăm",
+"a": "da",
+"k": "base"
+},
+{
+"t": "xấu xí hung ác",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "có đuôi vảy",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "toan than phu hac khi, ban tay trang",
+"parts": [
+{
+"t": "toàn thân phủ hắc khí",
+"a": "khac",
+"k": "base"
+},
+{
+"t": "bàn tay trắng",
+"a": "da",
+"k": "base"
+}
+]
+},
+{
+"key": "ao bao trang, mat min, toc bac pho",
+"parts": [
+{
+"t": "áo bào trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt mịn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tóc bạc phơ",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "hac bao, sac mat vang sam",
+"parts": [
+{
+"t": "hắc bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "sắc mặt vàng sậm",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mai toc tua hoa diem mau tim",
+"parts": [
+{
+"t": "mái tóc tựa hỏa diễm màu tím",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "lao gia, trung nien mac bach giap, thanh nien toc vang",
+"parts": [
+{
+"t": "lão già",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "trung niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc bạch giáp",
+"a": "y",
+"k": "base"
+},
+{
+"t": "thanh niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tóc vàng",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "cao to, rau quai non, mat tua chuong dong",
+"parts": [
+{
+"t": "cao to",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "râu quai nón",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mắt tựa chuông đồng",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "thanh nien ao bao tro, giong hua giao",
+"parts": [
+{
+"t": "thanh niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "áo bào tro",
+"a": "y",
+"k": "base"
+},
+{
+"t": "giống Hứa Giao",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "hac y nhan dung dau",
+"parts": [
+{
+"t": "hắc y",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "hac y",
+"parts": [
+{
+"t": "hắc y",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "hac y, mat ti hi",
+"parts": [
+{
+"t": "hắc y",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mắt ti hí",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "beo tron, tai to mat lon, hien lanh, ca sa tim",
+"parts": [
+{
+"t": "béo tròn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tai to mặt lớn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "hiền lành",
+"a": "khi",
+"k": "base"
+},
+{
+"t": "cà sa tím",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "tang nhan beo tron",
+"parts": [
+{
+"t": "tăng nhân béo tròn",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "dau bac, day nep nhan, chong truong dau rong",
+"parts": [
+{
+"t": "đầu bạc",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "đầy nếp nhăn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "chống trượng đầu rồng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "cao lon nhat doi, cot giap trang, cam cot thuan va hac mau",
+"parts": [
+{
+"t": "cao lớn nhất đội",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "cốt giáp trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cầm cốt thuẫn và hắc mâu",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "lao gia mat trang, ao bao xam, mat nho mau xanh",
+"parts": [
+{
+"t": "lão giả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặt trắng",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "áo bào xám",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mắt nhỏ màu xanh",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "giap y xanh trong suot",
+"parts": [
+{
+"t": "giáp y xanh trong suốt",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "than the day da, da bong nhu ngoc, ao choang mong trang",
+"parts": [
+{
+"t": "thân thể đẫy đà",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "da bóng như ngọc",
+"a": "da",
+"k": "base"
+},
+{
+"t": "áo choàng mỏng trắng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "kieu diem, mi luc kinh nguoi, khoac lua trang mong",
+"parts": [
+{
+"t": "kiều diễm",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mị lực kinh người",
+"a": "khi",
+"k": "base"
+},
+{
+"t": "khoác lụa trắng mỏng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "trung nien nhan mac cam bao",
+"parts": [
+{
+"t": "trung niên nhân",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc cẩm bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "cao lon, cuoi cu lang",
+"parts": [
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "cưỡi cự lang",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "lao gia toc bac, bach bao",
+"parts": [
+{
+"t": "lão giả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tóc bạc",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "bạch bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "ban tay long den, khoac ao da mong vang nhat che tuong mao du ton",
+"parts": [
+{
+"t": "bàn tay lông đen",
+"a": "than",
+"k": "base"
+},
+{
+"t": "khoác áo da mỏng vàng nhạt",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "tướng mạo dữ tợn",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "hai hang long may tho den",
+"parts": [
+{
+"t": "hai hàng lông mày thô đen",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "ao bao trang, sac mat xanh xao",
+"parts": [
+{
+"t": "áo bào trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "sắc mặt xanh xao",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "ao tim, uy nghiem",
+"parts": [
+{
+"t": "áo tím",
+"a": "y",
+"k": "base"
+},
+{
+"t": "uy nghiêm",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "rau de, sung ngan, mat tam giac",
+"parts": [
+{
+"t": "râu dê",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "sừng ngắn",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mắt tam giác",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "hai bim toc dung cao",
+"parts": [
+{
+"t": "hai bím tóc dựng cao",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "truong bao den, hac khi quan than, giong lanh lanh khong phan nam nu",
+"parts": [
+{
+"t": "trường bào đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "hắc khí quấn thân",
+"a": "khac",
+"k": "base"
+},
+{
+"t": "giọng lanh lảnh không phân nam nữ",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "toan than kim quang choi",
+"parts": [
+{
+"t": "toàn thân kim quang chói",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "than anh nhat nhu khoi",
+"parts": [
+{
+"t": "thân ảnh nhạt như khói",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "bao trong luc quang",
+"parts": [
+{
+"t": "bao trong lục quang",
+"a": "khac",
+"k": "temp"
+}
+]
+},
+{
+"key": "cao manh de, da trang nhu tuyet",
+"parts": [
+{
+"t": "cao mảnh dẻ",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "da trắng như tuyết",
+"a": "da",
+"k": "base"
+}
+]
+},
+{
+"key": "dang hoi thap",
+"parts": [
+{
+"t": "dáng hơi thấp",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "nho xinh, mat thien kieu ba mi",
+"parts": [
+{
+"t": "nhỏ xinh",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặt thiên kiều bá mị",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "ao bao xam mo, mat na ac quy",
+"parts": [
+{
+"t": "áo bào xám mờ",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt nạ ác quỷ",
+"a": "y",
+"k": "temp"
+}
+]
+},
+{
+"key": "cao muoi truong trong lua, thu lai thanh hong bao nhan, sung do dam",
+"parts": [
+{
+"t": "cao mười trượng trong lửa",
+"a": "dang",
+"k": "temp"
+},
+{
+"t": "thu lại thành hồng bào nhân",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "sừng đỏ đậm",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "da luc nhat an kim quang, cam chuy tu sac, bien thanh cu han cao hon ba truong",
+"parts": [
+{
+"t": "da lục nhạt ẩn kim quang",
+"a": "da",
+"k": "base"
+},
+{
+"t": "cầm chùy tử sắc",
+"a": "y",
+"k": "base"
+},
+{
+"t": "biến thành cự hán cao hơn ba trượng",
+"a": "dang",
+"k": "temp"
+}
+]
+},
+{
+"key": "ngan sac cam y, mat na vang, hai mat xanh biec",
+"parts": [
+{
+"t": "ngân sắc cẩm y",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt nạ vàng",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "hai mắt xanh biếc",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "than tron nhu cau thit cao rong mot truong, dau nam tu tron",
+"parts": [
+{
+"t": "thân tròn như cầu thịt cao rộng một trượng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "đầu nam tử tròn",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "hay bien doi dung mao",
+"parts": [
+{
+"t": "hay biến đổi dung mạo",
+"a": "mat",
+"k": "temp"
+}
+]
+},
+{
+"key": "cam bao",
+"parts": [
+{
+"t": "cẩm bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mat an kim ngan van, sau canh ve trong suot",
+"parts": [
+{
+"t": "mặt ẩn kim ngân văn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "sáu cánh ve trong suốt",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "kim sac truong bao, hai sung, mat vang sam, rau den",
+"parts": [
+{
+"t": "kim sắc trường bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "hai sừng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mắt vàng sẫm",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "râu đen",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mat ngua, luc bao, quai truong den",
+"parts": [
+{
+"t": "mặt ngựa",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "lục bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "quải trượng đen",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "hac bao, mat ung do, seo tim tren tran",
+"parts": [
+{
+"t": "hắc bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt ửng đỏ",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "sẹo tím trên trán",
+"a": "khac",
+"k": "change"
+}
+]
+},
+{
+"key": "thieu nu 17-18 tuoi, vo y ngu sac",
+"parts": [
+{
+"t": "thiếu nữ 17-18 tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "võ y ngũ sắc",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "my mieu",
+"parts": [
+{
+"t": "mỹ miều",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "hoa phuc",
+"parts": [
+{
+"t": "hoa phục",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mat na dong che nua mat, ben kia mat tre con",
+"parts": [
+{
+"t": "mặt nạ đồng che nửa mặt",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "bên kia mặt trẻ con",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "toc dai, truong bao xanh luc, vong bac tren dau, dung mao thanh tu nhu nu",
+"parts": [
+{
+"t": "tóc dài",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "trường bào xanh lục",
+"a": "y",
+"k": "base"
+},
+{
+"t": "vòng bạc trên đầu",
+"a": "y",
+"k": "base"
+},
+{
+"t": "dung mạo thanh tú như nữ",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "ve thieu nu, mac vo y, dung to bac",
+"parts": [
+{
+"t": "vẻ thiếu nữ",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc võ y",
+"a": "y",
+"k": "base"
+},
+{
+"t": "dùng tơ bạc",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mac hoa phuc",
+"parts": [
+{
+"t": "mặc hoa phục",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "deo mat na thanh dong",
+"parts": [
+{
+"t": "đeo mặt nạ thanh đồng",
+"a": "y",
+"k": "temp"
+}
+]
+},
+{
+"key": "nho sinh trung nien mac bach y",
+"parts": [
+{
+"t": "nho sinh trung niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc bạch y",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "thieu nu mac vo y",
+"parts": [
+{
+"t": "thiếu nữ",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc võ y",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "toc dai, dau doi vong bac",
+"parts": [
+{
+"t": "tóc dài",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "đầu đội vòng bạc",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "giap den",
+"parts": [
+{
+"t": "giáp đen",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "mat may xau xi",
+"parts": [
+{
+"t": "mặt mày xấu xí",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "minh an kim ngan hoa van tren mat",
+"parts": [
+{
+"t": "minh ấn kim ngân hoa văn trên mặt",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mat nhu bach ngoc, tuan my, minh an lien hoa vang",
+"parts": [
+{
+"t": "mặt như bạch ngọc",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tuấn mỹ",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "minh ấn liên hoa vàng",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mat xau xi hung ac",
+"parts": [
+{
+"t": "mặt xấu xí hung ác",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "hai muoi may tuoi, quoc sac thien huong",
+"parts": [
+{
+"t": "hai mươi mấy tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "quốc sắc thiên hương",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "kho gay, toc vang, luc bao",
+"parts": [
+{
+"t": "khô gầy",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tóc vàng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "lục bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "tu giap",
+"parts": [
+{
+"t": "tử giáp",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "sung ngan hinh xoan oc",
+"parts": [
+{
+"t": "sừng ngắn hình xoắn ốc",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "mat trong suot",
+"parts": [
+{
+"t": "mặt trong suốt",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "cap sung trang, mat thanh tu diem le",
+"parts": [
+{
+"t": "cặp sừng trắng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mặt thanh tú diễm lệ",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "cung trang tim",
+"parts": [
+{
+"t": "cung trang tím",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "dau troc, khoe mieng co xuc tu dai hon thuoc",
+"parts": [
+{
+"t": "đầu trọc",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "khóe miệng có xúc tu dài hơn thước",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "da thit tho rap, hai mat xanh biec",
+"parts": [
+{
+"t": "da thịt thô ráp",
+"a": "da",
+"k": "base"
+},
+{
+"t": "hai mắt xanh biếc",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "giap den, cam cung ten den mui tim",
+"parts": [
+{
+"t": "giáp đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "cầm cung tên đen mũi tím",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "thieu nien mac dao bao, khuon mat thanh tu giong thien quy trong truyen thuyet",
+"parts": [
+{
+"t": "thiếu niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc đạo bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "khuôn mặt thanh tú giống Thiên Quỷ trong truyền thuyết",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "cao bon truong, giap do lua, chi lo doi mat co lua",
+"parts": [
+{
+"t": "cao bốn trượng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "giáp đỏ lửa",
+"a": "y",
+"k": "base"
+},
+{
+"t": "chỉ lộ đôi mắt có lửa",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "nho xinh, hay cuoi",
+"parts": [
+{
+"t": "nhỏ xinh",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "hay cười",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "mat hien lanh, toc xam tro, ao xanh",
+"parts": [
+{
+"t": "mặt hiền lành",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tóc xám tro",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "áo xanh",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "ba dau sau tay, than kim cuong",
+"parts": [
+{
+"t": "ba đầu sáu tay",
+"a": "than",
+"k": "temp"
+},
+{
+"t": "thân kim cương",
+"a": "than",
+"k": "temp"
+}
+]
+},
+{
+"key": "co sung lon, xuc tu",
+"parts": [
+{
+"t": "có sừng lớn",
+"a": "than",
+"k": "base"
+},
+{
+"t": "xúc tu",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "sac mat tai nhot, voc nguoi day dan",
+"parts": [
+{
+"t": "sắc mặt tái nhợt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "vóc người đầy đặn",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "rau bac trang",
+"parts": [
+{
+"t": "râu bạc trắng",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "guong mat tho rap hien tren bang da",
+"parts": [
+{
+"t": "gương mặt thô ráp hiện trên bảng đá",
+"a": "mat",
+"k": "temp"
+}
+]
+},
+{
+"key": "dau den, hai tay co mang, xuc tu duoi nach",
+"parts": [
+{
+"t": "đầu đen",
+"a": "than",
+"k": "base"
+},
+{
+"t": "hai tay có màng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "xúc tu dưới nách",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "hai mat sang nhu den, cam cuong xoa, toan lan phien",
+"parts": [
+{
+"t": "hai mắt sáng như đèn",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "cầm cương xoa",
+"a": "y",
+"k": "base"
+},
+{
+"t": "toàn lân phiến",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "nu dong sac mat tai nhot, bao trong luc quang",
+"parts": [
+{
+"t": "nữ đồng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "sắc mặt tái nhợt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "bao trong lục quang",
+"a": "khac",
+"k": "temp"
+}
+]
+},
+{
+"key": "hai sung, ao bao den, mat tam giac nho",
+"parts": [
+{
+"t": "hai sừng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "áo bào đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mắt tam giác nhỏ",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "giong gau cho, mat day long den",
+"parts": [
+{
+"t": "giống gấu chó",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mặt đầy lông đen",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "dinh dau co dam linh vu do",
+"parts": [
+{
+"t": "đỉnh đầu có đám linh vũ đỏ",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "toc trang nhu tuyet, hai mat trong nhu nuoc",
+"parts": [
+{
+"t": "tóc trắng như tuyết",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "hai mắt trong như nước",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "mac ao da trang",
+"parts": [
+{
+"t": "mặc áo da trắng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "toc trang, hai kiem xanh vang sau lung",
+"parts": [
+{
+"t": "tóc trắng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "hai kiếm xanh vàng sau lưng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "tuong mao tho lo",
+"parts": [
+{
+"t": "tướng mạo thô lỗ",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "da trang nhu ngoc, mat den nhanh",
+"parts": [
+{
+"t": "da trắng như ngọc",
+"a": "da",
+"k": "base"
+},
+{
+"t": "mắt đen nhánh",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "thieu nien mac huyet bao",
+"parts": [
+{
+"t": "thiếu niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc huyết bào",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "toc xanh, hai mat dai nho",
+"parts": [
+{
+"t": "tóc xanh",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "hai mắt dài nhỏ",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "than hinh thon tha, quang ti nam mau",
+"parts": [
+{
+"t": "thân hình thon thả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "quang ti năm màu",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "vay trang, linh vu hong nhat che mat; quang ha hong",
+"parts": [
+{
+"t": "váy trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "linh vụ hồng nhạt che mặt",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "quang hà hồng",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "than hinh cao lon, mat hung ac xau xi",
+"parts": [
+{
+"t": "thân hình cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặt hung ác xấu xí",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "anh tuan, truong bao vang",
+"parts": [
+{
+"t": "anh tuấn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "trường bào vàng",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "ao choang, toc xoa",
+"parts": [
+{
+"t": "áo choàng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "tóc xõa",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "toc bac, guong mat tre",
+"parts": [
+{
+"t": "tóc bạc",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "gương mặt trẻ",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "hac bao, mat co seo",
+"parts": [
+{
+"t": "hắc bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt có sẹo",
+"a": "mat",
+"k": "change"
+}
+]
+},
+{
+"key": "toc xoa",
+"parts": [
+{
+"t": "tóc xõa",
+"a": "toc",
+"k": "base"
+}
+]
+},
+{
+"key": "gia nua, mat ngam den, tran co nep nhan sau",
+"parts": [
+{
+"t": "già nua",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặt ngăm đen",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "trán có nếp nhăn sâu",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "cao ba truong, giong nhu sam",
+"parts": [
+{
+"t": "cao ba trượng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "giọng như sấm",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "lao gia mat bac, ao bao xam",
+"parts": [
+{
+"t": "lão giả",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mắt bạc",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "áo bào xám",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "quan dai den, dung mao dep",
+"parts": [
+{
+"t": "quần dài đen",
+"a": "y",
+"k": "base"
+},
+{
+"t": "dung mạo đẹp",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "mac cam y, sac mat kho vang",
+"parts": [
+{
+"t": "mặc cẩm y",
+"a": "y",
+"k": "base"
+},
+{
+"t": "sắc mặt khô vàng",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "nho nha, lan phien den duoi khoe mat, mat anh kim",
+"parts": [
+{
+"t": "nho nhã",
+"a": "khi",
+"k": "base"
+},
+{
+"t": "lân phiến đen dưới khóe mắt",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mắt ánh kim",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "mot sung",
+"parts": [
+{
+"t": "một sừng",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "toc xoan, mat vang nhat, cuong trang, sung trang ngan",
+"parts": [
+{
+"t": "tóc xoăn",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "mặt vàng nhạt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "cường tráng",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "sừng trắng ngắn",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "dai han toc vang nhat, cao hon mot truong",
+"parts": [
+{
+"t": "đại hán",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "tóc vàng nhạt",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "cao hơn một trượng",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "toc tim, mat de thuong",
+"parts": [
+{
+"t": "tóc tím",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "mắt dễ thương",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "thap be gay go",
+"parts": [
+{
+"t": "thấp bé gầy gò",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "may ram, toc ben nhieu bim nho, hai tai deo vong vang lon",
+"parts": [
+{
+"t": "mày rậm",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "tóc bện nhiều bím nhỏ",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "hai tai đeo vòng vàng lớn",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "dao si trung nien mac dao bao, mat nho nha",
+"parts": [
+{
+"t": "đạo sĩ trung niên",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "mặc đạo bào",
+"a": "y",
+"k": "base"
+},
+{
+"t": "mặt nho nhã",
+"a": "mat",
+"k": "base"
+}
+]
+},
+{
+"key": "toc muoi tieu, cao lon, khi the kinh nguoi",
+"parts": [
+{
+"t": "tóc muối tiêu",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "khí thế kinh người",
+"a": "khi",
+"k": "base"
+}
+]
+},
+{
+"key": "ma nhan co canh mac ao da",
+"parts": [
+{
+"t": "ma nhân có cánh",
+"a": "than",
+"k": "base"
+},
+{
+"t": "mặc áo da",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "toc den bong, tran nhieu nep nhan, mat xanh biec",
+"parts": [
+{
+"t": "tóc đen bóng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "trán nhiều nếp nhăn",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mắt xanh biếc",
+"a": "mat2",
+"k": "base"
+}
+]
+},
+{
+"key": "vay xanh biec, da hoi den, tam thu thanh xa tren vai",
+"parts": [
+{
+"t": "váy xanh biếc",
+"a": "y",
+"k": "base"
+},
+{
+"t": "da hơi đen",
+"a": "da",
+"k": "base"
+},
+{
+"t": "Tam Thủ Thanh Xà trên vai",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "che mat bang khan den, co hac khi mong quanh nguoi",
+"parts": [
+{
+"t": "che mặt bằng khăn đen",
+"a": "y",
+"k": "temp"
+},
+{
+"t": "có hắc khí mỏng quanh người",
+"a": "khac",
+"k": "base"
+}
+]
+},
+{
+"key": "mat do nhu lua, mat nho dai, than cao lon",
+"parts": [
+{
+"t": "mặt đỏ như lửa",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "mắt nhỏ dài",
+"a": "mat2",
+"k": "base"
+},
+{
+"t": "thân cao lớn",
+"a": "dang",
+"k": "base"
+}
+]
+},
+{
+"key": "mot da ngam, toc do, giap trang; mot thanh tu, mot sung, ao bao tim",
+"parts": [
+{
+"t": "người thứ nhất: da ngăm",
+"a": "da",
+"k": "base"
+},
+{
+"t": "người thứ nhất: tóc đỏ",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "người thứ nhất: giáp trắng",
+"a": "y",
+"k": "base"
+},
+{
+"t": "người thứ hai: thanh tú",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "người thứ hai: một sừng",
+"a": "than",
+"k": "base"
+},
+{
+"t": "người thứ hai: áo bào tím",
+"a": "y",
+"k": "base"
+}
+]
+},
+{
+"key": "cao lon, than nguoi dau ran",
+"parts": [
+{
+"t": "cao lớn",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "thân người đầu rắn",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "thieu nien 15-16 tuoi, ao dai bac, sac mat trang nhot; ban the ngan long",
+"parts": [
+{
+"t": "thiếu niên 15-16 tuổi",
+"a": "dang",
+"k": "base"
+},
+{
+"t": "áo dài bạc",
+"a": "y",
+"k": "base"
+},
+{
+"t": "sắc mặt trắng nhợt",
+"a": "mat",
+"k": "base"
+},
+{
+"t": "bản thể ngân long",
+"a": "than",
+"k": "base"
+}
+]
+},
+{
+"key": "toc vang, mat xanh biec",
+"parts": [
+{
+"t": "tóc vàng",
+"a": "toc",
+"k": "base"
+},
+{
+"t": "mắt xanh biếc",
+"a": "mat2",
+"k": "base"
+}
+]
+}
+]

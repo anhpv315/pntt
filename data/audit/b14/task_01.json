@@ -1,0 +1,361 @@
+{
+ "id": "c00001",
+ "related_ids": [],
+ "note": "Hàn Lập phần 1/4",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Lập",
+    "first_seq": 1
+   },
+   {
+    "name": "Hàn sư huynh",
+    "first_seq": 10
+   },
+   {
+    "name": "Hàn sư đệ",
+    "first_seq": 10
+   },
+   {
+    "name": "công tử",
+    "first_seq": 99
+   },
+   {
+    "name": "Hàn công tử",
+    "first_seq": 109
+   },
+   {
+    "name": "Hàn sư điệt",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu hữu",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu tử",
+    "first_seq": 204
+   },
+   {
+    "name": "Hàn mỗ",
+    "first_seq": 216
+   },
+   {
+    "name": "tiền bối",
+    "first_seq": 216
+   },
+   {
+    "name": "Hàn huynh đệ",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiền bối",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiên sư",
+    "first_seq": 272
+   },
+   {
+    "name": "Hàn sư thúc",
+    "first_seq": 321
+   },
+   {
+    "name": "Hàn đạo hữu",
+    "first_seq": 363
+   },
+   {
+    "name": "Hàn trưởng lão",
+    "first_seq": 402
+   },
+   {
+    "name": "Hàn huynh",
+    "first_seq": 409
+   },
+   {
+    "name": "tiểu tử họ Hàn",
+    "first_seq": 452
+   },
+   {
+    "name": "tại hạ",
+    "first_seq": 512
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 757
+   },
+   {
+    "name": "Hàn tiên sinh",
+    "first_seq": 898
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 128
+   },
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 212
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 5,
+    "value": "ký danh đệ tử Thất Huyền môn"
+   },
+   {
+    "seq": 6,
+    "value": "ký danh đệ tử của Mặc đại phu (đồng tử chế thuốc)"
+   },
+   {
+    "seq": 8,
+    "value": "thân truyền đệ tử của Mặc đại phu"
+   },
+   {
+    "seq": 10,
+    "value": "đệ tử Mặc đại phu (thân truyền)"
+   },
+   {
+    "seq": 14,
+    "value": "thân truyền đệ tử Mặc đại phu"
+   },
+   {
+    "seq": 17,
+    "value": "đệ tử của một vị cung phụng (Mặc đại phu, giấu danh tính)"
+   },
+   {
+    "seq": 27,
+    "value": "đệ tử trên danh nghĩa của Mặc đại phu"
+   },
+   {
+    "seq": 29,
+    "value": "đồ đệ của Mặc đại phu ở thần thủ cốc"
+   },
+   {
+    "seq": 38,
+    "value": "Thất Huyền môn (bán nội môn đệ tử)"
+   },
+   {
+    "seq": 58,
+    "value": "đệ tử Mặc đại phu, được truyền Trường xuân công"
+   },
+   {
+    "seq": 64,
+    "value": "Thất huyền môn, được kế thừa công việc đại phu của Mặc đại phu (không có danh hiệu cung phụng)"
+   },
+   {
+    "seq": 82,
+    "value": "cải trang Đoạn Thủy môn (giả)"
+   },
+   {
+    "seq": 86,
+    "value": "Thất huyền môn, tham gia tử đấu"
+   },
+   {
+    "seq": 91,
+    "value": "gia tộc tu tiên (giả, do Chu Nho hiểu lầm)"
+   },
+   {
+    "seq": 108,
+    "value": "tự xưng đệ tử của Mặc đại phu, ra mắt Nghiêm thị là sư mẫu"
+   },
+   {
+    "seq": 129,
+    "value": "nhóm tán tu của Tùng Văn"
+   },
+   {
+    "seq": 146,
+    "value": "đệ tử Hoàng Phong Cốc"
+   },
+   {
+    "seq": 148,
+    "value": "đệ tử Hoàng Phong Cốc, được Ngô Phong chỉ dẫn công pháp"
+   },
+   {
+    "seq": 169,
+    "value": "tham gia Huyết sắc thí luyện"
+   },
+   {
+    "seq": 209,
+    "value": "ký danh đệ tử của Lý Hóa Nguyên"
+   },
+   {
+    "seq": 237,
+    "value": "đệ tử chính thức của Lý Hóa Nguyên"
+   },
+   {
+    "seq": 250,
+    "value": "Hoàng phong cốc"
+   },
+   {
+    "seq": 250,
+    "value": "đệ tử Lý Hóa Nguyên"
+   },
+   {
+    "seq": 260,
+    "value": "bị trưng điệu vào đội Tuyên Nhạc"
+   },
+   {
+    "seq": 277,
+    "value": "ở Tần trạch với thân phận hậu nhân phụ chi"
+   },
+   {
+    "seq": 281,
+    "value": "thiếu gia Tần phủ (giả)"
+   },
+   {
+    "seq": 290,
+    "value": "Hoàng Phong cốc (thất phái)"
+   },
+   {
+    "seq": 345,
+    "value": "tách khỏi đội, tự đi Nguyên Vũ Quốc"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "Mặc phủ",
+     "first_seq": 110,
+     "n": 2
+    },
+    {
+     "place": "Thanh Ngưu trấn",
+     "first_seq": 2,
+     "n": 1
+    },
+    {
+     "place": "Thái Hà sơn",
+     "first_seq": 3,
+     "n": 1
+    },
+    {
+     "place": "Thần thủ cốc",
+     "first_seq": 5,
+     "n": 1
+    },
+    {
+     "place": "thạch thất luyện công trên vách núi Thần thủ cốc",
+     "first_seq": 9,
+     "n": 1
+    },
+    {
+     "place": "thạch thất ở thần thủ cốc (đả tọa ngày hai lần)",
+     "first_seq": 14,
+     "n": 1
+    },
+    {
+     "place": "dạo Thải Hà sơn, tới bãi đấu dưới vách núi",
+     "first_seq": 15,
+     "n": 1
+    },
+    {
+     "place": "về thần thủ cốc",
+     "first_seq": 21,
+     "n": 1
+    },
+    {
+     "place": "bế quan khe núi",
+     "first_seq": 40,
+     "n": 1
+    },
+    {
+     "place": "căn nhà gỗ nhỏ mới xây trong khe núi",
+     "first_seq": 41,
+     "n": 1
+    },
+    {
+     "place": "nhà đá, nằm giữa đồ án",
+     "first_seq": 54,
+     "n": 1
+    },
+    {
+     "place": "dự định hạ sơn ly khai Thất huyền môn, đi Lam châu giải độc",
+     "first_seq": 74,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [
+    {
+     "place": "khu nhà đá đệ tử mới",
+     "first_seq": 147,
+     "n": 2
+    },
+    {
+     "place": "Bách dược viên",
+     "first_seq": 149,
+     "n": 2
+    },
+    {
+     "place": "Lục Ba động",
+     "first_seq": 234,
+     "n": 2
+    },
+    {
+     "place": "Nghị sự đại điện",
+     "first_seq": 146,
+     "n": 1
+    },
+    {
+     "place": "Bách ky đường",
+     "first_seq": 148,
+     "n": 1
+    },
+    {
+     "place": "nhà cỏ giữa vườn, làm nơi ở",
+     "first_seq": 150,
+     "n": 1
+    },
+    {
+     "place": "Nhạc Lộc điện (thạch đài Vu Quân sơn)",
+     "first_seq": 152,
+     "n": 1
+    },
+    {
+     "place": "đại sảnh trong Nhạc Lộc điện (qua Truyền tống trận)",
+     "first_seq": 152,
+     "n": 1
+    },
+    {
+     "place": "phòng của Hứa lão, rồi lầu hai xem sách",
+     "first_seq": 153,
+     "n": 1
+    },
+    {
+     "place": "thông đạo không biển báo tới cửa đá huyền dương hỏa địa",
+     "first_seq": 155,
+     "n": 1
+    },
+    {
+     "place": "phường thị Hoàng Phong cốc",
+     "first_seq": 160,
+     "n": 1
+    },
+    {
+     "place": "Vạn Bảo lâu (phòng khách quý lầu hai)",
+     "first_seq": 161,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

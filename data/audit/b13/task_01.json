@@ -1,0 +1,275 @@
+[
+ {
+  "id": "c00001",
+  "name": "Hàn Lập",
+  "kind": "character",
+  "aliases": [
+   "Hàn đạo hữu",
+   "Hàn mỗ",
+   "Hàn huynh",
+   "Hàn tiền bối",
+   "Hàn sư đệ",
+   "Hàn tiểu tử",
+   "Hàn trưởng lão"
+  ],
+  "chapters": [
+   {
+    "seq": 50,
+    "file": "data/chapters/0050.txt",
+    "why": [
+     "prof: Nhân vật chính, đệ tử của Mặc đại phu, tu Trường Xuân công, thoát khỏi vụ đoạt xá. [\"đệ tử"
+    ]
+   },
+   {
+    "seq": 51,
+    "file": "data/chapters/0051.txt",
+    "why": [
+     "ev: Thi triển Thất quỷ phệ hồn"
+    ]
+   },
+   {
+    "seq": 54,
+    "file": "data/chapters/0054.txt",
+    "why": [
+     "ev: Đoạt xá Hàn Lập thất bại"
+    ]
+   },
+   {
+    "seq": 55,
+    "file": "data/chapters/0055.txt",
+    "why": [
+     "sc/status: hôn mê do chú ngữ đoạt xá"
+    ]
+   },
+   {
+    "seq": 60,
+    "file": "data/chapters/0060.txt",
+    "why": [
+     "sc/status: thoát khỏi mối nguy, tự do"
+    ]
+   },
+   {
+    "seq": 74,
+    "file": "data/chapters/0074.txt",
+    "why": [
+     "sc/other: dung hợp La yên bộ với Ngự phong quyết"
+    ]
+   },
+   {
+    "seq": 368,
+    "file": "data/chapters/0368.txt",
+    "why": [
+     "ev: Hàn Lập nghiên cứu Thân Ngoại Hóa Thân"
+    ]
+   },
+   {
+    "seq": 369,
+    "file": "data/chapters/0369.txt",
+    "why": [
+     "ev: Tế luyện Khúc Hồn thành phân thân",
+     "prof: Nhân vật chính, đã lên Trúc cơ, giấu tu vi bằng vô danh liễm khí thuật [\"chủ Tiểu Hoàn Đảo"
+    ]
+   },
+   {
+    "seq": 389,
+    "file": "data/chapters/0389.txt",
+    "why": [
+     "prof: Kết đan thành công sau sáu mươi năm bế quan, săn yêu thú ở Ngoại tinh hải trước đó. [\"chủ "
+    ]
+   },
+   {
+    "seq": 409,
+    "file": "data/chapters/0409.txt",
+    "why": [
+     "prof: Tu sĩ Kết Đan ở Thiên Tinh Thành, nghiên cứu trận pháp khoảng hai chục năm. [\"dùng Thanh T"
+    ]
+   },
+   {
+    "seq": 419,
+    "file": "data/chapters/0419.txt",
+    "why": [
+     "ev: Tiêu Sá đoạt xá Khúc Hồn"
+    ]
+   },
+   {
+    "seq": 438,
+    "file": "data/chapters/0438.txt",
+    "why": [
+     "ev: Bắt hóa thân Cửu Khúc Linh Sâm"
+    ]
+   },
+   {
+    "seq": 439,
+    "file": "data/chapters/0439.txt",
+    "why": [
+     "ev: Hàn Lập nhận Cửu Khúc Linh Sâm"
+    ]
+   },
+   {
+    "seq": 440,
+    "file": "data/chapters/0440.txt",
+    "why": [
+     "sc/owner: Hàn Lập giữ bản thể Cửu Khúc Linh Sâm"
+    ]
+   },
+   {
+    "seq": 486,
+    "file": "data/chapters/0486.txt",
+    "why": [
+     "ev: Hàn Lập thử Hư Thiên đỉnh và Ngọc Như ý"
+    ]
+   },
+   {
+    "seq": 596,
+    "file": "data/chapters/0596.txt",
+    "why": [
+     "ev: Hàn Lập đánh yêu hồ hóa thân"
+    ]
+   },
+   {
+    "seq": 602,
+    "file": "data/chapters/0602.txt",
+    "why": [
+     "ev: Điểm hóa khí linh Ngân Nguyệt"
+    ]
+   },
+   {
+    "seq": 608,
+    "file": "data/chapters/0608.txt",
+    "why": [
+     "ev: Đề hồn thú tiến hoá"
+    ]
+   },
+   {
+    "seq": 614,
+    "file": "data/chapters/0614.txt",
+    "why": [
+     "ev: Đỗ Đông lộ thân phận và hôn mê đệ tử"
+    ]
+   },
+   {
+    "seq": 623,
+    "file": "data/chapters/0623.txt",
+    "why": [
+     "ev: Hàn Lập bế quan ngưng luyện nguyên anh"
+    ]
+   },
+   {
+    "seq": 698,
+    "file": "data/chapters/0698.txt",
+    "why": [
+     "ev: Hàn Lập đại chiến băng lãnh nữ tử tại động phủ Yểm Nguyệt Tông"
+    ]
+   },
+   {
+    "seq": 862,
+    "file": "data/chapters/0862.txt",
+    "why": [
+     "sc/other: đệ nhị nguyên anh xuất khiếu cầm Quỷ La phiên dụ địch"
+    ]
+   },
+   {
+    "seq": 913,
+    "file": "data/chapters/0913.txt",
+    "why": [
+     "ev: Hàn Lập dung hợp hàn tuỷ và luyện lại Tuyết Tinh Châu"
+    ]
+   },
+   {
+    "seq": 932,
+    "file": "data/chapters/0932.txt",
+    "why": [
+     "ev: Luyện chế khôi lỗi của Đại Diễn thần quân"
+    ]
+   },
+   {
+    "seq": 933,
+    "file": "data/chapters/0933.txt",
+    "why": [
+     "ev: Đại Diễn thần quân liệt hồn dung hợp khôi lỗi"
+    ]
+   },
+   {
+    "seq": 949,
+    "file": "data/chapters/0949.txt",
+    "why": [
+     "ev: Giao chiến thi lang biến dị"
+    ]
+   },
+   {
+    "seq": 950,
+    "file": "data/chapters/0950.txt",
+    "why": [
+     "ev: Chiến ba thây khô Sát hồn ti"
+    ]
+   },
+   {
+    "seq": 975,
+    "file": "data/chapters/0975.txt",
+    "why": [
+     "ev: Ngân Nguyệt thức tỉnh"
+    ]
+   },
+   {
+    "seq": 995,
+    "file": "data/chapters/0995.txt",
+    "why": [
+     "ev: Phá đại trận thạch khôi lỗi ở tầng tám trấn ma tháp"
+    ]
+   },
+   {
+    "seq": 1010,
+    "file": "data/chapters/1010.txt",
+    "why": [
+     "ev: Hàn Lập ép họ Từ và thánh nữ nhận sất niệm chân lôi",
+     "prof: Tu sĩ Nguyên Anh trung kỳ, tự xưng tán tu; sai khiến Khuê Linh và khôi lỗi hình người; hạ "
+    ]
+   },
+   {
+    "seq": 1015,
+    "file": "data/chapters/1015.txt",
+    "why": [
+     "ev: Kiếm chém cự lang thất bại, Cấm Ma Hoàn bị phá",
+     "prof: Tu sĩ Nguyên Anh trung kỳ, chủ nhân của Ngân Nguyệt; tham chiến tại Tế Đàn, dùng Tam Diễm "
+    ]
+   },
+   {
+    "seq": 1019,
+    "file": "data/chapters/1019.txt",
+    "why": [
+     "ev: Ngân Nguyệt và Lung Mộng dung hợp thành Linh Lung"
+    ]
+   },
+   {
+    "seq": 1021,
+    "file": "data/chapters/1021.txt",
+    "why": [
+     "ev: Đại chiến với phân thân Nguyên Sát và Già Luân Chiến Ma",
+     "prof: Từ chối cho Linh Lung mượn Hư Thiên Đỉnh, dùng khôi lỗi, phi đao, Ích Tà Thần Lôi chiến đấ"
+    ]
+   },
+   {
+    "seq": 1026,
+    "file": "data/chapters/1026.txt",
+    "why": [
+     "prof: Tu sĩ Nguyên Anh trung kỳ, giúp Ngân Nguyệt/Linh Lung đoạt lại thân thể và phong ấn ma khí"
+    ]
+   },
+   {
+    "seq": 1093,
+    "file": "data/chapters/1093.txt",
+    "why": [
+     "ev: Hàn Lập khu độc cho Điền Cầm Nhi"
+    ]
+   },
+   {
+    "seq": 1138,
+    "file": "data/chapters/1138.txt",
+    "why": [
+     "ev: Truy tìm tam nữ trong nội cốc"
+    ]
+   }
+  ],
+  "note": "Hàn Lập phần 1/3 (chương seq 50–1138); các phần khác do agent khác làm — chỉ ghi biến đổi xảy ra trong các chương của phần này, \"start\" chỉ điền ở phần 1."
+ }
+]

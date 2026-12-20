@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% from '_m.html' import ch, ref, rel_groups, pager, back, look_row %}
+{% from '_m.html' import ch, ref, rel_groups, pager, back, look_row, tf_block, life_block, tabbar %}
 {% block title %}{{ c.name }}{% endblock %}
 {% block main %}
 <header class="ph">
@@ -35,11 +35,18 @@
     {% if hints %}<p class="chips">{% for h in hints %}<span>{{ h }}</span>{% endfor %}</p>{% endif %}
   </section>
 
-  <section class="block">
-    <h2>Quan hệ</h2>
-    {{ rel_groups(rels) }}
-  </section>
 
+  {% set tdefs = [] %}
+  {% if life %}{% set _ = tdefs.append(('dong-doi', 'Dòng đời', life.n_main ~ ' mốc chính')) %}{% elif tf %}{% set _ = tdefs.append(('dong-doi', 'Tiến hoá & biến đổi', tf.steps|length)) %}{% endif %}
+  {% set _ = tdefs.append(('su-kien', 'Sự kiện tham gia', ev_total|so)) %}
+  {% if history|length > 1 %}{% set _ = tdefs.append(('mo-ta', 'Mô tả qua các chương', history|length)) %}{% endif %}
+  <section class="block ttabs" data-tabs data-active="{{ 'su-kien' if ev_page > 1 else '' }}">
+    {{ tabbar(tdefs, 'Thông tin theo thời gian') }}
+    <div class="tab-view"><div class="tab-track">
+      {% if life or tf %}<div class="tab-panel" role="tabpanel" id="tp-dong-doi" aria-labelledby="tab-dong-doi">
+        {% if life %}{{ life_block(life) }}{% else %}{{ tf_block(tf) }}{% endif %}
+      </div>{% endif %}
+      <div class="tab-panel" role="tabpanel" id="tp-su-kien" aria-labelledby="tab-su-kien">
   <section class="block">
     <h2>Sự kiện tham gia <span class="count">{{ ev_total|so }}</span></h2>
     {% if events %}
@@ -53,6 +60,19 @@
     </ol>
     {{ pager(ev_page, ev_pages, '/nhan-vat/' ~ c.id ~ '?', 'sk') }}
     {% else %}<p class="muted">Chưa có sự kiện nào.</p>{% endif %}
+  </section>
+      </div>
+      {% if history|length > 1 %}<div class="tab-panel" role="tabpanel" id="tp-mo-ta" aria-labelledby="tab-mo-ta">
+        <section class="block"><h2>Mô tả qua các chương</h2>
+          <ol class="steps">{% for h in history %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol>
+        </section>
+      </div>{% endif %}
+    </div></div>
+  </section>
+
+  <section class="block">
+    <h2>Quan hệ</h2>
+    {{ rel_groups(rels) }}
   </section>
 </div>
 
@@ -77,13 +97,6 @@
   <section class="block">
     <h2>Trạng thái gần đây</h2>
     <ul class="plain">{% for s in status|reverse %}<li>{{ s.value }} <span class="when">{{ ch(s.goc) }}</span></li>{% endfor %}</ul>
-  </section>
-  {% endif %}
-  {% if history|length > 1 %}
-  <section class="block">
-    <details><summary>Diễn biến mô tả qua các chương ({{ history|length }})</summary>
-      <ol class="steps">{% for h in history %}<li><span class="when">{{ ch(h.goc) }}</span> {{ h.text }}</li>{% endfor %}</ol>
-    </details>
   </section>
   {% endif %}
 </aside>

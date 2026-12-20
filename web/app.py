@@ -12,12 +12,13 @@ import os
 from urllib.parse import quote, urlsplit
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
+from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.gzip import GZipMiddleware
 
 from . import db
+from .guard import ROBOTS, Guard
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONTACT_EMAIL = os.environ.get('PNTT_CONTACT_EMAIL', '').strip()
@@ -26,6 +27,7 @@ COOKIE = 'doc_den'
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(GZipMiddleware, minimum_size=2048)
+app.add_middleware(Guard)          # thêm sau cùng = lớp ngoài cùng (K3)
 app.mount('/static', StaticFiles(directory=os.path.join(HERE, 'static')), name='static')
 tpl = Jinja2Templates(directory=os.path.join(HERE, 'templates'))
 tpl.env.filters['so'] = lambda n: '' if n is None else f'{n:,}'.replace(',', '.')
@@ -62,10 +64,18 @@ def progress(request: Request):
     return n, m.limit(n)
 
 
+def no_progress(request):
+    """API dữ liệu chỉ trả khi đã chọn mốc (cookie doc_den): chặn cào cả truyện không qua chọn mốc (G-059(7))."""
+    if COOKIE in request.cookies:
+        return None
+    return JSONResponse({'error': 'chua_chon_moc', 'message': 'Hãy chọn mốc "đã đọc đến chương" trước.'},
+                        status_code=428, headers={'Cache-Control': 'no-store'})
+
+
 def page(request, name, code=200, **ctx):
     n, L = progress(request)
     m = db.meta()
-    ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path,
+    ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path, nonce=getattr(request.state, 'nonce', ''),
                theme='ma' if request.cookies.get('theme') == 'ma' else 'ngoc',
                full_path=request.url.path + (('?' + request.url.query) if request.url.query else ''),
                arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies,
@@ -85,6 +95,17 @@ def int_arg(v, default=1):
         return max(1, int(v))
     except (TypeError, ValueError):
         return default
+
+
+@app.get('/healthz')
+def healthz():
+    db.one('SELECT 1')
+    return PlainTextResponse('ok', headers={'Cache-Control': 'no-store'})
+
+
+@app.get('/robots.txt')
+def robots():
+    return PlainTextResponse(ROBOTS, headers={'Cache-Control': 'public, max-age=86400'})
 
 
 @app.post('/api/giao-dien')
@@ -123,10 +144,13 @@ def ids_arg(chon):
 
 
 @app.get('/nhan-vat', response_class=HTMLResponse)
-def characters(request: Request, q: str = '', trang: str = '1', chon: str = ''):
+def characters(request: Request, q: str = '', chon: str = '', theo: str = '', xep: str = '', g: str = None):
     _, L = progress(request)
-    p = int_arg(trang)
-    return page(request, 'char_list.html', q=q, trang=p, **db.characters_list(L, q.strip(), p, pick=ids_arg(chon)))
+    if g is not None:                                           # mở rộng một nhóm: trả mảnh HTML các thẻ
+        rows = db.characters_list(L, q.strip()[:80], group=theo, sort=xep, only=g)
+        return tpl.TemplateResponse(request, 'cards_frag.html', {'rows': rows, 'kind': 'c'},
+                                    headers={'Cache-Control': 'private, max-age=60', 'Vary': 'Cookie'})
+    return page(request, 'char_list.html', q=q, **db.characters_list(L, q.strip(), pick=ids_arg(chon), group=theo, sort=xep))
 
 
 @app.get('/dong-thoi-gian', response_class=HTMLResponse)
@@ -139,6 +163,8 @@ def timeline(request: Request, q: str = '', trang: str = '1', xep: str = 'nhac',
 
 @app.get('/api/goi-y')
 def suggest(request: Request, q: str = '', loai: str = ''):
+    if (r := no_progress(request)):
+        return r
     n, _ = progress(request)
     loai = loai if loai in db.ETYPES or loai in ('c', 'entity', 'chain') else ''
     return JSONResponse(db.suggest(q, n, loai), headers={'Cache-Control': 'no-store'})
@@ -156,11 +182,10 @@ def character(request: Request, cid: str, sk: str = '1'):
 
 
 @app.get('/thuc-the', response_class=HTMLResponse)
-def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', chon: str = '',
-             he: str = '', gioi: str = '', pham: str = '', nhom: str = ''):
+def entities(request: Request, loai: str = '', q: str = '', chon: str = '',
+             he: str = '', gioi: str = '', pham: str = '', nhom: str = '', theo: str = '', xep: str = '', g: str = None):
     _, L = progress(request)
     loai = loai if loai in db.ETYPES else ''
-    p = int_arg(trang)
     flt = db.cls_filters(he, gioi, pham, nhom)
     if loai not in db.CLS_ETYPES:                               # Tất cả / Địa danh / Thế lực: không lọc phân loại
         flt = {k: '' for k in flt}
@@ -168,8 +193,12 @@ def entities(request: Request, loai: str = '', q: str = '', trang: str = '1', ch
         flt['tier'] = ''
     if loai != 'creature':
         flt['ckind'] = ''
-    return page(request, 'ent_list.html', loai=loai, q=q, trang=p, flt=flt,
-                **db.entities_list(L, loai, q.strip(), p, pick=ids_arg(chon), flt=flt))
+    if g is not None:                                           # mở rộng một nhóm: trả mảnh HTML các thẻ
+        rows = db.entities_list(L, loai, q.strip()[:80], flt=flt, group=theo, sort=xep, only=g)
+        return tpl.TemplateResponse(request, 'cards_frag.html', {'rows': rows, 'kind': 'e'},
+                                    headers={'Cache-Control': 'private, max-age=60', 'Vary': 'Cookie'})
+    return page(request, 'ent_list.html', loai=loai, q=q, flt=flt,
+                **db.entities_list(L, loai, q.strip(), pick=ids_arg(chon), flt=flt, group=theo, sort=xep))
 
 
 @app.get('/thuc-the/{eid}', response_class=HTMLResponse)
@@ -251,6 +280,8 @@ def graph(request: Request):
 
 @app.get('/api/quan-he.json')
 def graph_data(request: Request):
+    if (r := no_progress(request)):
+        return r
     n, _ = progress(request)
     return Response(db.graph_json(n), media_type='application/json',
                     headers={'Cache-Control': 'private, max-age=300', 'Vary': 'Cookie'})
@@ -258,6 +289,8 @@ def graph_data(request: Request):
 
 @app.get('/api/cap.json')
 def pair_data(request: Request, a: str = '', b: str = ''):
+    if (r := no_progress(request)):
+        return r
     _, L = progress(request)
     r = db.pair(a, b, L)
     if r is None:

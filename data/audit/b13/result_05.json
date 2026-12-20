@@ -1,0 +1,361 @@
+[
+ {
+  "id": "c00298",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "i00004",
+  "start": "Nguyên Từ Thần Sơn (hắc sắc tiểu sơn)",
+  "stages": [
+   {
+    "seq": 1306,
+    "kind": "dung_hop",
+    "from": "Nguyên Từ Thần Sơn (riêng)",
+    "form": "Nguyên Từ Thần Sơn dung vào cánh tay Hàn Lập",
+    "desc": "Nguyên Từ thần sơn được dung hợp vào hai cánh tay Hàn Lập cùng Ngũ Tử Đồng Tâm Ma.",
+    "cause": "Phương pháp trong Bách Mạch Luyện Bảo Quyết",
+    "quote": "dung hợp Nguyên Từ thần sơn và Ngũ Tử Đồng Tâm Ma vào hai cánh tay",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   },
+   {
+    "seq": 1462,
+    "kind": "luyen_lai",
+    "from": "Nguyên Từ Thần Sơn (nặng tay, chưa tế luyện hết)",
+    "form": "Nguyên Từ Thần Sơn (đã tế luyện lại)",
+    "desc": "Phần mảnh thạch đôn mới thêm chưa tế luyện nên cánh tay quá nặng; Hàn Lập tế luyện lại gần nửa năm thì xong.",
+    "cause": "Bách Mạch Luyện Bảo Quyết, Nguyên Anh phun anh hỏa",
+    "quote": "một lần nữa tế luyện Nguyên Từ Thần Sơn. Ước chừng qua gần nửa năm thì hoàn tất",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00167",
+  "start": "thương viên (dã viên) Kim lão",
+  "stages": [
+   {
+    "seq": 1446,
+    "kind": "khac",
+    "from": "Kim lão (chủ nguyên thần đã vẫn lạc)",
+    "form": "Kim Linh (phân thần hóa thân trong linh mộc)",
+    "desc": "Chủ nguyên thần Kim lão đã chết; phân thần hóa thân lưu trong bản thể Mộc Thanh được đánh thức, trở thành Kim Linh.",
+    "cause": "Mộc Thanh dùng tinh huyết đánh thức",
+    "quote": "chủ nguyên thần của Kim lão đã vẫn lạc, ngươi giờ là Kim Linh",
+    "rel_name": "Mộc Thanh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00006",
+  "start": "ngân sắc hỏa cầu",
+  "stages": [
+   {
+    "seq": 2290,
+    "kind": "tien_hoa",
+    "from": "Phệ Linh Hỏa Điểu (ngân diễm)",
+    "form": "Phệ Linh Hỏa Điểu (thân trong suốt như thực thể)",
+    "desc": "Sau khi nuốt hàn khí hàn đàm, hỏa điểu lại dị biến, thân hiện dạng trong suốt như thực thể.",
+    "cause": "Thôn phệ hàn khí kỳ hàn của hàn đàm",
+    "quote": "hỏa điểu sau khi thôn phệ hàn khí kinh người của hàn đàm, rốt cục một lần nữa sinh ra dị biến",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00067",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00207",
+  "start": "Thiết sí ma (bản thể)",
+  "stages": [
+   {
+    "seq": 1588,
+    "kind": "phan_than",
+    "from": "Hóa thân Ma cốt châu ký phụ vào Cự thử",
+    "form": "Hóa thân Cự thử (bị diệt)",
+    "desc": "Hóa thân ký phụ Cự thử của Thiết Sí bị Hàn Lập đánh chết, bản thể cảm ứng được.",
+    "cause": "Bị Hàn Lập giết",
+    "quote": "Không có gì, một cái phụ thân của ta vừa bị huỷ.",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00036",
+  "start": "Thiên Thu thánh nữ (bán túc chi thân)",
+  "stages": [
+   {
+    "seq": 2082,
+    "kind": "nhuc_than",
+    "from": "Thiên Thu (bán túc chi thân)",
+    "form": "Cổ kính (bản thể, làm trận nhãn)",
+    "desc": "Bị hắc bào thanh niên chém đôi thân và nguyên thần, thân xác hóa tro, chỉ còn bản thể cổ kính bị đem làm trận nhãn.",
+    "cause": "Bị chủy thủ của hắc bào thanh niên chia hai",
+    "quote": "chỉ còn một cái cổ kính bóng loáng đang yên lặng nằm trên mặt đất",
+    "rel_name": "hắc bào thanh niên",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00070",
+  "start": "bản thể ngủ dưới phong ấn",
+  "stages": [
+   {
+    "seq": 2227,
+    "kind": "phan_than",
+    "from": "Hóa thân nguyên thần bé gái",
+    "form": "Hóa thân bé gái (bị giết)",
+    "desc": "Hóa thân nguyên thần bé gái của Minh Trùng Mẫu bị Hàn Lập và Bảo Hoa hợp sức giết; bản thể chưa chết.",
+    "cause": "Hợp sức Hàn Lập và Bảo Hoa",
+    "quote": "cái nguyên thần của con Minh Trùng Mẫu đã bị hai người chúng ta hợp sức giết chết",
+    "rel_name": "Bảo Hoa",
+    "conf": "high"
+   },
+   {
+    "seq": 2229,
+    "kind": "dung_hop",
+    "from": "Bé gái (hóa thân hiện lại)",
+    "form": "Bé gái nhập vào hài cốt Minh Trùng Mẫu",
+    "desc": "Bé gái bị miệng đen dưới tinh thạch nuốt rồi chui vào miệng bộ hài cốt khổng lồ, hợp nhất.",
+    "cause": "Rút lui sau khi bị hài cốt phản kháng",
+    "quote": "đem bé gái kia nuốt vào trong đó, rồi lập tức hóa thành một đạo ánh sáng",
+    "rel_name": "",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00018",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "i00025",
+  "start": "bản thể Cửu Khúc Linh Sâm và hóa thân thỏ trắng",
+  "stages": [
+   {
+    "seq": 440,
+    "kind": "dung_hop",
+    "from": "Hóa thân thỏ trắng",
+    "form": "Hóa thân nhập lại bản thể",
+    "desc": "Hóa thân thỏ trắng tiếp xúc bản thể nên tự nhập vào bản thể.",
+    "cause": "",
+    "quote": "hoá thân thỏ trắng tiếp xúc với bản thể của Cửu Khúc Linh Sâm, bạch quang lóe lên, nó tự động nhập vào",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00089",
+  "start": "Vạn Năm Thi Hùng (luyện thi)",
+  "stages": [
+   {
+    "seq": 1008,
+    "kind": "hoa_than",
+    "from": "Vạn Năm Thi Hùng",
+    "form": "Tứ Tán chân nhân (tán tu)",
+    "desc": "Thi Hùng dùng bí thuật biến thành Tứ Tán chân nhân để hành tẩu, lộ thân phận luyện thi lúc ở vách chắn.",
+    "cause": "Bí thuật (chưa rõ)",
+    "quote": "biến thành Tứ Tán chân nhân, lén lút lộ ra một tia thân phận luyện thi",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00160",
+  "start": "Mộc linh Nguyên Anh (đệ nhị Nguyên Anh)",
+  "stages": [
+   {
+    "seq": 1133,
+    "kind": "doat_xa",
+    "from": "Đệ nhị Nguyên Anh (phiêu bạt, mới sinh tự chủ ý thức)",
+    "form": "Chiếm thân Thiên Sát ma thi",
+    "desc": "Sinh tự chủ ý thức sau 20-30 năm, quay lại Trụy Ma Cốc chiếm thân Thiên Sát ma thi, nuốt căn nguyên linh hồn còn lại.",
+    "cause": "Dựa vào cấm chế cũ để chiếm ma thi",
+    "quote": "Nguyên Anh này không cần tốn nhiều sức lực liền chiếm cứ thân thể ma thi",
+    "rel_name": "Thiên Sát ma thi",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00043",
+  "start": "Lôi thú",
+  "stages": [
+   {
+    "seq": 1786,
+    "kind": "dung_hop",
+    "from": "Lôi thú (riêng)",
+    "form": "Quái Cầm hai đầu (Lôi thú + Ngư điếm chủ)",
+    "desc": "Lôi thú dung hợp với Ngư điếm chủ thành Quái Cầm hai đầu tám cánh, tu vi tới Đại Thừa sơ kỳ.",
+    "cause": "Dùng chân linh chi lực quán chú",
+    "quote": "khi đối phương dung hợp với Lôi thú, tuy rằng tu vi một đường tiến tới Đại Thừa sơ kỳ",
+    "rel_name": "Ngư điếm chủ",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00027",
+  "start": "Nghiên Lệ (người)",
+  "stages": [
+   {
+    "seq": 1410,
+    "kind": "bien_the",
+    "from": "Nghiên Lệ (người thường)",
+    "form": "Nửa người nửa quỷ",
+    "desc": "Nhờ tu Âm Dương Luân Hồi Quyết với âm minh chi khí, Nghiên Lệ và Nguyên Dao thành nửa người nửa quỷ.",
+    "cause": "Thuật người quỷ hợp nhất của Âm Dương Luân Hồi Quyết",
+    "quote": "thuật người quỷ hợp nhất như vậy cũng biến chúng ta thành nửa người nửa quỷ",
+    "rel_name": "Nguyên Dao",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00010",
+  "start": "Thanh Nguyên Tử (nhục thân Nhân tộc)",
+  "stages": [
+   {
+    "seq": 1450,
+    "kind": "doat_xa",
+    "from": "Thanh Nguyên Tử (nhục thân hủy, hồn phách vỡ nửa)",
+    "form": "Khương lão giả (thân Trường Nguyên Tộc)",
+    "desc": "Bị cường địch vây công mất nhục thân, đoạt xá một người Trường Nguyên Tộc và dung hợp hồn phách, sau luyện thân về hình dáng Nhân tộc.",
+    "cause": "Đoạt xá nhục thể Trường Nguyên Tộc",
+    "quote": "chiếm lấy nhục thể của hắn sau đó mạnh mẽ dung hợp hồn phách",
+    "rel_name": "Trường Nguyên Tộc",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00089",
+  "start": "Phệ Linh hoả điểu (một thước)",
+  "stages": [
+   {
+    "seq": 1584,
+    "kind": "tien_hoa",
+    "from": "Phệ Linh hoả điểu (ngân sắc, dài một thước)",
+    "form": "Hoả điểu ngân sắc như phượng hoàng (30 trượng)",
+    "desc": "Sau khi nuốt Kim Ô chân hoả/huyết diễm, hoả điểu tiến hoá, to ba mươi trượng, lông ngân mang bạch có ký hiệu.",
+    "cause": "Thôn phệ Kim Ô chân hoả",
+    "quote": "Phệ Linh hoả điểu sau khi thôn phệ Kim Ô chân hoả kia thì khẳng định là sẽ có tiến hoá",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00806",
+  "start": "ngân mục ám thú (đơn lẻ)",
+  "stages": [
+   {
+    "seq": 1622,
+    "kind": "dung_hop",
+    "from": "Hai ngân mục ám thú",
+    "form": "Cự thú hai đầu ngân sắc",
+    "desc": "Hai ám thú dung hợp thành một cự thú hai đầu cao hai mươi trượng.",
+    "cause": "Hắc quang đại phóng, dung hợp giữa không",
+    "quote": "Hai cự thú hắc quang đại phóng, ở trên không trung tức thì dung hợp làm một",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 1622,
+    "kind": "dung_hop",
+    "from": "Cự thú hai đầu",
+    "form": "Cự thú bốn đầu (thánh giai)",
+    "desc": "Bốn ám thú hợp thành cự thú bốn đầu, khí tức cỡ thánh giai.",
+    "cause": "Dung hợp tiếp",
+    "quote": "Bốn con ngân mục ám thú giờ phút này đã hợp thành một đầu ngân sắc cự thú bốn đầu",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00058",
+  "start": "thỏ trắng (Cửu Khúc Linh Tham)",
+  "stages": [
+   {
+    "seq": 1606,
+    "kind": "hoa_hinh",
+    "from": "Nguyên thần Cửu Khúc Linh Tham (thỏ trắng)",
+    "form": "Khúc Nhi (nữ đồng)",
+    "desc": "Sau khi bình giải, luân hồi, gần năm sau nguyên thần từ thỏ trắng biến thành nữ đồng, mở linh trí, được đặt tên Khúc Nhi.",
+    "cause": "Tiến giai sau luân hồi",
+    "quote": "đem nguyên thần từ thỏ trắng biến thành nữ đồng",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c03396",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2273,
+    "kind": "phan_than",
+    "from": "Phân thân (thanh niên áo vàng)",
+    "form": "Phân thân tự bạo",
+    "desc": "Phân thân của Vạn Phong tự bạo trước Hắc Lân, trong thể không có Nguyên Anh; bản thể còn trốn xa.",
+    "cause": "Tự bạo",
+    "quote": "tên thanh niên áo vàng vậy mà đã đi trước một bước tự bạo thân thể",
+    "rel_name": "Hắc Lân",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00028",
+  "start": "Nguyên Anh (mất nhục thân)",
+  "stages": [
+   {
+    "seq": 1107,
+    "kind": "bi_huy",
+    "from": "Nguyên Anh Man Hồ Tử",
+    "form": "Tọa hóa",
+    "desc": "Man Hồ Tử, chỉ còn Nguyên Anh, tọa hóa.",
+    "cause": "Hết sức",
+    "quote": "việc tọa hóa của Man Hồ Tử",
+    "rel_name": "Hàn Lập",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00129",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00140",
+  "start": "Từ tiên sư (Nguyên Anh hậu kỳ)",
+  "stages": [
+   {
+    "seq": 1012,
+    "kind": "nhuc_than",
+    "from": "Từ tiên sư (nhục thân)",
+    "form": "Nguyên Anh ký thân Linh Tê Khổng Tước",
+    "desc": "Bị Thi Hùng ám toán, nhục thân bị hủy, chỉ còn Nguyên Anh, tạm ký thân trong Khổng Tước.",
+    "cause": "Thi Hùng đánh lén",
+    "quote": "sau khi thi hùng kia đánh lén ta. Lập tức liền hiện ra luyện thi thân phân",
+    "rel_name": "Vạn Năm Thi Hùng",
+    "conf": "med"
+   }
+  ]
+ }
+]

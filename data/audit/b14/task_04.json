@@ -1,0 +1,407 @@
+{
+ "id": "c00001",
+ "related_ids": [],
+ "note": "Hàn Lập phần 4/4",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Lập",
+    "first_seq": 1
+   },
+   {
+    "name": "Hàn sư huynh",
+    "first_seq": 10
+   },
+   {
+    "name": "Hàn sư đệ",
+    "first_seq": 10
+   },
+   {
+    "name": "công tử",
+    "first_seq": 99
+   },
+   {
+    "name": "Hàn công tử",
+    "first_seq": 109
+   },
+   {
+    "name": "Hàn sư điệt",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu hữu",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu tử",
+    "first_seq": 204
+   },
+   {
+    "name": "Hàn mỗ",
+    "first_seq": 216
+   },
+   {
+    "name": "tiền bối",
+    "first_seq": 216
+   },
+   {
+    "name": "Hàn huynh đệ",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiền bối",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiên sư",
+    "first_seq": 272
+   },
+   {
+    "name": "Hàn sư thúc",
+    "first_seq": 321
+   },
+   {
+    "name": "Hàn đạo hữu",
+    "first_seq": 363
+   },
+   {
+    "name": "Hàn trưởng lão",
+    "first_seq": 402
+   },
+   {
+    "name": "Hàn huynh",
+    "first_seq": 409
+   },
+   {
+    "name": "tiểu tử họ Hàn",
+    "first_seq": 452
+   },
+   {
+    "name": "tại hạ",
+    "first_seq": 512
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 757
+   },
+   {
+    "name": "Hàn tiên sinh",
+    "first_seq": 898
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1688
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1694
+   },
+   {
+    "realm": "Thánh giai",
+    "first_seq": 1783
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 2098
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2169
+   },
+   {
+    "realm": "Tiên nhân (chung)",
+    "first_seq": 2439
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1688,
+    "value": "tự do (hết nhiệm vụ, lệnh bài bị hủy)"
+   },
+   {
+    "seq": 1697,
+    "value": "trưởng lão Cốc gia tạm thời (bằng ngọc bài)"
+   },
+   {
+    "seq": 1729,
+    "value": "tán tu (từ chối gia nhập Diệp gia)"
+   },
+   {
+    "seq": 1759,
+    "value": "khách khanh Cốc gia"
+   },
+   {
+    "seq": 1764,
+    "value": "tạm đại diện Cốc gia"
+   },
+   {
+    "seq": 1794,
+    "value": "Nhân tộc (từ chối gia nhập Phù Du tộc)"
+   },
+   {
+    "seq": 1932,
+    "value": "khách khanh Thiên Uyên thành"
+   },
+   {
+    "seq": 1933,
+    "value": "tham gia nhóm Thiên thiền và Hắc vũ"
+   },
+   {
+    "seq": 1951,
+    "value": "liên thủ với Lôi Vân Tử"
+   },
+   {
+    "seq": 1988,
+    "value": "đầu lĩnh dẫn đội Thanh Vân tam thập lục sĩ"
+   },
+   {
+    "seq": 2040,
+    "value": "vẫn tán tu, từ chối gia nhập Bạch gia"
+   },
+   {
+    "seq": 2048,
+    "value": "đoàn Bạch gia khu trục ma thú"
+   },
+   {
+    "seq": 2070,
+    "value": "từ chối gia nhập Thú Tôn Điện"
+   },
+   {
+    "seq": 2395,
+    "value": "liên thủ với Hách Liên Thương Minh"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Thiên Uyên Thành",
+     "first_seq": 1688,
+     "n": 2
+    },
+    {
+     "place": "Húc Nhật Phong",
+     "first_seq": 1689,
+     "n": 1
+    },
+    {
+     "place": "động phủ mới mở trong thạch bích Húc Nhật Phong",
+     "first_seq": 1690,
+     "n": 1
+    },
+    {
+     "place": "động phủ Húc Nhật Phong, bế quan",
+     "first_seq": 1695,
+     "n": 1
+    },
+    {
+     "place": "đến Thiên Uyên thành, ghé khu lầu các của nhóm nho sinh",
+     "first_seq": 1697,
+     "n": 1
+    },
+    {
+     "place": "lầu các tốt nhất ở Tụ tiên các",
+     "first_seq": 1700,
+     "n": 1
+    },
+    {
+     "place": "sẽ cùng Hứa tiên tử đến Hứa gia (Thiên Nguyên cảnh)",
+     "first_seq": 1701,
+     "n": 1
+    },
+    {
+     "place": "Tụ Tiên Các (Thiên Uyên thành)",
+     "first_seq": 1702,
+     "n": 1
+    },
+    {
+     "place": "Phong Lâm thành",
+     "first_seq": 1703,
+     "n": 1
+    },
+    {
+     "place": "Hứa gia",
+     "first_seq": 1704,
+     "n": 1
+    },
+    {
+     "place": "tòa lầu trên núi Hứa gia (ở lại tạm)",
+     "first_seq": 1706,
+     "n": 1
+    },
+    {
+     "place": "Hứa gia tông miếu (mật điện dưới đất)",
+     "first_seq": 1707,
+     "n": 1
+    }
+   ],
+   "Ma giới": [
+    {
+     "place": "bờ biển mênh mông (cùng cự thuyền Linh Tộc, trên đường vào M",
+     "first_seq": 2005,
+     "n": 1
+    },
+    {
+     "place": "xông vào cứ điểm Ma tộc cùng đoàn",
+     "first_seq": 2009,
+     "n": 1
+    },
+    {
+     "place": "trong thông đạo vào Ma giới",
+     "first_seq": 2010,
+     "n": 1
+    },
+    {
+     "place": "huyết thạch sơn mạch (Ma giới)",
+     "first_seq": 2012,
+     "n": 1
+    },
+    {
+     "place": "đi về phía Tây thảo nguyên",
+     "first_seq": 2013,
+     "n": 1
+    },
+    {
+     "place": "trong Huyết Nha Thành",
+     "first_seq": 2020,
+     "n": 1
+    },
+    {
+     "place": "phòng kín thuê ở quán trọ",
+     "first_seq": 2022,
+     "n": 1
+    },
+    {
+     "place": "phòng đấu giá Huyết Nha Thành",
+     "first_seq": 2023,
+     "n": 1
+    },
+    {
+     "place": "ngoài Huyết Nha thành (đuổi theo hai độn quang)",
+     "first_seq": 2028,
+     "n": 1
+    },
+    {
+     "place": "bãi loạn thạch hơn vạn dặm ngoài thành",
+     "first_seq": 2029,
+     "n": 1
+    },
+    {
+     "place": "Huyết Nha Thành",
+     "first_seq": 2033,
+     "n": 1
+    },
+    {
+     "place": "hẹn tụ hội Huyễn Dạ Thành sau hai năm",
+     "first_seq": 2033,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Ma giới",
+     "first_seq": 2204,
+     "n": 3
+    },
+    {
+     "place": "thành Mộc Miên",
+     "first_seq": 2143,
+     "n": 2
+    },
+    {
+     "place": "Thiên Uyên thành",
+     "first_seq": 2187,
+     "n": 2
+    },
+    {
+     "place": "Linh Giới",
+     "first_seq": 2294,
+     "n": 2
+    },
+    {
+     "place": "trên không cách phi xa hơn hai mươi trượng (thuấn di thoát)",
+     "first_seq": 2138,
+     "n": 1
+    },
+    {
+     "place": "thuyền bạc của Ngao Khiếu",
+     "first_seq": 2140,
+     "n": 1
+    },
+    {
+     "place": "theo Ngao Khiếu về đại doanh liên quân",
+     "first_seq": 2141,
+     "n": 1
+    },
+    {
+     "place": "lầu cát trên nhánh đại thụ (Mộc Miên thành)",
+     "first_seq": 2147,
+     "n": 1
+    },
+    {
+     "place": "trận nhãn thứ hai (dãy núi)",
+     "first_seq": 2149,
+     "n": 1
+    },
+    {
+     "place": "đỉnh núi vô danh gần đó",
+     "first_seq": 2156,
+     "n": 1
+    },
+    {
+     "place": "chặn năm hóa thân Thánh Tổ cách dãy núi hơn trăm dặm",
+     "first_seq": 2157,
+     "n": 1
+    },
+    {
+     "place": "trung tâm dãy núi mắt trận hai",
+     "first_seq": 2163,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1692,
+    "kind": "khac",
+    "form": "Luyện thần thuật tầng một đại thành (thần thức gấp đôi)",
+    "desc": "Hàn Lập tu thành Luyện thần thuật tầng thứ nhất, thần thức tăng gấp đôi, ngang thần niệm Hợp Thể hậu kỳ dù chưa vào Hợp Thể."
+   },
+   {
+    "seq": 1803,
+    "kind": "phan_than",
+    "form": "Bản thể Hàn Lập (thu hồi hai thân)",
+    "desc": "Hai gã \"Hàn Lập\" khác biến thành hư ảnh nhập vào bản thể, ba người hợp nhất trước khi Hàn Lập rời đi."
+   },
+   {
+    "seq": 2006,
+    "kind": "khoi_phuc",
+    "form": "Đệ nhị Nguyên Anh (hồi phục 7-8 phần)",
+    "desc": "Đệ nhị Nguyên Anh từng tự bạo, tàn hồn ngưng lại thân mới; nhờ linh đan hồi phục bảy tám phần, linh khu và Phạm Thánh Kim Thân hội hợp bản thể."
+   }
+  ]
+ }
+}

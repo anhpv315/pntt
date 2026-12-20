@@ -61,7 +61,7 @@
 </div>
 {% endblock %}
 {% block scripts %}
-<script>
+<script nonce="{{ nonce }}">
 {
   /* Đổi bậc không tải lại trang: lấy HTML bậc mới, thay khối .lad-wrap, giữ vị trí cuộn + focus. */
   let wrap = document.querySelector('.lad-wrap'), busy = 0;

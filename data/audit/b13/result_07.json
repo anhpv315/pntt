@@ -1,0 +1,688 @@
+[
+ {
+  "id": "i00355",
+  "start": "Tinh cương hoàn (thượng phẩm pháp khí)",
+  "stages": [
+   {
+    "seq": 166,
+    "kind": "bi_huy",
+    "from": "Tinh cương hoàn (nguyên vẹn)",
+    "form": "Tinh cương hoàn (vỡ nát)",
+    "desc": "Vòng thép chống đao phong bị đánh nát bấy trong trận với Lục sư huynh.",
+    "cause": "Bị đao phong dày đặc đánh nát",
+    "quote": "kiện tinh cương hoàn thượng phẩm đó rốt cục tự nhiên tan vỡ, bị đao phong dày đặc đánh cho nát bấy",
+    "rel_name": "Lục sư huynh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "i00928",
+  "start": "Tử Quang Cảm Ứng châu (một cặp hai viên)",
+  "stages": [
+   {
+    "seq": 293,
+    "kind": "hu_hai",
+    "from": "Tử Quang Cảm Ứng châu (nguyên vẹn)",
+    "form": "Tử Quang Cảm Ứng châu (nứt vỡ)",
+    "desc": "Viên châu đưa lão đạo bị phá hủy, viên của Hàn Lập cũng nứt vỡ theo cảm ứng.",
+    "cause": "Một viên bị hủy thì viên kia trong ngàn dặm cũng bị phá",
+    "quote": "hạt châu đã bị vỡ lập tức bay đến trong tay",
+    "rel_name": "lão đạo",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00103",
+  "start": "Hỗn Nguyên Bát (pháp bảo)",
+  "stages": [
+   {
+    "seq": 390,
+    "kind": "dung_hop",
+    "from": "Hỗn Nguyên Bát (pháp bảo riêng)",
+    "form": "Hỗn Nguyên Bát (dung hợp với Khúc Hồn)",
+    "desc": "Khúc Hồn luyện hóa dung hợp với pháp bảo Hỗn Nguyên Bát, dùng nó công kích Thiên mục yêu.",
+    "cause": "Khúc Hồn luyện hóa",
+    "quote": "Đúng là Khúc Hồn đã luyện hóa dung hợp với pháp bảo “Hỗn Nguyên Bát”.",
+    "rel_name": "Khúc Hồn",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00033",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00035",
+  "start": "Độc Giao hóa hình cấp tám",
+  "stages": [
+   {
+    "seq": 734,
+    "kind": "nhuc_than",
+    "from": "Giao hồn (tinh hồn Độc Giao)",
+    "form": "Giao hồn nhập tấm da linh thú",
+    "desc": "Hàn Lập cho tinh hồn Độc Giao (linh trí đã thoái hóa) nhập vào tấm da linh thú đã luyện.",
+    "cause": "Hàn Lập luyện tấm da linh thú rồi dẫn hồn vào",
+    "quote": "giao hồn đã nhập vào tấm da thú, không còn nhìn thấy bóng dáng đâu nữa",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "i00111",
+  "start": "Ngân chung (Cổ Bảo)",
+  "stages": [
+   {
+    "seq": 718,
+    "kind": "bi_huy",
+    "from": "Ngân chung Cổ Bảo",
+    "form": "Ngân chung (bị luyện thành nước)",
+    "desc": "Ngân chung bị ma diễm của nữ tử áo lục hòa tan, bị hủy.",
+    "cause": "Bị ngân diễn/ma diễm hòa tan",
+    "quote": "ngân chung đã bị ngân diễn hòa tan",
+    "rel_name": "nữ tử áo lục",
+    "conf": "high"
+   },
+   {
+    "seq": 1935,
+    "kind": "hu_hai",
+    "from": "Ngân chung (Hắc vũ thượng nhân)",
+    "form": "Ngân chung (vỡ vụn)",
+    "desc": "Ngân chung của Hắc vũ thượng nhân bị nổ từ bên trong, vỡ vụn từng tấc.",
+    "cause": "Linh vật nổ hàn khí bên trong",
+    "quote": "Một trận kỳ hàn dao động tỏa ra làm cả cự chung tấc tấc vỡ vụn mở ra!",
+    "rel_name": "Hắc vũ thượng nhân",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "x00070",
+  "start": "Thiên Lan thánh thú",
+  "stages": [
+   {
+    "seq": 861,
+    "kind": "phan_than",
+    "from": "Thánh thú (trong cự đỉnh)",
+    "form": "Phân thân thánh thú (đúc lại linh thân)",
+    "desc": "Nghi thức tế đàn triệu phân thân thánh thú xuống nhân giới, đang đúc lại linh thể trong cự đỉnh.",
+    "cause": "Nghi thức của Thiên Lan thánh nữ",
+    "quote": "trong đỉnh mơ hồ truyền đến một trận như tiếng sấm tiếng gào trầm thấp",
+    "rel_name": "Thiên Lan thánh nữ",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "x00021",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00071",
+  "start": "Thi lang (quỷ vật biến dị)",
+  "stages": [
+   {
+    "seq": 955,
+    "kind": "tien_hoa",
+    "from": "Thi lang hình người",
+    "form": "Thi lang (thi khí tăng mạnh)",
+    "desc": "Thi lang nuốt viên châu Ngân Sí Dạ Xoa ném cho, thi khí bộc phát mạnh.",
+    "cause": "Nuốt viên châu của Ngân Sí Dạ Xoa",
+    "quote": "Thi lang hình người sau khi nuốt viên châu này lập tức toát ra một cỗ thi khí hôi thối cường đại.",
+    "rel_name": "Ngân Sí Dạ Xoa",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00090",
+  "start": "Âm La Phiên (Trấn tông chi bảo)",
+  "stages": [
+   {
+    "seq": 986,
+    "kind": "hu_hai",
+    "from": "Âm La Phiên (còn linh tính)",
+    "form": "Âm La Phiên (hào quang ảm đạm)",
+    "desc": "Sau bị tập kích, hào quang ảm đạm như mất linh tính.",
+    "cause": "Bị lôi tiễn Ích tà thần lôi đánh",
+    "quote": "giờ phút này hào quang ảm đạm, bộ dạng giống như là mất đi linh tính",
+    "rel_name": "Kiền lão ma",
+    "conf": "low"
+   },
+   {
+    "seq": 1143,
+    "kind": "bi_huy",
+    "from": "Âm La Phiên (đệ nhị Nguyên Anh dùng)",
+    "form": "Âm La Phiên (tự bạo)",
+    "desc": "Đệ nhị Nguyên Anh cho Âm La Phiên tự bạo để cản Hàn Lập.",
+    "cause": "Tự bạo",
+    "quote": "liền tự hành bạo liệt",
+    "rel_name": "đệ nhị Nguyên Anh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00015",
+  "start": "Thất cấp linh cầm",
+  "stages": [
+   {
+    "seq": 997,
+    "kind": "tan_cap",
+    "from": "Linh cầm thất cấp",
+    "form": "Yêu thú thập cấp",
+    "desc": "Theo lời nhân vật, Sư cầm thú từ thất cấp linh cầm đã tiến giai thập cấp yêu thú.",
+    "cause": "",
+    "quote": "Hiện tại đã tiến giai tới thập cấp yêu thú.",
+    "rel_name": "",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00045",
+  "start": "Hắc Phong Kỳ (linh bảo)",
+  "stages": [
+   {
+    "seq": 1029,
+    "kind": "hu_hai",
+    "from": "Hắc Phong Kỳ (nguyên vẹn)",
+    "form": "Hắc Phong Kỳ (hơn nửa bị phá, còn linh tính)",
+    "desc": "Linh bảo bị phá hủy hơn nửa, Hàn Lập thu nửa còn lại, linh tính chưa mất hết.",
+    "cause": "Bị phá hủy trong trận trước",
+    "quote": "linh bảo này đã bị phá hủy hơn nửa. Nhưng nó vẫn phát ra linh khí kinh người",
+    "rel_name": "Hàn Lập",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "x00500",
+  "start": "Quỷ Cưu (quỷ cầm của Kim Hoa lão tổ)",
+  "stages": [
+   {
+    "seq": 1118,
+    "kind": "bi_huy",
+    "from": "Quỷ Cưu",
+    "form": "Quỷ Cưu (bị nuốt, chết)",
+    "desc": "Quỷ Cưu bị Đề Hồn Thú hút vào bụng, chết.",
+    "cause": "Đề Hồn Thú nuốt",
+    "quote": "liền hóa thành một đoàn hắc khí bị Cự viên hút vào trong bụng",
+    "rel_name": "Đề Hồn Thú",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00145",
+  "start": "Thiên Sát Ma Thi (xác không hồn ở Trụy Ma Cốc)",
+  "stages": [
+   {
+    "seq": 1133,
+    "kind": "doat_xa",
+    "from": "Ma thi vô thần trí",
+    "form": "Thân xác của đệ nhị Nguyên Anh",
+    "desc": "Đệ nhị Nguyên Anh lẻn vào Trụy Ma Cốc chiếm thân thể ma thi, nuốt tàn hồn còn lại.",
+    "cause": "Đoạt xá nhờ cấm chế cũ",
+    "quote": "Nguyên Anh này không cần tốn nhiều sức lực liền chiếm cứ thân thể ma thi",
+    "rel_name": "đệ nhị Nguyên Anh",
+    "conf": "high"
+   },
+   {
+    "seq": 1144,
+    "kind": "hu_hai",
+    "from": "Ma khu (đệ nhị Nguyên Anh)",
+    "form": "Ma khu bị luyện hóa hơn bán phần",
+    "desc": "Tam Diễm Phiến luyện hóa hơn nửa ma khu, vô tình giải trừ ma hoá, Nguyên Anh khôi phục linh trí.",
+    "cause": "Hỏa diễm Tam Diễm Phiến",
+    "quote": "ngay cả ma khu cũng bị luyện hoá hơn bán phần",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00003",
+  "start": "Phong Lôi Sí",
+  "stages": [
+   {
+    "seq": 1135,
+    "kind": "luyen_lai",
+    "from": "Phong Lôi Sí",
+    "form": "Phong Lôi Sí (dung Côn Bằng Chi Vũ, uy lực phỏng chế linh bảo)",
+    "desc": "Côn Bằng Chi Vũ được sáp nhập vào Phong Lôi Sí nhưng chưa kích phát, chỉ bằng phỏng chế linh bảo.",
+    "cause": "Luyện hóa Côn Bằng Chi Vũ",
+    "quote": "cũng chỉ có uy lực của phỏng chế linh bảo",
+    "rel_name": "Côn Bằng Chi Vũ",
+    "conf": "med"
+   },
+   {
+    "seq": 1326,
+    "kind": "tan_cap",
+    "from": "Phong Lôi Sí (phỏng chế linh bảo)",
+    "form": "Phong Lôi Sí (Linh Bảo, dung Thiên Phượng Chi Linh)",
+    "desc": "Hàn Lập luyện lại, dung Thiên Phượng Chi Linh, Phong Lôi Sí tiến giai Linh Bảo.",
+    "cause": "Luyện lại mười ngày đêm với Thiên Phượng Chi Linh",
+    "quote": "uy năng sau khi Phong Lôi Sí tiến giai thành Linh Bảo",
+    "rel_name": "Thiên Phượng Chi Linh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c01964",
+  "start": "Thiên Sát Ma Thi (xác không hồn)",
+  "stages": [
+   {
+    "seq": 1141,
+    "kind": "doat_xa",
+    "from": "Ma thi vô thần trí",
+    "form": "Thân xác của đệ nhị Nguyên Anh",
+    "desc": "Tam nữ kể đệ nhị Nguyên Anh đoạt xá thân thể Thiên Sát Ma Thi, tu Huyền Âm Đại Pháp; Hàn Lập xác nhận.",
+    "cause": "Đệ nhị Nguyên Anh đoạt xá",
+    "quote": "đệ nhị Nguyên Anh đoạt xá thân thể của Thiên Sát Ma Thi",
+    "rel_name": "đệ nhị Nguyên Anh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00052",
+  "start": "Lục Đạo Cực Thánh (được cho là đã chết)",
+  "stages": [
+   {
+    "seq": 1160,
+    "kind": "doat_xa",
+    "from": "Lục Đạo Cực Thánh (được cho là chết)",
+    "form": "Thân xác Vạn Thiên Minh (Vạn môn chủ)",
+    "desc": "Hàn Lập nói Lục Đạo còn sống, đoạt xá thân thể Vạn Thiên Minh và giả làm hắn; Lục Đạo thừa nhận.",
+    "cause": "Đoạt xá sau khi Nghịch Tinh Minh bị đánh",
+    "quote": "các hạ đoạt xá thân thể Vạn Thiên Minh, biến ảo thành bộ dáng của Vạn Thiên Minh",
+    "rel_name": "Vạn Thiên Minh",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00146",
+  "start": "Ngũ Ma (năm quỷ)",
+  "stages": [
+   {
+    "seq": 1161,
+    "kind": "tien_hoa",
+    "from": "Ngũ Ma",
+    "form": "Ngũ Ma (ma khí tăng sau khi nuốt Cốt Phiên)",
+    "desc": "Ngũ Ma cắn nuốt ba đầu khô lâu rồi thôn phệ hoàn toàn Cốt Phiên, ma khí tăng thêm.",
+    "cause": "Thôn phệ Cốt Phiên",
+    "quote": "ma khí trên người cũng tăng thêm vài phần",
+    "rel_name": "Cốt Phiên",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00511",
+  "start": "Ô giáp thi vương (luyện thi Nguyên Anh trung kỳ)",
+  "stages": [
+   {
+    "seq": 1177,
+    "kind": "bi_huy",
+    "from": "Ô giáp thi vương",
+    "form": "Bị Ngũ Tử Đồng Tâm Ma thôn phệ",
+    "desc": "Tam thi bị các quỷ đầu do ngũ ma hóa thành đánh ngã, bị thôn phệ.",
+    "cause": "Ngũ ma thôn phệ",
+    "quote": "không có sức phản kháng, chỉ có thể bị ngũ ma thôn phệ",
+    "rel_name": "Ngũ Tử Đồng Tâm Ma",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "i01818",
+  "start": "Thi thể (Tử bào đại hán, tu sĩ Minh Thi Cốc)",
+  "stages": [
+   {
+    "seq": 1226,
+    "kind": "phan_than",
+    "from": "Thi thể đại hán",
+    "form": "Con rối phân thân của cung trang thiếu phụ",
+    "desc": "Thiếu phụ phun ô quang nhập thi thể, biến thành con rối phân thân. Nhãn tên 'Triệu thành chủ' có vẻ không khớp.",
+    "cause": "Thuật khống thi của cung trang thiếu phụ",
+    "quote": "chỉ cần một cái phân thân cũng đủ ứng phó mọi chuyện rồi",
+    "rel_name": "cung trang thiếu phụ",
+    "conf": "low"
+   },
+   {
+    "seq": 1228,
+    "kind": "bi_huy",
+    "from": "Con rối thi thể",
+    "form": "Tro bụi",
+    "desc": "Thiếu phụ thôi động pháp quyết, thi thể đại hán bị hắc hỏa thiêu thành tro.",
+    "cause": "Hắc sắc hỏa diễm",
+    "quote": "thân thể bị hắc sắc hoả diễm bao phủ, phút chốc chỉ còn lại một đống tro bụi",
+    "rel_name": "cung trang thiếu phụ",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c02112",
+  "start": "Ba Yêu tu Tam Thủ (ba phân thân)",
+  "stages": [
+   {
+    "seq": 1245,
+    "kind": "dung_hop",
+    "from": "Ba yêu tu riêng lẻ",
+    "form": "Tam Thủ Yêu Lang (bản thể)",
+    "desc": "Ba yêu tu dung hợp thành bản thể Tam Thủ Yêu Lang trong tình huống khẩn cấp.",
+    "cause": "Dung hợp ba đoàn ngân quang",
+    "quote": "Ba tên Yêu tu này trong tình huống khẩn cấp đã dung hợp lại trở thành bản thể Tam Thủ Yêu Lang.",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00605",
+  "start": "Vô tướng quỷ vương",
+  "stages": [
+   {
+    "seq": 1319,
+    "kind": "bi_huy",
+    "from": "Vô tướng quỷ vương",
+    "form": "Bị Đề Hồn thú nuốt",
+    "desc": "Đề Hồn thú tiến giai biến thân, nuốt chửng Vô tướng quỷ vương.",
+    "cause": "Điện hồ huyết sắc của Đề Hồn thú",
+    "quote": "Đề hồn thú chỉ bằng năng lực bản thân, lại dễ dàng căn nuốt tên được gọi là Vô tướng quỷ vương!",
+    "rel_name": "Đề Hồn thú",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "i00493",
+  "start": "Huyết Tinh Ma Ha Kiếm (huyết kiếm)",
+  "stages": [
+   {
+    "seq": 1320,
+    "kind": "bi_huy",
+    "from": "Huyết kiếm (linh bảo)",
+    "form": "Tự bạo, bị hủy",
+    "desc": "Huyết kiếm bị kiếm trận cuốn chặt, phát tiếng rồng ngâm rồi tự bạo.",
+    "cause": "Bị kiếm trận Hàn Lập vây khốn",
+    "quote": "lập tức tự bạo nổ tung",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00080",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00525",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00175",
+  "start": "Băng sát yêu vương",
+  "stages": [
+   {
+    "seq": 1385,
+    "kind": "bi_huy",
+    "from": "Băng sát yêu vương (vụ cầu hắc khí)",
+    "form": "Bị báo lân thú thôn phệ",
+    "desc": "Báo lân thú thôn phệ hắc vụ yêu vương, phần còn sót Hàn Lập hút vào bình ngọc.",
+    "cause": "Báo lân thú thôn phệ, Hàn Lập thu bằng bình",
+    "quote": "hắc khí to như thế đã bị thôn phệ",
+    "rel_name": "báo lân thú",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00193",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00816",
+  "start": "Ngân sắc phi trùng (đàn)",
+  "stages": [
+   {
+    "seq": 1629,
+    "kind": "bi_huy",
+    "from": "Đàn ngân trùng",
+    "form": "Bị Phệ Kim Trùng cắn nuốt",
+    "desc": "Phệ Kim Trùng cắn xé và nuốt gần hết đàn ngân sắc phi trùng.",
+    "cause": "Phệ Kim Trùng cắn nuốt",
+    "quote": "cùng hơn một ngàn con ngân sắc phi trùng cắn xé lẫn nhau",
+    "rel_name": "Phệ Kim Trùng",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00163",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "i00002",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "i02676",
+  "start": "Chuông đồng xanh (pháp khí của Hắc mi lão giả)",
+  "stages": [
+   {
+    "seq": 1741,
+    "kind": "bi_huy",
+    "from": "Cự chung",
+    "form": "Vỡ vụn, tiêu tán",
+    "desc": "Chuông biến thành cự chung bị bàn tay lông vàng đánh vỡ vụn.",
+    "cause": "Bị Đại thủ lông xù màu vàng oanh kích",
+    "quote": "Cự chung giống làm bằng đất bùn, không chịu được một kích đã vỡ vụn",
+    "rel_name": "Hắc mi lão giả",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00880",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1803,
+    "kind": "bi_huy",
+    "from": "Song đầu cự nhân (cổ thú)",
+    "form": "Tinh hồn bị Ngô Công nuốt",
+    "desc": "Rết sáu cánh diệt ba cổ thú, hút tinh hồn và hài cốt nuốt vào.",
+    "cause": "Rết sáu cánh nuốt",
+    "quote": "Cự đại ngô công nhất nhất nuốt vào.",
+    "rel_name": "Ngô Công",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00881",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1803,
+    "kind": "bi_huy",
+    "from": "Cự mãng đỏ sẫm (cổ thú)",
+    "form": "Tinh hồn bị Ngô Công nuốt",
+    "desc": "Rết sáu cánh diệt ba cổ thú, hút tinh hồn và hài cốt nuốt vào.",
+    "cause": "Rết sáu cánh nuốt",
+    "quote": "Cự đại ngô công nhất nhất nuốt vào.",
+    "rel_name": "Ngô Công",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c02813",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00171",
+  "start": "Lực tôn giả (sáu cánh tay)",
+  "stages": [
+   {
+    "seq": 1885,
+    "kind": "khoi_phuc",
+    "from": "Sáu cánh tay rời thân",
+    "form": "Sáu cánh tay mọc lại",
+    "desc": "Sáu cánh tay tự rời thân hóa huyết vụ, sau đó mọc lại như cũ.",
+    "cause": "Huyết vụ, huyết nhục nhúc nhích",
+    "quote": "sáu cánh tay nguyên bản bị rụng lập tức mọc ra, khôi phục như lúc ban đầu",
+    "rel_name": "",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00929",
+  "start": "Khôi lỗi ngọc lưu ly (hai con)",
+  "stages": [
+   {
+    "seq": 1914,
+    "kind": "bi_huy",
+    "from": "Hai khôi lỗi lưu ly",
+    "form": "Bị Phệ Kim trùng cắn nuốt sạch",
+    "desc": "Chịu được Phệ Linh Thiên Hỏa nhưng bị tử văn Phệ Kim trùng gặm nuốt hết.",
+    "cause": "Tử văn Phệ Kim trùng",
+    "quote": "Khi hai con lưu ly khôi lỗi đã bị cắn nuốt sạch",
+    "rel_name": "Phệ Kim trùng",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c03000",
+  "start": "Lão ông trúc xanh (bản thể cây trúc)",
+  "stages": [
+   {
+    "seq": 2002,
+    "kind": "bi_huy",
+    "from": "Hoàng (lão ông, bản thể trúc)",
+    "form": "Nửa đoạn trúc xanh bị thu, xóa linh trí",
+    "desc": "Bị đánh tan, chỉ còn nửa đoạn trúc xanh bị thanh niên áo bào vàng thu, dự định xóa linh trí rồi tế luyện.",
+    "cause": "Bị thanh niên áo bào vàng đánh tan và thu",
+    "quote": "chỉ cần xóa đi linh trí, lại thu hồi tế luyện một phen",
+    "rel_name": "thanh niên áo bào vàng",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x01017",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00599",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00029",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c03141",
+  "start": "Thiên Nha Thánh tổ (hóa thân)",
+  "stages": [
+   {
+    "seq": 2106,
+    "kind": "phan_than",
+    "from": "Hóa thân Thiên Nha",
+    "form": "Hóa thân ngã xuống",
+    "desc": "Hóa thân Thiên Nha lão tổ chặn Hàn Lập bị giết cùng hai Ma Tôn.",
+    "cause": "Giao chiến với Hàn Lập",
+    "quote": "cổ hóa thân của Thiên Nha lão tổ cùng hai gã Ma Tôn đã ngã xuống ngay tại đương trường",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00106",
+  "start": "Ngụy Phệ Kim Trùng Vương (ba con)",
+  "stages": [
+   {
+    "seq": 2241,
+    "kind": "hu_hai",
+    "from": "Ba Ngụy Phệ Kim Trùng Vương",
+    "form": "Cơ thể mất ổn định sau nuốt tinh hạch",
+    "desc": "Ba con cắn xé nhau giành rồi chia nuốt tinh hạch, khí tức rối loạn.",
+    "cause": "Nuốt tinh hạch chứa tinh hoa Minh Trùng Mẫu",
+    "quote": "thân hình chúng bắt đầu co giãn không ổn định, hơi thở càng lúc càng trở nên rối loạn",
+    "rel_name": "Hàn Lập",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00344",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c03533",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x01213",
+  "start": "Tuyết Tùng thú (lông trắng)",
+  "stages": [
+   {
+    "seq": 2386,
+    "kind": "tien_hoa",
+    "from": "Tuyết Tùng thú lông trắng",
+    "form": "Tuyết Tùng thú lông đỏ, khai linh trí, nói tiếng người",
+    "desc": "Nhờ Hàn Lập giúp, lông đổi đỏ máu, khí tức mạnh hơn và nói được tiếng người.",
+    "cause": "Hàn Lập giúp mở linh trí",
+    "quote": "bộ lông trắng như tuyết bỗng nhiên bị nhuộm đỏ như máu",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00051",
+  "start": "Mã Lương (cự nhân vàng)",
+  "stages": [
+   {
+    "seq": 2416,
+    "kind": "khoi_phuc",
+    "from": "Khung xương vàng kim (huyết nhục bị thiêu)",
+    "form": "Huyết nhục tái sinh",
+    "desc": "Bị lửa chín màu thiêu còn khung xương, mưa xanh khiến huyết nhục mọc lại.",
+    "cause": "Cơn mưa màu xanh từ bình nhỏ",
+    "quote": "từng khối, từng khối huyết nhục một lần nữa",
+    "rel_name": "Minh Tôn",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00004",
+  "start": "",
+  "stages": []
+ }
+]

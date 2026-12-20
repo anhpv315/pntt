@@ -374,6 +374,9 @@ def main():
             "gender": Counter(m["gender"] for m in ms if m["gender"]).most_common(1)[0][0] if any(m["gender"] for m in ms) else "",
             "race": Counter(m["race"] for m in ms if m["race"]).most_common(1)[0][0] if any(m["race"] for m in ms) else "",
             "flags": sorted(flags),
+            # mốc lộ TỪNG tên gọi (G-071): lần đầu tên đó là tên mục hoặc alias trong một lô
+            "name_ro": {n: min(m["ro"] for m in ms if m["name"] == n or n in m["aliases"])
+                        for n in set(m["name"] for m in ms) | {a for a, _ in alias.most_common(20)}},
             "mentions": [{"batch": m["batch"], "name": m["name"], "first_chapter": m["first_chapter"]} for m in ms],
         })
         profiles.append(sorted(ms, key=lambda m: (m["ro"], m["batch"])))
@@ -394,7 +397,8 @@ def main():
     DROP TABLE IF EXISTS character_mentions; DROP TABLE IF EXISTS character_names; DROP TABLE IF EXISTS characters;
     CREATE TABLE characters(id TEXT PRIMARY KEY, name TEXT, first_ro INTEGER, last_ro INTEGER, n_batches INTEGER,
       n_mentions INTEGER, gender TEXT, race TEXT, flags TEXT);
-    CREATE TABLE character_names(char_id TEXT REFERENCES characters(id), name TEXT, key TEXT, kind TEXT);
+    CREATE TABLE character_names(char_id TEXT REFERENCES characters(id), name TEXT, key TEXT, kind TEXT,
+      first_ro INTEGER);
     CREATE INDEX character_names_key ON character_names(key);
     CREATE TABLE character_mentions(char_id TEXT REFERENCES characters(id), batch TEXT, name TEXT, first_chapter INTEGER);
     CREATE INDEX character_mentions_batch ON character_mentions(batch, name);
@@ -406,8 +410,10 @@ def main():
     for c in chars:
         con.execute("INSERT INTO characters VALUES(?,?,?,?,?,?,?,?,?)", (c["id"], c["name"], c["first_ro"], c["last_ro"],
                     c["n_batches"], c["n_mentions"], c["gender"], c["race"], ",".join(c["flags"])))
-        rows = [(c["id"], n, norm(n), "name") for n in c["names"]] + [(c["id"], a, norm(a), "alias") for a in c["aliases"]]
-        con.executemany("INSERT INTO character_names VALUES(?,?,?,?)", rows)
+        nro = c.pop("name_ro")
+        rows = [(c["id"], n, norm(n), "name", nro[n]) for n in c["names"]] + \
+               [(c["id"], a, norm(a), "alias", nro[a]) for a in c["aliases"]]
+        con.executemany("INSERT INTO character_names VALUES(?,?,?,?,?)", rows)
         con.executemany("INSERT INTO character_mentions VALUES(?,?,?,?)",
                         [(c["id"], m["batch"], m["name"], m["first_chapter"]) for m in c["mentions"]])
     for c, ms in zip(chars, profiles):

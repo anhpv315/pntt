@@ -1,0 +1,447 @@
+{
+ "id": "x00001",
+ "related_ids": [
+  "x00005",
+  "x00395",
+  "x00420",
+  "x00859",
+  "x00967"
+ ],
+ "note": "Phệ Kim Trùng (đàn của Hàn Lập): toàn truyện, gồm nguồn gốc và lúc thành thục",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  381,
+  385,
+  386,
+  391,
+  392,
+  407,
+  408,
+  413,
+  420,
+  430,
+  439,
+  449,
+  450,
+  453,
+  456,
+  457,
+  482,
+  494,
+  508,
+  515,
+  536,
+  537,
+  543,
+  555,
+  558,
+  574,
+  587,
+  600,
+  623,
+  633,
+  642,
+  645,
+  650,
+  671,
+  672,
+  687,
+  695,
+  697,
+  698,
+  709,
+  760,
+  773,
+  779,
+  793,
+  795,
+  799,
+  808,
+  814,
+  815,
+  828,
+  847,
+  848,
+  849,
+  859,
+  862,
+  911,
+  953,
+  999,
+  1008,
+  1010,
+  1014,
+  1021,
+  1044,
+  1062,
+  1099,
+  1100,
+  1101,
+  1139,
+  1149,
+  1162,
+  1163,
+  1279,
+  1280,
+  1291,
+  1306,
+  1307,
+  1322,
+  1325,
+  1342,
+  1344,
+  1346,
+  1429,
+  1430,
+  1431,
+  1455,
+  1506,
+  1507,
+  1628,
+  1629,
+  1695,
+  1774,
+  1786,
+  1797,
+  1798,
+  1799,
+  1802,
+  1891,
+  1926,
+  1929,
+  1944,
+  1946,
+  1996,
+  1997,
+  2031,
+  2088,
+  2096,
+  2098,
+  2099,
+  2174,
+  2175,
+  2177,
+  2183,
+  2198,
+  2203,
+  2241,
+  2242,
+  2251,
+  2252,
+  2267,
+  2310,
+  2311,
+  2312,
+  2314,
+  2344,
+  2363,
+  2370,
+  2371,
+  2372,
+  2405,
+  2417,
+  2418,
+  2439
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phệ Kim Trùng",
+    "first_seq": 381
+   },
+   {
+    "name": "Phệ Kim trùng",
+    "first_seq": 405
+   },
+   {
+    "name": "Phệ kim trùng",
+    "first_seq": 608
+   },
+   {
+    "name": "Phệ Kim Trùng biến dị tam sắc",
+    "first_seq": 746
+   },
+   {
+    "name": "Phệ Kim Trùng tam sắc",
+    "first_seq": 815
+   },
+   {
+    "name": "Phệ Kim Trùng (thành thục)",
+    "first_seq": 847
+   },
+   {
+    "name": "phệ kim trùng",
+    "first_seq": 859
+   },
+   {
+    "name": "Phệ Kim Trùng Vương",
+    "first_seq": 1455
+   },
+   {
+    "name": "Phệ Kim Trùng biến dị",
+    "first_seq": 1774
+   },
+   {
+    "name": "Phệ Kim trùng vương",
+    "first_seq": 1798
+   },
+   {
+    "name": "Phệ Kim trùng vương hậu tuyển",
+    "first_seq": 1985
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [
+    {
+     "place": "mật thất ngọc bích trong động phủ tầng 39",
+     "first_seq": 385,
+     "n": 1
+    },
+    {
+     "place": "túi linh thú của Hàn Lập",
+     "first_seq": 494,
+     "n": 1
+    },
+    {
+     "place": "nửa số Phệ Kim Trùng mới ở lại động phủ canh giữ, nửa theo H",
+     "first_seq": 508,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "trùng thất trong động phủ (loại kim ngân sắc)",
+     "first_seq": 587,
+     "n": 1
+    },
+    {
+     "place": "động phủ mới ở mẫu phong phía đông Lạc Vân Tông",
+     "first_seq": 623,
+     "n": 1
+    },
+    {
+     "place": "ẩn trong nóc đại sảnh mai phục",
+     "first_seq": 695,
+     "n": 1
+    },
+    {
+     "place": "tản ra khắp hải vụ tấn công pháp sĩ",
+     "first_seq": 718,
+     "n": 1
+    },
+    {
+     "place": "chui vào thạch bích để cắn nuốt Cương Ngân Sa",
+     "first_seq": 779,
+     "n": 1
+    },
+    {
+     "place": "trùng thất trong động phủ",
+     "first_seq": 828,
+     "n": 1
+    },
+    {
+     "place": "nguyên thần bị rút vào Âm La phiên, xác thành yêu thi",
+     "first_seq": 849,
+     "n": 1
+    },
+    {
+     "place": "vào trong Âm La phiên (yêu thi)",
+     "first_seq": 850,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "ẩn dưới lòng đất",
+     "first_seq": 999,
+     "n": 1
+    },
+    {
+     "place": "lòng đất dưới tế đàn tầng thứ chín",
+     "first_seq": 1014,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "ở lại canh giữ bảo vật chôn dưới sa mạc",
+     "first_seq": 1211,
+     "n": 1
+    },
+    {
+     "place": "Linh Thú hoàn",
+     "first_seq": 1259,
+     "n": 1
+    },
+    {
+     "place": "Trùng Thất",
+     "first_seq": 1263,
+     "n": 1
+    },
+    {
+     "place": "vòng tay trữ vật của Hàn Lập",
+     "first_seq": 1266,
+     "n": 1
+    },
+    {
+     "place": "bí mật bay vào Hư thiên đỉnh",
+     "first_seq": 1321,
+     "n": 1
+    },
+    {
+     "place": "góc đại sảnh động phủ thú đầu trâu (do thám)",
+     "first_seq": 1347,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "một con ẩn ngoài động phủ (hoá thạch), bay vào thông đạo",
+     "first_seq": 1561,
+     "n": 1
+    },
+    {
+     "place": "Chui vào tay áo Hàn Lập",
+     "first_seq": 1573,
+     "n": 1
+    },
+    {
+     "place": "trong thân thể Chi tiên",
+     "first_seq": 1598,
+     "n": 1
+    },
+    {
+     "place": "tay áo Hàn Lập",
+     "first_seq": 1629,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "hồ dung nham, theo dõi Không Ngư",
+     "first_seq": 2267,
+     "n": 1
+    },
+    {
+     "place": "vào tay áo Hàn Lập",
+     "first_seq": 2363,
+     "n": 1
+    },
+    {
+     "place": "Linh Thú Hoàn",
+     "first_seq": 2439,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 407,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng kim ban (non nửa)",
+    "desc": "Sau khi cắn nuốt lẫn nhau, kim ban trên thân trùng chiếm non nửa."
+   },
+   {
+    "seq": 508,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng thế hệ mới (trứng đốm đen)",
+    "desc": "Trứng thế hệ mới có đốm đen, Hàn Lập đoán do đời trước thôn phệ Thiết Hỏa Kiến."
+   },
+   {
+    "seq": 645,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng tiến hoá (nuốt được pháp bảo)",
+    "desc": "Phệ Kim Trùng sau tiến hoá mạnh hơn hẳn, cắn nuốt cả pháp bảo."
+   },
+   {
+    "seq": 1346,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng biến dị (nặng, khỏe)",
+    "desc": "Sau khi nuốt thạch liệu cổ quái, trùng biến dị trở nên cực nặng, cắn được vật ngàn cân."
+   },
+   {
+    "seq": 1774,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng biến dị (ẩn nặc)",
+    "desc": "Nhờ Thất Thải Đan, trùng thành thục tiến giai biến dị, nhanh hơn và có thần thông ẩn thân."
+   },
+   {
+    "seq": 1802,
+    "kind": "tien_hoa",
+    "form": "Tử Văn Phệ Kim Trùng (13 con)",
+    "desc": "Cho cắn nuốt lẫn nhau hơn hai trăm năm, chỉ còn mười ba con Tử Văn Phệ Kim Trùng."
+   },
+   {
+    "seq": 2096,
+    "kind": "tien_hoa",
+    "form": "Phệ Kim Trùng (tơ trắng)",
+    "desc": "Sau khi ngâm Tẩy Linh Trì, thân trùng xuất hiện tơ trắng li ti, khí tức chuyển biến."
+   },
+   {
+    "seq": 815,
+    "kind": "bi_huy",
+    "form": "bị diệt sạch",
+    "desc": "Đàn Phệ Kim trùng tam sắc bị ma âm của Ma Hồn đánh nổ thành tro bụi, không còn con nào."
+   }
+  ]
+ }
+}

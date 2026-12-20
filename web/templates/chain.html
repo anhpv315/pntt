@@ -73,7 +73,7 @@
 {{ pager(trang, pages, '/truyen-thua?loai=' ~ loai ~ '&q=' ~ quote(q) ~ '&') }}
 {% endblock %}
 {% block scripts %}
-<script>
+<script nonce="{{ nonce }}">
 {
   const box = document.getElementById('chain-detail');
   if (box) {

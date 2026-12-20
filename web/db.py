@@ -81,10 +81,18 @@ class Meta:
                          for r in q("SELECT id, name, etype, first_ro FROM entities")}
         # chỉ mục tên cho tìm kiếm: (tên gấp, tên, id, loại, first_ro, nặng)
         idx = []
-        for r in q("SELECT char_id, name FROM character_names"):
+        # nhân vật: mốc lộ TỪNG tên gọi (B3 `character_names.first_ro`, G-071); tên hiển thị theo mốc: cname()
+        cnt = Counter((r['char_id'], r['name']) for r in q("SELECT char_id, name FROM character_mentions"))
+        self.cnames = defaultdict(list)       # cid -> [(first_ro, kind, số lô, tên)]
+        self.cname_first = {}
+        for r in q("SELECT char_id, name, kind, first_ro FROM character_names"):
             c = self.named.get(r['char_id'])
             if c:
-                idx.append((fold(r['name']), r['name'], c['id'], 'c', c['first_ro'], c['n_mentions'] or 0))
+                first = max(c['first_ro'] or 0, r['first_ro'] or 0)
+                k = (r['char_id'], r['name'])
+                self.cname_first[k] = min(first, self.cname_first.get(k, first))
+                self.cnames[c['id']].append((first, r['kind'], cnt.get(k, 0), r['name']))
+                idx.append((fold(r['name']), r['name'], c['id'], 'c', first, c['n_mentions'] or 0))
         # mốc lộ của TỪNG tên gọi (lần đầu tên đó được nhắc), không phải của cả thực thể: thực thể gộp nhiều
         # cách gọi (vd 'bình nhỏ thần bí' ~ 'Chưởng Thiên Bình') không được lộ tên gọi sau từ chương đầu
         self.name_first = {}
@@ -112,6 +120,28 @@ class Meta:
         self.owner_prefix = sorted((f for f, i in self.owner_ids.items() if i[:1] == 'c' and len(f) >= 5),
                                    key=len, reverse=True)
 
+    def cname(self, cid, L):
+        """Tên hiển thị của nhân vật ở mốc L: tên chính nếu đã lộ, không thì tên riêng đã lộ (nhiều lô nhất, sớm nhất)."""
+        c = self.named[cid]
+        if self.cname_first.get((cid, c['name']), 0) <= L:
+            return c['name']
+        seen = [x for x in self.cnames.get(cid, ()) if x[0] <= L]
+        if not seen:                          # nhân vật chưa lộ: tên ở lần xuất hiện đầu
+            seen = [x for x in self.cnames.get(cid, ()) if x[0] <= (c['first_ro'] or 0)]
+        if not seen:
+            return c['name']
+        return min(seen, key=lambda x: (x[1] != 'name', -x[2], x[0]))[3]
+
+    def caliases(self, cid, L, name=None):
+        """Các tên gọi khác của nhân vật đã lộ ở mốc L (tên riêng trước), bỏ tên đang hiển thị."""
+        name = name or self.cname(cid, L)
+        out, seen = [], {name.lower()}
+        for x in sorted(self.cnames.get(cid, ()), key=lambda x: (x[1] != 'name', x[0])):
+            if x[0] <= L and x[3].lower() not in seen:
+                seen.add(x[3].lower())
+                out.append(x[3])
+        return out
+
     def limit(self, n):
         """Số chương gốc N -> read_order tối đa L."""
         return max(0, bisect.bisect_right(self.gocs, n))
@@ -138,11 +168,11 @@ def meta():
 
 # ---------------------------------------------------------------- tiện ích
 
-def link_of(id_, name=None):
-    """(url | None, tên) cho một id trong dữ liệu."""
+def link_of(id_, name=None, L=None):
+    """(url | None, tên) cho một id trong dữ liệu; nhân vật có L thì lấy tên đã lộ ở mốc L."""
     m = meta()
     if id_ and id_ in m.named:
-        return f'/nhan-vat/{id_}', name or m.named[id_]['name']
+        return f'/nhan-vat/{id_}', name or (m.cname(id_, L) if L is not None else m.named[id_]['name'])
     if id_ and id_ in m.entities:
         return f'/thuc-the/{id_}', name or m.entities[id_][0]
     return None, name or id_ or ''
@@ -225,11 +255,53 @@ def _has_table(name):
     return bool(one("SELECT 1 x FROM sqlite_master WHERE type='table' AND name=?", name))
 
 
+LOOK_ASPECTS = ('dang', 'mat', 'da', 'mat2', 'toc', 'y', 'khi', 'than', 'khac')
+LOOK_CAP = {'dang': 2, 'mat': 2, 'da': 1, 'mat2': 1, 'toc': 1, 'y': 2, 'khi': 2, 'than': 4, 'khac': 2}
+
+
+def _look_key(t):
+    """Khoá so trùng mệnh đề ngoại hình: bỏ dấu, chữ thường, bỏ tiền tố 'mặc' ('mặc áo bào xanh' = 'áo bào xanh')."""
+    k = fold(t).strip(' .')
+    return k[4:] if k.startswith('mac ') else k
+
+
+def look_compose(parts):
+    """parts [(ro, aspect, kind, text, src)] theo ro tăng -> (nhóm theo khía cạnh, dạng tạm thời).
+    Mỗi khía cạnh lấy mệnh đề thường trực mới nhất (tối đa LOOK_CAP, bỏ trùng); có biến đổi lâu dài (change)
+    thì bỏ các mệnh đề trước nó. Mệnh đề tạm thời (biến thân, cải trang...) không vào phần chính (B12)."""
+    groups = []
+    for a in LOOK_ASPECTS:
+        xs = [x for x in parts if x[1] == a and x[2] != 'temp']
+        if not xs:
+            continue
+        ch = max((x[0] for x in xs if x[2] == 'change'), default=None)
+        if ch is not None:
+            xs = [x for x in xs if x[0] >= ch]
+        pick, seen = [], set()
+        for x in reversed(xs):
+            k = _look_key(x[3])
+            if k not in seen:
+                seen.add(k)
+                pick.append(x)
+            if len(pick) >= LOOK_CAP[a]:
+                break
+        groups.append(sorted(pick, key=lambda x: x[0]))
+    temp, seen = [], set()
+    for x in parts:
+        k = fold(x[3]).strip(' .')
+        if x[2] == 'temp' and k not in seen:
+            seen.add(k)
+            temp.append(x)
+    return groups, temp
+
+
 def looks(ref_id, L):
-    """Các mô tả ngoại hình / dáng vẻ (khác nhau) tới mốc L, theo chương: nhân vật lấy từ character_profiles,
-    cộng bảng bổ sung `appearances` (B10, cả nhân vật lẫn thực thể) nếu đã nạp."""
+    """Ngoại hình tới mốc L: {'sum': [[{t, goc, src}]] theo khía cạnh, 'temp': [...], 'raw': mô tả gốc}.
+    Nguồn: character_profiles (nhân vật) + `appearances` (B10); tổng hợp từ `appearance_parts` (B12) nếu có.
+    Không có dữ liệu thì các danh sách rỗng (template hiện "Không có mô tả")."""
+    m = meta()
     rows = []
-    if ref_id in meta().named:
+    if ref_id in m.named:
         rows += [(r['ro'], r['appearance']) for r in q(
             "SELECT ro, appearance FROM character_profiles WHERE char_id=? AND appearance<>'' AND ro<=? ORDER BY ro, batch",
             ref_id, L)]
@@ -237,9 +309,96 @@ def looks(ref_id, L):
         rows += [(r['ro'], r['text']) for r in q(
             "SELECT ro, text FROM appearances WHERE ref_id=? AND text<>'' AND ro<=? ORDER BY ro", ref_id, L)]
     rows.sort(key=lambda r: r[0])
+    raw = dedupe([{'goc': m.goc(ro), 'text': t.strip()} for ro, t in rows if t and t.strip()],
+                 lambda x: fold(x['text']).strip(' .'))
+    stages = []
+    if _has_table('life_looks'):              # ngoại hình theo giai đoạn (B14), mới nhất cuối danh sách
+        stages = [{'stage': r['stage'], 'goc': m.goc(r['at_ro']), 'look': r['look'], 'quote': r['quote'],
+                   'low': r['conf'] == 'low'}
+                  for r in q("SELECT * FROM life_looks WHERE subj_id=? AND reveal_ro<=? ORDER BY at_ro, ord", ref_id, L)]
+    if not raw:
+        return {'sum': [], 'temp': [], 'raw': [], 'stages': stages}
+    parts = []
+    if _has_table('appearance_parts'):
+        parts = [(r['ro'], r['aspect'], r['kind'], r['text'], r['src']) for r in q(
+            "SELECT ro, aspect, kind, text, src FROM appearance_parts WHERE ref_id=? AND ro<=? ORDER BY ro, src, ord",
+            ref_id, L)]
+    item = lambda x: {'t': x[3], 'goc': m.goc(x[0]), 'src': x[4]}
+    if parts:
+        groups, temp = look_compose(parts)
+        return {'sum': [[item(x) for x in g] for g in groups], 'temp': [item(x) for x in temp], 'raw': raw,
+                'stages': stages}
+    last = raw[-1]                       # chưa qua B12: giữ cách cũ (mô tả mới nhất)
+    return {'sum': [[{'t': last['text'], 'goc': last['goc'], 'src': last['text']}]], 'temp': [], 'raw': raw,
+            'stages': stages}
+
+
+TF_KINDS = {'doat_xa': 'Đoạt xá', 'trung_sinh': 'Trùng sinh', 'hoa_than': 'Hoá thân', 'phan_than': 'Phân thân',
+            'nhuc_than': 'Nhục thân', 'bien_the': 'Biến đổi thân thể', 'hoa_hinh': 'Hoá hình', 'tien_hoa': 'Tiến hoá',
+            'tan_cap': 'Tấn cấp', 'luyen_lai': 'Luyện lại', 'dung_hop': 'Dung hợp', 'khi_linh': 'Khí linh',
+            'hu_hai': 'Hư hại', 'khoi_phuc': 'Khôi phục', 'bi_huy': 'Bị huỷ', 'khac': 'Biến đổi'}
+
+
+def transforms(ref_id, L):
+    """Chuỗi biến đổi lâu dài (B13) tới mốc L: {'nodes': [dạng], 'steps': [giai đoạn]} hoặc None.
+    nodes[0] là dạng ban đầu, nodes[i+1] là dạng sau steps[i]; giai đoạn sau mốc không trả (chống spoiler)."""
+    if not _has_table('transforms'):
+        return None
     m = meta()
-    return dedupe([{'goc': m.goc(ro), 'text': t.strip()} for ro, t in rows if t and t.strip()],
-                  lambda x: fold(x['text']).strip(' .'))
+    rows = q("SELECT * FROM transforms WHERE subj_id=? AND ro<=? ORDER BY ro, ord", ref_id, L)
+    if not rows:
+        return None
+    st = one("SELECT start FROM transform_start WHERE subj_id=?", ref_id)
+    start = (st['start'] if st else '') or rows[0]['from_form'] or 'Ban đầu'
+    steps = []
+    for r in rows:
+        rel_url = None
+        if r['rel_id'] and visible(r['rel_id'], L):
+            rel_url = link_of(r['rel_id'], L=L)[0]
+        steps.append({'goc': m.goc(r['ro']), 'kind': TF_KINDS.get(r['kind'], r['kind']), 'k': r['kind'],
+                      'from': r['from_form'], 'form': r['form'], 'desc': r['descr'], 'cause': r['cause'],
+                      'quote': r['quote'], 'rel': r['rel_name'], 'rel_url': rel_url, 'low': r['conf'] == 'low'})
+    return {'nodes': [start] + [x['form'] for x in steps], 'steps': steps}
+
+
+LIFE_TYPES = {'kiep_truoc': 'Kiếp trước', 'xuat_than': 'Xuất thân', 'dia_diem': 'Địa điểm', 'canh_gioi': 'Cảnh giới',
+              'the_luc': 'Thế lực', 'danh_xung': 'Danh xưng', 'bien_doi': 'Biến đổi', 'su_kien': 'Sự kiện',
+              'ket_cuc': 'Kết cục'}
+
+
+def life(ref_id, L):
+    """Dòng đời (B14) tới mốc L: [{'name': dải (arc / Trước truyện), 'a','b': chương, 'items': [...]}] hoặc None.
+    Chỉ lấy mốc đã được TIẾT LỘ tới L (reveal_ro <= L): kiếp trước lộ muộn thì chỉ hiện khi đã đọc tới đó."""
+    if not _has_table('life_events'):
+        return None
+    m = meta()
+    rows = q("SELECT * FROM life_events WHERE subj_id=? AND reveal_ro<=? ORDER BY pre DESC, at_ro, rowid", ref_id, L)
+    if not rows:
+        return None
+    bands, idx, midx = [], 0, 0
+    for r in rows:
+        goc = m.goc(r['at_ro']) if r['at_ro'] else None
+        if r['pre']:
+            key, a, b = 'pre', None, None
+            name = 'Trước truyện' if ref_id == HL else 'Trước truyện · trước khi gặp Hàn Lập'
+        else:
+            arc = m.arc_of_goc(goc)
+            key, name, a, b = arc['id'], arc['name'], arc['goc_start'], arc['goc_end']
+        if not bands or bands[-1]['key'] != key:
+            bands.append({'key': key, 'name': name, 'a': a, 'b': b, 'url': f"/arc/{key}" if key != 'pre' else None,
+                          'items': [], 'minor_only': True})
+        place_url = link_of(r['place_id'], L=L)[0] if r['place_id'] and visible(r['place_id'], L) else None
+        rv = m.goc(r['reveal_ro'])
+        minor = r['type'] == 'su_kien'
+        if not minor:
+            bands[-1]['minor_only'] = False
+        bands[-1]['items'].append({'i': idx, 'm': None if minor else midx, 'minor': minor, 'goc': goc, 'reveal': rv if rv != goc else None, 'k': r['type'],
+                                   'type': LIFE_TYPES.get(r['type'], r['type']), 'title': r['title'], 'desc': r['descr'],
+                                   'place': r['place'], 'place_url': place_url, 'quote': r['quote'],
+                                   'low': r['conf'] == 'low'})
+        idx += 1
+        midx += 0 if minor else 1
+    return {'bands': bands, 'n': idx, 'n_main': midx}
 
 
 def pair(a, b, L):
@@ -271,7 +430,7 @@ def pair(a, b, L):
     items.sort(key=lambda x: (x['ro'], x['k'] != 'ev'))
     for x in items:
         del x['ro']
-    return {'a': {'id': a, 'name': m.named[a]['name']}, 'b': {'id': b, 'name': m.named[b]['name']},
+    return {'a': {'id': a, 'name': m.cname(a, L)}, 'b': {'id': b, 'name': m.cname(b, L)},
             'n_ev': sum(x['k'] == 'ev' for x in items), 'n_rel': sum(x['k'] == 'rel' for x in items), 'items': items}
 
 
@@ -376,7 +535,7 @@ def suggest(text, N, kind='', limit=10):
             continue
         if allow is not None and id_ not in allow:
             continue
-        main = m.named[id_]['name'] if k == 'c' else m.entities[id_][0] if id_ in m.entities else name
+        main = m.cname(id_, L) if k == 'c' else m.entities[id_][0] if id_ in m.entities else name
         rank = 0 if fn == f else 1 if fn.startswith(f) or (' ' + f) in fn else 2
         rank = rank * 2 + (name != main)
         cur = hits.get(id_)
@@ -398,23 +557,59 @@ def _picks(pick, ok):
     return out[:60]
 
 
-def characters_list(L, text='', page=1, size=60, pick=()):
+CHAR_GROUPS = [('arc', 'Arc'), ('toc', 'Chủng tộc'), ('gioitinh', 'Giới tính'), ('tinhtrang', 'Còn sống / Đã mất')]
+_HUMAN = {'người', 'nhân tộc', 'nhân loại', 'loài người', 'con người'}
+
+
+def _race_label(r):
+    r = (r or '').strip()
+    if not r:
+        return 'Chưa rõ'
+    return 'Nhân tộc' if r.lower() in _HUMAN else r[:1].upper() + r[1:]
+
+
+def characters_list(L, text='', pick=(), group='', sort='', only=None):
     m = meta()
     pick = _picks(pick, lambda x: x in m.named and (m.named[x]['first_ro'] or 0) <= L)
     rows = [m.named[x] for x in pick] if pick else [c for c in m.named.values() if (c['first_ro'] or 0) <= L]
     if pick:
-        text, page = '', 1
+        text = ''
     if text:
         f = fold(text)
-        ids = {n[2] for n in m.names if n[3] == 'c' and f in n[0]}
+        ids = {n[2] for n in m.names if n[3] == 'c' and f in n[0] and (n[4] or 0) <= L}
         rows = [c for c in rows if c['id'] in ids]
-    if not pick:
-        rows.sort(key=lambda c: -(c['n_mentions'] or 0))
-    total = len(rows)
-    rows = rows[(page - 1) * size: page * size]
-    return {'rows': [dict(c, goc=m.goc(c['first_ro']), dead=bool(c['death_ro'] and c['death_ro'] <= L)) for c in rows],
-            'total': total, 'pages': max(1, -(-total // size)),
-            'picked': [{'id': x, 'name': m.named[x]['name'], 'url': f'/nhan-vat/{x}'} for x in pick]}
+    group = group if group in dict(CHAR_GROUPS) else CHAR_GROUPS[0][0]
+    sort = sort if sort in dict(ENT_SORTS) else ENT_SORTS[0][0]
+    dead = lambda c: bool(c['death_ro'] and c['death_ro'] <= L)
+    races = Counter(_race_label(c['race']) for c in rows)
+    top_r = [r for r, _ in races.most_common() if r not in ('Chưa rõ',)][:12]
+
+    def gkey(c):
+        if group == 'arc':
+            a = m.arc_of_goc(m.goc(c['first_ro']) or 1)
+            return a['ord'], a['name']
+        if group == 'toc':
+            r = _race_label(c['race'])
+            return (top_r.index(r), r) if r in top_r else (98 if r != 'Chưa rõ' else 99, 'Khác' if r != 'Chưa rõ' else r)
+        if group == 'gioitinh':
+            g = (c['gender'] or '').strip().lower()
+            return {'nam': (0, 'Nam'), 'nữ': (1, 'Nữ')}.get(g, (2, 'Chưa rõ'))
+        return (1, 'Đã mất') if dead(c) else (0, 'Còn sống')
+
+    sk = {'nhac': lambda c: -(c['n_mentions'] or 0), 'som': lambda c: c['first_ro'] or 0,
+          'ten': lambda c: fold(m.cname(c['id'], L))}[sort]
+    keyed = [((0, ''), c) for c in rows] if pick else sorted(((gkey(c), c) for c in rows),
+                                                             key=lambda x: (x[0][0], x[0][1], sk(x[1])))
+    build = lambda c: dict(c, name=m.cname(c['id'], L), goc=m.goc(c['first_ro']), dead=dead(c))
+    if only is not None:
+        return _groups(keyed, None, build, only)
+    if pick:
+        groups = [{'label': '', 'n': len(keyed), 'rows': [build(c) for _, c in keyed]}]
+    else:
+        groups = _groups(keyed, lambda c: c['n_mentions'] or 0, build)
+    return {'groups': groups, 'total': len(keyed),
+            'group': group, 'gopts': CHAR_GROUPS, 'sort': sort, 'sorts': ENT_SORTS,
+            'picked': [{'id': x, 'name': m.cname(x, L), 'url': f'/nhan-vat/{x}'} for x in pick]}
 
 
 def _tl_details(ids, L):
@@ -473,9 +668,10 @@ def timeline(L, N, text='', page=1, sort='nhac', show='', size=40, pick=()):
         b = min(b, N)
         segs = _tl_realms(c['id'], L, a, b)
         dt = det.get(c['id'], {})
-        out.append(dict(c, goc=a, a=a, b=b, dead=d, segs=segs,
+        nm = m.cname(c['id'], L)
+        out.append(dict(c, name=nm, goc=a, a=a, b=b, dead=d, segs=segs,
                         ups=[s['a'] for p, s in zip(segs, segs[1:]) if p['name'] != 'Chưa rõ'],
-                        tip={'n': c['name'], 'a': a, 'b': b, 'd': d, 'g': c['gender'] or '', 'r': c['race'] or '',
+                        tip={'n': nm, 'a': a, 'b': b, 'd': d, 'g': c['gender'] or '', 'r': c['race'] or '',
                              'note': c['death_note'] if d else '',
                              's': [[x['name'], x['a'], x['b']] for x in segs],
                              'ev': dt.get('ev', []), 'aff': dt.get('aff', []), 'loc': dt.get('loc', [])}))
@@ -488,7 +684,7 @@ def timeline(L, N, text='', page=1, sort='nhac', show='', size=40, pick=()):
             'total': total, 'pages': max(1, -(-total // size)), 'regions': regions, 'arcs': arcs, 'ticks': ticks,
             'sorts': TL_SORTS, 'shows': TL_SHOWS, 'sort': sort if sort in TL_SORTS else 'nhac',
             'show': None if pick else (show if show in TL_SHOWS else ''),
-            'picked': [{'id': x, 'name': m.named[x]['name']} for x in pick]}
+            'picked': [{'id': x, 'name': m.cname(x, L)} for x in pick]}
 
 
 def character(cid, L, ev_page=1):
@@ -497,9 +693,9 @@ def character(cid, L, ev_page=1):
     if not c:
         return None
     if (c['first_ro'] or 0) > L:
-        return {'locked': True, 'name': c['name'], 'goc': m.goc(c['first_ro'])}
-    aliases = [r['name'] for r in q("SELECT name FROM character_names WHERE char_id=? AND name<>? ORDER BY kind DESC",
-                                    cid, c['name'])]
+        return {'locked': True, 'name': m.cname(cid, L), 'goc': m.goc(c['first_ro'])}
+    c = dict(c, name=m.cname(cid, L))
+    aliases = m.caliases(cid, L, c['name'])
     profs = q("SELECT ro, description, appearance, personality, origin, age_note, identity_hints FROM character_profiles "
               "WHERE char_id=? AND ro<=? ORDER BY ro, batch", cid, L)
     latest = {}
@@ -536,7 +732,7 @@ def character(cid, L, ev_page=1):
     dead = c['death_ro'] and c['death_ro'] <= L
     return {
         'c': c, 'aliases': aliases, 'first_goc': m.goc(c['first_ro']), 'profile': latest, 'hints': hints[:12],
-        'looks': looks(cid, L),
+        'looks': looks(cid, L), 'tf': transforms(cid, L), 'life': life(cid, L),
         'history': history, 'realms': realm_runs(cid, L), 'aff': aff, 'loc': loc[-1] if loc else None,
         'status': status[-6:], 'items': items, 'rels': relations_of(cid, L),
         'events': [dict(e, goc=m.goc(e['start_ro']), loc_url=link_of(e['location_id'])[0] if e['location_id'] else None)
@@ -602,20 +798,62 @@ def cls_filters(he='', gioi='', pham='', nhom=''):
             'ckind': nhom if nhom in CKINDS else ''}
 
 
-def entities_list(L, etype='', text='', page=1, size=60, pick=(), flt=None):
+# Nhóm danh sách thực thể theo loại: (khoá URL, nhãn) — khoá đầu là mặc định
+ENT_GROUPS = {
+    'item': [('arc', 'Arc'), ('loai', 'Loại'), ('pham', 'Phẩm cấp'), ('he', 'Hệ'), ('gioi', 'Giới')],
+    'technique': [('arc', 'Arc'), ('loai', 'Loại'), ('he', 'Hệ'), ('gioi', 'Giới')],
+    'creature': [('arc', 'Arc'), ('nhom', 'Nhóm'), ('he', 'Hệ'), ('gioi', 'Giới')],
+    'location': [('arc', 'Arc'), ('loai', 'Loại'), ('gioi', 'Giới')],
+    'faction': [('arc', 'Arc'), ('loai', 'Loại')],
+    '': [('arc', 'Arc'), ('loai', 'Loại')],
+}
+ENT_SORTS = [('nhac', 'Nhắc nhiều'), ('som', 'Xuất hiện sớm'), ('ten', 'Tên A–Z')]
+_ent_meta = None
+
+
+def _ent_extra():
+    """id -> (n_batches, type, world) và top loại mỗi etype (để gom 'Khác')."""
+    global _ent_meta
+    if _ent_meta is None:
+        rows = {r['id']: (r['n_batches'] or 0, r['type'] or '', r['world'] or '', r['etype'])
+                for r in q("SELECT id, n_batches, type, world, etype FROM entities")}
+        top = {}
+        for et in ETYPES:
+            cnt = Counter((v[1] or '').strip().lower() for v in rows.values() if v[3] == et)
+            top[et] = [t for t, _ in cnt.most_common(15) if t and t != 'khác'][:14]
+        _ent_meta = (rows, top)
+    return _ent_meta
+
+
+GROUP_PREVIEW = 32        # số mục nổi bật gửi sẵn mỗi nhóm (JS hiện 4 hàng theo số cột thật, phần còn lại tải khi mở rộng)
+
+
+def _groups(keyed, weight, build, only=None):
+    """keyed = [((thứ tự, nhãn), obj)] đã sắp theo nhóm rồi theo kiểu sắp xếp đang chọn.
+    -> [{label, n, rows}] — rows = GROUP_PREVIEW mục nặng nhất (weight lớn nhất) của nhóm;
+    only = nhãn: trả toàn bộ mục của đúng nhóm đó (theo thứ tự sắp xếp), dùng khi mở rộng."""
+    groups = {}
+    for (_o, label), obj in keyed:
+        groups.setdefault(label, []).append(obj)
+    if only is not None:
+        return [build(o) for o in groups.get(only, [])]
+    return [{'label': lbl, 'n': len(objs), 'rows': [build(o) for o in sorted(objs, key=weight, reverse=True)[:GROUP_PREVIEW]]}
+            for lbl, objs in groups.items()]
+
+
+def entities_list(L, etype='', text='', pick=(), flt=None, group='', sort='', only=None):
     m = meta()
     pick = _picks(pick, lambda x: x in m.entities and (m.entities[x][2] or 0) <= L)
     if pick:
-        rows, text, page = [(x, m.entities[x]) for x in pick], '', 1
+        rows, text = [(x, m.entities[x]) for x in pick], ''
     else:
         rows = [(eid, e) for eid, e in m.entities.items() if (e[2] or 0) <= L and (not etype or e[1] == etype)]
     if text:
         f = fold(text)
         ids = {n[2] for n in m.names if n[3] != 'c' and f in n[0] and (n[4] or 0) <= L}
         rows = [r for r in rows if r[0] in ids]
-    nb = {r['id']: (r['n_batches'] or 0, r['type']) for r in q("SELECT id, n_batches, type FROM entities")}
-    if not pick:
-        rows.sort(key=lambda r: -nb[r[0]][0])
+    ex, top = _ent_extra()
+    nb = {k: (v[0], v[1]) for k, v in ex.items()}
     # phân loại: đếm theo từng trục trên tập đã lọc ở các trục KHÁC (chọn một trục không làm mất lựa chọn của nó)
     flt = {k: v for k, v in (flt or {}).items() if v}
     facets = {}
@@ -629,12 +867,55 @@ def entities_list(L, etype='', text='', page=1, size=60, pick=(), flt=None):
             facets[k] = cnt
         if flt:
             rows = [r for r in rows if _cls_match(cls.get(r[0]), flt)]
-    total = len(rows)
-    rows = rows[(page - 1) * size: page * size]
-    return {'rows': [{'id': eid, 'name': e[0], 'etype': ETYPES.get(e[1], e[1]), 'type': nb[eid][1],
-                      'goc': m.goc(e[2]), 'cls': cls_of(eid, L) if e[1] in CLS_ETYPES else None}
-                     for eid, e in rows],
-            'total': total, 'pages': max(1, -(-total // size)),
+    # nhóm + sắp xếp (không áp khi xem các mục đã chọn)
+    gopts = ENT_GROUPS.get(etype, ENT_GROUPS[''])
+    group = group if group in dict(gopts) else gopts[0][0]
+    sort = sort if sort in dict(ENT_SORTS) else ENT_SORTS[0][0]
+    tops = top.get(etype) or []
+
+    def gkey(eid, e):
+        """(thứ tự nhóm, nhãn nhóm)"""
+        if group == 'arc':
+            a = m.arc_of_goc(m.goc(e[2]) or 1)
+            return a['ord'], a['name']
+        if group == 'loai':
+            t = (ex[eid][1] or '').strip().lower()
+            if etype and t in tops:
+                return tops.index(t), t[:1].upper() + t[1:]
+            if not etype:
+                return list(ETYPES).index(e[1]), ETYPES.get(e[1], e[1])
+            return 99, 'Khác'
+        c = cls_of(eid, L) if e[1] in CLS_ETYPES else None
+        if group == 'pham':
+            t = c and c.get('tier')
+            return (t, TIER_NAMES[t]) if t else (99, 'Chưa rõ phẩm cấp')
+        if group == 'nhom':
+            v = c and c.get('ckind')
+            return (CKINDS.index(v), v[:1].upper() + v[1:]) if v else (99, 'Khác')
+        if group == 'he':
+            v = c and c.get('lineage')
+            return (LINEAGES.index(v), v) if v else (99, 'Không rõ hệ / trung tính')
+        if group == 'gioi':
+            v = (c and c.get('world')) or (ex[eid][2] if e[1] == 'location' else '')
+            return (WORLD_ORDER.index(v), v) if v in WORLD_ORDER else (99, 'Chưa rõ giới')
+        return 0, ''
+
+    sk = {'nhac': lambda r: -nb[r[0]][0], 'som': lambda r: r[1][2] or 0, 'ten': lambda r: fold(r[1][0])}[sort]
+    if pick:
+        keyed = [((0, ''), r) for r in rows]
+    else:
+        keyed = sorted(((gkey(eid, e), (eid, e)) for eid, e in rows), key=lambda x: (x[0][0], x[0][1], sk(x[1])))
+    row = lambda eid, e: {'id': eid, 'name': e[0], 'etype': ETYPES.get(e[1], e[1]), 'type': nb[eid][1],
+                          'goc': m.goc(e[2]), 'cls': cls_of(eid, L) if e[1] in CLS_ETYPES else None}
+    build = lambda r: row(*r)
+    if only is not None:
+        return _groups(keyed, None, build, only)
+    if pick:
+        groups = [{'label': '', 'n': len(keyed), 'rows': [build(r) for _, r in keyed]}]
+    else:
+        groups = _groups(keyed, lambda r: nb[r[0]][0], build)
+    return {'groups': groups, 'total': len(keyed),
+            'group': group, 'gopts': gopts, 'sort': sort, 'sorts': ENT_SORTS,
             'facets': {
                 'lineage': [(v, facets['lineage'][v]) for v in LINEAGES if facets.get('lineage', {}).get(v)],
                 'world': [(v, facets['world'][v]) for v in WORLD_ORDER if facets.get('world', {}).get(v)],
@@ -699,7 +980,7 @@ def places_of(eid, L, first_ro=None):
         if owners and owners[-1]['id'] == vid:
             continue
         if vid in m.named:
-            name = m.named[vid]['name']
+            name = m.cname(vid, L)
             url = f'/nhan-vat/{vid}' if (m.named[vid]['first_ro'] or 0) <= L else None
         elif vid in m.entities:
             name, url = m.entities[vid][0], (f'/thuc-the/{vid}' if (m.entities[vid][2] or 0) <= L else None)
@@ -776,7 +1057,9 @@ def entity(eid, L):
     return {'e': dict(e), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
             'children': children, 'extra': dict(extra), 'hist': hist, 'events': evs, 'rels': relations_of(eid, L),
             'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present,
-            'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None, 'cls': cls_of(eid, L)}
+            'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None, 'cls': cls_of(eid, L),
+            'tf': transforms(eid, L) if e['etype'] in ('item', 'creature') else None,
+            'life': life(eid, L) if e['etype'] in ('item', 'creature') else None}
 
 
 # ---------------------------------------------------------------- arc, chương
@@ -1026,10 +1309,10 @@ def ladder_page(N, sel=''):
         for k, label in ((1, 'Sơ kỳ'), (2, 'Trung kỳ'), (3, 'Hậu kỳ'), (0, 'Không rõ kỳ')):
             ids = sorted(by.get(k, []), key=w)
             groups.append({'label': label, 'n': len(ids), 'ids': ids,
-                           'people': [{'id': c, 'name': m.named[c]['name'], 'hl': c == HL} for c in ids[:12]]})
+                           'people': [{'id': c, 'name': m.cname(c, L), 'hl': c == HL} for c in ids[:12]]})
         above = sorted(pick['above'], key=w)
         groups.append({'label': 'Đã lên bậc cao hơn', 'n': len(above), 'ids': above, 'above': True,
-                       'people': [{'id': c, 'name': m.named[c]['name'], 'hl': c == HL} for c in above[:12]]})
+                       'people': [{'id': c, 'name': m.cname(c, L), 'hl': c == HL} for c in above[:12]]})
     seen = [r for r in rungs if r['seen']]
     k = seen.index(pick)
     worlds = []
@@ -1118,7 +1401,7 @@ def chapter(goc, L):
             url, name = link_of(p['ref_id'], p['name'])
             parts.append({'url': url if p['ref_id'] and visible(p['ref_id'], L) else None, 'name': name, 'role': p['role']})
         events.append(dict(e, parts=parts, loc_url=link_of(e['location_id'])[0] if e['location_id'] else None))
-    new_chars = [{'url': f'/nhan-vat/{x["id"]}', 'name': x['name']} for x in m.named.values() if x['first_ro'] == ro]
+    new_chars = [{'url': f'/nhan-vat/{x["id"]}', 'name': m.cname(x['id'], L)} for x in m.named.values() if x['first_ro'] == ro]
     return {'c': dict(c), 'summary': s['summary'] if s else '', 'points': json.loads(s['key_points'] or '[]') if s else [],
             'time': s['time_marker'] if s else '', 'arc': m.arc_by_id.get(c['arc_id']),
             'prev': prev['goc_est'] if prev else None, 'next': nxt['goc_est'] if nxt else None,
@@ -1127,11 +1410,8 @@ def chapter(goc, L):
 
 # ---------------------------------------------------------------- tìm kiếm
 
-def _phrase(s):
-    return '"' + s.replace('"', '""') + '"'
-
-
 def search(text, L):
+    """Tìm theo tên nhân vật / thực thể (gồm tên gọi khác). Không tìm câu chữ trong chương (đã bỏ tìm toàn văn)."""
     m = meta()
     text = (text or '').strip()[:80]
     if not text:
@@ -1147,30 +1427,11 @@ def search(text, L):
             hits[id_] = {'rank': rank, 'w': w, 'kind': kind, 'alias': name}
     people, things = [], []
     for id_, h in sorted(hits.items(), key=lambda x: (x[1]['rank'], -x[1]['w'])):
-        url, name = link_of(id_)
+        url, name = link_of(id_, L=L)
         row = {'url': url, 'name': name, 'alias': h['alias'] if h['alias'] != name else None,
                'kind': 'Nhân vật' if h['kind'] == 'c' else ETYPES.get(h['kind'], h['kind'])}
         (people if h['kind'] == 'c' else things).append(row)
-    accented = fold(text) != text.lower()
-    tbl, needle = ('chapters_fts', text) if accented else ('chapters_fts_ascii', f)
-    try:
-        rows = q(f"""SELECT c.seq, c.read_order, c.goc_est, c.title, c.text FROM {tbl} JOIN chapters c ON c.seq = {tbl}.rowid
-                     WHERE {tbl} MATCH ? AND c.read_order<=? ORDER BY c.read_order LIMIT 40""", _phrase(needle), L)
-        total = one(f"""SELECT count(*) n FROM {tbl} JOIN chapters c ON c.seq = {tbl}.rowid
-                        WHERE {tbl} MATCH ? AND c.read_order<=?""", _phrase(needle), L)['n']
-    except sqlite3.OperationalError:
-        rows, total = [], 0
-    chapters = []
-    for r in rows:
-        t = r['text'] or ''
-        ft = fold(t) if not accented else t.lower()
-        i = ft.find(needle.lower())
-        snip = None
-        if i >= 0:
-            a, b = max(0, i - 90), min(len(t), i + len(needle) + 140)
-            snip = ('…' if a else '') + t[a:i], t[i:i + len(needle)], t[i + len(needle):b] + ('…' if b < len(t) else '')
-        chapters.append({'goc': r['goc_est'], 'title': r['title'], 'snip': snip})
-    return {'q': text, 'people': people[:40], 'things': things[:60], 'chapters': chapters, 'ch_total': total}
+    return {'q': text, 'people': people[:40], 'things': things[:60]}
 
 
 # ---------------------------------------------------------------- dữ liệu màn Quan hệ
@@ -1187,9 +1448,8 @@ class _GraphAll:
                                 "WHERE source_id<>target_id ORDER BY start_ro, id")
                      if r['source_id'] in named and r['target_id'] in named]
         self.alias = defaultdict(list)
-        for r in q("SELECT char_id, name FROM character_names WHERE kind='alias'"):
-            if r['char_id'] in named and len(self.alias[r['char_id']]) < 6:
-                self.alias[r['char_id']].append(r['name'])
+        for cid in named:                      # tên gọi khác lọc theo mốc ở graph_json (G-071)
+            self.alias[cid] = sorted(m.cnames.get(cid, ()), key=lambda x: (x[1] != 'name', x[0]))
         self.prof = defaultdict(list)
         for r in q("SELECT char_id, ro, description FROM character_profiles WHERE description<>'' ORDER BY char_id, ro, batch"):
             L_ = self.prof[r['char_id']]
@@ -1200,10 +1460,15 @@ class _GraphAll:
             "SELECT char_id, ro, appearance FROM character_profiles WHERE appearance<>'' ORDER BY char_id, ro, batch")]
         if _has_table('appearances'):
             rows += [(r['ref_id'], r['ro'], r['text']) for r in q("SELECT ref_id, ro, text FROM appearances WHERE text<>''")]
-        for cid, ro, t in sorted(rows, key=lambda r: (r[0], r[1])):
-            L_ = self.look[cid]
-            if cid in named and (not L_ or L_[-1][1] != t):
-                L_.append((ro, t))
+        if _has_table('appearance_parts'):       # B12: mệnh đề (ro, khía cạnh, loại, lời), JS ghép theo mốc cắt
+            for r in q("SELECT ref_id, ro, aspect, kind, text FROM appearance_parts ORDER BY ref_id, ro, src, ord"):
+                if r['ref_id'] in named:
+                    self.look[r['ref_id']].append((r['ro'], r['aspect'], r['kind'], r['text']))
+        else:
+            for cid, ro, t in sorted(rows, key=lambda r: (r[0], r[1])):
+                L_ = self.look[cid]
+                if cid in named and (not L_ or L_[-1][3] != t):
+                    L_.append((ro, 'khac', 'base', t))
         self.realm = defaultdict(list)
         for r in q("SELECT entity_id, ro, realm_id, new_value FROM state_changes WHERE attribute='cultivation' "
                    "AND reliable=1 AND realm_id IS NOT NULL ORDER BY ro, id"):
@@ -1241,7 +1506,13 @@ def graph_json(N):
     people = {}
     for cid in keep:
         c = m.named[cid]
-        p = {'n': c['name'], 'a': G.alias.get(cid, []), 'f': goc(c['first_ro']), 'm': c['n_mentions'] or 0}
+        nm = m.cname(cid, L)
+        al, seen = [], {nm.lower()}
+        for ro, _k, _w, a in G.alias.get(cid, ()):
+            if ro <= L and a.lower() not in seen and len(al) < 6:
+                seen.add(a.lower())
+                al.append(a)
+        p = {'n': nm, 'a': al, 'f': goc(c['first_ro']), 'm': c['n_mentions'] or 0}
         if c['gender']:
             p['g'] = c['gender']
         if c['race']:
@@ -1251,7 +1522,7 @@ def graph_json(N):
             if c['death_note']:
                 p['dn'] = death_detail(c['death_note'])
         p['p'] = [[goc(ro), d] for ro, d in G.prof.get(cid, []) if ro <= L]
-        p['lk'] = [[goc(ro), t] for ro, t in G.look.get(cid, []) if ro <= L]
+        p['lk'] = [[goc(ro), a, k, t] for ro, a, k, t in G.look.get(cid, []) if ro <= L]
         p['rl'] = [[goc(ro), n, raw] for ro, n, raw in G.realm.get(cid, []) if ro <= L]
         p['af'] = [[goc(ro), v] for ro, v in G.aff.get(cid, []) if ro <= L]
         people[cid] = p
@@ -1382,7 +1653,7 @@ def journey(N):
         c = m.named[cid]
         ev = sorted(d.values())
         role, g = roles.get(cid, ('', 'other'))
-        people.append({'id': cid, 'name': c['name'], 'n': len(ev), 'a': ev[0], 'b': ev[-1], 'ev': ev,
+        people.append({'id': cid, 'name': m.cname(cid, L), 'n': len(ev), 'a': ev[0], 'b': ev[-1], 'ev': ev,
                        'role': role, 'g': g, 'dead': goc(c['death_ro']) if c['death_ro'] and c['death_ro'] <= L else None})
 
     # vật: từng thuộc Hàn Lập, nặng theo số lô nhắc tới

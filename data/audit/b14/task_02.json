@@ -1,0 +1,362 @@
+{
+ "id": "c00001",
+ "related_ids": [],
+ "note": "Hàn Lập phần 2/4",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Lập",
+    "first_seq": 1
+   },
+   {
+    "name": "Hàn sư huynh",
+    "first_seq": 10
+   },
+   {
+    "name": "Hàn sư đệ",
+    "first_seq": 10
+   },
+   {
+    "name": "công tử",
+    "first_seq": 99
+   },
+   {
+    "name": "Hàn công tử",
+    "first_seq": 109
+   },
+   {
+    "name": "Hàn sư điệt",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu hữu",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu tử",
+    "first_seq": 204
+   },
+   {
+    "name": "Hàn mỗ",
+    "first_seq": 216
+   },
+   {
+    "name": "tiền bối",
+    "first_seq": 216
+   },
+   {
+    "name": "Hàn huynh đệ",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiền bối",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiên sư",
+    "first_seq": 272
+   },
+   {
+    "name": "Hàn sư thúc",
+    "first_seq": 321
+   },
+   {
+    "name": "Hàn đạo hữu",
+    "first_seq": 363
+   },
+   {
+    "name": "Hàn trưởng lão",
+    "first_seq": 402
+   },
+   {
+    "name": "Hàn huynh",
+    "first_seq": 409
+   },
+   {
+    "name": "tiểu tử họ Hàn",
+    "first_seq": 452
+   },
+   {
+    "name": "tại hạ",
+    "first_seq": 512
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 757
+   },
+   {
+    "name": "Hàn tiên sinh",
+    "first_seq": 898
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 350
+   },
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 357
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 392
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 619
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 366,
+    "value": "cư dân định cư Khôi Tinh Đảo, chủ Tiểu Hoàn Đảo"
+   },
+   {
+    "seq": 404,
+    "value": "trưởng lão danh nghĩa Diệu Âm Môn"
+   },
+   {
+    "seq": 423,
+    "value": "trưởng lão Diệu Âm Môn"
+   },
+   {
+    "seq": 424,
+    "value": "trưởng lão trên danh nghĩa, không nhúng tay việc môn phái"
+   },
+   {
+    "seq": 425,
+    "value": "kết minh tạm thời với Huyền Cốt"
+   },
+   {
+    "seq": 430,
+    "value": "Trưởng lão Diệu Âm môn"
+   },
+   {
+    "seq": 443,
+    "value": "ký danh đệ tử Cực Âm Đảo"
+   },
+   {
+    "seq": 460,
+    "value": "đứng sau Cực Âm tổ sư"
+   },
+   {
+    "seq": 466,
+    "value": "đồ đệ trên danh nghĩa của Cực Âm tổ sư"
+   },
+   {
+    "seq": 477,
+    "value": "liên thủ tạm thời với Huyền Cốt thủ bảo Hư Thiên Đỉnh"
+   },
+   {
+    "seq": 487,
+    "value": "tự xưng khách khanh trưởng lão Diệu Âm môn"
+   },
+   {
+    "seq": 493,
+    "value": "thành viên tạm thời của Tinh Cung"
+   },
+   {
+    "seq": 498,
+    "value": "rời Tinh Cung, trốn sang Ngoại Tinh Hải không làm nhiệm vụ"
+   },
+   {
+    "seq": 542,
+    "value": "trưởng lão Diệu Âm môn (danh nghĩa)"
+   },
+   {
+    "seq": 584,
+    "value": "được nhận vào Lạc Vân Tông (chờ đăng ký)"
+   },
+   {
+    "seq": 585,
+    "value": "ngoại sự đệ tử Thiên Tuyền Phong, Lạc Vân Tông"
+   },
+   {
+    "seq": 586,
+    "value": "đệ tử dưới trướng Mộ Phái Linh, Thiên Tuyền Phong"
+   },
+   {
+    "seq": 622,
+    "value": "Thái thượng trưởng lão Lạc Vân Tông"
+   },
+   {
+    "seq": 661,
+    "value": "Lạc Vân Tông (một trong tam đại trưởng lão)"
+   },
+   {
+    "seq": 667,
+    "value": "đoàn chín người của Nam Lũng Hầu đi Mộ Lan"
+   },
+   {
+    "seq": 688,
+    "value": "trưởng lão Lạc Vân Tông thuộc Thiên Đạo Minh"
+   },
+   {
+    "seq": 846,
+    "value": "tạm hộ tống Thương Lộ bộ"
+   },
+   {
+    "seq": 860,
+    "value": "Âm La tông trưởng lão (bị nhận nhầm)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "tiểu sơn vô danh, nơi ở của Tân Như Âm",
+     "first_seq": 346,
+     "n": 1
+    },
+    {
+     "place": "phường thị của Thiên Tinh Tông",
+     "first_seq": 348,
+     "n": 1
+    },
+    {
+     "place": "Tinh Trần các, tầng sáu",
+     "first_seq": 351,
+     "n": 1
+    },
+    {
+     "place": "nơi ở của Tân Như Âm (núi vô danh)",
+     "first_seq": 352,
+     "n": 1
+    },
+    {
+     "place": "Bạch Trì sơn",
+     "first_seq": 352,
+     "n": 1
+    },
+    {
+     "place": "mỏ linh thạch có Truyền Tống trận cổ (Việt quốc)",
+     "first_seq": 355,
+     "n": 1
+    },
+    {
+     "place": "thụ động khô ráo (trước là ổ hôi hùng)",
+     "first_seq": 357,
+     "n": 1
+    },
+    {
+     "place": "động quật có cổ Truyền tống trận (Điên đảo ngũ hành trận)",
+     "first_seq": 359,
+     "n": 1
+    },
+    {
+     "place": "cô đảo giữa biển",
+     "first_seq": 360,
+     "n": 1
+    },
+    {
+     "place": "đỉnh núi đá cô đảo, rồi bay đi tìm lục địa/đảo khác",
+     "first_seq": 360,
+     "n": 1
+    },
+    {
+     "place": "trên thuyền Cố đông chủ",
+     "first_seq": 361,
+     "n": 1
+    },
+    {
+     "place": "mộc ốc dựng trên đồi núi cạnh Cố gia trang",
+     "first_seq": 364,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "Bách Xảo Viện",
+     "first_seq": 610,
+     "n": 2
+    },
+    {
+     "place": "Thiên Nhất thành",
+     "first_seq": 721,
+     "n": 2
+    },
+    {
+     "place": "Lạc Vân Tông",
+     "first_seq": 749,
+     "n": 2
+    },
+    {
+     "place": "Vân Mộng Sơn (đường lên núi)",
+     "first_seq": 582,
+     "n": 1
+    },
+    {
+     "place": "Lục Kỳ Phong",
+     "first_seq": 584,
+     "n": 1
+    },
+    {
+     "place": "Thiên Tuyền Phong (lầu các dưới chân núi)",
+     "first_seq": 584,
+     "n": 1
+    },
+    {
+     "place": "động phủ trong tiểu thạch sơn",
+     "first_seq": 587,
+     "n": 1
+    },
+    {
+     "place": "Lục Tung chiểu trạch",
+     "first_seq": 591,
+     "n": 1
+    },
+    {
+     "place": "trong núi đá, bám theo Tuyết Vân Hồ",
+     "first_seq": 592,
+     "n": 1
+    },
+    {
+     "place": "thạch thất kín của thiếu phụ áo đen (bị kéo vào)",
+     "first_seq": 592,
+     "n": 1
+    },
+    {
+     "place": "Thiên Tuyền Phong (được triệu tập)",
+     "first_seq": 602,
+     "n": 1
+    },
+    {
+     "place": "Bạch Phượng Phong (Phượng các, 3 ngày)",
+     "first_seq": 609,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 369,
+    "kind": "phan_than",
+    "form": "Phân thân Khúc Hồn (thân ngoại hóa thân)",
+    "desc": "Hàn Lập dùng bí thuật Thân ngoại hóa thân, đưa phân thần vào thân xác Khúc Hồn, tế luyện phân thân thành công sau hơn một tháng."
+   },
+   {
+    "seq": 419,
+    "kind": "phan_than",
+    "form": "Phân thần thu hồi; xác Khúc Hồn bị Tiêu Sá chiếm",
+    "desc": "Khúc Hồn bị bóng xanh Tiêu Sá chiếm, Hàn Lập mất khống chế, phân thần bắn ngược về thân Hàn Lập; phân thân coi như mất."
+   }
+  ]
+ }
+}

@@ -79,15 +79,15 @@
   {% endfor %}
   <span><b class="dot"></b>đột phá</span>
   <span><svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 2 L12 12 M12 2 L2 12"/></svg>chết</span>
-  <span class="muted">Nền chia theo arc; rê chuột để làm nổi cột arc và xem chương · arc · vùng đất Hàn Lập đang ở. Rê lên thanh để xem chi tiết nhân vật tại chương đó (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</span>
 </div>
 {% else %}
 <p class="muted">Không có nhân vật nào.</p>
 {% endif %}
 {{ pager(trang, pages, url() ~ '&') }}
+<p class="page-note muted">Nền chia theo arc; rê chuột để làm nổi cột arc và xem chương · arc · vùng đất Hàn Lập đang ở. Rê lên thanh để xem chi tiết nhân vật tại chương đó (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</p>
 {% endblock %}
 {% block scripts %}
-<script>
+<script nonce="{{ nonce }}">
 {
   /* Tooltip dòng thời gian: chương dưới con trỏ, cảnh giới, thế lực, nơi ở, sự kiện gần nhất; vạch dọc theo chương. */
   const tl = document.querySelector('.tl');

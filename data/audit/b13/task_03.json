@@ -1,0 +1,686 @@
+[
+ {
+  "id": "c00011",
+  "name": "Hải Đại Thiếu",
+  "kind": "character",
+  "aliases": [
+   "Hải Nguyệt Thiên",
+   "Hải Đại Thiểu",
+   "Hải đại thiếu",
+   "Nguyệt Thiên",
+   "Hải sư huynh",
+   "Hải lão đệ",
+   "mỹ nam tử"
+  ],
+  "chapters": [
+   {
+    "seq": 1712,
+    "file": "data/chapters/1712.txt",
+    "why": [
+     "ev: Hàn Lập cứu Hải đại thiếu và Khí Linh Tử",
+     "prof: Luyện thể sĩ Trúc Cơ kỳ, linh căn tuyệt hảo, xuất thân thế gia thành phàm nhân, tự xưng đạ"
+    ]
+   },
+   {
+    "seq": 1713,
+    "file": "data/chapters/1713.txt",
+    "why": [
+     "prof: Luyện thể sĩ trung giai, thực ra nhìn như phàm nhân vì linh căn biến mất, có dị linh căn p"
+    ]
+   },
+   {
+    "seq": 1717,
+    "file": "data/chapters/1717.txt",
+    "why": [
+     "sc/location: động phủ Nhạc Hoa tiên tử"
+    ]
+   },
+   {
+    "seq": 1719,
+    "file": "data/chapters/1719.txt",
+    "why": [
+     "prof: Tu sĩ cấp thấp từng đồng hành với Hàn Lập, bị Hàn Lập gieo truy tung linh ấn; xin bái sư. "
+    ]
+   },
+   {
+    "seq": 1721,
+    "file": "data/chapters/1721.txt",
+    "why": [
+     "ev: Hải Đại Thiếu và Khí Linh Tử xin bái sư"
+    ]
+   },
+   {
+    "seq": 1724,
+    "file": "data/chapters/1724.txt",
+    "why": [
+     "prof: Đi theo Hàn Lập, có Linh căn quái dị có thể biến mất. [\"đi cùng Khí Linh Tử\", \"linh căn qu"
+    ]
+   },
+   {
+    "seq": 1730,
+    "file": "data/chapters/1730.txt",
+    "why": [
+     "prof: Luyện thể sĩ, có Dong Kim chi thể và Ẩn Lôi linh căn, thành đệ tử ký danh của Hàn Lập [\"lu"
+    ]
+   },
+   {
+    "seq": 1737,
+    "file": "data/chapters/1737.txt",
+    "why": [
+     "ev: Khí Linh Tử bị bắt"
+    ]
+   },
+   {
+    "seq": 1739,
+    "file": "data/chapters/1739.txt",
+    "why": [
+     "ev: Hàn Lập truy tìm Khí Linh Tử"
+    ]
+   },
+   {
+    "seq": 1773,
+    "file": "data/chapters/1773.txt",
+    "why": [
+     "ev: Hàn Lập tu luyện tầng bảy Vạn Độc Hỗn Nguyên Thân"
+    ]
+   },
+   {
+    "seq": 1800,
+    "file": "data/chapters/1800.txt",
+    "why": [
+     "sc/affiliation: thu nhận đệ tử (môn nhân)",
+     "prof: Ký danh đệ tử của Hàn Lập, nam tử tuấn mỹ lam bào, tự xưng Bản Đại Thiếu, bị Khí Linh tử k"
+    ]
+   },
+   {
+    "seq": 1975,
+    "file": "data/chapters/1975.txt",
+    "why": [
+     "prof: Đồ đệ của Hàn Lập, chờ ở nơi ở và ra mắt sư phụ, Phượng sư cô. [\"gọi Hàn Lập là sư phụ\", \""
+    ]
+   },
+   {
+    "seq": 1984,
+    "file": "data/chapters/1984.txt",
+    "why": [
+     "prof: Đệ tử của Hàn Lập, cùng Khí Linh Tử canh giữ thạch tháp. [\"vãn bối của Hàn Lập\", \"đi cùng "
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00042",
+  "name": "Huyết Phách",
+  "kind": "character",
+  "aliases": [
+   "Huyết Hồn",
+   "Huyết Linh",
+   "Huyết Phách đạo hữu",
+   "hóa thân Huyết Linh",
+   "Cung trang nữ tử",
+   "Huyết hồn của Băng Phách",
+   "Huyết Linh đại nhân"
+  ],
+  "chapters": [
+   {
+    "seq": 1710,
+    "file": "data/chapters/1710.txt",
+    "why": [
+     "sc/status: huyết thân đạt đại thành, dung hợp Huyết hồn"
+    ]
+   },
+   {
+    "seq": 1711,
+    "file": "data/chapters/1711.txt",
+    "why": [
+     "ev: Hàn Lập trả Hư Thiên đỉnh cho Huyết Linh"
+    ]
+   },
+   {
+    "seq": 2199,
+    "file": "data/chapters/2199.txt",
+    "why": [
+     "prof: Phân thân của Băng Phách tiên tử, tu vi Luyện Hư kỳ; trúng Huyết Cổ Trùng ở đại lục Huyết "
+    ]
+   },
+   {
+    "seq": 2307,
+    "file": "data/chapters/2307.txt",
+    "why": [
+     "prof: Nữ tu cảnh giới Hợp Thể, bản thể bị phong ấn trên một Đại Lục khác; đi cùng Hàn Lập từ Phi"
+    ]
+   },
+   {
+    "seq": 2308,
+    "file": "data/chapters/2308.txt",
+    "why": [
+     "sc/status: bản thể bị phong ấn ở Đại Lục khác"
+    ]
+   },
+   {
+    "seq": 2318,
+    "file": "data/chapters/2318.txt",
+    "why": [
+     "prof: Nữ tu Luyện Hư kỳ (phân thân/bản thể ở nơi khác), từng ở Huyết Thiên, đắc tội Huyết Cốt Mô"
+    ]
+   },
+   {
+    "seq": 2330,
+    "file": "data/chapters/2330.txt",
+    "why": [
+     "prof: Nữ tu đi cùng Hàn Lập tới Huyết Thiên để tìm bản thể, có thù với Huyết Đạo đại tông [\"muốn"
+    ]
+   },
+   {
+    "seq": 2332,
+    "file": "data/chapters/2332.txt",
+    "why": [
+     "sc/location: thành Huyết Hạc (dự định)"
+    ]
+   },
+   {
+    "seq": 2334,
+    "file": "data/chapters/2334.txt",
+    "why": [
+     "sc/location: sơn mạch Vạn Nguyệt"
+    ]
+   },
+   {
+    "seq": 2338,
+    "file": "data/chapters/2338.txt",
+    "why": [
+     "prof: Phân thân của bản thể bị nhốt trong Thiên Đỉnh cung, khôi phục trí nhớ; đưa Hư Thiên đỉnh "
+    ]
+   },
+   {
+    "seq": 2342,
+    "file": "data/chapters/2342.txt",
+    "why": [
+     "prof: Nữ tu (hình thể do bí thuật), dẫn đường cho Hàn Lập vào Thiên Đỉnh cung, tìm bản thể bị vâ"
+    ]
+   },
+   {
+    "seq": 2362,
+    "file": "data/chapters/2362.txt",
+    "why": [
+     "ev: Băng Phách dung hợp Huyết Phách",
+     "prof: Hóa thân Huyết Linh của Băng Phách, thu bảo vật trong lầu các rồi gặp lại và dung hợp với "
+    ]
+   },
+   {
+    "seq": 2363,
+    "file": "data/chapters/2363.txt",
+    "why": [
+     "sc/status: dung hợp vào Băng Phách"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00001",
+  "name": "Thanh Trúc Phong Vân Kiếm",
+  "kind": "item",
+  "aliases": [
+   "Thanh Trúc Phong Vân kiếm",
+   "Thanh trúc phong vân kiếm"
+  ],
+  "chapters": [
+   {
+    "seq": 430,
+    "file": "data/chapters/0430.txt",
+    "why": [
+     "sc/status: hai thanh bị tổn thương linh tính, thu về cơ thể tĩnh dưỡng"
+    ]
+   },
+   {
+    "seq": 602,
+    "file": "data/chapters/0602.txt",
+    "why": [
+     "sc/status: có khí linh Ngân Nguyệt"
+    ]
+   },
+   {
+    "seq": 973,
+    "file": "data/chapters/0973.txt",
+    "why": [
+     "sc/status: một thanh bị máu cự phong ăn mòn, hao linh tính"
+    ]
+   },
+   {
+    "seq": 1019,
+    "file": "data/chapters/1019.txt",
+    "why": [
+     "sc/status: bị đánh thủng, gãy từng khúc"
+    ]
+   },
+   {
+    "seq": 1033,
+    "file": "data/chapters/1033.txt",
+    "why": [
+     "sc/status: phục hồi, sạch ma khí"
+    ]
+   },
+   {
+    "seq": 1320,
+    "file": "data/chapters/1320.txt",
+    "why": [
+     "sc/status: hơn chục khẩu tổn thương linh tính"
+    ]
+   },
+   {
+    "seq": 1324,
+    "file": "data/chapters/1324.txt",
+    "why": [
+     "sc/status: linh tính bị đánh tan thêm sau khi bị cự nhân trấn áp"
+    ]
+   },
+   {
+    "seq": 1327,
+    "file": "data/chapters/1327.txt",
+    "why": [
+     "sc/status: được tu bổ xong"
+    ]
+   },
+   {
+    "seq": 1632,
+    "file": "data/chapters/1632.txt",
+    "why": [
+     "sc/status: vỡ vụn rồi được Hàn Lập tụ lại"
+    ]
+   },
+   {
+    "seq": 1661,
+    "file": "data/chapters/1661.txt",
+    "why": [
+     "sc/status: bị huỷ"
+    ]
+   },
+   {
+    "seq": 2281,
+    "file": "data/chapters/2281.txt",
+    "why": [
+     "sc/status: được tẩy sạch",
+     "look: sau khi khôi phục: tiểu kiếm xanh nhạt sáng ngời"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00014",
+  "name": "Băng Phách tiên tử",
+  "kind": "character",
+  "aliases": [
+   "Băng Phách",
+   "Băng Phách Tiên Tử",
+   "Băng phách tiên tử",
+   "băng phách tổ tiên",
+   "Băng Phách đạo hữu",
+   "Băng Phách tổ tiên",
+   "Băng Phách tiền bối"
+  ],
+  "chapters": [
+   {
+    "seq": 2199,
+    "file": "data/chapters/2199.txt",
+    "why": [
+     "prof: Bản thể của Huyết Hồn, tổ tiên Hứa gia, mất tích ở đại lục Huyết Thiên (chỉ được nhắc đến)"
+    ]
+   },
+   {
+    "seq": 2201,
+    "file": "data/chapters/2201.txt",
+    "why": [
+     "sc/status: mất tích ở đại lục Huyết Thiên"
+    ]
+   },
+   {
+    "seq": 2300,
+    "file": "data/chapters/2300.txt",
+    "why": [
+     "prof: Bản thể của Huyết Phách, từng là khách quý của Hách Liên Thương Minh (nhắc qua). [\"bản thể"
+    ]
+   },
+   {
+    "seq": 2338,
+    "file": "data/chapters/2338.txt",
+    "why": [
+     "sc/status: bản thể bị nhốt trong Thiên Đỉnh cung nhiều năm"
+    ]
+   },
+   {
+    "seq": 2339,
+    "file": "data/chapters/2339.txt",
+    "why": [
+     "prof: Người đã vào Thiên Đỉnh cung cùng bản thể Huyết Phách, bị nhốt; Hàn Lập hứa cứu (nhắc tới)"
+    ]
+   },
+   {
+    "seq": 2343,
+    "file": "data/chapters/2343.txt",
+    "why": [
+     "prof: Đạo hữu bị vây khốn trong Thiên Đỉnh cung theo lời Hàn Lập (chỉ được nhắc đến); có thể liê"
+    ]
+   },
+   {
+    "seq": 2351,
+    "file": "data/chapters/2351.txt",
+    "why": [
+     "sc/status: bản thể bị vây khốn trong bia đá",
+     "prof: Đạo hữu của Hàn Lập, bản thể bị vây khốn ở nơi này, để lại tinh huyết chứa trong bình nhỏ "
+    ]
+   },
+   {
+    "seq": 2360,
+    "file": "data/chapters/2360.txt",
+    "why": [
+     "prof: Đại Thừa mới tiến giai không lâu, nắm thần thông băng thuộc tính và hư ảnh Hàn Vũ Huyền Qu"
+    ]
+   },
+   {
+    "seq": 2362,
+    "file": "data/chapters/2362.txt",
+    "why": [
+     "ev: Băng Phách dung hợp Huyết Phách"
+    ]
+   },
+   {
+    "seq": 2363,
+    "file": "data/chapters/2363.txt",
+    "why": [
+     "sc/status: phong ấn hơn nửa trí nhớ của hóa thân Huyết Linh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00079",
+  "name": "Thiên Lan thánh thú",
+  "kind": "character",
+  "aliases": [
+   "Thiên Lan Thánh Thú",
+   "Đồng Tử",
+   "Đồng tử",
+   "Thiên Lan đạo hữu",
+   "lão phu",
+   "đồng tử",
+   "Thiên Giải Thánh Thú"
+  ],
+  "chapters": [
+   {
+    "seq": 1120,
+    "file": "data/chapters/1120.txt",
+    "why": [
+     "prof: Phân thần của một đại yêu Linh Giới, bị Hàn Lập thu vào Hư Thiên Đỉnh và bị đỉnh đồng hóa "
+    ]
+   },
+   {
+    "seq": 1121,
+    "file": "data/chapters/1121.txt",
+    "why": [
+     "sc/status: linh trí khai mở, bị Hư Thiên Đỉnh đồng hóa không rời đỉnh được"
+    ]
+   },
+   {
+    "seq": 1148,
+    "file": "data/chapters/1148.txt",
+    "why": [
+     "prof: Bát cấp yêu thú, phân thân từ Linh giới, độ hóa hình lôi kiếp mười một đợt với sự hộ pháp "
+    ]
+   },
+   {
+    "seq": 1151,
+    "file": "data/chapters/1151.txt",
+    "why": [
+     "sc/status: hóa hình người (đồng tử áo vàng)"
+    ]
+   },
+   {
+    "seq": 1155,
+    "file": "data/chapters/1155.txt",
+    "why": [
+     "look: nay lớn hơn hai ba tuổi so với trước"
+    ]
+   },
+   {
+    "seq": 1161,
+    "file": "data/chapters/1161.txt",
+    "why": [
+     "ev: Thiên Lan thánh thú giảng về Linh Giới",
+     "prof: Ở trong Hư Thiên Đỉnh, theo Hàn Lập; giảng về Linh Giới, ngũ hành hợp nhất, thiên kiếp; nh"
+    ]
+   },
+   {
+    "seq": 1193,
+    "file": "data/chapters/1193.txt",
+    "why": [
+     "prof: Phân thân Thiên Lan Thánh Thú tu luyện trong Hư Thiên Đỉnh, chỉ điểm Hàn Lập luyện Xích Hồ"
+    ]
+   },
+   {
+    "seq": 1203,
+    "file": "data/chapters/1203.txt",
+    "why": [
+     "prof: Phân thân/kế sách dự phòng của bản thể ở Linh Giới, bị giam trong Hư Thiên Đỉnh. Nghiên cứ"
+    ]
+   },
+   {
+    "seq": 2182,
+    "file": "data/chapters/2182.txt",
+    "why": [
+     "prof: Phân thân của Động Thiên Thử Vương ở nhân giới, không có linh trí, từng suýt hại Hàn Lập. "
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00023",
+  "name": "Huyết Quang",
+  "kind": "character",
+  "aliases": [
+   "Huyết Quang Thánh Tổ",
+   "Huyết Quang Thánh tổ",
+   "Huyết Quang thánh tổ",
+   "Huyết Quang tiểu tử",
+   "Huyết Tý",
+   "Huyết bào Nam tử",
+   "Huyết tý"
+  ],
+  "chapters": [
+   {
+    "seq": 1558,
+    "file": "data/chapters/1558.txt",
+    "why": [
+     "prof: Chủ của các nhân diện thứu biến dị (chỉ được nhắc đến) [\"nữ tử tai nhọn nhắc lũ nhân diện "
+    ]
+   },
+   {
+    "seq": 1588,
+    "file": "data/chapters/1588.txt",
+    "why": [
+     "ev: Tam ma bàn việc hoá thân bị huỷ"
+    ]
+   },
+   {
+    "seq": 1589,
+    "file": "data/chapters/1589.txt",
+    "why": [
+     "ev: Thánh tổ thức tỉnh, gặp tam ma"
+    ]
+   },
+   {
+    "seq": 1914,
+    "file": "data/chapters/1914.txt",
+    "why": [
+     "prof: Thánh tổ Ma tộc cấp Đại Thừa, chủ của Trấn Ma Tỏa, Tử Ngôn đỉnh và cự tháp; bản thể truyền"
+    ]
+   },
+   {
+    "seq": 1944,
+    "file": "data/chapters/1944.txt",
+    "why": [
+     "ev: Hàn Lập thoát xác bằng hóa thân"
+    ]
+   },
+   {
+    "seq": 1953,
+    "file": "data/chapters/1953.txt",
+    "why": [
+     "ev: Bảo Hoa đại chiến hóa thân Nguyên Sát và Huyết Quang",
+     "prof: Ma tộc có nhiều hóa thân; ba hóa thân bị Bảo Hoa diệt, bản thể là huyết bào thiếu niên tại"
+    ]
+   },
+   {
+    "seq": 1983,
+    "file": "data/chapters/1983.txt",
+    "why": [
+     "prof: Thánh tổ Ma tộc thống lĩnh đại quân Ma tộc ở Linh giới; xuất hiện bằng hóa thân dạng thiếu"
+    ]
+   },
+   {
+    "seq": 1989,
+    "file": "data/chapters/1989.txt",
+    "why": [
+     "prof: Hóa thân của bản thể Đại Thừa kỳ; mục tiêu cần đối phó của Hàn Lập; truyện nhắc tới ở 1989"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00024",
+  "name": "Mặc đại phu",
+  "kind": "character",
+  "aliases": [
+   "Mặc Đại Phu",
+   "Mặc lão",
+   "Mặc sư",
+   "Mặc cư nhân",
+   "Mặc Cư Nhân",
+   "quỷ thủ",
+   "Mạc đại phu"
+  ],
+  "chapters": [
+   {
+    "seq": 43,
+    "file": "data/chapters/0043.txt",
+    "why": [
+     "sc/status: già đi rõ rệt như ông lão bảy mươi"
+    ]
+   },
+   {
+    "seq": 50,
+    "file": "data/chapters/0050.txt",
+    "why": [
+     "look: sau Thất quỷ phệ hồn trẻ lại thành mỹ nam tử khoảng ba mươi tuổi"
+    ]
+   },
+   {
+    "seq": 51,
+    "file": "data/chapters/0051.txt",
+    "why": [
+     "ev: Thi triển Thất quỷ phệ hồn"
+    ]
+   },
+   {
+    "seq": 52,
+    "file": "data/chapters/0052.txt",
+    "why": [
+     "sc/other: trẻ lại thành mỹ nam tử"
+    ]
+   },
+   {
+    "seq": 54,
+    "file": "data/chapters/0054.txt",
+    "why": [
+     "ev: Đoạt xá Hàn Lập thất bại"
+    ]
+   },
+   {
+    "seq": 56,
+    "file": "data/chapters/0056.txt",
+    "why": [
+     "sc/status: chết"
+    ]
+   },
+   {
+    "seq": 58,
+    "file": "data/chapters/0058.txt",
+    "why": [
+     "sc/status: già đi nhanh do huyết chú Âm hồn chú"
+    ]
+   },
+   {
+    "seq": 59,
+    "file": "data/chapters/0059.txt",
+    "why": [
+     "prof: Sư phụ danh nghĩa của Hàn Lập, đã chết sau khi đoạt xá thất bại, để lại di thư [\"cung phụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00032",
+  "name": "Nguyên Sát",
+  "kind": "character",
+  "aliases": [
+   "Cổ Ma Thánh Tổ",
+   "Nguyên Sát Thánh Tổ",
+   "Nguyên Sát thánh tổ",
+   "bản thánh tổ",
+   "hắc bào nữ tử",
+   "Cổ Ma thánh tổ",
+   "Nguyên Sát đại nhân"
+  ],
+  "chapters": [
+   {
+    "seq": 994,
+    "file": "data/chapters/0994.txt",
+    "why": [
+     "prof: Cổ ma thánh tổ, một trong tam đại thống lĩnh cổ ma xâm lấn nhân giới thời thượng cổ, giết "
+    ]
+   },
+   {
+    "seq": 1015,
+    "file": "data/chapters/1015.txt",
+    "why": [
+     "ev: Kiếm chém cự lang thất bại, Cấm Ma Hoàn bị phá",
+     "prof: Phân thân/phân thần của Nguyên Sát Thánh Tổ chiếm thân ngân lang, giả vờ bị Cấm Ma Hoàn kh"
+    ]
+   },
+   {
+    "seq": 1021,
+    "file": "data/chapters/1021.txt",
+    "why": [
+     "prof: Thần niệm bản thể giáng xuống qua ma tượng, đánh trọng thương Linh Lung rồi tan biến khi m"
+    ]
+   },
+   {
+    "seq": 1939,
+    "file": "data/chapters/1939.txt",
+    "why": [
+     "prof: Nữ tử áo cung trang xanh lam, phân thân Ma tộc, bắt Hắc Vũ và sưu hồn; sai khiến hai thạch"
+    ]
+   },
+   {
+    "seq": 1944,
+    "file": "data/chapters/1944.txt",
+    "why": [
+     "ev: Hàn Lập thoát xác bằng hóa thân"
+    ]
+   },
+   {
+    "seq": 1953,
+    "file": "data/chapters/1953.txt",
+    "why": [
+     "ev: Bảo Hoa đại chiến hóa thân Nguyên Sát và Huyết Quang"
+    ]
+   },
+   {
+    "seq": 2138,
+    "file": "data/chapters/2138.txt",
+    "why": [
+     "sc/location: cung điện nước giữa hồ xanh (bản thể đích thân tới Linh giới)"
+    ]
+   }
+  ]
+ }
+]

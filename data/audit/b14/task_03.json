@@ -1,0 +1,511 @@
+{
+ "id": "c00001",
+ "related_ids": [],
+ "note": "Hàn Lập phần 3/4",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Lập",
+    "first_seq": 1
+   },
+   {
+    "name": "Hàn sư huynh",
+    "first_seq": 10
+   },
+   {
+    "name": "Hàn sư đệ",
+    "first_seq": 10
+   },
+   {
+    "name": "công tử",
+    "first_seq": 99
+   },
+   {
+    "name": "Hàn công tử",
+    "first_seq": 109
+   },
+   {
+    "name": "Hàn sư điệt",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu hữu",
+    "first_seq": 141
+   },
+   {
+    "name": "Hàn tiểu tử",
+    "first_seq": 204
+   },
+   {
+    "name": "Hàn mỗ",
+    "first_seq": 216
+   },
+   {
+    "name": "tiền bối",
+    "first_seq": 216
+   },
+   {
+    "name": "Hàn huynh đệ",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiền bối",
+    "first_seq": 265
+   },
+   {
+    "name": "Hàn tiên sư",
+    "first_seq": 272
+   },
+   {
+    "name": "Hàn sư thúc",
+    "first_seq": 321
+   },
+   {
+    "name": "Hàn đạo hữu",
+    "first_seq": 363
+   },
+   {
+    "name": "Hàn trưởng lão",
+    "first_seq": 402
+   },
+   {
+    "name": "Hàn huynh",
+    "first_seq": 409
+   },
+   {
+    "name": "tiểu tử họ Hàn",
+    "first_seq": 452
+   },
+   {
+    "name": "tại hạ",
+    "first_seq": 512
+   },
+   {
+    "name": "chủ nhân",
+    "first_seq": 757
+   },
+   {
+    "name": "Hàn tiên sinh",
+    "first_seq": 898
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 868
+   },
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 881
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1199
+   },
+   {
+    "realm": "Luyện thể",
+    "first_seq": 1235
+   },
+   {
+    "realm": "Linh Tướng",
+    "first_seq": 1364
+   },
+   {
+    "realm": "Linh Suất",
+    "first_seq": 1371
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1462
+   },
+   {
+    "realm": "Thượng tộc (giai)",
+    "first_seq": 1485
+   },
+   {
+    "realm": "Thánh giai",
+    "first_seq": 1681
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 867,
+    "value": "tự xưng tán tu với Tào Mộng Dung"
+   },
+   {
+    "seq": 887,
+    "value": "thân thích xa của Cam Trì (giả)"
+   },
+   {
+    "seq": 890,
+    "value": "đệ tử Hoàng Thanh quan (Luyện Khí điện)"
+   },
+   {
+    "seq": 918,
+    "value": "giao dịch hội ngầm (Phú lão giả tiến cử)"
+   },
+   {
+    "seq": 929,
+    "value": "khách khanh trưởng lão Thiên Phù môn (ba phái)"
+   },
+   {
+    "seq": 992,
+    "value": "đồng minh tạm thời với Diệp gia"
+   },
+   {
+    "seq": 1041,
+    "value": "khách của Tiểu Cực cung (tạm thời)"
+   },
+   {
+    "seq": 1112,
+    "value": "khách khanh Tinh Cung"
+   },
+   {
+    "seq": 1113,
+    "value": "Tinh Cung (khách khanh)"
+   },
+   {
+    "seq": 1165,
+    "value": "Khách khanh trưởng lão Tinh Cung (hư danh)"
+   },
+   {
+    "seq": 1182,
+    "value": "được Hóa Thần tu sĩ chấp nhận ngang hàng, chịu quy tắc Hóa Thần"
+   },
+   {
+    "seq": 1210,
+    "value": "Thiên Đông Thương Hào (khế ước hai mươi năm)"
+   },
+   {
+    "seq": 1220,
+    "value": "phó thủ của Trương Khuê trong đội hộ vệ Thiên Đông Thương Hào"
+   },
+   {
+    "seq": 1221,
+    "value": "Phó Đội"
+   },
+   {
+    "seq": 1222,
+    "value": "hộ vệ Thiên Đông Thương Hành"
+   },
+   {
+    "seq": 1229,
+    "value": "rời Long Hưng Đấu Giá Hội"
+   },
+   {
+    "seq": 1252,
+    "value": "bị Thiên Uyên Vệ yêu cầu đi theo (đến Thiên Uyên Thành)"
+   },
+   {
+    "seq": 1255,
+    "value": "Thanh Minh Vệ của Thiên Uyên Thành"
+   },
+   {
+    "seq": 1266,
+    "value": "đội trưởng tiểu đội 56 Bính Đội"
+   },
+   {
+    "seq": 1270,
+    "value": "đội trưởng tiểu đội 56, Thanh Minh Vệ"
+   },
+   {
+    "seq": 1285,
+    "value": "Thanh Minh Vệ, nhận nhiệm vụ tuần tra định kỳ"
+   },
+   {
+    "seq": 1287,
+    "value": "đội trưởng tiểu đội tuần tra Hắc Thiết Vệ"
+   },
+   {
+    "seq": 1291,
+    "value": "nhận nhiệm vụ thần bí, rời chức"
+   },
+   {
+    "seq": 1316,
+    "value": "đứng về phía Diệp gia, đối địch Lũng gia"
+   },
+   {
+    "seq": 1326,
+    "value": "tham gia nhiệm vụ diệt bích nhãn chân thiềm"
+   },
+   {
+    "seq": 1349,
+    "value": "được Thiên Bằng nhân coi là Thiên Bằng tộc (giả danh)"
+   },
+   {
+    "seq": 1352,
+    "value": "bị các trưởng lão Hóa Thần coi là đủ điều kiện kế thừa Côn Bằng Chân Huyết, làm Thánh tử"
+   },
+   {
+    "seq": 1353,
+    "value": "bị đại trưởng lão nhận ra là Nhân tộc, được mời gia nhập Thiên Bằng làm Thánh tử"
+   },
+   {
+    "seq": 1357,
+    "value": "Thiên Bằng tộc (đã đáp ứng gia nhập)"
+   },
+   {
+    "seq": 1366,
+    "value": "Thánh tử thứ ba tạm thời Thiên Bằng tộc"
+   },
+   {
+    "seq": 1372,
+    "value": "Thiên Bằng tộc (thánh tử danh nghĩa, địa vị như khách khanh)"
+   },
+   {
+    "seq": 1394,
+    "value": "tách riêng, chạy một mình"
+   },
+   {
+    "seq": 1398,
+    "value": "học khu lôi chi đạo: hai năm với Mộc Thanh, hai năm làm môn hạ Lam đạo hữu"
+   },
+   {
+    "seq": 1411,
+    "value": "phi linh tộc (giả)"
+   },
+   {
+    "seq": 1417,
+    "value": "tách đội cùng Nguyên Dao, Nghiên Lệ"
+   },
+   {
+    "seq": 1443,
+    "value": "Nhân tộc (bị Lục Túc nhận ra)"
+   },
+   {
+    "seq": 1476,
+    "value": "nhận giúp Hỏa Dương Tộc qua kiếp (có điều kiện, với tư cách khách)"
+   },
+   {
+    "seq": 1525,
+    "value": "từ chối lời mời khách khanh của Thủy Mị Tộc, nhận lời đến Vạn Cổ Tộc theo Thiên Cơ Tử"
+   },
+   {
+    "seq": 1528,
+    "value": "hợp tác tạm thời với Vạn Cổ Tộc để vào Nghiễm Hàn Giới"
+   },
+   {
+    "seq": 1625,
+    "value": "Thiên Vân tộc (tạm nhận)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Hư Linh điện",
+     "first_seq": 1048,
+     "n": 2
+    },
+    {
+     "place": "ở lại thuyền nhà Tào vài ngày để trao đổi tu luyện và hồi ph",
+     "first_seq": 867,
+     "n": 1
+    },
+    {
+     "place": "rời đi, đến Trữ phủ",
+     "first_seq": 869,
+     "n": 1
+    },
+    {
+     "place": "Chuẩn Vân trấn",
+     "first_seq": 869,
+     "n": 1
+    },
+    {
+     "place": "Tuyết Lăng sơn (nơi tổ chức đại hội)",
+     "first_seq": 870,
+     "n": 1
+    },
+    {
+     "place": "đấu giá hội Khổng gia (Chuẩn Vân trấn)",
+     "first_seq": 875,
+     "n": 1
+    },
+    {
+     "place": "Tuyết Giang thành",
+     "first_seq": 877,
+     "n": 1
+    },
+    {
+     "place": "thác nước trong Tuyết Lăng sơn",
+     "first_seq": 878,
+     "n": 1
+    },
+    {
+     "place": "mật quật Phùng gia",
+     "first_seq": 879,
+     "n": 1
+    },
+    {
+     "place": "ngoài Tuyết lĩnh sơn mạch (đang bay đi)",
+     "first_seq": 880,
+     "n": 1
+    },
+    {
+     "place": "núi nhỏ hẻo lánh ngoài sơn mạch",
+     "first_seq": 885,
+     "n": 1
+    },
+    {
+     "place": "Cam phủ, Thái Xương thành",
+     "first_seq": 887,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Thiên Uyên Thành",
+     "first_seq": 1253,
+     "n": 3
+    },
+    {
+     "place": "Nghiễm Vũ Điện",
+     "first_seq": 1259,
+     "n": 2
+    },
+    {
+     "place": "sa mạc ở vùng đất lạ (chưa rõ là Linh Giới)",
+     "first_seq": 1208,
+     "n": 1
+    },
+    {
+     "place": "Thanh La Sa Mạc, Linh giới",
+     "first_seq": 1209,
+     "n": 1
+    },
+    {
+     "place": "trong thùng xe cự quy của bốn thiếu nữ",
+     "first_seq": 1210,
+     "n": 1
+    },
+    {
+     "place": "thảo nguyên ngoài sa mạc",
+     "first_seq": 1214,
+     "n": 1
+    },
+    {
+     "place": "An Viễn Thành",
+     "first_seq": 1216,
+     "n": 1
+    },
+    {
+     "place": "Như Vân Khách Điếm (Tây Thành, An Viễn Thành)",
+     "first_seq": 1219,
+     "n": 1
+    },
+    {
+     "place": "sương phòng riêng ở Thiên Đông Thương Hành",
+     "first_seq": 1221,
+     "n": 1
+    },
+    {
+     "place": "tường thành An Viễn Thành",
+     "first_seq": 1221,
+     "n": 1
+    },
+    {
+     "place": "mặt thành Xích Mãng",
+     "first_seq": 1222,
+     "n": 1
+    },
+    {
+     "place": "tường thành An Viễn Thành (mặt Thanh Lang)",
+     "first_seq": 1222,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [
+    {
+     "place": "Mộc Tinh Động",
+     "first_seq": 1400,
+     "n": 2
+    },
+    {
+     "place": "Thánh thành (không được ly khai)",
+     "first_seq": 1359,
+     "n": 1
+    },
+    {
+     "place": "Quý Tân quán (phòng ngủ, tu luyện)",
+     "first_seq": 1359,
+     "n": 1
+    },
+    {
+     "place": "Tu Di Động Thiên",
+     "first_seq": 1360,
+     "n": 1
+    },
+    {
+     "place": "chỗ ở của Điếm chủ rồi rời đi",
+     "first_seq": 1365,
+     "n": 1
+    },
+    {
+     "place": "Quý tân quán",
+     "first_seq": 1366,
+     "n": 1
+    },
+    {
+     "place": "đại điện thành cổ Bạch thạch của Thiên Bằng tộc",
+     "first_seq": 1366,
+     "n": 1
+    },
+    {
+     "place": "trên đường cưỡi cự điểu cùng đoàn Thiên Bằng tộc đến Ngọc Ho",
+     "first_seq": 1367,
+     "n": 1
+    },
+    {
+     "place": "Ngọc Hoàng đỉnh (qua cầu cong)",
+     "first_seq": 1368,
+     "n": 1
+    },
+    {
+     "place": "tầng cao nhất của lầu các tại Ngọc Hoàng đỉnh",
+     "first_seq": 1369,
+     "n": 1
+    },
+    {
+     "place": "giác kỹ tràng",
+     "first_seq": 1370,
+     "n": 1
+    },
+    {
+     "place": "lầu các của Thiên Bằng tộc (bị cấm rời đi chờ thí luyện)",
+     "first_seq": 1372,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1358,
+    "kind": "bien_the",
+    "form": "Hàn Lập dung hợp Côn Bằng chân huyết (hoá thanh điểu)",
+    "desc": "Hàn Lập ngồi trong hoa sen máu dung hợp Côn Bằng chân huyết cùng xá lợi; hai ngày sau huyễn hoá thân thanh điểu, phình to hơn trăm trượng."
+   }
+  ]
+ }
+}

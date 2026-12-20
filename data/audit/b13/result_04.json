@@ -1,0 +1,293 @@
+[
+ {
+  "id": "c00003",
+  "start": "Nam Cung Uyển (Nguyên Anh)",
+  "stages": [
+   {
+    "seq": 749,
+    "kind": "bien_the",
+    "from": "Nam Cung Uyển (người lớn)",
+    "form": "nữ đồng tám tuổi, phong trong tường băng",
+    "desc": "Trúng Phong hồn chú, tự dùng hàn khí Luân hồi quyết phong ấn mình, hoá thành nữ đồng.",
+    "cause": "Trúng Phong hồn chú của nam tử ma đạo; tự phong băng để trì hoãn",
+    "quote": "Nam Cung Uyển đã hóa thành một nữ đồng khoảng tám tuổi, bị phong bế trong một bức tường băng",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00030",
+  "start": "Nam Lũng Hầu (Nguyên Anh Trung Kỳ)",
+  "stages": [
+   {
+    "seq": 797,
+    "kind": "doat_xa",
+    "from": "Nam Lũng Hầu (nguyên thần chính chủ)",
+    "form": "Nam Lũng Hầu bị ma vật đoạt xá, thân ma hoá",
+    "desc": "Mở viên bát, ô quang bắn vào mặt; bị thứ trong bát đoạt xá, cánh tay thành quỷ trảo, mắt ngân bạch.",
+    "cause": "Ô quang từ viên bát bắn trúng mặt",
+    "quote": "đã bị đoạt xá thành công đồng thời làm cho thân thể biến dị",
+    "rel_name": "Lỗ Vệ Anh",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00003",
+  "start": "Báo Lân thú (yêu thú cấp mười)",
+  "stages": [
+   {
+    "seq": 1389,
+    "kind": "tien_hoa",
+    "from": "Báo Lân thú",
+    "form": "Báo Lân thú (vệt vàng, đồng tử bạc)",
+    "desc": "Tiến giai trong bạch quang, hư ảnh kim kỳ lân hiện ra; thân thêm vệt vàng, đồng tử thành màu bạc.",
+    "cause": "Hàn Lập giúp tiến giai cuối cùng sau khi thôn phệ băng sát",
+    "quote": "trên thân có nhiều vệt vàng hơn, đồng thời đồng tử lại biến thành màu bạc",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 1663,
+    "kind": "tien_hoa",
+    "from": "Báo Lân thú",
+    "form": "Báo Lân thú (thêm hắc văn)",
+    "desc": "Nuốt yêu đan ám thú ngủ say, tỉnh dậy thêm hắc văn trên người, khí tức nguy hiểm hơn.",
+    "cause": "Nuốt yêu đan Ngân sắc Tam nhãn ám thú",
+    "quote": "chỉ là trên người lại có thêm một ít hắc sắc hoa",
+    "rel_name": "",
+    "conf": "med"
+   },
+   {
+    "seq": 1978,
+    "kind": "hoa_hinh",
+    "from": "Báo Lân thú (trong linh thú hoàn)",
+    "form": "Báo Lân thú hoá hình người",
+    "desc": "Đã hoá hình, nói chuyện với Hàn Lập, sang mật thất bên cạnh tu luyện.",
+    "cause": "",
+    "quote": "Ngươi nếu đã hoá hình, bình thường cũng không cần phải ở trong linh thú hoàn ngây ngốc nữa",
+    "rel_name": "",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00055",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00119",
+  "start": "Hoa Thiên Kỳ (Độc Thánh Môn đại trưởng lão)",
+  "stages": [
+   {
+    "seq": 996,
+    "kind": "doat_xa",
+    "from": "Hoa Thiên Kỳ",
+    "form": "Hoa Thiên Kỳ (bị Lung Mộng phụ thể)",
+    "desc": "Đồng tử thành xanh biếc, bị Lung Mộng phụ thể.",
+    "cause": "Nguyên thần Lung Mộng chiếm thân",
+    "quote": "Nay rõ ràng đã bị người ta phụ thể",
+    "rel_name": "Lung Mộng",
+    "conf": "med"
+   },
+   {
+    "seq": 1020,
+    "kind": "hu_hai",
+    "from": "Hoa Thiên Kỳ (bị phụ thể)",
+    "form": "Hoa Thiên Kỳ (chỉ còn xác không)",
+    "desc": "Lung Mộng rời đi dung hợp thành Linh Lung, thân xác Hoa Thiên Kỳ chỉ còn xác không.",
+    "cause": "Lung Mộng xuất ra",
+    "quote": "chỉ còn lại cái xác không",
+    "rel_name": "Lung Mộng",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00120",
+  "start": "Lung Mộng (nguyên thần, ngủ say)",
+  "stages": [
+   {
+    "seq": 996,
+    "kind": "doat_xa",
+    "from": "Lung Mộng (nguyên thần)",
+    "form": "Lung Mộng (phụ thể Hoa Thiên Kỳ)",
+    "desc": "Thức tỉnh, phụ thể vào Hoa Thiên Kỳ.",
+    "cause": "",
+    "quote": "Nay rõ ràng đã bị người ta phụ thể",
+    "rel_name": "Hoa Thiên Kỳ",
+    "conf": "med"
+   },
+   {
+    "seq": 1020,
+    "kind": "dung_hop",
+    "from": "Lung Mộng + Ngân Nguyệt",
+    "form": "Linh Lung (đại công chúa Ngân Nguyệt)",
+    "desc": "Ngân Nguyệt nhập vào cơ thể Hoa Thiên Kỳ, dung hợp với Lung Mộng thành Linh Lung.",
+    "cause": "Nguyên thần hai nửa dung hợp để thoát hoạ sát thân",
+    "quote": "Ta là đại công chúa bộ tộc Ngân Nguyệt, Linh Lung!",
+    "rel_name": "Ngân Nguyệt",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00099",
+  "start": "Xa lão yêu (bản thể ở Vạn Yêu Cốc)",
+  "stages": [
+   {
+    "seq": 1053,
+    "kind": "phan_than",
+    "from": "Xa lão yêu (bản thể)",
+    "form": "phân thân (đồng tử) tại Băng Hải",
+    "desc": "Chỉ có phân thân đồng tử đến, bản thể ở Vạn Yêu Cốc.",
+    "cause": "",
+    "quote": "Mặc dù ta chỉ có phân thân ở đây",
+    "rel_name": "Băng Phượng",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00064",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00006",
+  "start": "Nguyên Dao",
+  "stages": [
+   {
+    "seq": 1410,
+    "kind": "bien_the",
+    "from": "Nguyên Dao (người)",
+    "form": "Nguyên Dao (nửa người nửa quỷ)",
+    "desc": "Tu Âm Dương Luân Hồi Quyết cùng Nghiên Lệ, thành nửa người nửa quỷ (được kể lại).",
+    "cause": "Mượn âm minh khí ở Loạn Tinh Hải tu người quỷ hợp nhất",
+    "quote": "thuật người quỷ hợp nhất như vậy cũng biến chúng ta thành nửa người nửa quỷ",
+    "rel_name": "Nghiên Lệ",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00008",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2043,
+    "kind": "khac",
+    "from": "Chu Quả Nhi (bị cấm chế nô lệ)",
+    "form": "Chu Quả Nhi (cấm chế được giải)",
+    "desc": "Hàn Lập giải ma văn cấm chế trên người Chu Quả Nhi, linh lực khôi phục.",
+    "cause": "Pháp lực Hàn Lập phá ma văn",
+    "quote": "ma văn như ẩn như hiện, khoảnh khắc kêu lên “phanh phanh” hóa thành từng đoàn hắc khí tan vỡ",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c03112",
+  "start": "Lâm gia lão tổ (tráng niên Hợp Thể)",
+  "stages": [
+   {
+    "seq": 2062,
+    "kind": "hu_hai",
+    "from": "trung niên tráng kiện",
+    "form": "già nua, mất một mắt một tay, tu vi còn dưới 1/3",
+    "desc": "Bị Nhiếp Hồn thú biến dị đánh lén, hút pháp lực, tự bạo pháp bảo thoát thân.",
+    "cause": "Nhiếp Hồn thú biến dị Hợp Thể",
+    "quote": "da thịt héo rũ, tóc màu xám trắng trở thành điệu bộ già nua đáng thương",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00170",
+  "start": "Chi tiên (linh dược hình người)",
+  "stages": [
+   {
+    "seq": 1606,
+    "kind": "bien_the",
+    "from": "Chi tiên (thân thể linh dược)",
+    "form": "linh khu (thế thân Hàn Lập)",
+    "desc": "Thân thể chi tiên được luyện thành linh khu, hấp thu linh dịch tăng pháp lực.",
+    "cause": "Hàn Lập luyện, nguyên anh điều khiển",
+    "quote": "luyện thành một khối thế thân thì hoàn toàn có thể",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   },
+   {
+    "seq": 1606,
+    "kind": "trung_sinh",
+    "from": "Chi tiên (nguyên thần)",
+    "form": "nguyên thần binh giải vào luân hồi",
+    "desc": "Nguyên thần chi tiên bị binh giải đi vào luân hồi theo thoả thuận.",
+    "cause": "Hàn Lập binh giải",
+    "quote": "sau khi binh giải tiến vào luân hồi",
+    "rel_name": "Hàn Lập",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00012",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00009",
+  "start": "Băng Phượng (linh thú bị phong ấn)",
+  "stages": [
+   {
+    "seq": 1756,
+    "kind": "khoi_phuc",
+    "from": "Băng Phượng (linh thú, phong ấn, không hoá hình)",
+    "form": "Băng Phượng (giải phong ấn)",
+    "desc": "Hàn Lập đánh tan phong ấn trong cơ thể, nàng thoát lồng băng.",
+    "cause": "Truyền chân nguyên chi lực phá cấm chế",
+    "quote": "giải trừ phong ấn trong cơ thể tiên tử",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00136",
+  "start": "Diệu Hạc (bị huỷ thân)",
+  "stages": [
+   {
+    "seq": 1098,
+    "kind": "doat_xa",
+    "from": "Diệu Hạc (bị huỷ thân)",
+    "form": "Diệu Hạc (đoạt xá, tu vi luyện lại)",
+    "desc": "Bị huỷ thân, được Bích Vân Môn cứu, đoạt xá luyện lại tu vi (được kể lại).",
+    "cause": "Đoạt xá",
+    "quote": "thông qua đoạt xá đem một thân tu vi luyện trở lại",
+    "rel_name": "Bích Vân Môn",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "x00558",
+  "start": "Độc Nhãn Cự Nhân",
+  "stages": [
+   {
+    "seq": 1246,
+    "kind": "hu_hai",
+    "from": "Độc Nhãn Cự Nhân (tái sinh được)",
+    "form": "Độc Nhãn Cự Nhân (chân cụt không tái sinh)",
+    "desc": "Bị chặt chân, vết thương không khép, không tái sinh.",
+    "cause": "Bị chặt chân khi lục quang cạn",
+    "quote": "miệng vết thương không khép lại cũng không còn lục quang hiện lên",
+    "rel_name": "Hoàn Lương Linh Quân",
+    "conf": "med"
+   }
+  ]
+ }
+]

@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% from '_m.html' import ch, ref, rel_groups, back, look_row, cls_tags %}
+{% from '_m.html' import ch, ref, rel_groups, back, look_row, cls_tags, tf_block, life_block, tabbar %}
 {% block title %}{{ e.name }}{% endblock %}
 {% block main %}
 <header class="ph">
@@ -22,31 +22,43 @@
     </dl>
   </section>
   {% endif %}
-
-  {% if hist %}
+  {% set tdefs = [] %}
+  {% if life %}{% set _ = tdefs.append(('dong-doi', 'Dòng đời', life.n_main ~ ' mốc chính')) %}{% elif tf %}{% set _ = tdefs.append(('dong-doi', 'Tiến hoá & biến đổi', tf.steps|length)) %}{% endif %}
+  {% if hist %}{% set _ = tdefs.append(('dien-bien', 'Diễn biến', hist|length)) %}{% endif %}
+  {% if events %}{% set _ = tdefs.append(('tai-day', 'Sự kiện diễn ra tại đây', events|length)) %}{% endif %}
+  {% if present %}{% set _ = tdefs.append(('co-mat', 'Sự kiện có mặt', present|length)) %}{% endif %}
+  {% if tdefs %}
+  <section class="block ttabs" data-tabs>
+    {{ tabbar(tdefs, 'Thông tin theo thời gian') }}
+    <div class="tab-view"><div class="tab-track">
+      {% if life or tf %}<div class="tab-panel" role="tabpanel" id="tp-dong-doi" aria-labelledby="tab-dong-doi">
+        {% if life %}{{ life_block(life) }}{% else %}{{ tf_block(tf) }}{% endif %}
+      </div>{% endif %}
+      {% if hist %}<div class="tab-panel" role="tabpanel" id="tp-dien-bien" aria-labelledby="tab-dien-bien">
   <section class="block">
     <h2>Diễn biến tới chương {{ N|so }}</h2>
     <ol class="events">
     {% for h in hist %}<li><span class="when">{{ ch(h.goc) }}</span><div><span class="role">{{ h.attr }}:</span> {{ ref(h.url, h.value) }}</div></li>{% endfor %}
     </ol>
   </section>
-  {% endif %}
-
-  {% if events %}
+        </div>{% endif %}
+      {% if events %}<div class="tab-panel" role="tabpanel" id="tp-tai-day" aria-labelledby="tab-tai-day">
   <section class="block">
     <h2>Sự kiện diễn ra tại đây</h2>
     <ol class="events">
     {% for ev in events %}<li><span class="when">{{ ch(ev.goc) }}</span><div><b>{{ ev.name }}</b>{% if ev.outcome %}<p>{{ ev.outcome }}</p>{% endif %}</div></li>{% endfor %}
     </ol>
   </section>
-  {% endif %}
-
-  {% if present %}
+        </div>{% endif %}
+      {% if present %}<div class="tab-panel" role="tabpanel" id="tp-co-mat" aria-labelledby="tab-co-mat">
   <section class="block">
     <h2>Sự kiện có mặt <span class="count">{{ present|length }}</span></h2>
     <ol class="events">
     {% for ev in present %}<li><span class="when">{{ ch(ev.goc) }}</span><div><b>{{ ev.name }}</b>{% if ev.role %} <span class="role">· {{ ev.role }}</span>{% endif %}{% if ev.place %}<span class="muted"> · tại {{ ref(ev.place_url, ev.place) }}</span>{% endif %}{% if ev.outcome %}<p>{{ ev.outcome }}</p>{% endif %}</div></li>{% endfor %}
     </ol>
+  </section>
+        </div>{% endif %}
+    </div></div>
   </section>
   {% endif %}
 

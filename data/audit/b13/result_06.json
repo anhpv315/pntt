@@ -1,0 +1,397 @@
+[
+ {
+  "id": "c00088",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00015",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2082,
+    "kind": "phan_than",
+    "from": "Lũng gia lão tổ (Hợp Thể)",
+    "form": "Kim Long ngũ trảo từ đỉnh đầu",
+    "desc": "Khi bị Thánh Tổ áp chế, lão tổ mở đầu lâu, thả ra một con Chân Long vàng hóa lớn tới vài chục trượng.",
+    "cause": "Huyết mạch Chân Long, bí thuật",
+    "quote": "đầu lâu trên đỉnh đầu bỗng nhiên khai mở, lại thấy kim quang chớp động",
+    "rel_name": "",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "i00377",
+  "start": "Cổ Truyền Tống Trận (hư hỏng)",
+  "stages": [
+   {
+    "seq": 359,
+    "kind": "khoi_phuc",
+    "from": "trận hư hỏng",
+    "form": "trận hoàn chỉnh",
+    "desc": "Hàn Lập mất sáu bảy ngày chữa trị xong cổ truyền tống trận.",
+    "cause": "Hàn Lập sửa chữa",
+    "quote": "Trải qua liên tục sáu bảy ngày không hề ngừng nghĩ, hắn cũng đã có thể hoàn thành công tác chữa trị này",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   },
+   {
+    "seq": 360,
+    "kind": "bi_huy",
+    "from": "trận hoàn chỉnh",
+    "form": "trận bị phá hỏng",
+    "desc": "Sau khi truyền tống tới cô đảo, Khúc Hồn chém phá hỏng truyền tống trận theo lệnh Hàn Lập.",
+    "cause": "Khúc Hồn dùng ngân kiếm",
+    "quote": "Khúc Hồn mặt không thay đổi, rút ra ngân sắc cự kiếm, một kiếm phá hỏng Truyền tống trận đi",
+    "rel_name": "Khúc Hồn",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00017",
+  "start": "",
+  "stages": [
+   {
+    "seq": 392,
+    "kind": "tan_cap",
+    "from": "Huyết Ngọc Tri Thù",
+    "form": "Huyết Ngọc Tri Thù cấp bốn, thân trong suốt như ngọc",
+    "desc": "Hai con ăn Tự Linh Hoàn nhiều năm thăng vài cấp, thành yêu thú cấp bốn đỉnh, thân trong suốt như ngọc.",
+    "cause": "Ăn Tự Linh Hoàn luyện từ lục dịch",
+    "quote": "hai con Huyết ngọc tri thù sớm đã thăng lên vài cấp",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00037",
+  "start": "Tuyết Vân Hồ (yêu hồ hóa người)",
+  "stages": [
+   {
+    "seq": 597,
+    "kind": "doat_xa",
+    "from": "yêu hồ hóa thiếu phụ tu vi cao",
+    "form": "thân xác Tuyết Vân Hồ (Ngân Nguyệt đoạt xá, tu vi rớt)",
+    "desc": "Ngân quang (Ngân Nguyệt) thôn phệ phấn quang, chiếm thân yêu hồ; tu vi tụt thành yêu thú cấp thấp.",
+    "cause": "Ngân Nguyệt đoạt xá",
+    "quote": "Hiển nhiên lúc nãy là Ngân lang kia đoạt xá thành công",
+    "rel_name": "Ngân Nguyệt",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00096",
+  "start": "",
+  "stages": [
+   {
+    "seq": 798,
+    "kind": "bi_huy",
+    "from": "Lỗ Vệ Anh (Nguyên Anh thoát thể)",
+    "form": "chết (Nguyên Anh bị mặt quỷ nuốt)",
+    "desc": "Nguyên Anh thoát khỏi thân định trốn bị mặt quỷ trên lưng 'Nam Lũng Hầu' đâm xuyên rồi nuốt; sinh cơ cơ thể đứt đoạn.",
+    "cause": "Mặt quỷ của kẻ đoạt xá Nam Lũng Hầu",
+    "quote": "cái lưỡi dài thu lại cuốn theo Nguyên anh của lão giả vào trong miệng",
+    "rel_name": "Nam Lũng Hầu",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "x00004",
+  "start": "Lục Dực Sương Công ấu trùng",
+  "stages": [
+   {
+    "seq": 844,
+    "kind": "tien_hoa",
+    "from": "ấu trùng",
+    "form": "ấu trùng đã lột xác một lần",
+    "desc": "Ấu trùng Lục Dực Sương Công lột xác một lần, mạnh hơn trước, ngừng phân chia.",
+    "cause": "Ăn Nghê Thường Thảo",
+    "quote": "chỉ lột xác một lần rồi lại không hề phân chia nữa",
+    "rel_name": "Ngân Nguyệt",
+    "conf": "med"
+   },
+   {
+    "seq": 1157,
+    "kind": "tan_cap",
+    "from": "ngô công tứ dực",
+    "form": "Lục Dực Sương Công (sáu cánh, thất cấp đại thành)",
+    "desc": "Tiến hóa đôi cánh thứ hai, đạt thất cấp yêu thú đại thành, dùng được phong tuyết chi lực.",
+    "cause": "Trăm năm thôi thục",
+    "quote": "rốt cục cũng tiến hóa ra đôi cánh thứ hai",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 1230,
+    "kind": "dung_hop",
+    "from": "12 con Lục Dực Sương Công",
+    "form": "1 con Lục Dực Sương Công (gần Hóa Thần đại thành)",
+    "desc": "Mười hai con hợp thành một con thành thục, hô phong hoán vũ; chưa rõ dung hợp hay cắn nuốt.",
+    "cause": "Tiến hóa",
+    "quote": "chúng dung hợp với nhau hay là một con cắn nuốt những con còn lại",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "x00435",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00443",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00063",
+  "start": "Hàn Ly thượng nhân (lão giả)",
+  "stages": [
+   {
+    "seq": 1054,
+    "kind": "bien_the",
+    "from": "lão giả",
+    "form": "tráng hán ba mươi tuổi cao hơn trượng",
+    "desc": "Nhờ hàn diễm tẩy tủy, Hàn Ly trẻ lại thành tráng hán khoảng ba mươi tuổi, thân cao hơn trượng.",
+    "cause": "Tẩy tủy bằng hàn diễm khi chuẩn bị đột phá",
+    "quote": "Hàn ly thượng nhân đột nhiên trẻ lại hơn mười tuổi, hồi phục tới tuổi tác tráng niên",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00487",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00299",
+  "start": "Phệ Viêm (phệ hỏa châu/hỏa giao)",
+  "stages": [
+   {
+    "seq": 1240,
+    "kind": "doat_xa",
+    "from": "Phệ Viêm (phệ hỏa châu)",
+    "form": "thân xác Hàn Lập (Phệ Viêm chiếm)",
+    "desc": "Hỏa giao chui vào đầu Hàn Lập cắn nuốt thần niệm, Phệ Viêm chiếm thân.",
+    "cause": "Cắn nuốt thần niệm",
+    "quote": "Cơ thể này vô cùng tốt",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00041",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "x00634",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1362,
+    "kind": "bi_huy",
+    "from": "hào mang thú",
+    "form": "bị Lôi thú nuốt",
+    "desc": "Lôi thú ngoạm và nuốt hào mang thú.",
+    "cause": "Lôi thú nuốt",
+    "quote": "Lôi thú không chút do dự há miệng ra, ngoạm lấy không thú nhỏ",
+    "rel_name": "Lôi thú",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00054",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1434,
+    "kind": "bi_huy",
+    "from": "hóa thân huyết bào lưu ngoài",
+    "form": "hóa thân bị diệt",
+    "desc": "Hóa thân Địa Huyết lưu bên ngoài bị kẻ lạ tiêu diệt.",
+    "cause": "Không rõ",
+    "quote": "không biết kẻ nào đã tiêu diệt phân thân lưu lại bên ngoài của hắn",
+    "rel_name": "Minh Lôi Thú",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "i00023",
+  "start": "Thiên ngoại ma giáp (hư hại nặng)",
+  "stages": [
+   {
+    "seq": 1599,
+    "kind": "khoi_phuc",
+    "from": "hư hại nặng (ngực có lỗ lớn)",
+    "form": "ma giáp đã sửa, đựng trong bình ngọc",
+    "desc": "Tiêm Tiêm cùng Hàn Lập tu bổ xong; lúc cuối có ma niệm ngoại giới lao vào ma giáp.",
+    "cause": "Tiêm Tiêm luyện hóa ma hạch tu bổ",
+    "quote": "thiên ngoại ma giáp đã được sửa chữa tốt, đang được đặt bên trong",
+    "rel_name": "Tiêm Tiêm",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00570",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "i00065",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2084,
+    "kind": "bi_huy",
+    "from": "Tử Ngôn đỉnh",
+    "form": "vỡ nát",
+    "desc": "Bị Hắc Ma Chủy chém, tiểu đỉnh nổ vụn thành quang diễm.",
+    "cause": "Hắc Ma Chủy của Thánh Tổ",
+    "quote": "hóa thành một đoàn quang diễm bạo toái biến mất",
+    "rel_name": "hắc bào thanh niên",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00106",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00025",
+  "start": "Giải Đạo Nhân (hình người)",
+  "stages": []
+ },
+ {
+  "id": "c00043",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00093",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00627",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2373,
+    "kind": "bi_huy",
+    "from": "Hung Tư Vương",
+    "form": "chết (tinh hồn tan vỡ)",
+    "desc": "Bị chém ngang eo, tinh hồn tan vỡ để lại viên châu.",
+    "cause": "Nhát chém cự nhận của Hàn Lập",
+    "quote": "viên châu xuất hiện sau khi tinh hồn Hung Ty Vương tan vỡ",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00071",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00086",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00144",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00204",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00302",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c01052",
+  "start": "Tiêu Sá (thần hồn bị nhốt)",
+  "stages": [
+   {
+    "seq": 419,
+    "kind": "doat_xa",
+    "from": "tàn hồn bóng xanh",
+    "form": "thân xác Khúc Hồn",
+    "desc": "Bóng xanh chiếm Khúc Hồn, mắt đỏ máu mở ra.",
+    "cause": "Đoạt xá",
+    "quote": "Đạo hào quang do quái ảnh biến thành cũng đã nhập vào trong Khúc Hồn",
+    "rel_name": "Khúc Hồn",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00005",
+  "start": "Đại Diễn Thần Quân (Nguyên Anh hậu kỳ, bị nhốt)",
+  "stages": [
+   {
+    "seq": 933,
+    "kind": "dung_hop",
+    "from": "tinh hồn Đại Diễn (phân liệt)",
+    "form": "tinh hồn dung hợp vào khôi lỗi bạc",
+    "desc": "Dùng liệt hồn thuật, một phần tinh hồn nhập khôi lỗi.",
+    "cause": "Liệt hồn thuật",
+    "quote": "một phần trực tiếp bay về phía miệng của khôi lỗi",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ },
+ {
+  "id": "c00039",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00320",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00044",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00166",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1789,
+    "kind": "tien_hoa",
+    "from": "Đề Hồn (ngủ trong Linh Thú Hoàn)",
+    "form": "Đề Hồn thức tỉnh, phi thăng Chân Tiên Giới",
+    "desc": "Sau thôn phệ thiên lôi thức tỉnh, bị con mắt ngũ sắc kéo lên Tiên giới.",
+    "cause": "Lực Chân Tiên Giới",
+    "quote": "Đề Hồn chợt lóe nhập vào trong con mắt ngũ sắc cực lớn",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   }
+  ]
+ }
+]

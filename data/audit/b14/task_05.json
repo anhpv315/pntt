@@ -1,0 +1,525 @@
+{
+ "id": "c00002",
+ "related_ids": [],
+ "note": "Ngân Nguyệt: toàn truyện, gồm kiếp trước",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1,
+  2442
+ ],
+ "summary_mentions": [
+  247,
+  371,
+  430,
+  486,
+  592,
+  593,
+  594,
+  595,
+  596,
+  597,
+  598,
+  599,
+  600,
+  602,
+  603,
+  608,
+  613,
+  614,
+  615,
+  616,
+  619,
+  621,
+  623,
+  625,
+  633,
+  635,
+  647,
+  648,
+  649,
+  650,
+  682,
+  685,
+  690,
+  691,
+  695,
+  696,
+  699,
+  710,
+  712,
+  718,
+  719,
+  734,
+  742,
+  753,
+  755,
+  756,
+  757,
+  758,
+  760,
+  787,
+  796,
+  820,
+  822,
+  829,
+  832,
+  842,
+  843,
+  844,
+  851,
+  862,
+  863,
+  944,
+  957,
+  975,
+  977,
+  985,
+  989,
+  991,
+  995,
+  996,
+  998,
+  1000,
+  1005,
+  1015,
+  1016,
+  1019,
+  1020,
+  1021,
+  1022,
+  1023,
+  1024,
+  1025,
+  1026,
+  1027,
+  1028,
+  1029,
+  1030,
+  1074,
+  1076,
+  1133,
+  1134,
+  1161,
+  1179,
+  1213,
+  1216,
+  1225,
+  1226,
+  1228,
+  1235,
+  1238,
+  1241,
+  1242,
+  1244,
+  1300,
+  1304,
+  1307,
+  1309,
+  1310,
+  1317,
+  1318,
+  1326,
+  1487,
+  1488,
+  1490,
+  1491,
+  1539,
+  1648,
+  1703,
+  1712,
+  1713,
+  1715,
+  1719,
+  1721,
+  1723,
+  1724,
+  1730,
+  1731,
+  1736,
+  1737,
+  1738,
+  1739,
+  1740,
+  1741,
+  1744,
+  1800,
+  1801,
+  1806,
+  1892,
+  1962,
+  1963,
+  1964,
+  1965,
+  1966,
+  1969,
+  1970,
+  1973,
+  1975,
+  1984,
+  1986,
+  2133,
+  2139,
+  2141,
+  2142,
+  2143,
+  2145,
+  2165,
+  2168,
+  2170,
+  2172,
+  2173,
+  2176,
+  2178,
+  2179,
+  2181,
+  2185,
+  2191,
+  2192,
+  2203,
+  2204,
+  2240,
+  2241,
+  2242,
+  2243,
+  2244,
+  2249,
+  2252,
+  2256,
+  2297,
+  2298,
+  2396
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Nguyệt",
+    "first_seq": 597
+   },
+   {
+    "name": "Ngân lang",
+    "first_seq": 597
+   },
+   {
+    "name": "Ngân sắc cự lang",
+    "first_seq": 597
+   },
+   {
+    "name": "khí linh Ngọc Như Ý",
+    "first_seq": 597
+   },
+   {
+    "name": "Ngân Nguyệt Lang Tộc",
+    "first_seq": 599
+   },
+   {
+    "name": "bạch hồ",
+    "first_seq": 599
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 599
+   },
+   {
+    "name": "tiểu hồ",
+    "first_seq": 599
+   },
+   {
+    "name": "khí linh",
+    "first_seq": 608
+   },
+   {
+    "name": "tiểu tỳ",
+    "first_seq": 787
+   },
+   {
+    "name": "Tuyết Linh",
+    "first_seq": 995
+   },
+   {
+    "name": "Linh Lung",
+    "first_seq": 996
+   },
+   {
+    "name": "Lung Linh",
+    "first_seq": 996
+   },
+   {
+    "name": "Lung nhi",
+    "first_seq": 996
+   },
+   {
+    "name": "ngân phát nữ tử",
+    "first_seq": 1020
+   },
+   {
+    "name": "nữ tử tóc bạc",
+    "first_seq": 1020
+   },
+   {
+    "name": "Linh Lung Vương Phi",
+    "first_seq": 1021
+   },
+   {
+    "name": "Linh Lung tiên tử",
+    "first_seq": 1021
+   },
+   {
+    "name": "Lung Linh tiên tử",
+    "first_seq": 1074
+   },
+   {
+    "name": "nha đầu Ngân Nguyệt",
+    "first_seq": 1133
+   },
+   {
+    "name": "Linh Lung Yêu Phi",
+    "first_seq": 1179
+   },
+   {
+    "name": "Linh Lung đạo hữu",
+    "first_seq": 1179
+   },
+   {
+    "name": "Linh nhi",
+    "first_seq": 2141
+   },
+   {
+    "name": "Ngân Nguyệt sư cô",
+    "first_seq": 2189
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 608
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1020
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1703
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2141
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2438
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 739,
+    "value": "khí linh của Hàn Lập"
+   },
+   {
+    "seq": 796,
+    "value": "hạ nhân tạm thời của Hàn Lập"
+   },
+   {
+    "seq": 998,
+    "value": "linh thú/phó thuộc của Hàn Lập (gọi là chủ nhân)"
+   },
+   {
+    "seq": 1703,
+    "value": "theo Ngao Khiếu"
+   },
+   {
+    "seq": 2142,
+    "value": "từng bị gả cho Thiên Khuê Lang Vương"
+   },
+   {
+    "seq": 2165,
+    "value": "đi theo Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "thân thể Tuyết Vân Hồ (đoạt xá)",
+     "first_seq": 598,
+     "n": 1
+    },
+    {
+     "place": "ẩn trong lòng đất mai phục",
+     "first_seq": 695,
+     "n": 1
+    },
+    {
+     "place": "chui vào cổ tay áo Hàn Lập",
+     "first_seq": 718,
+     "n": 1
+    },
+    {
+     "place": "vào huyết tráo gần đó cứu người",
+     "first_seq": 742,
+     "n": 1
+    },
+    {
+     "place": "tay áo Hàn Lập (thân thể yêu hồ)",
+     "first_seq": 768,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Linh giới",
+     "first_seq": 1030,
+     "n": 2
+    },
+    {
+     "place": "đến tầng thứ bảy Trấn Ma Tháp cùng nhóm Hàn Lập",
+     "first_seq": 1025,
+     "n": 1
+    },
+    {
+     "place": "trở về không gian tầng thứ chín",
+     "first_seq": 1027,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Thánh đảo",
+     "first_seq": 1963,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "núi nhỏ ở Mộc tộc linh vực (cùng Ngao Khiếu)",
+     "first_seq": 2139,
+     "n": 1
+    },
+    {
+     "place": "đi theo bên cạnh Hàn Lập",
+     "first_seq": 2143,
+     "n": 1
+    },
+    {
+     "place": "rời đi đuổi người lạ",
+     "first_seq": 2172,
+     "n": 1
+    },
+    {
+     "place": "bay về phía chân trời có tiếng nổ",
+     "first_seq": 2173,
+     "n": 1
+    },
+    {
+     "place": "động phủ tạm thời trong sa mạc",
+     "first_seq": 2215,
+     "n": 1
+    },
+    {
+     "place": "Linh giới",
+     "first_seq": 2246,
+     "n": 1
+    },
+    {
+     "place": "ở lại ngoài thành Thúy Yên cùng con rối Ma Tinh",
+     "first_seq": 2256,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 597,
+    "kind": "doat_xa",
+    "form": "thân yêu hồ Tuyết Vân Hồ",
+    "desc": "Khí linh Ngân lang thôn phệ hồn yêu hồ và đoạt xá thành công, chiếm thân bạch hồ."
+   },
+   {
+    "seq": 598,
+    "kind": "hoa_hinh",
+    "form": "thiếu phụ hình người (thân Tuyết Vân Hồ)",
+    "desc": "Bạch hồ hoá thành thiếu phụ hình người, dung nhan y hệt lúc trước khi bị đoạt xá."
+   },
+   {
+    "seq": 602,
+    "kind": "khi_linh",
+    "form": "khí linh Thanh Trúc Phong Vân Kiếm",
+    "desc": "Ngân Nguyệt thoát ly Ngọc Như Ý rồi được điểm hoá làm khí linh phi kiếm của Hàn Lập."
+   },
+   {
+    "seq": 975,
+    "kind": "khoi_phuc",
+    "form": "thức tỉnh, hồi phục một phần ký ức",
+    "desc": "Sau mấy năm tu dưỡng Ngân Nguyệt miễn cưỡng thức tỉnh, nhớ lại một phần ký ức cũ."
+   },
+   {
+    "seq": 1020,
+    "kind": "dung_hop",
+    "form": "Linh Lung (nguyên thần hợp nhất)",
+    "desc": "Ngân Nguyệt dung hợp nguyên thần với Lung Mộng thành Linh Lung, xuất hiện nữ tử tóc bạc xưng đại công chúa Ngân Nguyệt."
+   },
+   {
+    "seq": 1964,
+    "kind": "khac",
+    "form": "Ngân Nguyệt (Thất Tinh Nguyệt Thể)",
+    "desc": "Sau khổ nạn ở hạ giới, Thất Tinh Nguyệt Thể của Ngân Nguyệt ngoài ý muốn thức tỉnh."
+   }
+  ]
+ }
+}

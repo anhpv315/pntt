@@ -1,17 +1,14 @@
 {% extends 'base.html' %}
-{% from '_m.html' import pager, suggest_input, picks, cls_tags %}
+{% from '_m.html' import suggest_input, picks, cls_tags, grp_boxes %}
 {% block title %}{{ ETYPES[loai] if loai else 'Thực thể' }}{% endblock %}
 {% block main %}
-{% set base = {'loai': loai, 'q': q, 'he': flt.lineage, 'gioi': flt.world, 'pham': flt.tier, 'nhom': flt.ckind} %}
+{% set base = {'loai': loai, 'q': q, 'he': flt.lineage, 'gioi': flt.world, 'pham': flt.tier, 'nhom': flt.ckind,
+                'theo': '' if group == gopts[0][0] else group, 'xep': '' if sort == sorts[0][0] else sort} %}
 <header class="ph">
   <h1>{{ ETYPES[loai] if loai else 'Địa danh, thế lực, vật phẩm…' }}</h1>
-  <p class="lead">{% if picked %}Đang xem {{ picked|length }} mục đã chọn{% else %}{{ total|so }} mục{% if q %} khớp “{{ q }}”{% endif %}, xuất hiện tới chương {{ N|so }}{% endif %}.</p>
-  <nav class="tabs">
-    <a href="/thuc-the?q={{ quote(q) }}" {% if not loai and not picked %}aria-current="page"{% endif %}>Tất cả</a>
-    {% for k, v in ETYPES.items() %}<a href="/thuc-the?loai={{ k }}&q={{ quote(q) }}" {% if loai == k and not picked %}aria-current="page"{% endif %}>{{ v }}</a>{% endfor %}
-  </nav>
+  <p class="lead">{% if picked %}Đang xem {{ picked|length }} mục đã chọn{% else %}{{ total|so }} mục trong {{ groups|length }} nhóm{% if q %} khớp “{{ q }}”{% endif %}, xuất hiện tới chương {{ N|so }}{% endif %}.</p>
   <form class="filter suggest" action="/thuc-the" data-kind="{{ loai or 'entity' }}" data-mode="pick" data-picked="{{ picked|map(attribute='id')|join(',') }}">
-    <input type="hidden" name="loai" value="{{ loai }}">
+    <input type="hidden" name="loai" value="{{ loai }}">{% if base.theo %}<input type="hidden" name="theo" value="{{ base.theo }}">{% endif %}{% if base.xep %}<input type="hidden" name="xep" value="{{ base.xep }}">{% endif %}
     {{ suggest_input(q, loai, picked, 'Gõ tên để chọn' ~ (' ' ~ ETYPES[loai]|lower if loai else '') ~ ' (gõ không dấu được)', 'Lọc') }}
     <button class="btn">Lọc</button>
   </form>
@@ -26,16 +23,16 @@
     </div>
     {% endif %}
     {% endfor %}
-    <p class="facet-note muted">Phân loại do máy suy luận từ dữ liệu trích xuất, có thể sai; nhãn chỉ hiện khi truyện đã nói tới (theo chương đang đọc).</p>
+  </div>
+  {% endif %}
+  {% if not picked %}
+  <div class="arrange">
+    <div class="seg" role="group" aria-label="Nhóm theo"><b>Nhóm theo</b>{% for k, v in gopts %}<a href="{{ ent_url(base, theo=('' if loop.first else k), trang='') }}"{% if group == k %} aria-current="true"{% endif %}>{{ v }}</a>{% endfor %}</div>
+    <div class="seg" role="group" aria-label="Sắp xếp"><b>Sắp xếp</b>{% for k, v in sorts %}<a href="{{ ent_url(base, xep=('' if loop.first else k), trang='') }}"{% if sort == k %} aria-current="true"{% endif %}>{{ v }}</a>{% endfor %}</div>
   </div>
   {% endif %}
 </header>
-<ul class="cards">
-{% for e in rows %}
-  <li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span>{% if e.cls %}<span class="cls">{{ cls_tags(e.cls, '') }}</span>{% endif %}</a></li>
-{% else %}
-  <li class="muted">Không có mục nào.</li>
-{% endfor %}
-</ul>
-{{ pager(trang, pages, ent_url(base) ~ ('&' if '?' in ent_url(base) else '?')) }}
+{% set lurl = ent_url(base) %}
+{{ grp_boxes(groups, 'e', lurl ~ ('&' if '?' in lurl else '?') ~ 'g=') }}
+{% if loai in ('item', 'technique', 'creature') %}<p class="page-note muted">Phẩm cấp, hệ, giới và nhóm là phân loại suy luận từ nội dung truyện, có thể chưa chính xác. Nhãn chỉ hiện khi truyện đã nhắc tới tính đến chương bạn đang đọc.</p>{% endif %}
 {% endblock %}

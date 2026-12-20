@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "c00088",
+  "name": "Khuê Linh",
+  "kind": "character",
+  "aliases": [
+   "xú phụ",
+   "xú phụ nhân",
+   "Khuê đạo hữu",
+   "sửu phụ",
+   "phụ nhân",
+   "lão nương",
+   "xấu phụ"
+  ],
+  "chapters": [
+   {
+    "seq": 978,
+    "file": "data/chapters/0978.txt",
+    "why": [
+     "prof: Yêu vật tương đương Nguyên Anh hậu kỳ, hiện nguyên hình chở nhị yêu qua Kim Từ Linh Mộc; t"
+    ]
+   },
+   {
+    "seq": 982,
+    "file": "data/chapters/0982.txt",
+    "why": [
+     "prof: Yêu thú cấp mười bản thể Huyền Nham Quy, bị Hàn Lập hàng phục qua bổn mạng nguyên bài; dùn"
+    ]
+   },
+   {
+    "seq": 1010,
+    "file": "data/chapters/1010.txt",
+    "why": [
+     "ev: Hàn Lập ép họ Từ và thánh nữ nhận sất niệm chân lôi"
+    ]
+   },
+   {
+    "seq": 1021,
+    "file": "data/chapters/1021.txt",
+    "why": [
+     "ev: Đại chiến với phân thân Nguyên Sát và Già Luân Chiến Ma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00015",
+  "name": "Lũng gia lão tổ",
+  "kind": "character",
+  "aliases": [
+   "Lũng Gia Lão Tổ",
+   "Lũng Gia Lão tổ",
+   "Lũng huynh",
+   "Lũng đạo hữu",
+   "Lũng mỗ",
+   "Lũng lão quái",
+   "kim diện trung niên tu sĩ"
+  ],
+  "chapters": [
+   {
+    "seq": 1744,
+    "file": "data/chapters/1744.txt",
+    "why": [
+     "ev: Hàn Lập thoát khỏi Lũng gia lão tổ và cứu Khí Linh Tử"
+    ]
+   },
+   {
+    "seq": 1767,
+    "file": "data/chapters/1767.txt",
+    "why": [
+     "prof: Lão tổ Lũng gia, tu sĩ Hợp Thể hậu kỳ, khởi xướng kế hoạch xâm nhập Ma giới tìm Tẩy Linh T"
+    ]
+   },
+   {
+    "seq": 2077,
+    "file": "data/chapters/2077.txt",
+    "why": [
+     "prof: Lão tổ Lũng gia, Hợp Thể hậu kỳ, có hai thượng cổ khôi lỗi, cự phủ Kim Sa Phủ, thần thông "
+    ]
+   },
+   {
+    "seq": 2082,
+    "file": "data/chapters/2082.txt",
+    "why": [
+     "prof: Tu sĩ Hợp Thể có huyết mạch Chân Long, hóa kim long, bán long chi khu [\"lão tổ của Lũng gi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00377",
+  "name": "Cổ Truyền Tống Trận",
+  "kind": "item",
+  "aliases": [
+   "Cổ Truyền tống trận"
+  ],
+  "chapters": [
+   {
+    "seq": 359,
+    "file": "data/chapters/0359.txt",
+    "why": [
+     "sc/status: chữa trị xong, cần linh thạch bậc trung để phát động"
+    ]
+   },
+   {
+    "seq": 360,
+    "file": "data/chapters/0360.txt",
+    "why": [
+     "sc/status: bị Khúc Hồn chém phá hỏng (đầu cô đảo)"
+    ]
+   },
+   {
+    "seq": 1081,
+    "file": "data/chapters/1081.txt",
+    "why": [
+     "sc/status: quầng sáng vỡ khi Đại Na Di Lệnh xuất hiện, truyền tống Hàn Lập và Băng Phượng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00017",
+  "name": "Huyết Ngọc Tri Thù",
+  "kind": "creature",
+  "aliases": [
+   "Huyết Ngọc Tri Thù (con thứ hai)",
+   "Huyết ngọc tri thù"
+  ],
+  "chapters": [
+   {
+    "seq": 386,
+    "file": "data/chapters/0386.txt",
+    "why": [
+     "sc/cultivation: yêu thú đỉnh cấp hàng đầu"
+    ]
+   },
+   {
+    "seq": 392,
+    "file": "data/chapters/0392.txt",
+    "why": [
+     "look: khi lên cấp bốn: toàn thân trong suốt như ngọc",
+     "look: khi lên cấp bốn: xinh đẹp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00037",
+  "name": "Tuyết Vân Hồ",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 596,
+    "file": "data/chapters/0596.txt",
+    "why": [
+     "ev: Hàn Lập đánh yêu hồ hóa thân"
+    ]
+   },
+   {
+    "seq": 597,
+    "file": "data/chapters/0597.txt",
+    "why": [
+     "sc/status: bị Ngân Nguyệt đoạt xá",
+     "sc/cultivation: yêu thú cấp thấp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00096",
+  "name": "Lỗ Vệ Anh",
+  "kind": "character",
+  "aliases": [
+   "lão giả họ Lỗ",
+   "Lỗ huynh",
+   "Lỗ trưởng lão",
+   "Lỗ đạo hữu",
+   "trưởng lão họ Lỗ",
+   "tu sĩ họ Lỗ",
+   "Lỗ mỗ"
+  ],
+  "chapters": [
+   {
+    "seq": 792,
+    "file": "data/chapters/0792.txt",
+    "why": [
+     "prof: Lão giả nhận ra Tiểu tu di kim cương trận nhờ từng có điển tịch Phật tông. Dùng pháp kỳ tr"
+    ]
+   },
+   {
+    "seq": 797,
+    "file": "data/chapters/0797.txt",
+    "why": [
+     "ev: Nam Lũng Hầu bị đoạt xá"
+    ]
+   },
+   {
+    "seq": 798,
+    "file": "data/chapters/0798.txt",
+    "why": [
+     "sc/status: Nguyên anh bị mặt quỷ trên lưng Nam Lũng Hầu nuốt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00004",
+  "name": "Lục Dực Sương Công",
+  "kind": "creature",
+  "aliases": [
+   "Lục Dực Sương công",
+   "lục dực sương công"
+  ],
+  "chapters": [
+   {
+    "seq": 844,
+    "file": "data/chapters/0844.txt",
+    "why": [
+     "sc/status: lột xác một lần, mạnh hơn, ngừng sinh sôi"
+    ]
+   },
+   {
+    "seq": 1157,
+    "file": "data/chapters/1157.txt",
+    "why": [
+     "sc/cultivation: thất cấp yêu thú đại thành"
+    ]
+   },
+   {
+    "seq": 1230,
+    "file": "data/chapters/1230.txt",
+    "why": [
+     "sc/other: hợp nhất thành một con"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00435",
+  "name": "hai hóa thân lục sắc của thi vương",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 878,
+    "file": "data/chapters/0878.txt",
+    "why": [
+     "ev: thi vương cho hóa thân truy sát Hàn Lập"
+    ]
+   },
+   {
+    "seq": 879,
+    "file": "data/chapters/0879.txt",
+    "why": [
+     "sc/status: bị mây đen lốc nuốt",
+     "ev: Thiên Phong chân quân và đồng bọn đánh úp hóa thân"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00443",
+  "name": "lam giao bát cấp",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 929,
+    "file": "data/chapters/0929.txt",
+    "why": [
+     "ev: Đại hội đồ giao của Nam Hải môn"
+    ]
+   },
+   {
+    "seq": 930,
+    "file": "data/chapters/0930.txt",
+    "why": [
+     "sc/other: xuất hiện thêm một bát cấp ác giao (xích hỏa giao) cùng vây đánh tổ tu sĩ",
+     "ev: Đại hán áo vàng đối đầu lam giao bát cấp"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00063",
+  "name": "Hàn Ly",
+  "kind": "character",
+  "aliases": [
+   "Hàn Ly Thượng Nhân",
+   "Hàn Ly thượng nhân",
+   "Hàn Ly sư huynh",
+   "Hàn Ly đạo hữu",
+   "Sư đạo hữu",
+   "Sư mỗ",
+   "đại trưởng lão"
+  ],
+  "chapters": [
+   {
+    "seq": 1054,
+    "file": "data/chapters/1054.txt",
+    "why": [
+     "sc/other: trẻ lại như tráng hán ba mươi tuổi",
+     "look: sau đột phá: giữa mi có ấn ký hoa sen"
+    ]
+   },
+   {
+    "seq": 1056,
+    "file": "data/chapters/1056.txt",
+    "why": [
+     "sc/status: Nguyên Anh rời thể, dung hợp hàn diễm thành hoa bao rồi nhập lại đầu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00487",
+  "name": "cung chủ Tiểu Cực Cung",
+  "kind": "character",
+  "aliases": [
+   "mỹ phụ họ Liễu",
+   "trung niên mỹ phụ",
+   "Liễu sư tỷ",
+   "cung chủ",
+   "mỹ phụ",
+   "Quan Phụ"
+  ],
+  "chapters": [
+   {
+    "seq": 1050,
+    "file": "data/chapters/1050.txt",
+    "why": [
+     "prof: Cung chủ Tiểu Cực Cung, họ Liễu; chỉ huy phòng thủ trước bầy yêu, ra lệnh sơ tán đệ tử cấp"
+    ]
+   },
+   {
+    "seq": 1056,
+    "file": "data/chapters/1056.txt",
+    "why": [
+     "sc/status: tổn hao nguyên khí sau khi đánh lui phân thân Xa lão yêu",
+     "ev: Mỹ phụ đánh lui phân thân Xa lão yêu"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00299",
+  "name": "Phệ Viêm",
+  "kind": "character",
+  "aliases": [
+   "Phệ viêm",
+   "tiểu ảnh hồng quang"
+  ],
+  "chapters": [
+   {
+    "seq": 1240,
+    "file": "data/chapters/1240.txt",
+    "why": [
+     "sc/other: bản thể là một khỏa phệ hỏa châu",
+     "ev: Phệ Viêm đoạt xá Hàn Lập",
+     "prof: Bản thể là một khỏa phệ hỏa châu; chui vào đầu Hàn Lập cắn nuốt thần niệm để chiếm thân. ["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00041",
+  "name": "Diệp Dĩnh",
+  "kind": "character",
+  "aliases": [
+   "Diệp Tiên tử",
+   "Diệp tiên tử",
+   "Diệp đạo hữu",
+   "Diệp cô nương",
+   "Dĩnh nhi",
+   "Bạch bào thiếu nữ",
+   "tiểu muội"
+  ],
+  "chapters": [
+   {
+    "seq": 1292,
+    "file": "data/chapters/1292.txt",
+    "why": [
+     "prof: Hóa Thần trung kỳ; theo Du Hồng mang Thiên Phượng Huyết Mạch; tu luyện có hư ảnh người tro"
+    ]
+   },
+   {
+    "seq": 1293,
+    "file": "data/chapters/1293.txt",
+    "why": [
+     "sc/status: mang huyết mạch Thiên Phượng, bị Du Hồng và Lý đạo hữu bàn mưu lấy huyết"
+    ]
+   },
+   {
+    "seq": 1728,
+    "file": "data/chapters/1728.txt",
+    "why": [
+     "prof: Con gái của một nữ nhân Diệp gia, có huyết mạch Thiên Phượng, tu vi Luyện Hư sơ kỳ; từng g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00634",
+  "name": "Hào mang thú",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1361,
+    "file": "data/chapters/1361.txt",
+    "why": [
+     "sc/status: bị cấm chế làm mềm xương, đặt lên cột đồng",
+     "ev: Xem Lôi thú và màn thị uy"
+    ]
+   },
+   {
+    "seq": 1362,
+    "file": "data/chapters/1362.txt",
+    "why": [
+     "sc/status: bị Lôi thú nuốt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00054",
+  "name": "Địa Huyết",
+  "kind": "character",
+  "aliases": [
+   "Huyết lão quái",
+   "huyết bào nhân",
+   "huyết lão quái",
+   "Địa Huyết lão quái",
+   "Địa Huyết đạo hữu",
+   "Huyết đạo hữu",
+   "Địa Huyết đại nhân"
+  ],
+  "chapters": [
+   {
+    "seq": 1425,
+    "file": "data/chapters/1425.txt",
+    "why": [
+     "prof: Hai gã huyết bào nhân, theo Kim Linh là hai thân đều là bản thể/hóa thân của Địa Huyết (nh"
+    ]
+   },
+   {
+    "seq": 1434,
+    "file": "data/chapters/1434.txt",
+    "why": [
+     "sc/status: phân thân lưu bên ngoài bị tiêu diệt",
+     "prof: Yêu vương mặc huyết bào, đứng trên vai tử huyết khôi lỗi; dùng huyết phù cấm chế khống chế"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00023",
+  "name": "Thiên ngoại ma giáp",
+  "kind": "item",
+  "aliases": [
+   "Thiên Ngoại Ma Giáp",
+   "Thiên Ngoại ma giáp",
+   "thiên ngoại ma giáp"
+  ],
+  "chapters": [
+   {
+    "seq": 1519,
+    "file": "data/chapters/1519.txt",
+    "why": [
+     "sc/status: hư hại nặng, uy lực chưa bằng một phần mười ban đầu"
+    ]
+   },
+   {
+    "seq": 1591,
+    "file": "data/chapters/1591.txt",
+    "why": [
+     "sc/status: hẹn nửa tháng sau Tiêm Tiêm tu bổ"
+    ]
+   },
+   {
+    "seq": 1599,
+    "file": "data/chapters/1599.txt",
+    "why": [
+     "sc/other: đã sửa, đựng trong bình ngọc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00570",
+  "name": "Liễu Thanh",
+  "kind": "character",
+  "aliases": [
+   "Liễu di",
+   "Thiên Linh tiên tử",
+   "Liễu tiên tử",
+   "thiếu phụ"
+  ],
+  "chapters": [
+   {
+    "seq": 1727,
+    "file": "data/chapters/1727.txt",
+    "why": [
+     "sc/status: bản thể bế quan tu luyện bí thuật, chưa xuất quan",
+     "prof: Hợp Thể trung kỳ, đệ nhị khôi lỗi thuật Nhân tộc, đến bằng Khôi Lỗi Hóa Thân; bản thể bế q"
+    ]
+   },
+   {
+    "seq": 1730,
+    "file": "data/chapters/1730.txt",
+    "why": [
+     "prof: Đã gia nhập Diệp gia; lúc này chỉ là khôi lỗi hóa thân, bản thể không ở đây; được Thiên Di"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00065",
+  "name": "Tử Ngôn đỉnh",
+  "kind": "item",
+  "aliases": [
+   "Tử Ngôn Đỉnh",
+   "Tử ngôn đỉnh"
+  ],
+  "chapters": [
+   {
+    "seq": 1921,
+    "file": "data/chapters/1921.txt",
+    "why": [
+     "sc/owner: Huyết Quang thánh tổ"
+    ]
+   },
+   {
+    "seq": 1929,
+    "file": "data/chapters/1929.txt",
+    "why": [
+     "sc/status: bị phong ấn trong hộp ngọc, linh tính bị dán phù văn áp chế"
+    ]
+   },
+   {
+    "seq": 2084,
+    "file": "data/chapters/2084.txt",
+    "why": [
+     "sc/status: vỡ nát"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00106",
+  "name": "Niết Bàn",
+  "kind": "character",
+  "aliases": [
+   "Niết Bàn Thánh Tổ",
+   "Niết Bàn đại nhân",
+   "Niết Bàn đạo hữu",
+   "Niết Bàn Thánh tổ",
+   "lão gia hỏa Niết Bàn",
+   "thanh niên mặc chiến giáp trong suốt"
+  ],
+  "chapters": [
+   {
+    "seq": 2095,
+    "file": "data/chapters/2095.txt",
+    "why": [
+     "sc/status: bản thể ngủ say",
+     "prof: Thủy Tổ Thánh tộc, kích phát biến thân tam niết đánh lùi thứ trong Thủy Ấn chi địa, bị thư"
+    ]
+   },
+   {
+    "seq": 2100,
+    "file": "data/chapters/2100.txt",
+    "why": [
+     "prof: Một trong Tam Đại Thủy Tổ Ma giới, tu Niết Bàn Thánh thể đến Đại Thừa, bản thể đang ngủ sa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00025",
+  "name": "Hoàng Kim Cự Giải",
+  "kind": "character",
+  "aliases": [
+   "Giải Đạo Nhân",
+   "Giải đạo nhân",
+   "Giải huynh",
+   "Giải đạo hữu",
+   "Giải tiền bối",
+   "Hoàng Kim Thánh Giải",
+   "Hoàng Kim Giải"
+  ],
+  "chapters": [
+   {
+    "seq": 2134,
+    "file": "data/chapters/2134.txt",
+    "why": [
+     "prof: Đồng hành của Hàn Lập, bản thể là con cua vàng khổng lồ, có bí thuật phá cấm chế, tu vi gố"
+    ]
+   },
+   {
+    "seq": 2139,
+    "file": "data/chapters/2139.txt",
+    "why": [
+     "sc/status: hiện nguyên hình Hoàng Kim Cự Giải"
+    ]
+   },
+   {
+    "seq": 2159,
+    "file": "data/chapters/2159.txt",
+    "why": [
+     "prof: Đồng bạn của Hàn Lập, bản thể là Hoàng Kim Cự Giải (Thánh Giải ở Ma Nguyên Hải), Ngụy Tiên"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00043",
+  "name": "Bạch Quả Nhi",
+  "kind": "character",
+  "aliases": [
+   "Bạch Quả nhi",
+   "Quả Nhi",
+   "Bạch sư muội",
+   "Ngân Hạnh Nhi",
+   "Quá Nhi",
+   "tiểu nha đầu",
+   "nữ đồng"
+  ],
+  "chapters": [
+   {
+    "seq": 1773,
+    "file": "data/chapters/1773.txt",
+    "why": [
+     "ev: Hàn Lập tu luyện tầng bảy Vạn Độc Hỗn Nguyên Thân"
+    ]
+   },
+   {
+    "seq": 2191,
+    "file": "data/chapters/2191.txt",
+    "why": [
+     "prof: Đệ tử nhỏ của Hàn Lập, đã luyện thành Băng Tủy thân, đang du lịch bên ngoài; Hàn Lập ra lệ"
+    ]
+   },
+   {
+    "seq": 2252,
+    "file": "data/chapters/2252.txt",
+    "why": [
+     "sc/location: khu hoang dã"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00093",
+  "name": "Lục Dực",
+  "kind": "character",
+  "aliases": [
+   "Lục Dực Sương Công",
+   "Sương Công",
+   "Lục Dực đạo hữu",
+   "gã thanh niên áo trắng",
+   "Lục Dực ngô công"
+  ],
+  "chapters": [
+   {
+    "seq": 2365,
+    "file": "data/chapters/2365.txt",
+    "why": [
+     "sc/location: chạy trốn khỏi thanh niên áo đen",
+     "prof: Linh thú sương công, ngụy trang thành thanh niên; có huyết mạch Chân Linh băng biến dị, mạ"
+    ]
+   },
+   {
+    "seq": 2389,
+    "file": "data/chapters/2389.txt",
+    "why": [
+     "prof: Bản thể Lục Dực ngô công, tu vi Đại Thừa, thanh niên áo trắng, cố nhân của Hàn Lập; có Kim"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00627",
+  "name": "Hung Tư Vương",
+  "kind": "character",
+  "aliases": [
+   "Hung Ti Vương",
+   "Ác Ma Hung Tư Vương",
+   "Hung Ty Vương"
+  ],
+  "chapters": [
+   {
+    "seq": 2371,
+    "file": "data/chapters/2371.txt",
+    "why": [
+     "ev: Hàn Lập đại chiến Hung Tư Vương",
+     "prof: Một trong Thập Vương Âm Ty, hóa cự nhân, có nguyên thần thứ hai, bị Hàn Lập chém chết; bản"
+    ]
+   },
+   {
+    "seq": 2373,
+    "file": "data/chapters/2373.txt",
+    "why": [
+     "sc/status: chết, tinh hồn tan vỡ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00071",
+  "name": "Minh Tôn",
+  "kind": "character",
+  "aliases": [
+   "Minh tôn",
+   "Minh huynh",
+   "Minh đạo hữu",
+   "hồng phát lão giả",
+   "Tổng chấp sự đại nhân",
+   "Minh đại trưởng lão",
+   "Minh đại nhân"
+  ],
+  "chapters": [
+   {
+    "seq": 2412,
+    "file": "data/chapters/2412.txt",
+    "why": [
+     "ev: Mã Lương đại chiến liên minh Đại Thừa"
+    ]
+   },
+   {
+    "seq": 2423,
+    "file": "data/chapters/2423.txt",
+    "why": [
+     "sc/status: trọng thương (phân hồn bị cắn trả)",
+     "prof: Cường giả Đại thừa, nguyên Tổng chấp sự của Thương Minh; bản thể xuất hiện sau khi phân th"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00086",
+  "name": "Ngân Sí Dạ Xoa",
+  "kind": "character",
+  "aliases": [
+   "Ngân Sí dạ xoa",
+   "Ngân sí quỷ dạ xoa",
+   "Ngân Sí Quỷ Dạ Xoa",
+   "Ngân Sí Luyện Thi",
+   "ngân sí dạ xoa",
+   "nhị yêu (cùng Sư Cầm thú)",
+   "Ngân Sí quỷ dạ xoa"
+  ],
+  "chapters": [
+   {
+    "seq": 952,
+    "file": "data/chapters/0952.txt",
+    "why": [
+     "look: hình thái mới phủ vảy vàng nhạt",
+     "look: hình thái mới đồng tử vàng nhạt"
+    ]
+   },
+   {
+    "seq": 1015,
+    "file": "data/chapters/1015.txt",
+    "why": [
+     "ev: Nhị yêu bị ma vật cuốn lấy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00144",
+  "name": "Kim Giao Vương",
+  "kind": "character",
+  "aliases": [
+   "Kim huynh",
+   "Bổn vương",
+   "Giao Long yêu tu",
+   "Kim lão yêu",
+   "Kim đạo hữu",
+   "kim bào đại hán",
+   "kim giao vương"
+  ],
+  "chapters": [
+   {
+    "seq": 1193,
+    "file": "data/chapters/1193.txt",
+    "why": [
+     "look: hoá hình khôi ngô",
+     "look: mặc kim bào",
+     "look: mặt uy nghiêm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00204",
+  "name": "Phong Nhạc",
+  "kind": "character",
+  "aliases": [
+   "lam bào nhân",
+   "Phong tiên sư",
+   "Phong mỗ",
+   "Phong đạo hữu",
+   "Phùng đạo hữu"
+  ],
+  "chapters": [
+   {
+    "seq": 852,
+    "file": "data/chapters/0852.txt",
+    "why": [
+     "look: sau trúng độc: mặt đen môi tím",
+     "look: tóc bạc dần",
+     "prof: Trúc cơ kỳ, trưởng tử Phùng gia, đã đoạt xá một lần, trốn vào bộ lạc Đột Ngột; trúng Khổ đ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00302",
+  "name": "Diệp Sở",
+  "kind": "character",
+  "aliases": [
+   "Sở tỷ tỷ",
+   "Sở tiên tử",
+   "nữ tử da xanh",
+   "nữ tử áo trắng Diệp Sở",
+   "Diệp tiền bối"
+  ],
+  "chapters": [
+   {
+    "seq": 1313,
+    "file": "data/chapters/1313.txt",
+    "why": [
+     "look: sau hồi phục: da trắng như ngọc",
+     "look: sau hồi phục: như mười tám tuổi",
+     "look: sau hồi phục: mắt phượng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c01052",
+  "name": "Tiêu Sá",
+  "kind": "character",
+  "aliases": [
+   "Huyền Cốt thượng nhân",
+   "Huyền Cốt lão tổ",
+   "quái ảnh",
+   "bóng xanh",
+   "bổn thánh tổ"
+  ],
+  "chapters": [
+   {
+    "seq": 418,
+    "file": "data/chapters/0418.txt",
+    "why": [
+     "look: nhập xác Khúc Hồn thành thiếu niên",
+     "prof: Sư phụ của Cực Âm lão tổ, bị nhốt nhiều năm trong động phủ, đoạt xác Khúc Hồn rồi rời đi v"
+    ]
+   },
+   {
+    "seq": 419,
+    "file": "data/chapters/0419.txt",
+    "why": [
+     "ev: Tiêu Sá đoạt xá Khúc Hồn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00005",
+  "name": "Đại Diễn Thần Quân",
+  "kind": "character",
+  "aliases": [
+   "Đại Diễn thần quân",
+   "Đại diễn Thần Quân",
+   "tiền bối",
+   "lão phu",
+   "Đại Diễn tiền bối",
+   "lão quái vật",
+   "Bổn thần quân"
+  ],
+  "chapters": [
+   {
+    "seq": 931,
+    "file": "data/chapters/0931.txt",
+    "why": [
+     "prof: Vốn tu vi Nguyên Anh hậu kỳ, bị nhốt trong khôi lỗi do dùng ký thần thuật, ở trong ống trú"
+    ]
+   },
+   {
+    "seq": 932,
+    "file": "data/chapters/0932.txt",
+    "why": [
+     "ev: Luyện chế khôi lỗi của Đại Diễn thần quân"
+    ]
+   },
+   {
+    "seq": 933,
+    "file": "data/chapters/0933.txt",
+    "why": [
+     "ev: Đại Diễn thần quân liệt hồn dung hợp khôi lỗi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00039",
+  "name": "Thiên Nguyên Thánh Hoàng",
+  "kind": "character",
+  "aliases": [
+   "Thiên Nguyên Thánh hoàng",
+   "Thiên Nguyên thánh hoàng",
+   "Thánh Hoàng",
+   "Thánh hoàng",
+   "bổn hoàng",
+   "Thiên Nguyên",
+   "Nho Hoàng"
+  ],
+  "chapters": [
+   {
+    "seq": 1294,
+    "file": "data/chapters/1294.txt",
+    "why": [
+     "ev: Lật tẩy Tử Ảnh đoạt xá Lôi La Chân Nhân",
+     "prof: Bậc đại danh trong Nhân Tộc, chủ nhân Thiên Nguyên Cảnh; tu luyện thành đệ nhất thần thông"
+    ]
+   },
+   {
+    "seq": 1717,
+    "file": "data/chapters/1717.txt",
+    "why": [
+     "ev: Xa giá Thiên Nguyên Thánh Hoàng xuất hiện"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00320",
+  "name": "Hứa Giao",
+  "kind": "character",
+  "aliases": [
+   "Hứa tộc trưởng",
+   "Bạch y nam tử",
+   "gia phụ"
+  ],
+  "chapters": [
+   {
+    "seq": 1704,
+    "file": "data/chapters/1704.txt",
+    "why": [
+     "ev: Hứa gia nghênh đón Hàn Lập"
+    ]
+   },
+   {
+    "seq": 1706,
+    "file": "data/chapters/1706.txt",
+    "why": [
+     "ev: Nghi thức hồi sinh huyết hồn Băng Phách (huyết quang, trăng đỏ)"
+    ]
+   },
+   {
+    "seq": 1711,
+    "file": "data/chapters/1711.txt",
+    "why": [
+     "ev: Hàn Lập trả Hư Thiên đỉnh cho Huyết Linh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00044",
+  "name": "Lục Cực",
+  "kind": "character",
+  "aliases": [
+   "Lục Cực Thánh Tổ",
+   "Lục Cực tỷ tỷ",
+   "nữ giáp sĩ",
+   "cung trang nữ tử",
+   "hắc giáp nữ tử",
+   "Lục Cực thánh tổ",
+   "Lục cực"
+  ],
+  "chapters": [
+   {
+    "seq": 1949,
+    "file": "data/chapters/1949.txt",
+    "why": [
+     "prof: Thánh tổ Ma tộc; phân thân tỉnh dậy trong thân Nguyên Sát rồi nhập hắc quan, có hai phần t"
+    ]
+   },
+   {
+    "seq": 1953,
+    "file": "data/chapters/1953.txt",
+    "why": [
+     "ev: Bảo Hoa đại chiến hóa thân Nguyên Sát và Huyết Quang"
+    ]
+   },
+   {
+    "seq": 2129,
+    "file": "data/chapters/2129.txt",
+    "why": [
+     "prof: Thủy Tổ Ma giới, sư phụ của Tử Linh; ở đây xuất hiện qua hóa thân thiếu nữ trẻ trung, bản "
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00166",
+  "name": "Đề Hồn",
+  "kind": "character",
+  "aliases": [
+   "Đề Hồn Thú",
+   "hắc bào Hàn Lập",
+   "tiểu hầu",
+   "\"Hàn Lập\" thanh bào",
+   "Hắc Tiểu Hầu",
+   "đề hồn",
+   "Đề Hồn thú"
+  ],
+  "chapters": [
+   {
+    "seq": 1462,
+    "file": "data/chapters/1462.txt",
+    "why": [
+     "prof: Phân thân của Hàn Lập, biến thành 'Hàn Lập' áo thanh bào tiếp tứ yêu, thật thân là tiểu hầ"
+    ]
+   },
+   {
+    "seq": 1478,
+    "file": "data/chapters/1478.txt",
+    "why": [
+     "prof: Linh thú dạng tiểu hầu đen của Hàn Lập, có thể hóa thành Hàn Lập giống hệt, gọi Hàn Lập là"
+    ]
+   },
+   {
+    "seq": 1789,
+    "file": "data/chapters/1789.txt",
+    "why": [
+     "prof: Linh thú của Hàn Lập, thức tỉnh sau khi thôn phệ thiên lôi, bị sức mạnh Chân Tiên Giới kéo"
+    ]
+   }
+  ]
+ }
+]

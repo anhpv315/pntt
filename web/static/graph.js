@@ -8,6 +8,7 @@ const fmt = n => n.toLocaleString('vi-VN');
 let D;
 try {
   const res = await fetch('/api/quan-he.json', { credentials: 'same-origin' });
+  if (res.status === 428) throw new Error('chưa chọn mốc "đã đọc đến chương"; chọn mốc ở hộp thoại rồi tải lại');
   if (!res.ok) throw new Error('HTTP ' + res.status);
   const rd = res.body.getReader(), parts = [];
   let got = 0;
@@ -95,6 +96,36 @@ function around(c, cut) {
   return [...(nbr.get(c) || [])].map(x => { const r = relAt(c, x, cut); return r && { x, r, w: weight(x, r) }; }).filter(Boolean);
 }
 const latest = (rows, cut) => { let v = null; for (const r of rows || []) { if (r[0] > cut) break; v = r; } return v; };
+// Ngoại hình tổng hợp tới mốc cắt (cùng luật web/db.py::look_compose, B12): mỗi khía cạnh lấy mệnh đề
+// thường trực mới nhất (bỏ trùng, tối đa LOOK_CAP), có biến đổi lâu dài thì bỏ phần trước; tạm thời đếm riêng.
+const LOOK_ASPECTS = ['dang', 'mat', 'da', 'mat2', 'toc', 'y', 'khi', 'than', 'khac'];
+const LOOK_CAP = { dang: 2, mat: 2, da: 1, mat2: 1, toc: 1, y: 2, khi: 2, than: 4, khac: 2 };
+const lookKey = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[\s.]+$/, '').trim().replace(/^mac /, '');
+function lookCompose(rows, cut) {
+  const xs0 = (rows || []).filter(r => r[0] <= cut);
+  const groups = [];
+  for (const a of LOOK_ASPECTS) {
+    let xs = xs0.filter(r => r[1] === a && r[2] !== 'temp');
+    if (!xs.length) continue;
+    const chg = xs.filter(r => r[2] === 'change').map(r => r[0]);
+    if (chg.length) { const c = Math.max(...chg); xs = xs.filter(r => r[0] >= c); }
+    const pick = [], seen = new Set();
+    for (let i = xs.length - 1; i >= 0 && pick.length < LOOK_CAP[a]; i--) {
+      const k = lookKey(xs[i][3]);
+      if (!seen.has(k)) { seen.add(k); pick.push(xs[i]); }
+    }
+    groups.push(pick.sort((x, y) => x[0] - y[0]));
+  }
+  const nTemp = new Set(xs0.filter(r => r[2] === 'temp').map(r => lookKey(r[3]))).size;
+  if (!groups.length) return null;
+  const html = groups.map((g, gi) => g.map((x, i) => {
+    let t = esc(x[3]);
+    if (!gi && !i) t = t.charAt(0).toUpperCase() + t.slice(1);
+    const tail = i === g.length - 1 || g[i + 1][0] !== x[0] ? ` <span class="lk-ch">(ch.&nbsp;${fmt(x[0])})</span>` : '';
+    return t + tail;
+  }).join(', ')).join('; ') + '.';
+  return nTemp ? html + ` <span class="muted">· ${nTemp} dạng biến hình/cải trang</span>` : html;
+}
 const hlRealm = ch => { const v = latest(D.hl_realms, ch); return v ? v[1] : 'Phàm nhân'; };
 
 /* ---------- kế hoạch cuộn ---------- */
@@ -336,12 +367,12 @@ function renderTimeline() {
 /* ---------- cột phải: chi tiết đối tượng ở giữa ---------- */
 function renderDetail(swap) {
   const id = view.center, p = P[id] || { n: id }, cut = view.cut;
-  const rl = latest(p.rl, cut), af = latest(p.af, cut), pr = latest(p.p, cut), lk = latest(p.lk, cut);
+  const rl = latest(p.rl, cut), af = latest(p.af, cut), pr = latest(p.p, cut), lk = lookCompose(p.lk, cut);
   const facts = [
     rl && ['Cảnh giới', rl[1] + (rl[2] && rl[2] !== rl[1] ? ' · ' + rl[2] : '') + ` (ch. ${fmt(rl[0])})`],
     af && ['Thân phận, thế lực', af[1] + ` (ch. ${fmt(af[0])})`],
     pr && ['Mô tả', pr[1]],
-    ['Ngoại hình', lk ? lk[1] + ` (ch. ${fmt(lk[0])})` : 'Không có mô tả'],
+    ['Ngoại hình', lk || 'Không có mô tả', true],
     ['Xuất hiện', `lần đầu ch. ${fmt(p.f)}` + [p.g, p.r].filter(Boolean).map(v => ' · ' + v).join('')]
   ].filter(Boolean);
   const inGraph = new Set(view.items.map(o => o.x));
@@ -358,7 +389,7 @@ function renderDetail(swap) {
   detail.innerHTML = `${trail.length > 1 ? `<div class="crumbs">${crumbs}</div><button class="reset" data-reset="1">Về Hàn Lập</button>` : ''}
 <div><h2>${esc(p.n)}</h2><a class="open" href="/nhan-vat/${encodeURIComponent(id)}">Mở trang nhân vật →</a>${p.a && p.a.length ? `<div class="al">Còn gọi: ${p.a.map(esc).join(', ')}</div>` : ''}</div>
 ${p.d && p.d <= cut ? `<div class="dead">Đã chết ở ch. ${fmt(p.d)}${p.dn ? ': ' + esc(p.dn) : ''}</div>` : ''}
-<div class="kv">${facts.map(f => `<div><small>${f[0]}</small><p>${esc(f[1])}</p></div>`).join('')}</div>
+<div class="kv">${facts.map(f => `<div><small>${f[0]}</small><p>${f[2] ? f[1] : esc(f[1])}</p></div>`).join('')}</div>
 <div class="kv"><div><small>Quan hệ · ${view.all.length} người</small><p class="muted">${esc(view.note)}. Viền màu: đang có trên đồ thị. Bấm tên để đưa vào giữa.</p></div></div>
 ${groups || '<p class="muted">Chưa có quan hệ nào tới chương này.</p>'}`;
   detail.scrollTop = keepTop;

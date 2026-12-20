@@ -1,0 +1,1288 @@
+[
+ {
+  "id": "x00094",
+  "name": "Già Luân Chiến Ma",
+  "kind": "creature",
+  "aliases": [
+   "Già Luân chiến ma"
+  ],
+  "chapters": [
+   {
+    "seq": 1910,
+    "file": "data/chapters/1910.txt",
+    "why": [
+     "sc/other: hiện nguyên hình công thành, phá quang tráo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00930",
+  "name": "khôi lỗi trong suốt Hợp Thể",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1913,
+    "file": "data/chapters/1913.txt",
+    "why": [
+     "sc/status: bị chém nát"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00061",
+  "name": "Giáp Nguyên Phù",
+  "kind": "item",
+  "aliases": [
+   "Giáp Nguyên phù",
+   "Giáp nguyên phù"
+  ],
+  "chapters": [
+   {
+    "seq": 1919,
+    "file": "data/chapters/1919.txt",
+    "why": [
+     "sc/status: giáp sĩ vàng hóa ra bị Thải Quang tháp thu và vỡ tan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00130",
+  "name": "Vạn Kiếm Đồ",
+  "kind": "item",
+  "aliases": [
+   "Vạn kiếm đồ"
+  ],
+  "chapters": [
+   {
+    "seq": 1929,
+    "file": "data/chapters/1929.txt",
+    "why": [
+     "sc/status: bị hỏng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00602",
+  "name": "Thải Quang tháp",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1928,
+    "file": "data/chapters/1928.txt",
+    "why": [
+     "sc/status: mất một ít linh tính, không dùng được không gian thần thông"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00158",
+  "name": "Cửu Cung Thiên Kiền phù",
+  "kind": "item",
+  "aliases": [
+   "Cửu Cung Thiên Kiền Phù",
+   "Cửu cung thiên kiền phù"
+  ],
+  "chapters": [
+   {
+    "seq": 1928,
+    "file": "data/chapters/1928.txt",
+    "why": [
+     "sc/status: vỡ tan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02933",
+  "name": "cự hoa vàng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1935,
+    "file": "data/chapters/1935.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02941",
+  "name": "chuông bạc nhỏ",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1939,
+    "file": "data/chapters/1939.txt",
+    "why": [
+     "sc/status: bị đánh hỏng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00946",
+  "name": "huyết quang tinh vệ",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1944,
+    "file": "data/chapters/1944.txt",
+    "why": [
+     "sc/status: bị Phệ Kim trùng nuốt chết"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02982",
+  "name": "chiến giáp màu xám trắng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1971,
+    "file": "data/chapters/1971.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02981",
+  "name": "ngọc thư",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1974,
+    "file": "data/chapters/1974.txt",
+    "why": [
+     "sc/status: chi chít vết nứt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02989",
+  "name": "tấm khiên trong suốt",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1975,
+    "file": "data/chapters/1975.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02988",
+  "name": "hai cây bút lớn vàng bạc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1974,
+    "file": "data/chapters/1974.txt",
+    "why": [
+     "sc/status: mất không ít linh tính, linh quang ảm đạm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i02997",
+  "name": "bản mạng hồn bài của Thanh Long",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1978,
+    "file": "data/chapters/1978.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00587",
+  "name": "Hung",
+  "kind": "character",
+  "aliases": [
+   "Hung huynh",
+   "Hung mỗ",
+   "đại hán họ Hung",
+   "đệ nhất ma tôn",
+   "nam tử họ Hung",
+   "Ma tộc đại hán"
+  ],
+  "chapters": [
+   {
+    "seq": 1987,
+    "file": "data/chapters/1987.txt",
+    "why": [
+     "sc/location: thú xa trong đại quân Ma tộc ngoài Thiên Uyên Thành"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03031",
+  "name": "khô lâu huyết sắc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 1997,
+    "file": "data/chapters/1997.txt",
+    "why": [
+     "sc/status: tự bạo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03068",
+  "name": "Tích Huyết Phục Linh Hoa",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2015,
+    "file": "data/chapters/2015.txt",
+    "why": [
+     "sc/status: bị đóng băng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03067",
+  "name": "Huyễn Quang Thiên Tinh Tháp",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2015,
+    "file": "data/chapters/2015.txt",
+    "why": [
+     "sc/other: băng phong cao mấy ngàn trượng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00315",
+  "name": "tinh thạch đen (bản đồ)",
+  "kind": "item",
+  "aliases": [
+   "tinh thạch đen",
+   "tinh thạch đen (pháp trận truyền tống)"
+  ],
+  "chapters": [
+   {
+    "seq": 2017,
+    "file": "data/chapters/2017.txt",
+    "why": [
+     "sc/status: pháp trận nổ tung, truyền tống hỏng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03108",
+  "name": "Thánh Chuyên thứ tư",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2029,
+    "file": "data/chapters/2029.txt",
+    "why": [
+     "sc/status: nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03239",
+  "name": "chuông bạc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2086,
+    "file": "data/chapters/2086.txt",
+    "why": [
+     "sc/status: nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00329",
+  "name": "Ngụy Tiên Khôi Lỗi",
+  "kind": "item",
+  "aliases": [
+   "ngụy tiên khôi lỗi"
+  ],
+  "chapters": [
+   {
+    "seq": 2088,
+    "file": "data/chapters/2088.txt",
+    "why": [
+     "sc/status: bị hủy sau tự bạo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00221",
+  "name": "ma giáp",
+  "kind": "item",
+  "aliases": [
+   "Ma giáp"
+  ],
+  "chapters": [
+   {
+    "seq": 2088,
+    "file": "data/chapters/2088.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00057",
+  "name": "Hắc Ngạc",
+  "kind": "character",
+  "aliases": [
+   "Hắc ngạc",
+   "hắc giáp đại hán",
+   "Hắc Uyên ngạc",
+   "đầu ma ngạc",
+   "đại hán xấu xí",
+   "tiểu ma ngạc",
+   "hắc bào đại hán xấu xí"
+  ],
+  "chapters": [
+   {
+    "seq": 2105,
+    "file": "data/chapters/2105.txt",
+    "why": [
+     "sc/other: có huyết mạch ấn ký trên Tam Thủ Ma Giao"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03279",
+  "name": "Huyền Thiên Thánh Thụ",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2107,
+    "file": "data/chapters/2107.txt",
+    "why": [
+     "sc/other: dung hợp làm một thể với Bảo Hoa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00614",
+  "name": "Chấn Nguyên Giản",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2130,
+    "file": "data/chapters/2130.txt",
+    "why": [
+     "sc/status: tự bạo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00081",
+  "name": "phi xa",
+  "kind": "item",
+  "aliases": [
+   "Phi Xa",
+   "Phi xa"
+  ],
+  "chapters": [
+   {
+    "seq": 2137,
+    "file": "data/chapters/2137.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x01052",
+  "name": "Tinh Tượng Thú",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2139,
+    "file": "data/chapters/2139.txt",
+    "why": [
+     "sc/status: chết (có thể hồi sinh)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03325",
+  "name": "Lệnh bài vàng bạc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2134,
+    "file": "data/chapters/2134.txt",
+    "why": [
+     "sc/status: hóa quang cầu rồi nổ tung phá cấm chế"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03327",
+  "name": "Bàn tay xương trắng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2136,
+    "file": "data/chapters/2136.txt",
+    "why": [
+     "sc/status: vỡ ra"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00628",
+  "name": "Hai tòa cực sơn",
+  "kind": "item",
+  "aliases": [
+   "hai tòa cực sơn"
+  ],
+  "chapters": [
+   {
+    "seq": 2138,
+    "file": "data/chapters/2138.txt",
+    "why": [
+     "sc/status: bị đóng chặt trong lớp băng lam của Nguyên Sát"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03340",
+  "name": "thánh thụ của Mộc tộc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2144,
+    "file": "data/chapters/2144.txt",
+    "why": [
+     "sc/location: thành Mộc Miên"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03350",
+  "name": "gương đồng của Ma tôn",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2154,
+    "file": "data/chapters/2154.txt",
+    "why": [
+     "sc/status: bị kích nổ vỡ nát"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03371",
+  "name": "Thánh thụ",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2164,
+    "file": "data/chapters/2164.txt",
+    "why": [
+     "sc/status: bị hủy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03372",
+  "name": "Mộc Giới Tuyệt Trận",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2164,
+    "file": "data/chapters/2164.txt",
+    "why": [
+     "sc/status: quyết định tự bạo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03388",
+  "name": "quả cầu màu đen",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2174,
+    "file": "data/chapters/2174.txt",
+    "why": [
+     "sc/status: vỡ ra, thả Phệ Kim Trùng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00632",
+  "name": "Lạc Tinh Phiên",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2216,
+    "file": "data/chapters/2216.txt",
+    "why": [
+     "sc/status: linh tính tổn hao rất lớn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03459",
+  "name": "Thái Ất Bạch Kim",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2221,
+    "file": "data/chapters/2221.txt",
+    "why": [
+     "sc/owner: mảnh vỡ lưu lại, Hàn Lập cầm xem"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03460",
+  "name": "mảnh kiếm gãy Thái Ất Bạch Kim",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2221,
+    "file": "data/chapters/2221.txt",
+    "why": [
+     "sc/owner: Hàn Lập"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03465",
+  "name": "Phượng Linh Bảo Bàn",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2225,
+    "file": "data/chapters/2225.txt",
+    "why": [
+     "sc/status: của Bảo Hoa bị Minh Trùng Mẫu đánh vỡ vòng sáng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03474",
+  "name": "đoản thương đen",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2230,
+    "file": "data/chapters/2230.txt",
+    "why": [
+     "sc/status: bị phá hỏng, đầy vết rạn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00633",
+  "name": "Vạn Thú Bài",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2230,
+    "file": "data/chapters/2230.txt",
+    "why": [
+     "sc/status: vỡ nát"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03496",
+  "name": "vòng bảo vật ban cho đệ tử",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2249,
+    "file": "data/chapters/2249.txt",
+    "why": [
+     "sc/owner: Khí Linh Tử; Bạch Quả Nhi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03506",
+  "name": "quả trứng đen",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2251,
+    "file": "data/chapters/2251.txt",
+    "why": [
+     "sc/status: vỡ vỏ, nở ra Phệ Kim Trùng Vương"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03560",
+  "name": "Tinh Kiếm",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2280,
+    "file": "data/chapters/2280.txt",
+    "why": [
+     "sc/status: bốn thanh vỡ, một rơi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03570",
+  "name": "Thanh Ấn",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2282,
+    "file": "data/chapters/2282.txt",
+    "why": [
+     "sc/status: nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03563",
+  "name": "cầu huyết sắc",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2280,
+    "file": "data/chapters/2280.txt",
+    "why": [
+     "sc/status: nứt, có quái vật sắp thoát ra"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03566",
+  "name": "tấm gương vàng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2282,
+    "file": "data/chapters/2282.txt",
+    "why": [
+     "sc/status: hóa hai phần Cự Kiếm vàng, sau vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03568",
+  "name": "Tinh Thuẫn",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2283,
+    "file": "data/chapters/2283.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00340",
+  "name": "Anh Nhi",
+  "kind": "character",
+  "aliases": [
+   "Anh tiên tử",
+   "Anh đạo hữu",
+   "thiếu nữ mặc váy đỏ",
+   "thiếu chủ",
+   "cô gái mặc váy đỏ"
+  ],
+  "chapters": [
+   {
+    "seq": 2284,
+    "file": "data/chapters/2284.txt",
+    "why": [
+     "sc/other: đã dung hợp Thời Gian và Không Gian pháp tắc thành Thời Không chi lực"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00229",
+  "name": "Tử Sắc Khổng Tước",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2285,
+    "file": "data/chapters/2285.txt",
+    "why": [
+     "sc/status: bị Hỏa Điểu bạc nuốt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00261",
+  "name": "Khôi Lỗi",
+  "kind": "item",
+  "aliases": [
+   "khôi lỗi"
+  ],
+  "chapters": [
+   {
+    "seq": 2286,
+    "file": "data/chapters/2286.txt",
+    "why": [
+     "sc/status: hai cỗ bị hủy hoại"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03614",
+  "name": "ngọc bài Ngao Khiếu",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2297,
+    "file": "data/chapters/2297.txt",
+    "why": [
+     "sc/status: vỡ thành bụi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03624",
+  "name": "Kim Phong Trụ",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2303,
+    "file": "data/chapters/2303.txt",
+    "why": [
+     "sc/status: 108 cây dựng thành Kim Canh Phong Ma Trận"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00402",
+  "name": "Truyền Tấn Phù",
+  "kind": "item",
+  "aliases": [
+   "Truyền tấn phù"
+  ],
+  "chapters": [
+   {
+    "seq": 2309,
+    "file": "data/chapters/2309.txt",
+    "why": [
+     "sc/status: tự nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00162",
+  "name": "Huyền Thiên tàn bảo",
+  "kind": "item",
+  "aliases": [
+   "Huyền Thiên Tàn Bảo"
+  ],
+  "chapters": [
+   {
+    "seq": 2310,
+    "file": "data/chapters/2310.txt",
+    "why": [
+     "sc/status: nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00237",
+  "name": "Điền Phi Nhi",
+  "kind": "character",
+  "aliases": [
+   "nam tử áo đen (Điền Phi Nhi)",
+   "Điền tiên tử",
+   "nam tử áo đen",
+   "nam tử mặc hắc bào",
+   "Điền đạo hữu",
+   "Điền mỗ",
+   "Điền Tiên Tử"
+  ],
+  "chapters": [
+   {
+    "seq": 2327,
+    "file": "data/chapters/2327.txt",
+    "why": [
+     "sc/affiliation: Chân Long Tộc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x01172",
+  "name": "Huyết Mang Xà",
+  "kind": "creature",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2346,
+    "file": "data/chapters/2346.txt",
+    "why": [
+     "sc/status: bị Kim Nhi nuốt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c03493",
+  "name": "Xích Lôi lão tổ",
+  "kind": "character",
+  "aliases": [
+   "lão giả cao lớn",
+   "lão phu",
+   "bản lão tổ"
+  ],
+  "chapters": [
+   {
+    "seq": 2346,
+    "file": "data/chapters/2346.txt",
+    "why": [
+     "sc/status: bị cụt một tay (tái sinh)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03716",
+  "name": "truyền tống pháp trận hỏng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2353,
+    "file": "data/chapters/2353.txt",
+    "why": [
+     "sc/status: đang được sửa"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03719",
+  "name": "ngọc bài phù văn cấm chế",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2354,
+    "file": "data/chapters/2354.txt",
+    "why": [
+     "sc/status: nổ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03723",
+  "name": "pho tượng Thiên Đỉnh chân nhân",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2357,
+    "file": "data/chapters/2357.txt",
+    "why": [
+     "sc/status: vỡ vụn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03740",
+  "name": "Thiên Cơ Toái",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2366,
+    "file": "data/chapters/2366.txt",
+    "why": [
+     "sc/status: đĩa vỡ rồi thành bột"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00048",
+  "name": "Nguyên Từ Thần Quang",
+  "kind": "item",
+  "aliases": [
+   "Nguyên từ thần quang"
+  ],
+  "chapters": [
+   {
+    "seq": 2370,
+    "file": "data/chapters/2370.txt",
+    "why": [
+     "sc/status: bị dải lụa đen đánh vỡ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03756",
+  "name": "Quan Thiên Kính",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2379,
+    "file": "data/chapters/2379.txt",
+    "why": [
+     "sc/status: nổ tung, chỉ còn cổ kính tàn phiến"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03771",
+  "name": "đan dược của Hàn Lập",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2386,
+    "file": "data/chapters/2386.txt",
+    "why": [
+     "sc/owner: Tuyết Tùng thú (nuốt)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03832",
+  "name": "Liên Cấm Nguyên Đăng",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2416,
+    "file": "data/chapters/2416.txt",
+    "why": [
+     "sc/status: vỡ tan sau khi dùng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03829",
+  "name": "Cực Nhạc Phạm Hà Giới",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2413,
+    "file": "data/chapters/2413.txt",
+    "why": [
+     "sc/status: bị Vạn Linh Huyết Tỷ phá, tám mươi mốt tinh châu vỡ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00097",
+  "name": "bình nhỏ thần bí",
+  "kind": "item",
+  "aliases": [
+   "Chưởng Thiên Bình",
+   "Chưởng Thiên bình",
+   "Cái bình nhỏ thần bí",
+   "bình nhỏ thần bí thúc dục thảo mộc",
+   "lục bình nhỏ"
+  ],
+  "chapters": [
+   {
+    "seq": 2416,
+    "file": "data/chapters/2416.txt",
+    "why": [
+     "sc/owner: Mã Lương thu lại từ hư không sau khi tái sinh"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03843",
+  "name": "Trảm Nguyên Tiên Kiếm",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2419,
+    "file": "data/chapters/2419.txt",
+    "why": [
+     "sc/status: bị phá hủy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03838",
+  "name": "mặt kính màu xanh",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2418,
+    "file": "data/chapters/2418.txt",
+    "why": [
+     "sc/status: vỡ tung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03837",
+  "name": "Lưỡng Nghi Vi Trần Trận",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2418,
+    "file": "data/chapters/2418.txt",
+    "why": [
+     "sc/status: tự bạo, để lại thung lũng"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03840",
+  "name": "Ngụy Thiên Bình",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2418,
+    "file": "data/chapters/2418.txt",
+    "why": [
+     "sc/owner: Mã Lương"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i00650",
+  "name": "bình nhỏ phỏng chế",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2425,
+    "file": "data/chapters/2425.txt",
+    "why": [
+     "sc/status: dung nhập vào Chưởng Thiên bình"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03894",
+  "name": "kiếm gỗ xanh sẫm",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2439,
+    "file": "data/chapters/2439.txt",
+    "why": [
+     "sc/status: gãy"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "i03844",
+  "name": "gần trăm kiện bảo vật của Mã Lương",
+  "kind": "item",
+  "aliases": [],
+  "chapters": [
+   {
+    "seq": 2442,
+    "file": "data/chapters/2442.txt",
+    "why": [
+     "sc/status: tự bạo hết"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00122",
+  "name": "Oa oa",
+  "kind": "character",
+  "aliases": [
+   "Oa Oa",
+   "Thông linh khôi lỗi",
+   "bạch xà",
+   "thông linh khôi lỗi Oa Oa",
+   "bạch y nữ tử"
+  ],
+  "chapters": [
+   {
+    "seq": 1690,
+    "file": "data/chapters/1690.txt",
+    "why": [
+     "look: thêm viên châu lam trong mắt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00413",
+  "name": "Thạch Điệp",
+  "kind": "character",
+  "aliases": [
+   "Thạch tiên tử",
+   "Thạch cô nương"
+  ],
+  "chapters": [
+   {
+    "seq": 416,
+    "file": "data/chapters/0416.txt",
+    "why": [
+     "look: bị nước độc hủy dung"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c02747",
+  "name": "Huy khách khanh",
+  "kind": "character",
+  "aliases": [
+   "Huy lão đệ",
+   "hắc bào nam tử",
+   "Huy mỗ"
+  ],
+  "chapters": [
+   {
+    "seq": 1761,
+    "file": "data/chapters/1761.txt",
+    "why": [
+     "look: sẹo tím trên trán"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00536",
+  "name": "Bạch quỷ",
+  "kind": "character",
+  "aliases": [
+   "Bạch Quỷ",
+   "quỷ nữ áo trắng",
+   "quỷ nữ"
+  ],
+  "chapters": [
+   {
+    "seq": 1431,
+    "file": "data/chapters/1431.txt",
+    "why": [
+     "look: mất một cánh tay"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,258 @@
+[
+ {
+  "id": "c00011",
+  "start": "",
+  "stages": []
+ },
+ {
+  "id": "c00042",
+  "start": "Huyết hồn của Băng Phách (phong ấn)",
+  "stages": [
+   {
+    "seq": 1710,
+    "kind": "phan_than",
+    "from": "Huyết hồn phong ấn",
+    "form": "hóa thân Huyết Linh (huyết thân)",
+    "desc": "Huyết hồn của Băng Phách được Hứa gia đánh thức, ngưng tụ thành hóa thân Huyết Linh bằng huyết thân.",
+    "cause": "Huyết Hồn bí thuật, Hàn Lập trợ lực pháp lực",
+    "quote": "Khối huyết thân này vừa mới cô đọng lại",
+    "rel_name": "Băng Phách tiên tử",
+    "conf": "med"
+   },
+   {
+    "seq": 2363,
+    "kind": "dung_hop",
+    "from": "hóa thân Huyết Linh",
+    "form": "dung nhập vào Băng Phách",
+    "desc": "Huyết Phách hóa thành chùm sáng máu dung nhập vào bản thể Băng Phách, không còn bóng dáng.",
+    "cause": "Hai bên chủ động dung hợp",
+    "quote": "dung nhập luôn và trong người của Băng Phách, không còn bóng dáng nữa",
+    "rel_name": "Băng Phách tiên tử",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "i00001",
+  "start": "Thanh Trúc Phong Vân Kiếm",
+  "stages": [
+   {
+    "seq": 430,
+    "kind": "hu_hai",
+    "from": "Thanh Trúc Phong Vân Kiếm",
+    "form": "Thanh Trúc Phong Vân Kiếm (tổn linh tính)",
+    "desc": "Hai thanh kiếm bị Huyền Âm ma khí của yêu hổ làm tổn thương linh tính.",
+    "cause": "Huyền Âm ma khí",
+    "quote": "tựa hồ linh tính đã bị tổn thương nhất định",
+    "rel_name": "",
+    "conf": "med"
+   },
+   {
+    "seq": 602,
+    "kind": "khi_linh",
+    "from": "Thanh Trúc Phong Vân Kiếm",
+    "form": "Thanh Trúc Phong Vân Kiếm (khí linh Ngân Nguyệt)",
+    "desc": "Ngân Nguyệt nhập vào pháp bảo làm khí linh.",
+    "cause": "Ngân Nguyệt tự nguyện nhập vào",
+    "quote": "Thanh Trúc Phong Vân Kiếm sắp có được khí linh",
+    "rel_name": "Ngân Nguyệt",
+    "conf": "med"
+   },
+   {
+    "seq": 1033,
+    "kind": "khoi_phuc",
+    "from": "hai thanh bị Cổ Ma ma hóa",
+    "form": "Thanh Trúc Phong Vân Kiếm (sạch ma khí)",
+    "desc": "Hàn Lập tế luyện lại hai thanh bị Cổ Ma ma hóa, luyện hết ma khí, kim quang trở lại.",
+    "cause": "tế luyện ba ngày ba đêm",
+    "quote": "ma khí còn sót lại đều bị luyện hóa không còn tý gì",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   },
+   {
+    "seq": 1320,
+    "kind": "hu_hai",
+    "from": "Thanh Trúc Phong Vân Kiếm",
+    "form": "Thanh Trúc Phong Vân Kiếm (hơn chục thanh tổn linh tính)",
+    "desc": "Hơn mười thanh bị tự bạo lan tới, tổn thương linh tính.",
+    "cause": "đối thủ tự bạo",
+    "quote": "đều bị tổn thương đến linh tính",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 1327,
+    "kind": "khoi_phuc",
+    "from": "tổn linh tính",
+    "form": "Thanh Trúc Phong Vân Kiếm (đã tu bổ)",
+    "desc": "Hàn Lập luyện chế từng thanh, khôi phục linh tính.",
+    "cause": "bồi luyện",
+    "quote": "chậm rãi khôi phục linh tính của chúng nó",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 1661,
+    "kind": "hu_hai",
+    "from": "Thanh Trúc Phong Vân Kiếm",
+    "form": "Thanh Trúc Phong Vân Kiếm (vỡ vụn)",
+    "desc": "Mấy chục khẩu phi kiếm bị khí lãng của tiểu chung làm vỡ vụn thành hư ảo.",
+    "cause": "tiểu chung của kim giác thanh niên",
+    "quote": "tất cả phi kiếm liền tấc tấc vỡ vụn ra, cuối cùng biến thành hư ảo",
+    "rel_name": "",
+    "conf": "low"
+   },
+   {
+    "seq": 2281,
+    "kind": "khoi_phuc",
+    "from": "loang vết máu, hao linh tính",
+    "form": "Thanh Trúc Phong Vân Kiếm (xanh nhạt sáng ngời)",
+    "desc": "Hàn Lập tẩy sạch vết máu bằng hồ quang điện, kiếm trở lại sáng ngời.",
+    "cause": "hồ quang điện vàng",
+    "quote": "một lần nữa khôi phục lại màu sắc xanh nhạt sáng ngời",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00014",
+  "start": "",
+  "stages": [
+   {
+    "seq": 2363,
+    "kind": "dung_hop",
+    "from": "Băng Phách + hóa thân Huyết Linh",
+    "form": "Băng Phách (thu hồi hóa thân, phong ấn nửa trí nhớ)",
+    "desc": "Băng Phách thu hồi hóa thân Huyết Linh, chỉ hấp thụ tin quan trọng và phong ấn hơn nửa trí nhớ.",
+    "cause": "dung hợp",
+    "quote": "đã đem phong ấn hơn một nửa phần trí nhớ ấy lại rồi",
+    "rel_name": "Huyết Phách",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00079",
+  "start": "phân thần yêu thú bát cấp (chưa linh trí)",
+  "stages": [
+   {
+    "seq": 1121,
+    "kind": "khi_linh",
+    "from": "bản năng yêu thú",
+    "form": "phân thần có linh trí (trong Hư Thiên Đỉnh)",
+    "desc": "Bị giam trong Hư Thiên Đỉnh hơn trăm năm, linh trí tự khai mở, nhớ lại phần lớn ký ức Linh Giới.",
+    "cause": "bị giam trong Hư Thiên Đỉnh",
+    "quote": "bất giác linh trí tự khai mở, trí nhớ về Linh Giới khôi phục hơn phân nửa",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   },
+   {
+    "seq": 1151,
+    "kind": "hoa_hinh",
+    "from": "Thiên Lan thú",
+    "form": "đồng tử hình người",
+    "desc": "Sau độ lôi kiếp, thoát kén hóa thành hình người.",
+    "cause": "độ lôi kiếp hóa hình",
+    "quote": "Thiên Lan thú giờ đã hóa thành hình người",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00023",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1953,
+    "kind": "bi_huy",
+    "from": "ba hóa thân Huyết Quang",
+    "form": "hóa thân bị Bảo Hoa diệt",
+    "desc": "Ba hóa thân Huyết Quang bị Bảo Hoa truy diệt (bản thể không ở đây).",
+    "cause": "Bảo Hoa ra tay",
+    "quote": "bản thể của ngươi cũng không ở đây",
+    "rel_name": "Bảo Hoa",
+    "conf": "low"
+   }
+  ]
+ },
+ {
+  "id": "c00024",
+  "start": "trung niên ngoài ba mươi",
+  "stages": [
+   {
+    "seq": 43,
+    "kind": "bien_the",
+    "from": "trung niên",
+    "form": "lão già bảy mươi",
+    "desc": "Mặc đại phu già đi rõ rệt, như ông lão bảy mươi.",
+    "cause": "",
+    "quote": "cùng với ông lão bảy mươi hoàn toàn không có cái gì bất đồng",
+    "rel_name": "Hàn Lập",
+    "conf": "med"
+   },
+   {
+    "seq": 52,
+    "kind": "bien_the",
+    "from": "lão già",
+    "form": "mỹ nam tử ba mươi tuổi",
+    "desc": "Sau Thất quỷ phệ hồn trẻ lại thành nam tử khoảng ba mươi.",
+    "cause": "Thất quỷ phệ hồn đại pháp",
+    "quote": "chỉ khoảng ba mươi tuổi, khuôn mặt của nam tử hán đang vào hồi sung sức nhất",
+    "rel_name": "",
+    "conf": "high"
+   },
+   {
+    "seq": 56,
+    "kind": "bi_huy",
+    "from": "lão già",
+    "form": "đã chết",
+    "desc": "Mặc đại phu chết lặng lẽ.",
+    "cause": "",
+    "quote": "cứ như vậy vô thanh vô tức mà chết đi",
+    "rel_name": "Hàn Lập",
+    "conf": "high"
+   },
+   {
+    "seq": 58,
+    "kind": "bien_the",
+    "from": "mỹ nam tử ba mươi",
+    "form": "lão già (già nhanh)",
+    "desc": "Âm hồn chú phát tác, mỗi ngày già bằng một năm, nhanh thành lão già.",
+    "cause": "Âm hồn chú",
+    "quote": "nhanh chóng biến thành một lão già",
+    "rel_name": "",
+    "conf": "high"
+   }
+  ]
+ },
+ {
+  "id": "c00032",
+  "start": "",
+  "stages": [
+   {
+    "seq": 1015,
+    "kind": "doat_xa",
+    "from": "phân thân Nguyên Sát (Ma Hồn)",
+    "form": "chiếm thân ngân lang, ma hóa",
+    "desc": "Phân thân Cổ Ma thánh tổ chiếm thân cự lang bạc, bộ lông hóa đen.",
+    "cause": "ma hóa thân thể",
+    "quote": "trừ bỏ ngoài phần đầu Ngân Lang, các bộ vị khác đều hóa thành mầu đen nhánh",
+    "rel_name": "Ngân Nguyệt",
+    "conf": "low"
+   },
+   {
+    "seq": 1021,
+    "kind": "bi_huy",
+    "from": "thần niệm bản thể giáng xuống",
+    "form": "tan biến",
+    "desc": "Thần niệm Nguyên Sát mất thân thể chứa đựng, biến mất hoàn toàn.",
+    "cause": "Linh Lung phá trận, đánh vỡ thân tinh hóa",
+    "quote": "trong nháy mắt hoàn toàn biến mất khỏi thế gian này",
+    "rel_name": "Linh Lung",
+    "conf": "high"
+   }
+  ]
+ }
+]

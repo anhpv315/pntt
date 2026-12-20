@@ -1,0 +1,31 @@
+{
+ "_doc": "Sửa tay kết quả B13 sau khi đối chiếu văn bản. drop: bỏ giai đoạn (id, seq, kind). add: thêm giai đoạn (cùng khoá như result).",
+ "drop": [
+  {
+   "id": "c00001",
+   "seq": 1240,
+   "kind": "doat_xa",
+   "why": "Phệ Viêm chui vào người Hàn Lập nhưng bị Thái Âm Chân Hỏa nuốt (seq 1243 'Thái Nhất hoá Thanh Phù'); Hàn Lập chỉ giả bị đoạt xá"
+  },
+  {
+   "id": "c00299",
+   "seq": 1240,
+   "kind": "doat_xa",
+   "why": "Đoạt xá thất bại: Phệ Viêm bị Thái Âm Chân Hỏa trong người Hàn Lập nuốt (seq 1243)"
+  }
+ ],
+ "add": [
+  {
+   "id": "c00299",
+   "seq": 1243,
+   "kind": "bi_huy",
+   "from": "Phệ Viêm (Linh tướng, hỏa giao)",
+   "form": "Bị Thái Âm Chân Hỏa nuốt trọn",
+   "desc": "Phệ Viêm chui vào cơ thể Hàn Lập định thôn phệ thần niệm, bị Hàn Lập dùng thần niệm trói buộc rồi để Thái Âm Chân Hỏa nuốt sạch; Hàn Lập giả làm Phệ Viêm.",
+   "cause": "Định đoạt xá Hàn Lập",
+   "quote": "Hàn Lập thúc giục thần niệm mạnh mẽ trói buộc hắn, sau đó để cho Thái Âm Chân Hỏa nuốt trọn",
+   "rel_name": "Hàn Lập",
+   "conf": "high"
+  }
+ ]
+}

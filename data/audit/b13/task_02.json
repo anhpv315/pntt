@@ -1,0 +1,597 @@
+[
+ {
+  "id": "c00002",
+  "name": "Ngân Nguyệt",
+  "kind": "character",
+  "aliases": [
+   "Linh Lung",
+   "Linh Lung Yêu Phi",
+   "Linh Lung tiên tử",
+   "Lung Linh tiên tử",
+   "Lung nhi",
+   "tiểu hồ",
+   "bạch hồ"
+  ],
+  "chapters": [
+   {
+    "seq": 597,
+    "file": "data/chapters/0597.txt",
+    "why": [
+     "sc/status: hợp thể thành Ngân lang cự lang hiện hình",
+     "prof: Khí linh trong Ngọc Như Ý, đoạt xá thân yêu hồ rồi hóa người [\"tên tự đặt theo tộc\", \"hồng"
+    ]
+   },
+   {
+    "seq": 598,
+    "file": "data/chapters/0598.txt",
+    "why": [
+     "sc/status: có thân hình người",
+     "sc/location: thân thể Tuyết Vân Hồ (đoạt xá)"
+    ]
+   },
+   {
+    "seq": 599,
+    "file": "data/chapters/0599.txt",
+    "why": [
+     "prof: Hồn khí của Ngọc Như Ý, đoạt xá yêu hồ rồi nhận Hàn Lập làm chủ, cuối cùng thành khí linh "
+    ]
+   },
+   {
+    "seq": 602,
+    "file": "data/chapters/0602.txt",
+    "why": [
+     "sc/other: khí linh của Thanh Trúc Phong Vân Kiếm",
+     "ev: Điểm hóa khí linh Ngân Nguyệt"
+    ]
+   },
+   {
+    "seq": 608,
+    "file": "data/chapters/0608.txt",
+    "why": [
+     "prof: Khí linh tu vi Kết Đan hậu kỳ nhưng chiếm thân Yêu hồ, chỉ có tu vi yêu thú cấp thấp, tu l"
+    ]
+   },
+   {
+    "seq": 613,
+    "file": "data/chapters/0613.txt",
+    "why": [
+     "prof: Khí linh/linh thú của Hàn Lập, giỏi thổ độn và huyễn thuật, dùng Thiên Hồ Mê Linh Đại Pháp"
+    ]
+   },
+   {
+    "seq": 685,
+    "file": "data/chapters/0685.txt",
+    "why": [
+     "prof: Khí linh dạng tiểu hồ trắng của Hàn Lập, giỏi độn thuật, lấy ba hộp ngọc, nhớ mơ hồ về Tử "
+    ]
+   },
+   {
+    "seq": 691,
+    "file": "data/chapters/0691.txt",
+    "why": [
+     "prof: Khí linh của Hàn Lập, gọi hắn là chủ nhân, dùng huyễn thuật và thổ độn [\"gọi Hàn Lập là ch"
+    ]
+   },
+   {
+    "seq": 698,
+    "file": "data/chapters/0698.txt",
+    "why": [
+     "ev: Hàn Lập đại chiến băng lãnh nữ tử tại động phủ Yểm Nguyệt Tông"
+    ]
+   },
+   {
+    "seq": 739,
+    "file": "data/chapters/0739.txt",
+    "why": [
+     "sc/affiliation: khí linh của Hàn Lập",
+     "prof: Khí linh của Hàn Lập, thiện ẩn nặc; lấy Túi Trữ Vật của lão giả; biết bí mật tiểu bình [\"k"
+    ]
+   },
+   {
+    "seq": 757,
+    "file": "data/chapters/0757.txt",
+    "why": [
+     "prof: Khí linh của Hàn Lập, có thể hiện thân yêu hồ; hầu hạ trông coi động phủ [\"gọi Hàn Lập là "
+    ]
+   },
+   {
+    "seq": 787,
+    "file": "data/chapters/0787.txt",
+    "why": [
+     "prof: Nói chuyện với Hàn Lập bằng truyền âm, gọi hắn là chủ nhân, biết Thất Diễm phiến là Thông "
+    ]
+   },
+   {
+    "seq": 847,
+    "file": "data/chapters/0847.txt",
+    "why": [
+     "sc/status: khí linh không sao nhưng thân thể yêu hồ hao tổn, cần tĩnh dưỡng",
+     "prof: Khí linh gọi Hàn Lập là chủ nhân, có thân thể yêu hồ, bị thương nặng trong đại chiến [\"khí"
+    ]
+   },
+   {
+    "seq": 852,
+    "file": "data/chapters/0852.txt",
+    "why": [
+     "prof: Gọi Hàn Lập là chủ nhân, tâm thần tương thông với hắn, đang bị thương chưa lành, biết nhiề"
+    ]
+   },
+   {
+    "seq": 862,
+    "file": "data/chapters/0862.txt",
+    "why": [
+     "prof: Khí linh phi kiếm bản mệnh của Hàn Lập, bị thương nặng nhưng cam nguyện dụ địch. [\"thân th"
+    ]
+   },
+   {
+    "seq": 863,
+    "file": "data/chapters/0863.txt",
+    "why": [
+     "prof: Khí linh của Hàn Lập, biến ảo thành bản sao Hàn Lập; nguyên thần suy yếu hôn mê trong phi "
+    ]
+   },
+   {
+    "seq": 975,
+    "file": "data/chapters/0975.txt",
+    "why": [
+     "sc/status: thức tỉnh, hồi phục một phần ký ức",
+     "ev: Ngân Nguyệt thức tỉnh",
+     "prof: Tồn tại trong thần thức Hàn Lập, gọi Hàn Lập là chủ nhân; sau mấy năm tu dưỡng vừa thức tỉ"
+    ]
+   },
+   {
+    "seq": 996,
+    "file": "data/chapters/0996.txt",
+    "why": [
+     "prof: Thân phận hợp nhất trước kia của Ngân Nguyệt và Lung Mộng; vì ứng phó thiên kiếp lần hai đ"
+    ]
+   },
+   {
+    "seq": 998,
+    "file": "data/chapters/0998.txt",
+    "why": [
+     "sc/status: bị cướp thân thể gốc, hóa khí linh bị giữ trong Hư Thiên Đỉnh"
+    ]
+   },
+   {
+    "seq": 1015,
+    "file": "data/chapters/1015.txt",
+    "why": [
+     "ev: Kiếm chém cự lang thất bại, Cấm Ma Hoàn bị phá",
+     "prof: Khí linh của Hàn Lập, ký ức dần thức tỉnh; tự nguyện dung hợp nguyên thần với Lung Mộng th"
+    ]
+   },
+   {
+    "seq": 1019,
+    "file": "data/chapters/1019.txt",
+    "why": [
+     "ev: Ngân Nguyệt và Lung Mộng dung hợp thành Linh Lung"
+    ]
+   },
+   {
+    "seq": 1020,
+    "file": "data/chapters/1020.txt",
+    "why": [
+     "sc/status: dung hợp với Lung Mộng thành Linh Lung",
+     "prof: Nhân cách xuất hiện sau khi Ngân Nguyệt và Lung Mộng dung hợp; xưng đại công chúa bộ tộc N"
+    ]
+   },
+   {
+    "seq": 1021,
+    "file": "data/chapters/1021.txt",
+    "why": [
+     "ev: Đại chiến với phân thân Nguyên Sát và Già Luân Chiến Ma",
+     "prof: Nguyên thần đã bị Linh Lung dung hợp (chỉ được nhắc đến). [\"một phần nguyên thần là khí li",
+     "prof: Linh hồn mới dung hợp Linh Lung (Lung Mộng) với nguyên thần Ngân Nguyệt; thần thông tiếp c"
+    ]
+   },
+   {
+    "seq": 1026,
+    "file": "data/chapters/1026.txt",
+    "why": [
+     "prof: Phi tử Thiên Khuê Lang Vương, công chúa Ngân Nguyệt Lang Tộc từ Linh giới hạ xuống; thân t"
+    ]
+   },
+   {
+    "seq": 1027,
+    "file": "data/chapters/1027.txt",
+    "why": [
+     "prof: Khí linh của Hàn Lập, đã dung hợp với thần niệm Linh Lung (Lung Mộng). Nhất thời nắm quyền"
+    ]
+   },
+   {
+    "seq": 1121,
+    "file": "data/chapters/1121.txt",
+    "why": [
+     "prof: Được nhắc như một tồn tại kiểu khí linh năm xưa (chỉ được nhắc đến). [\"so sánh với tình tr"
+    ]
+   },
+   {
+    "seq": 1222,
+    "file": "data/chapters/1222.txt",
+    "why": [
+     "prof: (chỉ được nhắc đến) Hàn Lập nhớ tới nàng khi nghe về Ngân Lang. [\"bản thể Ngân Sắc Cự Lang"
+    ]
+   },
+   {
+    "seq": 1539,
+    "file": "data/chapters/1539.txt",
+    "why": [
+     "prof: (chỉ được nhắc đến) Bản thể là Ngân lang, ở nhân giới phụ thân vào một linh hồ; đã rời Hàn"
+    ]
+   },
+   {
+    "seq": 1963,
+    "file": "data/chapters/1963.txt",
+    "why": [
+     "prof: Luyện Hư hậu kỳ đại thành, vương phi của Thiên Khuê Lang Vương, từng bị phong ấn ở Nhân gi"
+    ]
+   },
+   {
+    "seq": 1964,
+    "file": "data/chapters/1964.txt",
+    "why": [
+     "sc/other: Thất Tinh Nguyệt Thể đã thức tỉnh"
+    ]
+   },
+   {
+    "seq": 1965,
+    "file": "data/chapters/1965.txt",
+    "why": [
+     "prof: Nữ tử tóc bạc, cháu của Ngao Khiếu, tâm cảnh bị Hàn Lập vướng mắc nên không tiến giai được"
+    ]
+   },
+   {
+    "seq": 1966,
+    "file": "data/chapters/1966.txt",
+    "why": [
+     "sc/other: thức tỉnh Thất Tinh Nguyệt Thể"
+    ]
+   },
+   {
+    "seq": 2139,
+    "file": "data/chapters/2139.txt",
+    "why": [
+     "prof: Thiếu nữ tóc bạc mắt xanh nhạt đi cùng Ngao Khiếu, tức Linh Lung tiên tử, từng được Hàn Lậ"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c00016",
+  "name": "Khúc Hồn",
+  "kind": "character",
+  "aliases": [
+   "Cự hán thiết nô",
+   "Thiết Nô",
+   "cự hán",
+   "Khúc đạo hữu",
+   "Khúc tiền bối",
+   "sư thúc",
+   "thiết nô"
+  ],
+  "chapters": [
+   {
+    "seq": 336,
+    "file": "data/chapters/0336.txt",
+    "why": [
+     "sc/status: bị nguyên thần Ngự Linh tông đoạt xá"
+    ]
+   },
+   {
+    "seq": 364,
+    "file": "data/chapters/0364.txt",
+    "why": [
+     "prof: Luyện thi đi theo Hàn Lập, có linh khí dao động lạ; làm việc xây dựng; hợp làm khu thể tế "
+    ]
+   },
+   {
+    "seq": 369,
+    "file": "data/chapters/0369.txt",
+    "why": [
+     "sc/status: phân thân Hàn Lập",
+     "ev: Tế luyện Khúc Hồn thành phân thân",
+     "prof: Thi khôi được Hàn Lập tế luyện thành phân thân, linh căn tam linh căn, tu vi Trúc cơ hậu k"
+    ]
+   },
+   {
+    "seq": 389,
+    "file": "data/chapters/0389.txt",
+    "why": [
+     "prof: Phân thân của Hàn Lập, luyện hóa Hỗn Nguyên Bát, kết Sát Đan bốn năm, điều khiển động phủ "
+    ]
+   },
+   {
+    "seq": 402,
+    "file": "data/chapters/0402.txt",
+    "why": [
+     "prof: Thân Ngoại Hóa Thân của Hàn Lập, có tu vi Kết Đan sơ kỳ; giúp việc ở Thanh Trúc Tiểu Hiên."
+    ]
+   },
+   {
+    "seq": 409,
+    "file": "data/chapters/0409.txt",
+    "why": [
+     "prof: Phân thân của Hàn Lập, giới thiệu ngoài là sư huynh; khỏe, dùng Hỗn Nguyên Bát. [\"phân thâ"
+    ]
+   },
+   {
+    "seq": 417,
+    "file": "data/chapters/0417.txt",
+    "why": [
+     "look: sau khi bị đoạt xá thành thiếu niên mi thanh mục tú",
+     "prof: Phân thân Sát Đan của Hàn Lập, tu vi Kết Đan sơ kỳ, bị Tiêu Sá chiếm đoạt. [\"dùng Huyết Li"
+    ]
+   },
+   {
+    "seq": 419,
+    "file": "data/chapters/0419.txt",
+    "why": [
+     "sc/status: bị Tiêu Sá đoạt xá",
+     "sc/affiliation: bị Tiêu Sá chiếm điều khiển, đánh lén Hàn Lập",
+     "ev: Tiêu Sá đoạt xá Khúc Hồn"
+    ]
+   },
+   {
+    "seq": 420,
+    "file": "data/chapters/0420.txt",
+    "why": [
+     "sc/other: thiếu niên mi thanh mục tú",
+     "sc/status: bị Tiêu Sá hợp bạch cốt đoạt xá hoàn toàn, đổi hình thiếu niên"
+    ]
+   },
+   {
+    "seq": 432,
+    "file": "data/chapters/0432.txt",
+    "why": [
+     "prof: Phân thân của Hàn Lập (chỉ được nhắc đến); Tử Linh biết điều này. [\"phân thân Hàn Lập\"]"
+    ]
+   },
+   {
+    "seq": 711,
+    "file": "data/chapters/0711.txt",
+    "why": [
+     "prof: Thân thể bị Huyền Cốt Thượng Nhân đoạt xá (chỉ được nhắc đến). [\"bị đoạt xá\"]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00001",
+  "name": "Phệ Kim Trùng",
+  "kind": "creature",
+  "aliases": [
+   "Phệ Kim Trùng (thành thục)",
+   "Phệ Kim trùng",
+   "Phệ kim trùng",
+   "phệ kim trùng"
+  ],
+  "chapters": [
+   {
+    "seq": 386,
+    "file": "data/chapters/0386.txt",
+    "why": [
+     "sc/status: tỉnh lại, nuốt kỳ trùng của Hàn Lập, làm tổ trong dược viên"
+    ]
+   },
+   {
+    "seq": 407,
+    "file": "data/chapters/0407.txt",
+    "why": [
+     "sc/status: cắn nuốt nhau lần nữa, kim ban chiếm non nửa"
+    ]
+   },
+   {
+    "seq": 504,
+    "file": "data/chapters/0504.txt",
+    "why": [
+     "sc/status: nhóm mấy vạn con có dấu hiệu sắp tiến hóa, bắt đầu thôn phệ lẫn nhau"
+    ]
+   },
+   {
+    "seq": 508,
+    "file": "data/chapters/0508.txt",
+    "why": [
+     "sc/status: thế hệ mới nở từ trứng, biến dị đốm đen do đời trước thôn phệ Thiết Hỏa Kiến"
+    ]
+   },
+   {
+    "seq": 587,
+    "file": "data/chapters/0587.txt",
+    "why": [
+     "sc/location: trùng thất trong động phủ (loại kim ngân sắc)"
+    ]
+   },
+   {
+    "seq": 605,
+    "file": "data/chapters/0605.txt",
+    "why": [
+     "sc/status: bản bạc bắt đầu thôn phệ lẫn nhau để tiến hóa"
+    ]
+   },
+   {
+    "seq": 645,
+    "file": "data/chapters/0645.txt",
+    "why": [
+     "sc/cultivation: tiến hóa mạnh hơn, nuốt cả pháp bảo"
+    ]
+   },
+   {
+    "seq": 779,
+    "file": "data/chapters/0779.txt",
+    "why": [
+     "sc/location: chui vào thạch bích để cắn nuốt Cương Ngân Sa"
+    ]
+   },
+   {
+    "seq": 1344,
+    "file": "data/chapters/1344.txt",
+    "why": [
+     "sc/status: ngủ, sắp tiến hóa sau khi nuốt thạch đôn"
+    ]
+   },
+   {
+    "seq": 1346,
+    "file": "data/chapters/1346.txt",
+    "why": [
+     "sc/other: biến dị: cực nặng, cực khỏe"
+    ]
+   },
+   {
+    "seq": 1430,
+    "file": "data/chapters/1430.txt",
+    "why": [
+     "sc/status: bị Minh Lôi thú nuốt vào bụng"
+    ]
+   },
+   {
+    "seq": 1431,
+    "file": "data/chapters/1431.txt",
+    "why": [
+     "sc/status: được Hàn Lập thu về"
+    ]
+   },
+   {
+    "seq": 1774,
+    "file": "data/chapters/1774.txt",
+    "why": [
+     "sc/other: Phệ Kim Trùng biến dị"
+    ]
+   },
+   {
+    "seq": 1802,
+    "file": "data/chapters/1802.txt",
+    "why": [
+     "sc/other: còn mười ba con Tử Văn Phệ Kim Trùng",
+     "sc/other: đào tạo Trùng Vương, cần nghi thức nhận chủ lại"
+    ]
+   },
+   {
+    "seq": 1997,
+    "file": "data/chapters/1997.txt",
+    "why": [
+     "sc/status: được Hàn Lập thu vào cơ thể"
+    ]
+   },
+   {
+    "seq": 2096,
+    "file": "data/chapters/2096.txt",
+    "why": [
+     "sc/status: biến dị, xuất hiện tơ trắng sau khi ngâm Tẩy Linh Trì"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "x00002",
+  "name": "Đề Hồn Thú",
+  "kind": "creature",
+  "aliases": [
+   "Đề Hồn",
+   "Đề Hồn thú",
+   "Đề hồn thú",
+   "đề hồn thú"
+  ],
+  "chapters": [
+   {
+    "seq": 481,
+    "file": "data/chapters/0481.txt",
+    "why": [
+     "ev: Đề Hồn thú hút hồn Huyền Cốt"
+    ]
+   },
+   {
+    "seq": 587,
+    "file": "data/chapters/0587.txt",
+    "why": [
+     "sc/status: hôn mê, đang tiến cấp sau khi nuốt tinh hồn âm thú"
+    ]
+   },
+   {
+    "seq": 608,
+    "file": "data/chapters/0608.txt",
+    "why": [
+     "sc/other: lông đen, hình ác quỷ",
+     "ev: Đề hồn thú tiến hoá"
+    ]
+   },
+   {
+    "seq": 755,
+    "file": "data/chapters/0755.txt",
+    "why": [
+     "sc/location: được thả ra, nuốt quỷ đầu của Quỷ la phiên"
+    ]
+   },
+   {
+    "seq": 758,
+    "file": "data/chapters/0758.txt",
+    "why": [
+     "ev: Hàn Lập xử lý Thi Tiêu"
+    ]
+   },
+   {
+    "seq": 950,
+    "file": "data/chapters/0950.txt",
+    "why": [
+     "ev: Chiến ba thây khô Sát hồn ti"
+    ]
+   },
+   {
+    "seq": 1117,
+    "file": "data/chapters/1117.txt",
+    "why": [
+     "ev: Hàn Lập giết Kim Hoa lão tổ"
+    ]
+   },
+   {
+    "seq": 1264,
+    "file": "data/chapters/1264.txt",
+    "why": [
+     "ev: Đề Hồn Thú nuốt Quỷ Vương"
+    ]
+   },
+   {
+    "seq": 1319,
+    "file": "data/chapters/1319.txt",
+    "why": [
+     "ev: Đề Hồn thú diệt Vô tướng quỷ vương"
+    ]
+   },
+   {
+    "seq": 1431,
+    "file": "data/chapters/1431.txt",
+    "why": [
+     "ev: Đề Hồn Thú nuốt Bạch Quỷ"
+    ]
+   },
+   {
+    "seq": 1433,
+    "file": "data/chapters/1433.txt",
+    "why": [
+     "ev: Hàn Lập diệt hai quỷ vật gác cửa"
+    ]
+   },
+   {
+    "seq": 1578,
+    "file": "data/chapters/1578.txt",
+    "why": [
+     "sc/status: hôn mê tiến hoá"
+    ]
+   },
+   {
+    "seq": 1786,
+    "file": "data/chapters/1786.txt",
+    "why": [
+     "sc/status: thoát ra, thức tỉnh"
+    ]
+   },
+   {
+    "seq": 1788,
+    "file": "data/chapters/1788.txt",
+    "why": [
+     "sc/other: gần như mất khống chế"
+    ]
+   }
+  ]
+ }
+]

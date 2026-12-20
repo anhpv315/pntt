@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="{{ '#0d0e12' if theme == 'ma' else '#15322b' }}">
-<script>
+<script nonce="{{ nonce }}">
 /* Theme đã chọn (localStorage) thắng bản server render, phòng khi cookie không tới được server; chạy trước khi vẽ */
 try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
@@ -20,24 +20,43 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 <header class="top">
   <a class="brand" href="/">PNTTWIKI <span>- Bách khoa toàn thư</span></a>
   <nav class="nav" aria-label="Menu chính">
-    {% set navs = [('/', 'Hành trình'), ('/quan-he', 'Quan hệ'), ('/dong-thoi-gian', 'Dòng thời gian'), ('/canh-gioi', 'Cảnh giới')] %}
-    {% for href, label in navs %}
-    <a href="{{ href }}" {% if (href == '/' and path == '/') or (href != '/' and path.startswith(href)) %}aria-current="page"{% endif %}>{{ label }}</a>
-    {% endfor %}
-    {% set refs = [('/nhan-vat', 'Nhân vật', 'Danh sách và trang từng người'), ('/thuc-the', 'Thực thể', 'Địa danh, thế lực, vật phẩm, công pháp, linh thú, linh trùng'), ('/arc', 'Arc', 'Các giai đoạn truyện, chương từng arc'), ('/truyen-thua', 'Truyền thừa', 'Bảo vật, bí kíp độc nhất và những lần đổi chủ')] %}
-    {% set in_ref = path.startswith('/nhan-vat') or path.startswith('/thuc-the') or path.startswith('/arc') or path.startswith('/truyen-thua') %}
+    {#- 3 góc nhìn: Hàn Lập (lấy Hàn Lập làm trung tâm) · Phàm Nhân Tu Tiên (tổng quan thế giới) · Tra cứu (đơn vị nhỏ nhất theo loại) #}
+    {% set nav_hl = 'c00001' %}
+    {% set nav_groups = [
+      ('Hàn Lập', [
+        ('/', 'Hành trình', 'Con đường của Hàn Lập: vùng đất, cảnh giới, thế lực, bảo vật theo chương'),
+        ('/quan-he', 'Quan hệ', 'Mạng quan hệ quanh Hàn Lập, đổi theo từng arc'),
+        ('/nhan-vat/' ~ nav_hl, 'Hồ sơ Hàn Lập', 'Trang nhân vật: ngoại hình, cảnh giới, sự kiện')]),
+      ('Phàm Nhân Tu Tiên', [
+        ('/arc', 'Các arc', 'Các giai đoạn truyện và các chương của từng arc'),
+        ('/dong-thoi-gian', 'Dòng thời gian', 'Nhân vật xuất hiện, thăng cấp, vẫn lạc theo chương'),
+        ('/canh-gioi', 'Cảnh giới', 'Hệ thống tu luyện và ai đang ở bậc nào'),
+        ('/truyen-thua', 'Truyền thừa', 'Bảo vật, bí kíp độc nhất và những lần đổi chủ')]),
+      ('Tra cứu', [
+        ('/nhan-vat', 'Nhân vật', 'Danh sách và trang từng người'),
+        ('/thuc-the?loai=location', 'Địa danh', 'Giới, đại lục, quốc gia, tông môn, bí cảnh'),
+        ('/thuc-the?loai=faction', 'Thế lực', 'Tông môn, gia tộc, tộc, liên minh'),
+        ('/thuc-the?loai=item', 'Vật phẩm', 'Pháp bảo, đan dược, linh dược, tài liệu'),
+        ('/thuc-the?loai=technique', 'Công pháp', 'Công pháp, thần thông, bí thuật'),
+        ('/thuc-the?loai=creature', 'Linh thú, linh trùng', 'Yêu thú, linh trùng, chân linh, khôi lỗi')])] %}
+    {% set nav_loai = request.query_params.get('loai', '') if request is defined else '' %}
+    {% macro nav_is_cur(href) %}{% if href == '/' %}{{ path == '/' }}{% elif href == '/nhan-vat' %}{{ path.startswith('/nhan-vat') and path != '/nhan-vat/' ~ nav_hl }}{% elif href.startswith('/thuc-the?loai=') %}{{ path.startswith('/thuc-the') and nav_loai == href.split('=')[1] }}{% else %}{{ path == href or path.startswith(href ~ '/') }}{% endif %}{% endmacro %}
+    {% for nav_name, nav_items in nav_groups %}
+    {% set nav_cur = namespace(on=false) %}{% for href, l, d in nav_items %}{% if nav_is_cur(href) == 'True' %}{% set nav_cur.on = true %}{% endif %}{% endfor %}
+    {% if nav_name == 'Tra cứu' and path.startswith('/thuc-the') %}{% set nav_cur.on = true %}{% endif %}
     <details class="navgrp">
-      <summary{% if in_ref %} aria-current="page"{% endif %}>Tra cứu</summary>
+      <summary{% if nav_cur.on %} aria-current="page"{% endif %}>{{ nav_name }}</summary>
       <div class="navmenu">
-        {% for href, label, desc in refs %}
-        <a href="{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}><b>{{ label }}</b><small>{{ desc }}</small></a>
+        {% for href, label, desc in nav_items %}
+        <a href="{{ href }}"{% if nav_is_cur(href) == 'True' %} aria-current="page"{% endif %}><b>{{ label }}</b><small>{{ desc }}</small></a>
         {% endfor %}
       </div>
     </details>
+    {% endfor %}
   </nav>
   <form class="find suggest" action="/tim" role="search" data-mode="go" data-kind="">
     <svg class="find-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-    <input name="q" value="{{ q if q is defined and path == '/tim' else '' }}" placeholder="Tìm nhân vật, vật phẩm, chương…" aria-label="Tìm kiếm">
+    <input name="q" value="{{ q if q is defined and path == '/tim' else '' }}" placeholder="Tìm nhân vật, vật phẩm, địa danh…" aria-label="Tìm kiếm">
     <ul class="sug" hidden></ul>
   </form>
   <button type="button" class="read" data-open-progress aria-haspopup="dialog" title="Đổi chương đã đọc: nhập số hoặc chọn theo arc">Đã đọc đến <b>ch. {{ N|so }}</b></button>
@@ -77,7 +96,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
   <nav class="foot-links" aria-label="Thông tin"><a href="/dmca">Bản quyền &amp; DMCA</a></nav>
 </footer>
 </div>
-<script>
+<script nonce="{{ nonce }}">
 {
   /* Switch theme: đổi data-theme ngay; lưu localStorage + cookie (JS và server) để lần tải sau render đúng theme */
   const sw = document.getElementById('theme-sw'), root = document.documentElement;
@@ -225,12 +244,14 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
   }
 }
 {
-  /* Menu "Tra cứu": bấm ra ngoài hoặc Esc thì đóng */
-  const grp = document.querySelector('.navgrp');
-  if (grp) {
-    document.addEventListener('click', e => { if (grp.open && !grp.contains(e.target)) grp.open = false; });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && grp.open) { grp.open = false; grp.querySelector('summary').focus(); } });
-  }
+  /* Các nhóm menu: mở nhóm này thì đóng nhóm khác; bấm ra ngoài hoặc Esc thì đóng */
+  const grps = [...document.querySelectorAll('.navgrp')];
+  grps.forEach(g => g.addEventListener('toggle', () => { if (g.open) grps.forEach(o => { if (o !== g) o.open = false; }); }));
+  document.addEventListener('click', e => grps.forEach(g => { if (g.open && !g.contains(e.target)) g.open = false; }));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    grps.forEach(g => { if (g.open) { g.open = false; g.querySelector('summary').focus(); } });
+  });
 }
 {
   /* Nút "Quay lại": đến từ trang trong wiki thì lùi lịch sử (giữ vị trí cũ), không thì về trang danh sách. */
@@ -266,5 +287,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 }
 </script>
 <script src="{{ asset('suggest.js') }}"></script>
+<script src="{{ asset('tabs.js') }}" defer></script>
+<script src="{{ asset('groups.js') }}" defer></script>
 {% block scripts %}{% endblock %}
 </body></html>

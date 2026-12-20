@@ -2,12 +2,23 @@
 # Deploy PNTTWIKI lên máy chủ (chạy từ gốc dự án, Git Bash/Linux).
 #   deploy/deploy.sh          chép code + DB (nếu DB đổi), build lại, chạy container, cập nhật Caddy
 #   deploy/deploy.sh --no-db  chỉ code
+#   deploy/deploy.sh --rollback  trả về bản code (app.prev) và DB (pntt.db.prev) của lần deploy trước
 set -euo pipefail
 HOST=${PNTT_HOST:-deploy@45.117.177.13}
 KEY=${PNTT_KEY:-$HOME/.ssh/id_ed25519}
 DIR=/home/deploy/pntt
 SSH="ssh -i $KEY -o BatchMode=yes $HOST"
 cd "$(dirname "$0")/.."
+
+if [[ "${1:-}" == "--rollback" ]]; then
+  echo "== rollback"
+  $SSH "set -e; cd $DIR; [ -d app.prev ] || { echo 'không có app.prev'; exit 1; }
+    rm -rf app && mv app.prev app
+    if [ -f data/pntt.db.prev ]; then mv data/pntt.db data/pntt.db.bad && mv data/pntt.db.prev data/pntt.db && mv data/pntt.db.bad data/pntt.db.prev; fi
+    docker compose up -d --build --force-recreate"
+  echo "== xong rollback (bản lỗi giữ ở data/pntt.db.prev nếu có)"
+  exit 0
+fi
 
 echo "== đóng gói code"
 tmp=$(mktemp -d)
@@ -20,7 +31,8 @@ tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml pntt.caddy
 echo "== chép code"
 $SSH "mkdir -p $DIR/data"
 scp -q -i "$KEY" "$tmp/pntt-app.tgz" "$HOST:$DIR/"
-$SSH "cd $DIR && rm -rf app && tar -xzf pntt-app.tgz && rm pntt-app.tgz"
+# giữ bản trước ở app.prev để --rollback
+$SSH "cd $DIR && rm -rf app.prev && { [ -d app ] && mv app app.prev || true; } && tar -xzf pntt-app.tgz && rm pntt-app.tgz"
 
 if [[ "${1:-}" != "--no-db" ]]; then
   local_sum=$(sha256sum data/pntt.db | cut -d' ' -f1)
@@ -28,7 +40,7 @@ if [[ "${1:-}" != "--no-db" ]]; then
   if [[ "$local_sum" != "$remote_sum" ]]; then
     echo "== chép DB ($(du -h data/pntt.db | cut -f1))"
     scp -q -i "$KEY" data/pntt.db "$HOST:$DIR/data/pntt.db.new"
-    $SSH "mv $DIR/data/pntt.db.new $DIR/data/pntt.db"
+    $SSH "cd $DIR/data && { [ -f pntt.db ] && mv pntt.db pntt.db.prev || true; } && mv pntt.db.new pntt.db"
   else
     echo "== DB không đổi"
   fi
@@ -38,7 +50,7 @@ echo "== build + chạy container"
 $SSH "cd $DIR && docker compose up -d --build --force-recreate && docker image prune -f >/dev/null"
 
 echo "== chờ app sẵn sàng"
-$SSH 'for i in $(seq 1 40); do docker exec pntt-wiki python -c "import urllib.request; urllib.request.urlopen(\"http://127.0.0.1:8000/arc\", timeout=3)" 2>/dev/null && { echo "app OK"; exit 0; }; sleep 2; done; echo "app không lên"; docker logs --tail 40 pntt-wiki; exit 1'
+$SSH 'for i in $(seq 1 40); do docker exec pntt-wiki python -c "import urllib.request; urllib.request.urlopen(\"http://127.0.0.1:8000/healthz\", timeout=3)" 2>/dev/null && { echo "app OK"; exit 0; }; sleep 2; done; echo "app không lên"; docker logs --tail 40 pntt-wiki; exit 1'
 
 echo "== Caddy"
 # Caddy dùng chung với dự án thuyengiay: chỉ thêm/sửa đúng file pntt.caddy; validate lỗi thì trả lại bản cũ ngay

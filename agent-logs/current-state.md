@@ -2,21 +2,38 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-19
+updated: 2026-12-20
 branch: web-wiki
-task: B11 — phân loại vật phẩm/công pháp/sinh vật (hệ, giới, phẩm cấp) + bộ lọc/nhãn trên web
-state: DONE
-stopped_at: Đã deploy prod 2026-12-19 (code + DB); prod OK: bộ lọc đúng tab, redirect i00338→i00097, không lộ nhãn/tên ở ch. 30
-next: -
-blocker: -
-changelog: agent-logs/changelogs/2026-12-19-b11-phan-loai-thuc-the.md
+task: Phiên 2026-12-20: G-071, K3 bảo mật, ngoại hình B12, menu 3 góc nhìn, Dòng đời B14 thử, tab, nhóm danh sách, chú thích cuối trang
+state: PAUSED
+stopped_at: Đã deploy prod + commit; Ngân Nguyệt đã đối chiếu (+2 mốc, DB local chưa deploy); đã đo khối lượng rà ngoại hình
+next: user cho phép subagent đợt 1a rà ngoại hình (209 đối tượng, ~2 triệu token), rồi 1b, 2 (+ mở rộng Dòng đời)
+blocker: chờ user đồng ý chạy subagent (rule 3) và chốt đợt 2 gộp Dòng đời hay không
+changelog: agent-logs/changelogs/2026-12-20-g071-k3-bao-mat.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-20 — G-071, K3, ngoại hình, menu, Dòng đời, tab, nhóm danh sách (đã deploy, chưa commit)
+Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái để làm tiếp:
+- [x] G-071 tên nhân vật theo mốc (B3 `character_names.first_ro`, `Meta.cname`) · dọn log, `.venv` Python 3.12 (chạy local: `.venv/bin/python -m uvicorn web.app:app --port 8000`)
+- [x] K3/G-059 phần trong app: `web/guard.py` (chặn UA, rate limit, giới hạn mốc, giới hạn đồng thời, CSP nonce), `/robots.txt`, `/healthz`, healthcheck, HSTS, `deploy.sh --rollback`, API 428 khi chưa chọn mốc; user chốt: không Cloudflare, giữ email DMCA hiện tại
+- [x] G-073 ngoại hình tổng hợp (B12, `appearance_parts`) · menu 3 góc nhìn (Hàn Lập / Phàm Nhân Tu Tiên / Tra cứu) · phiên khác đã bỏ tìm toàn văn
+- [x] G-074 B13 biến đổi (`transforms`) — user đánh giá CHƯA ĐẠT, thay bằng B14 cho đối tượng quan trọng
+- [x] G-075 B14 Dòng đời THỬ 3 đối tượng (Hàn Lập 172 mốc, Ngân Nguyệt 25, Phệ Kim Trùng 47) + ngoại hình theo giai đoạn Phệ Kim Trùng (`life_looks`, 16 giai đoạn); timeline zigzag theo arc, thẻ gập/mở, công tắc sự kiện
+- [x] Trang chi tiết: tab trượt ngang (Dòng đời / Sự kiện / Mô tả…), `static/tabs.js`
+- [x] Tra cứu: bỏ tab loại, nhóm khi xem (khối riêng, 4 màu tự nhiên: xanh tre / nâu gỗ / nước biếc / đỏ lửa, chip chữ trắng), 4 hàng + "Xem thêm", không phân trang, bấm ngoài/Esc thu gọn (`static/groups.js`); test tương tác bằng Chrome CDP OK
+- [x] User duyệt Dòng đời (G-075); chốt cách rà ngoại hình: thiếu trước, chính sau, chỉ đọc đoạn nhắc tên, Hàn Lập ưu tiên thấp, phần chưa rà → G-077
+- [ ] ⏸ Chờ user đồng ý chạy subagent đợt rà ngoại hình (1a 209 / 1b 441 / 2 204 đối tượng) + mở rộng Dòng đời
+- [x] Ngân Nguyệt: đối chiếu văn bản — không trở lại vương phi (từ chối Lang Vương ch. 2298, Đại Thừa, tiễn Hàn Lập phi thăng); +2 mốc sửa tay, DB local đã nạp lại (chưa deploy)
+- [x] Chú thích trang (user yêu cầu 2026-12-20): đặt cuối trang, in nghiêng, bắt đầu bằng `**` — class `.page-note` (CSS thêm `** ` bằng `::before`); áp ở Tra cứu, Dòng thời gian (chuyển từ hàng chú giải màu), Tìm kiếm (chuyển từ dưới ô tìm). Chú thích mới sau này dùng `<p class="page-note muted">` ở cuối block main
+- [x] Deploy prod 2026-12-20 (code + DB): trước đó kiểm tra CDP 12 trang × 2 theme không lỗi CSP/JS; bỏ `interest-cohort` khỏi Permissions-Policy (Chrome báo lỗi header). Prod: HSTS, CSP nonce, API 428 khi chưa chọn mốc OK
+- [x] Commit toàn bộ phiên (user yêu cầu 2026-12-20)
+- Chạy lại dữ liệu nếu cần: `tools/pha2_b3_characters.py` → `pha2_b12_looks.py load` → `pha2_b13_transforms.py load` → `pha2_b14_life.py load` (kết quả subagent ở `data/audit/b12|b13|b14/`). Nhớ khởi động lại server sau khi thêm bảng mới (`_has_table` cache).
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
 - [ ] **K1 — Thiết kế icon**: logo PNTTWIKI, icon nhân vật (theo giới tính/chủng tộc/vai trò), icon thực thể (5 loại: địa danh, thế lực, vật phẩm, công pháp, sinh vật; có thể chia nhỏ theo `type`). Dùng thống nhất ở menu, danh sách, đồ thị Quan hệ, Hành trình.
   - 2026-12-19 user giao: icon pháp bảo phải tái hiện màu **Thanh Trúc Phong Vân Kiếm** (theo ảnh phim): thân kiếm lục lam sẫm `#0f3a40`, đốt trúc tối `#16302b`, viền phát sáng ngọc lục neon `#2fe3a0` (lõi sáng `#9dffd6`), quầng sáng lục `#1fbf8a` mờ, tia lửa/chuôi vàng đồng `#d9b45a`, chuôi đồng sẫm `#3a2f1c`.
 - [ ] **K2 — "Phòng thủ" (vỏ bọc hợp thức, tránh vi phạm bản quyền)**: thêm trang nội dung/giới thiệu (về dự án, mục đích bách khoa – phân tích – hỏi đáp, nguồn, liên hệ, điều khoản, quyền riêng tư), làm rõ site không đăng toàn văn; cơ chế khoá nội dung (chỉ tóm tắt/dữ kiện, giới hạn trích đoạn, khoá theo yêu cầu bản quyền). Gồm cả G-060 (nội dung `/dmca` chưa khớp site).
-- [ ] **K3 — An toàn, bảo mật**: chống sao chép hàng loạt (crawl/scrape: rate limit theo IP, chặn bot, giới hạn API JSON), chống chỉnh sửa/giả mạo (site chỉ đọc, CSP, toàn vẹn tài nguyên tĩnh), chống tấn công (DoS, header bảo mật, cập nhật phụ thuộc, giám sát log). Nối tiếp G-059.
+- [ ] 🚧 **K3 — An toàn, bảo mật** (2026-12-20 đã code phần trong app/deploy, chờ deploy; còn lại xem G-059): chống sao chép hàng loạt (crawl/scrape: rate limit theo IP, chặn bot, giới hạn API JSON), chống chỉnh sửa/giả mạo (site chỉ đọc, CSP, toàn vẹn tài nguyên tĩnh), chống tấn công (DoS, header bảo mật, cập nhật phụ thuộc, giám sát log). Nối tiếp G-059.
 - [ ] **K4 — Service monitor + thống kê**: theo dõi dịch vụ (uptime, lỗi 5xx, thời gian phản hồi, CPU/RAM container, cảnh báo khi sập) và thống kê tương tác người dùng (lượt xem theo trang/nhân vật/thực thể, tìm kiếm, bấm đồ thị Quan hệ, mốc "đã đọc đến", nguồn truy cập). Ưu tiên tự host, nhẹ (máy chủ 1 vCPU/1,4 GB, G-054), tôn trọng riêng tư (không lưu IP thô, có ghi ở trang quyền riêng tư của K2).
 - [x] ✅ **K5 — Đổi theme theo không khí phim Phàm Nhân Tu Tiên**: thay bảng màu tối xanh-xám hiện tại bằng bộ màu gợi đúng vibe tu tiên: xanh lục (núi rừng, linh thảo), màu gỗ (đình đài, hộp gỗ, giá sách), ngà của giấy cũ / ngọc giản (nền nội dung, thẻ), tia sét vàng hoặc xanh (Thiên Lôi, điểm nhấn, trạng thái chọn/hover). Áp dụng nhất quán: biến màu trong `site.css`/`graph.css`, màu cảnh giới, màu nhóm quan hệ, nền Hành trình/Dòng thời gian; giữ độ tương phản đọc được (WCAG AA) và kiểm tra lại các màu dữ liệu. Liên quan K1 (icon, logo cùng phong cách).
   - 2026-12-19 user chốt: sáng Ngọc giản là mặc định + nút chuyển sang tối "Ma hoá" (cảm giác hắc hoá, không giữ nền xanh-xám cũ). K1 để sau. Thiết kế chờ góp ý: canvas BarW7tySfP1Mk4z9Mqhytw. Phải gom ~300 màu ghi cứng (site.css, graph.css, journey.js, template) về biến trước.
@@ -45,7 +62,7 @@ changelog: agent-logs/changelogs/2026-12-19-b11-phan-loai-thuc-the.md
 - [x] Trích xuất bổ sung ngoại hình (16 subagent Sonnet, B10): 350 mô tả cho 310 đối tượng → bảng `appearances`; chạy lại sau B9
 - [x] Deploy prod 2026-12-19. Từ macOS: `PNTT_KEY=~/.ssh/thuyengiay_ed25519`, và cần lệnh `sha256sum` (macOS không có; dùng shim `shasum -a 256`)
 
-### 🚧 2026-12-18 — Sửa trang Truyền thừa (G-061)
+### ✅ 2026-12-18 — Sửa trang Truyền thừa (G-061)
 - [x] Cờ `heirloom`: `data/pha2/heirlooms.json` (44 vật, Opus rà 232 vật) → B9 `mark_heirlooms` → `web/db.py::chain_order` chỉ lấy vật có cờ; `entity()` chỉ có `n_owner` cho vật có cờ
 - [x] Nhãn độ chắc: "chắc chắn / không chắc chắn", bỏ " · suy ra" khỏi mũi tên (`web/templates/chain.html`)
 - [x] Con trỏ `pointer` thay `help` ở Hành trình (`.j-reg/.j-seg`) và nút trung tâm biểu đồ Quan hệ (`.nd.c`)
@@ -54,7 +71,7 @@ changelog: agent-logs/changelogs/2026-12-19-b11-phan-loai-thuc-the.md
 - [x] Rà kỹ G-062 theo văn bản chương: Hư Thiên Đỉnh đủ chuỗi, tách vật gộp nhầm, 5 tên `generic`, 9 bản ghi đảo chiều, 0 nút 'chưa rõ' giữa chuỗi, `_same_owner` bỏ ngoặc; `owner_fixes.json` 47 sửa; heirloom 44 tên (+Bình Sơn Ấn, −Đại Diễn Quyết)
 - [x] Quy ước: truyền thừa chỉ tính đổi chủ hoàn toàn (bỏ mượn/giữ tạm), chủ không rõ hiện '?', chưa chắc → suy luận + 'không chắc chắn'; còn 36 chuỗi
 - [x] G-063: quy tắc 'không chắc chắn' cho cái chết (`death_low`), sửa 3 phát hiện chết sai, 'Đã chết ở ch.', thẻ 'nhân vật'
-- [x] Local chạy bằng venv tạm scratchpad (venv cũ đã mất) ⏸ chờ user chốt tạo `.venv` cố định
+- [x] Local chạy bằng `.venv` cố định (tạo 2026-12-20, Python 3.12, `web/requirements.txt`, có trong `.gitignore`)
 - [x] Rà 139 mốc chết (Opus): 23 sửa, gộp 3 / tách 2 nhân vật; B3 id ổn định + chuyển hướng id đã gộp (G-064); còn 132 mốc chết
 - [x] Menu: Hành trình · Quan hệ · Dòng thời gian · Cảnh giới; Truyền thừa vào Tra cứu
 - [x] G-066: Quan hệ mở từ trang nhân vật nhảy đúng arc; file tĩnh có `?v=mtime`
@@ -72,7 +89,7 @@ Quyết định: SSR bằng Python FastAPI + Jinja2, đọc thẳng `data/pntt.d
 - [x] Đổi tên PNTTWIKI; menu Hành trình · Nhân vật · Quan hệ · Thực thể · Arc
 - [x] Trang Nhân vật dựng lại theo mockup `timeline.html` (dòng thời gian); sửa mở `/quan-he#id` cho nhân vật khác Hàn Lập (G-057)
 - [x] Menu theo mockup + nhóm "Tra cứu" (Nhân vật · Thực thể · Arc); trang `/canh-gioi`, `/truyen-thua`, `/dong-thoi-gian`, `/arc`; hộp thoại chọn chương khi chưa có cookie
-- Chạy local: `python -m uvicorn web.app:app --port 8000` (không `--reload`: kẹt khi chạy nền, G-058); sửa `.py` thì khởi động lại
+- Chạy local: `.venv/bin/python -m uvicorn web.app:app --port 8000` (`python3` của máy là 3.14, không có uvicorn; không `--reload`: kẹt khi chạy nền, G-058); sửa `.py` thì khởi động lại
 - [x] Deploy: `deploy/deploy.sh` (Dockerfile, compose, `pntt.caddy`) → https://pnttwiki.io.vn; `--no-db` chỉ code. Chi tiết máy chủ: `deploy/SERVER.md`
 - [x] Công khai, không toàn văn (link ngoài `PNTT_READ_URL`), trang `/dmca`
 - [ ] Bảo mật/tải/chống tấn công còn lại (G-059), nội dung DMCA chưa khớp site (G-060) ⏸ chờ user quyết
