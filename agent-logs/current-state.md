@@ -2,14 +2,14 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-20
+updated: 2026-12-22
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 xong (37), D2 xong 48/95; ngoại hình 1a/1b/2 xong
-state: PAUSED
-stopped_at: Tạm dừng theo yêu cầu user sau lượt D2 thứ 2; DB local có 1916 mốc (quote 1671 mốc khớp), chưa deploy
-next: Chạy tiếp D2 (còn 47: bắt đầu c00053, theo `tier D2 list`), rồi D3 (232), D4 (934); xem lại mô tả mỏng của bảo vật
-blocker: -
-changelog: agent-logs/changelogs/2026-12-20-b15-ngoai-hinh-1a.md
+task: K1 icon — logo PNTTWIKI bản tinh chỉnh (premium) dựng bằng design/k1-logo/build_logo.py, đang tinh chỉnh qua bình luận canvas
+state: IN_PROGRESS
+stopped_at: Bản premium gần xong (khối 3D, nét khắc chữ V, trúc khắc ở Ngọc giản, nhát chém + vân sét nền ở Ma hoá); SVG trong design/k1-logo/*.svg vẫn là bản cũ
+next: User duyệt bản premium → xuất lại logo/favicon SVG từ build_logo.py → gắn menu/favicon theo theme; Dòng đời B14 tạm dừng ở D2 48/95
+blocker: chờ user duyệt bản premium
+changelog: agent-logs/changelogs/2026-12-21-k1-logo.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-20 — B15 rà ngoại hình đợt 1a + kế hoạch Dòng đời đầy đủ
@@ -37,6 +37,15 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] Tra cứu (user góp ý 2026-12-20, commit 2fd096f): nền nhóm trong suốt (màu chip phủ 11%/17%); bộ lọc xuống dưới Nhóm theo/Sắp xếp, 1 dòng "Lọc theo" với icon phễu, bấm tiêu đề mới xổ lựa chọn (không nền), bấm ngoài/Esc ẩn; icon ↺ bỏ lọc cuối dòng
 - [x] Deploy prod 2026-12-20: code 2fd096f + DB (2 mốc Ngân Nguyệt); prod có bộ lọc mới, icon bỏ lọc, mốc Ngân Nguyệt
 - Chạy lại dữ liệu nếu cần: `tools/pha2_b3_characters.py` → `pha2_b12_looks.py load` → `pha2_b13_transforms.py load` → `pha2_b14_life.py load` (kết quả subagent ở `data/audit/b12|b13|b14/`). Nhớ khởi động lại server sau khi thêm bảng mới (`_has_table` cache).
+
+### 🚧 2026-12-21 — K1 logo PNTTWIKI
+- [x] Chốt: phiến ngọc giản (nắp có lỗ + 2 gờ mây, thân đáy nhọn), chữ 凡 nét sắc có thanh đậm, **bản có vòng tròn mảnh** quanh chữ (vòng = màu chữ pha 30% màu phiến, đặc)
+- [x] Màu: Ngọc giản xanh `#1c8a6a` (chữ `#d6f2e4`); Ma hoá đỏ son `#d9341f` (chữ `#ffd9cf`, vệt sáng cam `#ff9a4d`). Bỏ vàng/hồng
+- [x] Xuất `design/k1-logo/logo-{xanh,do}.svg` (nắp khoét lỗ thật, nền trong suốt) và `favicon-{xanh,do}.svg` (bỏ vòng + quầng cho cỡ nhỏ)
+- [ ] Logo ngang (chữ PNTTWIKI Cinzel) chưa xuất SVG — cần đổi chữ sang đường nét
+- [x] 2026-12-21 Bản tinh chỉnh (premium), artboard "Bản tinh chỉnh" trên canvas: nguồn `design/k1-logo/build_logo.py` (+ `bamboo_alpha.svgfrag`, `bamboo_nodes.svgfrag`, `slash_veins.svgfrag`); chi tiết + các quyết định của user trong changelog `2026-12-21-k1-logo.md`
+- [ ] Xuất lại `logo-*.svg`, `favicon-*.svg` từ bản premium (file hiện tại là bản đầu, trước tinh chỉnh)
+- [ ] Gắn vào web + icon nhân vật/thực thể; canvas thiết kế: claude.ai/artifact/KWE1MVJnEbB1iPntBPpZKw
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
 - [ ] **K1 — Thiết kế icon**: logo PNTTWIKI, icon nhân vật (theo giới tính/chủng tộc/vai trò), icon thực thể (5 loại: địa danh, thế lực, vật phẩm, công pháp, sinh vật; có thể chia nhỏ theo `type`). Dùng thống nhất ở menu, danh sách, đồ thị Quan hệ, Hành trình.
