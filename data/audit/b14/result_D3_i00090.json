@@ -1,0 +1,115 @@
+{
+ "id": "i00090",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 737,
+   "title": "Trấn tông chi bảo Quỷ La Phiên của Âm La Tông",
+   "desc": "Tu sĩ Âm La Tông nói trấn tông chi bảo Quỷ La Phiên bị chính đạo phá hủy, cần nhiều sinh hồn chữa trị.",
+   "place": "Đại Tấn",
+   "quote": "trấn tông chi bảo Quỷ La Phiên của Âm La Tông chúng ta bị đám gia hỏa chính đạo phá hủy",
+   "conf": "med"
+  },
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 754,
+   "title": "Một trong chủ phiên của mười hai Quỷ La Phiên",
+   "desc": "Ma tu Âm La Tông (hắc bào thanh niên) xuất tiểu phiên, tự nhận là một trong chủ phiên của mười hai Quỷ La Phiên.",
+   "place": "",
+   "quote": "Đây là một trong chủ phiên của mười hai Quỷ La Phiên",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 754,
+   "reveal": 754,
+   "title": "Phát uy lực lớn nhất đối Hàn Lập",
+   "desc": "Ma tu cắm phiên trước người, âm phong quỷ vụ nổi lên, khô lâu đầu bay ra tấn công kiếm trận của Hàn Lập.",
+   "place": "",
+   "quote": "phát động uy lực lớn nhất Quỷ La Phiên trong tay.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 755,
+   "reveal": 755,
+   "title": "Cự viên nuốt nguyên âm ma đầu trong phiên",
+   "desc": "Yêu viên của Hàn Lập cắn nuốt ma đầu trong phiên, cả chủ ma đầu cũng không chống nổi, phiên suy yếu.",
+   "place": "",
+   "quote": "trực tiếp cắn nuốt Âm La phiên nguyên âm ma đầu",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": false,
+   "at": 756,
+   "reveal": 848,
+   "title": "Giao đệ nhị Nguyên Anh luyện hóa",
+   "desc": "Sau khi Hàn Lập diệt ma tu Âm La Tông, phiên được giao đệ nhị Nguyên Anh luyện hóa sử dụng, thành pháp bảo duy nhất không bị Ngũ quỷ tỏa thần hạn chế.",
+   "place": "",
+   "quote": "ngay từ đầu giao cho đệ nhị nguyên anh luyện hóa sử dụng",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 848,
+   "reveal": 848,
+   "title": "Dùng luyện nguyên thần Phệ Kim Trùng",
+   "desc": "Hàn Lập dùng ma khí trong phiên rút nguyên thần Phệ Kim Trùng thành thục, luyện thành nguyên âm ma đầu theo phương pháp sưu hồn được.",
+   "place": "",
+   "quote": "dùng tinh thuần ma khí trong Âm La phiên đem nguyên thần của chúng rút ra",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 849,
+   "reveal": 849,
+   "title": "Hút nguyên thần Phệ Kim Trùng vào phiên",
+   "desc": "Sau nửa tháng làm phép, lấy nguyên thần Phệ Kim Trùng trưởng thành hút vào phiên, rồi nhập xác trùng luyện thành yêu thi.",
+   "place": "",
+   "quote": "rồi hút vào trong Âm La phiên",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 850,
+   "reveal": 850,
+   "title": "Đệ nhị Nguyên Anh thu phiên vào thân",
+   "desc": "Đệ nhị Nguyên Anh hút Âm La Phiên vào cơ thể rồi lặn vào thiên linh cái Hàn Lập.",
+   "place": "",
+   "quote": "trực tiếp đem Âm La Phiên hút vào trong cơ thể",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 859,
+   "reveal": 859,
+   "title": "Lộ phiên, bị nhận là Âm La Tông chấp pháp trưởng lão",
+   "desc": "Hàn Lập mở phiên cho đệ nhị Nguyên Anh nhập vào, hai kẻ Cửu Tiên cung nhận ra trấn tông chi bảo Âm La Tông và hoảng sợ.",
+   "place": "",
+   "quote": "Âm La phiên! Ngươi là Âm La tông chấp pháp trưởng lão!",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 947,
+   "reveal": 947,
+   "title": "Âm La Tông truy tìm kẻ cướp phiên",
+   "desc": "Đại trưởng lão Âm La Tông biết có tu sĩ giết Tứ trưởng lão, cướp Âm La phiên, ra lệnh truy tìm ở Nam Cương.",
+   "place": "Nam Cương",
+   "quote": "cướp đi cây Âm La phiên của bổn môn",
+   "conf": "med"
+  }
+ ]
+}
