@@ -1,0 +1,145 @@
+{
+ "id": "c00103",
+ "related_ids": [],
+ "note": "Lũng Đông (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1277,
+  1292,
+  1293,
+  1299,
+  1300,
+  1302,
+  1304,
+  1305,
+  1307,
+  1309,
+  1310,
+  1319,
+  1320,
+  1321,
+  1761
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Chí Thanh niên",
+    "first_seq": 1292
+   },
+   {
+    "name": "Lũng huynh",
+    "first_seq": 1292
+   },
+   {
+    "name": "Lũng thanh niên",
+    "first_seq": 1292
+   },
+   {
+    "name": "Lũng Đông",
+    "first_seq": 1292
+   },
+   {
+    "name": "Thanh niên nốt ruồi đỏ",
+    "first_seq": 1292
+   },
+   {
+    "name": "Tử bào thanh niên",
+    "first_seq": 1292
+   },
+   {
+    "name": "Lũng mỗ",
+    "first_seq": 1295
+   },
+   {
+    "name": "Lũng đạo hữu",
+    "first_seq": 1295
+   },
+   {
+    "name": "Lũ Đông",
+    "first_seq": 1300
+   },
+   {
+    "name": "huyết chí thanh niên",
+    "first_seq": 1300
+   },
+   {
+    "name": "thanh niên nốt ruồi đỏ",
+    "first_seq": 1300
+   },
+   {
+    "name": "Huyết Chí thanh niên",
+    "first_seq": 1307
+   },
+   {
+    "name": "long đạo hữu",
+    "first_seq": 1307
+   },
+   {
+    "name": "thanh niên áo tím",
+    "first_seq": 1307
+   },
+   {
+    "name": "Lũng gia thiếu chủ",
+    "first_seq": 1312
+   },
+   {
+    "name": "Lũng thiếu chủ",
+    "first_seq": 1312
+   },
+   {
+    "name": "đại thiếu gia của Lũng gia",
+    "first_seq": 1312
+   },
+   {
+    "name": "Lũng gia Thiếu chủ",
+    "first_seq": 1761
+   },
+   {
+    "name": "tôn nhi",
+    "first_seq": 1761
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1292
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1292,
+    "value": "Lũng gia"
+   },
+   {
+    "seq": 1315,
+    "value": "Lũng gia (thiếu chủ, bị nghi là kẻ tạo chân long chi phách)"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

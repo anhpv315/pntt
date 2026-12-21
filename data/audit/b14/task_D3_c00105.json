@@ -1,0 +1,60 @@
+{
+ "id": "c00105",
+ "related_ids": [],
+ "note": "Chỉ Thủy (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2005,
+  2020,
+  2061,
+  2081,
+  2082
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chỉ Thủy",
+    "first_seq": 2005
+   },
+   {
+    "name": "Chi Thủy",
+    "first_seq": 2061
+   },
+   {
+    "name": "gã thanh niên Linh tộc",
+    "first_seq": 2070
+   },
+   {
+    "name": "thanh niên Linh tộc",
+    "first_seq": 2078
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2005
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "bay đến bên cạnh hắc bào thanh niên, bị thu giữ",
+     "first_seq": 2082,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

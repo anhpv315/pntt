@@ -1,0 +1,115 @@
+{
+ "id": "c00096",
+ "related_ids": [],
+ "note": "Lỗ Vệ Anh (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  701,
+  704,
+  768,
+  769,
+  775,
+  776,
+  778,
+  779,
+  782,
+  785,
+  786,
+  788,
+  789,
+  791,
+  792,
+  796,
+  797,
+  798
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lỗ Vệ Anh",
+    "first_seq": 701
+   },
+   {
+    "name": "Lỗ trưởng lão",
+    "first_seq": 701
+   },
+   {
+    "name": "Lỗ đạo hữu",
+    "first_seq": 768
+   },
+   {
+    "name": "lão giả họ Lỗ",
+    "first_seq": 775
+   },
+   {
+    "name": "Lỗ huynh",
+    "first_seq": 780
+   },
+   {
+    "name": "trưởng lão họ Lỗ",
+    "first_seq": 780
+   },
+   {
+    "name": "tu sĩ họ Lỗ",
+    "first_seq": 786
+   },
+   {
+    "name": "Lỗ mỗ",
+    "first_seq": 792
+   },
+   {
+    "name": "lão già họ Lỗ",
+    "first_seq": 798
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "chỗ ở tạm thời trong Vạn Linh Sơn (ẩn bằng tiểu tu di cấm ph",
+     "first_seq": 768,
+     "n": 1
+    },
+    {
+     "place": "nội cốc Trụy Ma Cốc",
+     "first_seq": 781,
+     "n": 1
+    },
+    {
+     "place": "đi cùng Nam Lũng Hầu tới Huyết chú chi môn",
+     "first_seq": 788,
+     "n": 1
+    },
+    {
+     "place": "đáy thủy đàm trước Huyết chú chi môn",
+     "first_seq": 789,
+     "n": 1
+    },
+    {
+     "place": "đại sảnh dưới lòng đất sau Huyết chú chi môn",
+     "first_seq": 791,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 798,
+    "kind": "bi_huy",
+    "form": "chết (Nguyên Anh bị mặt quỷ nuốt)",
+    "desc": "Nguyên Anh thoát khỏi thân định trốn bị mặt quỷ trên lưng 'Nam Lũng Hầu' đâm xuyên rồi nuốt; sinh cơ cơ thể đứt đoạn."
+   }
+  ]
+ }
+}

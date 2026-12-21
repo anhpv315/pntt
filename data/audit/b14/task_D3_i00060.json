@@ -1,0 +1,51 @@
+{
+ "id": "i00060",
+ "related_ids": [],
+ "note": "nhân hình Khôi Lỗi (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1063,
+  1071,
+  1072,
+  1097,
+  1120,
+  1146,
+  1147,
+  1157,
+  1160,
+  1175,
+  1191,
+  1192,
+  1199
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "nhân hình Khôi Lỗi",
+    "first_seq": 1077
+   },
+   {
+    "name": "Nhân hình Khôi Lỗi",
+    "first_seq": 1083
+   },
+   {
+    "name": "nhân hình khôi lỗi",
+    "first_seq": 1175
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

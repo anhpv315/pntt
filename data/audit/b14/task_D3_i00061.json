@@ -1,0 +1,55 @@
+{
+ "id": "i00061",
+ "related_ids": [],
+ "note": "Giáp Nguyên Phù (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1280,
+  1405,
+  1438,
+  1672,
+  1673
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giáp Nguyên Phù",
+    "first_seq": 1280
+   },
+   {
+    "name": "Giáp Nguyên phù",
+    "first_seq": 1492
+   },
+   {
+    "name": "Giáp nguyên phù",
+    "first_seq": 1589
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

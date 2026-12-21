@@ -1,0 +1,60 @@
+{
+ "id": "x00013",
+ "related_ids": [],
+ "note": "Minh Trùng Mẫu (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2119,
+  2146,
+  2204,
+  2206,
+  2207,
+  2209,
+  2217,
+  2218,
+  2222,
+  2223,
+  2225,
+  2226,
+  2227,
+  2228,
+  2229,
+  2231,
+  2232,
+  2233,
+  2234,
+  2235,
+  2236,
+  2238,
+  2241,
+  2338
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Trùng Mẫu",
+    "first_seq": 2119
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

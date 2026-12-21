@@ -1,0 +1,82 @@
+{
+ "id": "c00106",
+ "related_ids": [],
+ "note": "Niết Bàn (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2086,
+  2090,
+  2095,
+  2100,
+  2101,
+  2102,
+  2104,
+  2162,
+  2163,
+  2174,
+  2175,
+  2226,
+  2235,
+  2239,
+  2279,
+  2280,
+  2312,
+  2372,
+  2419,
+  2429
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Niết Bàn Thánh Tổ",
+    "first_seq": 2090
+   },
+   {
+    "name": "Niết Bàn",
+    "first_seq": 2095
+   },
+   {
+    "name": "Niết Bàn đạo hữu",
+    "first_seq": 2095
+   },
+   {
+    "name": "Niết Bàn Thánh tổ",
+    "first_seq": 2100
+   },
+   {
+    "name": "lão gia hỏa Niết Bàn",
+    "first_seq": 2100
+   },
+   {
+    "name": "Niết Bàn đại nhân",
+    "first_seq": 2105
+   },
+   {
+    "name": "thanh niên mặc chiến giáp trong suốt",
+    "first_seq": 2239
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

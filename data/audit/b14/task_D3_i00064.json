@@ -1,0 +1,44 @@
+{
+ "id": "i00064",
+ "related_ids": [],
+ "note": "Trấn Ma Tỏa (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1688,
+  2136
+ ],
+ "summary_mentions": [
+  1901,
+  1920,
+  1922,
+  1938,
+  1943,
+  1956,
+  1957,
+  1960
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trấn Ma Tỏa",
+    "first_seq": 1900
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

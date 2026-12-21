@@ -1,0 +1,116 @@
+{
+ "id": "c00095",
+ "related_ids": [],
+ "note": "Mai Ngưng (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  521,
+  564,
+  565,
+  566,
+  567,
+  570,
+  571,
+  572,
+  573,
+  574,
+  576,
+  577,
+  578,
+  581,
+  582,
+  695,
+  696,
+  723,
+  724,
+  725,
+  762
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mai Ngưng",
+    "first_seq": 564
+   },
+   {
+    "name": "cô gái",
+    "first_seq": 564
+   },
+   {
+    "name": "Mai cô nương",
+    "first_seq": 568
+   },
+   {
+    "name": "Mai đạo hữu",
+    "first_seq": 574
+   },
+   {
+    "name": "Mụi Mụi",
+    "first_seq": 581
+   },
+   {
+    "name": "Mai muội muội",
+    "first_seq": 723
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 581
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 724,
+    "value": "chưa gia nhập tông môn nào"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "âm minh (bị quỷ vụ truyền tống)",
+     "first_seq": 564,
+     "n": 1
+    },
+    {
+     "place": "thôn lạc đá đen có tường cao",
+     "first_seq": 566,
+     "n": 1
+    },
+    {
+     "place": "Âm Minh giới (thôn)",
+     "first_seq": 569,
+     "n": 1
+    },
+    {
+     "place": "vùng biển lạ ngoài âm minh",
+     "first_seq": 580,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [
+    {
+     "place": "sơn cốc ngoài Thiên Nhất thành",
+     "first_seq": 723,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

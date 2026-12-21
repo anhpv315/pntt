@@ -1,0 +1,82 @@
+{
+ "id": "c00098",
+ "related_ids": [],
+ "note": "Thiên Khuê Lang Vương (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1735,
+  1964,
+  2142
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Khuê Lang Vương",
+    "first_seq": 1026
+   },
+   {
+    "name": "Lang Vương",
+    "first_seq": 1730
+   },
+   {
+    "name": "Thiên Khuê",
+    "first_seq": 1730
+   },
+   {
+    "name": "Thiên Khuê Lang vương",
+    "first_seq": 1730
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1964,
+    "value": "bị Ngao Khiếu định lấy lại ngôi Lang vương cho Ngân Nguyệt"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

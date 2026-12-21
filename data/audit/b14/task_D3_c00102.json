@@ -1,0 +1,123 @@
+{
+ "id": "c00102",
+ "related_ids": [],
+ "note": "Lôi Lan (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1224,
+  1366,
+  1367,
+  1369,
+  1370,
+  1371,
+  1372,
+  1375,
+  1377,
+  1378,
+  1383,
+  1387,
+  1391,
+  1392,
+  1393,
+  1394,
+  1779
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lan nhi",
+    "first_seq": 1224
+   },
+   {
+    "name": "thiếu nữ thanh tú",
+    "first_seq": 1224
+   },
+   {
+    "name": "Lôi Lan",
+    "first_seq": 1366
+   },
+   {
+    "name": "Lôi cô nương",
+    "first_seq": 1366
+   },
+   {
+    "name": "Lôi muội muội",
+    "first_seq": 1366
+   },
+   {
+    "name": "Lôi tiểu thư",
+    "first_seq": 1366
+   },
+   {
+    "name": "ngân sam nữ tử",
+    "first_seq": 1366
+   },
+   {
+    "name": "Lôi sư muội",
+    "first_seq": 1385
+   },
+   {
+    "name": "Lan Thánh chủ",
+    "first_seq": 1779
+   },
+   {
+    "name": "Lôi thánh chủ",
+    "first_seq": 1779
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Linh Tướng",
+    "first_seq": 1380
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1394,
+    "value": "tách khỏi Hàn Lập, tự chạy về mặt đất"
+   },
+   {
+    "seq": 1777,
+    "value": "thánh chủ Thiên Bằng tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "giác kỹ tràng",
+     "first_seq": 1370,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đường tới Địa Uyên tu luyện Băng Sát bí thuật",
+     "first_seq": 1779,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

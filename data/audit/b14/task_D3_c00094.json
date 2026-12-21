@@ -1,0 +1,95 @@
+{
+ "id": "c00094",
+ "related_ids": [],
+ "note": "Dư Tử Đồng (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  1,
+  581
+ ],
+ "summary_mentions": [
+  41,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  63,
+  66,
+  116
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dư Tử Đồng",
+    "first_seq": 41
+   },
+   {
+    "name": "tên thanh niên",
+    "first_seq": 54
+   },
+   {
+    "name": "đệ tam nhân",
+    "first_seq": 54
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 57
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 57,
+    "value": "rời nơi ẩn cư, vào thế tục"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "giọng nói vang trong đầu Mặc đại phu",
+     "first_seq": 41,
+     "n": 1
+    },
+    {
+     "place": "trốn trong góc nhà đá",
+     "first_seq": 56,
+     "n": 1
+    },
+    {
+     "place": "nguyên thần chui vào cơ thể Mặc đại phu",
+     "first_seq": 57,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": [
+   {
+    "seq": 54,
+    "kind": "nhuc_than",
+    "form": "nguyên thần (thân xác bị Mặc đại phu giết)",
+    "desc": "Dư Tử Đồng chỉ còn hình thái nguyên thần sau khi thân xác bị Mặc đại phu huỷ, truyền phương pháp đoạt xá cho Mặc đại phu để đổi lấy thân xác linh căn."
+   }
+  ]
+ }
+}

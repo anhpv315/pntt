@@ -1,0 +1,123 @@
+{
+ "id": "c00099",
+ "related_ids": [],
+ "note": "Xa lão yêu (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1008,
+  1050,
+  1052,
+  1053,
+  1056,
+  1057,
+  1074,
+  1075,
+  1076,
+  1078,
+  1079,
+  1081,
+  1128,
+  1136,
+  1138,
+  1151,
+  1166,
+  1174,
+  1177,
+  1180,
+  1193,
+  1194,
+  1203,
+  1204,
+  1205
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Xa huynh",
+    "first_seq": 1050
+   },
+   {
+    "name": "Xa lão yêu",
+    "first_seq": 1050
+   },
+   {
+    "name": "Xa đạo hữu",
+    "first_seq": 1050
+   },
+   {
+    "name": "hài đồng",
+    "first_seq": 1050
+   },
+   {
+    "name": "nam đồng",
+    "first_seq": 1050
+   },
+   {
+    "name": "tiểu đồng",
+    "first_seq": 1050
+   },
+   {
+    "name": "đồng tử",
+    "first_seq": 1050
+   },
+   {
+    "name": "lão yêu",
+    "first_seq": 1056
+   },
+   {
+    "name": "tiểu đồng tử",
+    "first_seq": 1056
+   },
+   {
+    "name": "Xa lão",
+    "first_seq": 1073
+   },
+   {
+    "name": "phó cốc chủ Vạn Yêu Cốc",
+    "first_seq": 1073
+   },
+   {
+    "name": "ấu đồng",
+    "first_seq": 1073
+   },
+   {
+    "name": "đứa bé",
+    "first_seq": 1077
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1074,
+    "value": "phó cốc chủ Vạn Yêu Cốc"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "hóa thân xuất hiện ở Hư Linh điện",
+     "first_seq": 1074,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1053,
+    "kind": "phan_than",
+    "form": "phân thân (đồng tử) tại Băng Hải",
+    "desc": "Chỉ có phân thân đồng tử đến, bản thể ở Vạn Yêu Cốc."
+   }
+  ]
+ }
+}

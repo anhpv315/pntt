@@ -1,0 +1,59 @@
+{
+ "id": "i00067",
+ "related_ids": [],
+ "note": "Dị Ma Kim (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2021,
+  2022,
+  2027,
+  2028,
+  2058,
+  2059,
+  2060,
+  2105,
+  2111,
+  2112,
+  2120,
+  2121,
+  2122,
+  2123,
+  2126,
+  2165,
+  2166
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dị Ma Kim",
+    "first_seq": 2021
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "trữ vật trạc",
+     "first_seq": 2023,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

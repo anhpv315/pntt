@@ -1,0 +1,88 @@
+{
+ "id": "i00055",
+ "related_ids": [],
+ "note": "kim nhận (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  146,
+  2004
+ ],
+ "summary_mentions": [
+  186,
+  195,
+  198,
+  199,
+  337,
+  1662,
+  1928
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "kim nhận",
+    "first_seq": 195
+   },
+   {
+    "name": "Kim nhận",
+    "first_seq": 238
+   },
+   {
+    "name": "Kim Nhận",
+    "first_seq": 1784
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 337,
+    "kind": "hu_hai",
+    "form": "phần lớn bị hủy",
+    "desc": "Bọ ngựa khổng lồ chém nát phần lớn kim nhận."
+   }
+  ]
+ }
+}

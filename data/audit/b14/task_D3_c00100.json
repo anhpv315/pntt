@@ -1,0 +1,99 @@
+{
+ "id": "c00100",
+ "related_ids": [],
+ "note": "Phách Hoàng (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1297,
+  1418,
+  1712,
+  1713,
+  1722,
+  1727,
+  1728,
+  1733,
+  1801
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Vũ Phách Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Phách Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Bạch ảnh",
+    "first_seq": 1297
+   },
+   {
+    "name": "Huyền Vũ",
+    "first_seq": 1297
+   },
+   {
+    "name": "Huyền Vũ huynh",
+    "first_seq": 1297
+   },
+   {
+    "name": "Phách Hoàng đại nhân",
+    "first_seq": 1718
+   },
+   {
+    "name": "Phách Hoàng đạo hữu",
+    "first_seq": 1718
+   },
+   {
+    "name": "Bá Hoàng",
+    "first_seq": 1727
+   },
+   {
+    "name": "Huyền Vũ đạo hữu",
+    "first_seq": 1727
+   },
+   {
+    "name": "Huyền Vũ Phách vương",
+    "first_seq": 1733
+   },
+   {
+    "name": "bổn Phách hoàng",
+    "first_seq": 1733
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đến Cửu Tiên Sơn cùng cự thú, ngụ Hắc thành trên Hắc Sơn",
+     "first_seq": 1728,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
