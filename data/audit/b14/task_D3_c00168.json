@@ -1,0 +1,68 @@
+{
+ "id": "c00168",
+ "related_ids": [],
+ "note": "Việt Tông (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1544,
+  1545,
+  1546,
+  1547,
+  1548,
+  1549,
+  1551,
+  1552,
+  1554,
+  1555,
+  1557,
+  1559,
+  1577
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Việt Tông",
+    "first_seq": 1544
+   },
+   {
+    "name": "Việt huynh",
+    "first_seq": 1554
+   },
+   {
+    "name": "Việt đạo hữu",
+    "first_seq": 1554
+   },
+   {
+    "name": "Việt hiền chất",
+    "first_seq": 1584
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1544
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "động quật trong núi nhỏ gần đó (nghỉ ngơi)",
+     "first_seq": 1559,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "c00164",
+ "related_ids": [],
+ "note": "Hô lão ma (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  879,
+  881,
+  964,
+  965,
+  966,
+  967,
+  969,
+  970,
+  973,
+  976,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  1030,
+  1032,
+  1034,
+  1063,
+  1084,
+  1085,
+  1104,
+  1134,
+  1154,
+  1156,
+  1160,
+  1180,
+  1181,
+  1182,
+  1183,
+  1184,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189,
+  1233,
+  1278,
+  1282,
+  1283,
+  1284,
+  1517,
+  1684
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hô Khánh Lôi",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hô huynh",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hô lão ma",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hô mỗ",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hô tiền bối",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hô đạo hữu",
+    "first_seq": 1180
+   },
+   {
+    "name": "Ma cung chủ nhân",
+    "first_seq": 1180
+   },
+   {
+    "name": "Mộc Quan lão giả",
+    "first_seq": 1180
+   },
+   {
+    "name": "Hồ lão ma",
+    "first_seq": 1185
+   },
+   {
+    "name": "Mộc lão giả",
+    "first_seq": 1185
+   },
+   {
+    "name": "mộc quan lão giả",
+    "first_seq": 1185
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 1193
+   },
+   {
+    "name": "Hô Lão Ma",
+    "first_seq": 1684
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1181
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

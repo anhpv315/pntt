@@ -1,0 +1,99 @@
+{
+ "id": "c00165",
+ "related_ids": [],
+ "note": "Minh lão quái (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1257,
+  1258,
+  1262,
+  1263,
+  1278,
+  1282,
+  1283,
+  1284,
+  1343
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh lão quái",
+    "first_seq": 1257
+   },
+   {
+    "name": "gia sư của Ông hán tử",
+    "first_seq": 1257
+   },
+   {
+    "name": "Phỉ Thúy Giao Long",
+    "first_seq": 1262
+   },
+   {
+    "name": "Minh huynh",
+    "first_seq": 1278
+   },
+   {
+    "name": "Minh mỗ",
+    "first_seq": 1278
+   },
+   {
+    "name": "Minh đạo hữu",
+    "first_seq": 1278
+   },
+   {
+    "name": "Phỉ Thúy Tiểu Giao",
+    "first_seq": 1278
+   },
+   {
+    "name": "Giao Long",
+    "first_seq": 1282
+   },
+   {
+    "name": "Lục Giao",
+    "first_seq": 1282
+   },
+   {
+    "name": "Minh lão ma",
+    "first_seq": 1282
+   },
+   {
+    "name": "Phỉ Thuý Tiểu Giao",
+    "first_seq": 1282
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1282
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "tiểu sơn ngoài vạn lý",
+     "first_seq": 1278,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1282,
+    "kind": "hu_hai",
+    "form": "Tiểu Giao gãy một sừng",
+    "desc": "Hóa thân Tiểu Giao của Minh lão quái bị chặt gãy một sừng, vảy loang lổ khi chạy trốn."
+   }
+  ]
+ }
+}

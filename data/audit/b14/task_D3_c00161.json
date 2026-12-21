@@ -1,0 +1,79 @@
+{
+ "id": "c00161",
+ "related_ids": [],
+ "note": "Tào Mộng Dung (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  866,
+  867,
+  868,
+  900,
+  901,
+  938,
+  1020
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tào Mộng Dung",
+    "first_seq": 866
+   },
+   {
+    "name": "nhị tiểu thư",
+    "first_seq": 866
+   },
+   {
+    "name": "Tào cô nương",
+    "first_seq": 868
+   },
+   {
+    "name": "Tào sư muội",
+    "first_seq": 868
+   },
+   {
+    "name": "Mộng Dung",
+    "first_seq": 900
+   },
+   {
+    "name": "Tào đạo hữu",
+    "first_seq": 900
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 867
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 867,
+    "value": "Huyền Ngọc đạo (đệ tử)"
+   },
+   {
+    "seq": 868,
+    "value": "Huyền Ngọc phái (ký danh đệ tử)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

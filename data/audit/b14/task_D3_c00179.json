@@ -1,0 +1,80 @@
+{
+ "id": "c00179",
+ "related_ids": [],
+ "note": "Đồng Nha (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2210,
+  2211,
+  2212,
+  2213,
+  2239
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đồng Lão",
+    "first_seq": 2210
+   },
+   {
+    "name": "Đồng Nha",
+    "first_seq": 2210
+   },
+   {
+    "name": "Đồng Nha Lão Nhân",
+    "first_seq": 2210
+   },
+   {
+    "name": "Đồng Nha đạo hữu",
+    "first_seq": 2210
+   },
+   {
+    "name": "lão già mặt khoặm",
+    "first_seq": 2211
+   },
+   {
+    "name": "lão già mặt mày vàng vọt",
+    "first_seq": 2211
+   },
+   {
+    "name": "Đồng Nha huynh",
+    "first_seq": 2211
+   },
+   {
+    "name": "lão già Đồng Nha",
+    "first_seq": 2216
+   },
+   {
+    "name": "đám người Đồng Nha",
+    "first_seq": 2222
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Thánh giới",
+     "first_seq": 2210,
+     "n": 1
+    },
+    {
+     "place": "dẫn người giới diện Thiên Nha vào sâu cung điện ngầm",
+     "first_seq": 2217,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

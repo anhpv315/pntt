@@ -1,0 +1,83 @@
+{
+ "id": "c00180",
+ "related_ids": [],
+ "note": "Kim Đồng (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2174,
+  2183,
+  2198,
+  2203,
+  2241,
+  2251,
+  2252,
+  2267,
+  2291,
+  2310,
+  2311,
+  2312,
+  2314,
+  2343,
+  2344,
+  2346,
+  2347,
+  2363,
+  2370,
+  2371,
+  2372,
+  2374,
+  2382,
+  2405,
+  2417,
+  2418,
+  2439
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Đồng",
+    "first_seq": 2291
+   },
+   {
+    "name": "Phệ Kim Trùng Vương",
+    "first_seq": 2291
+   },
+   {
+    "name": "Kim nhi",
+    "first_seq": 2312
+   },
+   {
+    "name": "Trùng Vương",
+    "first_seq": 2312
+   },
+   {
+    "name": "Tử Kim Tiểu Nhân",
+    "first_seq": 2312
+   },
+   {
+    "name": "Kim Nhi",
+    "first_seq": 2370
+   },
+   {
+    "name": "Phệ Kim Tiên",
+    "first_seq": 2417
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

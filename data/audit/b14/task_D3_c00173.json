@@ -1,0 +1,81 @@
+{
+ "id": "c00173",
+ "related_ids": [],
+ "note": "Phi Nha (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1895,
+  1903,
+  1906,
+  1915,
+  1916,
+  1918
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lãnh Nhận",
+    "first_seq": 1895
+   },
+   {
+    "name": "Lãnh huynh",
+    "first_seq": 1895
+   },
+   {
+    "name": "Phi Nha",
+    "first_seq": 1895
+   },
+   {
+    "name": "bạch bào thiếu niên",
+    "first_seq": 1895
+   },
+   {
+    "name": "bạch bào nam tử",
+    "first_seq": 1906
+   },
+   {
+    "name": "thiếu niên mặc áo bào trắng",
+    "first_seq": 1906
+   },
+   {
+    "name": "Ma Tôn bạch bào",
+    "first_seq": 1915
+   },
+   {
+    "name": "áo bào trắng thiếu niên",
+    "first_seq": 1915
+   },
+   {
+    "name": "Bạch bào thiếu niên",
+    "first_seq": 1918
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1895
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đuổi theo Lâm Loan tiên tử",
+     "first_seq": 1918,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

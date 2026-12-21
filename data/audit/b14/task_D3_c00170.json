@@ -1,0 +1,161 @@
+{
+ "id": "c00170",
+ "related_ids": [],
+ "note": "Chi tiên (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1359,
+  2442
+ ],
+ "summary_mentions": [
+  1547,
+  1550,
+  1553,
+  1554,
+  1558,
+  1578,
+  1583,
+  1584,
+  1586,
+  1588,
+  1589,
+  1590,
+  1597,
+  1598,
+  1599,
+  1606,
+  1891,
+  1895,
+  1911,
+  1913,
+  1926,
+  1927,
+  1929,
+  1940,
+  1945,
+  1947,
+  2027,
+  2096,
+  2098,
+  2138,
+  2162,
+  2298
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chi tiên",
+    "first_seq": 1597
+   },
+   {
+    "name": "các hạ",
+    "first_seq": 1597
+   },
+   {
+    "name": "chi tiên",
+    "first_seq": 1606
+   },
+   {
+    "name": "linh khu",
+    "first_seq": 1606
+   },
+   {
+    "name": "thân thể chi tiên",
+    "first_seq": 1606
+   },
+   {
+    "name": "Linh Khu",
+    "first_seq": 1924
+   },
+   {
+    "name": "Linh khu",
+    "first_seq": 1924
+   },
+   {
+    "name": "gã thanh niên da xanh",
+    "first_seq": 1945
+   },
+   {
+    "name": "linh khu của Hàn Lập",
+    "first_seq": 1945
+   },
+   {
+    "name": "Chi Tiên Linh Khu",
+    "first_seq": 2298
+   },
+   {
+    "name": "Linh Khu Hóa Thân",
+    "first_seq": 2298
+   },
+   {
+    "name": "Lục Ảnh",
+    "first_seq": 2298
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "mật thất động phủ Hàn Lập",
+     "first_seq": 1597,
+     "n": 1
+    },
+    {
+     "place": "dược viên động phủ Hàn Lập",
+     "first_seq": 1598,
+     "n": 1
+    },
+    {
+     "place": "dược viên cắm rễ",
+     "first_seq": 1599,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "nhập vào thân thể Hàn Lập",
+     "first_seq": 1929,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1606,
+    "kind": "bien_the",
+    "form": "linh khu (thế thân Hàn Lập)",
+    "desc": "Thân thể chi tiên được luyện thành linh khu, hấp thu linh dịch tăng pháp lực."
+   },
+   {
+    "seq": 1606,
+    "kind": "trung_sinh",
+    "form": "nguyên thần binh giải vào luân hồi",
+    "desc": "Nguyên thần chi tiên bị binh giải đi vào luân hồi theo thoả thuận."
+   }
+  ]
+ }
+}

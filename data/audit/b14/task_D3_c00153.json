@@ -1,0 +1,51 @@
+{
+ "id": "c00153",
+ "related_ids": [],
+ "note": "Ngô Phong (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  148,
+  149,
+  158,
+  159,
+  167,
+  168
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngô Phong",
+    "first_seq": 148
+   },
+   {
+    "name": "Ngô sư huynh",
+    "first_seq": 148
+   },
+   {
+    "name": "truyền công sư huynh",
+    "first_seq": 151
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 158
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

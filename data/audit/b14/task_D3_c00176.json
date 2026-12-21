@@ -1,0 +1,47 @@
+{
+ "id": "c00176",
+ "related_ids": [],
+ "note": "Thiên Khấp (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2011,
+  2105,
+  2107,
+  2126
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Khấp",
+    "first_seq": 2011
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "Khốn Linh Cốc, truy tìm Bảo Hoa cùng Hạc Nhan",
+     "first_seq": 2105,
+     "n": 1
+    },
+    {
+     "place": "bỏ chạy khỏi Huyền Thiên Lĩnh Vực",
+     "first_seq": 2107,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

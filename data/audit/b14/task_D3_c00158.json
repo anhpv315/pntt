@@ -1,0 +1,99 @@
+{
+ "id": "c00158",
+ "related_ids": [],
+ "note": "Độc Giao (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  507,
+  530,
+  531,
+  532,
+  536,
+  537,
+  539,
+  610,
+  732,
+  734,
+  735,
+  818,
+  931
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giao Thủ Cương Vĩ",
+    "first_seq": 530
+   },
+   {
+    "name": "Vũ huynh",
+    "first_seq": 530
+   },
+   {
+    "name": "Vũ đạo hữu",
+    "first_seq": 530
+   },
+   {
+    "name": "Độc Giao",
+    "first_seq": 530
+   },
+   {
+    "name": "Vũ mỗ",
+    "first_seq": 533
+   },
+   {
+    "name": "Giao hồn",
+    "first_seq": 734
+   },
+   {
+    "name": "tiểu giao",
+    "first_seq": 734
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Hình",
+    "first_seq": 530
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 734,
+    "kind": "khi_linh",
+    "form": "Giao hồn (mất linh trí, như dã thú)",
+    "desc": "Tinh hồn Độc Giao lọt vào tay Hàn Lập, linh trí dần biến mất, thoái hoá về bản năng như thú chưa khai linh."
+   },
+   {
+    "seq": 734,
+    "kind": "dung_hop",
+    "form": "Giao hồn nhập tấm da linh thú đỏ máu",
+    "desc": "Hàn Lập luyện tấm da linh thú rồi để Giao hồn bay vào và nhập hẳn vào đó."
+   }
+  ]
+ }
+}

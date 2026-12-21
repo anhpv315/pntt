@@ -1,0 +1,105 @@
+{
+ "id": "c00166",
+ "related_ids": [],
+ "note": "Đề Hồn (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1264,
+  1265,
+  1266,
+  1319,
+  1325,
+  1364,
+  1379,
+  1431,
+  1433,
+  1439,
+  1441,
+  1458,
+  1462,
+  1478,
+  1479,
+  1509,
+  1510,
+  1512,
+  1575,
+  1578,
+  1595,
+  1597,
+  1786,
+  1787,
+  1788,
+  1789
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hắc bào Hàn Lập",
+    "first_seq": 1265
+   },
+   {
+    "name": "Đề Hồn",
+    "first_seq": 1265
+   },
+   {
+    "name": "Đề Hồn Thú",
+    "first_seq": 1265
+   },
+   {
+    "name": "\"Hàn Lập\" thanh bào",
+    "first_seq": 1462
+   },
+   {
+    "name": "tiểu hầu",
+    "first_seq": 1462
+   },
+   {
+    "name": "Hắc Tiểu Hầu",
+    "first_seq": 1478
+   },
+   {
+    "name": "đề hồn",
+    "first_seq": 1478
+   },
+   {
+    "name": "Đề Hồn thú",
+    "first_seq": 1789
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1789,
+    "kind": "tien_hoa",
+    "form": "Đề Hồn thức tỉnh, phi thăng Chân Tiên Giới",
+    "desc": "Sau thôn phệ thiên lôi thức tỉnh, bị con mắt ngũ sắc kéo lên Tiên giới."
+   }
+  ]
+ }
+}

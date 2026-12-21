@@ -1,0 +1,113 @@
+{
+ "id": "c00172",
+ "related_ids": [],
+ "note": "Thiết Long (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1694,
+  1895,
+  1903,
+  1905,
+  1906,
+  1909,
+  1910,
+  1915,
+  1917,
+  1918,
+  1981,
+  1982
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma Tôn đại hán",
+    "first_seq": 1895
+   },
+   {
+    "name": "Thiết Long",
+    "first_seq": 1895
+   },
+   {
+    "name": "Tàng huynh",
+    "first_seq": 1895
+   },
+   {
+    "name": "Tàng mỗ",
+    "first_seq": 1895
+   },
+   {
+    "name": "hắc giáp đại hán",
+    "first_seq": 1895
+   },
+   {
+    "name": "Tàng lão quái",
+    "first_seq": 1903
+   },
+   {
+    "name": "hắc giáp nam tử",
+    "first_seq": 1903
+   },
+   {
+    "name": "Hắc giáp đại hán",
+    "first_seq": 1906
+   },
+   {
+    "name": "Ma tộc tôn giả hắc giáp",
+    "first_seq": 1906
+   },
+   {
+    "name": "họ Tàng",
+    "first_seq": 1906
+   },
+   {
+    "name": "tôn giả Ma tộc hắc giáp",
+    "first_seq": 1915
+   },
+   {
+    "name": "hắc sắc đại hán",
+    "first_seq": 1918
+   },
+   {
+    "name": "ma đầu",
+    "first_seq": 1918
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1895
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "rút lui khỏi chiến trường",
+     "first_seq": 1896,
+     "n": 1
+    },
+    {
+     "place": "trước Ỷ Thiên Thành, trên không",
+     "first_seq": 1905,
+     "n": 1
+    },
+    {
+     "place": "mật thất trong chiếc thuyền đen lớn",
+     "first_seq": 1918,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

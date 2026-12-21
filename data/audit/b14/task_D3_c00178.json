@@ -1,0 +1,78 @@
+{
+ "id": "c00178",
+ "related_ids": [],
+ "note": "Khấp Linh (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2024,
+  2029,
+  2036,
+  2241,
+  2243,
+  2245,
+  2251,
+  2440
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khấp Linh thánh tổ",
+    "first_seq": 2024
+   },
+   {
+    "name": "Khấp Linh đại nhân",
+    "first_seq": 2024
+   },
+   {
+    "name": "Khấp linh thánh tổ",
+    "first_seq": 2024
+   },
+   {
+    "name": "Khấp Linh Thánh Tổ",
+    "first_seq": 2036
+   },
+   {
+    "name": "lão Khấp Linh",
+    "first_seq": 2241
+   },
+   {
+    "name": "lão tổ Khấp Linh",
+    "first_seq": 2241
+   },
+   {
+    "name": "Khấp Linh lão tổ",
+    "first_seq": 2244
+   },
+   {
+    "name": "Khấp Linh",
+    "first_seq": 2440
+   },
+   {
+    "name": "Khấp Linh Thánh tổ",
+    "first_seq": 2440
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

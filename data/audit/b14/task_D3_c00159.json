@@ -1,0 +1,75 @@
+{
+ "id": "c00159",
+ "related_ids": [],
+ "note": "Khuê Hoán (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  588,
+  589,
+  590,
+  600,
+  970,
+  1142,
+  1144
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khuê Hoán",
+    "first_seq": 588
+   },
+   {
+    "name": "Khuê sư đệ",
+    "first_seq": 600
+   },
+   {
+    "name": "Khuê mỗ",
+    "first_seq": 1142
+   },
+   {
+    "name": "Khuê sư huynh",
+    "first_seq": 1142
+   },
+   {
+    "name": "Khuê sư điệt",
+    "first_seq": 1142
+   },
+   {
+    "name": "Khuê đạo hữu",
+    "first_seq": 1142
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1142
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 588,
+    "value": "Ẩn Kiếm Phong (ngoại sự đệ tử, trông coi linh thú)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

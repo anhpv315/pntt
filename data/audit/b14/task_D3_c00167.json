@@ -1,0 +1,118 @@
+{
+ "id": "c00167",
+ "related_ids": [],
+ "note": "Kim Linh (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1408,
+  1409,
+  1412,
+  1422,
+  1428,
+  1446
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Linh",
+    "first_seq": 1408
+   },
+   {
+    "name": "Kim Viên",
+    "first_seq": 1408
+   },
+   {
+    "name": "Kim lão",
+    "first_seq": 1408
+   },
+   {
+    "name": "kim viên",
+    "first_seq": 1408
+   },
+   {
+    "name": "thương viên",
+    "first_seq": 1408
+   },
+   {
+    "name": "Kim viên",
+    "first_seq": 1413
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 1420
+   },
+   {
+    "name": "Kim mỗ",
+    "first_seq": 1420
+   },
+   {
+    "name": "kim mao thương viên",
+    "first_seq": 1420
+   },
+   {
+    "name": "Linh Viên",
+    "first_seq": 1425
+   },
+   {
+    "name": "linh vượn",
+    "first_seq": 1425
+   },
+   {
+    "name": "tiểu hầu màu vàng",
+    "first_seq": 1425
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1422
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1408,
+    "value": "thủ hạ của Mộc Thanh, canh giữ bản thể linh mộc"
+   },
+   {
+    "seq": 1422,
+    "value": "thuộc hạ của Mộc Thanh (gọi chủ nhân)"
+   },
+   {
+    "seq": 1446,
+    "value": "tùy tùng Mộc Thanh"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "tái hợp Hàn Lập và Mộc Thanh",
+     "first_seq": 1422,
+     "n": 1
+    },
+    {
+     "place": "canh giữ bên ngoài quang mạc",
+     "first_seq": 1428,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1446,
+    "kind": "khac",
+    "form": "Kim Linh (phân thần hóa thân trong linh mộc)",
+    "desc": "Chủ nguyên thần Kim lão đã chết; phân thần hóa thân lưu trong bản thể Mộc Thanh được đánh thức, trở thành Kim Linh."
+   }
+  ]
+ }
+}

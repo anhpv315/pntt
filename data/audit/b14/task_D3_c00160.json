@@ -1,0 +1,147 @@
+{
+ "id": "c00160",
+ "related_ids": [],
+ "note": "Mộc Linh Anh (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  630,
+  631,
+  636,
+  637,
+  643,
+  647,
+  648,
+  651,
+  710,
+  711,
+  713,
+  714,
+  738,
+  749,
+  751,
+  752,
+  758,
+  772,
+  848,
+  859,
+  862,
+  866,
+  1034,
+  1133,
+  1139,
+  1140,
+  1141,
+  1143,
+  1144,
+  1146,
+  1147,
+  1190,
+  1199
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục sắc tiểu nhân",
+    "first_seq": 631
+   },
+   {
+    "name": "Mộc Linh Anh",
+    "first_seq": 631
+   },
+   {
+    "name": "nữ đồng",
+    "first_seq": 631
+   },
+   {
+    "name": "tiểu nhân",
+    "first_seq": 631
+   },
+   {
+    "name": "linh anh",
+    "first_seq": 758
+   },
+   {
+    "name": "Nguyên Anh kỳ ma tu",
+    "first_seq": 1132
+   },
+   {
+    "name": "bóng đen cao lớn",
+    "first_seq": 1132
+   },
+   {
+    "name": "hắc bào nhân",
+    "first_seq": 1132
+   },
+   {
+    "name": "đệ nhị Nguyên Anh",
+    "first_seq": 1132
+   },
+   {
+    "name": "Hắc Bào Nhân",
+    "first_seq": 1139
+   },
+   {
+    "name": "Yêu Anh",
+    "first_seq": 1139
+   },
+   {
+    "name": "hắc ảnh cao lớn",
+    "first_seq": 1139
+   },
+   {
+    "name": "Nguyên Anh hắc lục sắc",
+    "first_seq": 1142
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1133
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1133,
+    "value": "tự chủ, đối địch Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Trụy Ma Cốc",
+     "first_seq": 1133,
+     "n": 1
+    },
+    {
+     "place": "Vạn Trượng Ma Uyên, Thất Linh Đảo",
+     "first_seq": 1140,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1133,
+    "kind": "doat_xa",
+    "form": "Chiếm thân Thiên Sát ma thi",
+    "desc": "Sinh tự chủ ý thức sau 20-30 năm, quay lại Trụy Ma Cốc chiếm thân Thiên Sát ma thi, nuốt căn nguyên linh hồn còn lại."
+   }
+  ]
+ }
+}

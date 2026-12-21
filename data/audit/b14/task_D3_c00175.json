@@ -1,0 +1,68 @@
+{
+ "id": "c00175",
+ "related_ids": [],
+ "note": "Tàng Hình (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1688,
+  2136
+ ],
+ "summary_mentions": [
+  2005,
+  2061,
+  2082
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tàng Hình",
+    "first_seq": 2004
+   },
+   {
+    "name": "lão nho",
+    "first_seq": 2004
+   },
+   {
+    "name": "lão nho Linh tộc",
+    "first_seq": 2006
+   },
+   {
+    "name": "lão nho Tàng Hình",
+    "first_seq": 2006
+   },
+   {
+    "name": "Thánh linh lão nho",
+    "first_seq": 2061
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2005
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [
+    {
+     "place": "trà trộn vào Huyễn Dạ Thành, che giấu tu vi",
+     "first_seq": 2061,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
