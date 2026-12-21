@@ -1,0 +1,43 @@
+{
+ "id": "i00118",
+ "related_ids": [],
+ "note": "Phá Giới Phù (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1012,
+  1026,
+  1030,
+  1076,
+  1078
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phá Giới phù",
+    "first_seq": 1012
+   },
+   {
+    "name": "phá giới phù",
+    "first_seq": 1020
+   },
+   {
+    "name": "Phá Giới Phù",
+    "first_seq": 1025
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

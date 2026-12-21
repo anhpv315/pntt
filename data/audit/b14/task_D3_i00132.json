@@ -1,0 +1,46 @@
+{
+ "id": "i00132",
+ "related_ids": [],
+ "note": "Tẩy Linh Trì (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2064,
+  2075,
+  2085,
+  2093,
+  2094,
+  2095,
+  2099,
+  2140,
+  2141,
+  2144
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tẩy Linh Trì",
+    "first_seq": 2064
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

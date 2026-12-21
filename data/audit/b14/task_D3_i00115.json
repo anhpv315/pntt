@@ -1,0 +1,56 @@
+{
+ "id": "i00115",
+ "related_ids": [],
+ "note": "Vạn Yêu Phiên (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1053,
+  1056,
+  1057,
+  1074,
+  1076,
+  1077,
+  1078,
+  1079,
+  1166
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Yêu phiên",
+    "first_seq": 922
+   },
+   {
+    "name": "Vạn Yêu Phiên",
+    "first_seq": 1053
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "bản thể treo trên không Hư Linh Đại Điện; hóa thân cầm tiểu ",
+     "first_seq": 1076,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1076,
+    "kind": "phan_than",
+    "form": "tiểu phiến (một tia linh tính)",
+    "desc": "Hóa thân Xa lão yêu cầm tiểu phiến là một tia linh tính của bản thể Vạn Yêu Phiên."
+   }
+  ]
+ }
+}

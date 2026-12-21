@@ -1,0 +1,51 @@
+{
+ "id": "i00119",
+ "related_ids": [],
+ "note": "Kim Sắc Tiểu Kiếm (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  883,
+  1105,
+  1197
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim sắc Tiểu Kiếm",
+    "first_seq": 1105
+   },
+   {
+    "name": "Kim Sắc tiểu Kiếm",
+    "first_seq": 1120
+   },
+   {
+    "name": "Kim Sắc Tiểu Kiếm",
+    "first_seq": 1197
+   },
+   {
+    "name": "kim sắc tiểu kiếm",
+    "first_seq": 1248
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

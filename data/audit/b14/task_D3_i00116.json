@@ -1,0 +1,36 @@
+{
+ "id": "i00116",
+ "related_ids": [],
+ "note": "Lôi Hỏa Cung (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  936,
+  1063
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lôi Hỏa Cung",
+    "first_seq": 936
+   },
+   {
+    "name": "Lôi Hỏa cung",
+    "first_seq": 1025
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

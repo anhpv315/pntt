@@ -1,0 +1,45 @@
+{
+ "id": "i00112",
+ "related_ids": [],
+ "note": "Hồn Thạch (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  659,
+  660,
+  663,
+  664,
+  804
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồn Thạch",
+    "first_seq": 660
+   },
+   {
+    "name": "hồn thạch",
+    "first_seq": 804
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

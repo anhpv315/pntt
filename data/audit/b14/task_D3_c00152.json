@@ -1,0 +1,88 @@
+{
+ "id": "c00152",
+ "related_ids": [],
+ "note": "Mặc Phượng Vũ (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  121,
+  123,
+  277,
+  278,
+  279,
+  328,
+  332
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mặc Phượng Vũ",
+    "first_seq": 103
+   },
+   {
+    "name": "Phượng Vũ",
+    "first_seq": 103
+   },
+   {
+    "name": "nhị tỷ",
+    "first_seq": 103
+   },
+   {
+    "name": "Nhị tiểu thư",
+    "first_seq": 121
+   },
+   {
+    "name": "Biểu tiểu thư",
+    "first_seq": 277
+   },
+   {
+    "name": "Bình nhi",
+    "first_seq": 277
+   },
+   {
+    "name": "Mặc Phương Vũ",
+    "first_seq": 277
+   },
+   {
+    "name": "Phượng Vũ cô nương",
+    "first_seq": 277
+   },
+   {
+    "name": "nhị tiểu thư Mặc phủ",
+    "first_seq": 279
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 278,
+    "value": "Biểu tiểu thư/nghĩa nữ nhà Tần trạch, ở cùng Đại phu nhân"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Tần trạch, Việt Kinh",
+     "first_seq": 278,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

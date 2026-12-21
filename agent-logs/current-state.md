@@ -4,15 +4,16 @@
 project: pntt
 updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 130/232; tiếp D3 (còn 102), D4 (934)
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 156/232; tiếp D3 (còn 76), D4 (934)
 state: IN_PROGRESS
-stopped_at: Xong 6 lượt D3 (130 đối tượng); DB local 3900 mốc, 0 lỗi, quote khớp (sửa c00134 reveal 277→275); chưa deploy
-next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 102 còn lại ≈ 4 lượt), rồi D4; deploy DB mới khi user chốt
+stopped_at: Xong 7 lượt D3 (156 đối tượng); DB local 3900 mốc, 0 lỗi, quote khớp (sửa c00134 reveal 277→275); chưa deploy
+next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 76 còn lại ≈ 3 lượt), rồi D4; deploy DB mới khi user chốt
 blocker: -
 changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2..6 (130/232)
+- [x] D3 lượt 7 (24 đối tượng): DB 4108 → 4373 mốc; để rỗng `c00150` Lý thị (≥3 người), `i00125` Lang Nha Bổng (nhiều chủ; agent chỉ grep); bỏ 1 mốc low i00128
 - [x] D3 lượt 6 (24 đối tượng): DB 3939 → 4108 mốc; để rỗng `x00026` Minh Lôi Thú, `x00027` Ám thú vương, `x00028` Bát Túc Ma Tích, `i00111` Ngân chung (tên chung/chủng loài; x00026/x00027 chưa đọc sâu, cần kiểm lại); xóa 2 file result_D3 cũ nằm nhầm ở thư mục gốc
 - [x] D3 lượt 4 (24 đối tượng): DB 3486 → 3744 mốc; bỏ ket_cuc c00128 (low), ket_cuc c00121 (chỉ bế quan); `x00023` Chân Long để rỗng (tên chung); x00016/x00017 là cùng một cặp linh thú (G-086)
 - [x] D3 lượt 3 (24 đối tượng): DB 3224 → 3486 mốc; rà tay bỏ 8 mốc (conf low c00110/c00111/i00069/i00078/i00079/x00014, c00112 ch.1531 là người khác + ch.310 low, c00108 ch.2177 ảo cảnh); `i00073` Truyền Tống Trận để rỗng (tên chung)

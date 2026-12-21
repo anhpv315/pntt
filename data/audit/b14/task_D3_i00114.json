@@ -1,0 +1,42 @@
+{
+ "id": "i00114",
+ "related_ids": [],
+ "note": "Tạo Hóa đan (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  724,
+  725,
+  800,
+  805
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tạo Hóa đan",
+    "first_seq": 724
+   },
+   {
+    "name": "Tạo hóa đan",
+    "first_seq": 763
+   },
+   {
+    "name": "Tạo Hóa Đan",
+    "first_seq": 805
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "i00123",
+ "related_ids": [],
+ "note": "Chi Long Quả (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1298,
+  1300,
+  1301,
+  1326,
+  1464
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chi Long Quả",
+    "first_seq": 1297
+   },
+   {
+    "name": "Chi long quả",
+    "first_seq": 1321
+   },
+   {
+    "name": "Chi Long quả",
+    "first_seq": 1341
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

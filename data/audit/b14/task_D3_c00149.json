@@ -1,0 +1,83 @@
+{
+ "id": "c00149",
+ "related_ids": [],
+ "note": "Trương Thiết (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  5,
+  7,
+  8,
+  9,
+  11,
+  13,
+  15,
+  62,
+  63
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trương Thiết",
+    "first_seq": 5
+   },
+   {
+    "name": "Trương ca",
+    "first_seq": 5
+   },
+   {
+    "name": "Trương Ca",
+    "first_seq": 10
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 6,
+    "value": "ký danh đệ tử Thất Huyền môn, ký danh đệ tử Mặc đại phu"
+   },
+   {
+    "seq": 8,
+    "value": "đệ tử học tâm pháp từ Mặc đại phu"
+   },
+   {
+    "seq": 15,
+    "value": "rời Thất Huyền môn, để lại thư cáo từ"
+   },
+   {
+    "seq": 29,
+    "value": "đồ đệ của Mặc đại phu ở thần thủ cốc"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "Thần thủ cốc",
+     "first_seq": 5,
+     "n": 1
+    },
+    {
+     "place": "phòng nhỏ riêng",
+     "first_seq": 9,
+     "n": 1
+    }
+   ],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

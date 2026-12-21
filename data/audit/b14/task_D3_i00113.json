@@ -1,0 +1,58 @@
+{
+ "id": "i00113",
+ "related_ids": [],
+ "note": "Tử La Cực Hỏa (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  710,
+  726,
+  809,
+  984,
+  1040,
+  1043,
+  1045,
+  1046,
+  1062,
+  1064,
+  1069,
+  1072,
+  1073,
+  1077,
+  1119,
+  1140,
+  1191,
+  1192
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử La cực hỏa",
+    "first_seq": 710
+   },
+   {
+    "name": "Tử La Cực Hỏa",
+    "first_seq": 726
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

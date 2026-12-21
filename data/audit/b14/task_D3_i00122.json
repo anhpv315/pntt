@@ -1,0 +1,54 @@
+{
+ "id": "i00122",
+ "related_ids": [],
+ "note": "Hắc Viêm Đan (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1293,
+  1326,
+  1341,
+  1462
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Viêm Đan",
+    "first_seq": 1293
+   },
+   {
+    "name": "Hắc Viêm đan",
+    "first_seq": 1326
+   },
+   {
+    "name": "hắc viêm đan",
+    "first_seq": 1355
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "trữ vật trạc (chưa dùng)",
+     "first_seq": 1341,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

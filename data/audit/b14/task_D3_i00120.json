@@ -1,0 +1,60 @@
+{
+ "id": "i00120",
+ "related_ids": [],
+ "note": "Vạn Lung Châu (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1278,
+  1279,
+  1284,
+  1341,
+  1464,
+  1465,
+  1467
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Lung Châu",
+    "first_seq": 1278
+   },
+   {
+    "name": "Vạn Lung châu",
+    "first_seq": 1480
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "chôn dưới đất khắp linh địa",
+     "first_seq": 1279,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1465,
+    "kind": "bi_huy",
+    "form": "vỡ vụn",
+    "desc": "Dị tộc mắt cá đóng băng rồi bóp vỡ Vạn Lung Châu."
+   }
+  ]
+ }
+}

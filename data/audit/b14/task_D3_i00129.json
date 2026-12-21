@@ -1,0 +1,41 @@
+{
+ "id": "i00129",
+ "related_ids": [],
+ "note": "Nghiễm Hàn Lệnh (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1524,
+  1609,
+  1671,
+  1674,
+  1675
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nghiễm Hàn Lệnh",
+    "first_seq": 1524
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "khách sạn, giáp sĩ Vạn Cổ Tộc trông giữ",
+     "first_seq": 1526,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

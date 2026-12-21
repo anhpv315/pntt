@@ -1,0 +1,61 @@
+{
+ "id": "i00126",
+ "related_ids": [],
+ "note": "Huyền Thiên quả thực (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1341,
+  1568,
+  1656
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thiên Quả Thực",
+    "first_seq": 1341
+   },
+   {
+    "name": "Huyền Thiên quả thực",
+    "first_seq": 1593
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "tay Hàn Lập, ném lên không trung",
+     "first_seq": 1568,
+     "n": 1
+    },
+    {
+     "place": "phong ấn lại trong cánh tay",
+     "first_seq": 1569,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1656,
+    "kind": "khac",
+    "form": "Huyền Thiên chi kiếm",
+    "desc": "Quả thực hiện bản thể mộc côn rồi biến ảo thành Huyền Thiên chi kiếm khi bị thúc dục."
+   }
+  ]
+ }
+}

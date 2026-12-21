@@ -1,0 +1,73 @@
+{
+ "id": "c00150",
+ "related_ids": [],
+ "note": "Lý thị (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  70,
+  72,
+  234,
+  241,
+  242,
+  251,
+  259
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lý phu nhân",
+    "first_seq": 69
+   },
+   {
+    "name": "Lý thị",
+    "first_seq": 69
+   },
+   {
+    "name": "sư nương",
+    "first_seq": 69
+   },
+   {
+    "name": "Nhị phu nhân",
+    "first_seq": 103
+   },
+   {
+    "name": "Nhị tỷ",
+    "first_seq": 109
+   },
+   {
+    "name": "Lí thị",
+    "first_seq": 122
+   },
+   {
+    "name": "Lý thị (nhị phu nhân)",
+    "first_seq": 247
+   },
+   {
+    "name": "nhị nương",
+    "first_seq": 247
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

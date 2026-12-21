@@ -1,0 +1,48 @@
+{
+ "id": "i00117",
+ "related_ids": [],
+ "note": "Ma Tủy Phi Đao (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  986,
+  1064,
+  1065,
+  1072,
+  1075,
+  1076,
+  1077,
+  1176
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma Tủy phi đao",
+    "first_seq": 986
+   },
+   {
+    "name": "Ma Tủy Phi Đao",
+    "first_seq": 1065
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "bị nhốt ở một địa phương khác",
+     "first_seq": 1076,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "c00151",
+ "related_ids": [],
+ "note": "Nghiêm thị (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  106,
+  107,
+  108,
+  109,
+  110,
+  115,
+  116,
+  117,
+  121,
+  122,
+  234,
+  241,
+  242,
+  248,
+  278
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nghiêm phu nhân",
+    "first_seq": 103
+   },
+   {
+    "name": "Nghiêm thị",
+    "first_seq": 103
+   },
+   {
+    "name": "Tứ phu nhân",
+    "first_seq": 103
+   },
+   {
+    "name": "sư mẫu",
+    "first_seq": 103
+   },
+   {
+    "name": "tứ sư mẫu",
+    "first_seq": 103
+   },
+   {
+    "name": "Tứ sư nương",
+    "first_seq": 109
+   },
+   {
+    "name": "mỹ phụ nhân Nghiêm",
+    "first_seq": 109
+   },
+   {
+    "name": "Tứ nương",
+    "first_seq": 121
+   },
+   {
+    "name": "sư nương",
+    "first_seq": 247
+   },
+   {
+    "name": "Nghiêm Thị",
+    "first_seq": 279
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Yến linh bảo",
+     "first_seq": 248,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

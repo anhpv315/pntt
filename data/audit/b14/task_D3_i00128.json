@@ -1,0 +1,42 @@
+{
+ "id": "i00128",
+ "related_ids": [],
+ "note": "ngũ sắc hàn diễm (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1716,
+  1936
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ngũ sắc hàn diễm",
+    "first_seq": 1413
+   },
+   {
+    "name": "Ngũ Sắc Hàn Diễm",
+    "first_seq": 1686
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}
