@@ -1,0 +1,86 @@
+{
+ "id": "c00182",
+ "related_ids": [],
+ "note": "Hỏa Tu Tử (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2411,
+  2421,
+  2422,
+  2423,
+  2424,
+  2439,
+  2442
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Linh",
+    "first_seq": 2421
+   },
+   {
+    "name": "Hỏa đạo hữu",
+    "first_seq": 2422
+   },
+   {
+    "name": "Quái Giao",
+    "first_seq": 2422
+   },
+   {
+    "name": "tiểu nhân đỏ thẫm",
+    "first_seq": 2422
+   },
+   {
+    "name": "Hòa Tu Tư",
+    "first_seq": 2438
+   },
+   {
+    "name": "Hòa Tu Từ",
+    "first_seq": 2438
+   },
+   {
+    "name": "Hỏa Tu Từ",
+    "first_seq": 2438
+   },
+   {
+    "name": "Hỏa Tu Tử",
+    "first_seq": 2442
+   },
+   {
+    "name": "quái giao",
+    "first_seq": 2442
+   },
+   {
+    "name": "tiểu nhân màu đỏ thẫm",
+    "first_seq": 2442
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2423,
+    "value": "linh bộc của Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "trong tay áo Hàn Lập",
+     "first_seq": 2439,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

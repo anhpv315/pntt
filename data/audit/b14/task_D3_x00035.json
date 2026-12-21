@@ -1,0 +1,57 @@
+{
+ "id": "x00035",
+ "related_ids": [],
+ "note": "Độc Giao (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  507,
+  530,
+  531,
+  532,
+  536,
+  537,
+  539,
+  732,
+  734,
+  818
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Độc Giao",
+    "first_seq": 507
+   },
+   {
+    "name": "Độc giao",
+    "first_seq": 741
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 734,
+    "kind": "nhuc_than",
+    "form": "Giao hồn nhập tấm da linh thú",
+    "desc": "Hàn Lập cho tinh hồn Độc Giao (linh trí đã thoái hóa) nhập vào tấm da linh thú đã luyện."
+   }
+  ]
+ }
+}

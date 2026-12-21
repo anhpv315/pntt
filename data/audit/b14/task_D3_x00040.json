@@ -1,0 +1,49 @@
+{
+ "id": "x00040",
+ "related_ids": [],
+ "note": "Thiên Tuyệt ma thi (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  759,
+  809,
+  815,
+  826
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên tuyệt ma thi",
+    "first_seq": 766
+   },
+   {
+    "name": "Thiên Tuyệt ma thi",
+    "first_seq": 809
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "được Hàn Lập thu hồi",
+     "first_seq": 766,
+     "n": 1
+    },
+    {
+     "place": "mật thất động phủ tạm (nhập thổ)",
+     "first_seq": 767,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

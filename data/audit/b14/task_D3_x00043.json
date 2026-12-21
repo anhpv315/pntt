@@ -1,0 +1,65 @@
+{
+ "id": "x00043",
+ "related_ids": [],
+ "note": "Lôi thú (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1361,
+  1362,
+  1363,
+  1364,
+  1426,
+  1427,
+  1429,
+  1430,
+  1431,
+  1432,
+  1433,
+  1434,
+  1435,
+  1439,
+  1784,
+  1785,
+  1786,
+  1787
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lôi thú",
+    "first_seq": 1361
+   },
+   {
+    "name": "Lôi Thú",
+    "first_seq": 1783
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1786,
+    "kind": "dung_hop",
+    "form": "Quái Cầm hai đầu (Lôi thú + Ngư điếm chủ)",
+    "desc": "Lôi thú dung hợp với Ngư điếm chủ thành Quái Cầm hai đầu tám cánh, tu vi tới Đại Thừa sơ kỳ."
+   }
+  ]
+ }
+}

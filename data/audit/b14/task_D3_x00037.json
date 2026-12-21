@@ -1,0 +1,47 @@
+{
+ "id": "x00037",
+ "related_ids": [],
+ "note": "Tuyết Vân Hồ (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  589,
+  591,
+  592,
+  596
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tuyết Vân Hồ",
+    "first_seq": 589
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 597,
+    "kind": "doat_xa",
+    "form": "thân xác Tuyết Vân Hồ (Ngân Nguyệt đoạt xá, tu vi rớt)",
+    "desc": "Ngân quang (Ngân Nguyệt) thôn phệ phấn quang, chiếm thân yêu hồ; tu vi tụt thành yêu thú cấp thấp."
+   }
+  ]
+ }
+}

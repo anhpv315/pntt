@@ -1,0 +1,46 @@
+{
+ "id": "x00041",
+ "related_ids": [],
+ "note": "Xích Hỏa Giao (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  930,
+  931
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Xích Hỏa Giao",
+    "first_seq": 826
+   },
+   {
+    "name": "Xích Hỏa giao",
+    "first_seq": 896
+   },
+   {
+    "name": "Xích hỏa giao (bát cấp)",
+    "first_seq": 928
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

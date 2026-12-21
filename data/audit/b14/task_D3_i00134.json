@@ -1,0 +1,49 @@
+{
+ "id": "i00134",
+ "related_ids": [],
+ "note": "Định thần phù (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  53,
+  54,
+  56,
+  74,
+  137,
+  167,
+  334,
+  336,
+  338
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Định thần phù",
+    "first_seq": 53
+   },
+   {
+    "name": "định thần phù",
+    "first_seq": 336
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

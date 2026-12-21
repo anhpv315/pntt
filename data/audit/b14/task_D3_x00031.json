@@ -1,0 +1,124 @@
+{
+ "id": "x00031",
+ "related_ids": [],
+ "note": "Hỏa Điểu (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  146,
+  2442
+ ],
+ "summary_mentions": [
+  285,
+  318,
+  319,
+  320,
+  742,
+  986,
+  1017,
+  1190,
+  1191,
+  1242,
+  1371,
+  1386,
+  1432,
+  1439,
+  1459,
+  1479,
+  1484,
+  1485,
+  1488,
+  1524,
+  1543,
+  1544,
+  1557,
+  1766,
+  1879,
+  1886,
+  1887,
+  1992,
+  2073,
+  2244,
+  2289,
+  2290,
+  2361,
+  2421
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa điểu",
+    "first_seq": 318
+   },
+   {
+    "name": "Hỏa Điểu",
+    "first_seq": 745
+   },
+   {
+    "name": "hỏa điểu",
+    "first_seq": 1348
+   },
+   {
+    "name": "Hỏa điểu (biến thân của Hồng Sa)",
+    "first_seq": 1371
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "i00137",
+ "related_ids": [],
+ "note": "Thanh giao kỳ (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  166,
+  167
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh giao kỳ",
+    "first_seq": 166
+   },
+   {
+    "name": "Thanh Giao Kỳ",
+    "first_seq": 168
+   },
+   {
+    "name": "Thanh Giao kỳ",
+    "first_seq": 196
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

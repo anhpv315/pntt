@@ -1,0 +1,72 @@
+{
+ "id": "x00042",
+ "related_ids": [],
+ "note": "Côn Bằng (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1347,
+  1352,
+  1353,
+  1354,
+  1357,
+  1358,
+  1447,
+  1448,
+  1511,
+  1919
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Côn Bằng",
+    "first_seq": 1354
+   },
+   {
+    "name": "Côn bằng",
+    "first_seq": 1367
+   },
+   {
+    "name": "Côn Bằng (đại bàng của Hàn Lập)",
+    "first_seq": 1511
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

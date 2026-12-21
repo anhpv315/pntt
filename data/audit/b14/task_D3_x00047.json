@@ -1,0 +1,63 @@
+{
+ "id": "x00047",
+ "related_ids": [],
+ "note": "Ma viên (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [
+  1563,
+  1564,
+  1565,
+  1566,
+  1567,
+  1568,
+  1569,
+  1590,
+  1592,
+  1593,
+  1594,
+  1953,
+  2075
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma viên",
+    "first_seq": 1566
+   },
+   {
+    "name": "ma viên",
+    "first_seq": 1953
+   },
+   {
+    "name": "Ma Viên (bóng núi)",
+    "first_seq": 2075
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

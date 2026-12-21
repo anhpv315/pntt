@@ -1,0 +1,39 @@
+{
+ "id": "x00045",
+ "related_ids": [],
+ "note": "tử huyết khôi lỗi (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1402,
+  1404,
+  1409,
+  1421,
+  1437
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử Huyết Khôi Lỗi",
+    "first_seq": 1414
+   },
+   {
+    "name": "tử huyết khôi lỗi",
+    "first_seq": 1421
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}
