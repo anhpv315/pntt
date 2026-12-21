@@ -1,0 +1,181 @@
+{
+ "id": "c00090",
+ "related_ids": [],
+ "note": "Đại Nhi (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1208,
+  2442
+ ],
+ "summary_mentions": [
+  1223,
+  1224,
+  1225,
+  1226,
+  1227,
+  1228,
+  1235,
+  1236,
+  1292,
+  1323,
+  1342,
+  1345,
+  1504,
+  1541,
+  1732,
+  1733,
+  1746,
+  1790,
+  1791,
+  1939,
+  1945,
+  1965,
+  1966,
+  1967,
+  2108,
+  2167,
+  2182,
+  2213,
+  2381
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Triệu tiểu thư",
+    "first_seq": 1223
+   },
+   {
+    "name": "nữ đồng",
+    "first_seq": 1223
+   },
+   {
+    "name": "tôn tiểu thư",
+    "first_seq": 1223
+   },
+   {
+    "name": "Đại Nhi",
+    "first_seq": 1223
+   },
+   {
+    "name": "tiểu nha đầu",
+    "first_seq": 1236
+   },
+   {
+    "name": "Phong Linh tiên tử",
+    "first_seq": 1732
+   },
+   {
+    "name": "Phượng Linh tiên tử",
+    "first_seq": 1732
+   },
+   {
+    "name": "tử sam nữ tử",
+    "first_seq": 1732
+   },
+   {
+    "name": "nữ loan đồng",
+    "first_seq": 1746
+   },
+   {
+    "name": "tiểu cô nương năm xưa",
+    "first_seq": 1746
+   },
+   {
+    "name": "tử sam thiếu nữ",
+    "first_seq": 1746
+   },
+   {
+    "name": "nha đầu Đại Nhi",
+    "first_seq": 1758
+   },
+   {
+    "name": "Đại N",
+    "first_seq": 2195
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1292
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1746
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1228,
+    "value": "Hắc Phượng Tộc"
+   },
+   {
+    "seq": 1292,
+    "value": "đi theo Du Hồng (Hắc Phượng Tộc)"
+   },
+   {
+    "seq": 1733,
+    "value": "đi theo Tiêu Quán (Hắc Phượng tộc)"
+   },
+   {
+    "seq": 1746,
+    "value": "Hắc Phượng tộc, được Hắc Phượng Vương sủng ái"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "về với lão quản gia và thị nữ Lan nhi",
+     "first_seq": 1224,
+     "n": 1
+    },
+    {
+     "place": "bị con rối Triệu thành chủ mang đi, rời doanh địa",
+     "first_seq": 1227,
+     "n": 1
+    },
+    {
+     "place": "bị cung trang thiếu phụ mang đi (về Hắc Phong Cung)",
+     "first_seq": 1228,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "cấm địa Hắc Phượng tộc (bế quan)",
+     "first_seq": 2182,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

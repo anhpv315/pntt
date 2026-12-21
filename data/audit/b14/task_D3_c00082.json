@@ -1,0 +1,121 @@
+{
+ "id": "c00082",
+ "related_ids": [],
+ "note": "Hạm Vân Chi (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  196,
+  197,
+  198,
+  200,
+  334,
+  631,
+  637,
+  645,
+  646,
+  647,
+  1152,
+  1155,
+  1156
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hạm Vân Chi",
+    "first_seq": 198
+   },
+   {
+    "name": "cô gái áo lục",
+    "first_seq": 198
+   },
+   {
+    "name": "Vân Chi",
+    "first_seq": 631
+   },
+   {
+    "name": "Hạm sư thúc",
+    "first_seq": 637
+   },
+   {
+    "name": "Hạm cô nương",
+    "first_seq": 1155
+   },
+   {
+    "name": "Vân Chi muội muội",
+    "first_seq": 1155
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 637
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 200,
+    "value": "Linh thú sơn"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "sơn động trên đỉnh núi",
+     "first_seq": 200,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [
+    {
+     "place": "đi Nguyên Vũ Quốc tìm Mộc Linh Anh",
+     "first_seq": 631,
+     "n": 1
+    },
+    {
+     "place": "vào Việt Quốc cùng nữ tử họ Liễu",
+     "first_seq": 638,
+     "n": 1
+    },
+    {
+     "place": "Kỳ Linh Sơn, Thiên La Quốc",
+     "first_seq": 647,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "về Hợp Hoan Tông",
+     "first_seq": 1156,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

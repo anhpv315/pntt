@@ -1,0 +1,157 @@
+{
+ "id": "c00088",
+ "related_ids": [],
+ "note": "Khuê Linh (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  914,
+  954,
+  970,
+  971,
+  976,
+  978,
+  981,
+  982,
+  983,
+  984,
+  985,
+  987,
+  988,
+  989,
+  990,
+  992,
+  1000,
+  1002,
+  1003,
+  1007,
+  1008,
+  1009,
+  1011,
+  1024,
+  1071,
+  1142
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khuê đạo hữu",
+    "first_seq": 970
+   },
+   {
+    "name": "lão nương",
+    "first_seq": 970
+   },
+   {
+    "name": "phụ nhân",
+    "first_seq": 970
+   },
+   {
+    "name": "xú phụ",
+    "first_seq": 970
+   },
+   {
+    "name": "xú phụ nhân",
+    "first_seq": 970
+   },
+   {
+    "name": "cự quy",
+    "first_seq": 978
+   },
+   {
+    "name": "huyền nham quy yêu",
+    "first_seq": 978
+   },
+   {
+    "name": "xấu phụ",
+    "first_seq": 978
+   },
+   {
+    "name": "yêu phụ",
+    "first_seq": 978
+   },
+   {
+    "name": "Khuê Linh",
+    "first_seq": 982
+   },
+   {
+    "name": "Khuê yêu thú",
+    "first_seq": 988
+   },
+   {
+    "name": "thiếp thân",
+    "first_seq": 988
+   },
+   {
+    "name": "Linh đạo hữu",
+    "first_seq": 999
+   },
+   {
+    "name": "sấu phụ",
+    "first_seq": 999
+   },
+   {
+    "name": "sửu phụ",
+    "first_seq": 999
+   },
+   {
+    "name": "phụ nhân xấu xí",
+    "first_seq": 1010
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 982
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 971,
+    "value": "liên thủ với ngân sí dạ xoa và sư cầm thú"
+   },
+   {
+    "seq": 982,
+    "value": "linh thú bị Hàn Lập khống chế"
+   },
+   {
+    "seq": 992,
+    "value": "bị Hàn Lập khống chế qua bản mệnh bài, nghe lệnh Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "dẫn Hàn Lập tới nơi bí ẩn chỉ nàng biết",
+     "first_seq": 987,
+     "n": 1
+    },
+    {
+     "place": "độn xuống lòng đất ẩn nấp",
+     "first_seq": 999,
+     "n": 1
+    },
+    {
+     "place": "hiện ra sau lưng Hàn Lập theo lệnh gọi",
+     "first_seq": 1000,
+     "n": 1
+    },
+    {
+     "place": "bước vào Truyền Tống Trận màu đen",
+     "first_seq": 1003,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

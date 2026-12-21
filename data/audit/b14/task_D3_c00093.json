@@ -1,0 +1,137 @@
+{
+ "id": "c00093",
+ "related_ids": [],
+ "note": "Lục Dực (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2182,
+  2250,
+  2365,
+  2366,
+  2376,
+  2377,
+  2378,
+  2379,
+  2389,
+  2390,
+  2391,
+  2392,
+  2397,
+  2398,
+  2401,
+  2406,
+  2408,
+  2409,
+  2410
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Dực Sương Công",
+    "first_seq": 2182
+   },
+   {
+    "name": "Sương Công",
+    "first_seq": 2182
+   },
+   {
+    "name": "Lục Dực",
+    "first_seq": 2250
+   },
+   {
+    "name": "Lục Dực đạo hữu",
+    "first_seq": 2250
+   },
+   {
+    "name": "gã thanh niên áo trắng",
+    "first_seq": 2250
+   },
+   {
+    "name": "Lục Dực ngô công",
+    "first_seq": 2389
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2392
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "đi đại lục Lôi Minh (qua pháp trận của Dư tộc)",
+     "first_seq": 2250,
+     "n": 1
+    },
+    {
+     "place": "chạy trốn khỏi thanh niên áo đen",
+     "first_seq": 2365,
+     "n": 1
+    },
+    {
+     "place": "động phủ tạm trên núi nhỏ vô danh",
+     "first_seq": 2365,
+     "n": 1
+    },
+    {
+     "place": "trốn trong lòng ngọn núi nhỏ gần thành",
+     "first_seq": 2376,
+     "n": 1
+    },
+    {
+     "place": "Lôi Minh Đại Lục (truyền tống nhầm)",
+     "first_seq": 2389,
+     "n": 1
+    },
+    {
+     "place": "đến lãnh địa Giác Xi tộc, thành có truyền tống trận",
+     "first_seq": 2390,
+     "n": 1
+    },
+    {
+     "place": "Phong Nguyên Đại Lục",
+     "first_seq": 2391,
+     "n": 1
+    },
+    {
+     "place": "Phong Nguyên Đại Lục (truyền tống xuyên đại lục)",
+     "first_seq": 2391,
+     "n": 1
+    },
+    {
+     "place": "theo Hách Liên Thương Minh",
+     "first_seq": 2398,
+     "n": 1
+    },
+    {
+     "place": "được truyền tống đi chặn Dương Lộc",
+     "first_seq": 2408,
+     "n": 1
+    },
+    {
+     "place": "đến mắt trận của Hàn Lập",
+     "first_seq": 2409,
+     "n": 1
+    },
+    {
+     "place": "bên ngoài Minh Sát",
+     "first_seq": 2410,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

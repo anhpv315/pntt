@@ -1,0 +1,120 @@
+{
+ "id": "c00086",
+ "related_ids": [],
+ "note": "Ngân Sí Dạ Xoa (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  951,
+  952,
+  953,
+  955,
+  956,
+  957,
+  958,
+  959,
+  963,
+  970,
+  971,
+  976,
+  978,
+  983,
+  992,
+  997,
+  1000,
+  1001,
+  1007,
+  1009,
+  1013,
+  1016,
+  1019
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Sí Dạ Xoa",
+    "first_seq": 952
+   },
+   {
+    "name": "Ngân Sí Luyện Thi",
+    "first_seq": 952
+   },
+   {
+    "name": "ngân sí dạ xoa",
+    "first_seq": 976
+   },
+   {
+    "name": "Ngân Sí dạ xoa",
+    "first_seq": 978
+   },
+   {
+    "name": "nhị yêu (cùng Sư Cầm thú)",
+    "first_seq": 978
+   },
+   {
+    "name": "Ngân sí quỷ dạ xoa",
+    "first_seq": 982
+   },
+   {
+    "name": "Ngân Sí Quỷ Dạ Xoa",
+    "first_seq": 988
+   },
+   {
+    "name": "Ngân Sí quỷ dạ xoa",
+    "first_seq": 1004
+   },
+   {
+    "name": "Ngân sí đạo hữu",
+    "first_seq": 1004
+   },
+   {
+    "name": "Ngân Sí Quỷ Dọa Xoa",
+    "first_seq": 1013
+   },
+   {
+    "name": "ngân dí dạ xoa",
+    "first_seq": 1013
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1007,
+    "value": "phản bội, cùng Vạn Năm Thi Hùng phục kích những người ra khỏi chướng bích"
+   },
+   {
+    "seq": 1009,
+    "value": "đi theo Vạn Năm Thi Hùng"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "dưới lòng đất (thổ độn cùng thi lang)",
+     "first_seq": 954,
+     "n": 1
+    },
+    {
+     "place": "không rõ (bị truyền tống)",
+     "first_seq": 957,
+     "n": 1
+    },
+    {
+     "place": "rời Bắc Cực Nguyên Quang cùng Sư Cầm Thú",
+     "first_seq": 983,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

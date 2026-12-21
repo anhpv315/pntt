@@ -1,0 +1,89 @@
+{
+ "id": "c00085",
+ "related_ids": [],
+ "note": "Cát Thiên Hào (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  908,
+  911,
+  912,
+  915,
+  917,
+  918,
+  919,
+  943,
+  972,
+  975,
+  976,
+  979,
+  1012
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cát Thiên Hào",
+    "first_seq": 908
+   },
+   {
+    "name": "Cát huynh",
+    "first_seq": 908
+   },
+   {
+    "name": "Cát mỗ",
+    "first_seq": 908
+   },
+   {
+    "name": "hắc bào ma tu",
+    "first_seq": 908
+   },
+   {
+    "name": "hắc bào tu sĩ",
+    "first_seq": 908
+   },
+   {
+    "name": "Cát trưởng lão",
+    "first_seq": 910
+   },
+   {
+    "name": "Các Thiên Hào",
+    "first_seq": 917
+   },
+   {
+    "name": "Cát đạo hữu",
+    "first_seq": 972
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 908
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 908,
+    "value": "Âm La tông"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong phong ấn Côn Ngô sơn",
+     "first_seq": 972,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

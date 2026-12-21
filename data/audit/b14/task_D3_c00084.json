@@ -1,0 +1,89 @@
+{
+ "id": "c00084",
+ "related_ids": [],
+ "note": "Nhạc thượng sư (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  717,
+  740,
+  745,
+  746,
+  770
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhạc thượng sư",
+    "first_seq": 717
+   },
+   {
+    "name": "nữ tử áo xanh",
+    "first_seq": 717
+   },
+   {
+    "name": "Nhạc Thượng Sư",
+    "first_seq": 718
+   },
+   {
+    "name": "nữ pháp sĩ Nguyên Anh Trung Kỳ",
+    "first_seq": 718
+   },
+   {
+    "name": "nữ tử họ Nhạc",
+    "first_seq": 718
+   },
+   {
+    "name": "áo lục nữ tử",
+    "first_seq": 718
+   },
+   {
+    "name": "nữ tử áo xanh họ Nhạc",
+    "first_seq": 737
+   },
+   {
+    "name": "Mộ Lan Đại Thượng Sư",
+    "first_seq": 745
+   },
+   {
+    "name": "vị đệ nhất nữ thượng sư Mộ Lan tộc",
+    "first_seq": 745
+   },
+   {
+    "name": "nữ tử cầm cổ đăng",
+    "first_seq": 770
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 718
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 718,
+    "value": "Mộ Lan tộc (một trong tam đại thần sư)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "đến Hoàng Long Sơn cùng đại quân pháp sĩ trên cự tê chiến th",
+     "first_seq": 717,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

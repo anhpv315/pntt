@@ -1,0 +1,96 @@
+{
+ "id": "c00083",
+ "related_ids": [],
+ "note": "Tề Vân Tiêu (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  224,
+  267,
+  270,
+  271,
+  272,
+  345,
+  346,
+  347,
+  382
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tề Vân Tiêu",
+    "first_seq": 223
+   },
+   {
+    "name": "thanh niên mặt nạ đầu hổ",
+    "first_seq": 223
+   },
+   {
+    "name": "thanh niên vừa thấp vừa thô",
+    "first_seq": 223
+   },
+   {
+    "name": "Tề thiếu gia",
+    "first_seq": 267
+   },
+   {
+    "name": "Tề huynh",
+    "first_seq": 272
+   },
+   {
+    "name": "Tề đạo hữu",
+    "first_seq": 272
+   },
+   {
+    "name": "Tề công tử",
+    "first_seq": 345
+   },
+   {
+    "name": "Tề tiểu tử",
+    "first_seq": 345
+   },
+   {
+    "name": "Tề đại ca",
+    "first_seq": 345
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 223
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

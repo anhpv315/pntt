@@ -1,0 +1,140 @@
+{
+ "id": "c00089",
+ "related_ids": [],
+ "note": "Vạn Niên Thi Hùng (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  956,
+  965,
+  988,
+  1006,
+  1007,
+  1008,
+  1009,
+  1012,
+  1013,
+  1014,
+  1016,
+  1024,
+  1027,
+  1074
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tứ Tán chân nhân",
+    "first_seq": 988
+   },
+   {
+    "name": "Tứ tán chân nhân",
+    "first_seq": 988
+   },
+   {
+    "name": "Thi Hùng",
+    "first_seq": 1006
+   },
+   {
+    "name": "Trịnh mỗ",
+    "first_seq": 1006
+   },
+   {
+    "name": "Vạn Năm Thi Hùng",
+    "first_seq": 1006
+   },
+   {
+    "name": "bạch mao luyện thi",
+    "first_seq": 1006
+   },
+   {
+    "name": "quái vật lông trắng",
+    "first_seq": 1006
+   },
+   {
+    "name": "Bạch Mao Thi Hùng",
+    "first_seq": 1012
+   },
+   {
+    "name": "Vạn niên thi hùng",
+    "first_seq": 1012
+   },
+   {
+    "name": "hùng sư",
+    "first_seq": 1012
+   },
+   {
+    "name": "thi hùng",
+    "first_seq": 1012
+   },
+   {
+    "name": "Hùng Thi",
+    "first_seq": 1015
+   },
+   {
+    "name": "Vạn Niên Thi Hùng",
+    "first_seq": 1015
+   },
+   {
+    "name": "thi hung",
+    "first_seq": 1015
+   },
+   {
+    "name": "Hùng thi",
+    "first_seq": 1021
+   },
+   {
+    "name": "Hùng đạo hữu",
+    "first_seq": 1021
+   },
+   {
+    "name": "Vạn năm thi hùng",
+    "first_seq": 1021
+   },
+   {
+    "name": "Thi Sát",
+    "first_seq": 1026
+   },
+   {
+    "name": "Hùng sư",
+    "first_seq": 1074
+   },
+   {
+    "name": "Hùng Sư",
+    "first_seq": 1179
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1006,
+    "value": "tạm liên thủ với Hàn Lập, thanh niên họ Từ để phá chướng bích"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "tầng thứ bảy Trấn Ma Tháp",
+     "first_seq": 1025,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1008,
+    "kind": "hoa_than",
+    "form": "Tứ Tán chân nhân (tán tu)",
+    "desc": "Thi Hùng dùng bí thuật biến thành Tứ Tán chân nhân để hành tẩu, lộ thân phận luyện thi lúc ở vách chắn."
+   }
+  ]
+ }
+}

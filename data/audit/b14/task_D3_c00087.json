@@ -1,0 +1,124 @@
+{
+ "id": "c00087",
+ "related_ids": [],
+ "note": "Thất thúc (9 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  942,
+  943,
+  960,
+  963,
+  969,
+  975,
+  977,
+  978,
+  996,
+  997,
+  998,
+  1004,
+  1005,
+  1022
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thất thúc",
+    "first_seq": 958
+   },
+   {
+    "name": "quái nhân",
+    "first_seq": 958
+   },
+   {
+    "name": "đại đầu quái nhân",
+    "first_seq": 958
+   },
+   {
+    "name": "Cự đầu quái nhân",
+    "first_seq": 963
+   },
+   {
+    "name": "Đại đầu quái nhân",
+    "first_seq": 963
+   },
+   {
+    "name": "Diệp Nguyệt Thánh",
+    "first_seq": 975
+   },
+   {
+    "name": "Diệp gia thất thúc",
+    "first_seq": 975
+   },
+   {
+    "name": "Diệp huynh",
+    "first_seq": 975
+   },
+   {
+    "name": "quái nhân đầu to",
+    "first_seq": 992
+   },
+   {
+    "name": "trưởng bối Diệp gia",
+    "first_seq": 992
+   },
+   {
+    "name": "Diệp đạo hữu (cổ ma gọi)",
+    "first_seq": 996
+   },
+   {
+    "name": "Quái nhân đầu to",
+    "first_seq": 996
+   },
+   {
+    "name": "Diệp đạo hữu",
+    "first_seq": 1004
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 975
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 976,
+    "value": "phản bội Diệp gia, giúp cổ ma cứu Nguyên Sát thánh tổ"
+   },
+   {
+    "seq": 1005,
+    "value": "theo Nguyên Sát Thánh Tổ (phản bội Diệp gia)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Trấn Ma tháp (dẫn nhóm Cổ ma)",
+     "first_seq": 970,
+     "n": 1
+    },
+    {
+     "place": "nơi giam Nguyên Sát thánh tổ hóa thân (qua hắc sắc truyền tố",
+     "first_seq": 976,
+     "n": 1
+    },
+    {
+     "place": "lao tới Bát Linh Xích, bị Lung Mộng đánh bật ra",
+     "first_seq": 998,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
