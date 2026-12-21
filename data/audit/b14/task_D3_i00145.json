@@ -1,0 +1,35 @@
+{
+ "id": "i00145",
+ "related_ids": [],
+ "note": "Tử Vân Đấu (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  686
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử Vân Đấu",
+    "first_seq": 686
+   },
+   {
+    "name": "Tử Thành Đâu",
+    "first_seq": 749
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "i00161",
+ "related_ids": [],
+ "note": "Vạn Diệu Đan (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1497,
+  1529,
+  1543,
+  1682
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Diệu đan",
+    "first_seq": 1497
+   },
+   {
+    "name": "Vạn Diệu Đan",
+    "first_seq": 1529
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

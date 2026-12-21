@@ -1,0 +1,47 @@
+{
+ "id": "i00152",
+ "related_ids": [],
+ "note": "Hàng Ma Trượng (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  980,
+  1036,
+  1066,
+  1072,
+  1118
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàng ma trượng",
+    "first_seq": 979
+   },
+   {
+    "name": "Hàng Ma trượng",
+    "first_seq": 1033
+   },
+   {
+    "name": "hàng ma trượng",
+    "first_seq": 1066
+   },
+   {
+    "name": "Hàng Ma Trượng",
+    "first_seq": 1072
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

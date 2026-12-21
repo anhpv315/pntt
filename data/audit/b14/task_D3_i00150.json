@@ -1,0 +1,45 @@
+{
+ "id": "i00150",
+ "related_ids": [],
+ "note": "hàn tủy (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  937,
+  1041,
+  1147,
+  1148,
+  1151,
+  1185,
+  1186
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hàn tủy",
+    "first_seq": 937
+   },
+   {
+    "name": "Hàn tủy",
+    "first_seq": 1147
+   },
+   {
+    "name": "Hàn Tủy",
+    "first_seq": 1148
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -4,15 +4,16 @@
 project: pntt
 updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 204/232; tiếp D3 (còn 28), D4 (934)
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 224/232; tiếp D3 (còn 8), D4 (934)
 state: IN_PROGRESS
-stopped_at: Xong 9 lượt D3 (204 đối tượng); DB local 3900 mốc, 0 lỗi, quote khớp (sửa c00134 reveal 277→275); chưa deploy
-next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 28 còn lại ≈ 1-2 lượt), rồi D4; deploy DB mới khi user chốt
+stopped_at: Xong 10 lượt D3 (224 đối tượng); lượt 10 bị ngắt nên 8 bảo vật chưa làm; DB local 4947 mốc, 0 lỗi, quote 2175/2175; chưa deploy
+next: Giao lại 8 bảo vật D3 còn lại (i00139–i00144, i00153, i00154; `tier D3 8`), rồi D4; deploy DB mới khi user chốt
 blocker: -
 changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2..6 (130/232)
+- [x] D3 lượt 10 (20 đối tượng, bị ngắt): DB 4780 → 4947 mốc, quote 2175/2175; để rỗng i00162 Huyền Thiên tàn bảo, i00167 Ngụy Tiên Bảo (tên chung); bỏ file dở i00139 (agent bị dừng, 1 quote sai); còn 8 đối tượng: i00139–i00144, i00153, i00154
 - [x] D3 lượt 9 (24 đối tượng): DB 4629 → 4780 mốc, quote 2008/2008; để rỗng x00031 Hỏa Điểu, x00032 Anh Lý Thú, x00034 Ngân Lang, x00038 hỏa giao, x00042 Côn Bằng, x00044 Ngũ Sắc Khổng Tước, x00046 Thải Phượng, x00048 Minh Trùng, i00138 ngân câu (tên chung/chủng loài)
 - [x] D3 lượt 8 (24 đối tượng): DB 4373 → 4629 mốc, quote 1857/1857, không có đối tượng rỗng
 - [x] D3 lượt 7 (24 đối tượng): DB 4108 → 4373 mốc; để rỗng `c00150` Lý thị (≥3 người), `i00125` Lang Nha Bổng (nhiều chủ; agent chỉ grep); bỏ 1 mốc low i00128

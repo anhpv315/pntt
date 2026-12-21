@@ -1,0 +1,44 @@
+{
+ "id": "i00140",
+ "related_ids": [],
+ "note": "Tụ Hồn Bát (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  326,
+  334,
+  505,
+  509
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tụ Hồn Bát",
+    "first_seq": 326
+   },
+   {
+    "name": "Tụ Hồn bát",
+    "first_seq": 335
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "i00162",
+ "related_ids": [],
+ "note": "Huyền Thiên tàn bảo (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1359,
+  2442
+ ],
+ "summary_mentions": [
+  1796,
+  1928,
+  1946,
+  2310
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thiên tàn bảo",
+    "first_seq": 1588
+   },
+   {
+    "name": "Huyền Thiên Tàn Bảo",
+    "first_seq": 2310
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2310,
+    "kind": "bi_huy",
+    "form": "nổ tung",
+    "desc": "Chiếc vòng Huyền Thiên Tàn Bảo nổ tung thành mảnh nhỏ."
+   }
+  ]
+ }
+}

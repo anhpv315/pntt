@@ -1,0 +1,44 @@
+{
+ "id": "i00155",
+ "related_ids": [],
+ "note": "Vạn Niên Huyền Ngọc (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  1049,
+  1069,
+  1078,
+  1270
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Niên Huyền Ngọc",
+    "first_seq": 1049
+   },
+   {
+    "name": "vạn niên huyền ngọc",
+    "first_seq": 1130
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

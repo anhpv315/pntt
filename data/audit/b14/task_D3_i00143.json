@@ -1,0 +1,35 @@
+{
+ "id": "i00143",
+ "related_ids": [],
+ "note": "Định Linh Đan (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  582,
+  601,
+  611,
+  615,
+  617
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Định Linh Đan",
+    "first_seq": 582
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

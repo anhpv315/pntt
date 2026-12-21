@@ -1,0 +1,52 @@
+{
+ "id": "i00151",
+ "related_ids": [],
+ "note": "Nhật Nguyệt Toa (5 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  972,
+  979,
+  983,
+  997,
+  998
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhật Nguyệt toa",
+    "first_seq": 972
+   },
+   {
+    "name": "Nhật Nguyệt Toa",
+    "first_seq": 979
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "biến mất cùng Mộc phu nhân",
+     "first_seq": 998,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 972,
+    "kind": "dung_hop",
+    "form": "cự toa kim ngân (một trượng)",
+    "desc": "Hai đạo quang kim và ngân hợp làm một thành cự toa kim ngân chở hai nữ tu vào khe nứt."
+   }
+  ]
+ }
+}
