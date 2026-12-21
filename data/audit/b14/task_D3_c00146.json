@@ -1,0 +1,105 @@
+{
+ "id": "c00146",
+ "related_ids": [],
+ "note": "Lam Dĩnh (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2114,
+  2115,
+  2116,
+  2117,
+  2118,
+  2119,
+  2128,
+  2241,
+  2440
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dĩnh nhi",
+    "first_seq": 2114
+   },
+   {
+    "name": "Lam Dĩnh",
+    "first_seq": 2114
+   },
+   {
+    "name": "Lam muội muội",
+    "first_seq": 2114
+   },
+   {
+    "name": "Lam tiên tử",
+    "first_seq": 2114
+   },
+   {
+    "name": "Lam đạo hữu",
+    "first_seq": 2114
+   },
+   {
+    "name": "thiếu nữ áo gai",
+    "first_seq": 2114
+   },
+   {
+    "name": "tiểu thư",
+    "first_seq": 2114
+   },
+   {
+    "name": "Lam Dinh",
+    "first_seq": 2116
+   },
+   {
+    "name": "trai chủ",
+    "first_seq": 2116
+   },
+   {
+    "name": "Lam cô nương",
+    "first_seq": 2440
+   },
+   {
+    "name": "cô gái mặc áo gai",
+    "first_seq": 2440
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 2440
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 2114
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2114,
+    "value": "chủ nhân Quảng Nguyên Trai"
+   },
+   {
+    "seq": 2117,
+    "value": "trai chủ Quảng Nguyên Trai"
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

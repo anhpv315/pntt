@@ -1,0 +1,61 @@
+{
+ "id": "x00026",
+ "related_ids": [],
+ "note": "Minh Lôi Thú (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1426,
+  1427,
+  1429,
+  1430,
+  1431,
+  1432,
+  1433,
+  1434,
+  1435,
+  1439
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Lôi thú",
+    "first_seq": 1426
+   },
+   {
+    "name": "Minh Lôi Thú",
+    "first_seq": 1431
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "ra ngoài truy đuổi Hàn Lập",
+     "first_seq": 1427,
+     "n": 1
+    },
+    {
+     "place": "thoát vây, trở về sào huyệt",
+     "first_seq": 1432,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

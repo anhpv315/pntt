@@ -1,0 +1,52 @@
+{
+ "id": "i00099",
+ "related_ids": [],
+ "note": "Điên đảo ngũ hành trận (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  223,
+  228,
+  271,
+  311,
+  323,
+  340
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Điên Đảo Ngũ Hành trận",
+    "first_seq": 229
+   },
+   {
+    "name": "Điên đảo ngũ hành trận",
+    "first_seq": 311
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "bố trí một phần trong rừng trúc Ngự hoa viên",
+     "first_seq": 311,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

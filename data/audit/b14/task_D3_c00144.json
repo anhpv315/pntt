@@ -1,0 +1,80 @@
+{
+ "id": "c00144",
+ "related_ids": [],
+ "note": "Kim Giao Vương (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1108,
+  1109,
+  1110,
+  1111,
+  1193,
+  1195,
+  1196,
+  1197,
+  1198
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bổn vương",
+    "first_seq": 1108
+   },
+   {
+    "name": "Giao Long yêu tu",
+    "first_seq": 1108
+   },
+   {
+    "name": "Kim Giao Vương",
+    "first_seq": 1108
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 1108
+   },
+   {
+    "name": "Kim lão yêu",
+    "first_seq": 1193
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 1193
+   },
+   {
+    "name": "kim bào đại hán",
+    "first_seq": 1193
+   },
+   {
+    "name": "kim giao vương",
+    "first_seq": 1193
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 1108
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "hoang đảo vô danh, Ngoại hải (cùng Phong Hi, hái Long Lân Qu",
+     "first_seq": 1195,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

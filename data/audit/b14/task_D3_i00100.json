@@ -1,0 +1,40 @@
+{
+ "id": "i00100",
+ "related_ids": [],
+ "note": "Ô Long đoạt (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  258,
+  302
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ô Long Đoạt",
+    "first_seq": 258
+   },
+   {
+    "name": "Ô long đoạt",
+    "first_seq": 262
+   },
+   {
+    "name": "Ô Long đoạt",
+    "first_seq": 322
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

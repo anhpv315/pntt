@@ -1,0 +1,79 @@
+{
+ "id": "i00111",
+ "related_ids": [],
+ "note": "Ngân chung (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  582,
+  2004
+ ],
+ "summary_mentions": [
+  597,
+  671,
+  672,
+  1935
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân chung",
+    "first_seq": 597
+   },
+   {
+    "name": "ngân chung",
+    "first_seq": 671
+   },
+   {
+    "name": "Ngân Chung",
+    "first_seq": 741
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 718,
+    "kind": "bi_huy",
+    "form": "Ngân chung (bị luyện thành nước)",
+    "desc": "Ngân chung bị ma diễm của nữ tử áo lục hòa tan, bị hủy."
+   },
+   {
+    "seq": 1935,
+    "kind": "hu_hai",
+    "form": "Ngân chung (vỡ vụn)",
+    "desc": "Ngân chung của Hắc vũ thượng nhân bị nổ từ bên trong, vỡ vụn từng tấc."
+   }
+  ]
+ }
+}

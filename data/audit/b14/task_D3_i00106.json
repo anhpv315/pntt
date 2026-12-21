@@ -1,0 +1,49 @@
+{
+ "id": "i00106",
+ "related_ids": [],
+ "note": "Hoàng Lân Giáp (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  455,
+  474,
+  536
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Lân Giáp",
+    "first_seq": 455
+   },
+   {
+    "name": "Hoàng Lân giáp",
+    "first_seq": 486
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

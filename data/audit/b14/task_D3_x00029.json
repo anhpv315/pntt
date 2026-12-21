@@ -1,0 +1,41 @@
+{
+ "id": "x00029",
+ "related_ids": [],
+ "note": "Hoàng Kim Cự Giải (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2103,
+  2104,
+  2159,
+  2359,
+  2360
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Kim Cự Giải",
+    "first_seq": 2130
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

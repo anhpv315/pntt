@@ -1,0 +1,98 @@
+{
+ "id": "c00078",
+ "related_ids": [],
+ "note": "Phong lão quái (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  995,
+  1178,
+  1179,
+  1180,
+  1182,
+  1184,
+  1185,
+  1186,
+  1187,
+  1200,
+  1517
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong lão",
+    "first_seq": 995
+   },
+   {
+    "name": "Phong lão quái",
+    "first_seq": 995
+   },
+   {
+    "name": "Phong Lão Quái",
+    "first_seq": 1178
+   },
+   {
+    "name": "Phong mỗ",
+    "first_seq": 1178
+   },
+   {
+    "name": "lão giả mặt ngựa",
+    "first_seq": 1178
+   },
+   {
+    "name": "Phong huynh",
+    "first_seq": 1179
+   },
+   {
+    "name": "Phong đạo hữu",
+    "first_seq": 1179
+   },
+   {
+    "name": "ngoại đảo Phong tiền bối",
+    "first_seq": 1179
+   },
+   {
+    "name": "Hoà Phong đạo hữu",
+    "first_seq": 1185
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1178
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "không gian tiết điểm (Ngũ Long Hải)",
+     "first_seq": 1200,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

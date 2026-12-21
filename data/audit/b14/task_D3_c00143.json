@@ -1,0 +1,77 @@
+{
+ "id": "c00143",
+ "related_ids": [],
+ "note": "Bạch Mộng Hinh (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1041,
+  1042,
+  1046,
+  1048,
+  1049,
+  1050,
+  1054,
+  1060,
+  1061,
+  1062,
+  1063,
+  1064,
+  1066,
+  1138
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Mộng Hinh",
+    "first_seq": 1046
+   },
+   {
+    "name": "Bạch tiên tử",
+    "first_seq": 1046
+   },
+   {
+    "name": "Bạch đạo hữu",
+    "first_seq": 1046
+   },
+   {
+    "name": "Bạch sư muội",
+    "first_seq": 1049
+   },
+   {
+    "name": "bạch sam nữ tử",
+    "first_seq": 1049
+   },
+   {
+    "name": "Mộng Hinh",
+    "first_seq": 1059
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1046,
+    "value": "Tiểu Cực Cung (trưởng lão nội cung)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Huyền Ngọc Động",
+     "first_seq": 1049,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "i00103",
+ "related_ids": [],
+ "note": "Hỗn Nguyên Bát (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  386,
+  390
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỗn Nguyên Bát",
+    "first_seq": 378
+   },
+   {
+    "name": "Hỗn Nguyên bát",
+    "first_seq": 398
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": [
+   {
+    "seq": 390,
+    "kind": "dung_hop",
+    "form": "Hỗn Nguyên Bát (dung hợp với Khúc Hồn)",
+    "desc": "Khúc Hồn luyện hóa dung hợp với pháp bảo Hỗn Nguyên Bát, dùng nó công kích Thiên mục yêu."
+   }
+  ]
+ }
+}

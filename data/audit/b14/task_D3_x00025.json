@@ -1,0 +1,39 @@
+{
+ "id": "x00025",
+ "related_ids": [],
+ "note": "Linh Tê Khổng Tước (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  972,
+  1001,
+  1009,
+  1010,
+  1019
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Tê khổng tước",
+    "first_seq": 972
+   },
+   {
+    "name": "Linh Tê Khổng Tước",
+    "first_seq": 975
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

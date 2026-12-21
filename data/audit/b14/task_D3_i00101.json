@@ -1,0 +1,44 @@
+{
+ "id": "i00101",
+ "related_ids": [],
+ "note": "Bạch Lân thuẫn (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  303,
+  336,
+  337
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch lân thuẫn",
+    "first_seq": 263
+   },
+   {
+    "name": "Bạch Lân thuẫn",
+    "first_seq": 303
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": [
+   {
+    "seq": 336,
+    "kind": "bi_huy",
+    "form": "hai mảnh",
+    "desc": "Bị yêu vật chém nứt thành hai mảnh."
+   }
+  ]
+ }
+}

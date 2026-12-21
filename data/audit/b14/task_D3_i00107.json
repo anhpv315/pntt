@@ -1,0 +1,49 @@
+{
+ "id": "i00107",
+ "related_ids": [],
+ "note": "Hoa Lam Cổ Bảo (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  491,
+  558,
+  560,
+  671,
+  672
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hoa lam cổ bảo",
+    "first_seq": 470
+   },
+   {
+    "name": "Hoa lam cổ bảo",
+    "first_seq": 558
+   },
+   {
+    "name": "Hoa Lam Cổ Bảo",
+    "first_seq": 718
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

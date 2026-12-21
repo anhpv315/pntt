@@ -1,0 +1,93 @@
+{
+ "id": "x00024",
+ "related_ids": [],
+ "note": "Ngân Nguyệt (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  598,
+  599,
+  602,
+  603,
+  608,
+  613,
+  614,
+  615,
+  616,
+  619,
+  621,
+  623,
+  625,
+  633,
+  635,
+  647,
+  648,
+  649,
+  650,
+  682,
+  685,
+  691,
+  695,
+  696,
+  699,
+  710,
+  712,
+  718,
+  719,
+  734,
+  742,
+  753,
+  755,
+  756,
+  757,
+  758,
+  760,
+  787,
+  796,
+  820,
+  822,
+  829,
+  842,
+  843,
+  844,
+  851,
+  862,
+  863
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Nguyệt",
+    "first_seq": 613
+   },
+   {
+    "name": "Ngân Nguyệt (tiểu hồ)",
+    "first_seq": 633
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "cổ tay áo Hàn Lập",
+     "first_seq": 682,
+     "n": 1
+    },
+    {
+     "place": "động phủ tạm gần Vạn Linh Sơn",
+     "first_seq": 767,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "c00101",
+ "related_ids": [],
+ "note": "Thiên Diệu Linh Hoàng (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1687,
+  1696,
+  1728,
+  1770,
+  1880,
+  1958
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Thiên Diệu Linh Hoàng",
+    "first_seq": 1218
+   },
+   {
+    "name": "Linh Hoàng đại nhân",
+    "first_seq": 1727
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

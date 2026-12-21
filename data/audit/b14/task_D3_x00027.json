@@ -1,0 +1,57 @@
+{
+ "id": "x00027",
+ "related_ids": [],
+ "note": "Ám thú vương (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1619,
+  1620,
+  1624,
+  1664,
+  1676,
+  1677
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ám thú vương",
+    "first_seq": 1617
+   },
+   {
+    "name": "Ám thú Vương",
+    "first_seq": 1690
+   },
+   {
+    "name": "Ám Thú vương",
+    "first_seq": 1967
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1677,
+    "kind": "bi_huy",
+    "form": "chết, chỉ còn yêu đan",
+    "desc": "Ám thú vương bị chém, hai lần thoát thân bằng bí thuật nhưng cuối cùng bị diệt, Hàn Lập lấy yêu đan."
+   }
+  ]
+ }
+}

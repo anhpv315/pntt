@@ -1,0 +1,74 @@
+{
+ "id": "i00105",
+ "related_ids": [],
+ "note": "Thiên Lôi Trúc (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  346,
+  1687
+ ],
+ "summary_mentions": [
+  395,
+  396,
+  403,
+  404,
+  405,
+  1399
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên lôi trúc",
+    "first_seq": 395
+   },
+   {
+    "name": "Thanh Thiên lôi trúc",
+    "first_seq": 396
+   },
+   {
+    "name": "Thiên Lôi Trúc",
+    "first_seq": 402
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "dược viên động phủ Hàn Lập (trồng)",
+     "first_seq": 404,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "i00108",
+ "related_ids": [],
+ "note": "Kiềm Lam Băng Diễm (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  478,
+  621,
+  649,
+  673,
+  681,
+  687,
+  710,
+  716
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kiềm Lam Băng Diễm",
+    "first_seq": 473
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

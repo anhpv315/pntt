@@ -1,0 +1,41 @@
+{
+ "id": "x00028",
+ "related_ids": [],
+ "note": "Bát Túc Ma Tích (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2013,
+  2040,
+  2046,
+  2049,
+  2061,
+  2062,
+  2064
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bát Túc Ma Tích",
+    "first_seq": 2013
+   },
+   {
+    "name": "Bát Túc ma tích",
+    "first_seq": 2040
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}
