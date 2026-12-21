@@ -1,0 +1,49 @@
+{
+ "id": "i00089",
+ "related_ids": [],
+ "note": "Huyết Ma Kiếm (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  697,
+  698,
+  699,
+  815,
+  817,
+  819,
+  862
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Ma Kiếm",
+    "first_seq": 697
+   },
+   {
+    "name": "Huyết Ma kiếm",
+    "first_seq": 698
+   },
+   {
+    "name": "Huyết ma kiếm",
+    "first_seq": 739
+   },
+   {
+    "name": "huyết ma kiếm",
+    "first_seq": 862
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

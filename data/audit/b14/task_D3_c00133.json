@@ -1,0 +1,81 @@
+{
+ "id": "c00133",
+ "related_ids": [],
+ "note": "Lôi Vạn Hạc (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  230,
+  231,
+  232,
+  233,
+  686,
+  687,
+  688,
+  690
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lôi Vạn Hạc",
+    "first_seq": 230
+   },
+   {
+    "name": "Lôi sư bá",
+    "first_seq": 230
+   },
+   {
+    "name": "Lôi đại tu sĩ",
+    "first_seq": 230
+   },
+   {
+    "name": "sư bá mập mạp",
+    "first_seq": 230
+   },
+   {
+    "name": "lão giả to béo",
+    "first_seq": 687
+   },
+   {
+    "name": "Lôi Vạn Hạ",
+    "first_seq": 736
+   },
+   {
+    "name": "Lôi sư huynh",
+    "first_seq": 736
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 230
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

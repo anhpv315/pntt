@@ -1,0 +1,69 @@
+{
+ "id": "c00139",
+ "related_ids": [],
+ "note": "Đông Môn Đồ (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  729,
+  772,
+  780,
+  790,
+  811
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đông Môn Đồ",
+    "first_seq": 729
+   },
+   {
+    "name": "Đại trưởng lão Ngự Linh Tông",
+    "first_seq": 772
+   },
+   {
+    "name": "lục bào lão giả",
+    "first_seq": 780
+   },
+   {
+    "name": "Đông Môn đạo hữu",
+    "first_seq": 780
+   },
+   {
+    "name": "Đông Môn huynh",
+    "first_seq": 790
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 780
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bên trong Trụy Ma Cốc (cùng năm tu sĩ lục bào)",
+     "first_seq": 772,
+     "n": 1
+    },
+    {
+     "place": "vào nội cốc Trụy Ma Cốc (chia tay Thiên Tinh Chân Nhân)",
+     "first_seq": 790,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

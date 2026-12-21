@@ -1,0 +1,38 @@
+{
+ "id": "i00096",
+ "related_ids": [],
+ "note": "Chân Hồn Đan (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2394,
+  2421,
+  2423,
+  2424,
+  2429,
+  2430,
+  2431,
+  2432
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chân Hồn Đan",
+    "first_seq": 2393
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

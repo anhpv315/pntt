@@ -1,0 +1,96 @@
+{
+ "id": "c00140",
+ "related_ids": [],
+ "note": "Từ tiên sư (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  972,
+  976,
+  979,
+  992,
+  997,
+  1000,
+  1001,
+  1007,
+  1008,
+  1009,
+  1010,
+  1019
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Từ tiên sư",
+    "first_seq": 909
+   },
+   {
+    "name": "Từ đạo hữu",
+    "first_seq": 909
+   },
+   {
+    "name": "Thanh niên họ Từ",
+    "first_seq": 996
+   },
+   {
+    "name": "Từ mỗ",
+    "first_seq": 996
+   },
+   {
+    "name": "thanh niên họ Từ",
+    "first_seq": 999
+   },
+   {
+    "name": "Đại Tiên Sư của Mộ Lan",
+    "first_seq": 999
+   },
+   {
+    "name": "Đại Tiên Sư của Thiên Lan Thảo Nguyên",
+    "first_seq": 999
+   },
+   {
+    "name": "Từ huynh",
+    "first_seq": 1004
+   },
+   {
+    "name": "Từ đại tiên sư",
+    "first_seq": 1004
+   },
+   {
+    "name": "Từ Tính thanh niên",
+    "first_seq": 1010
+   },
+   {
+    "name": "Từ thanh niên",
+    "first_seq": 1010
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 909
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1012,
+    "kind": "nhuc_than",
+    "form": "Nguyên Anh ký thân Linh Tê Khổng Tước",
+    "desc": "Bị Thi Hùng ám toán, nhục thân bị hủy, chỉ còn Nguyên Anh, tạm ký thân trong Khổng Tước."
+   }
+  ]
+ }
+}

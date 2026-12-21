@@ -1,0 +1,109 @@
+{
+ "id": "c00136",
+ "related_ids": [],
+ "note": "Diệu Hạc (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  507,
+  544,
+  545,
+  546,
+  547,
+  895,
+  909,
+  1098,
+  1099,
+  1100,
+  1101,
+  1102
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Diệu Hạc",
+    "first_seq": 525
+   },
+   {
+    "name": "Diệu Hạc chân nhân",
+    "first_seq": 544
+   },
+   {
+    "name": "Diệu Hạc lão quỷ",
+    "first_seq": 544
+   },
+   {
+    "name": "Diệu Hạc Chân Nhân",
+    "first_seq": 1098
+   },
+   {
+    "name": "đạo sĩ trẻ tuổi hạc sam",
+    "first_seq": 1098
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 1101
+   },
+   {
+    "name": "Diệu Hạc trưởng lão",
+    "first_seq": 1160
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 544
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1102,
+    "value": "Nghịch Tinh Minh (ngầm)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Song Phong đảo (trong phường thị)",
+     "first_seq": 544,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Lôi Không Đảo",
+     "first_seq": 1098,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1098,
+    "kind": "doat_xa",
+    "form": "Diệu Hạc (đoạt xá, tu vi luyện lại)",
+    "desc": "Bị huỷ thân, được Bích Vân Môn cứu, đoạt xá luyện lại tu vi (được kể lại)."
+   }
+  ]
+ }
+}

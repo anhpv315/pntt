@@ -1,0 +1,55 @@
+{
+ "id": "c00132",
+ "related_ids": [],
+ "note": "Chung Ngô (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  190,
+  191,
+  193,
+  196,
+  200
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chung Ngô",
+    "first_seq": 189
+   },
+   {
+    "name": "Chung mỗ",
+    "first_seq": 189
+   },
+   {
+    "name": "hán tử xấu xí",
+    "first_seq": 189
+   },
+   {
+    "name": "Trung Ngô",
+    "first_seq": 262
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "linh thạch khoáng (chi viện đợt hai)",
+     "first_seq": 262,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

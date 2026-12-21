@@ -1,0 +1,34 @@
+{
+ "id": "i00088",
+ "related_ids": [],
+ "note": "Thiên Trọng Phong (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  674,
+  697,
+  778,
+  816
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Trọng Phong",
+    "first_seq": 674
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

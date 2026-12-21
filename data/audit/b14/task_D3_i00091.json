@@ -1,0 +1,57 @@
+{
+ "id": "i00091",
+ "related_ids": [],
+ "note": "Thiên Cơ Phủ (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  905,
+  906,
+  907,
+  908,
+  932,
+  1032
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Cơ phủ",
+    "first_seq": 905
+   },
+   {
+    "name": "Thiên Cơ Phủ",
+    "first_seq": 932
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "đặt trong hang động đẽo trong núi nhỏ trên đảo vô danh, thàn",
+     "first_seq": 932,
+     "n": 1
+    },
+    {
+     "place": "đặt trong động dưới Tuyết Liên sơn",
+     "first_seq": 1032,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

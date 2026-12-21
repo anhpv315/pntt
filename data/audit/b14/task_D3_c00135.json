@@ -1,0 +1,155 @@
+{
+ "id": "c00135",
+ "related_ids": [],
+ "note": "Thanh nhi (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  146,
+  1358
+ ],
+ "summary_mentions": [
+  220,
+  235,
+  276,
+  277,
+  283,
+  349,
+  350,
+  351,
+  394,
+  395,
+  396,
+  402,
+  427,
+  499,
+  522,
+  525,
+  526,
+  541,
+  542,
+  543,
+  544,
+  545,
+  676,
+  677,
+  702,
+  732,
+  744,
+  747,
+  884,
+  972,
+  976,
+  979,
+  980,
+  981,
+  983,
+  992,
+  993,
+  997,
+  998,
+  1013,
+  1015,
+  1046,
+  1050,
+  1054,
+  1055,
+  1059,
+  1060,
+  1066,
+  1162,
+  1210,
+  1212,
+  1215,
+  1219,
+  1220,
+  1221,
+  1223,
+  1224
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh nhi",
+    "first_seq": 282
+   },
+   {
+    "name": "phu nhân",
+    "first_seq": 282
+   },
+   {
+    "name": "sủng cơ",
+    "first_seq": 282
+   },
+   {
+    "name": "ái cơ",
+    "first_seq": 282
+   },
+   {
+    "name": "bạch diện trung niên",
+    "first_seq": 631
+   },
+   {
+    "name": "Phan Thanh",
+    "first_seq": 1215
+   },
+   {
+    "name": "Thiếu Đông Chủ",
+    "first_seq": 1215
+   },
+   {
+    "name": "lam bào thanh niên",
+    "first_seq": 1215
+   },
+   {
+    "name": "Phan hiền đệ",
+    "first_seq": 1221
+   },
+   {
+    "name": "Phan sư đệ",
+    "first_seq": 1221
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "An Viễn Thành",
+     "first_seq": 1220,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

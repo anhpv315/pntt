@@ -1,0 +1,48 @@
+{
+ "id": "c00141",
+ "related_ids": [],
+ "note": "Côn Ngô tam lão (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  963,
+  964,
+  977,
+  980
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Côn Ngô Tam Lão",
+    "first_seq": 963
+   },
+   {
+    "name": "Côn Ngô tam lão",
+    "first_seq": 976
+   },
+   {
+    "name": "ba người trong Tam nhân vọng nguyệt đồ",
+    "first_seq": 977
+   },
+   {
+    "name": "Côn Ngô Tam lão",
+    "first_seq": 982
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

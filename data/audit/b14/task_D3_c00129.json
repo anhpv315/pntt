@@ -1,0 +1,125 @@
+{
+ "id": "c00129",
+ "related_ids": [],
+ "note": "Trương Khuê (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1,
+  1358
+ ],
+ "summary_mentions": [
+  1209,
+  1210,
+  1212,
+  1213,
+  1214,
+  1215,
+  1216,
+  1220,
+  1221,
+  1222
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trương thúc",
+    "first_seq": 21
+   },
+   {
+    "name": "Trương Khuê",
+    "first_seq": 1209
+   },
+   {
+    "name": "Trương Lĩnh đội",
+    "first_seq": 1209
+   },
+   {
+    "name": "Trương lĩnh đội trưởng",
+    "first_seq": 1209
+   },
+   {
+    "name": "Trương đại thúc",
+    "first_seq": 1209
+   },
+   {
+    "name": "đại hán mặt sẹo",
+    "first_seq": 1209
+   },
+   {
+    "name": "Trương Bản",
+    "first_seq": 1215
+   },
+   {
+    "name": "Trương đại ca",
+    "first_seq": 1215
+   },
+   {
+    "name": "Trương huynh",
+    "first_seq": 1221
+   },
+   {
+    "name": "Trương đội trưởng",
+    "first_seq": 1221
+   },
+   {
+    "name": "hán tử mặt sẹo",
+    "first_seq": 1221
+   },
+   {
+    "name": "Trương mỗ",
+    "first_seq": 1222
+   },
+   {
+    "name": "Trương lĩnh đội",
+    "first_seq": 1224
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1210,
+    "value": "hộ vệ đội trưởng Thiên Đông Thương Hào"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

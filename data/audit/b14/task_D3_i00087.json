@@ -1,0 +1,64 @@
+{
+ "id": "i00087",
+ "related_ids": [],
+ "note": "Huyền Thiên Tiên Đằng (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  582,
+  1358
+ ],
+ "summary_mentions": [
+  615,
+  618,
+  733,
+  757,
+  760,
+  1193,
+  1194,
+  1206,
+  1264
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thiên Tiên Đằng",
+    "first_seq": 615
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Dược Viên ở Nội Cốc Trụy Ma Cốc",
+     "first_seq": 1199,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1193,
+    "kind": "khoi_phuc",
+    "form": "Huyền Thiên Tiên Đằng sống lại",
+    "desc": "Huyền Thiên Tiên Đằng sống lại (tên chương, người ngoài kinh hô)."
+   }
+  ]
+ }
+}

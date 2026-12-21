@@ -1,0 +1,42 @@
+{
+ "id": "i00093",
+ "related_ids": [],
+ "note": "Bồi Anh đan (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  940,
+  1032,
+  1033,
+  1152
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bồi Anh đan",
+    "first_seq": 940
+   },
+   {
+    "name": "bồi anh đan",
+    "first_seq": 948
+   },
+   {
+    "name": "Bồi Anh Đan",
+    "first_seq": 989
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

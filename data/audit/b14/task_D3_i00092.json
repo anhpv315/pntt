@@ -1,0 +1,63 @@
+{
+ "id": "i00092",
+ "related_ids": [],
+ "note": "Hóa Linh Phù (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [
+  929,
+  1020,
+  1075,
+  1211,
+  1283,
+  1325,
+  1564
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hóa linh phù",
+    "first_seq": 928
+   },
+   {
+    "name": "Hóa Linh Phù",
+    "first_seq": 1020
+   },
+   {
+    "name": "Hoá Linh phù",
+    "first_seq": 1564
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

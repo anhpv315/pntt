@@ -1,0 +1,46 @@
+{
+ "id": "c00137",
+ "related_ids": [],
+ "note": "Phượng Băng (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  741,
+  742
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phượng Băng",
+    "first_seq": 722
+   },
+   {
+    "name": "Phượng phu nhân",
+    "first_seq": 739
+   },
+   {
+    "name": "Phượng đạo hữu",
+    "first_seq": 739
+   },
+   {
+    "name": "hồng sam mỹ phụ",
+    "first_seq": 739
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

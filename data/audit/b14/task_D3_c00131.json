@@ -1,0 +1,90 @@
+{
+ "id": "c00131",
+ "related_ids": [],
+ "note": "Mặc Ngọc Châu (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  1,
+  866
+ ],
+ "summary_mentions": [
+  104,
+  106,
+  113,
+  331,
+  332,
+  709,
+  857
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mặc Ngọc Châu",
+    "first_seq": 103
+   },
+   {
+    "name": "Đại tỷ",
+    "first_seq": 103
+   },
+   {
+    "name": "đại tiểu thư",
+    "first_seq": 103
+   },
+   {
+    "name": "Mặc đại tiểu thư",
+    "first_seq": 113
+   },
+   {
+    "name": "Ngọc Châu",
+    "first_seq": 113
+   },
+   {
+    "name": "Đại tiểu thư",
+    "first_seq": 121
+   },
+   {
+    "name": "Lý phu nhân",
+    "first_seq": 331
+   },
+   {
+    "name": "Mặc sư tỷ",
+    "first_seq": 331
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 331,
+    "value": "vợ thiếu môn chủ Ngũ Sắc môn, có con gái Anh Trữ"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

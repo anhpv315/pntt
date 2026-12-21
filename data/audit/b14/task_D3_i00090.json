@@ -1,0 +1,61 @@
+{
+ "id": "i00090",
+ "related_ids": [],
+ "note": "Âm La Phiên (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  848,
+  849,
+  850,
+  859,
+  947,
+  986,
+  989,
+  1143
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Âm La phiên",
+    "first_seq": 848
+   },
+   {
+    "name": "Âm La Phiên",
+    "first_seq": 986
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 986,
+    "kind": "hu_hai",
+    "form": "Âm La Phiên (hào quang ảm đạm)",
+    "desc": "Sau bị tập kích, hào quang ảm đạm như mất linh tính."
+   },
+   {
+    "seq": 1143,
+    "kind": "bi_huy",
+    "form": "Âm La Phiên (tự bạo)",
+    "desc": "Đệ nhị Nguyên Anh cho Âm La Phiên tự bạo để cản Hàn Lập."
+   }
+  ]
+ }
+}

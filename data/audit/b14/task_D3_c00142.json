@@ -1,0 +1,93 @@
+{
+ "id": "c00142",
+ "related_ids": [],
+ "note": "Huyền Thanh Tử (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  895,
+  909,
+  972,
+  993,
+  994,
+  1011,
+  1012,
+  1013,
+  1014,
+  1016,
+  1017,
+  1022
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thanh Tử",
+    "first_seq": 972
+   },
+   {
+    "name": "Huyền Thanh đạo hữu",
+    "first_seq": 972
+   },
+   {
+    "name": "Huyền đạo huynh",
+    "first_seq": 972
+   },
+   {
+    "name": "bạch phát lão đạo",
+    "first_seq": 972
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 972
+   },
+   {
+    "name": "bần đạo",
+    "first_seq": 993
+   },
+   {
+    "name": "Huyền Thanh huynh",
+    "first_seq": 1011
+   },
+   {
+    "name": "Huyền Thanh lão đạo",
+    "first_seq": 1011
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1012,
+    "value": "Thái Nhất môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "ngồi thủ lối vào chờ Thất Diệu chân nhân",
+     "first_seq": 972,
+     "n": 1
+    },
+    {
+     "place": "trong phong ấn Côn Ngô Sơn",
+     "first_seq": 994,
+     "n": 1
+    },
+    {
+     "place": "tầng thứ tám Trấn Ma Tháp",
+     "first_seq": 1012,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

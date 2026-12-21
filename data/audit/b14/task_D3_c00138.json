@@ -1,0 +1,55 @@
+{
+ "id": "c00138",
+ "related_ids": [],
+ "note": "Vân Lộ lão ma (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  728,
+  731,
+  744,
+  1156
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cổ lão ma",
+    "first_seq": 728
+   },
+   {
+    "name": "Vân Lộ chân nhân",
+    "first_seq": 728
+   },
+   {
+    "name": "Vân Lộ lão ma",
+    "first_seq": 728
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 728
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

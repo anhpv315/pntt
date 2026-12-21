@@ -1,0 +1,101 @@
+{
+ "id": "c00130",
+ "related_ids": [],
+ "note": "Tôn Nhị Cẩu (6 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  1,
+  866
+ ],
+ "summary_mentions": [
+  99,
+  100,
+  102,
+  103,
+  104,
+  118,
+  119,
+  121,
+  123,
+  124,
+  329,
+  330,
+  331,
+  662
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhị gia",
+    "first_seq": 99
+   },
+   {
+    "name": "Tôn nhi cẩu",
+    "first_seq": 99
+   },
+   {
+    "name": "Tôn nhị cẩu",
+    "first_seq": 99
+   },
+   {
+    "name": "Tôn Nhị Cẩu",
+    "first_seq": 118
+   },
+   {
+    "name": "Tôn bang chủ",
+    "first_seq": 329
+   },
+   {
+    "name": "Tôn đại bang chủ",
+    "first_seq": 329
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 102,
+    "value": "thủ hạ của Hàn Lập"
+   },
+   {
+    "seq": 121,
+    "value": "bang chủ Tứ Bình bang"
+   },
+   {
+    "seq": 329,
+    "value": "bang chủ Tứ Bình bang, tuân phục Hàn Lập"
+   },
+   {
+    "seq": 331,
+    "value": "thề cả tộc trung thành Hàn Lập"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

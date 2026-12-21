@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 84/232; tiếp D3 (còn 148), D4 (934)
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 104/232; tiếp D3 (còn 128), D4 (934)
 state: IN_PROGRESS
-stopped_at: Xong 4 lượt D3 (84 đối tượng); DB local 3744 mốc, 0 lỗi, quote 974/974 khớp; chưa deploy
-next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 148 còn lại ≈ 6 lượt), rồi D4; deploy DB mới khi user chốt
+stopped_at: Xong 5 lượt D3 (104 đối tượng); DB local 3900 mốc, 0 lỗi, quote khớp (sửa c00134 reveal 277→275); chưa deploy
+next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 128 còn lại ≈ 5 lượt), rồi D4; deploy DB mới khi user chốt
 blocker: -
 changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
