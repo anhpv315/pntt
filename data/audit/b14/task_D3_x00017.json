@@ -1,0 +1,60 @@
+{
+ "id": "x00017",
+ "related_ids": [],
+ "note": "Huyết Ngọc Tri Thù (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  381,
+  386,
+  392,
+  402,
+  466,
+  467,
+  473,
+  476,
+  477
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết ngọc tri thù",
+    "first_seq": 386
+   },
+   {
+    "name": "Huyết Ngọc Tri Thù",
+    "first_seq": 466
+   },
+   {
+    "name": "Huyết Ngọc Tri Thù (con thứ hai)",
+    "first_seq": 477
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 392,
+    "kind": "tan_cap",
+    "form": "Huyết Ngọc Tri Thù cấp bốn, thân trong suốt như ngọc",
+    "desc": "Hai con ăn Tự Linh Hoàn nhiều năm thăng vài cấp, thành yêu thú cấp bốn đỉnh, thân trong suốt như ngọc."
+   }
+  ]
+ }
+}

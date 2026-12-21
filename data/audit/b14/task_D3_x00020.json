@@ -1,0 +1,61 @@
+{
+ "id": "x00020",
+ "related_ids": [],
+ "note": "Hỏa Thiềm thú (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  757,
+  783,
+  784,
+  785,
+  786,
+  827,
+  836
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hỏa thiềm thú",
+    "first_seq": 775
+   },
+   {
+    "name": "Hỏa Thiềm thú",
+    "first_seq": 783
+   },
+   {
+    "name": "Hỏa thiềm thú",
+    "first_seq": 822
+   },
+   {
+    "name": "Hỏa Thiềm Thú",
+    "first_seq": 836
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "trong pháp trận ngoài chân núi",
+     "first_seq": 784,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

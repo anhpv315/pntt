@@ -1,0 +1,57 @@
+{
+ "id": "c00117",
+ "related_ids": [],
+ "note": "Long Hàm (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  722,
+  723,
+  729,
+  740,
+  742,
+  744,
+  747
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Long Hàm",
+    "first_seq": 722
+   },
+   {
+    "name": "Long huynh",
+    "first_seq": 722
+   },
+   {
+    "name": "Long trưởng lão",
+    "first_seq": 722
+   },
+   {
+    "name": "Long mỗ",
+    "first_seq": 739
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "dẫn nhóm tu sĩ tinh nhuệ tới ứng chiến",
+     "first_seq": 744,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

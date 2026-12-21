@@ -1,0 +1,47 @@
+{
+ "id": "i00084",
+ "related_ids": [],
+ "note": "Thanh linh tán (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  31,
+  70,
+  168
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh linh tán",
+    "first_seq": 26
+   },
+   {
+    "name": "Thanh Linh Tán",
+    "first_seq": 31
+   },
+   {
+    "name": "Thanh Linh tán",
+    "first_seq": 65
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

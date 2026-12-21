@@ -1,0 +1,48 @@
+{
+ "id": "x00021",
+ "related_ids": [],
+ "note": "Thổ Giáp Long (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  898,
+  899,
+  937,
+  962
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thổ Giáp Long",
+    "first_seq": 898
+   },
+   {
+    "name": "thổ giáp long",
+    "first_seq": 932
+   },
+   {
+    "name": "Thổ Giáp long",
+    "first_seq": 962
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

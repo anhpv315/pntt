@@ -1,0 +1,108 @@
+{
+ "id": "c00120",
+ "related_ids": [],
+ "note": "Lung Mộng (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  996,
+  997,
+  998,
+  999,
+  1004,
+  1005,
+  1016,
+  1019,
+  1020,
+  1053,
+  1056,
+  1057,
+  1074,
+  1076,
+  1077,
+  1078,
+  1079,
+  1166,
+  1179
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Lung tiên tử (cách Ngân Sí dạ xoa gọi)",
+    "first_seq": 996
+   },
+   {
+    "name": "Lung Mộng",
+    "first_seq": 996
+   },
+   {
+    "name": "bản phi (tự xưng)",
+    "first_seq": 996
+   },
+   {
+    "name": "Lung Mộng yêu phi",
+    "first_seq": 999
+   },
+   {
+    "name": "Lung Mộng đạo hữu",
+    "first_seq": 999
+   },
+   {
+    "name": "bản phi",
+    "first_seq": 999
+   },
+   {
+    "name": "yêu phi linh giới",
+    "first_seq": 999
+   },
+   {
+    "name": "yêu phi",
+    "first_seq": 1004
+   },
+   {
+    "name": "Lung Mông yêu Phi",
+    "first_seq": 1014
+   },
+   {
+    "name": "Lung Mộng Yêu Phi",
+    "first_seq": 1014
+   },
+   {
+    "name": "Vương phi",
+    "first_seq": 1015
+   },
+   {
+    "name": "Yêu Phi",
+    "first_seq": 1015
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 996,
+    "kind": "doat_xa",
+    "form": "Lung Mộng (phụ thể Hoa Thiên Kỳ)",
+    "desc": "Thức tỉnh, phụ thể vào Hoa Thiên Kỳ."
+   },
+   {
+    "seq": 1020,
+    "kind": "dung_hop",
+    "form": "Linh Lung (đại công chúa Ngân Nguyệt)",
+    "desc": "Ngân Nguyệt nhập vào cơ thể Hoa Thiên Kỳ, dung hợp với Lung Mộng thành Linh Lung."
+   }
+  ]
+ }
+}

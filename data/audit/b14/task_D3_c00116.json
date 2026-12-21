@@ -1,0 +1,66 @@
+{
+ "id": "c00116",
+ "related_ids": [],
+ "note": "Thiên Hận lão quái (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  729,
+  738
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Hận Lão Quái",
+    "first_seq": 615
+   },
+   {
+    "name": "Thiên Hận lão quái vật",
+    "first_seq": 615
+   },
+   {
+    "name": "Thiên Hận lão quái",
+    "first_seq": 619
+   },
+   {
+    "name": "Thiên Hận lão quỷ",
+    "first_seq": 729
+   },
+   {
+    "name": "Thiên Hận đạo hữu",
+    "first_seq": 738
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 738
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 738,
+    "value": "nhận lời giúp liên minh, hứa Tư quốc khai tông"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "lẻn vào Ngu quốc rồi Điền Thiên Thành phá kho tài nguyên Mộ ",
+     "first_seq": 738,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

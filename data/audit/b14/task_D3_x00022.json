@@ -1,0 +1,123 @@
+{
+ "id": "x00022",
+ "related_ids": [],
+ "note": "Băng Phượng (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  867,
+  2442
+ ],
+ "summary_mentions": [
+  1055,
+  1057,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081,
+  1082,
+  1083,
+  1085,
+  1203,
+  1205,
+  1206,
+  1207,
+  1208,
+  1219,
+  1385,
+  1755,
+  1756,
+  1757,
+  1969,
+  1970,
+  1971,
+  1975,
+  1976,
+  1984,
+  1986,
+  2000,
+  2191,
+  2250,
+  2365,
+  2366,
+  2376,
+  2377,
+  2379,
+  2389,
+  2390,
+  2391,
+  2392,
+  2397,
+  2398,
+  2401,
+  2404,
+  2406,
+  2408,
+  2409,
+  2410
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Băng Phượng",
+    "first_seq": 1042
+   },
+   {
+    "name": "băng phượng",
+    "first_seq": 2377
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trên không Băng Thành, công kích cấm chế Tiểu Cực Cung",
+     "first_seq": 1055,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Linh Thú Hoàn của Hàn Lập",
+     "first_seq": 1755,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

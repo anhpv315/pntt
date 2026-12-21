@@ -1,0 +1,131 @@
+{
+ "id": "c00128",
+ "related_ids": [],
+ "note": "Tiêu Minh (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2181,
+  2334,
+  2335,
+  2336,
+  2337,
+  2338,
+  2339,
+  2341,
+  2342,
+  2344,
+  2345,
+  2347,
+  2348,
+  2349,
+  2351,
+  2357,
+  2358,
+  2359,
+  2360,
+  2362,
+  2378,
+  2379
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tiêu Minh",
+    "first_seq": 2334
+   },
+   {
+    "name": "Tiêu lão quái",
+    "first_seq": 2334
+   },
+   {
+    "name": "Tiêu đạo hữu",
+    "first_seq": 2334
+   },
+   {
+    "name": "nam tử đeo mặt nạ",
+    "first_seq": 2334
+   },
+   {
+    "name": "Cuồng Ma lão tổ",
+    "first_seq": 2336
+   },
+   {
+    "name": "Thái Thượng Trưởng lão Huyết Cốt Môn",
+    "first_seq": 2336
+   },
+   {
+    "name": "Tiêu huynh",
+    "first_seq": 2336
+   },
+   {
+    "name": "Cuồng Ma",
+    "first_seq": 2348
+   },
+   {
+    "name": "gã nam tử đeo mặt nạ",
+    "first_seq": 2348
+   },
+   {
+    "name": "Tiêu Thần",
+    "first_seq": 2357
+   },
+   {
+    "name": "Tiêu mỗ",
+    "first_seq": 2357
+   },
+   {
+    "name": "Cửu Mục Huyết Thiềm",
+    "first_seq": 2360
+   },
+   {
+    "name": "Huyết Thiềm",
+    "first_seq": 2360
+   },
+   {
+    "name": "nam tử mang mặt nạ",
+    "first_seq": 2378
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2341
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2335,
+    "value": "Thành Chủ thành Huyết Hạc"
+   },
+   {
+    "seq": 2336,
+    "value": "Huyết Cốt Môn (Thái Thượng Trưởng lão Đại Thừa)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "không gian trong cửa vào bia lớn",
+     "first_seq": 2357,
+     "n": 1
+    },
+    {
+     "place": "rời đi cùng Thanh Bình, Vạn Hoa, tìm chỗ tốt khác",
+     "first_seq": 2362,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

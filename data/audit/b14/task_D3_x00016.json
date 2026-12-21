@@ -1,0 +1,52 @@
+{
+ "id": "x00016",
+ "related_ids": [],
+ "note": "Huyết Ngọc Tri Chu (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  441
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Ngọc tri chu",
+    "first_seq": 341
+   },
+   {
+    "name": "Huyết ngọc tri chu",
+    "first_seq": 389
+   },
+   {
+    "name": "Huyết Ngọc Tri Chu",
+    "first_seq": 405
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": [
+   {
+    "seq": 392,
+    "kind": "tan_cap",
+    "form": "yêu thú cấp bốn đỉnh phong",
+    "desc": "Nhờ ăn Tự Linh Hoàn lâu ngày thăng vài cấp."
+   }
+  ]
+ }
+}

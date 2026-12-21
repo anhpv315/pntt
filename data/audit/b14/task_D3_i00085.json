@@ -1,0 +1,61 @@
+{
+ "id": "i00085",
+ "related_ids": [],
+ "note": "Thiên lôi tử (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  146,
+  1207
+ ],
+ "summary_mentions": [
+  162,
+  186,
+  187,
+  300,
+  321
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên lôi tử",
+    "first_seq": 162
+   },
+   {
+    "name": "Thiên Lôi Tử",
+    "first_seq": 186
+   },
+   {
+    "name": "Thiên Lôi tử",
+    "first_seq": 300
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

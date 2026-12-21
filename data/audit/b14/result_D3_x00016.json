@@ -1,0 +1,137 @@
+{
+ "id": "x00016",
+ "items": [
+  {
+   "type": "kiep_truoc",
+   "pre": true,
+   "at": null,
+   "reveal": 264,
+   "title": "Mẹ là Bạch tri thù canh truyền tống trận",
+   "desc": "Hai trứng là của con Bạch tri thù khổng lồ trong suốt canh giữ truyền tống trận cổ trong hang thạch nhũ dưới đất.",
+   "place": "hang thạch nhũ",
+   "quote": "một con bạch tri thù (con nhện trắng) trong suốt lớn đến mấy trượng",
+   "conf": "med"
+  },
+  {
+   "type": "xuat_than",
+   "pre": false,
+   "at": 267,
+   "reveal": 267,
+   "title": "Hàn Lập nhặt được hai quả trứng nhện",
+   "desc": "Sau khi giết Tuyên Nhạc và Huyết tri thù, Hàn Lập tìm thấy hai quả trứng trong suốt sau cột đá và cất đi.",
+   "place": "hang thạch nhũ",
+   "quote": "đó chính là trứng của con nhện yêu thú kia",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 268,
+   "reveal": 268,
+   "title": "Hạ Khống Thần cấm chế bằng tinh huyết",
+   "desc": "Hàn Lập vẽ pháp trận khống thần, nhỏ tinh huyết cho hai trứng hấp thu rồi ngâm lại Linh nhãn chi tuyền.",
+   "place": "Hoàng Phong Cốc",
+   "quote": "Tiếp theo trích vài giọt tinh huyết vào pháp trận",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": false,
+   "at": 341,
+   "reveal": 341,
+   "title": "Hai trứng nở thành hai Bạch Tri chu",
+   "desc": "Hai con nhện trong suốt to bằng nắm tay nở ra trong Linh nhãn chi tuyền, nhận Hàn Lập như cha mẹ.",
+   "place": "Hoàng Phong Cốc",
+   "quote": "Quả nhiên hai quả trứng nhện đã ấp nở thành công",
+   "conf": "high"
+  },
+  {
+   "type": "danh_xung",
+   "pre": false,
+   "at": 341,
+   "reveal": 341,
+   "title": "Được biết là kỳ trùng Huyết Ngọc tri chu",
+   "desc": "Hàn Lập nhận ra Bạch Tri chu thuộc nhóm kỳ trùng, gọi là Huyết Ngọc tri chu, xếp ngoài hạng một trăm.",
+   "place": "Hoàng Phong Cốc",
+   "quote": "Bạch Tri chu cũng nằm trong nhóm kỳ trùng kia",
+   "conf": "high"
+  },
+  {
+   "type": "bien_doi",
+   "pre": false,
+   "at": 389,
+   "reveal": 389,
+   "title": "Ăn Nghê Thường Thảo",
+   "desc": "Hai con nhện lao vào ăn sạch Nghê Thường Thảo phát mùi lạ trong dược viên, được Hàn Lập coi là sát thủ săn yêu.",
+   "place": "",
+   "quote": "không chút do dự đem vài cọng Nghê Thường Thảo phát ra mùi cổ quái đó ăn đến khi không còn một mống",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 392,
+   "reveal": 392,
+   "title": "Thăng lên yêu thú cấp bốn đỉnh phong",
+   "desc": "Nhờ ăn Tự Linh Hoàn nhiều năm, hai con thăng vài cấp thành yêu thú cấp bốn đỉnh phong, thân trong suốt như ngọc.",
+   "place": "Loạn Tinh Hải",
+   "quote": "hai con Huyết ngọc tri thù sớm đã thăng lên vài cấp, hôm nay đã là yêu thú cấp bốn đỉnh phong",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 401,
+   "reveal": 401,
+   "title": "Phun lưới nhện khốn yêu thi Cực Âm",
+   "desc": "Khi thoát vây Ẩn Sát môn, hai con phun lưới trắng trói yêu thi cản đường cùng đàn khỉ xanh.",
+   "place": "Loạn Tinh Hải",
+   "quote": "đó chính là lưới nhện do",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 441,
+   "reveal": 441,
+   "title": "Cực Âm tổ sư thèm muốn Tri Chu",
+   "desc": "Cực Âm thấy Huyết Ngọc Tri Chu hiện thân thì mừng rỡ; Hàn Lập nhận ra mình bị cuốn vào cuộc tranh đoạt vì con linh thú này.",
+   "place": "",
+   "quote": "Thật tốt quá! Quả nhiên là Huyết Ngọc Tri Chu! Ha ha…",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 442,
+   "reveal": 442,
+   "title": "Hàn Lập dọa cho Tri Chu tự bạo",
+   "desc": "Hàn Lập uy hiếp Cực Âm và Ô Sửu; Cực Âm dọa sẽ giết rồi luyện nó thành yêu thi nếu cần.",
+   "place": "",
+   "quote": "lúc nguy cấp tại hạ có thể ra lệnh cho Huyết Ngọc Tri Chu tự bạo",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 454,
+   "reveal": 454,
+   "title": "Là chìa khoá qua cấm chế Băng Hỏa đạo",
+   "desc": "Các tu sĩ biết không có con Huyết Ngọc Tri Chu thì Hàn Lập không thể qua được chỗ này.",
+   "place": "",
+   "quote": "không có con Huyết Ngọc Tri Chu thì không thể nào qua được chổ này",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 481,
+   "reveal": 481,
+   "title": "Bị đại thương nguyên khí, thu về túi linh thú",
+   "desc": "Sau cuộc tranh Hư Thiên Đỉnh, Hàn Lập thu con Tri Chu bị thương nặng vào túi linh thú.",
+   "place": "Hư Thiên Điện",
+   "quote": "đem Huyết Ngọc Tri Chu đã bị đại thương nguyên khí thu vào trong túi linh thú",
+   "conf": "high"
+  }
+ ]
+}

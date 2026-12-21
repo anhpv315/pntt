@@ -4,15 +4,16 @@
 project: pntt
 updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 60/232; tiếp D3 (còn 172), D4 (934)
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 84/232; tiếp D3 (còn 148), D4 (934)
 state: IN_PROGRESS
-stopped_at: Xong 3 lượt D3 (60 đối tượng); DB local 3486 mốc, 0 lỗi, quote 723/723 khớp; chưa deploy
-next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 172 còn lại ≈ 7 lượt), rồi D4; deploy DB mới khi user chốt
+stopped_at: Xong 4 lượt D3 (84 đối tượng); DB local 3744 mốc, 0 lỗi, quote 974/974 khớp; chưa deploy
+next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 148 còn lại ≈ 6 lượt), rồi D4; deploy DB mới khi user chốt
 blocker: -
 changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2 + lượt 3 (60/232)
+### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2 + lượt 3 (84/232)
+- [x] D3 lượt 4 (24 đối tượng): DB 3486 → 3744 mốc; bỏ ket_cuc c00128 (low), ket_cuc c00121 (chỉ bế quan); `x00023` Chân Long để rỗng (tên chung); x00016/x00017 là cùng một cặp linh thú (G-086)
 - [x] D3 lượt 3 (24 đối tượng): DB 3224 → 3486 mốc; rà tay bỏ 8 mốc (conf low c00110/c00111/i00069/i00078/i00079/x00014, c00112 ch.1531 là người khác + ch.310 low, c00108 ch.2177 ảo cảnh); `i00073` Truyền Tống Trận để rỗng (tên chung)
 - [x] D3 lượt thử (12) + lượt 2 (24): 452 mốc, ~13 mốc/đối tượng; DB 2772 → 3224
 - [x] Rà tay: bỏ 1 mốc conf low mơ hồ danh tính (c00089 ch.874, c00100 ch.1297); i00063 remap 3 reveal chương bản trùng (1815→1884, 1833→1914, 1834→1915) — agent vẫn có thể ghi nhầm chương bản trùng, luôn chạy `load` để bắt

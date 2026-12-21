@@ -1,0 +1,71 @@
+{
+ "id": "c00127",
+ "related_ids": [],
+ "note": "Hắc Lân (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2257,
+  2259,
+  2272,
+  2273,
+  2274,
+  2275,
+  2284,
+  2286,
+  2289,
+  2294
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Lân",
+    "first_seq": 2257
+   },
+   {
+    "name": "Hắc huynh",
+    "first_seq": 2294
+   },
+   {
+    "name": "Hắc đạo hữu",
+    "first_seq": 2294
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2259
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "sẽ vào Tiểu Tu La Giới",
+     "first_seq": 2261,
+     "n": 1
+    },
+    {
+     "place": "Tiểu Tu La giới",
+     "first_seq": 2264,
+     "n": 1
+    },
+    {
+     "place": "rời đi cùng Huyết Nhiên",
+     "first_seq": 2289,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

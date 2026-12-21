@@ -1,0 +1,38 @@
+{
+ "id": "x00019",
+ "related_ids": [],
+ "note": "Kim Ti Tằm (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  465,
+  466,
+  504,
+  508
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Ti tằm",
+    "first_seq": 442
+   },
+   {
+    "name": "Kim Ti Tằm",
+    "first_seq": 455
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

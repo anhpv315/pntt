@@ -1,0 +1,124 @@
+{
+ "id": "c00115",
+ "related_ids": [],
+ "note": "Phong Hi (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  524,
+  526,
+  527,
+  528,
+  529,
+  530,
+  531,
+  532,
+  533,
+  534,
+  535,
+  536,
+  538,
+  539,
+  546,
+  547,
+  702,
+  1050,
+  1053,
+  1056,
+  1057,
+  1074,
+  1075,
+  1078,
+  1079,
+  1081,
+  1166,
+  1180,
+  1195,
+  1196,
+  1197,
+  1198
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liệt Phong Thú",
+    "first_seq": 528
+   },
+   {
+    "name": "Phong Hi",
+    "first_seq": 528
+   },
+   {
+    "name": "Phong huynh",
+    "first_seq": 528
+   },
+   {
+    "name": "Phong mỗ",
+    "first_seq": 528
+   },
+   {
+    "name": "Lão Yêu",
+    "first_seq": 533
+   },
+   {
+    "name": "Phong tiền bối",
+    "first_seq": 533
+   },
+   {
+    "name": "Phong đạo hữu",
+    "first_seq": 1195
+   },
+   {
+    "name": "thanh bào tu sĩ",
+    "first_seq": 1195
+   },
+   {
+    "name": "thanh bào yêu tu",
+    "first_seq": 1195
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Hình",
+    "first_seq": 1196
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "ngồi tĩnh tu trong động trống trên đảo nhỏ để hóa giải độc",
+     "first_seq": 539,
+     "n": 1
+    },
+    {
+     "place": "vào đảo Truyền tống trận đuổi Hàn Lập",
+     "first_seq": 546,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

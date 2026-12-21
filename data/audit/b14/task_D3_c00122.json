@@ -1,0 +1,91 @@
+{
+ "id": "c00122",
+ "related_ids": [],
+ "note": "Oa oa (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1521,
+  1522,
+  1523,
+  1526,
+  1594,
+  1631,
+  1660,
+  1673,
+  1682,
+  1690,
+  1699,
+  1804,
+  1805,
+  1951
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Oa Oa",
+    "first_seq": 1523
+   },
+   {
+    "name": "Oa oa",
+    "first_seq": 1594
+   },
+   {
+    "name": "Thông linh khôi lỗi",
+    "first_seq": 1594
+   },
+   {
+    "name": "bạch xà",
+    "first_seq": 1594
+   },
+   {
+    "name": "thông linh khôi lỗi Oa Oa",
+    "first_seq": 1690
+   },
+   {
+    "name": "bạch y nữ tử",
+    "first_seq": 1786
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "đi giám thị Giác Xi Tộc",
+     "first_seq": 1631,
+     "n": 1
+    }
+   ],
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "ngoài mật thất động phủ Húc Nhật Phong",
+     "first_seq": 1690,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1690,
+    "kind": "tien_hoa",
+    "form": "Oa Oa (mắt khảm châu lam)",
+    "desc": "Oa Oa thêm viên châu lam trong mắt, linh tính tăng."
+   }
+  ]
+ }
+}

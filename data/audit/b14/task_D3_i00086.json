@@ -1,0 +1,44 @@
+{
+ "id": "i00086",
+ "related_ids": [],
+ "note": "Huyết sắc phi phong (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  486,
+  507,
+  538,
+  670
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết sắc phi phong",
+    "first_seq": 486
+   },
+   {
+    "name": "huyết sắc phi phong",
+    "first_seq": 670
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

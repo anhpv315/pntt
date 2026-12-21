@@ -1,0 +1,102 @@
+{
+ "id": "c00119",
+ "related_ids": [],
+ "note": "Hoa Thiên Kỳ (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  960,
+  964,
+  965,
+  968,
+  975,
+  977,
+  996,
+  1013,
+  1014,
+  1016,
+  1019,
+  1160
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoa Thiên Kỳ",
+    "first_seq": 964
+   },
+   {
+    "name": "Hoa huynh",
+    "first_seq": 964
+   },
+   {
+    "name": "Hoa mỗ",
+    "first_seq": 964
+   },
+   {
+    "name": "Hoa sư huynh",
+    "first_seq": 964
+   },
+   {
+    "name": "Hoa đạo hữu",
+    "first_seq": 964
+   },
+   {
+    "name": "trung niên tu sĩ họ Hoa",
+    "first_seq": 964
+   },
+   {
+    "name": "Thiên Hoa Kỳ",
+    "first_seq": 1013
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 969,
+    "value": "dẫn đầu liên minh tạm thời các Nguyên Anh đuổi theo nhóm Diệp gia"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong Côn Ngô Sơn",
+     "first_seq": 965,
+     "n": 1
+    },
+    {
+     "place": "thoát ra, gặp nhóm Hàn Lập trước quang mạc",
+     "first_seq": 968,
+     "n": 1
+    },
+    {
+     "place": "bay vào bên trong cung điện",
+     "first_seq": 997,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 996,
+    "kind": "doat_xa",
+    "form": "Hoa Thiên Kỳ (bị Lung Mộng phụ thể)",
+    "desc": "Đồng tử thành xanh biếc, bị Lung Mộng phụ thể."
+   },
+   {
+    "seq": 1020,
+    "kind": "hu_hai",
+    "form": "Hoa Thiên Kỳ (chỉ còn xác không)",
+    "desc": "Lung Mộng rời đi dung hợp thành Linh Lung, thân xác Hoa Thiên Kỳ chỉ còn xác không."
+   }
+  ]
+ }
+}
