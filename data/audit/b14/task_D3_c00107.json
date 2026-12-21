@@ -1,0 +1,103 @@
+{
+ "id": "c00107",
+ "related_ids": [],
+ "note": "Bích Ảnh (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2318,
+  2330,
+  2331,
+  2332,
+  2339,
+  2366,
+  2367,
+  2369,
+  2374,
+  2376,
+  2378,
+  2379,
+  2380,
+  2389
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bích Ảnh",
+    "first_seq": 2318
+   },
+   {
+    "name": "Bích Ảnh đạo hữu",
+    "first_seq": 2318
+   },
+   {
+    "name": "bóng người mơ hồ",
+    "first_seq": 2318
+   },
+   {
+    "name": "Bích đạo hữu",
+    "first_seq": 2330
+   },
+   {
+    "name": "thanh niên mặt tròn",
+    "first_seq": 2330
+   },
+   {
+    "name": "tăng nhân",
+    "first_seq": 2330
+   },
+   {
+    "name": "Bích Ảnh đại nhân",
+    "first_seq": 2339
+   },
+   {
+    "name": "lão giả mặc áo bào xanh",
+    "first_seq": 2339
+   },
+   {
+    "name": "Bích huynh",
+    "first_seq": 2366
+   },
+   {
+    "name": "Bích Ánh",
+    "first_seq": 2374
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2332
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "hộp ngọc trên người chứa Thiên Cơ Toái, mang theo bên hông",
+     "first_seq": 2366,
+     "n": 1
+    },
+    {
+     "place": "tòa thành lớn trên Huyết Thiên Đại Lục",
+     "first_seq": 2376,
+     "n": 1
+    },
+    {
+     "place": "ở lại thành cùng ba Đại Thừa chuẩn bị chống Mã Lương",
+     "first_seq": 2379,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

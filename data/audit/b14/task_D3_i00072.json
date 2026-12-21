@@ -1,0 +1,62 @@
+{
+ "id": "i00072",
+ "related_ids": [],
+ "note": "Ngũ Hành Hoàn (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  479,
+  491,
+  545,
+  557,
+  561
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ Hành hoàn",
+    "first_seq": 479
+   },
+   {
+    "name": "Ngũ Hành Hoàn",
+    "first_seq": 491
+   },
+   {
+    "name": "Ngũ hành hoàn",
+    "first_seq": 528
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 561,
+    "kind": "bi_huy",
+    "form": "bột phấn (bị hủy)",
+    "desc": "Ngũ hành cự hoàn bị kim quang đánh hỏng, hóa thành vô số bột phấn."
+   }
+  ]
+ }
+}

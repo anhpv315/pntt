@@ -1,0 +1,62 @@
+{
+ "id": "i00070",
+ "related_ids": [],
+ "note": "Long Lân Quả (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  146,
+  1358
+ ],
+ "summary_mentions": [
+  170,
+  1196,
+  1198,
+  1205
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Long Lân quả",
+    "first_seq": 170
+   },
+   {
+    "name": "Long Lân Quả",
+    "first_seq": 1195
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

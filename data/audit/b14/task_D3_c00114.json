@@ -1,0 +1,60 @@
+{
+ "id": "c00114",
+ "related_ids": [],
+ "note": "Thiên Ngộ Tử (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  426,
+  507
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Ngộ Tử",
+    "first_seq": 426
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 426
+   },
+   {
+    "name": "Thiên Ngộ tử",
+    "first_seq": 454
+   },
+   {
+    "name": "Ngô Thiên Tử",
+    "first_seq": 460
+   },
+   {
+    "name": "Thiên Ngô Tử",
+    "first_seq": 460
+   },
+   {
+    "name": "Thiện Ngộ Tử",
+    "first_seq": 460
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Thạch điện (Hư Thiên Điện)",
+     "first_seq": 454,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

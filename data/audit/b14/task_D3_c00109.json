@@ -1,0 +1,64 @@
+{
+ "id": "c00109",
+ "related_ids": [],
+ "note": "Chung Linh Đạo (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  143,
+  146,
+  171,
+  215,
+  216
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chung Linh Đạo",
+    "first_seq": 143
+   },
+   {
+    "name": "Chung chưởng môn",
+    "first_seq": 143
+   },
+   {
+    "name": "Chưởng môn sư huynh",
+    "first_seq": 143
+   },
+   {
+    "name": "Chung đại chưởng môn",
+    "first_seq": 151
+   },
+   {
+    "name": "Chưởng môn Hoàng Phong cốc",
+    "first_seq": 183
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 143
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

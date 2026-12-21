@@ -1,0 +1,203 @@
+{
+ "id": "c00113",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 424,
+   "title": "Con gái Văn Tường, đệ tử Diệu Âm Môn",
+   "desc": "Văn Tư Nguyệt là con gái của Văn Tường (người Hàn Lập quen ở Khôi Tinh Đảo), cùng cha thuộc Diệu Âm Môn.",
+   "place": "Diệu Âm Môn",
+   "quote": "cha con Văn Tường trong chốc lát cũng không nói gì",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Đệ tử Diệu Âm Môn, gọi Hàn Lập là trưởng lão",
+   "desc": "Gặp Hàn Lập khi bị Độc Long hội truy đuổi; tự xưng đệ tử Diệu Âm Môn, biết Hàn Lập qua bức họa trưởng lão ở Cung Phụng đường.",
+   "place": "",
+   "quote": "Đệ tử Văn Tư Nguyệt tham kiến Hàn trưởng lão!",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Được Hàn Lập cứu khỏi Độc Long hội",
+   "desc": "Hàn Lập giết ba tu sĩ Độc Long hội đang truy đuổi hai cha con, cứu Văn Tường và Văn Tư Nguyệt.",
+   "place": "",
+   "quote": "Ba người các ngươi muốn đi đâu? Bổn nhân đã cho phép các người rời khỏi rồi sao?",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 424,
+   "reveal": 424,
+   "title": "Từ chối song tu, bị sư môn gài nhiệm vụ nguy hiểm",
+   "desc": "Nàng bị cử đi làm việc nguy hiểm vì từ chối song tu với người thân của sư phụ, khiến sư phụ không vui.",
+   "place": "",
+   "quote": "gia sư cũng hy vọng ta có thể cùng người đó tiến thành song tu, nhưng bị ta cự tuyệt",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 521,
+   "reveal": 522,
+   "title": "Làm người dẫn khách ở bí thị Ngoại Tinh Hải",
+   "desc": "Diệu Âm Môn chuyển ra Ngoại Tinh Hải, Tư Nguyệt dẫn đường cho khách ở bí thị của Vân Thiên Khiếu; Hàn Lập (giả Lệ tiên sinh) nhận ra nàng.",
+   "place": "bí thị Ngoại Tinh Hải",
+   "quote": "nàng chính là Văn Tư Nguyệt, con gái của Văn Tường thuộc Diệu Âm môn",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 524,
+   "reveal": 524,
+   "title": "Xin làm thiếp để thoát Diệu Âm Môn",
+   "desc": "Nàng tiết lộ biết sào huyệt Liệt Phong Thú và đòi hỏi duy nhất là được Hàn Lập mang đi, thu làm thiếp.",
+   "place": "bí thị Ngoại Tinh Hải",
+   "quote": "Thiếp mong tiền bối có thể mang Tư Nguyệt rời khỏi noi này, thu lấy Tư Nguyệt làm thiếp.",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 525,
+   "reveal": 525,
+   "title": "Rời Diệu Âm Môn theo Hàn Lập",
+   "desc": "Vân Thiên Khiếu bị Hàn Lập đánh bại, đành để Hàn Lập đổi tài liệu lấy tự do cho nàng; nàng tránh được số phận lô đỉnh.",
+   "place": "bí thị Ngoại Tinh Hải",
+   "quote": "đạo hữu cứ mang Văn Tư Nguyệt đi",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 526,
+   "reveal": 526,
+   "title": "An trí trong động phủ nhỏ trên đảo",
+   "desc": "Hàn Lập mở động phủ trên một hòn đảo cho nàng ở, vẫn dùng thân phận Lệ tiên sinh, hỏi chuyện Diệu Âm Môn.",
+   "place": "đảo nhỏ Ngoại Tinh Hải",
+   "quote": "liền mang theo Văn Tư Nguyệt hạ xuống tại chân núi của một trong những ngọn núi đó",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 527,
+   "reveal": 527,
+   "title": "Được Hàn Lập cho đan dược, bế quan",
+   "desc": "Sau khi nàng khai vị trí sào huyệt Liệt Phong Thú, Hàn Lập tặng một bình đan dược; nàng cảm động bế quan luyện hóa.",
+   "place": "đảo nhỏ Ngoại Tinh Hải",
+   "quote": "Hàn Lập cấp cho nữ tử này một bình đan dược để nàng dùng",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 1091,
+   "reveal": 1091,
+   "title": "Kết Đan thành công",
+   "desc": "Nhờ đan dược và công pháp Hàn Lập để lại năm xưa, nàng kết đan thành công (thời điểm cụ thể không rõ).",
+   "place": "Thiên Tinh Thành",
+   "quote": "Tư Nguyệt năm đó sao có cơ hội ngưng kết kim đan!",
+   "conf": "med"
+  },
+  {
+   "type": "danh_xung",
+   "pre": false,
+   "at": 1090,
+   "reveal": 1090,
+   "title": "Danh xưng Nguyệt tiên tử",
+   "desc": "Là nữ tu Kết Đan che mặt, được tu sĩ Tinh Cung gọi là Nguyệt tiên tử, kết bạn cùng chồng họ Điền.",
+   "place": "Thiên Tinh Thành",
+   "quote": "Đại danh Nguyệt tiên tử, Trương mỗ cũng đã nghe tiếng từ lâu.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1090,
+   "reveal": 1090,
+   "title": "Có chồng họ Điền, đến Thiên Tinh Thành",
+   "desc": "Đi cùng chồng họ Điền (tu sĩ Kết Đan), nhờ chấp sự Tinh Cung truyền tống ra hải ngoại tìm nội đan yêu ngư cứu con gái bệnh nặng.",
+   "place": "Thiên Tinh Thành",
+   "quote": "Vị này chính là tôn phu nhân sao!",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1091,
+   "reveal": 1091,
+   "title": "Gặp lại Hàn Lập, được đưa đi truyền tống",
+   "desc": "Nàng nhận ra Hàn Lập giữa lúc Song Thánh đối đầu hắn; được hắn cho cùng truyền tống ra hải ngoại.",
+   "place": "Thiên Tinh Thành",
+   "quote": "Đây đều là tiền bối năm đó lưu lại đan dược cùng công pháp",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1092,
+   "reveal": 1092,
+   "title": "Cầu Hàn Lập chữa bệnh cho con gái",
+   "desc": "Nàng nói cha (Văn Tường) mất tích, con gái Điền Cầm Nhi trúng kỳ độc, xin Hàn Lập ra tay; hắn đồng ý xem bệnh.",
+   "place": "hải ngoại",
+   "quote": "Nhưng hiện tại tiểu nữ thân mang bệng nặng, sinh mạng khó giữ được lâu",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1094,
+   "reveal": 1094,
+   "title": "Con gái là Long Ngâm Chi Thể",
+   "desc": "Hàn Lập chỉ ra Điền Cầm Nhi có Long Ngâm Chi Thể, khu độc được bảy tám phần; vợ chồng nàng tuyệt vọng vì con không thể tu luyện.",
+   "place": "hải ngoại",
+   "quote": "Long ngâm chi thể! Không có khả năng",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1095,
+   "reveal": 1095,
+   "title": "Hàn Lập hứa nhận con gái làm đồ đệ",
+   "desc": "Hàn Lập đưa quyển pháp trận để khảo nghiệm Cầm Nhi, hẹn một năm sau mang nội đan Bạch Lộ Ngư yêu đến Khôi Tinh Đảo.",
+   "place": "hải ngoại",
+   "quote": "Cầm nhi tại trận pháp chi đạo rất có thiên phú",
+   "conf": "high"
+  },
+  {
+   "type": "dia_diem",
+   "pre": false,
+   "at": 1123,
+   "reveal": 1123,
+   "title": "Lập Cố Gia Trang trên Nại Tinh Đảo",
+   "desc": "Hàn Lập tìm đến Cố Gia Trang, thấy vợ chồng nàng đã định cư, có bốn đệ tử Trúc Cơ.",
+   "place": "Cố Gia Trang",
+   "quote": "Một nhà Văn Tư Nguyệt sao lại ở tại nơi đây?",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 1124,
+   "reveal": 1124,
+   "title": "Gặp lại Hàn Lập, con gái hồi phục",
+   "desc": "Vợ chồng nàng đã chờ sẵn đón Hàn Lập; Điền Cầm Nhi đã khôi phục dung mạo, Hàn Lập định kiểm tra việc lĩnh ngộ trận pháp để thu đệ tử.",
+   "place": "động phủ núi nhỏ cạnh Cố Gia Trang",
+   "quote": "Đúng là vợ chồng Văn Tư Nguyệt cùng con gái Điền Cầm Nhi.",
+   "conf": "high"
+  }
+ ]
+}

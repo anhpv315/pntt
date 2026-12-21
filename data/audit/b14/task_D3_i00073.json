@@ -1,0 +1,155 @@
+{
+ "id": "i00073",
+ "related_ids": [],
+ "note": "Truyền Tống Trận (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  346,
+  2004
+ ],
+ "summary_mentions": [
+  347,
+  352,
+  354,
+  355,
+  358,
+  359,
+  383,
+  428,
+  453,
+  454,
+  456,
+  482,
+  483,
+  493,
+  494,
+  497,
+  499,
+  525,
+  539,
+  541,
+  542,
+  543,
+  546,
+  547,
+  752,
+  771,
+  879,
+  907,
+  917,
+  957,
+  978,
+  991,
+  997,
+  999,
+  1000,
+  1003,
+  1004,
+  1056,
+  1070,
+  1071,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081,
+  1086,
+  1088,
+  1092,
+  1114,
+  1124,
+  1125,
+  1126,
+  1138,
+  1158,
+  1166,
+  1365,
+  1485,
+  1491,
+  1493,
+  1494,
+  1495,
+  1513,
+  1517,
+  1522,
+  1523,
+  1528,
+  1529,
+  1545,
+  1658,
+  1679,
+  1682,
+  1684,
+  1687,
+  1699,
+  1724,
+  1929,
+  1966,
+  1968,
+  1977
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Truyền Tống Trận",
+    "first_seq": 525
+   },
+   {
+    "name": "Truyền tống trận (Hoàng Minh Đảo)",
+    "first_seq": 547
+   },
+   {
+    "name": "Truyền tống trận",
+    "first_seq": 1486
+   },
+   {
+    "name": "truyền tống trận",
+    "first_seq": 1545
+   },
+   {
+    "name": "truyền tống trận (Đâu Nguyên các)",
+    "first_seq": 1973
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

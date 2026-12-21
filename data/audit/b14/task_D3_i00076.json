@@ -1,0 +1,56 @@
+{
+ "id": "i00076",
+ "related_ids": [],
+ "note": "Tuyết Tinh Châu (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  858,
+  886,
+  914,
+  956,
+  1191
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tuyết Tinh châu",
+    "first_seq": 858
+   },
+   {
+    "name": "Tuyết Tinh Châu",
+    "first_seq": 885
+   },
+   {
+    "name": "tuyết tinh châu",
+    "first_seq": 886
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 914,
+    "kind": "luyen_lai",
+    "form": "Tuyết Tinh Châu (luyện lại, nhập hàn tủy)",
+    "desc": "Hàn Lập đưa một giọt hàn tủy vào Tuyết Tinh Châu và dùng anh hỏa luyện lại."
+   }
+  ]
+ }
+}

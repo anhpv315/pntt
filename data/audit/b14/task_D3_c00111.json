@@ -1,0 +1,68 @@
+{
+ "id": "c00111",
+ "related_ids": [],
+ "note": "Tống Mông (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  235,
+  241,
+  269,
+  308,
+  313,
+  316
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tống Mông",
+    "first_seq": 235
+   },
+   {
+    "name": "Tống sư đệ",
+    "first_seq": 235
+   },
+   {
+    "name": "Tứ sư huynh",
+    "first_seq": 235
+   },
+   {
+    "name": "Tống sư huynh",
+    "first_seq": 269
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Tần phủ",
+     "first_seq": 308,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "i00078",
+ "related_ids": [],
+ "note": "Phá Diệt Pháp Mục (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [
+  1136,
+  1176,
+  1211,
+  1248,
+  1305,
+  1318,
+  1419,
+  1427,
+  1471,
+  1488,
+  1553,
+  1582,
+  1637,
+  1651,
+  1661,
+  1684,
+  1911,
+  1914,
+  1936,
+  1941
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phá Diệt Pháp Mục",
+    "first_seq": 1136
+   },
+   {
+    "name": "Phá Diệt pháp mục",
+    "first_seq": 1941
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1637,
+    "kind": "dung_hop",
+    "form": "Phá Diệt pháp mục + Minh Thanh linh mục (dung hợp)",
+    "desc": "Hàn Lập kết hợp Phá Diệt pháp mục với Minh Thanh linh mục, dung hợp thành một thần thông mới (kể lại chuyện ở Lôi Minh đại lục)."
+   }
+  ]
+ }
+}

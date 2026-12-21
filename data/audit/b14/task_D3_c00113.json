@@ -1,0 +1,124 @@
+{
+ "id": "c00113",
+ "related_ids": [],
+ "note": "Văn Tư Nguyệt (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  423,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  593,
+  594,
+  595,
+  596,
+  832,
+  1089,
+  1090,
+  1091,
+  1092,
+  1093,
+  1094,
+  1095,
+  1123,
+  1124
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tư Nguyệt đạo hữu",
+    "first_seq": 423
+   },
+   {
+    "name": "Văn Tư Nguyệt",
+    "first_seq": 423
+   },
+   {
+    "name": "Tư Nguyệt",
+    "first_seq": 521
+   },
+   {
+    "name": "Văn cô nương",
+    "first_seq": 521
+   },
+   {
+    "name": "Nguyệt tiên tử",
+    "first_seq": 1089
+   },
+   {
+    "name": "nữ tử Kết Đan",
+    "first_seq": 1089
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 1095
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 423
+   },
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1091
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 423,
+    "value": "Diệu Âm Môn (đệ tử)"
+   },
+   {
+    "seq": 525,
+    "value": "đi theo Hàn Lập (nguyện làm thiếp)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "động phủ nhỏ trên đảo",
+     "first_seq": 526,
+     "n": 1
+    }
+   ],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "hải ngoại",
+     "first_seq": 1092,
+     "n": 1
+    },
+    {
+     "place": "động phủ núi nhỏ cạnh Cố Gia Trang",
+     "first_seq": 1123,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "i00080",
+ "related_ids": [],
+ "note": "Đằng Long Đan (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1298,
+  1464,
+  1529,
+  1535,
+  1538
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đằng Long Đan",
+    "first_seq": 1298
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

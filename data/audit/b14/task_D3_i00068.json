@@ -1,0 +1,50 @@
+{
+ "id": "i00068",
+ "related_ids": [],
+ "note": "Kim tủy hoàn (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  1,
+  581
+ ],
+ "summary_mentions": [
+  27,
+  33,
+  137,
+  151
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim tủy hoàn",
+    "first_seq": 26
+   },
+   {
+    "name": "Kim Tủy Hoàn",
+    "first_seq": 368
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

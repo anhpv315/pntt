@@ -1,0 +1,67 @@
+{
+ "id": "x00015",
+ "related_ids": [],
+ "note": "Sư Cầm Thú (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  960,
+  970,
+  976,
+  978,
+  983,
+  997,
+  1000,
+  1001,
+  1007,
+  1016,
+  1018
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "sư cầm thú",
+    "first_seq": 960
+   },
+   {
+    "name": "Sư Cầm thú",
+    "first_seq": 963
+   },
+   {
+    "name": "Sư Cầm Thú",
+    "first_seq": 999
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "biến mất trong thanh quang",
+     "first_seq": 999,
+     "n": 1
+    },
+    {
+     "place": "hiện ra trên không, đề nghị liên thủ",
+     "first_seq": 1000,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 997,
+    "kind": "tan_cap",
+    "form": "Yêu thú thập cấp",
+    "desc": "Theo lời nhân vật, Sư cầm thú từ thất cấp linh cầm đã tiến giai thập cấp yêu thú."
+   }
+  ]
+ }
+}

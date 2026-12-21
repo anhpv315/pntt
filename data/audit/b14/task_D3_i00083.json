@@ -1,0 +1,52 @@
+{
+ "id": "i00083",
+ "related_ids": [],
+ "note": "Hỗn độn nhị khí (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1921,
+  1922,
+  1937,
+  1938,
+  1940,
+  1948,
+  1956,
+  1957,
+  1960,
+  1961
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hỗn độn nhị khí",
+    "first_seq": 1901
+   },
+   {
+    "name": "Hỗn Độn nhị khí",
+    "first_seq": 1920
+   },
+   {
+    "name": "Hỗn Độn Nhị khí",
+    "first_seq": 1937
+   },
+   {
+    "name": "Hỗn độn nhị khí",
+    "first_seq": 1941
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

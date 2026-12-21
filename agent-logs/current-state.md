@@ -4,15 +4,16 @@
 project: pntt
 updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 36/232; tiếp D3 (còn 196), D4 (934)
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 60/232; tiếp D3 (còn 172), D4 (934)
 state: IN_PROGRESS
-stopped_at: Xong 3 lượt D3 (36 đối tượng, 452 mốc); DB local 3224 mốc, 0 lỗi, quote 452/452 khớp; chưa deploy
-next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 196 còn lại ≈ 8 lượt), rồi D4; deploy DB mới khi user chốt
+stopped_at: Xong 3 lượt D3 (60 đối tượng); DB local 3486 mốc, 0 lỗi, quote 723/723 khớp; chưa deploy
+next: Chạy tiếp D3 (`pha2_b14_life.py tier D3 24` → 12 agent Sonnet/lượt, 172 còn lại ≈ 7 lượt), rồi D4; deploy DB mới khi user chốt
 blocker: -
 changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2 (36/232)
+### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2 + lượt 3 (60/232)
+- [x] D3 lượt 3 (24 đối tượng): DB 3224 → 3486 mốc; rà tay bỏ 8 mốc (conf low c00110/c00111/i00069/i00078/i00079/x00014, c00112 ch.1531 là người khác + ch.310 low, c00108 ch.2177 ảo cảnh); `i00073` Truyền Tống Trận để rỗng (tên chung)
 - [x] D3 lượt thử (12) + lượt 2 (24): 452 mốc, ~13 mốc/đối tượng; DB 2772 → 3224
 - [x] Rà tay: bỏ 1 mốc conf low mơ hồ danh tính (c00089 ch.874, c00100 ch.1297); i00063 remap 3 reveal chương bản trùng (1815→1884, 1833→1914, 1834→1915) — agent vẫn có thể ghi nhầm chương bản trùng, luôn chạy `load` để bắt
 - [x] Đối tượng tên chung/trùng: `i00046` (D2), `x00013` Minh Trùng Mẫu trùng c00070, `x00012`/`i00055`/`i00060` gộp theo tên — đã ghi chú trong `note`/gaps

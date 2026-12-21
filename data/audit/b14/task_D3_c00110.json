@@ -1,0 +1,80 @@
+{
+ "id": "c00110",
+ "related_ids": [],
+ "note": "Hồng Phất (7 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  1,
+  581
+ ],
+ "summary_mentions": [
+  240,
+  241,
+  242
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồng Phất",
+    "first_seq": 143
+   },
+   {
+    "name": "Hồng Phất sư thúc",
+    "first_seq": 143
+   },
+   {
+    "name": "Hồng Phất sư thúc tổ",
+    "first_seq": 165
+   },
+   {
+    "name": "Hồng Phất sư bá",
+    "first_seq": 240
+   },
+   {
+    "name": "Hồng Phất sư tỷ",
+    "first_seq": 240
+   },
+   {
+    "name": "phu nhân áo hồng",
+    "first_seq": 240
+   },
+   {
+    "name": "Hồng Phất tiên cô",
+    "first_seq": 241
+   },
+   {
+    "name": "Hồng y phu nhân",
+    "first_seq": 241
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 143
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}
