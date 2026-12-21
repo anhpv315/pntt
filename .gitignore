@@ -3,3 +3,8 @@ data/viz/
 
 __pycache__/
 .venv/
+
+# runner log + inbox (W2/W3)
+data/runs/
+data/inbox/*
+!data/inbox/.gitkeep

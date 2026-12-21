@@ -7,10 +7,15 @@ branch: web-wiki
 task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 224/232; tiếp D3 (còn 8), D4 (934)
 state: IN_PROGRESS
 stopped_at: Xong 10 lượt D3 (224 đối tượng); lượt 10 bị ngắt nên 8 bảo vật chưa làm; DB local 4947 mốc, 0 lỗi, quote 2175/2175; chưa deploy
-next: Giao lại 8 bảo vật D3 còn lại (i00139–i00144, i00153, i00154; `tier D3 8`), rồi D4; deploy DB mới khi user chốt
+next: Chạy ở terminal ngoài: python tools/run_batches.py b14 D3 (8 bảo vật còn lại) rồi b14 D4; agent đọc report.md, rà mục Vấn đề, /wrap; deploy DB khi user chốt
 blocker: -
-changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
+changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-21 — Tối ưu token: luật + workflow
+- CLAUDE.md rule 18–24 (việc hàng loạt ngoài hội thoại, quy đổi thói quen, checkpoint, 1 phiên 1 chủ đề, model, định dạng báo cáo) + bảng model/quy đổi ở Ghi chú dự án
+- W1 tools/status.py, W4 skill /wrap + tools/set_status.py, W2 tools/run_batches.py (b14/extract, checkpoint, dừng khi hết hạn mức, report ở data/runs/), W3 tools/ingest_inbox.py + data/inbox/
+- Runner phải chạy từ terminal ngoài: Claude Code chặn claude -p lồng trong phiên; chưa chạy thật lần nào (mới dry-run)
 
 ### 🚧 2026-12-21 — Dòng đời B14: D3 lượt thử + lượt 2..6 (130/232)
 - [x] D3 lượt 10 (20 đối tượng, bị ngắt): DB 4780 → 4947 mốc, quote 2175/2175; để rỗng i00162 Huyền Thiên tàn bảo, i00167 Ngụy Tiên Bảo (tên chung); bỏ file dở i00139 (agent bị dừng, 1 quote sai); còn 8 đối tượng: i00139–i00144, i00153, i00154

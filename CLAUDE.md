@@ -165,10 +165,105 @@ và trạng thái (🔓 mở / 🟡 đã code chờ test/deploy / ✅ đóng). M
 
 ---
 
+# Token Optimization
+
+## 18. Việc hàng loạt chạy ngoài hội thoại
+
+- Việc lặp > 10 đơn vị giống nhau: chạy bằng script/runner nền; phiên chính chỉ nhận **1 báo cáo tổng khi xong**,
+  không nhận 1 notification cho mỗi đơn vị.
+- Việc đã có script (trạng thái, kiểm tra, tra cứu, deploy, commit): chạy script, không đọc lại/suy luận lại.
+
+## 19. Hiểu ý theo thói quen của user
+
+- User không phải đổi cách nhắn. Câu ngắn ("tiếp tục", "tiến độ", "ghi log", "X là gì"...) agent tự map sang
+  workflow theo bảng "Quy đổi thói quen" ở Ghi chú dự án.
+- "tiếp tục" / "chạy N ..." = chạy đến hết phạm vi, không dừng hỏi giữa các lượt.
+  Chỉ dừng khi lỗi chặn hoặc cần user quyết định.
+- Chỉ nhắc user đổi thói quen ở những việc agent không thể thay (rule 24).
+
+## 20. Checkpoint thay vì đoán ngân sách
+
+- Agent không đọc được % limit tuần → ghi trạng thái (file kết quả + STATUS) sau **mỗi đợt/lượt**,
+  để bị dừng ở bất kỳ lúc nào phiên sau vẫn tiếp tục được.
+- Runner gặp lỗi hết hạn mức → dừng sạch, ghi điểm dừng, không chạy lại vô hạn.
+- User báo ~95% limit tuần (hoặc `/usage` cho thấy vậy): hoàn tất đơn vị đang chạy, ghi log, không mở đợt mới.
+
+## 21. Một phiên một chủ đề
+
+- Chủ đề = `task` trong STATUS hoặc yêu cầu đầu tiên của phiên.
+- Yêu cầu khác chủ đề: **dừng ngay, không thực hiện**; trả 1 prompt ngắn để user dán sang phiên mới.
+- Không resume/fork phiên dài; phiên mới bootstrap từ `agent-logs/`.
+
+## 22. Model
+
+- Phiên chính mặc định theo Ghi chú dự án. Khi model phiên không hợp loại việc (theo bảng "Model theo loại việc"),
+  agent nhắc 1 dòng kèm lý do, rồi vẫn làm nếu user không đổi.
+- Subagent/worker: agent tự chọn model theo bảng; nâng model/effort phải nêu lý do 1 dòng.
+
+## 23. Định dạng báo cáo — gọn, có lý do, đủ hiện trạng
+
+Agent chính:
+
+```
+✅|⚠️|❌ <việc> — <kết quả 1 dòng>
+Lý do: <vì sao ra kết quả / chọn cách này, 1–2 dòng>
+Hiện trạng: <xong/tổng, số liệu chính>
+Vấn đề: <mã: 1 dòng mỗi mục> | -
+Tiếp: <1 dòng>
+```
+
+Subagent/worker:
+
+```
+STATUS: OK | PARTIAL | FAIL
+SCOPE: <đơn vị đã làm>
+COUNTS: <số liệu chính>
+REASON: <lý do PARTIAL/FAIL hoặc quyết định không hiển nhiên, 1 dòng | ->
+ISSUES: <mã: 1 dòng>, tối đa 5 mục; còn lại ghi vào file
+FILES: <đường dẫn output>
+```
+
+Tiêu chí "đủ": đọc báo cáo là biết đúng/sai, vì sao, đang ở đâu, việc tiếp theo — không cần mở thêm file.
+
+## 24. Dữ liệu lớn và hình ảnh
+
+- Văn bản dài (chương, báo cáo) lưu vào thư mục inbox rồi gọi script nạp; nếu user dán vào chat,
+  agent lưu ngay ra file và nhắc 1 dòng.
+- Ảnh chụp chỉ dùng khi lỗi bố cục; góp ý UI nên gom nhiều điểm vào 1 tin.
+
+---
+
 ## Ghi chú dự án (tuỳ chỉnh từng dự án)
 
 - `agent-logs/` là nguồn hiện trạng chính; `PROGRESS.md` chỉ là tài liệu lịch sử (phiên 1), không cập nhật nữa.
-- Ngoại lệ rule 3: được dùng subagent (Sonnet) khi chạy skill `pntt-extract` / `pntt-audit` — user đã đồng ý.
+- Ngoại lệ rule 3: được dùng subagent/worker cho skill `pntt-extract` / `pntt-audit` và mọi việc hàng loạt
+  theo rule 18, model chọn theo bảng dưới — user đã đồng ý.
+
+### Model theo loại việc (phiên chính mặc định: Sonnet)
+
+| Model | Loại việc |
+|---|---|
+| Haiku | Worker cơ học: đếm, định dạng, kiểm JSON/schema, tra cứu đơn giản |
+| Sonnet | Điều phối, chạy lô trích xuất/bổ sung, sửa code web, viết script, ghi log, tra cứu, rà soát theo cờ |
+| Opus | Thiết kế mới (UI/mockup, schema, kế hoạch pha), gộp/tách nhân vật nhiều tên, mâu thuẫn cốt truyện khó, bug Sonnet đã fail 2 lần |
+
+### Quy đổi thói quen → workflow (rule 19)
+
+| User nhắn | Agent làm |
+|---|---|
+| "tiến độ hiện tại", "còn bao nhiêu lô", "pha X còn gì" | `python tools/status.py` → trả 3–5 dòng |
+| "tiếp tục", "chạy N lô", "chạy D3", "chạy tiếp những gì đang dở" | Lấy việc từ STATUS → `--dry` kiểm → đưa user **1 lệnh** `python tools/run_batches.py ...` để chạy ở terminal ngoài (Claude Code chặn `claude -p` lồng trong phiên) |
+| "xong rồi", "đọc kết quả", "chạy xong" (sau runner) | Đọc `data/runs/<mới nhất>/report.md` → rà tay chỉ các mục ở "Vấn đề" → `/wrap` |
+| "chạy luôn trong phiên" (user không muốn mở terminal) | Cách cũ: subagent nền, mỗi lượt ≤ 24 agent, checkpoint + `/wrap` mỗi lượt |
+| "chạy đến khi hết ~95% token" | Runner tự dừng khi chạm hạn mức; chạy lại đúng lệnh để tiếp (checkpoint theo file) |
+| "ghi log", "commit", "ghi log và commit" | Skill `/wrap` (`tools/set_status.py` cho khối STATUS) |
+| "rà soát N lô vừa làm", "tìm lô lệch nhiều nhất" | `check_extract.py` / `audit_*.py` trước; AI chỉ xem điểm bị gắn cờ |
+| "X là gì" (mã c00135, D3...) | Tra DB / tài liệu pha bằng script, trả 1–3 dòng |
+| "đọc N file mới nhất trong Download" | Liệt kê bằng lệnh, chỉ đọc phần kết luận/số liệu |
+| Dán chương / báo cáo | Lưu vào `data/inbox/` → `tools/ingest_inbox.py` |
+| "deploy" | `deploy/deploy.sh` |
+
+Script chưa tồn tại thì làm theo cách cũ và ghi chú trong báo cáo.
 - Khoá chương là `seq` (số file `data/chapters/NNNN.txt`), không dùng số in trong tiêu đề.
 - Không đổi schema trong `tools/extract_prompt.md` giữa chừng Pha 1.
 - Rà soát nguồn (`pntt-audit`) chỉ chạy sau khi xong toàn bộ Pha 1.
