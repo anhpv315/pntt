@@ -21,3 +21,7 @@ Giảm token tiêu thụ dựa trên thói quen thật của user (phân tích 1
 ## Thay đổi quan trọng
 - CLAUDE.md: rule 18–24 + bảng "Model theo loại việc" và "Quy đổi thói quen → workflow".
 - `tools/status.py`, `tools/set_status.py`, skill `/wrap`, `tools/run_batches.py`, `tools/ingest_inbox.py`, `data/inbox/`; `.gitignore` bỏ `data/runs/`, nội dung inbox.
+
+## Bổ sung (cùng ngày)
+- User không muốn chạy terminal ngoài / scheduled task → mặc định "tiếp tục" = tự chạy subagent trong phiên, lặp lượt đến hết: `run_batches.py --dry` (sinh task, nhóm, prompt mẫu) → ≤ 8 agent × 3 đối tượng → `--post` (kiểm + nạp, output gọn) → checkpoint STATUS + commit.
+- Runner đầy đủ (`claude -p`) giữ làm tuỳ chọn; G-092 hạ ⚪.
