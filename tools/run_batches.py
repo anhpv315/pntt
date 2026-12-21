@@ -5,7 +5,11 @@
 
 opts: --limit N (số đơn vị tối đa, mặc định hết) --per K (đơn vị/worker, b14 mặc định 2, extract 1)
       --workers W (song song, mặc định 8) --model M (mặc định sonnet) --timeout PHÚT (mặc định 45)
-      --no-load (b14: không nạp DB sau khi kiểm) --dry (chỉ in kế hoạch)
+      --no-load (b14: không nạp DB sau khi kiểm) --dry (chỉ in kế hoạch + prompt mẫu, sinh task nếu thiếu)
+      --post (chỉ kiểm + nạp + tóm tắt; dùng sau mỗi lượt subagent trong phiên)
+
+Chế độ mặc định của dự án = TRONG PHIÊN (CLAUDE.md): agent `--dry --limit N` -> giao subagent nền theo nhóm + prompt
+mẫu -> `--post` -> `/wrap` checkpoint. Chạy runner đầy đủ (gọi `claude -p`) chỉ khi user tự mở terminal ngoài.
 
 - Checkpoint: đơn vị đã có file kết quả bị bỏ qua -> bị ngắt ở đâu thì chạy lại đúng lệnh là tiếp tục.
 - Hết hạn mức (rate/usage limit): không mở worker mới, các worker đang chạy được để xong, báo LIMIT.
@@ -48,7 +52,7 @@ REPORT_FMT = (
 # ---------- job: b14 ----------
 def b14_units(a):
     gen = ['python', 'tools/pha2_b14_life.py', 'tier', a.tier] + ([str(a.limit)] if a.limit else [])
-    if not a.dry:
+    if True:  # sinh task (idempotent) cả khi --dry để chế độ trong phiên dùng được
         subprocess.run(gen, env=ENV, check=True, capture_output=True)
     out = []
     for p in sorted(glob.glob(f'data/audit/b14/task_{a.tier}_*.json')):
@@ -85,7 +89,8 @@ def b14_post(a, ran):
     if a.load and bad and bad.group(1) == '0' and ran:
         r = subprocess.run(['python', 'tools/pha2_b14_life.py', 'load'], env=ENV, capture_output=True, text=True,
                            encoding='utf-8')
-        msgs.append('load: ' + ' | '.join((r.stdout + r.stderr).strip().splitlines()[-4:]))
+        out = re.sub(r"\{[^{}]*\}", "", ' | '.join((r.stdout + r.stderr).strip().splitlines()[-4:]))
+        msgs.append('load: ' + re.sub(r'\s+', ' ', out)[:400])
     elif a.load and ran:
         msgs.append('load: BỎ QUA vì còn quote sai — sửa rồi chạy `python tools/pha2_b14_life.py load`')
     return msgs
@@ -141,10 +146,15 @@ def main():
     ap.add_argument('--timeout', type=int, default=45)
     ap.add_argument('--no-load', dest='load', action='store_false')
     ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--post', action='store_true')
     a = ap.parse_args()
     if a.job == 'b14' and a.tier not in ('D1', 'D2', 'D3', 'D4'):
         sys.exit('b14 cần tier D1|D2|D3|D4')
     units_fn, prompt_fn, post_fn, per_default = JOBS[a.job]
+    if a.post:  # chế độ trong phiên: sau khi subagent xong -> kiểm + nạp + tóm tắt, không gọi claude
+        a.dry = True
+        print('\n'.join(post_fn(a, ['*'])) + f'\nCòn chưa làm: {remaining(a)}')
+        return
     if os.environ.get('CLAUDECODE') and not a.dry:
         print('LỖI: runner phải chạy từ terminal ngoài Claude Code (Claude Code chặn phiên lồng nhau). '
               'Dán lệnh này vào terminal: python tools/run_batches.py ' + ' '.join(sys.argv[1:]))
@@ -158,8 +168,7 @@ def main():
         return
     if a.dry:
         print(f'{label}: {len(units)} đơn vị, {len(groups)} worker x{per}, song song {a.workers}, model {a.model}')
-        for g in groups[:5]:
-            print('  ', [u['id'] for u in g])
+        print('Nhóm:', ' / '.join(' '.join(u['id'] for u in g) for g in groups))
         print('--- prompt mẫu ---\n' + prompt_fn(a, groups[0])[0])
         return
 

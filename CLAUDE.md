@@ -252,10 +252,9 @@ Tiêu chí "đủ": đọc báo cáo là biết đúng/sai, vì sao, đang ở �
 | User nhắn | Agent làm |
 |---|---|
 | "tiến độ hiện tại", "còn bao nhiêu lô", "pha X còn gì" | `python tools/status.py` → trả 3–5 dòng |
-| "tiếp tục", "chạy N lô", "chạy D3", "chạy tiếp những gì đang dở" | Lấy việc từ STATUS → `--dry` kiểm → đưa user **1 lệnh** `python tools/run_batches.py ...` để chạy ở terminal ngoài (Claude Code chặn `claude -p` lồng trong phiên) |
-| "xong rồi", "đọc kết quả", "chạy xong" (sau runner) | Đọc `data/runs/<mới nhất>/report.md` → rà tay chỉ các mục ở "Vấn đề" → `/wrap` |
-| "chạy luôn trong phiên" (user không muốn mở terminal) | Cách cũ: subagent nền, mỗi lượt ≤ 24 agent, checkpoint + `/wrap` mỗi lượt |
-| "chạy đến khi hết ~95% token" | Runner tự dừng khi chạm hạn mức; chạy lại đúng lệnh để tiếp (checkpoint theo file) |
+| "tiếp tục", "chạy N lô", "chạy D3", "chạy tiếp những gì đang dở" | **Tự chạy trong phiên, lặp lượt đến hết** (không hỏi giữa lượt, không bắt user mở terminal): lấy việc từ `next` của STATUS → `python tools/run_batches.py b14 <T> --dry --per 3 --limit 24` (sinh task, in nhóm + prompt mẫu) → giao ≤ 8 subagent Sonnet nền, mỗi agent 3 đối tượng, prompt mẫu thay id → đợi xong → `--post` (kiểm + nạp) → rà tay chỉ mục bị cờ → `set_status.py` + commit (checkpoint) → lượt tiếp |
+| "chạy đến khi hết ~95% token" / gần hết hạn mức | Checkpoint mỗi lượt nên dừng lúc nào cũng an toàn; user báo ~95% → xong lượt đang chạy rồi `/wrap` |
+| User tự chạy terminal ngoài (tuỳ chọn) | `python tools/run_batches.py b14 <T>` (gọi `claude -p`, phiên chat 0 token); sau đó agent đọc `data/runs/<mới nhất>/report.md` |
 | "ghi log", "commit", "ghi log và commit" | Skill `/wrap` (`tools/set_status.py` cho khối STATUS) |
 | "rà soát N lô vừa làm", "tìm lô lệch nhiều nhất" | `check_extract.py` / `audit_*.py` trước; AI chỉ xem điểm bị gắn cờ |
 | "X là gì" (mã c00135, D3...) | Tra DB / tài liệu pha bằng script, trả 1–3 dòng |
