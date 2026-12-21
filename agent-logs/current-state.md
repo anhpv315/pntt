@@ -2,15 +2,22 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-20
+updated: 2026-12-21
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 xong (37), D2 xong 48/95; ngoại hình 1a/1b/2 xong
+task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40) và D2 (95) xong; tiếp D3 (232), D4 (934)
 state: PAUSED
-stopped_at: Tạm dừng theo yêu cầu user sau lượt D2 thứ 2; DB local có 1916 mốc (quote 1671 mốc khớp), chưa deploy
-next: Chạy tiếp D2 (còn 47: bắt đầu c00053, theo `tier D2 list`), rồi D3 (232), D4 (934); xem lại mô tả mỏng của bảo vật
+stopped_at: Xong D2 (lượt 3–4 trên máy Windows); DB local 2772 mốc, 0 lỗi, quote 1801/1801 khớp; chưa deploy, chưa commit
+next: Commit + deploy DB mới; rồi chạy D3 (`pha2_b14_life.py tier D3 list`, 232 đối tượng); xem lại mô tả mỏng của bảo vật
 blocker: -
-changelog: agent-logs/changelogs/2026-12-20-b15-ngoai-hinh-1a.md
+changelog: agent-logs/changelogs/2026-12-21-b14-d2.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-21 — Dòng đời B14: xong D2 (máy Windows)
+- [x] Đồng bộ DB: máy Windows có DB 18/12 → sao lưu `data/pntt.db.bak-1218`, kéo DB prod, nạp lại B10/B12/B14 (G-080)
+- [x] D2 lượt 3 (24) + lượt 4 (23), 24 agent Sonnet; quote 0 sai; DB 1916 → 2772 mốc
+- [x] Rà tay: bỏ mốc bản phỏng chế khỏi Thất Diễm Phiến, ket_cuc "chưa rõ" của Mộc Thanh, mốc "hơn mười khôi lỗi" khỏi Cự Viên (x00011); `i00046` pháp bàn để rỗng (thực thể gộp, G-078)
+- [x] Sửa: reveal chương bản trùng 1808→1871, 1813→1877; `tier` nhận đúng result rỗng; prompt ghi vùng bản trùng 1808–1870
+- Máy Windows: dùng `python` hệ thống + `PYTHONUTF8=1 PYTHONIOENCODING=utf-8`; không có `.venv`, `sqlite3` CLI (G-081)
 
 ### 🚧 2026-12-20 — B15 rà ngoại hình đợt 1a + kế hoạch Dòng đời đầy đủ
 - [x] Công cụ: `tools/pha2_b15_scan.py` (list/tasks), `tools/b15_prompt.md`, `tools/check_b15.py`; kết quả `data/audit/appearance/{task,out}_1a_*.json`, nạp bằng `pha2_b10_appearance.py` rồi `pha2_b12_looks.py tasks` → agent gắn nhãn (ghi `result_N01..N06`, không đè result cũ) → `load`

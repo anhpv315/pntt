@@ -109,7 +109,7 @@ def tier_entries(tier):
     lo, hi = {'D1': (20, 10 ** 6), 'D2': (10, 19), 'D3': (5, 9), 'D4': (2, 4)}[tier]
     con = connect()
     done = {r[0] for r in con.execute("SELECT DISTINCT subj_id FROM life_events")} | \
-        {os.path.basename(p)[7:-5] for p in glob.glob(os.path.join(OUT, 'result_*.json'))}
+        {os.path.basename(p)[:-5].split('_')[-1] for p in glob.glob(os.path.join(OUT, 'result_*.json'))}
     arc_rng = {}
     for r in con.execute("SELECT a.ord, min(c.read_order) a, max(c.read_order) b FROM chapters c JOIN arcs a ON a.id=c.arc_id GROUP BY a.ord"):
         arc_rng[r['ord']] = (r['a'], r['b'])

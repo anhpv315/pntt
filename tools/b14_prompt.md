@@ -61,5 +61,5 @@ Số mốc theo type, các mốc conf low, và điểm bạn không tìm đượ
 - Bảo vật / linh thú / linh trùng: đọc kỹ, ghi cả các lần sử dụng then chốt, lần đổi chủ, nâng cấp, hư hại, tái luyện, đại chiến.
   Nếu đối tượng có ≥ 40 lô nhắc tên thì mục tiêu ≥ 15 mốc (nếu văn bản đủ chất liệu).
 - Mọi `quote` phải chép nguyên văn từ chương `reveal` (kiểm tra bằng grep trước khi ghi).
-- Một số seq (vd 1829–1870) là CHƯƠNG BẢN TRÙNG, không có trong DB; nếu quote tìm thấy cả ở seq đó và seq khác thì dùng seq nằm trong DB:
+- Một số seq (seq 1808–1870, 63 chương) là CHƯƠNG BẢN TRÙNG, không có trong DB; nếu quote tìm thấy cả ở seq đó và seq khác thì dùng seq nằm trong DB:
   kiểm bằng `sqlite3 data/pntt.db "select 1 from chapters where seq=N"`.
