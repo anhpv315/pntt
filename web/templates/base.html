@@ -8,9 +8,10 @@
 try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <title>{% block title %}{% endblock %} · PNTTWIKI</title>
+<link rel="icon" type="image/svg+xml" id="favicon" href="{{ asset('brand/logo-nho-do.svg' if theme == 'ma' else 'brand/logo-nho-xanh.svg') }}" data-ma="{{ asset('brand/logo-nho-do.svg') }}" data-ngoc="{{ asset('brand/logo-nho-xanh.svg') }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@700&amp;display=swap&amp;subset=vietnamese">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@700&amp;family=Mali:wght@700&amp;display=swap&amp;subset=vietnamese">
 <link rel="stylesheet" href="{{ asset('site.css') }}">
 {% block head %}{% endblock %}
 </head>
@@ -18,7 +19,11 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 <div class="tex" aria-hidden="true"></div>
 <div class="motes" aria-hidden="true">{% for x, y, sz, d in [(6,92,4,0),(14,70,3,2.1),(22,96,5,4.3),(33,82,3,1.2),(47,94,4,5.6),(58,76,3,3.1),(66,90,5,0.7),(74,84,3,6.2),(83,95,4,2.8),(91,72,3,4.9),(39,60,3,7.1),(88,55,4,1.6)] %}<i style="left: {{ x }}%; top: {{ y }}%; --s: {{ sz }}px; animation-delay: {{ d }}s"></i>{% endfor %}</div>
 <header class="top">
-  <a class="brand" href="/">PNTTWIKI <span>- Bách khoa toàn thư</span></a>
+  <a class="brand" href="/" aria-label="PNTTWIKI, bách khoa toàn thư - về trang chính">
+    <img class="brand-mark ngoc" src="{{ asset('brand/logo-trang.svg') }}" alt="" width="45" height="58">
+    <img class="brand-mark ma" src="{{ asset('brand/logo-do.svg') }}" alt="" width="45" height="58">
+    <span class="brand-text"><span class="wm">{% include "_wordmark.html" %}</span><small>Bách khoa toàn thư</small></span>
+  </a>
   <nav class="nav" aria-label="Menu chính">
     {#- 3 góc nhìn: Hàn Lập (lấy Hàn Lập làm trung tâm) · Phàm Nhân Tu Tiên (tổng quan thế giới) · Tra cứu (đơn vị nhỏ nhất theo loại) #}
     {% set nav_hl = 'c00001' %}
@@ -104,6 +109,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
     const ma = root.dataset.theme === 'ma';
     sw.setAttribute('aria-checked', String(ma));
     document.querySelector('meta[name=theme-color]').content = ma ? '#0d0e12' : '#15322b';
+    const ic = document.getElementById('favicon'); ic.href = ma ? ic.dataset.ma : ic.dataset.ngoc;
   };
   const apply = t => {
     root.dataset.theme = t; show();

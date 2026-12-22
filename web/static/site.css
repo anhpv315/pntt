@@ -76,9 +76,18 @@ h1,h2,h3{line-height:1.15;margin:0}
 
 /* Thanh trên */
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:12px var(--gut);background:var(--bar);box-shadow:inset 0 -1px 0 var(--bar-edge),var(--bar-glow);position:relative;z-index:5;color:var(--bar-ink)}
-.brand{font-family:'Noto Serif',serif;font-size:21px;font-weight:700;letter-spacing:.04em;color:var(--brand);white-space:nowrap}
-.brand:hover{color:var(--brand);text-decoration:none}
-.brand span{font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:13px;letter-spacing:0;font-weight:400;color:var(--bar-soft)}
+/* Logo K1: phiến ngọc + tên (PNTT vẽ riêng, "wiki" Mali) + dòng diễn giải */
+.brand{display:flex;align-items:center;gap:6px;white-space:nowrap;color:var(--bar-ink)}
+.brand:hover{color:var(--bar-ink);text-decoration:none}
+.brand-mark{flex:none;width:auto;height:58px;margin-block:-6px}
+.brand-mark.ma,[data-theme=ma] .brand-mark.ngoc{display:none}
+[data-theme=ma] .brand-mark.ma{display:block}
+.brand-text{display:flex;flex-direction:column;gap:2px}
+.wm{display:flex;align-items:baseline;line-height:1;color:#e2f3ea}
+[data-theme=ma] .wm{color:#f4ebe8}
+.wm-pntt{height:20px;width:auto;fill:currentColor}
+.wm-wiki{font-family:'Mali',cursive;font-weight:700;font-size:27px;letter-spacing:-.045em;margin-left:2px;color:var(--brand)}
+.brand small{font-size:12px;color:var(--bar-soft)}
 .nav{display:flex;flex-wrap:wrap;gap:4px}
 .nav a{padding:7px 14px;border-radius:999px;color:var(--bar-ink);font-size:14px}
 .nav a:hover{background:var(--bar-hov);text-decoration:none;color:var(--bar-ink)}
@@ -105,7 +114,6 @@ h1,h2,h3{line-height:1.15;margin:0}
 .find input{width:min(100%,300px);min-width:0;padding-left:38px}
 .find-ic{position:absolute;top:11px;left:calc(100% - min(100%,300px));width:18px;height:18px;margin-left:12px;fill:none;stroke:var(--bar-soft);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
 .find:focus-within .find-ic{stroke:var(--nav-ink)}
-@media (max-width:1500px){.brand span{display:none}}
 /* "Đã đọc đến N": bấm mở hộp thoại nhập/chọn chương (chọn là lưu luôn) */
 .read{flex:none;display:inline-flex;align-items:baseline;gap:6px;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-soft);font:inherit;font-size:14px;cursor:pointer;transition:border-color .2s,box-shadow .2s;line-height:36px}
 .read b{font-size:15px;font-weight:700;color:var(--bar-ink);font-variant-numeric:tabular-nums}
@@ -618,7 +626,7 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 .tl-line,.tl-legend i{box-shadow:inset 0 0 0 1px rgba(0,0,0,.14)}
 .lad-side h2 i{box-shadow:inset 0 0 0 1px rgba(0,0,0,.14),0 0 8px var(--c,transparent)}
 .tl-line i,.j-seg{background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 50%,rgba(0,0,0,.12))!important}
-@media (max-width:900px){.brand{order:-2}.theme-sw{order:-1;margin-left:auto}}
+@media (max-width:900px){.brand{order:-2;gap:4px}.brand-mark{height:48px}.brand small{display:none}.theme-sw{order:-1;margin-left:auto}}
 
 /* phân loại B11: bộ lọc + nhãn (hệ, giới, phẩm cấp, nhóm sinh vật) */
 .facets{margin:12px 0 0}

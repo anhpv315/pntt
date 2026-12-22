@@ -195,7 +195,8 @@ def emblem(n,ring=True,halo=True,detail=True,uid='',small=False):
         s=.3411
     else:
         s=.52 if small else .425
-    g=f'transform="translate({cx} {cy}) scale({s}) translate(-54.5 -52)"'
+    dx,dy=(-2.2,-1) if small and n=='do' else (0,0)   # red small mark: user-chosen optical offset (left, up)
+    g=f'transform="translate({cx+dx} {cy+dy}) scale({s}) translate(-54.5 -52)"'
     chars=''.join(f'<path d="{d}"/>' for d in FAN)
     # the outline thickens the strokes a little so the character still reads at small sizes
     fat='stroke-width="3.4" stroke-linejoin="round"'

@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 783/934) và K1 logo PNTTWIKI (chọn kiểu chữ tên)
+task: Dòng đời B14 (D1, D2, D3 xong; D4 783/934); K1 logo PNTTWIKI đã xong, chờ deploy
 state: IN_PROGRESS
-stopped_at: B14 xong D4 lượt 33 (783), DB local 9930 mốc, chưa deploy; K1 đã chốt 3 logo + xuất SVG, còn chọn kiểu chữ PNTT/wiki, chưa gắn web
+stopped_at: B14 xong D4 lượt 33 (783), DB local 9930 mốc, chưa deploy; K1 đã gắn web và commit, chưa deploy
 next: Tiếp B14 D4 lượt 34 (còn 151 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
-blocker: B14: -; K1: chờ user chọn kiểu chữ A–D trên canvas (artboard PNTT)
+blocker: -
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-22 — 2026-12-22 — K1 logo PNTTWIKI gắn web
+- Chốt chữ phương án A + logo full ở header; favicon bản thu nhỏ; chưa deploy
+- Bản nháp: design/k1-logo/drafts/k1-logo-ban-nhap.pdf (tạo lại: export_pdf.py); chi tiết: changelog 2026-12-21-k1-logo.md
+- Chạy local: ~/.venvs/pntt/bin/python -m uvicorn web.app:app --port 8000
 
 ### 🚧 2026-12-22 — 2026-12-22 — Dòng đời B14: D4 (783/934)
 - Lượt 33 (i00533–i00557) đã nạp; DB local 9930 mốc, bỏ 1 mốc low; G-098.
