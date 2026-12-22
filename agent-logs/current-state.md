@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-22
 branch: web-wiki
 task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
-state: PAUSED
-stopped_at: M0–M7 xong: gộp/tách/ẩn đã vào DB local (10197 mốc), web local kiểm ổn, chưa deploy
-next: Deploy DB + web (deploy/deploy.sh) khi user chốt; phần nhỏ còn lại ở G-105
-blocker: Chờ user chốt deploy
+state: BLOCKED
+stopped_at: User đã chốt deploy nhưng máy Linux không có ~/.ssh/id_ed25519 (và chưa có known_hosts) nên chưa deploy; prod không đổi
+next: Đặt khoá SSH vào máy này (hoặc chép data/pntt.db sang máy Windows có khoá) rồi chạy deploy/deploy.sh
+blocker: Thiếu khoá SSH tới server prod
 changelog: agent-logs/changelogs/2026-12-22-b16-gop-thuc-the.md
 <!-- STATUS:END -->
 
