@@ -17,9 +17,12 @@ Không giữ IP thô: mọi bảng khoá bằng `ip_hash` (blake2b, muối đổ
 """
 import asyncio
 import hashlib
+import json
+import logging
 import os
 import re
 import secrets
+import sys
 import time
 from http.cookies import SimpleCookie
 
@@ -48,6 +51,18 @@ TZ = 7 * 3600                                             # giờ Việt Nam
 SALT = os.environ.get('PNTT_SALT', '').encode() or secrets.token_bytes(16)
 VID = 'vid'
 VID_RE = re.compile(r'^[A-Za-z0-9_-]{16,32}$')
+
+ACCESS_LOG = os.environ.get('PNTT_ACCESS_LOG', '1') != '0'
+alog = logging.getLogger('pntt.access')
+if ACCESS_LOG and not alog.handlers:
+    _h = logging.StreamHandler(sys.stdout)
+    _h.setFormatter(logging.Formatter('%(message)s'))
+    alog.addHandler(_h)
+    alog.setLevel(logging.INFO)
+    alog.propagate = False
+
+UA_FAMILY = re.compile(r'(googlebot|bingbot|yandex|baiduspider|duckduckbot|applebot|facebookexternalhit|zalo|'
+                       r'coccoc|edg|opr|firefox|chrome|crios|safari|curl|wget|bot|spider|crawl)', re.I)
 
 HEAVY = ('/tim', '/api/quan-he.json', '/dong-thoi-gian')
 SUGGEST = '/api/goi-y'
@@ -222,6 +237,36 @@ class Guard:
         await send({'type': 'http.response.start', 'status': status, 'headers': headers})
         await send({'type': 'http.response.body', 'body': body})
 
+    def _log(self, scope, info, dt):
+        st = scope.get('state', {})
+        ua = self._header(scope, b'user-agent')
+        m = UA_FAMILY.search(ua)
+        fam = (m.group(1).lower() if m else ('-' if not ua else 'other'))
+        fam = {'edg': 'edge', 'opr': 'opera', 'crios': 'chrome'}.get(fam, fam)
+        ref = self._header(scope, b'referer')
+        host = self._header(scope, b'host')
+        if ref:
+            r = ref.split('/')
+            ref = r[2][:60] if len(r) > 2 and r[2] != host else ''   # chỉ giữ host trang ngoài dẫn tới
+        rec = {'t': time.strftime('%Y-%m-%dT%H:%M:%S', time.gmtime(time.time() + TZ)),
+               'ip': st.get('ip_hash', '-'), 'v': st.get('vid', '-'), 'm': scope.get('method', ''),
+               'p': scope['path'][:120], 's': info['s'], 'ms': round(dt * 1000), 'b': info['b'], 'ua': fam}
+        q = scope.get('query_string', b'')
+        if q:
+            rec['q'] = q.decode('latin-1')[:120]
+        if 'mobile' in ua.lower():
+            rec['mob'] = 1
+        if ref:
+            rec['ref'] = ref
+        if st.get('blocked'):
+            rec['blk'] = st['blocked']
+        if st.get('cache'):
+            rec['c'] = st['cache']
+        try:
+            alog.info(json.dumps(rec, ensure_ascii=False, separators=(',', ':')))
+        except Exception:
+            pass
+
     # ---------------------------------------------------------------- ASGI
     async def __call__(self, scope, receive, send):
         if scope['type'] != 'http':
@@ -242,15 +287,46 @@ class Guard:
         if path.startswith(EXEMPT):
             return await self.app(scope, receive, send_h)
 
-        if BAD_UA.search(self._header(scope, b'user-agent')):
-            self.stats['ua'] += 1
-            return await self._reply(scope, send, 'bot')
+        # log 1 dòng JSON/request (không IP thô): status, byte, thời gian, lý do chặn, 304 (K3 đợt 2, mục 4)
+        info = {'s': 0, 'b': 0}
+
+        async def tap(msg):
+            if msg['type'] == 'http.response.start':
+                info['s'] = msg['status']
+            elif msg['type'] == 'http.response.body':
+                info['b'] += len(msg.get('body', b''))
+            await send(msg)
+
+        t0 = time.perf_counter()
+        try:
+            await self._serve(scope, receive, tap, extra, csp)
+        finally:
+            if ACCESS_LOG:
+                if not info['s']:              # ngoại lệ chưa kịp trả: ServerErrorMiddleware bên ngoài sẽ trả 500
+                    info['s'] = 500
+                self._log(scope, info, time.perf_counter() - t0)
+
+    async def _serve(self, scope, receive, send, extra, csp):
+        path = scope['path']
+
+        async def send_h(msg):
+            if msg['type'] == 'http.response.start':
+                c = [] if msg['status'] == 304 else [(b'content-security-policy', csp)]
+                msg['headers'] = list(msg.get('headers', [])) + STATIC_HEADERS + c + extra
+            await send(msg)
 
         ip = (scope.get('client') or ('?',))[0]
         now, wall = time.monotonic(), self.wall()
         day = int(wall // 86400)
         self._sweep(now, day)
         ipk = self.ip_hash(ip, day)
+        scope['state']['ip_hash'] = ipk
+
+        if BAD_UA.search(self._header(scope, b'user-agent')):
+            self.stats['ua'] += 1
+            scope['state']['blocked'] = 'ua'
+            return await self._reply(scope, send, 'bot')
+
         vid = self._cookie(scope, VID)
         if vid and VID_RE.match(vid):
             vk = f'{ipk}|{vid}'
@@ -259,7 +335,7 @@ class Guard:
             new = secrets.token_urlsafe(12)
             sec = '; Secure' if scope.get('scheme') == 'https' else ''
             extra.append((b'set-cookie', f'{VID}={new}; Max-Age=34560000; Path=/; HttpOnly; SameSite=Lax{sec}'.encode()))
-        scope['state']['ip_hash'], scope['state']['vid'] = ipk, vk.split('|')[1]
+        scope['state']['vid'] = vk.split('|')[1]
 
         hit = self._limit(path, ipk, vk, now, wall)
         if hit:

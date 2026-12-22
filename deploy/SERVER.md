@@ -49,6 +49,8 @@ Mạng Docker chung: `thuyengiay_default`.
 - Caddy: `/opt/thuyengiay/caddy-sites/pntt.caddy` → `reverse_proxy pntt-wiki:8000`.
 - Deploy: từ máy dev chạy `deploy/deploy.sh` (code + DB nếu đổi) hoặc `deploy/deploy.sh --no-db`.
 - Xem log: `ssh … docker logs --tail 100 pntt-wiki`; RAM: `docker stats --no-stream pntt-wiki`.
+- Log truy cập (K3 đợt 2): mỗi request 1 dòng JSON (IP băm theo ngày, cookie `vid`, status, ms, lý do chặn); uvicorn chạy `--no-access-log` để không ghi IP thô. Báo cáo: `ssh … docker logs pntt-wiki 2>&1 | python tools/log_report.py --hours 24`. Docker giữ tối đa 2 × 5 MB log.
+- Chỉnh hạn mức không cần sửa code: env `PNTT_LIMIT_PAGE`, `PNTT_LIMIT_HEAVY`, `PNTT_LIMIT_IP` (dạng `rate,burst,/phút,/ngày`), `PNTT_ACCESS_LOG=0` tắt log.
 - Gỡ: `cd ~/pntt && docker compose down`, xoá `/opt/thuyengiay/caddy-sites/pntt.caddy` rồi `caddy reload`.
 
 ## Quy tắc khi deploy pntt

@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: K3 đợt 2: bắt lỗi → giới hạn giây/phút/ngày → cache+ETag → log → giả lập (không deploy)
 state: IN_PROGRESS
-stopped_at: Xong chặng 3, 1, 2 (bắt lỗi; hạn mức giây/phút/ngày; cache 1 ngày + ETag/304)
-next: Chặng 4: log mỗi request (ip_hash, vid, status, ms, blocked) + tools/log_report.py
+stopped_at: Xong chặng 3, 1, 2, 4 (bắt lỗi; hạn mức; cache+ETag; log + log_report)
+next: Chặng 5: tools/k3_sim.py giả lập vượt ngưỡng ở local (không deploy), rồi đóng K3 đợt 2
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-k3-dot2.md
 <!-- STATUS:END -->
@@ -16,7 +16,8 @@ changelog: agent-logs/changelogs/2026-12-23-k3-dot2.md
 - [x] 3 bắt lỗi: web/errors.py (MSG), handler 404/405/422/500 trong app, guard 403/429/503, Caddy 502/504; test TestClient OK
 - [x] 1 giới hạn giây/phút/ngày (guard LIMITS page/heavy/ip, cookie vid, ip_hash)
 - [x] 2 cache 1 ngày + ETag (web/cache.py, 304 trước render, 304 không CSP)
-- [ ] 4 log + tools/log_report.py · [ ] 5 giả lập local
+- [x] 4 log JSON 1 dòng/request (guard, IP băm) + tools/log_report.py; uvicorn --no-access-log
+- [ ] 5 giả lập local
 - Test: .venv/bin/python + TestClient (đã cài httpx); port 8000 đang có server khác chạy, không mở thêm
 
 ### ✅ 2026-12-23 — G-036 khối chương trùng (deploy bỏ qua, lên prod cùng lần deploy kế tiếp)
