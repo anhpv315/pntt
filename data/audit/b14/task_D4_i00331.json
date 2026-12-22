@@ -1,0 +1,46 @@
+{
+ "id": "i00331",
+ "related_ids": [],
+ "note": "Thổ Hoàng Đinh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2223,
+  2224,
+  2232,
+  2233,
+  2234
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thổ Hoàng Đinh",
+    "first_seq": 2223
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "cắm vào thân Minh Trùng Mẫu",
+     "first_seq": 2224,
+     "n": 1
+    },
+    {
+     "place": "trở về tay Bảo Hoa",
+     "first_seq": 2226,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

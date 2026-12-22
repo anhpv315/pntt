@@ -1,0 +1,39 @@
+{
+ "id": "i00325",
+ "related_ids": [],
+ "note": "vòng tay trữ vật của Hàn Lập (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1688,
+  2136
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "vòng tay trữ vật của Hàn Lập",
+    "first_seq": 1892
+   },
+   {
+    "name": "Vòng tay trữ vật của Hàn Lập",
+    "first_seq": 2026
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

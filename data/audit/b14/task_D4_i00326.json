@@ -1,0 +1,43 @@
+{
+ "id": "i00326",
+ "related_ids": [],
+ "note": "Cốt Thuẫn (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Cốt thuẫn",
+    "first_seq": 2035
+   },
+   {
+    "name": "cốt thuẫn",
+    "first_seq": 2055
+   },
+   {
+    "name": "Cốt Thuẫn",
+    "first_seq": 2310
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

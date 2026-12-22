@@ -1,0 +1,36 @@
+{
+ "id": "i00327",
+ "related_ids": [],
+ "note": "ma tinh khôi lỗi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2060,
+  2077
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ma tinh khôi lỗi",
+    "first_seq": 2041
+   },
+   {
+    "name": "Ma Tinh Khôi Lỗi",
+    "first_seq": 2060
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

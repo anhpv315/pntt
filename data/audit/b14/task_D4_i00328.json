@@ -1,0 +1,32 @@
+{
+ "id": "i00328",
+ "related_ids": [],
+ "note": "Quảng Âm bảo kính (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2047,
+  2048
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quảng Âm bảo kính",
+    "first_seq": 2047
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "i00333",
+ "related_ids": [],
+ "note": "Liệt Sát Kim Cương Sa (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2251,
+  2283,
+  2411
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liệt Sát Kim Cương Sa",
+    "first_seq": 2251
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "i00330",
+ "related_ids": [],
+ "note": "Luyện Ma Thảo (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2092
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Luyện Ma Thảo",
+    "first_seq": 2092
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

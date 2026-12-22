@@ -1,0 +1,56 @@
+{
+ "id": "i00315",
+ "related_ids": [],
+ "note": "tinh thạch đen (bản đồ) (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "tinh thạch đen",
+    "first_seq": 1599
+   },
+   {
+    "name": "tinh thạch đen (pháp trận truyền tống)",
+    "first_seq": 2017
+   },
+   {
+    "name": "tinh thạch đen (bản đồ)",
+    "first_seq": 2019
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2017,
+    "kind": "bi_huy",
+    "form": "pháp trận nổ tung",
+    "desc": "Pháp trận truyền tống từ tinh thạch đen nổ tung."
+   }
+  ]
+ }
+}

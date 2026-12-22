@@ -1,0 +1,51 @@
+{
+ "id": "i00310",
+ "related_ids": [],
+ "note": "Chân Linh Huyết (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [
+  1563,
+  1568,
+  1696,
+  1697,
+  2092
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chân linh huyết (dịch lam hồng)",
+    "first_seq": 1563
+   },
+   {
+    "name": "Chân Linh Huyết",
+    "first_seq": 1696
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

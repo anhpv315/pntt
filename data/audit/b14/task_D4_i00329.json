@@ -1,0 +1,45 @@
+{
+ "id": "i00329",
+ "related_ids": [],
+ "note": "Ngụy Tiên Khôi Lỗi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2082,
+  2086,
+  2087,
+  2104
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngụy Tiên Khôi Lỗi",
+    "first_seq": 2087
+   },
+   {
+    "name": "ngụy tiên khôi lỗi",
+    "first_seq": 2095
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2088,
+    "kind": "bi_huy",
+    "form": "tự bạo, diệt",
+    "desc": "Ngụy Tiên Khôi Lỗi tự bạo, hoàn toàn hồi phi yên diệt."
+   }
+  ]
+ }
+}
