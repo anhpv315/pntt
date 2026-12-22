@@ -6,9 +6,9 @@ updated: 2026-12-22
 branch: web-wiki
 task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
 state: PAUSED
-stopped_at: M0–M6 xong: 9 tách, 34+11 nhóm gộp, 97 mục ẩn; DB local 10399 mốc, web local kiểm ổn, chưa deploy
-next: M7: đọc chương cho các dòng "?" (G-105), bắt đầu từ A35–A52; hoặc deploy trước nếu user chốt
-blocker: Chờ user chốt M7 hay deploy trước
+stopped_at: M0–M7 xong: gộp/tách/ẩn đã vào DB local (10197 mốc), web local kiểm ổn, chưa deploy
+next: Deploy DB + web (deploy/deploy.sh) khi user chốt; phần nhỏ còn lại ở G-105
+blocker: Chờ user chốt deploy
 changelog: agent-logs/changelogs/2026-12-22-b16-gop-thuc-the.md
 <!-- STATUS:END -->
 
@@ -22,7 +22,10 @@ Cách làm: script hậu xử lý `tools/pha2_b16_curate.py` + `data/audit/curat
 - [x] M4 áp dụng C (khác loại, trừ C10, C13)
 - [x] M5 cờ ẩn D + web bỏ khỏi danh sách/tìm kiếm
 - [x] M6 kiểm tra web local, đóng gaps, commit
-- [ ] M7 (đợt sau) đọc chương cho các dòng "?"
+- [x] M7a đọc + áp dụng A35–A45 (bảo vật)
+- [x] M7b đọc + áp dụng A46–A52, C10, C13
+- [x] M7c tách B9 (nhân vật)
+- [x] M7d tách B10 (vật/sinh vật)
 
 ### ✅ 2026-12-22 — K1 logo PNTTWIKI gắn web
 - Chốt chữ phương án A + logo full ở header; favicon bản thu nhỏ; chưa deploy

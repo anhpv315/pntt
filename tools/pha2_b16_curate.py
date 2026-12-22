@@ -42,6 +42,20 @@ def refresh(con, i, ro):
         con.execute('UPDATE web_char SET first_ro=?, last_ro=?, n_mentions=? WHERE id=?', (min(rs), max(rs), len(ms), i))
 
 
+def mention_desc(con, i):
+    """Mô tả của lần nhắc đầu, lấy từ file trích xuất."""
+    for b, n, fc in con.execute('SELECT batch, name, first_chapter FROM entity_mentions WHERE entity_id=? ORDER BY first_chapter', (i,)):
+        p = os.path.join(ROOT, f'data/extract/{b}.json')
+        d = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+        for k in ('items', 'creatures', 'techniques'):
+            for e in d.get(k, []):
+                if (e.get('name') or '').strip() == n and e.get('first_chapter') == fc:
+                    t = e.get('description') or e.get('effects') or e.get('abilities')
+                    if t:
+                        return t[:400]
+    return ''
+
+
 def split(con, s, ro):
     src, seqs = s['from'], s['seqs']
     main, nam, men, col = tabs(src)
@@ -49,6 +63,7 @@ def split(con, s, ro):
     moved = con.execute(f'SELECT DISTINCT name FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs)).fetchall()
     if not moved:
         return 'bỏ qua (đã tách)'
+    allm = [r[0] for r in con.execute(f'SELECT DISTINCT first_chapter FROM {men} WHERE {col}=?', (src,))]
     batches = [r[0] for r in con.execute(f'SELECT DISTINCT batch FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs))]
     new = s.get('to')
     if not new:
@@ -83,8 +98,13 @@ def split(con, s, ro):
             n += con.execute(f'UPDATE {t} SET {c}=? WHERE {c}=? AND batch=?', (new, src, b)).rowcount
         n += con.execute('UPDATE event_participants SET ref_id=? WHERE ref_id=? AND event_id IN (SELECT id FROM events WHERE batch=?)',
                          (new, src, b)).rowcount
-    lo, hi = min(seqs), max(seqs)
-    n += con.execute('UPDATE life_events SET subj_id=? WHERE subj_id=? AND at_seq BETWEEN ? AND ?', (new, src, lo, hi)).rowcount
+    for rid, at in con.execute('SELECT rowid, at_seq FROM life_events WHERE subj_id=? AND at_seq IS NOT NULL', (src,)).fetchall():
+        if min(allm, key=lambda x: abs(x - at)) in seqs:  # mốc đi theo lần nhắc gần nhất
+            n += con.execute('UPDATE life_events SET subj_id=? WHERE rowid=?', (new, rid)).rowcount
+    if not is_char(new) and not s.get('to'):
+        con.execute('UPDATE entities SET description=? WHERE id=?', (mention_desc(con, new), new))
+    if s.get('rename'):
+        con.execute(f'UPDATE {main} SET name=? WHERE id=?', (s['rename'], src))
     for i in (src, new):
         refresh(con, i, ro)
     return f'-> {new}, {n} bản ghi chuyển theo'
@@ -92,6 +112,13 @@ def split(con, s, ro):
 
 def merge(con, m, ro, red):
     keep, olds = m['keep'], m['from']
+    while True:  # keep đã gộp tiếp sang id khác (cross) -> theo redirect
+        n = con.execute('SELECT new_id FROM ent_redirect WHERE old_id=? UNION SELECT new_id FROM char_redirect WHERE old_id=?',
+                        (keep, keep)).fetchone()
+        if not n:
+            break
+        keep = n[0]
+    olds = [o for o in olds if o != keep]
     ids = [keep] + olds
     # dòng đời
     by = {i: con.execute('SELECT rowid, at_seq FROM life_events WHERE subj_id=?', (i,)).fetchall() for i in ids}
@@ -116,6 +143,8 @@ def merge(con, m, ro, red):
         con.execute('UPDATE OR IGNORE transform_start SET subj_id=? WHERE subj_id=?', (keep, o))
         con.execute('DELETE FROM transform_start WHERE subj_id=?', (o,))
         ot, on, om, oc = tabs(o)
+        if not con.execute(f'SELECT 1 FROM {ot} WHERE id=?', (o,)).fetchone():
+            continue  # đã gộp từ lần trước
         con.execute(f'INSERT INTO {km} SELECT ?, batch, name, first_chapter FROM {om} WHERE {oc}=?', (keep, o))
         if is_char(keep) and is_char(o):
             con.execute('UPDATE character_names SET char_id=? WHERE char_id=?', (keep, o))

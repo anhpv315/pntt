@@ -139,7 +139,7 @@
   - Lượt D4 30: nghi trùng i00468 (bình xanh Hàn Lập) ~ i00097/i00227/i00141/i00144, cần gộp trước khi lên wiki (xét thêm i00473); i00481~i00482 (thuyền vàng, i00482 lẫn thuyền Lục Cực); gộp nhầm i00463 (2 khiên), i00462 (2 châu), i00469 (2 cốt hoàn); không phải vật cụ thể: i00476, i00483; xem xét bỏ i00474.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
-- **G-105** 🟠 🔓 (2026-12-22) Còn lại sau B16: 18 nhóm gộp "?", tách B9/B10, C10, C13 trong data/audit/entity_review_2026-12-22.md cần đọc chương; alias, owner sai, mốc conf low và mốc thiếu do arc ở G-094–G-104 chưa sửa. Trang gộp có thể còn mốc trùng ý nhưng lệch chương > 1.
+- **G-105** ⚪ 🔓 (2026-12-22) Còn lại sau B16 (M0–M7 xong): i00593 "linh nhũ" seq 1871 và i00459 "Hỏa Đỉnh" seq 1773 chưa rõ là vật nào; c00538 La Hầu chưa rõ 1 hay 2 cá thể; alias, owner sai, mốc conf low và mốc thiếu do arc ở G-094–G-104 chưa sửa; trang gộp có thể còn mốc trùng ý lệch > 1 chương; chạy lại b14 load thì mốc của phần tách về lại id gốc.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.
 - **G-096** ⚪ 🟡 (2026-12-22) B14 D4 lượt 31: i00505 ngân châm gộp nhầm châm của mỹ phụ Tinh Tộc (ch.1533) với bộ của Hàn Lập, phân loại B11 cần rà; i00494 mộc hạp gộp nhiều hộp khác nhau; i00490 vạn năm linh dược là khái niệm chung; i00486 Huyền Thiên Linh Quả chỉ có mốc đến ch.1358 dù còn xuất hiện ở ch.1409–1678 (cân nhắc mở arc).

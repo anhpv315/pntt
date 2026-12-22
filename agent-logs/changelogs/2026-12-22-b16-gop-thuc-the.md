@@ -17,3 +17,11 @@ Xử lý phần đã rõ của G-094, G-096–G-104 theo danh sách user duyệt
 - Nếu chạy lại B3/B4 thì id có thể đổi, phải kiểm lại curate.json trước khi áp dụng.
 - Khử mốc trùng: giữ trọn bộ của id nhiều mốc nhất, chỉ thêm mốc cách > 1 chương; bỏ mốc "trước truyện" của id bị gộp. Bản gốc còn ở `data/audit/b14/result_*.json`.
 - Sao lưu: data/pntt.db.bak-b16 (gốc), -m2, -m3, -m4. Xoá được sau khi deploy ổn.
+
+## M7 — các dòng "?" (đọc mô tả theo từng lần nhắc + trích chương)
+- Gộp thêm A35–A52, C10, C13; thêm 44 phần tách (T1–T42, B11, B12); 98 mục ẩn; dòng đời 10399 → 10197 mốc.
+- A50: Ma viên = thánh giai ma thú vì cùng mục tiêu ma hạch / Chân linh chi huyệt (1546 → 1566 → 1591). A51: Ngô Cửu Chỉ = Diệp Xà là suy luận loại trừ trong Tứ đại huyết thị (314–315), truyện không nói thẳng.
+- i00305 seq 2276 là Nguyên minh đăng → i00423. i00593 seq 1920 là Vạn Niên Linh Dịch → i00056.
+- Tách: mốc dòng đời đi theo lần nhắc gần nhất. Giữ nguyên, không tách: c00374, c00392, c00538, i00265, i00276, i00648, x00177, x00191.
+- Sau `b14 load`, lệnh `split` bỏ qua phần đã tách nên mốc của chúng về lại id gốc; cần bổ sung nếu nạp lại B14.
+- Sao lưu trước M7: data/pntt.db.bak-b16-m6.
