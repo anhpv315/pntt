@@ -1,0 +1,46 @@
+{
+ "id": "i00287",
+ "related_ids": [],
+ "note": "Linh Vân Chu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1293,
+  1295,
+  1296,
+  1297,
+  1298
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Vân Chu",
+    "first_seq": 1292
+   },
+   {
+    "name": "Linh vân chu",
+    "first_seq": 1302
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1297,
+    "kind": "bi_huy",
+    "form": "bạo liệt",
+    "desc": "Linh Vân Chu trong quầng bạch mang bạo liệt hoàn toàn sau khi mọi người rời đi."
+   }
+  ]
+ }
+}

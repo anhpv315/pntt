@@ -1,0 +1,42 @@
+{
+ "id": "i00296",
+ "related_ids": [],
+ "note": "Linh Thị (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1403,
+  1404,
+  1444,
+  1522
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Thị",
+    "first_seq": 1409
+   },
+   {
+    "name": "linh thị",
+    "first_seq": 1444
+   },
+   {
+    "name": "linh thị (thị linh khôi lỗi)",
+    "first_seq": 1522
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

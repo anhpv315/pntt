@@ -1,0 +1,50 @@
+{
+ "id": "i00297",
+ "related_ids": [],
+ "note": "Huyền Thiên Quả Thật (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1469,
+  1470,
+  1471,
+  1478
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thiên Quả Thật",
+    "first_seq": 1409
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "trong tay Hàn Lập",
+     "first_seq": 1469,
+     "n": 1
+    },
+    {
+     "place": "trên trời, về lại tay",
+     "first_seq": 1470,
+     "n": 1
+    },
+    {
+     "place": "ấn ngân vàng trên cánh tay Hàn Lập",
+     "first_seq": 1478,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

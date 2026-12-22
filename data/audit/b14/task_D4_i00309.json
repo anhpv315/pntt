@@ -1,0 +1,46 @@
+{
+ "id": "i00309",
+ "related_ids": [],
+ "note": "Chi tiên (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1547,
+  1550,
+  1553,
+  1554,
+  1558,
+  1578,
+  1583,
+  1584,
+  1586,
+  1588,
+  1589,
+  1590,
+  1597,
+  1598,
+  1599,
+  1606
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chi tiên",
+    "first_seq": 1550
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}
