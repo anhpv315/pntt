@@ -1,7 +1,11 @@
 """Lớp bảo vệ PNTTWIKI (K3, G-059): ASGI middleware thuần, chạy trong 1 worker nên giữ trạng thái trong bộ nhớ.
 
 - Chặn User-Agent của crawler cào dữ liệu / huấn luyện AI và thư viện cào phổ biến (403).
-- Giới hạn tốc độ theo IP (token bucket): bucket chung cho mọi trang + bucket chặt cho đường nặng (tìm kiếm, API đồ thị).
+- Hạn mức 3 khung giây / phút / ngày (K3 đợt 2, user chốt 2026-12-23): ai dùng như người thường thì không bao giờ
+  chạm; chỉ chặn khi vượt. Giây = token bucket; phút, ngày = cửa sổ cố định theo giờ Việt Nam (ngày mới lúc 0 giờ,
+  tức giờ Tý). Đếm theo khách = IP (băm) + cookie `vid`; thêm trần chung cho cả IP (nhiều người chung IP, cookie giả).
+  Lớp `page` gồm mọi trang/API (trừ gợi ý); lớp `heavy` (tìm kiếm, dòng thời gian, dữ liệu đồ thị) đếm thêm hạn
+  mức chặt hơn; `/api/goi-y` (bắn theo từng lần gõ) chỉ giới hạn giây + trần IP. Bị chặn thì không bị trừ lượt.
 - Chống phá cache bằng cookie `doc_den`: mỗi mốc chương mới tốn ~1-2 s CPU, nên mỗi IP chỉ được dùng tối đa
   MOC_MAX mốc khác nhau trong MOC_WINDOW giây (mốc đã dùng thì vẫn xem bình thường).
 - Giới hạn số request động chạy đồng thời (máy 1 vCPU dùng chung): chờ tối đa QUEUE_WAIT giây rồi trả 503.
@@ -9,8 +13,10 @@
 
 IP lấy từ `scope['client']`: uvicorn chạy `--proxy-headers` sau Caddy, Caddy (v2) tự đặt X-Forwarded-For bằng IP
 thật và bỏ giá trị client gửi lên, nên không giả mạo được. Chạy local không qua Caddy thì IP là 127.0.0.1.
+Không giữ IP thô: mọi bảng khoá bằng `ip_hash` (blake2b, muối đổi mỗi ngày từ PNTT_SALT hoặc muối ngẫu nhiên lúc chạy).
 """
 import asyncio
+import hashlib
 import os
 import re
 import secrets
@@ -19,18 +25,32 @@ from http.cookies import SimpleCookie
 
 from . import errors
 
+
+def _lim(name, default):
+    """Hạn mức (rate/giây, burst, /phút, /ngày) đổi được bằng env, vd PNTT_LIMIT_PAGE=2,20,60,500."""
+    v = os.environ.get(name, default).split(',')
+    return float(v[0]), float(v[1]), int(v[2]), int(v[3])
+
+
 # --- tham số (đổi bằng biến môi trường khi cần, vd thử tải) ---
-RATE = float(os.environ.get('PNTT_RATE', '3'))            # request/giây mỗi IP (bucket chung)
-BURST = float(os.environ.get('PNTT_BURST', '90'))
-HEAVY_RATE = float(os.environ.get('PNTT_HEAVY_RATE', '0.5'))
-HEAVY_BURST = float(os.environ.get('PNTT_HEAVY_BURST', '20'))
+LIMITS = {
+    'page': _lim('PNTT_LIMIT_PAGE', '2,20,60,500'),
+    'heavy': _lim('PNTT_LIMIT_HEAVY', '0.5,5,15,150'),
+    'ip': _lim('PNTT_LIMIT_IP', '10,60,400,3000'),       # trần chung cả IP (mọi khách trên IP đó cộng lại)
+}
+SUGGEST_RATE, SUGGEST_BURST = 5.0, 20.0                  # /api/goi-y: chỉ giới hạn giây (theo IP)
 MOC_MAX = int(os.environ.get('PNTT_MOC_MAX', '40'))       # số mốc `doc_den` khác nhau mỗi IP trong cửa sổ
 MOC_WINDOW = 600
 CONCURRENCY = int(os.environ.get('PNTT_CONCURRENCY', '4'))
 QUEUE_WAIT = 15.0
-MAX_IPS = 50000                                           # trần bộ nhớ cho bảng theo IP
+MAX_KEYS = 50000                                          # trần bộ nhớ mỗi bảng đếm
+TZ = 7 * 3600                                             # giờ Việt Nam
+SALT = os.environ.get('PNTT_SALT', '').encode() or secrets.token_bytes(16)
+VID = 'vid'
+VID_RE = re.compile(r'^[A-Za-z0-9_-]{16,32}$')
 
-HEAVY = ('/tim', '/api/quan-he.json', '/api/cap.json', '/dong-thoi-gian')
+HEAVY = ('/tim', '/api/quan-he.json', '/dong-thoi-gian')
+SUGGEST = '/api/goi-y'
 EXEMPT = ('/static/', '/healthz', '/robots.txt', '/favicon.ico')
 
 BAD_UA = re.compile(
@@ -59,40 +79,108 @@ class _Bucket:
     def __init__(self, burst):
         self.tok, self.ts = burst, time.monotonic()
 
-    def take(self, rate, burst, now):
+    def wait(self, rate, burst, now):
+        """Giây phải chờ (0 = còn lượt); không trừ lượt."""
         self.tok = min(burst, self.tok + (now - self.ts) * rate)
         self.ts = now
-        if self.tok >= 1:
-            self.tok -= 1
-            return 0.0
-        return (1 - self.tok) / rate          # giây phải chờ
+        return 0.0 if self.tok >= 1 else (1 - self.tok) / rate
+
+
+class _Quota(_Bucket):
+    """Token bucket (giây) + đếm cửa sổ phút, ngày."""
+    __slots__ = ('m', 'mn', 'd', 'dn')
+
+    def __init__(self, burst):
+        super().__init__(burst)
+        self.m = self.d = -1
+        self.mn = self.dn = 0
+
+    def check(self, lim, now, wall):
+        """None nếu qua, không thì (lý do, mã thông báo, giây chờ). Không trừ lượt (xem take)."""
+        rate, burst, per_min, per_day = lim
+        minute, day = int(wall // 60), int(wall // 86400)
+        if self.d != day:
+            self.d, self.dn = day, 0
+        if self.m != minute:
+            self.m, self.mn = minute, 0
+        if self.dn >= per_day:
+            return 'day', 'daily_limit', 86400 - wall % 86400
+        if self.mn >= per_min:
+            return 'min', 'slow_down', 60 - wall % 60
+        w = self.wait(rate, burst, now)
+        return ('sec', 'slow_down', w) if w else None
+
+    def take(self):
+        self.tok -= 1
+        self.mn += 1
+        self.dn += 1
 
 
 class Guard:
     def __init__(self, app):
         self.app = app
-        self.gen, self.heavy = {}, {}          # ip -> _Bucket
-        self.mocs = {}                         # ip -> {mốc: lần dùng cuối}
+        self.ipq, self.vq, self.hq = {}, {}, {}   # ip_hash -> _Quota; khách (ip_hash|vid) -> _Quota (page, heavy)
+        self.sug = {}                             # ip_hash -> _Bucket (gợi ý)
+        self.mocs = {}                            # ip_hash -> {mốc: lần dùng cuối}
         self.sem = None
         self.last_sweep = time.monotonic()
-        self.stats = {'ua': 0, 'rate': 0, 'moc': 0, 'busy': 0}
+        self.stats = {'ua': 0, 'sec': 0, 'min': 0, 'day': 0, 'ip': 0, 'moc': 0, 'busy': 0}
 
     # ---------------------------------------------------------------- tiện ích
-    def _sweep(self, now):
-        if now - self.last_sweep < 60 and len(self.gen) < MAX_IPS:
+    @staticmethod
+    def wall():
+        return time.time() + TZ
+
+    @staticmethod
+    def ip_hash(ip, day):
+        """IP băm, muối đổi theo ngày (log và bảng đếm không giữ IP thô)."""
+        return hashlib.blake2b(f'{day}|{ip}'.encode(), key=SALT[:64], digest_size=8).hexdigest()
+
+    def _sweep(self, now, day):
+        big = max(len(self.ipq), len(self.vq), len(self.sug)) >= MAX_KEYS
+        if now - self.last_sweep < 60 and not big:
             return
         self.last_sweep = now
-        for tbl in (self.gen, self.heavy):
-            for ip in [ip for ip, b in tbl.items() if now - b.ts > MOC_WINDOW]:
-                del tbl[ip]
+        for tbl in (self.ipq, self.vq, self.hq):   # bỏ khách ngày cũ / đã nghỉ đủ lâu để bucket đầy lại
+            for k in [k for k, q in tbl.items() if q.d != day or (big and now - q.ts > MOC_WINDOW)]:
+                del tbl[k]
+        for k in [k for k, b in self.sug.items() if now - b.ts > 60]:
+            del self.sug[k]
         for ip in list(self.mocs):
             d = {k: t for k, t in self.mocs[ip].items() if now - t < MOC_WINDOW}
             if d:
                 self.mocs[ip] = d
             else:
                 del self.mocs[ip]
-        if len(self.gen) >= MAX_IPS:           # bị dội nhiều IP: bỏ bảng (thà nới tay còn hơn hết RAM)
-            self.gen.clear(), self.heavy.clear(), self.mocs.clear()
+        # bị dội quá nhiều khoá: bỏ bảng theo khách (thà nới tay còn hơn hết RAM), giữ trần IP
+        if len(self.vq) >= MAX_KEYS or len(self.sug) >= MAX_KEYS:
+            self.vq.clear(), self.hq.clear(), self.sug.clear(), self.mocs.clear()
+        if len(self.ipq) >= MAX_KEYS:
+            self.ipq.clear()
+
+    def _limit(self, path, ipk, vk, now, wall):
+        """None nếu cho qua (đã trừ lượt), không thì (lý do, mã thông báo, giây chờ)."""
+        if path.startswith(SUGGEST):
+            w = self.sug.setdefault(ipk, _Bucket(SUGGEST_BURST)).wait(SUGGEST_RATE, SUGGEST_BURST, now)
+            if w:
+                return 'sec', 'slow_down', w
+            self.sug[ipk].tok -= 1
+            q = [(self.ipq, ipk, 'ip')]
+        else:
+            q = [(self.ipq, ipk, 'ip'), (self.vq, vk, 'page')]
+            if path.startswith(HEAVY):
+                q.append((self.hq, vk, 'heavy'))
+        got = []
+        for tbl, k, kind in q:
+            lim = LIMITS[kind]
+            qq = tbl.get(k) or tbl.setdefault(k, _Quota(lim[1]))
+            r = qq.check(lim, now, wall)
+            if r:
+                return ('ip' if kind == 'ip' and r[0] != 'day' else r[0]), r[1], r[2]
+            got.append(qq)
+        for qq in got:
+            qq.take()
+        return None
 
     @staticmethod
     def _header(scope, name):
@@ -101,19 +189,23 @@ class Guard:
                 return v.decode('latin-1')
         return ''
 
+    def _cookie(self, scope, name):
+        raw = self._header(scope, b'cookie')
+        if name + '=' not in raw:
+            return None
+        try:
+            c = SimpleCookie(raw).get(name)
+        except Exception:
+            return None
+        return c.value if c else None
+
     def _moc(self, scope):
         """Mốc chương request này dùng: ?ch= ở /doc-den, không thì cookie doc_den."""
         if scope['path'] == '/doc-den':
             m = re.search(r'(?:^|&)ch=(\d{1,5})', scope.get('query_string', b'').decode('latin-1'))
             return m.group(1) if m else None
-        raw = self._header(scope, b'cookie')
-        if 'doc_den' not in raw:
-            return None
-        try:
-            c = SimpleCookie(raw).get('doc_den')
-        except Exception:
-            return None
-        return c.value[:6] if c else None
+        v = self._cookie(scope, 'doc_den')
+        return v[:6] if v else None
 
     async def _reply(self, scope, send, code, retry=None):
         """Trả lỗi bằng thông báo chung (web/errors.py): JSON cho /api, trang HTML nhẹ cho trình duyệt."""
@@ -138,10 +230,12 @@ class Guard:
         nonce = secrets.token_urlsafe(16)
         scope.setdefault('state', {})['nonce'] = nonce
         csp = CSP.replace('{n}', nonce).encode()
+        extra = []                                # header thêm vào phản hồi (vd Set-Cookie vid)
 
         async def send_h(msg):
             if msg['type'] == 'http.response.start':
-                msg['headers'] = list(msg.get('headers', [])) + STATIC_HEADERS + [(b'content-security-policy', csp)]
+                msg['headers'] = (list(msg.get('headers', [])) + STATIC_HEADERS
+                                  + [(b'content-security-policy', csp)] + extra)
             await send(msg)
 
         if path.startswith(EXEMPT):
@@ -152,21 +246,34 @@ class Guard:
             return await self._reply(scope, send, 'bot')
 
         ip = (scope.get('client') or ('?',))[0]
-        now = time.monotonic()
-        self._sweep(now)
-        wait = self.gen.setdefault(ip, _Bucket(BURST)).take(RATE, BURST, now)
-        if not wait and path.startswith(HEAVY):
-            wait = self.heavy.setdefault(ip, _Bucket(HEAVY_BURST)).take(HEAVY_RATE, HEAVY_BURST, now)
-        if wait:
-            self.stats['rate'] += 1
-            return await self._reply(scope, send, 'slow_down', wait)
+        now, wall = time.monotonic(), self.wall()
+        day = int(wall // 86400)
+        self._sweep(now, day)
+        ipk = self.ip_hash(ip, day)
+        vid = self._cookie(scope, VID)
+        if vid and VID_RE.match(vid):
+            vk = f'{ipk}|{vid}'
+        else:                                     # chưa có cookie (lần đầu, hoặc bot bỏ cookie): đếm chung theo IP
+            vk = f'{ipk}|-'
+            new = secrets.token_urlsafe(12)
+            sec = '; Secure' if scope.get('scheme') == 'https' else ''
+            extra.append((b'set-cookie', f'{VID}={new}; Max-Age=34560000; Path=/; HttpOnly; SameSite=Lax{sec}'.encode()))
+        scope['state']['ip_hash'], scope['state']['vid'] = ipk, vk.split('|')[1]
+
+        hit = self._limit(path, ipk, vk, now, wall)
+        if hit:
+            reason, code, wait = hit
+            self.stats[reason] += 1
+            scope['state']['blocked'] = reason
+            return await self._reply(scope, send, code, wait)
 
         moc = self._moc(scope)
         if moc:
-            used = self.mocs.setdefault(ip, {})
+            used = self.mocs.setdefault(ipk, {})
             if moc not in used and sum(1 for t in used.values() if now - t < MOC_WINDOW) >= MOC_MAX:
                 self.stats['moc'] += 1
                 oldest = min(used.values())
+                scope['state']['blocked'] = 'moc'
                 return await self._reply(scope, send, 'slow_down', MOC_WINDOW - (now - oldest))
             used[moc] = now
 
@@ -176,6 +283,7 @@ class Guard:
             await asyncio.wait_for(self.sem.acquire(), QUEUE_WAIT)
         except asyncio.TimeoutError:
             self.stats['busy'] += 1
+            scope['state']['blocked'] = 'busy'
             return await self._reply(scope, send, 'busy', 5)
         try:
             await self.app(scope, receive, send_h)
