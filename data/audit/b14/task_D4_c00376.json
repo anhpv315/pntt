@@ -1,0 +1,42 @@
+{
+ "id": "c00376",
+ "related_ids": [],
+ "note": "Hàn Thiên Nhai (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  182
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Thiên Nhai",
+    "first_seq": 182
+   },
+   {
+    "name": "mỹ nam tử áo xanh",
+    "first_seq": 182
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 182,
+    "value": "Hóa đao ổ"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

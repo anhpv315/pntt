@@ -1,0 +1,40 @@
+{
+ "id": "c00365",
+ "related_ids": [],
+ "note": "Mã Không Thiên (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Mã Không Thiên",
+    "first_seq": 103
+   },
+   {
+    "name": "Mã thúc",
+    "first_seq": 103
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 107,
+    "value": "tách khỏi Kinh Giao hội"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

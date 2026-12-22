@@ -122,6 +122,7 @@
   - Lượt D4 13: nghi trùng i00280 ~ x00052 (Cửu Khúc Linh Sâm/Tham, cả x00305, x00306, x00329, x00789); i00261 Khôi Lỗi ~ i00060. Gộp nhầm/tên chung: i00261, i00262 (lông linh vũ khác nhau), i00265 (Ma Long Nhận gốc + bản phỏng chế), i00276 (đôi đỉnh), i00279. Alias i00275 "Băng Linh Hoa".
   - Lượt D4 14: nghi trùng i00293 ~ i00007 (linh thú trạc/Hoàn), i00294 ~ i02833 (Kim Hồ Lô). Gộp nhầm/tên chung: i00286, i00289, i00294 (3 hồ lô), i00299, i00300, i00301, i00305 (Nguyên hồn đăng nên tách), i00306, i00307. i00309 Chi tiên còn xuất hiện sau seq 1687 (1784–2298) chưa ghi.
   - Lượt D4 15: nghi trùng Phệ Linh chân hỏa i00321 = i00312 = i00039 (và i02996, t00022, t00204, t01138, x00006); Hỗn Nguyên Xích i00324 ~ i00568, i00590, i02520. Gộp nhầm: i00310, i00311 (nên tách/ẩn), i00315, i00326, i00319. Conf low: i00317 ch.1699, i00322 ch.2424, i00311 ch.1672/2364/2392. i00312 còn xuất hiện sau seq 1687 chưa ghi.
+  - Lượt D4 16: c00379 Tiểu Hắc gộp nhầm (ch.219 là tráng hán tiệm luyện khí, cần tách); c00374 "Đinh lão" ch.353/548 nghi người khác. Alias c00366 "Độc Bá"/"Độc phách" sơn trang.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

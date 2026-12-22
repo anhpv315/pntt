@@ -1,0 +1,34 @@
+{
+ "id": "c00374",
+ "related_ids": [],
+ "note": "Đinh lão (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  162,
+  163
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đinh lão",
+    "first_seq": 162
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

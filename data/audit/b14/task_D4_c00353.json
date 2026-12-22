@@ -1,0 +1,34 @@
+{
+ "id": "c00353",
+ "related_ids": [],
+ "note": "Vương đại bàn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  15,
+  16
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vương đại bàn",
+    "first_seq": 15
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

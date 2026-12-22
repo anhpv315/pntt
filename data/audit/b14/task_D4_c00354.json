@@ -1,0 +1,65 @@
+{
+ "id": "c00354",
+ "related_ids": [],
+ "note": "Kim Đông Bảo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  1,
+  866
+ ],
+ "summary_mentions": [
+  16,
+  17,
+  18
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Đông Bảo",
+    "first_seq": 16
+   },
+   {
+    "name": "tiểu toán bàn",
+    "first_seq": 16
+   },
+   {
+    "name": "vạn sự thông",
+    "first_seq": 16
+   },
+   {
+    "name": "Vạn Sự Thông",
+    "first_seq": 589
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

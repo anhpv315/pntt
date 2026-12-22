@@ -1,0 +1,48 @@
+{
+ "id": "c00362",
+ "related_ids": [],
+ "note": "Vương thị (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  107,
+  109,
+  110,
+  114
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ nương",
+    "first_seq": 103
+   },
+   {
+    "name": "Ngũ phu nhân",
+    "first_seq": 103
+   },
+   {
+    "name": "Vương thị",
+    "first_seq": 103
+   },
+   {
+    "name": "Ngũ muội",
+    "first_seq": 109
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

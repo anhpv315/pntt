@@ -1,0 +1,44 @@
+{
+ "id": "c00385",
+ "related_ids": [],
+ "note": "Huyền Dạ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  219,
+  239,
+  253,
+  254
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Dạ",
+    "first_seq": 252
+   },
+   {
+    "name": "nho sinh",
+    "first_seq": 252
+   },
+   {
+    "name": "Bách mật vô lậu",
+    "first_seq": 254
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

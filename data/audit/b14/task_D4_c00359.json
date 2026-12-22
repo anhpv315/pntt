@@ -1,0 +1,56 @@
+{
+ "id": "c00359",
+ "related_ids": [],
+ "note": "Vương Tuyệt Sở (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  42,
+  79,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  88,
+  95,
+  96,
+  97
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vương Tuyệt Sở",
+    "first_seq": 79
+   },
+   {
+    "name": "Vương môn chủ",
+    "first_seq": 79
+   },
+   {
+    "name": "Vương đại môn chủ",
+    "first_seq": 79
+   },
+   {
+    "name": "Vương Môn chủ",
+    "first_seq": 89
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

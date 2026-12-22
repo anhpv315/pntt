@@ -1,0 +1,49 @@
+{
+ "id": "c00360",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 1,
+   "title": "Con cả nhà họ Hàn ở thôn núi",
+   "desc": "Đại ca của Hàn Lập, con nhà nông nghèo ở thôn nhỏ; trong nhà bảy miệng ăn, dưới có các em là Hàn Chú, một em gái lớn, Hàn Lập, tiểu muội.",
+   "place": "",
+   "quote": "Gia đình Hàn Lập có bảy miệng ăn, trên hắn có hai vị huynh trưởng, một tỷ tỷ",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": true,
+   "at": null,
+   "reveal": 1,
+   "title": "Vào thành học nghề thợ rèn",
+   "desc": "Được tam thúc giới thiệu theo một lão thợ rèn trong thành học nghề, mỗi tháng có thu nhập, là niềm kiêu hãnh của cả nhà.",
+   "place": "",
+   "quote": "Đại ca của hắn được đi theo một lão thợ rèn trong thành để học việc cũng là do vị tam thúc này giới thiệu",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 98,
+   "reveal": 98,
+   "title": "Dự lễ tiểu muội xuất giá",
+   "desc": "Khi Hàn Lập lén về thôn, thấy Hàn Thiết (Hắc đại ca) trong đám đưa dâu tiểu muội, bên cạnh có người phụ nữ có lẽ là đại tẩu.",
+   "place": "Thôn quê Hàn Lập",
+   "quote": "Bên này là Hắc đại ca, là đại ca Hàn Thiết, người phụ nữ bên cạnh hắn, có lẽ là đại tẩu!",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 640,
+   "reveal": 640,
+   "title": "Đã mất, linh vị trong Hàn gia từ",
+   "desc": "Nhiều năm sau, Hàn Lập thấy linh vị ghi tên Hàn Thiết cạnh Hàn Chú trong từ đường họ Hàn.",
+   "place": "Hàn gia từ",
+   "quote": "“Hàn Chú, Hàn Thiết, Hàn Thiên Sinh…”",
+   "conf": "med"
+  }
+ ]
+}

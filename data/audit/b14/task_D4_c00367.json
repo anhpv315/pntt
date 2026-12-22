@@ -1,0 +1,48 @@
+{
+ "id": "c00367",
+ "related_ids": [],
+ "note": "Vạn Tiểu Sơn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  125,
+  126,
+  127,
+  128
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Tiểu Sơn",
+    "first_seq": 125
+   },
+   {
+    "name": "thiếu niên bạch y",
+    "first_seq": 125
+   },
+   {
+    "name": "Tiểu Sơn",
+    "first_seq": 126
+   },
+   {
+    "name": "thiếu niên áo trắng",
+    "first_seq": 126
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

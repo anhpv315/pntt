@@ -1,0 +1,42 @@
+{
+ "id": "c00361",
+ "related_ids": [],
+ "note": "Lưu thị (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  109,
+  113
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lưu thị",
+    "first_seq": 103
+   },
+   {
+    "name": "Tam phu nhân",
+    "first_seq": 103
+   },
+   {
+    "name": "Tam tỷ",
+    "first_seq": 109
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

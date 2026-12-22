@@ -1,0 +1,37 @@
+{
+ "id": "c00363",
+ "related_ids": [],
+ "note": "Yến Ca (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  113
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Yến Ca",
+    "first_seq": 103
+   },
+   {
+    "name": "Yến sư huynh",
+    "first_seq": 113
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}
