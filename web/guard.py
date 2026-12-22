@@ -262,6 +262,9 @@ class Guard:
             rec['blk'] = st['blocked']
         if st.get('cache'):
             rec['c'] = st['cache']
+        dd = self._cookie(scope, 'doc_den')
+        if dd and dd[:5].isdigit():               # mốc "đã đọc đến" (K4: phân bố tiến độ đọc)
+            rec['dd'] = int(dd[:5])
         try:
             alog.info(json.dumps(rec, ensure_ascii=False, separators=(',', ':')))
         except Exception:

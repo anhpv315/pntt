@@ -4,12 +4,12 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: K3 đợt 2: bắt lỗi → giới hạn giây/phút/ngày → cache+ETag → log → giả lập (không deploy)
-state: DONE
-stopped_at: Xong K3 đợt 2 ở local: bắt lỗi, hạn mức giây/phút/ngày, cache+ETag, log+log_report, giả lập 0 FAIL; chưa deploy (user dặn)
-next: -
+task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
+state: IN_PROGRESS
+stopped_at: Xong chặng 0 (trường dd trong log)
+next: Chặng 1: /healthz kiểm sâu (truy vấn DB, trả ms)
 blocker: -
-changelog: agent-logs/changelogs/2026-12-23-k3-dot2.md
+changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
 <!-- STATUS:END -->
 
 ### ✅ 2026-12-23 — K3 đợt 2 (không deploy, thứ tự 3→1→2→4→5)
