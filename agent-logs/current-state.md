@@ -9,8 +9,13 @@ state: IN_PROGRESS
 stopped_at: B14 xong D4 lượt 30 (711 đối tượng), DB local 9510 mốc, 0 lỗi, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
 next: Tiếp B14 D4 lượt 31 (còn 223 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
 blocker: B14: -; K1: chờ user duyệt bản premium
-changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
+changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-22 — 2026-12-22 — Dòng đời B14: D4 (711/934)
+- Lượt 30 đã nạp + commit a074031; DB local 9510 mốc, 0 lỗi, chưa deploy.
+- Còn 223: run_batches.py b14 D4 --dry --per 3 --limit 24, rồi --post.
+- Trước khi lên wiki cần xử lý trùng/gộp nhầm (G-094).
 
 ### ✅ 2026-12-22 — Gộp nhánh web-wiki từ remote
 - Merge ab747bc (K1 logo) vào bản local (B14 D3 + tối ưu token); chỉ xung đột khối STATUS, đã giữ thông tin cả hai việc
