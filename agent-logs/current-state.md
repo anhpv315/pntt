@@ -5,20 +5,20 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: K3 đợt 2: bắt lỗi → giới hạn giây/phút/ngày → cache+ETag → log → giả lập (không deploy)
-state: IN_PROGRESS
-stopped_at: Xong chặng 3, 1, 2, 4 (bắt lỗi; hạn mức; cache+ETag; log + log_report)
-next: Chặng 5: tools/k3_sim.py giả lập vượt ngưỡng ở local (không deploy), rồi đóng K3 đợt 2
+state: DONE
+stopped_at: Xong K3 đợt 2 ở local: bắt lỗi, hạn mức giây/phút/ngày, cache+ETag, log+log_report, giả lập 0 FAIL; chưa deploy (user dặn)
+next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-k3-dot2.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-23 — K3 đợt 2 (không deploy, thứ tự 3→1→2→4→5)
+### ✅ 2026-12-23 — K3 đợt 2 (không deploy, thứ tự 3→1→2→4→5)
 - [x] 3 bắt lỗi: web/errors.py (MSG), handler 404/405/422/500 trong app, guard 403/429/503, Caddy 502/504; test TestClient OK
 - [x] 1 giới hạn giây/phút/ngày (guard LIMITS page/heavy/ip, cookie vid, ip_hash)
 - [x] 2 cache 1 ngày + ETag (web/cache.py, 304 trước render, 304 không CSP)
 - [x] 4 log JSON 1 dòng/request (guard, IP băm) + tools/log_report.py; uvicorn --no-access-log
-- [ ] 5 giả lập local
-- Test: .venv/bin/python + TestClient (đã cài httpx); port 8000 đang có server khác chạy, không mở thêm
+- [x] 5 giả lập tools/k3_sim.py: 14 kịch bản + 5 kiểm tra app thật, 0 FAIL
+- Test: .venv/bin/python + TestClient (đã cài httpx); port 8000 đang có server chạy code cũ (khởi động lại để thấy thay đổi); deploy: deploy/deploy.sh khi user cho phép
 
 ### ✅ 2026-12-23 — G-036 khối chương trùng (deploy bỏ qua, lên prod cùng lần deploy kế tiếp)
 - DB local: event #2246/#2247 end_seq 1808→1807; xoá plot_thread #1627 (lô 1864-1869 lọt lọc vì không ghi chương).
