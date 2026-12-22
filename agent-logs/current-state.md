@@ -4,20 +4,20 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Dòng đời B14 xong (D1–D4); còn K1 logo PNTTWIKI bản premium và xử lý thực thể trùng trước khi deploy
+task: Dòng đời B14 xong (D1–D4), K1 logo đã chốt và gắn web; còn xử lý thực thể trùng và deploy
 state: IN_PROGRESS
-stopped_at: B14 D4 934/934, DB local 10790 mốc, 0 lỗi, chưa deploy; K1 SVG đã xuất vẫn là bản cũ
+stopped_at: B14 934/934 (DB local 10790 mốc) và K1 logo đều chưa deploy; web/static/site.css, web/templates/base.html còn sửa chưa commit (không thuộc phiên B14)
 next: Chờ user chốt: gộp thực thể trùng/gộp nhầm (G-094, G-096–G-104) trước hay deploy luôn
-blocker: B14: chờ user chốt gộp/deploy; K1: chờ user duyệt bản premium
+blocker: Chờ user chốt gộp thực thể/deploy
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
 
-### ✅ 2026-12-22 — 2026-12-22 — K1 logo PNTTWIKI gắn web
+### ✅ 2026-12-22 — K1 logo PNTTWIKI gắn web
 - Chốt chữ phương án A + logo full ở header; favicon bản thu nhỏ; chưa deploy
 - Bản nháp: design/k1-logo/drafts/k1-logo-ban-nhap.pdf (tạo lại: export_pdf.py); chi tiết: changelog 2026-12-21-k1-logo.md
 - Chạy local: ~/.venvs/pntt/bin/python -m uvicorn web.app:app --port 8000
 
-### 🚧 2026-12-22 — 2026-12-22 — Dòng đời B14: D4 xong (934/934)
+### ✅ 2026-12-22 — Dòng đời B14 xong toàn bộ (D4 934/934)
 - Lượt 39 đã nạp; DB local 10790 mốc, bỏ 0 mốc low; G-104.
 - Lượt 38 đã nạp; DB local 10598 mốc, bỏ 1 mốc low; G-103.
 - Lượt 37 đã nạp; DB local 10441 mốc, bỏ 2 mốc low; G-102.
@@ -27,8 +27,8 @@ changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 - Lượt 33 (i00533–i00557) đã nạp; DB local 9930 mốc, bỏ 1 mốc low; G-098.
 - Lượt 32 (i00509–i00532) đã nạp; DB local 9779 mốc, bỏ 4 mốc low; G-097.
 - Lượt 31 (i00484–i00508) đã nạp; DB local 9649 mốc, 0 lỗi, chưa deploy; bỏ 1 mốc low i00501 ch.1606; vấn đề: G-096.
-- Còn 0: run_batches.py b14 D4 --dry --per 3 --limit 24, rồi --post.
-- Trước khi lên wiki cần xử lý trùng/gộp nhầm (G-094).
+- DB local 10790 mốc / 1267 đối tượng, lỗi 0, chưa deploy; lượt 39 commit `4641051`. Một số đối tượng thiếu mốc do giới hạn arc (xem gaps).
+- Đề xuất, chờ user chốt: gộp/tách thực thể trùng (G-094, G-096–G-104) bằng phiên mới (Opus) trước khi deploy.
 
 ### ✅ 2026-12-22 — Gộp nhánh web-wiki từ remote
 - Merge ab747bc (K1 logo) vào bản local (B14 D3 + tối ưu token); chỉ xung đột khối STATUS, đã giữ thông tin cả hai việc
