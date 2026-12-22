@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Hai việc song song: Dòng đời B14 (D1 40, D2 95 xong; D3 224/232; D4 0/934) và K1 logo PNTTWIKI bản premium
+task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 15/934) và K1 logo PNTTWIKI bản premium
 state: IN_PROGRESS
-stopped_at: B14 dừng sau lượt D3 10, còn 8 bảo vật, DB local 4947 mốc, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
-next: Gõ 'tiếp tục': chạy 8 bảo vật D3 còn lại rồi D4 (run_batches --dry/--post); K1: khi user duyệt thì xuất lại SVG từ build_logo.py, gắn web
+stopped_at: B14 xong D4 lượt 1 (15), DB local 5144 mốc, 0 lỗi, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
+next: Gõ 'tiếp tục': chạy tiếp D4 (run_batches b14 D4 --dry/--post, 24 đối tượng/lượt); K1: khi user duyệt thì xuất lại SVG, gắn web
 blocker: B14: -; K1: chờ user duyệt bản premium
 changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
 <!-- STATUS:END -->

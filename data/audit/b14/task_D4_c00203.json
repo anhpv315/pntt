@@ -1,0 +1,83 @@
+{
+ "id": "c00203",
+ "related_ids": [],
+ "note": "Anh Lộ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  586,
+  612,
+  616,
+  617,
+  647,
+  667,
+  671,
+  672,
+  673,
+  674,
+  675,
+  678,
+  680,
+  683,
+  684,
+  686,
+  707,
+  709,
+  710,
+  711,
+  718,
+  740,
+  742,
+  756,
+  772,
+  773,
+  774,
+  792,
+  798,
+  817,
+  830,
+  831,
+  845,
+  846,
+  848,
+  849,
+  853,
+  858,
+  859
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Anh Lộ",
+    "first_seq": 845
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 845
+   },
+   {
+    "name": "tộc trưởng",
+    "first_seq": 845
+   },
+   {
+    "name": "tộc trưởng Thương Lộ bộ",
+    "first_seq": 846
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

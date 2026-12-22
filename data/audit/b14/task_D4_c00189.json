@@ -1,0 +1,78 @@
+{
+ "id": "c00189",
+ "related_ids": [],
+ "note": "Vũ Huyễn (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  156,
+  157,
+  164,
+  165,
+  166,
+  168,
+  240,
+  241,
+  243,
+  308,
+  309,
+  310,
+  312,
+  327
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vũ Huyễn",
+    "first_seq": 240
+   },
+   {
+    "name": "Thất sư huynh",
+    "first_seq": 241
+   },
+   {
+    "name": "Lục sư huynh",
+    "first_seq": 308
+   },
+   {
+    "name": "Vũ Huyền",
+    "first_seq": 308
+   },
+   {
+    "name": "Vũ sư đệ",
+    "first_seq": 308
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 309
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "bị phái đi làm việc trong môn phái",
+     "first_seq": 243,
+     "n": 1
+    },
+    {
+     "place": "khách điếm Việt Kinh",
+     "first_seq": 310,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

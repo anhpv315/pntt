@@ -1,0 +1,76 @@
+{
+ "id": "c00192",
+ "related_ids": [],
+ "note": "Chung Vệ Nương (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  308,
+  310,
+  320,
+  324,
+  325
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chung Vệ Nương",
+    "first_seq": 308
+   },
+   {
+    "name": "Chung sư tỷ",
+    "first_seq": 308
+   },
+   {
+    "name": "Thất sư muội",
+    "first_seq": 308
+   },
+   {
+    "name": "Thất sư tỷ",
+    "first_seq": 308
+   },
+   {
+    "name": "Chung sư muội",
+    "first_seq": 320
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Nam Ô thành",
+     "first_seq": 310,
+     "n": 1
+    },
+    {
+     "place": "tẩm cung Hoàng đế Việt Quốc",
+     "first_seq": 313,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

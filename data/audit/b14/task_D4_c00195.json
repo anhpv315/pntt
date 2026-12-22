@@ -1,0 +1,39 @@
+{
+ "id": "c00195",
+ "related_ids": [],
+ "note": "Cực Huyễn (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  419,
+  421,
+  425
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cực Huyễn",
+    "first_seq": 419
+   },
+   {
+    "name": "nghịch đồ",
+    "first_seq": 476
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "c00202",
+ "related_ids": [],
+ "note": "Kim lão quái (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  582,
+  1358
+ ],
+ "summary_mentions": [
+  831,
+  832,
+  834,
+  835,
+  1282,
+  1283,
+  1284
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Võ Hoàn",
+    "first_seq": 829
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 829
+   },
+   {
+    "name": "Kim lão quái",
+    "first_seq": 829
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 829
+   },
+   {
+    "name": "đại trưởng lão Cổ Kiếm Môn",
+    "first_seq": 829
+   },
+   {
+    "name": "Cầu phát lão giả",
+    "first_seq": 834
+   },
+   {
+    "name": "Khương lão",
+    "first_seq": 834
+   },
+   {
+    "name": "Đại trưởng lão Cổ Kiếm Môn",
+    "first_seq": 834
+   },
+   {
+    "name": "Kim sắc đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Kim đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Tiểu đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Tổ phụ",
+    "first_seq": 1282
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1131
+   },
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1283
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "c00197",
+ "related_ids": [],
+ "note": "Đỗ Đông (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  585,
+  586,
+  604,
+  607,
+  609,
+  611,
+  613,
+  614,
+  615,
+  617,
+  628,
+  630,
+  633,
+  639,
+  640,
+  641,
+  708,
+  713,
+  714,
+  715,
+  716
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "gã râu quai nón",
+    "first_seq": 586
+   },
+   {
+    "name": "Đỗ Đông",
+    "first_seq": 586
+   },
+   {
+    "name": "đại hán râu quai nón",
+    "first_seq": 586
+   },
+   {
+    "name": "Đỗ sư huynh",
+    "first_seq": 604
+   },
+   {
+    "name": "đại hán",
+    "first_seq": 604
+   },
+   {
+    "name": "cự hán",
+    "first_seq": 612
+   },
+   {
+    "name": "Đỗ sư điệt",
+    "first_seq": 612
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 615
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 585,
+    "value": "ngoại sự đệ tử Thiên Tuyền Phong"
+   },
+   {
+    "seq": 586,
+    "value": "đệ tử dưới trướng bạch phát lão giả (sư huynh chế phù), Thiên Tuyền Phong"
+   },
+   {
+    "seq": 604,
+    "value": "được Tương sư bá bồi dưỡng về chế phù"
+   },
+   {
+    "seq": 614,
+    "value": "Thiên Huyễn Tông (đệ tử đích truyền, nội gián)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

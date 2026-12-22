@@ -1,0 +1,66 @@
+{
+ "id": "c00185",
+ "related_ids": [],
+ "note": "Chu Nho (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  80,
+  81,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  140
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chu Nho",
+    "first_seq": 80
+   },
+   {
+    "name": "Kim Quang thượng nhân",
+    "first_seq": 80
+   },
+   {
+    "name": "Kim quang thượng nhân",
+    "first_seq": 80
+   },
+   {
+    "name": "Trương tiên sư",
+    "first_seq": 80
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 81,
+    "value": "được Cổ Thiên Long thuê làm chỗ dựa"
+   },
+   {
+    "seq": 91,
+    "value": "Diệp gia ở Tần Diệp lĩnh (tự xưng)"
+   },
+   {
+    "seq": 92,
+    "value": "Dã Lang bang (trấn sơn)"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

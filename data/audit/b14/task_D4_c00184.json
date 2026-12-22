@@ -1,0 +1,59 @@
+{
+ "id": "c00184",
+ "related_ids": [],
+ "note": "Trương Tụ Nhi (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  13,
+  72,
+  85,
+  86
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trương Tụ Nhi",
+    "first_seq": 69
+   },
+   {
+    "name": "Trương cô nương",
+    "first_seq": 69
+   },
+   {
+    "name": "Tụ Nhi",
+    "first_seq": 69
+   },
+   {
+    "name": "Tụ nhi",
+    "first_seq": 79
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 86,
+    "value": "đệ tử hạch tâm của Thất tuyệt đường"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [
+    {
+     "place": "Lạc Nhật Phong",
+     "first_seq": 79,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

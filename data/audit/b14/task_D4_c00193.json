@@ -1,0 +1,62 @@
+{
+ "id": "c00193",
+ "related_ids": [],
+ "note": "Anh Trữ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  332,
+  709
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Anh Trữ",
+    "first_seq": 331
+   },
+   {
+    "name": "kỳ nữ Anh Trữ",
+    "first_seq": 643
+   },
+   {
+    "name": "Anh Ninh",
+    "first_seq": 708
+   },
+   {
+    "name": "Lý Anh Ninh",
+    "first_seq": 708
+   },
+   {
+    "name": "Lý cô nương",
+    "first_seq": 708
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

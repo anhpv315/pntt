@@ -1,0 +1,40 @@
+{
+ "id": "c00190",
+ "related_ids": [],
+ "note": "Tuyên Nhạc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  260,
+  264,
+  265,
+  266
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tuyên Nhạc",
+    "first_seq": 260
+   },
+   {
+    "name": "Tuyên sư huynh",
+    "first_seq": 260
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

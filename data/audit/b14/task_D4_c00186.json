@@ -1,0 +1,59 @@
+{
+ "id": "c00186",
+ "related_ids": [],
+ "note": "Ngô Cửu Chỉ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  1,
+  345
+ ],
+ "summary_mentions": [
+  132,
+  133,
+  315
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngô Cửu Chỉ",
+    "first_seq": 131
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 132
+   },
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 315
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 134,
+    "value": "nhóm tán tu của Tùng Văn đạo sĩ"
+   },
+   {
+    "seq": 315,
+    "value": "phe Huyết thị Hắc Sát giáo"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

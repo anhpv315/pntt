@@ -1,0 +1,43 @@
+{
+ "id": "c00196",
+ "related_ids": [],
+ "note": "Tôn Hỏa (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  611,
+  661,
+  662
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tôn Hỏa",
+    "first_seq": 584
+   },
+   {
+    "name": "Tôn sư đệ",
+    "first_seq": 584
+   },
+   {
+    "name": "Tôn Hoả",
+    "first_seq": 614
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

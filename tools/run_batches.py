@@ -33,6 +33,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 ENV = {**os.environ, 'PYTHONUTF8': '1', 'PYTHONIOENCODING': 'utf-8'}
+PY = 'python' if shutil.which('python') else 'python3'  # tên lệnh in trong prompt (máy Linux chỉ có python3)
 LIMIT_RE = re.compile(r'usage limit|hit your limit|rate.?limit|limit reached|limit.*resets|overloaded', re.I)
 
 WORKER_SYS = (
@@ -51,7 +52,7 @@ REPORT_FMT = (
 
 # ---------- job: b14 ----------
 def b14_units(a):
-    gen = ['python', 'tools/pha2_b14_life.py', 'tier', a.tier] + ([str(a.limit)] if a.limit else [])
+    gen = [sys.executable, 'tools/pha2_b14_life.py', 'tier', a.tier] + ([str(a.limit)] if a.limit else [])
     if True:  # sinh task (idempotent) cả khi --dry để chế độ trong phiên dùng được
         subprocess.run(gen, env=ENV, check=True, capture_output=True)
     out = []
@@ -72,7 +73,7 @@ def b14_prompt(a, units):
         f"{outs} (đúng schema trong hướng dẫn, `id` lấy từ task).\n\n"
         "Khác biệt môi trường so với hướng dẫn: thư mục gốc là thư mục hiện tại (không phải /Users/...). Dùng Grep/Read "
         "để đọc `data/chapters/NNNN.txt`. Mọi `quote` phải nguyên văn từ chương `reveal`.\n"
-        f"Sau khi ghi xong, tự kiểm từng file: `python tools/check_b14.py result_{a.tier}_<id>` và sửa đến khi bad=0.\n"
+        f"Sau khi ghi xong, tự kiểm từng file: `{PY} tools/check_b14.py result_{a.tier}_<id>` và sửa đến khi bad=0.\n"
         "Không dùng script để tự sinh nội dung mốc.\n\n"
         f"{REPORT_FMT}\nCOUNTS ghi số mốc mỗi đối tượng; ISSUES ghi mốc conf low, đối tượng để rỗng (lý do), điểm không tìm được."
     ), ids
@@ -80,14 +81,14 @@ def b14_prompt(a, units):
 
 def b14_post(a, ran):
     msgs = []
-    r = subprocess.run(['python', 'tools/check_b14.py', f'result_{a.tier}_*'], env=ENV, capture_output=True,
+    r = subprocess.run([sys.executable, 'tools/check_b14.py', f'result_{a.tier}_*'], env=ENV, capture_output=True,
                        text=True, encoding='utf-8')
     lines = r.stdout.strip().splitlines()
     msgs.append('check_b14: ' + (lines[-1] if lines else r.stderr[-300:]))
     msgs += ['  ' + l for l in lines if not re.match(r'^\S+\.json \d+$', l) and not l.startswith('total')][:10]
     bad = re.search(r'bad (\d+)', lines[-1] if lines else '')
     if a.load and bad and bad.group(1) == '0' and ran:
-        r = subprocess.run(['python', 'tools/pha2_b14_life.py', 'load'], env=ENV, capture_output=True, text=True,
+        r = subprocess.run([sys.executable, 'tools/pha2_b14_life.py', 'load'], env=ENV, capture_output=True, text=True,
                            encoding='utf-8')
         out = re.sub(r"\{[^{}]*\}", "", ' | '.join((r.stdout + r.stderr).strip().splitlines()[-4:]))
         msgs.append('load: ' + re.sub(r'\s+', ' ', out)[:400])
@@ -118,7 +119,7 @@ def extract_prompt(a, units):
 def extract_post(a, ran):
     if not ran:
         return []
-    r = subprocess.run(['python', 'tools/check_extract.py', *ran], env=ENV, capture_output=True, text=True,
+    r = subprocess.run([sys.executable, 'tools/check_extract.py', *ran], env=ENV, capture_output=True, text=True,
                        encoding='utf-8')
     return ['check_extract: ' + ' | '.join((r.stdout + r.stderr).strip().splitlines()[-6:])]
 

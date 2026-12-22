@@ -1,0 +1,114 @@
+{
+ "id": "c00194",
+ "related_ids": [],
+ "note": "Âu Dương (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  346,
+  1358
+ ],
+ "summary_mentions": [
+  371,
+  399,
+  491,
+  612,
+  614,
+  617,
+  618,
+  639,
+  640,
+  645,
+  770,
+  792,
+  794,
+  795,
+  801,
+  802,
+  803,
+  804,
+  888,
+  895,
+  908,
+  969,
+  970,
+  997,
+  1004,
+  1005,
+  1048,
+  1049,
+  1050,
+  1054,
+  1061,
+  1062,
+  1063,
+  1183,
+  1216,
+  1327
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Âu Dương",
+    "first_seq": 371
+   },
+   {
+    "name": "Âu Dương đạo hữu",
+    "first_seq": 371
+   },
+   {
+    "name": "thanh sam nhân",
+    "first_seq": 1049
+   },
+   {
+    "name": "thanh sam trung niên nhân",
+    "first_seq": 1049
+   },
+   {
+    "name": "Âu Dương sư đệ",
+    "first_seq": 1049
+   },
+   {
+    "name": "thanh sam trung niên",
+    "first_seq": 1054
+   },
+   {
+    "name": "nho sinh",
+    "first_seq": 1327
+   },
+   {
+    "name": "Âu Dương huynh",
+    "first_seq": 1327
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}
