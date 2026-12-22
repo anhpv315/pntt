@@ -170,12 +170,17 @@ def suggest(request: Request, q: str = '', loai: str = ''):
     return JSONResponse(db.suggest(q, n, loai), headers={'Cache-Control': 'no-store'})
 
 
+def ref_url(i):
+    """Trang của id (id gộp có thể đổi loại: sinh vật -> nhân vật và ngược lại, B16 cross)."""
+    return f"/{'nhan-vat' if i[0] == 'c' else 'thuc-the'}/{i}"
+
+
 @app.get('/nhan-vat/{cid}', response_class=HTMLResponse)
 def character(request: Request, cid: str, sk: str = '1'):
     _, L = progress(request)
     d = db.character(cid, L, int_arg(sk))
     if not d and cid in db.char_redirects():                    # id cũ của nhân vật đã gộp
-        return RedirectResponse(f'/nhan-vat/{db.char_redirects()[cid]}', status_code=301)
+        return RedirectResponse(ref_url(db.char_redirects()[cid]), status_code=301)
     if not d or d.get('locked'):
         return gone(request, d, d['name'] if d else '')
     return page(request, 'char.html', **d)
@@ -206,7 +211,7 @@ def entity(request: Request, eid: str):
     _, L = progress(request)
     d = db.entity(eid, L)
     if not d and eid in db.ent_redirects():                     # id cũ của thực thể đã gộp
-        return RedirectResponse(f'/thuc-the/{db.ent_redirects()[eid]}', status_code=301)
+        return RedirectResponse(ref_url(db.ent_redirects()[eid]), status_code=301)
     if not d or d.get('locked'):
         return gone(request, d, d['name'] if d else '')
     return page(request, 'ent.html', **d)

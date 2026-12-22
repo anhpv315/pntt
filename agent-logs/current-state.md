@@ -6,8 +6,8 @@ updated: 2026-12-22
 branch: web-wiki
 task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
 state: IN_PROGRESS
-stopped_at: M3 xong: 34 nhóm đã gộp, dòng đời 10790 -> 10470 mốc; DB local, chưa deploy
-next: M4 gộp khác loại (mục C, trừ C10, C13): điền cross trong data/audit/curate.json, sửa redirect chéo ở web/app.py
+stopped_at: M4 xong (dòng đời 10399 mốc); web/app.py redirect chéo đã sửa
+next: M5 cờ hidden cho mục D: curate.json hidden + web/db.py (idx tìm kiếm, entities_list)
 blocker: -
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
@@ -19,7 +19,7 @@ Cách làm: script hậu xử lý `tools/pha2_b16_curate.py` + `data/audit/curat
 - [x] M1 viết script, chạy thử trên bản sao (gộp cùng loại)
 - [x] M2 áp dụng B1–B8 (tách rõ chỗ cắt), trước khi gộp
 - [x] M3 áp dụng A ✓ (34 nhóm), khử mốc dòng đời trùng
-- [ ] M4 áp dụng C (khác loại, trừ C10, C13)
+- [x] M4 áp dụng C (khác loại, trừ C10, C13)
 - [ ] M5 cờ ẩn D + web bỏ khỏi danh sách/tìm kiếm
 - [ ] M6 kiểm tra web local, đóng gaps, commit
 - [ ] M7 (đợt sau) đọc chương cho các dòng "?"
