@@ -5,18 +5,18 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: G-036: dọn dữ liệu khối chương trùng 1808-1870
-state: IN_PROGRESS
-stopped_at: Đã sửa DB local + B5, B6 không lỗi; chưa deploy DB (bị chặn quyền)
-next: Chạy deploy/deploy.sh rồi đóng G-036; sau đó K3 đợt 2 thứ tự 3→1→2→4→5
-blocker: User cho phép deploy
+state: DONE
+stopped_at: Xong: DB local sạch khối trùng, B5 sửa, G-036 đóng; deploy bỏ qua, DB lên prod cùng lần deploy kế tiếp
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-23-g036-khoi-chuong-trung.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-23 — G-036 khối chương trùng — xong dữ liệu, chờ deploy
+### ✅ 2026-12-23 — G-036 khối chương trùng (deploy bỏ qua, lên prod cùng lần deploy kế tiếp)
 - DB local: event #2246/#2247 end_seq 1808→1807; xoá plot_thread #1627 (lô 1864-1869 lọt lọc vì không ghi chương).
 - B5: clamp end_seq vào seq hợp lệ, bỏ lô nằm trọn trong skip_seq; quét mọi cột số/văn bản/JSON sạch; B6 không lỗi.
 - G-027 chỉ còn phần 1785; G-028/G-030 hết phần ghép chéo do khối trùng.
-- Còn: deploy/deploy.sh (DB) rồi đóng G-036.
+- G-036 đã đóng; deploy bỏ qua theo user.
 
 ### 🚧 2026-12-23 — 2026-12-23 — Kế hoạch G-036 + K3 đợt 2
 - G-036 (~1 giờ): DB chỉ còn 2 event #2246, #2247 end_seq=1808 → sửa 1807 (qua curate.json); quét cột văn bản/JSON; rà G-027/028/030; deploy DB; đóng gap.

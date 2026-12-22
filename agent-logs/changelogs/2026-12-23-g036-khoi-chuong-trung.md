@@ -1,8 +1,8 @@
 # G-036: dọn dữ liệu khối chương trùng seq 1808-1870
 
 date: 2026-12-23
-state: IN_PROGRESS
-commit: -
+state: DONE
+commit: 50721c0
 
 ## Mục tiêu
 Làm nốt G-036 theo kế hoạch `2026-12-23-ke-hoach-g036-k3.md`: DB không còn dấu vết khối trùng, rà G-027/028/030, deploy DB.
@@ -23,4 +23,4 @@ Làm nốt G-036 theo kế hoạch `2026-12-23-ke-hoach-g036-k3.md`: DB không c
 - DB local (sửa trực tiếp, không chạy lại B5 để giữ B14/B16): #2246/#2247 `end_seq/end_ro` = 1807; xoá plot_thread #1627.
   Sao lưu trước khi sửa ở scratchpad (tạm). B6 nghiệm thu không lỗi; web local 200.
 - gaps: G-036 → 🟡 chờ deploy; ghi chú G-027 (còn phần 1785), G-028, G-030.
-- Deploy DB: chưa chạy được (bị chặn quyền trong phiên), chờ user cho phép chạy `deploy/deploy.sh`.
+- Deploy DB: user bỏ qua; DB local đã sửa sẽ lên prod cùng lần deploy kế tiếp. G-036 đóng.
