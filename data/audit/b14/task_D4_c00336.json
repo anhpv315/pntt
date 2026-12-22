@@ -1,0 +1,58 @@
+{
+ "id": "c00336",
+ "related_ids": [],
+ "note": "Thảo Tật (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2148,
+  2149,
+  2157,
+  2163
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thảo Tật",
+    "first_seq": 2148
+   },
+   {
+    "name": "Thảo đạo hữu",
+    "first_seq": 2148
+   },
+   {
+    "name": "gã Mộc tộc cao lớn",
+    "first_seq": 2148
+   },
+   {
+    "name": "Tật Thảo",
+    "first_seq": 2153
+   },
+   {
+    "name": "gã Mộc tộc cao to",
+    "first_seq": 2153
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "trung tâm trận pháp trước gốc cây",
+     "first_seq": 2153,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

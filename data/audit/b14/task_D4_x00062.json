@@ -1,0 +1,49 @@
+{
+ "id": "x00062",
+ "related_ids": [],
+ "note": "Bạch tri thù (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  264,
+  265,
+  379
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bạch tri thù",
+    "first_seq": 264
+   },
+   {
+    "name": "Bạch tri thù",
+    "first_seq": 265
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [
+    {
+     "place": "mật thất trong động phủ Tiểu Hoàn Sơn",
+     "first_seq": 368,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "c00340",
+ "related_ids": [],
+ "note": "Anh Nhi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2274,
+  2280,
+  2281,
+  2282,
+  2283,
+  2284,
+  2285,
+  2286,
+  2287,
+  2288
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Anh Nhi",
+    "first_seq": 2274
+   },
+   {
+    "name": "Anh tiên tử",
+    "first_seq": 2274
+   },
+   {
+    "name": "Anh đạo hữu",
+    "first_seq": 2280
+   },
+   {
+    "name": "thiếu chủ",
+    "first_seq": 2280
+   },
+   {
+    "name": "thiếu nữ mặc váy đỏ",
+    "first_seq": 2280
+   },
+   {
+    "name": "cô gái mặc váy đỏ",
+    "first_seq": 2284
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2281
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2281,
+    "value": "thiếu chủ Thạch Thành, Tu La Thù"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "bay ra khỏi màn sáng Thạch Thành, đứng đối diện ba người Hàn",
+     "first_seq": 2284,
+     "n": 1
+    },
+    {
+     "place": "cưỡi Cự Ưng đến đảo băng có Hàn Đàm",
+     "first_seq": 2286,
+     "n": 1
+    },
+    {
+     "place": "cưỡi Cự Ưng rời đi cùng Tộc mẫu",
+     "first_seq": 2289,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2284,
+    "kind": "khac",
+    "form": "Thời Không chi lực",
+    "desc": "Anh Nhi đã dung hợp hai pháp tắc thành Thời Không chi lực."
+   }
+  ]
+ }
+}

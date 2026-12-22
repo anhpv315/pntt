@@ -1,0 +1,84 @@
+{
+ "id": "c00328",
+ "related_ids": [],
+ "note": "Thiên Thiền (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1717,
+  1718,
+  1932,
+  1933,
+  1934,
+  1935,
+  1936,
+  1937
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên thiền",
+    "first_seq": 1932
+   },
+   {
+    "name": "Thiên thiền đại sư",
+    "first_seq": 1932
+   },
+   {
+    "name": "bần tăng",
+    "first_seq": 1932
+   },
+   {
+    "name": "lão nạp",
+    "first_seq": 1932
+   },
+   {
+    "name": "Thiên Thiền",
+    "first_seq": 1936
+   },
+   {
+    "name": "tăng nhân",
+    "first_seq": 1936
+   },
+   {
+    "name": "đại sư",
+    "first_seq": 1936
+   },
+   {
+    "name": "Thiên Thiền đạo hữu",
+    "first_seq": 1962
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1932
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1932,
+    "value": "dưới trướng Thánh hoàng"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "về Thánh hoàng thành giúp thủ thành",
+     "first_seq": 1937,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "x00066",
+ "related_ids": [],
+ "note": "Đế Hồn Thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  552
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đế Hồn Thú",
+    "first_seq": 552
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

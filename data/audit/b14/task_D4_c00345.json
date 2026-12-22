@@ -1,0 +1,56 @@
+{
+ "id": "c00345",
+ "related_ids": [],
+ "note": "Ngân Cương Tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2402,
+  2406,
+  2414,
+  2415,
+  2416
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Cương",
+    "first_seq": 2402
+   },
+   {
+    "name": "Ngân Cương Tử",
+    "first_seq": 2402
+   },
+   {
+    "name": "Ngân huynh",
+    "first_seq": 2402
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2402
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "hóa cự nhân bạc chui xuống lòng đất tẩu thoát",
+     "first_seq": 2416,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

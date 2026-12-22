@@ -1,0 +1,50 @@
+{
+ "id": "c00613",
+ "related_ids": [],
+ "note": "Thạch Tâm (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2258
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thạch Tâm lão tổ",
+    "first_seq": 2247
+   },
+   {
+    "name": "lão Thạch Tâm",
+    "first_seq": 2247
+   },
+   {
+    "name": "Thạch Tâm",
+    "first_seq": 2258
+   },
+   {
+    "name": "lão tổ Thạch Tâm",
+    "first_seq": 2262
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2247,
+    "value": "tộc Vân Cương"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

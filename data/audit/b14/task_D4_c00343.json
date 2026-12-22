@@ -1,0 +1,45 @@
+{
+ "id": "c00343",
+ "related_ids": [],
+ "note": "Phi Vân tiên tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2316,
+  2317,
+  2318,
+  2319,
+  2329
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phi Vân",
+    "first_seq": 2316
+   },
+   {
+    "name": "Phi Vân tiên tử",
+    "first_seq": 2316
+   },
+   {
+    "name": "cô gái áo tím",
+    "first_seq": 2318
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

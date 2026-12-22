@@ -1,0 +1,84 @@
+{
+ "id": "c00346",
+ "related_ids": [],
+ "note": "Hiên Cửu Linh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2406,
+  2408,
+  2411,
+  2412,
+  2415,
+  2416
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hiên Bát Linh",
+    "first_seq": 2403
+   },
+   {
+    "name": "Hiên Cửu Linh",
+    "first_seq": 2403
+   },
+   {
+    "name": "Hiên mỗ",
+    "first_seq": 2406
+   },
+   {
+    "name": "gã trung niên áo bào tro",
+    "first_seq": 2406
+   },
+   {
+    "name": "nam tử mặc áo bào xám",
+    "first_seq": 2411
+   },
+   {
+    "name": "người áo xám",
+    "first_seq": 2411
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2403,
+    "value": "tộc Thiên Thiền"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Thiên Ngoại Thiên (tế luyện bí thuật)",
+     "first_seq": 2404,
+     "n": 1
+    },
+    {
+     "place": "ở gần đó, ẩn thân",
+     "first_seq": 2406,
+     "n": 1
+    },
+    {
+     "place": "được Minh Tôn truyền tống đến chỗ người tí hon",
+     "first_seq": 2408,
+     "n": 1
+    },
+    {
+     "place": "hóa hư ảnh biến mất, bỏ chạy",
+     "first_seq": 2416,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

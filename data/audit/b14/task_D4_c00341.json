@@ -1,0 +1,97 @@
+{
+ "id": "c00341",
+ "related_ids": [],
+ "note": "Tộc Mẫu Tu La Thù (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2260,
+  2261,
+  2272,
+  2274,
+  2275,
+  2276,
+  2284,
+  2285,
+  2286,
+  2287,
+  2290,
+  2291,
+  2335,
+  2336,
+  2337,
+  2338,
+  2344,
+  2348,
+  2359,
+  2360,
+  2362,
+  2379,
+  2380,
+  2403,
+  2414,
+  2415,
+  2416
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "La đạo hữu",
+    "first_seq": 2280
+   },
+   {
+    "name": "Phụ Nhân",
+    "first_seq": 2280
+   },
+   {
+    "name": "Tộc Mẫu Tu La Thù",
+    "first_seq": 2280
+   },
+   {
+    "name": "Tộc mẫu Tu La Thù",
+    "first_seq": 2280
+   },
+   {
+    "name": "phu nhân",
+    "first_seq": 2280
+   },
+   {
+    "name": "Phu Nhân",
+    "first_seq": 2284
+   },
+   {
+    "name": "Tu La Thù Tộc Mẫu",
+    "first_seq": 2284
+   },
+   {
+    "name": "mẫu thân đại nhân",
+    "first_seq": 2284
+   },
+   {
+    "name": "Tu La Thù",
+    "first_seq": 2309
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Thạch Thành",
+     "first_seq": 2284,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

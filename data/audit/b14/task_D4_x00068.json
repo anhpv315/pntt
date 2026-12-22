@@ -1,0 +1,61 @@
+{
+ "id": "x00068",
+ "related_ids": [],
+ "note": "Ngân giao (Thất long thung) (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  582,
+  1687
+ ],
+ "summary_mentions": [
+  1150,
+  1299,
+  1539,
+  1554,
+  1559
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân giao (Thất long thung)",
+    "first_seq": 752
+   },
+   {
+    "name": "ngân giao",
+    "first_seq": 1554
+   },
+   {
+    "name": "Ngân giao",
+    "first_seq": 1572
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

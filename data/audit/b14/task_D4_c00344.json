@@ -1,0 +1,51 @@
+{
+ "id": "c00344",
+ "related_ids": [],
+ "note": "Huyết Sát (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2354,
+  2355,
+  2369,
+  2375,
+  2376
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Sát",
+    "first_seq": 2331
+   },
+   {
+    "name": "Huyết Sát tiền bối",
+    "first_seq": 2366
+   },
+   {
+    "name": "Huyết Sát đạo hữu",
+    "first_seq": 2366
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "cứ điểm tiểu giới",
+     "first_seq": 2369,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "c00338",
+ "related_ids": [],
+ "note": "Lục Thạch (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2217,
+  2218,
+  2219,
+  2220,
+  2222
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Thạch",
+    "first_seq": 2212
+   },
+   {
+    "name": "Lục Thạch đạo hữu",
+    "first_seq": 2212
+   },
+   {
+    "name": "lão tổ Lục Thạch",
+    "first_seq": 2217
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2217
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "đi tu bổ một mắt trận trong cung điện ngầm cùng Hàn Lập",
+     "first_seq": 2217,
+     "n": 1
+    },
+    {
+     "place": "rời đi hội họp nhóm khác",
+     "first_seq": 2221,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

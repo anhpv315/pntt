@@ -1,0 +1,56 @@
+{
+ "id": "x00063",
+ "related_ids": [],
+ "note": "Huyễn Diễm Nga (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  346,
+  1358
+ ],
+ "summary_mentions": [
+  1236
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyễn Diễm Nga",
+    "first_seq": 504
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1236,
+    "kind": "phan_than",
+    "form": "phân thân tự bạo",
+    "desc": "Phân thân Huyễn Diễm Nga trưởng thành tự bạo, để lại dấu vết."
+   }
+  ]
+ }
+}

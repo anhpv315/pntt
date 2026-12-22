@@ -1,0 +1,60 @@
+{
+ "id": "c00342",
+ "related_ids": [],
+ "note": "Việt Long (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2300,
+  2301,
+  2302,
+  2303,
+  2304,
+  2305,
+  2308
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Việt Long",
+    "first_seq": 2300
+   },
+   {
+    "name": "Việt Long đạo hữu",
+    "first_seq": 2300
+   },
+   {
+    "name": "Việt Long Lão Tổ",
+    "first_seq": 2302
+   },
+   {
+    "name": "Việt lão tổ",
+    "first_seq": 2302
+   },
+   {
+    "name": "Việt đạo hữu",
+    "first_seq": 2302
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2300
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

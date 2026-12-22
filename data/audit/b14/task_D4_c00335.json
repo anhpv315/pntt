@@ -1,0 +1,64 @@
+{
+ "id": "c00335",
+ "related_ids": [],
+ "note": "Vô Ưu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2047,
+  2112,
+  2113,
+  2120,
+  2121
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vô Ưu",
+    "first_seq": 2112
+   },
+   {
+    "name": "lão đại",
+    "first_seq": 2112
+   },
+   {
+    "name": "đại ca",
+    "first_seq": 2112
+   },
+   {
+    "name": "Vô Ưu đại ca",
+    "first_seq": 2120
+   },
+   {
+    "name": "Vô Ưu đạo hữu",
+    "first_seq": 2120
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 2112
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "Sư Nhai Thành",
+     "first_seq": 2120,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
