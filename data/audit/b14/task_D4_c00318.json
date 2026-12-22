@@ -1,0 +1,113 @@
+{
+ "id": "c00318",
+ "related_ids": [],
+ "note": "Ma viên (Ma tôn) (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1519,
+  1520,
+  1561,
+  1562,
+  1563,
+  1564,
+  1565,
+  1566,
+  1567,
+  1568,
+  1569,
+  1588,
+  1590,
+  1592,
+  1593,
+  1594,
+  1613,
+  1637,
+  1642,
+  1662
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cự viên",
+    "first_seq": 1561
+   },
+   {
+    "name": "Cự viên thánh giai",
+    "first_seq": 1561
+   },
+   {
+    "name": "Lộc thánh giai",
+    "first_seq": 1561
+   },
+   {
+    "name": "Ma viên (Ma tôn)",
+    "first_seq": 1561
+   },
+   {
+    "name": "Ma viên mặc tử sắc chiến giáp",
+    "first_seq": 1561
+   },
+   {
+    "name": "bổn Ma tôn",
+    "first_seq": 1561
+   },
+   {
+    "name": "bổn đại nhân",
+    "first_seq": 1561
+   },
+   {
+    "name": "thánh giai ma thú",
+    "first_seq": 1561
+   },
+   {
+    "name": "Huyết sắc Ma viên",
+    "first_seq": 1566
+   },
+   {
+    "name": "Ma viên",
+    "first_seq": 1566
+   },
+   {
+    "name": "Sơn Nhạc Cự Viên",
+    "first_seq": 1566
+   },
+   {
+    "name": "đầu thánh giai ma thú",
+    "first_seq": 1566
+   },
+   {
+    "name": "Ma viên thánh giai",
+    "first_seq": 1573
+   },
+   {
+    "name": "đầu Ma viên",
+    "first_seq": 1573
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1561
+   },
+   {
+    "realm": "Thánh giai",
+    "first_seq": 1565
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

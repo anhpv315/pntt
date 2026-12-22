@@ -1,0 +1,63 @@
+{
+ "id": "c00300",
+ "related_ids": [],
+ "note": "Kim Bàn Tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1229,
+  1257,
+  1258,
+  1278,
+  1281,
+  1282
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bàn tử",
+    "first_seq": 1256
+   },
+   {
+    "name": "Kim bàn tử",
+    "first_seq": 1256
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 1256
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 1256
+   },
+   {
+    "name": "Kim Bàn Tử",
+    "first_seq": 1278
+   },
+   {
+    "name": "Kim mỗ",
+    "first_seq": 1278
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1257
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

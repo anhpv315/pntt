@@ -1,0 +1,43 @@
+{
+ "id": "c00306",
+ "related_ids": [],
+ "note": "Bạch Ngưng (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1357
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Ngưng",
+    "first_seq": 1350
+   },
+   {
+    "name": "tiểu cô",
+    "first_seq": 1366
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "c00307",
+ "related_ids": [],
+ "note": "Chúc Âm Tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1369,
+  1371,
+  1372,
+  1378,
+  1383
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chúc huynh",
+    "first_seq": 1369
+   },
+   {
+    "name": "Chúc sư huynh",
+    "first_seq": 1369
+   },
+   {
+    "name": "Chúc Âm Tử",
+    "first_seq": 1369
+   },
+   {
+    "name": "nam tử họ Chúc",
+    "first_seq": 1372
+   },
+   {
+    "name": "tiểu tử họ Chúc",
+    "first_seq": 1378
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "hạp cốc gần đường vào tầng một Địa Uyên",
+     "first_seq": 1378,
+     "n": 1
+    },
+    {
+     "place": "tầng ba Địa Uyên",
+     "first_seq": 1383,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

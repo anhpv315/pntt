@@ -114,6 +114,7 @@
   - Lượt D4 5, nghi trùng: i00014 ← i00208 (Thái Nhất Hóa Thanh Phù); i00023 ← i00221 (Thiên ngoại ma giáp); i00017 ← i00163, i00211 (Huyền Thiên Trảm Linh Kiếm, liên quan i00126); i00210 ← i02239, x00090 (Oa Oa); i00222 ← i00636, i03633 (hồ lô); i00209 ~ concept t00758, t00947. Tên chung để rỗng: i00207 gương đồng, i00212 thánh khí phỏng chế, i00219 trạc thủ trữ vật.
   - Lượt D4 6: alias cần thêm/kiểm: c00247 Tùng Văn = "Thanh Văn"/"Tùng Vân" (nếu có thực thể Thanh Văn riêng thì gộp); c00258 = "Điền công tử"; c00264 = "Vân Tường"; "Vu sư huynh" ở seq 177 và 234 không phải c00249.
   - Lượt D4 7: nghi trùng c00411 ← c00270 (Trác Như Đình / Trác hữu sử); c00274 Thi Tiêu ← x00352, x00040, x00145; c00280 Côn Bằng ~ x00042, x00632, x00073. Gộp nhầm: c00280 (có Côn Bằng người Bối Diệp Tông, seq 707), c00297 Tư lão (chưởng quỹ Khung Vũ Cát ≠ lão giả Quảng Hàn Giới), c00295 Triệu lão.
+  - Lượt D4 8: gộp nhầm c00303 Chuyển Luân Vương (tộc Dạ Xoa seq 1334–1337 ≠ Âm Ty Quỷ Vương seq 2374–2375); c00324 có mốc seq 1699 conf low cần rà.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

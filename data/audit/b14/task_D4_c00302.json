@@ -1,0 +1,79 @@
+{
+ "id": "c00302",
+ "related_ids": [],
+ "note": "Diệp Sở (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1313,
+  1314,
+  1315,
+  1317,
+  1320,
+  1321,
+  1322
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Diệp Sở",
+    "first_seq": 1313
+   },
+   {
+    "name": "Sở tiên tử",
+    "first_seq": 1313
+   },
+   {
+    "name": "Sở tỷ tỷ",
+    "first_seq": 1313
+   },
+   {
+    "name": "nữ tử da xanh",
+    "first_seq": 1313
+   },
+   {
+    "name": "Diệp tiền bối",
+    "first_seq": 1318
+   },
+   {
+    "name": "nữ tử áo trắng Diệp Sở",
+    "first_seq": 1318
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1313
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1313,
+    "value": "Diệp gia, nằm vùng ở Mộc Tộc"
+   },
+   {
+    "seq": 1314,
+    "value": "bại lộ, rời Mộc Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "cùng Diệp Dĩnh cưỡi mộc điểu rời đi",
+     "first_seq": 1322,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

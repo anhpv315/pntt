@@ -1,0 +1,93 @@
+{
+ "id": "c00326",
+ "related_ids": [],
+ "note": "Ngư điếm chủ (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1783,
+  1784,
+  1786,
+  1787,
+  1788
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngư huynh",
+    "first_seq": 1783
+   },
+   {
+    "name": "Ngư điếm chủ",
+    "first_seq": 1783
+   },
+   {
+    "name": "Ngư đạo hữu",
+    "first_seq": 1783
+   },
+   {
+    "name": "nam tử họ Ngư",
+    "first_seq": 1783
+   },
+   {
+    "name": "tặc tử",
+    "first_seq": 1783
+   },
+   {
+    "name": "Huyết Khổng Tước",
+    "first_seq": 1784
+   },
+   {
+    "name": "Ngư mỗ",
+    "first_seq": 1784
+   },
+   {
+    "name": "khô gầy nam tử",
+    "first_seq": 1784
+   },
+   {
+    "name": "lão phu",
+    "first_seq": 1784
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Thánh giai",
+    "first_seq": 1783
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1784
+   },
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 1786
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1784,
+    "value": "Ngũ Quang tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Minh Hà Chi Địa",
+     "first_seq": 1783,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

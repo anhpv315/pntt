@@ -1,0 +1,44 @@
+{
+ "id": "c00315",
+ "related_ids": [],
+ "note": "Ny nhi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1577,
+  1578
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ny nhi",
+    "first_seq": 1548
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 1548
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "sơn cốc của Ma ngạc",
+     "first_seq": 1578,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

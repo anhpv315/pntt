@@ -1,0 +1,54 @@
+{
+ "id": "c00317",
+ "related_ids": [],
+ "note": "Đa nhãn ma (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1552,
+  1588,
+  1589,
+  1590
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đa Nhãn",
+    "first_seq": 1554
+   },
+   {
+    "name": "ngân bào lão giả",
+    "first_seq": 1588
+   },
+   {
+    "name": "Đa nhãn lão ma",
+    "first_seq": 1588
+   },
+   {
+    "name": "Đa nhãn ma",
+    "first_seq": 1588
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "chạy đi bố trí chặn Chi tiên",
+     "first_seq": 1590,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
