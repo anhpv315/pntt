@@ -1,0 +1,63 @@
+{
+ "id": "c00250",
+ "related_ids": [],
+ "note": "Phù Vân Tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  172,
+  173,
+  193,
+  195,
+  208
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phù Vân Tử",
+    "first_seq": 172
+   },
+   {
+    "name": "bần đạo",
+    "first_seq": 172
+   },
+   {
+    "name": "lỗ mũi trâu",
+    "first_seq": 172
+   },
+   {
+    "name": "đạo sĩ Thanh Hư cốc",
+    "first_seq": 193
+   },
+   {
+    "name": "đạo sĩ Kết đan kỳ của Thanh Hư môn",
+    "first_seq": 206
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 172
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 172,
+    "value": "Thanh Hư môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

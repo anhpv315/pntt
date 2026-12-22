@@ -1,0 +1,45 @@
+{
+ "id": "c00252",
+ "related_ids": [],
+ "note": "Phong Nhạc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  184,
+  185,
+  186,
+  187,
+  190
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong Nhạc",
+    "first_seq": 184
+   },
+   {
+    "name": "cuồng nhân Phong Nhạc",
+    "first_seq": 184
+   },
+   {
+    "name": "lão Phong",
+    "first_seq": 184
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

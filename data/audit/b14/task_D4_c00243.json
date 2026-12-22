@@ -1,0 +1,55 @@
+{
+ "id": "c00243",
+ "related_ids": [],
+ "note": "Cổ Thiên Long (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  80,
+  81,
+  82,
+  83,
+  84,
+  88,
+  93
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cổ Thiên Long",
+    "first_seq": 37
+   },
+   {
+    "name": "Kim lang",
+    "first_seq": 37
+   },
+   {
+    "name": "Cổ bang chủ",
+    "first_seq": 80
+   },
+   {
+    "name": "Cổ đại bang chủ",
+    "first_seq": 80
+   },
+   {
+    "name": "Bang chủ Dã Lang bang",
+    "first_seq": 89
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

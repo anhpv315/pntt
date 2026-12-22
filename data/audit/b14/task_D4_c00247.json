@@ -1,0 +1,57 @@
+{
+ "id": "c00247",
+ "related_ids": [],
+ "note": "Tùng Văn đạo sĩ (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  129,
+  131,
+  132,
+  134,
+  141
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quải Đan đạo sĩ",
+    "first_seq": 129
+   },
+   {
+    "name": "Tùng Văn",
+    "first_seq": 129
+   },
+   {
+    "name": "Tùng Văn đạo sĩ",
+    "first_seq": 129
+   },
+   {
+    "name": "Tùng Văn đạo trưởng",
+    "first_seq": 129
+   },
+   {
+    "name": "Thanh Văn đạo sĩ",
+    "first_seq": 133
+   },
+   {
+    "name": "Tùng Vân đạo sĩ",
+    "first_seq": 141
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

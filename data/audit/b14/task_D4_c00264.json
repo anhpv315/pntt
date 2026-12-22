@@ -1,0 +1,57 @@
+{
+ "id": "c00264",
+ "related_ids": [],
+ "note": "Văn Tường (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  365,
+  366,
+  423
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vân Tường",
+    "first_seq": 365
+   },
+   {
+    "name": "Văn Tường",
+    "first_seq": 365
+   },
+   {
+    "name": "thanh niên áo trắng",
+    "first_seq": 365
+   },
+   {
+    "name": "Văn huynh",
+    "first_seq": 423
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 423
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 423,
+    "value": "Diệu Âm Môn (đệ tử ngoại sự)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

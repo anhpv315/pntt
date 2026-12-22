@@ -1,0 +1,76 @@
+{
+ "id": "c00253",
+ "related_ids": [],
+ "note": "Từ chủ tiệm (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  219,
+  224,
+  225,
+  349,
+  352
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Từ lão",
+    "first_seq": 219
+   },
+   {
+    "name": "Từ lão ca",
+    "first_seq": 219
+   },
+   {
+    "name": "chủ tiệm",
+    "first_seq": 219
+   },
+   {
+    "name": "lão giả tóc bạc",
+    "first_seq": 219
+   },
+   {
+    "name": "Từ chủ tiệm",
+    "first_seq": 224
+   },
+   {
+    "name": "ông chủ tiệm đầu bạc",
+    "first_seq": 224
+   },
+   {
+    "name": "Từ **** chủ",
+    "first_seq": 349
+   },
+   {
+    "name": "lão già đầu bạc",
+    "first_seq": 349
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 219
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

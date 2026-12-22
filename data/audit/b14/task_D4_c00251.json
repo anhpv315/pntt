@@ -1,0 +1,47 @@
+{
+ "id": "c00251",
+ "related_ids": [],
+ "note": "Nghê Thường tiên tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  174,
+  175
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nghê Thường",
+    "first_seq": 175
+   },
+   {
+    "name": "Nghê Thường nha đầu",
+    "first_seq": 175
+   },
+   {
+    "name": "Nghê Thường tiên tử",
+    "first_seq": 175
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 174,
+    "value": "Yểm Nguyệt tông (dẫn đầu đoàn)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "c00242",
+ "related_ids": [],
+ "note": "Vũ Nham (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  3,
+  4,
+  5,
+  65
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vũ Nham",
+    "first_seq": 3
+   },
+   {
+    "name": "Vũ thiếu gia",
+    "first_seq": 3
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 5,
+    "value": "Thất Tuyệt đường"
+   },
+   {
+    "seq": 65,
+    "value": "Thất tuyệt đường, hạch tâm đệ tử"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

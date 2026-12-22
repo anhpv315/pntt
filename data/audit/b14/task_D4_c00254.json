@@ -1,0 +1,58 @@
+{
+ "id": "c00254",
+ "related_ids": [],
+ "note": "Hoàng Long (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  151,
+  226,
+  227,
+  230,
+  290
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Long",
+    "first_seq": 223
+   },
+   {
+    "name": "Hoàng mỗ",
+    "first_seq": 223
+   },
+   {
+    "name": "gã Thiên Trúc Giáo",
+    "first_seq": 223
+   },
+   {
+    "name": "nam tử khôi vũ",
+    "first_seq": 223
+   },
+   {
+    "name": "đại hán tóc ngắn vàng hoe",
+    "first_seq": 223
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 227,
+    "value": "Thiên Trúc Giáo (Hộ Giáo Pháp Vương)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

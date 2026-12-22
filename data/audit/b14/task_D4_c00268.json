@@ -1,0 +1,50 @@
+{
+ "id": "c00268",
+ "related_ids": [],
+ "note": "Kim Thanh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  408,
+  409,
+  412,
+  419
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Thanh",
+    "first_seq": 408
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 408
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 409
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "chạy về phía cầu thang đá bỏ trốn",
+     "first_seq": 419,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

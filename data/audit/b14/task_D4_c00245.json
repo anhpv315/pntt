@@ -1,0 +1,45 @@
+{
+ "id": "c00245",
+ "related_ids": [],
+ "note": "Trầm Trọng Sơn (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  120
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trầm Trọng Sơn",
+    "first_seq": 103
+   },
+   {
+    "name": "Viên tí Trầm Trọng Sơn",
+    "first_seq": 103
+   },
+   {
+    "name": "Viên tí",
+    "first_seq": 118
+   },
+   {
+    "name": "Trầm gia",
+    "first_seq": 120
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "c00244",
+ "related_ids": [],
+ "note": "Mã Vinh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  67,
+  69,
+  78,
+  79,
+  83
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mã Vinh",
+    "first_seq": 67
+   },
+   {
+    "name": "ái đồ của Lý trưởng lão",
+    "first_seq": 69
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 67,
+    "value": "đệ tử thứ năm của Lý trưởng lão"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

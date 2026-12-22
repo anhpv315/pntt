@@ -1,0 +1,66 @@
+{
+ "id": "c00261",
+ "related_ids": [],
+ "note": "Việt hoàng (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Việt Hoàng",
+    "first_seq": 321
+   },
+   {
+    "name": "Việt hoàng",
+    "first_seq": 321
+   },
+   {
+    "name": "hoàng đế Việt quốc",
+    "first_seq": 321
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 321
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": [
+   {
+    "seq": 324,
+    "kind": "bien_the",
+    "form": "già đi mấy chục tuổi, tiều tụy",
+    "desc": "Phun ngụm tinh huyết, mặt già đi mấy chục tuổi, tiều tụy."
+   }
+  ]
+ }
+}

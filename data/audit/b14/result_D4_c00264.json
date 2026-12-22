@@ -1,0 +1,93 @@
+{
+ "id": "c00264",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 365,
+   "title": "Sinh ra trên Khôi Tinh Đảo",
+   "desc": "Văn Tường sinh ra trên Khôi Tinh Đảo và đến khi gặp Hàn Lập chưa từng rời đảo nửa bước.",
+   "place": "Khôi Tinh Đảo",
+   "quote": "từ lúc xuất sanh trên đảo này đến nay, cũng chưa rời khỏi Khôi Tinh Đảo nửa bước",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 365,
+   "reveal": 365,
+   "title": "Gặp Hàn Lập ở cuộc khiêu chiến",
+   "desc": "Tu sĩ Luyện Khí trẻ tuổi văn nhược, dẫn Hàn Lập vào nơi tu sĩ tham gia khiêu chiến và tự xưng tên.",
+   "place": "Khôi Tinh Đảo",
+   "quote": "“Ta họ Văn, đạo hữu có thể gọi ta Văn Tường.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 366,
+   "reveal": 366,
+   "title": "Dẫn Hàn Lập đến Đăng Tiên Các",
+   "desc": "Gặp lại Hàn Lập, giới thiệu linh mạch Thanh Vân Sơn rồi đưa Hàn Lập đến Đăng Tiên Các làm thủ tục chọn nơi tu luyện.",
+   "place": "Thanh Vân Sơn",
+   "quote": "không bằng để tại hạ đưa đạo hữu đi, dù sao cũng thuận đường",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Sư phụ tọa hóa, Trúc Cơ thành công",
+   "desc": "Sau khi sư phụ tọa hóa, Văn Tường tự tu hơn mười năm mới miễn cưỡng Trúc Cơ rồi đi du lịch khắp nơi.",
+   "place": "Loạn Tinh Hải",
+   "quote": "hắn một mình tu luyện lăn lộn hơn mười năm cuối cùng mới có thể miễn cưỡng Trúc Cơ thành công",
+   "conf": "med"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Gia nhập Diệu Âm Môn làm đệ tử ngoại sự",
+   "desc": "Được một nữ đệ tử Diệu Âm Môn coi trọng nên gia nhập môn phái của nàng, sau đó cưới nàng.",
+   "place": "",
+   "quote": "gặp được một nữ đệ tử của Diệu Âm Môn coi trọng nên gia nhập môn phái của nàng làm đệ tử ngoại sự",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Có con gái Văn Tư Nguyệt, góa vợ",
+   "desc": "Vợ sinh Văn Tư Nguyệt rồi mắc bệnh lạ qua đời; Văn Tường ở vậy nuôi con, không đi thêm bước nữa.",
+   "place": "",
+   "quote": "nhưng bất hạnh là chẳng bao lâu sau khi sanh xong thì vợ hắn lại gặp chứng bệnh lạ rồi qua đời",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 423,
+   "reveal": 423,
+   "title": "Được Hàn Lập cứu khỏi Độc Long hội",
+   "desc": "Hộ tống con gái làm nhiệm vụ nguy hiểm, bị Độc Long hội chặn giết; Hàn Lập (nay đã Kết Đan) ra tay diệt ba tu sĩ.",
+   "place": "Loạn Tinh Hải",
+   "quote": "Từ đó hai cha con của họ bị truy đuổi, đến đây thì bị ba tên tu sĩ kia chặn đường",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 1092,
+   "reveal": 1092,
+   "title": "Mất tích, nhiều khả năng đã qua đời",
+   "desc": "Văn Tư Nguyệt kể khi trở lại nội hải thì không còn tung tích cha, tìm mấy mươi năm vô ích, cho là ông đã không còn.",
+   "place": "Nội Tinh Hải",
+   "quote": "Hiện giờ nếu như gia phụ không có kết thành kim đan thì chắc là cũng không còn ở nhân thế nữa.",
+   "conf": "med"
+  }
+ ]
+}
