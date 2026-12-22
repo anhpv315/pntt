@@ -1,0 +1,48 @@
+{
+ "id": "c00516",
+ "related_ids": [],
+ "note": "Thiết Nhận (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1237,
+  1238,
+  1242
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiết Nhận",
+    "first_seq": 1237
+   },
+   {
+    "name": "ngân sắc nam nhân",
+    "first_seq": 1237
+   },
+   {
+    "name": "ngân sắc nhân ảnh",
+    "first_seq": 1237
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1242,
+    "value": "Kim Linh Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

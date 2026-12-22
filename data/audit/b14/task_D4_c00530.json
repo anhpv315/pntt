@@ -1,0 +1,49 @@
+{
+ "id": "c00530",
+ "related_ids": [],
+ "note": "Bảo Quang tôn giả (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1341,
+  1342,
+  1343,
+  1344
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bảo Quang tôn giả",
+    "first_seq": 1341
+   },
+   {
+    "name": "Lam giao",
+    "first_seq": 1342
+   },
+   {
+    "name": "đại hán Lam giáp",
+    "first_seq": 1342
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Yêu thú (cấp)",
+    "first_seq": 1342
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

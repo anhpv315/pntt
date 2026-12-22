@@ -1,0 +1,58 @@
+{
+ "id": "c00512",
+ "related_ids": [],
+ "note": "Hoàng Thạch Công (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1235,
+  1241
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Thạch",
+    "first_seq": 1235
+   },
+   {
+    "name": "Hoàng Thạch Công",
+    "first_seq": 1235
+   },
+   {
+    "name": "hoàng bào lão giả",
+    "first_seq": 1235
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Linh Tướng",
+    "first_seq": 1241
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1241,
+    "value": "Linh tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Lạc Nhật Chi Mộ (ẩn trong cây, theo dõi Hàn Lập)",
+     "first_seq": 1235,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

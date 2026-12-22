@@ -1,0 +1,47 @@
+{
+ "id": "c00511",
+ "related_ids": [],
+ "note": "Thiên Anh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1235,
+  1241
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Anh",
+    "first_seq": 1235
+   },
+   {
+    "name": "lục bào nữ tử",
+    "first_seq": 1235
+   },
+   {
+    "name": "Lục y nữ tử",
+    "first_seq": 1241
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Linh Tướng",
+    "first_seq": 1241
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

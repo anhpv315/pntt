@@ -1,0 +1,85 @@
+{
+ "id": "c00517",
+ "related_ids": [],
+ "note": "Hoàn Thương Kì (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1238,
+  1241,
+  1242,
+  1245,
+  1246,
+  1247,
+  1249
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàn Thiên Kỳ",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn Thương Kì",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn mỗ",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn thiếu niên",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn tiền bối",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn đạo hữu",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng Thiên Kỳ",
+    "first_seq": 1241
+   },
+   {
+    "name": "lão thử",
+    "first_seq": 1241
+   },
+   {
+    "name": "thiếu niên họ Hoàn",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn huynh",
+    "first_seq": 1247
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1241
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1241,
+    "value": "Quỳnh Thử tộc (trưởng lão)"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

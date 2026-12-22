@@ -1,0 +1,72 @@
+{
+ "id": "c00534",
+ "related_ids": [],
+ "note": "Bạch Ảnh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1418,
+  1419,
+  1431,
+  1452
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bạch bào nữ tử",
+    "first_seq": 1419
+   },
+   {
+    "name": "bạch ảnh",
+    "first_seq": 1419
+   },
+   {
+    "name": "quỷ nữ",
+    "first_seq": 1419
+   },
+   {
+    "name": "quỷ nữ áo bào trắng",
+    "first_seq": 1419
+   },
+   {
+    "name": "Bạch Ảnh",
+    "first_seq": 1452
+   },
+   {
+    "name": "ảnh nô",
+    "first_seq": 1452
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1452
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1452,
+    "value": "ảnh nô của Khương lão giả"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "rút về phía tiếng rống trong sương mù",
+     "first_seq": 1419,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "c00529",
+ "related_ids": [],
+ "note": "Oánh tiên tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1327,
+  1328
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Oánh tiên tử",
+    "first_seq": 1327
+   },
+   {
+    "name": "Oánh đạo hữu",
+    "first_seq": 1327
+   },
+   {
+    "name": "nữ tử che mặt",
+    "first_seq": 1327
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

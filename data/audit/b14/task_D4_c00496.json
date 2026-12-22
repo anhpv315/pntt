@@ -1,0 +1,72 @@
+{
+ "id": "c00496",
+ "related_ids": [],
+ "note": "Lam thị Song Ma (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1163
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam mỗ",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lam thị Song ma",
+    "first_seq": 1160
+   },
+   {
+    "name": "nữ ma Lam thị",
+    "first_seq": 1160
+   },
+   {
+    "name": "nữ tử (Lam thị Song ma)",
+    "first_seq": 1160
+   },
+   {
+    "name": "phi phát đại hán",
+    "first_seq": 1160
+   },
+   {
+    "name": "đại ca (Lam thị Song ma)",
+    "first_seq": 1160
+   },
+   {
+    "name": "Lam thị Song Ma",
+    "first_seq": 1162
+   },
+   {
+    "name": "Song Ma",
+    "first_seq": 1162
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1160,
+    "value": "quân bài ẩn của Vạn Thiên Minh, trợ chiến Nghịch Tinh Minh"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "mắt trận Phong Hỏa Thiên Tuyệt trận",
+     "first_seq": 1160,
+     "n": 2
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

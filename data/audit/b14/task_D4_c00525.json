@@ -1,0 +1,69 @@
+{
+ "id": "c00525",
+ "related_ids": [],
+ "note": "Mộc Thụy (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1292,
+  1310,
+  1311,
+  1312,
+  1323,
+  1324,
+  1325,
+  1341,
+  1342,
+  1344,
+  1345
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộc Thụy",
+    "first_seq": 1310
+   },
+   {
+    "name": "Mộc linh sư",
+    "first_seq": 1310
+   },
+   {
+    "name": "ngân giai mộc linh",
+    "first_seq": 1310
+   },
+   {
+    "name": "Ngân Giai Mộc Linh",
+    "first_seq": 1324
+   },
+   {
+    "name": "lục cự nhân",
+    "first_seq": 1324
+   },
+   {
+    "name": "mộc linh",
+    "first_seq": 1324
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Hắc Diệp sâm lâm",
+     "first_seq": 1325,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

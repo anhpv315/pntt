@@ -1,0 +1,60 @@
+{
+ "id": "c00536",
+ "related_ids": [],
+ "note": "Bạch quỷ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1419,
+  1429,
+  1431
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch quỷ",
+    "first_seq": 1429
+   },
+   {
+    "name": "Bạch Quỷ",
+    "first_seq": 1431
+   },
+   {
+    "name": "quỷ nữ",
+    "first_seq": 1431
+   },
+   {
+    "name": "quỷ nữ áo trắng",
+    "first_seq": 1431
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "được phái âm thầm truy theo Minh Lôi thú",
+     "first_seq": 1429,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1431,
+    "kind": "bi_huy",
+    "form": "bị Đề Hồn nuốt",
+    "desc": "Bạch quỷ bị Đề Hồn Thú nuốt."
+   }
+  ]
+ }
+}

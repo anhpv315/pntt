@@ -1,0 +1,49 @@
+{
+ "id": "c00506",
+ "related_ids": [],
+ "note": "Nam Kỳ Tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1210,
+  1211,
+  1214,
+  1216
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nam Kỳ Tử",
+    "first_seq": 1210
+   },
+   {
+    "name": "hoàng bào đạo sĩ",
+    "first_seq": 1210
+   },
+   {
+    "name": "đạo trưởng",
+    "first_seq": 1210
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1216,
+    "value": "rời xa đội, cáo từ"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "c00498",
+ "related_ids": [],
+ "note": "Diễm Trúc (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1170,
+  1171
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Diễm Trúc",
+    "first_seq": 1169
+   },
+   {
+    "name": "Diễm Trúc sư đệ",
+    "first_seq": 1169
+   },
+   {
+    "name": "thiếu niên Diễm Trúc tăng nhân",
+    "first_seq": 1173
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1170
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

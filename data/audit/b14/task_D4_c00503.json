@@ -1,0 +1,47 @@
+{
+ "id": "c00503",
+ "related_ids": [],
+ "note": "Tiểu Thất (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1209,
+  1210,
+  1219
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tiểu Thất",
+    "first_seq": 1209
+   },
+   {
+    "name": "La huynh đệ",
+    "first_seq": 1219
+   },
+   {
+    "name": "Tiểu thất",
+    "first_seq": 1219
+   },
+   {
+    "name": "thanh niên họ La",
+    "first_seq": 1219
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}
