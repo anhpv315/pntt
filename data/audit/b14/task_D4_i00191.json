@@ -1,0 +1,40 @@
+{
+ "id": "i00191",
+ "related_ids": [],
+ "note": "Bình Sơn Ấn (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  894,
+  915,
+  922,
+  923,
+  1017,
+  1018
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bình Sơn ấn",
+    "first_seq": 894
+   },
+   {
+    "name": "Bình Sơn Ấn",
+    "first_seq": 922
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

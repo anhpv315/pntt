@@ -1,0 +1,49 @@
+{
+ "id": "i00184",
+ "related_ids": [],
+ "note": "cẩm mạt (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  582,
+  1358
+ ],
+ "summary_mentions": [
+  1067,
+  1271,
+  1287
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "cẩm mạt",
+    "first_seq": 584
+   },
+   {
+    "name": "Cẩm Mạt",
+    "first_seq": 1271
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

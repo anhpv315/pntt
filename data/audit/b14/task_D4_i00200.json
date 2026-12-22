@@ -1,0 +1,61 @@
+{
+ "id": "i00200",
+ "related_ids": [],
+ "note": "Ngũ Tử Đồng Tâm Ma (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  947,
+  966,
+  984,
+  985,
+  987,
+  1033,
+  1034,
+  1063,
+  1078,
+  1160,
+  1175,
+  1187,
+  1192,
+  1306
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ Tử Đồng Tâm Ma",
+    "first_seq": 1156
+   },
+   {
+    "name": "Ngũ tử đồng tâm ma",
+    "first_seq": 1340
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1306,
+    "kind": "dung_hop",
+    "form": "dung hợp vào cánh tay Hàn Lập",
+    "desc": "Hàn Lập dung hợp Ngũ Tử Đồng Tâm Ma và Nguyên Từ thần sơn vào hai cánh tay."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "i00187",
+ "related_ids": [],
+ "note": "Giáng Vân Đan (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  821,
+  822,
+  1200
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giáng Vân Đan",
+    "first_seq": 821
+   },
+   {
+    "name": "Giáng Vân đan",
+    "first_seq": 1157
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

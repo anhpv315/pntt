@@ -1,0 +1,42 @@
+{
+ "id": "i00177",
+ "related_ids": [],
+ "note": "Tự Linh Hoàn (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  252,
+  386
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tự linh hoàn",
+    "first_seq": 252
+   },
+   {
+    "name": "Tự Linh Hoàn",
+    "first_seq": 386
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

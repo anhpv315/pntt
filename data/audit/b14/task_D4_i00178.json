@@ -1,0 +1,71 @@
+{
+ "id": "i00178",
+ "related_ids": [],
+ "note": "Kim phù (Diệp Dĩnh) (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  146,
+  1358
+ ],
+ "summary_mentions": [
+  162,
+  1118,
+  1119,
+  1120,
+  1311
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim phù (Thiên Nhận thuật)",
+    "first_seq": 316
+   },
+   {
+    "name": "Kim Phù",
+    "first_seq": 1118
+   },
+   {
+    "name": "Kim phù",
+    "first_seq": 1120
+   },
+   {
+    "name": "Kim phù (Diệp Dĩnh)",
+    "first_seq": 1300
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

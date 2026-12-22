@@ -1,0 +1,48 @@
+{
+ "id": "i00176",
+ "related_ids": [],
+ "note": "Càn khôn tháp (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  831,
+  833
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Càn khôn tháp",
+    "first_seq": 242
+   },
+   {
+    "name": "Càn Khôn Tháp",
+    "first_seq": 584
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

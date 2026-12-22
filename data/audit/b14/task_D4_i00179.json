@@ -1,0 +1,43 @@
+{
+ "id": "i00179",
+ "related_ids": [],
+ "note": "Huyết Linh Toản (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  322,
+  326,
+  339
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Linh Toản",
+    "first_seq": 326
+   },
+   {
+    "name": "Huyết Linh toản",
+    "first_seq": 337
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

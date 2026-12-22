@@ -1,0 +1,51 @@
+{
+ "id": "i00196",
+ "related_ids": [],
+ "note": "Bát Linh Thước (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  991,
+  992,
+  993,
+  1014,
+  1023,
+  1065
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bát Linh Thước",
+    "first_seq": 991
+   },
+   {
+    "name": "Bát Linh thước",
+    "first_seq": 1065
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "lơ lửng trên cung điện tầng 8 Trấn Ma Tháp, có đại trận và t",
+     "first_seq": 991,
+     "n": 1
+    },
+    {
+     "place": "tự bay đi biến mất",
+     "first_seq": 1023,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

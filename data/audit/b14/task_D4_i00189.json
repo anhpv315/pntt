@@ -1,0 +1,56 @@
+{
+ "id": "i00189",
+ "related_ids": [],
+ "note": "Ma Tủy Toản (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  842,
+  843,
+  920,
+  921,
+  922,
+  932
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma Tủy Toản",
+    "first_seq": 843
+   },
+   {
+    "name": "Ma tủy toản",
+    "first_seq": 920
+   },
+   {
+    "name": "ma tủy toản",
+    "first_seq": 922
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "hộp ngọc (bốn khối)",
+     "first_seq": 843,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

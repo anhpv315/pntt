@@ -1,0 +1,42 @@
+{
+ "id": "i00182",
+ "related_ids": [],
+ "note": "Tu La Thánh Hỏa (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  479,
+  480
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tu La thánh hỏa",
+    "first_seq": 479
+   },
+   {
+    "name": "Tu La Thánh Hỏa",
+    "first_seq": 504
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

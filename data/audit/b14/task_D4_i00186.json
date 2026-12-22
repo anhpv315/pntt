@@ -1,0 +1,41 @@
+{
+ "id": "i00186",
+ "related_ids": [],
+ "note": "Tử La Thiên Hỏa (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  815
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử la thiên hỏa",
+    "first_seq": 739
+   },
+   {
+    "name": "Tử La Thiên Hỏa",
+    "first_seq": 784
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bay theo vào khe không gian, tới Linh Miểu Viên",
+     "first_seq": 819,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

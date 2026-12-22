@@ -1,0 +1,52 @@
+{
+ "id": "i00193",
+ "related_ids": [],
+ "note": "Sất linh nhuyễn ngọc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  933,
+  1013
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Sất linh nhuyễn ngọc",
+    "first_seq": 933
+   },
+   {
+    "name": "sất linh nhuyễn ngọc",
+    "first_seq": 934
+   },
+   {
+    "name": "Sất Linh Nhuyễn Ngọc",
+    "first_seq": 1403
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

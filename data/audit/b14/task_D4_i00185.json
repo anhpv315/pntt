@@ -1,0 +1,37 @@
+{
+ "id": "i00185",
+ "related_ids": [],
+ "note": "vạn năm linh dịch (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  1064
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "vạn năm linh dịch",
+    "first_seq": 718
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

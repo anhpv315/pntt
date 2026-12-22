@@ -1,0 +1,40 @@
+{
+ "id": "i00199",
+ "related_ids": [],
+ "note": "Hỏa Linh Ti (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1136,
+  1137,
+  1148,
+  1149,
+  1190,
+  1197
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Linh Ti",
+    "first_seq": 1136
+   },
+   {
+    "name": "hỏa linh ti",
+    "first_seq": 1149
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

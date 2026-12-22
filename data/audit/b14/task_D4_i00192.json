@@ -1,0 +1,66 @@
+{
+ "id": "i00192",
+ "related_ids": [],
+ "note": "ma khí (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  921,
+  944,
+  978,
+  984,
+  993,
+  997,
+  1003,
+  1013,
+  1016,
+  1021,
+  1022,
+  1025,
+  1028,
+  1105,
+  1129,
+  1139,
+  1141,
+  1142,
+  1143,
+  1451,
+  1519,
+  1545,
+  1548,
+  1551
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ma khí",
+    "first_seq": 914
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}
