@@ -106,13 +106,15 @@ h1,h2,h3{line-height:1.15;margin:0}
 .navmenu b{font-weight:600;color:var(--ink)}
 .navmenu small{font-size:12px;color:var(--dim);font-weight:400}
 .nav .navmenu a[aria-current] b{color:var(--hi)}
-.find{flex:1 1 150px;display:flex;justify-content:flex-end}
-.filter input{height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line2);background:var(--field);color:var(--ink);font-size:16px}
-.find input{height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-ink);font-size:16px}
-.find input::placeholder{color:var(--bar-soft);opacity:.8}
-.find{position:relative}
-.find input{width:min(100%,300px);min-width:0;padding-left:38px}
-.find-ic{position:absolute;top:11px;left:calc(100% - min(100%,300px));width:18px;height:18px;margin-left:12px;fill:none;stroke:var(--bar-soft);stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+/* Ô tìm trên thanh đầu: thu gọn thành vòng tròn, bấm (focus) hoặc đang có chữ thì xổ dài sang trái */
+.find{--w:min(360px,calc(100vw - 32px));position:relative;flex:1 0 38px;height:38px;margin-block:0}
+.find input{position:absolute;right:0;z-index:6;width:38px;height:38px;padding:0;border-radius:999px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-ink);font-size:16px;cursor:pointer;transition:width .2s,border-color .2s,box-shadow .2s}
+.find input::placeholder{color:transparent;font-size:13px}
+.find input:hover{border-color:var(--nav-line);box-shadow:0 0 10px var(--bar-hov)}
+.find input:focus,.find input:not(:placeholder-shown){width:var(--w);padding:0 14px 0 38px;cursor:text;background:var(--bar)}
+.find input:focus::placeholder{color:var(--bar-soft);opacity:.8}
+.find-ic{position:absolute;top:10px;right:10px;z-index:7;width:18px;height:18px;fill:none;stroke:var(--bar-soft);stroke-width:2.2;stroke-linecap:round;pointer-events:none;transition:right .2s}
+.find:focus-within .find-ic,.find:has(input:not(:placeholder-shown)) .find-ic{right:calc(var(--w) - 30px)}
 .find:focus-within .find-ic{stroke:var(--nav-ink)}
 /* "Đã đọc đến N": bấm mở hộp thoại nhập/chọn chương (chọn là lưu luôn) */
 .read{flex:none;display:inline-flex;align-items:baseline;gap:6px;height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--in-line);background:var(--in-bg);color:var(--bar-soft);font:inherit;font-size:14px;cursor:pointer;transition:border-color .2s,box-shadow .2s;line-height:36px}
@@ -331,7 +333,7 @@ a.rung:hover{text-decoration:none;color:var(--ri,#10141c);filter:brightness(1.08
 @media (max-width:1000px){.lad-wrap{grid-template-columns:1fr}.lad-side{position:static}}
 @media (max-width:700px){.lad-world{grid-template-columns:1fr}.lad-rungs{padding:0 12px}.rung{flex-basis:calc(100% - var(--top, 9) * 3% - 160px);margin-left:calc(var(--i) * 3%)}}
 /* Nhân vật: ô lọc có gợi ý + thẻ người đã chọn */
-.filter.suggest,.find.suggest{position:relative}
+.filter.suggest{position:relative}
 .find .sug{left:auto;right:0;width:min(420px,calc(100vw - 32px));text-align:left}
 .sug{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(360px,60vh);overflow:auto;list-style:none;margin:0;padding:4px;border-radius:10px;border:1px solid var(--line2);background:var(--pop);box-shadow:var(--pop-sh)}
 .sug li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:12px;padding:7px 10px;border-radius:7px;cursor:pointer}
@@ -448,7 +450,11 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 2p
 @media (max-width:900px){
   .cols,.hero{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:repeat(2,auto)}
-  .find{flex-basis:100%;justify-content:stretch}.find input{width:100%}.find-ic{left:0}
+  /* màn hẹp: mở ra thì ô tìm trải hết bề ngang thanh đầu */
+  .find:focus-within,.find:has(input:not(:placeholder-shown)){position:static;--w:calc(100% - 2 * var(--gut))}
+  .find:focus-within input,.find input:not(:placeholder-shown){right:var(--gut)}
+  .find:focus-within .find-ic,.find:has(input:not(:placeholder-shown)) .find-ic{right:auto;left:calc(var(--gut) + 12px);top:auto;margin-top:10px}
+  .find:focus-within .sug,.find:has(input:not(:placeholder-shown)) .sug{right:var(--gut)}
   .events li{grid-template-columns:minmax(0,1fr);gap:2px}
   .lstep b{font-size:11px}.lstep span,.lstep a{display:none}
 }

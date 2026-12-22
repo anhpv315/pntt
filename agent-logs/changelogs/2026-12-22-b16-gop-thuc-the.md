@@ -30,3 +30,7 @@ Xử lý phần đã rõ của G-094, G-096–G-104 theo danh sách user duyệt
 - Đã deploy prod từ máy Linux: khoá SSH ở /run/media/munbox/HDD/backup/.ssh/ (chạy `PNTT_KEY=<bản sao quyền 600> deploy/deploy.sh`); đã thêm host key của server vào ~/.ssh/known_hosts.
 - Rollback: `deploy/deploy.sh --rollback` (DB cũ ở pntt.db.prev trên server).
 - Bản đã deploy gồm web/static/site.css, web/templates/base.html chưa commit.
+
+## Dọn dẹp (user duyệt web và đồng ý)
+- Commit site.css, base.html, design/k1-icons/; đưa 4.497 file chỉ khác CRLF về bản trong git; core.autocrlf=input (G-093, G-106).
+- Xoá 6 bản sao data/pntt.db.bak*; rollback còn trên server (pntt.db.prev).

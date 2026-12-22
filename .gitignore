@@ -8,3 +8,6 @@ __pycache__/
 data/runs/
 data/inbox/*
 !data/inbox/.gitkeep
+
+# bản sao lưu DB
+data/pntt.db.bak*

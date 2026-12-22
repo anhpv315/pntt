@@ -102,7 +102,7 @@
 
 - **G-092** ⚪ 🔓 `tools/run_batches.py` chế độ đầy đủ (tuỳ chọn, terminal ngoài) mới dry-run, chưa chạy thật; mặc định dự án là chế độ trong phiên (`--dry`/`--post`). Khi user muốn dùng: cần chạy thử `b14 D3` từ terminal ngoài (Claude Code chặn `claude -p` lồng trong phiên) để xác nhận quyền tool (`Bash(python:*)`, acceptEdits), nhận diện lỗi hết hạn mức và định dạng report.
 
-- **G-093** ⚪ 🔓 (2026-12-22) Trên máy Linux, `git status` báo ~4.500 file đổi nhưng chỉ khác ký tự xuống dòng (bản trên đĩa CRLF, bản trong git LF; `git diff --ignore-space-at-eol` rỗng). Không `git add -A`/`commit -a`; chỉ add đúng file. Cần user chốt cách chuẩn hoá (vd `core.autocrlf=input` hoặc `.gitattributes`). Máy này cũng không có lệnh `python`, phải gọi `python3`.
+- **G-093** ⚪ ✅ (2026-12-22) Trên máy Linux, `git status` báo ~4.500 file đổi nhưng chỉ khác ký tự xuống dòng (bản trên đĩa CRLF, bản trong git LF; `git diff --ignore-space-at-eol` rỗng). Không `git add -A`/`commit -a`; chỉ add đúng file. Cần user chốt cách chuẩn hoá (vd `core.autocrlf=input` hoặc `.gitattributes`). Máy này cũng không có lệnh `python`, phải gọi `python3`.
 
 - **G-094** 🟠 🟡 (2026-12-22) Lượt B14 D3 11/D4 1 phát hiện thực thể trùng hoặc gộp nhầm, chưa sửa DB:
   - Trùng: i00153 Hư Thiên Bảo Đỉnh = i00002 Hư Thiên Đỉnh; i00141 tiểu bình + i00144 tiểu bình thần bí = i00097 Chưởng Thiên Bình (xem G-070). Đang có dòng đời song song, nên gộp trước khi deploy.
@@ -141,7 +141,7 @@
 
 - **G-105** ⚪ 🔓 (2026-12-22) Còn lại sau B16 (M0–M7 xong): i00593 "linh nhũ" seq 1871 và i00459 "Hỏa Đỉnh" seq 1773 chưa rõ là vật nào; c00538 La Hầu chưa rõ 1 hay 2 cá thể; alias, owner sai, mốc conf low và mốc thiếu do arc ở G-094–G-104 chưa sửa; trang gộp có thể còn mốc trùng ý lệch > 1 chương; chạy lại b14 load thì mốc của phần tách về lại id gốc.
 
-- **G-106** ⚪ 🔓 (2026-12-22) web/static/site.css và web/templates/base.html đã lên prod nhưng chưa commit (không thuộc phiên B14/B16).
+- **G-106** ⚪ ✅ (2026-12-22) web/static/site.css và web/templates/base.html đã lên prod nhưng chưa commit (không thuộc phiên B14/B16).
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.
 - **G-096** ⚪ 🟡 (2026-12-22) B14 D4 lượt 31: i00505 ngân châm gộp nhầm châm của mỹ phụ Tinh Tộc (ch.1533) với bộ của Hàn Lập, phân loại B11 cần rà; i00494 mộc hạp gộp nhiều hộp khác nhau; i00490 vạn năm linh dược là khái niệm chung; i00486 Huyền Thiên Linh Quả chỉ có mốc đến ch.1358 dù còn xuất hiện ở ch.1409–1678 (cân nhắc mở arc).
