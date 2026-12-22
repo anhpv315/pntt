@@ -1,0 +1,72 @@
+{
+ "id": "c00229",
+ "related_ids": [],
+ "note": "Bạch Vân Hinh (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2026,
+  2027,
+  2028,
+  2038,
+  2039,
+  2045,
+  2055,
+  2133
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Vân Hinh",
+    "first_seq": 2037
+   },
+   {
+    "name": "Bạch tiên tử",
+    "first_seq": 2037
+   },
+   {
+    "name": "mỹ phụ",
+    "first_seq": 2037
+   },
+   {
+    "name": "phu nhân",
+    "first_seq": 2037
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 2037
+   },
+   {
+    "name": "thập tam cô tổ",
+    "first_seq": 2037
+   },
+   {
+    "name": "Bạch đạo hữu",
+    "first_seq": 2045
+   },
+   {
+    "name": "Vân nhi",
+    "first_seq": 2045
+   },
+   {
+    "name": "Hinh nhi",
+    "first_seq": 2048
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

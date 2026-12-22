@@ -1,0 +1,61 @@
+{
+ "id": "c00218",
+ "related_ids": [],
+ "note": "Ngao Thanh (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1374,
+  1375,
+  1379,
+  1384
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngao Thanh",
+    "first_seq": 1369
+   },
+   {
+    "name": "Ngao Thanh Chước",
+    "first_seq": 1374
+   },
+   {
+    "name": "hắc nữ",
+    "first_seq": 1374
+   },
+   {
+    "name": "Ngao cô nương",
+    "first_seq": 1379
+   },
+   {
+    "name": "Ngao sư tỷ",
+    "first_seq": 1379
+   },
+   {
+    "name": "Ngao đạo hữu",
+    "first_seq": 1379
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Linh Tướng",
+    "first_seq": 1374
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

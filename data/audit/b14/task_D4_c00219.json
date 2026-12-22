@@ -1,0 +1,74 @@
+{
+ "id": "c00219",
+ "related_ids": [],
+ "note": "Thanh Tiểu (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1485,
+  1486,
+  1487,
+  1488,
+  1490,
+  1491
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Tiểu",
+    "first_seq": 1485
+   },
+   {
+    "name": "Thanh tiên tử",
+    "first_seq": 1485
+   },
+   {
+    "name": "Thanh tiểu thư",
+    "first_seq": 1485
+   },
+   {
+    "name": "Thanh đạo hữu",
+    "first_seq": 1485
+   },
+   {
+    "name": "Thanh tỷ tỷ",
+    "first_seq": 1486
+   },
+   {
+    "name": "Thanh muội muội",
+    "first_seq": 1491
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1485
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1485,
+    "value": "sư phụ của Châu nhi (Hỏa Dương Tộc)"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "vào căn nhà gỗ gặp Hàn Lập",
+     "first_seq": 1485,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

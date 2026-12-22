@@ -1,0 +1,63 @@
+{
+ "id": "c00214",
+ "related_ids": [],
+ "note": "Hỏa Lão (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1225,
+  1226,
+  1250,
+  1251,
+  1252,
+  1253,
+  1254,
+  1277,
+  1285,
+  1286,
+  1288,
+  1327
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Lão",
+    "first_seq": 1220
+   },
+   {
+    "name": "Hỏa lão",
+    "first_seq": 1250
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 1250
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1250,
+    "value": "thương hào (lão giả dẫn thương đội)"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Xuyên Vân Sơn (dẫn thương đội đi qua)",
+     "first_seq": 1250,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

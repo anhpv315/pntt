@@ -107,6 +107,7 @@
 - **G-094** 🟠 🔓 (2026-12-22) Lượt B14 D3 11/D4 1 phát hiện thực thể trùng hoặc gộp nhầm, chưa sửa DB:
   - Trùng: i00153 Hư Thiên Bảo Đỉnh = i00002 Hư Thiên Đỉnh; i00141 tiểu bình + i00144 tiểu bình thần bí = i00097 Chưởng Thiên Bình (xem G-070). Đang có dòng đời song song, nên gộp trước khi deploy.
   - Gộp nhầm: c00194 Âu Dương (3 người: đại hán Ngọc Hoàn Cư seq 371, trưởng lão Tiểu Cực Cung, nho sinh Linh giới seq 1327); c00202 Kim lão quái (seq 1282–1285 là Kim sắc đồng tử ở Linh giới); i00139 Ngân kiếm (seq 1983–1988 là kiếm khác); i00142 cổ kính (≥5 gương, để Dòng đời rỗng).
+  - Lượt D4 2: c00225 Ma Anh và c00539 Đệ nhị Nguyên Anh (tên chung) cùng nói về đệ nhị Nguyên Anh của Hàn Lập ở seq 1458–1462, cần xem có gộp không; c00205 Phùng Chẩm: nguồn viết lẫn tên với Phong Nhạc (c00204) ở seq 870/878/879; c00204 kết cục conf low.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 ## Đã đóng

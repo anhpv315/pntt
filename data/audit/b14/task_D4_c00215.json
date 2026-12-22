@@ -1,0 +1,119 @@
+{
+ "id": "c00215",
+ "related_ids": [],
+ "note": "Hoàng Lương Linh Quân (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1233,
+  1236,
+  1238,
+  1241,
+  1242,
+  1245,
+  1246,
+  1247,
+  1248,
+  1249
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Lương Chân Quân",
+    "first_seq": 1233
+   },
+   {
+    "name": "Hoàng Lương Linh Quân",
+    "first_seq": 1233
+   },
+   {
+    "name": "Hoàng Lương tiền bối",
+    "first_seq": 1233
+   },
+   {
+    "name": "Hoàng Lương Linh Quan",
+    "first_seq": 1236
+   },
+   {
+    "name": "Hoàng Lương lão nhi",
+    "first_seq": 1236
+   },
+   {
+    "name": "Lữ tiền bối",
+    "first_seq": 1236
+   },
+   {
+    "name": "hoàng bào nhân",
+    "first_seq": 1236
+   },
+   {
+    "name": "Hoàn Lương Linh Quân",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng Lương linh quân",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng Lương đạo hữu",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng huynh",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng mỗ",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàng đạo hữu",
+    "first_seq": 1241
+   },
+   {
+    "name": "Linh Quân",
+    "first_seq": 1241
+   },
+   {
+    "name": "Hoàn Lương huynh",
+    "first_seq": 1247
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1238
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "rời động phủ, cưỡi thú xa bay qua thành",
+     "first_seq": 1233,
+     "n": 1
+    },
+    {
+     "place": "đang đi tới Hỗn Độn Cốc cùng Lam thành chủ",
+     "first_seq": 1238,
+     "n": 1
+    },
+    {
+     "place": "Lạc Nhật Thành rồi đi Man Hoang",
+     "first_seq": 1250,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

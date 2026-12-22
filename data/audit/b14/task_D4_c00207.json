@@ -1,0 +1,99 @@
+{
+ "id": "c00207",
+ "related_ids": [],
+ "note": "Thiết sí ma (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  1558,
+  1578,
+  1586,
+  1587,
+  1588,
+  1590
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiết Sí Ma",
+    "first_seq": 924
+   },
+   {
+    "name": "Cự Thử",
+    "first_seq": 1558
+   },
+   {
+    "name": "Thiết Sí",
+    "first_seq": 1558
+   },
+   {
+    "name": "Thiết Sí ma",
+    "first_seq": 1558
+   },
+   {
+    "name": "Thiết bá phụ",
+    "first_seq": 1586
+   },
+   {
+    "name": "Thiết huynh",
+    "first_seq": 1586
+   },
+   {
+    "name": "Thiết sí ma",
+    "first_seq": 1586
+   },
+   {
+    "name": "thanh bào nam tử",
+    "first_seq": 1586
+   },
+   {
+    "name": "Thiết si huynh",
+    "first_seq": 1590
+   },
+   {
+    "name": "Thiết sí",
+    "first_seq": 1590
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "ngoại vi sơn mạch (cùng đại quân ma thú)",
+     "first_seq": 1558,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1588,
+    "kind": "phan_than",
+    "form": "Hóa thân Cự thử (bị diệt)",
+    "desc": "Hóa thân ký phụ Cự thử của Thiết Sí bị Hàn Lập đánh chết, bản thể cảm ứng được."
+   }
+  ]
+ }
+}

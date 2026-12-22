@@ -1,0 +1,62 @@
+{
+ "id": "c00223",
+ "related_ids": [],
+ "note": "Cửu Dạ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1553,
+  1560,
+  1563,
+  1572
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cửu Dạ",
+    "first_seq": 1552
+   },
+   {
+    "name": "ma thú hình người tên Cửu Dạ",
+    "first_seq": 1560
+   },
+   {
+    "name": "cao giai ma thú",
+    "first_seq": 1572
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1572
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "vào thông đạo ma khí",
+     "first_seq": 1563,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 1589,
+    "kind": "bi_huy",
+    "form": "chết (bị Thiên ngoại Ma quân đánh)",
+    "desc": "Cửu Dạ truy tung một mình, kinh động Thiên ngoại Ma quân phụ thân vào huyệt linh nên bị một kích chết (chỉ được kể lại)."
+   }
+  ]
+ }
+}

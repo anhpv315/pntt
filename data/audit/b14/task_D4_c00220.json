@@ -1,0 +1,94 @@
+{
+ "id": "c00220",
+ "related_ids": [],
+ "note": "Giáp Thiên Mộc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1509,
+  1510,
+  1513,
+  1514,
+  1515,
+  1516,
+  1521,
+  1522,
+  1523
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giáp Thiên Mộc",
+    "first_seq": 1508
+   },
+   {
+    "name": "dị tộc nhân tóc dài",
+    "first_seq": 1508
+   },
+   {
+    "name": "Giáp mỗ",
+    "first_seq": 1510
+   },
+   {
+    "name": "Giáp tiên sinh",
+    "first_seq": 1510
+   },
+   {
+    "name": "Giáp đại sư",
+    "first_seq": 1510
+   },
+   {
+    "name": "Giáp đạo hữu",
+    "first_seq": 1510
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1508
+   },
+   {
+    "realm": "Thượng tộc (giai)",
+    "first_seq": 1513
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1509,
+    "value": "Vạn cổ tộc"
+   },
+   {
+    "seq": 1510,
+    "value": "Vạn cổ tộc (huyết mạch không thuần)"
+   },
+   {
+    "seq": 1525,
+    "value": "Vạn Cổ Tộc (khôi lỗi sư đỉnh giai)"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "điện phủ truyền tống bí mật của Vạn cổ tộc",
+     "first_seq": 1514,
+     "n": 1
+    },
+    {
+     "place": "đi gặp trưởng lão Vạn cổ tộc (Thiên húc các)",
+     "first_seq": 1516,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

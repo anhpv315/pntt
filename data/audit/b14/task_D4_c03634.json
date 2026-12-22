@@ -1,0 +1,56 @@
+{
+ "id": "c03634",
+ "related_ids": [],
+ "note": "Phong Tà (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1688,
+  2136
+ ],
+ "summary_mentions": [
+  1938,
+  1956,
+  1960,
+  2106
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong Tà",
+    "first_seq": 1938
+   },
+   {
+    "name": "Phong mỗ",
+    "first_seq": 1938
+   },
+   {
+    "name": "Phong lão quái",
+    "first_seq": 1956
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "không gian hộp gỗ sâu dưới sông băng",
+     "first_seq": 1960,
+     "n": 1
+    }
+   ],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

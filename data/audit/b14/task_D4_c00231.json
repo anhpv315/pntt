@@ -1,0 +1,98 @@
+{
+ "id": "c00231",
+ "related_ids": [],
+ "note": "Lam Bộc Thánh Tổ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2051,
+  2059,
+  2105,
+  2108,
+  2109,
+  2110,
+  2111,
+  2122,
+  2125,
+  2126,
+  2127,
+  2128,
+  2129,
+  2131,
+  2132,
+  2133,
+  2240
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam Bộc Thánh Tổ",
+    "first_seq": 2113
+   },
+   {
+    "name": "Lam Bộc",
+    "first_seq": 2125
+   },
+   {
+    "name": "Lam Bộc Thanh Tổ",
+    "first_seq": 2125
+   },
+   {
+    "name": "Lam Bộc thánh tổ",
+    "first_seq": 2125
+   },
+   {
+    "name": "Lam tỷ tỷ",
+    "first_seq": 2125
+   },
+   {
+    "name": "lam bào thiếu phụ",
+    "first_seq": 2125
+   },
+   {
+    "name": "Lam Bộc Thánh tổ",
+    "first_seq": 2129
+   },
+   {
+    "name": "thiếu phụ mặc lam bào",
+    "first_seq": 2129
+   },
+   {
+    "name": "thánh tổ Lam Bộc",
+    "first_seq": 2240
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "bay đi",
+     "first_seq": 2132,
+     "n": 1
+    },
+    {
+     "place": "cùng bốn người đến đỉnh núi dò dấu Bảo Hoa, tiếp tới Đồng La",
+     "first_seq": 2133,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "c00216",
+ "related_ids": [],
+ "note": "Triệu Vô Quy (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1255,
+  1281,
+  1284,
+  1289,
+  1290,
+  1291
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch diện tu sĩ",
+    "first_seq": 1253
+   },
+   {
+    "name": "Bạch sam tu sĩ",
+    "first_seq": 1253
+   },
+   {
+    "name": "Kim Giáp tu sĩ mặt trắng không râu",
+    "first_seq": 1253
+   },
+   {
+    "name": "Triệu Vô Quy",
+    "first_seq": 1253
+   },
+   {
+    "name": "Triệu tiền bối",
+    "first_seq": 1253
+   },
+   {
+    "name": "Triệu Thiên Vệ",
+    "first_seq": 1281
+   },
+   {
+    "name": "Triệu thiên vệ",
+    "first_seq": 1281
+   },
+   {
+    "name": "Triệu huynh",
+    "first_seq": 1289
+   },
+   {
+    "name": "Triệu tu sĩ",
+    "first_seq": 1289
+   },
+   {
+    "name": "Triệu đạo hữu",
+    "first_seq": 1289
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1255
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

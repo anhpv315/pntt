@@ -1,0 +1,171 @@
+{
+ "id": "c00206",
+ "related_ids": [],
+ "note": "Huyễn vương (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  872,
+  879,
+  881,
+  882,
+  884,
+  885,
+  888,
+  903,
+  911,
+  920,
+  921,
+  933,
+  948,
+  952,
+  953,
+  954,
+  964,
+  965,
+  966,
+  967,
+  969,
+  970,
+  973,
+  976,
+  978,
+  979,
+  980,
+  981,
+  982,
+  983,
+  984,
+  985,
+  986,
+  987,
+  992,
+  1013,
+  1032,
+  1034,
+  1047,
+  1060,
+  1061,
+  1062,
+  1063,
+  1084,
+  1085,
+  1104,
+  1119,
+  1130,
+  1131,
+  1132,
+  1134,
+  1140,
+  1145,
+  1154,
+  1156,
+  1160,
+  1180,
+  1181,
+  1185,
+  1186,
+  1187,
+  1188,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyễn Diệp vương",
+    "first_seq": 872
+   },
+   {
+    "name": "Huyễn vương",
+    "first_seq": 872
+   },
+   {
+    "name": "Bổn vương",
+    "first_seq": 873
+   },
+   {
+    "name": "phụ vương",
+    "first_seq": 873
+   },
+   {
+    "name": "trung niên nam tử trong quan tài giữa",
+    "first_seq": 873
+   },
+   {
+    "name": "Đại vương",
+    "first_seq": 873
+   },
+   {
+    "name": "Huyền Diệp lão ma",
+    "first_seq": 874
+   },
+   {
+    "name": "Huyễn Diệp lão ma",
+    "first_seq": 874
+   },
+   {
+    "name": "bổn vương",
+    "first_seq": 874
+   },
+   {
+    "name": "trung niên nam tử",
+    "first_seq": 874
+   },
+   {
+    "name": "đại vương (thi vương nam)",
+    "first_seq": 874
+   },
+   {
+    "name": "Huyễn",
+    "first_seq": 881
+   },
+   {
+    "name": "Huyễn huynh",
+    "first_seq": 881
+   },
+   {
+    "name": "lão ma",
+    "first_seq": 881
+   },
+   {
+    "name": "vạn năm thi vương",
+    "first_seq": 881
+   },
+   {
+    "name": "Huyễn Diệp Vương",
+    "first_seq": 903
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 903
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "rời mộ thất",
+     "first_seq": 878,
+     "n": 1
+    },
+    {
+     "place": "Tuyết Lăng sơn mạch (vùng sâu)",
+     "first_seq": 903,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

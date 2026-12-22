@@ -4,9 +4,9 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 15/934) và K1 logo PNTTWIKI bản premium
+task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 39/934) và K1 logo PNTTWIKI bản premium
 state: IN_PROGRESS
-stopped_at: B14 xong D4 lượt 1 (15), DB local 5144 mốc, 0 lỗi, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
+stopped_at: B14 xong D4 lượt 2 (39 đối tượng), DB local 5353 mốc, 0 lỗi, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
 next: Gõ 'tiếp tục': chạy tiếp D4 (run_batches b14 D4 --dry/--post, 24 đối tượng/lượt); K1: khi user duyệt thì xuất lại SVG, gắn web
 blocker: B14: -; K1: chờ user duyệt bản premium
 changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
@@ -75,6 +75,7 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] Xuất `design/k1-logo/logo-{xanh,do}.svg` (nắp khoét lỗ thật, nền trong suốt) và `favicon-{xanh,do}.svg` (bỏ vòng + quầng cho cỡ nhỏ)
 - [ ] Logo ngang (chữ PNTTWIKI Cinzel) chưa xuất SVG — cần đổi chữ sang đường nét
 - [x] 2026-12-21 Bản tinh chỉnh (premium), artboard "Bản tinh chỉnh" trên canvas: nguồn `design/k1-logo/build_logo.py` (+ `bamboo_alpha.svgfrag`, `bamboo_nodes.svgfrag`, `slash_veins.svgfrag`); chi tiết + các quyết định của user trong changelog `2026-12-21-k1-logo.md`
+- [ ] 2026-12-22 Biến thể `trang` (bạch ngọc bán trong suốt) cho header nền xanh: đã có trong `build_logo.py` + canvas, ⏸ chờ user duyệt
 - [ ] Xuất lại `logo-*.svg`, `favicon-*.svg` từ bản premium (file hiện tại là bản đầu, trước tinh chỉnh)
 - [ ] Gắn vào web + icon nhân vật/thực thể; canvas thiết kế: claude.ai/artifact/KWE1MVJnEbB1iPntBPpZKw
 

@@ -1,0 +1,64 @@
+{
+ "id": "c00205",
+ "related_ids": [],
+ "note": "Phùng Chẩm (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  855,
+  856,
+  857,
+  878
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phùng Chẩm",
+    "first_seq": 853
+   },
+   {
+    "name": "lão mắt ưng",
+    "first_seq": 853
+   },
+   {
+    "name": "tử bào lão giả",
+    "first_seq": 853
+   },
+   {
+    "name": "gia chủ Phùng gia",
+    "first_seq": 878
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 853
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 855,
+    "value": "đầu phục Khổng gia"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

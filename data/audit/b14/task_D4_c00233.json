@@ -1,0 +1,79 @@
+{
+ "id": "c00233",
+ "related_ids": [],
+ "note": "Tà Liên (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2207,
+  2208,
+  2209,
+  2210,
+  2211,
+  2217,
+  2219,
+  2220,
+  2221,
+  2222
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thánh tổ Tà Liên",
+    "first_seq": 2207
+   },
+   {
+    "name": "Tà Liên",
+    "first_seq": 2207
+   },
+   {
+    "name": "Tà Liên Thánh Tổ",
+    "first_seq": 2207
+   },
+   {
+    "name": "Tà Liên đạo hữu",
+    "first_seq": 2207
+   },
+   {
+    "name": "Thánh Tổ Tà Liên",
+    "first_seq": 2211
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Thánh Tổ",
+    "first_seq": 2219
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Triêu Thiên Phong, dãy núi Vạn Hoa",
+     "first_seq": 2208,
+     "n": 1
+    },
+    {
+     "place": "đi tu bổ một mắt trận trong cung điện ngầm cùng Hàn Lập",
+     "first_seq": 2217,
+     "n": 1
+    },
+    {
+     "place": "rời đi hội họp nhóm khác",
+     "first_seq": 2221,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

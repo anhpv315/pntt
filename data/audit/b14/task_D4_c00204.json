@@ -1,0 +1,88 @@
+{
+ "id": "c00204",
+ "related_ids": [],
+ "note": "Phong Nhạc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  702,
+  850,
+  851,
+  852,
+  853,
+  854,
+  855,
+  856,
+  857,
+  860
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong Nhạc",
+    "first_seq": 850
+   },
+   {
+    "name": "Phong mỗ",
+    "first_seq": 850
+   },
+   {
+    "name": "Phong tiên sư",
+    "first_seq": 850
+   },
+   {
+    "name": "lam bào nhân",
+    "first_seq": 850
+   },
+   {
+    "name": "Phong đạo hữu",
+    "first_seq": 852
+   },
+   {
+    "name": "Phùng đạo hữu",
+    "first_seq": 852
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 853
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 850,
+    "value": "được Hồng Lang bộ thuê hộ tống (Trúc cơ kỳ)"
+   },
+   {
+    "seq": 855,
+    "value": "Phùng gia (trưởng tử, trực hệ)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "đống loạn thạch (bị Hàn Lập mang theo)",
+     "first_seq": 856,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

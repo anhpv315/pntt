@@ -1,0 +1,75 @@
+{
+ "id": "c00236",
+ "related_ids": [],
+ "note": "Bất Diệt Thiên Tôn (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2155,
+  2156,
+  2157,
+  2306,
+  2307,
+  2308,
+  2309,
+  2310,
+  2311,
+  2312,
+  2371,
+  2379,
+  2384,
+  2413,
+  2416,
+  2432
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bất Diệt Thiên Tôn",
+    "first_seq": 2299
+   },
+   {
+    "name": "Bất Diệt đạo hữu",
+    "first_seq": 2306
+   },
+   {
+    "name": "Cự Hán",
+    "first_seq": 2306
+   },
+   {
+    "name": "Cự Nhân",
+    "first_seq": 2306
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 2307
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2308
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "ngọn núi cách sơn cốc vạn dặm, rình Thanh Nguyên Tử",
+     "first_seq": 2306,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
