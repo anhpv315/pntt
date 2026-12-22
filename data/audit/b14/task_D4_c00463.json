@@ -1,0 +1,47 @@
+{
+ "id": "c00463",
+ "related_ids": [],
+ "note": "Tôn tiên sứ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Tôn tiên sứ",
+    "first_seq": 860
+   },
+   {
+    "name": "bổn phu nhân",
+    "first_seq": 860
+   },
+   {
+    "name": "tử phát mỹ phụ",
+    "first_seq": 860
+   },
+   {
+    "name": "tử y mỹ phụ",
+    "first_seq": 860
+   },
+   {
+    "name": "Tôn tiên sư",
+    "first_seq": 863
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

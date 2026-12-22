@@ -1,0 +1,58 @@
+{
+ "id": "c00493",
+ "related_ids": [],
+ "note": "Kim Hoa lão tổ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1117,
+  1118,
+  1119,
+  1120,
+  1122
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Hoa lão tổ",
+    "first_seq": 1117
+   },
+   {
+    "name": "Kim bào đại hán",
+    "first_seq": 1117
+   },
+   {
+    "name": "Kim mỗ",
+    "first_seq": 1117
+   },
+   {
+    "name": "đại hán đầu bóng",
+    "first_seq": 1117
+   },
+   {
+    "name": "Kim Hoa Lão Tổ",
+    "first_seq": 1120
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1117
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

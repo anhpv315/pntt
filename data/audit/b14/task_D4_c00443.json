@@ -1,0 +1,39 @@
+{
+ "id": "c00443",
+ "related_ids": [],
+ "note": "Bạch Thư Quân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  701,
+  768
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Thư Quân",
+    "first_seq": 701
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 701
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "c00489",
+ "related_ids": [],
+ "note": "Hoàng Tuyền quỷ mẫu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1057,
+  1079,
+  1080,
+  1081
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Tuyền quỷ mẫu",
+    "first_seq": 1057
+   },
+   {
+    "name": "Huyền Tuyền quỷ mẫu",
+    "first_seq": 1057
+   },
+   {
+    "name": "Hoàng Tuyền Quỷ Mẫu",
+    "first_seq": 1079
+   },
+   {
+    "name": "Quỷ Mẫu",
+    "first_seq": 1079
+   },
+   {
+    "name": "bản Quỷ Nữ",
+    "first_seq": 1079
+   },
+   {
+    "name": "lão thân",
+    "first_seq": 1079
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1079
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

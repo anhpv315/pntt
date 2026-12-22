@@ -1,0 +1,56 @@
+{
+ "id": "c00492",
+ "related_ids": [],
+ "note": "Hoàng Côn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1100,
+  1101,
+  1102
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Côn",
+    "first_seq": 1101
+   },
+   {
+    "name": "Hoàng bào lão giả",
+    "first_seq": 1101
+   },
+   {
+    "name": "Hoàng tiền bối",
+    "first_seq": 1101
+   },
+   {
+    "name": "Hoàng đạo hữu",
+    "first_seq": 1101
+   },
+   {
+    "name": "Hoàng Côn trưởng lão",
+    "first_seq": 1160
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1102,
+    "value": "Nghịch Tinh Minh (được mời về, chủ sự một đảo nhỏ)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

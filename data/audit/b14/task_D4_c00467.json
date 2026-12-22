@@ -1,0 +1,61 @@
+{
+ "id": "c00467",
+ "related_ids": [],
+ "note": "Vi lão (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  891,
+  892,
+  927
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vi lão",
+    "first_seq": 891
+   },
+   {
+    "name": "hồng kiểm lão giả",
+    "first_seq": 891
+   },
+   {
+    "name": "lão giả họ Vi",
+    "first_seq": 891
+   },
+   {
+    "name": "Vi sư bá",
+    "first_seq": 892
+   },
+   {
+    "name": "Vi đại sư",
+    "first_seq": 892
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 891
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 891,
+    "value": "luyện khí đại sư của Tam Hoàng quan, phụ trách Luyện Khí điện"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

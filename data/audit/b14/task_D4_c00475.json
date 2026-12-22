@@ -1,0 +1,77 @@
+{
+ "id": "c00475",
+ "related_ids": [],
+ "note": "Trịnh Vệ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  965,
+  973,
+  988,
+  1006,
+  1007
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trịnh Vệ",
+    "first_seq": 964
+   },
+   {
+    "name": "Trịnh huynh",
+    "first_seq": 964
+   },
+   {
+    "name": "Trịnh mỗ",
+    "first_seq": 964
+   },
+   {
+    "name": "Tứ tán chân nhân",
+    "first_seq": 964
+   },
+   {
+    "name": "tứ phương tán nhân",
+    "first_seq": 964
+   },
+   {
+    "name": "Tứ Tán chân nhân",
+    "first_seq": 969
+   },
+   {
+    "name": "tán chân nhân Trịnh Vệ",
+    "first_seq": 969
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 965
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 973,
+    "value": "lén bỏ đi cùng Độc Thánh môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "trong ảo trận Côn Ngô Sơn",
+     "first_seq": 965,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

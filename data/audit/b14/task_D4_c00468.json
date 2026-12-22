@@ -1,0 +1,42 @@
+{
+ "id": "c00468",
+ "related_ids": [],
+ "note": "Phương Chử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  897,
+  898
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phương Chử",
+    "first_seq": 897
+   },
+   {
+    "name": "Phương Xử",
+    "first_seq": 897
+   },
+   {
+    "name": "Phượng Xử",
+    "first_seq": 897
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

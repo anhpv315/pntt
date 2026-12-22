@@ -1,0 +1,41 @@
+{
+ "id": "c00461",
+ "related_ids": [],
+ "note": "Thố Mãnh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  845
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thố Mãnh",
+    "first_seq": 845
+   },
+   {
+    "name": "Thô Mãnh",
+    "first_seq": 846
+   },
+   {
+    "name": "Thổ Mãnh",
+    "first_seq": 846
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

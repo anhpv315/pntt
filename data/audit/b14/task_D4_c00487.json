@@ -1,0 +1,76 @@
+{
+ "id": "c00487",
+ "related_ids": [],
+ "note": "cung chủ Tiểu Cực Cung (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  893,
+  913,
+  914,
+  948,
+  950,
+  953,
+  954,
+  955,
+  959,
+  1050,
+  1051,
+  1052,
+  1056,
+  1057,
+  1071,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liễu sư tỷ",
+    "first_seq": 1050
+   },
+   {
+    "name": "cung chủ",
+    "first_seq": 1050
+   },
+   {
+    "name": "cung chủ Tiểu Cực Cung",
+    "first_seq": 1050
+   },
+   {
+    "name": "mỹ phụ họ Liễu",
+    "first_seq": 1050
+   },
+   {
+    "name": "trung niên mỹ phụ",
+    "first_seq": 1050
+   },
+   {
+    "name": "Quan Phụ",
+    "first_seq": 1055
+   },
+   {
+    "name": "mỹ phụ",
+    "first_seq": 1055
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

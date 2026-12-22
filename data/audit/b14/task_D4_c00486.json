@@ -1,0 +1,64 @@
+{
+ "id": "c00486",
+ "related_ids": [],
+ "note": "Nhâm Bích (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1037,
+  1038
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhâm Bích",
+    "first_seq": 1036
+   },
+   {
+    "name": "Nhâm huynh",
+    "first_seq": 1036
+   },
+   {
+    "name": "Nhâm mỗ",
+    "first_seq": 1036
+   },
+   {
+    "name": "tu sĩ họ Nhâm",
+    "first_seq": 1036
+   },
+   {
+    "name": "Nhâm sư bá",
+    "first_seq": 1038
+   },
+   {
+    "name": "Nhâm sư huynh",
+    "first_seq": 1038
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1036
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1037,
+    "value": "Tiểu Cực cung (trưởng lão nội cung)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

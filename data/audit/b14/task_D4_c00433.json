@@ -1,0 +1,39 @@
+{
+ "id": "c00433",
+ "related_ids": [],
+ "note": "Mạnh Địch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  611,
+  612,
+  615
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mạnh Địch",
+    "first_seq": 610
+   },
+   {
+    "name": "thanh niên áo đen",
+    "first_seq": 610
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "c00491",
+ "related_ids": [],
+ "note": "Ôn Thanh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  913,
+  1050,
+  1051,
+  1052,
+  1056,
+  1071,
+  1077,
+  1078,
+  1079,
+  1080,
+  1081,
+  1089,
+  1090,
+  1091,
+  1092,
+  1093,
+  1112,
+  1113,
+  1114,
+  1159,
+  1164
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "cung chủ",
+    "first_seq": 1089
+   },
+   {
+    "name": "nữ tử Song Thánh",
+    "first_seq": 1089
+   },
+   {
+    "name": "nữ tử che mặt",
+    "first_seq": 1089
+   },
+   {
+    "name": "Ôn Thanh",
+    "first_seq": 1089
+   },
+   {
+    "name": "Thiên Tinh Song Thánh",
+    "first_seq": 1114
+   },
+   {
+    "name": "Thánh Tôn",
+    "first_seq": 1114
+   },
+   {
+    "name": "cung trang nữ tử",
+    "first_seq": 1114
+   },
+   {
+    "name": "cung trang thiếu phụ",
+    "first_seq": 1114
+   },
+   {
+    "name": "Ôn đạo hữu",
+    "first_seq": 1114
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1092
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "động quật Thánh Sơn (Thiên Tinh Thành)",
+     "first_seq": 1092,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

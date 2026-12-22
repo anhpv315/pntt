@@ -1,0 +1,86 @@
+{
+ "id": "c00469",
+ "related_ids": [],
+ "note": "Phú lão (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  905,
+  906,
+  907,
+  917,
+  918,
+  923,
+  938,
+  939,
+  940,
+  941,
+  942,
+  944,
+  945,
+  948,
+  954,
+  959,
+  960,
+  961,
+  963,
+  965,
+  966,
+  967,
+  968,
+  974,
+  989
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phú huynh",
+    "first_seq": 905
+   },
+   {
+    "name": "Phú lão",
+    "first_seq": 905
+   },
+   {
+    "name": "Phú mỗ",
+    "first_seq": 905
+   },
+   {
+    "name": "Phú tiền bối",
+    "first_seq": 905
+   },
+   {
+    "name": "Phú đạo hữu",
+    "first_seq": 905
+   },
+   {
+    "name": "lão giả họ Phú",
+    "first_seq": 905
+   },
+   {
+    "name": "lão giả mặt đỏ",
+    "first_seq": 905
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 905
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

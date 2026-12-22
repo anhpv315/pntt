@@ -124,6 +124,7 @@
   - Lượt D4 15: nghi trùng Phệ Linh chân hỏa i00321 = i00312 = i00039 (và i02996, t00022, t00204, t01138, x00006); Hỗn Nguyên Xích i00324 ~ i00568, i00590, i02520. Gộp nhầm: i00310, i00311 (nên tách/ẩn), i00315, i00326, i00319. Conf low: i00317 ch.1699, i00322 ch.2424, i00311 ch.1672/2364/2392. i00312 còn xuất hiện sau seq 1687 chưa ghi.
   - Lượt D4 16: c00379 Tiểu Hắc gộp nhầm (ch.219 là tráng hán tiệm luyện khí, cần tách); c00374 "Đinh lão" ch.353/548 nghi người khác. Alias c00366 "Độc Bá"/"Độc phách" sơn trang.
   - Lượt D4 17: nghi trùng c00400 = c00247 (Tùng Văn / Thanh Văn đạo sĩ), c00401 = c00186 (Ngô Cửu Chỉ). c00392 (nhóm Huyết Thị) lẫn mốc Thiết La của c00398. Hint "Thanh đạo hữu" của c00408 lẫn Thanh Dịch cư sĩ (kiểm alias).
+  - Lượt D4 18: nghi trùng c00479 = c00026 (Hướng Chi Lễ), c00475 ~ c00089 (hoá thân). c00434 Thiên Vân alias/first-last lẫn tộc Thiên Vân. Alias chung "cung chủ"/"Thánh Tôn" ở c00491. Conf low: c00493 ngọc thư, c00487 ch.1180, c00489 ch.1057, c00464 ch.870/874.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

@@ -1,0 +1,48 @@
+{
+ "id": "c00466",
+ "related_ids": [],
+ "note": "Lỗ Đại tiên sinh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  888,
+  889,
+  890
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lỗ huynh",
+    "first_seq": 888
+   },
+   {
+    "name": "Lỗ Đại tiên sinh",
+    "first_seq": 888
+   },
+   {
+    "name": "Lỗ đạo hữu",
+    "first_seq": 888
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 888
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

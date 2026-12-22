@@ -1,0 +1,49 @@
+{
+ "id": "c00465",
+ "related_ids": [],
+ "note": "Thiên Phong chân quân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  879
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Phong chân quân",
+    "first_seq": 874
+   },
+   {
+    "name": "Thiên Phong huynh",
+    "first_seq": 874
+   },
+   {
+    "name": "Thiên Phong chân nhân",
+    "first_seq": 881
+   },
+   {
+    "name": "Thiên Phong đạo hữu",
+    "first_seq": 881
+   },
+   {
+    "name": "Thiên Phong đạo quân",
+    "first_seq": 881
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

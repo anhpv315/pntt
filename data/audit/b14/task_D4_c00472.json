@@ -1,0 +1,38 @@
+{
+ "id": "c00472",
+ "related_ids": [],
+ "note": "Nhạc Chân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  925,
+  926
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhạc Chân",
+    "first_seq": 925
+   },
+   {
+    "name": "Nhạc sư điệt",
+    "first_seq": 925
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "c00441",
+ "related_ids": [],
+ "note": "Viên Khôn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  690,
+  691
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Viên Khôn",
+    "first_seq": 690
+   },
+   {
+    "name": "Viên đại quản sự",
+    "first_seq": 690
+   },
+   {
+    "name": "Viên sư điệt",
+    "first_seq": 691
+   },
+   {
+    "name": "Viên đại quản gia",
+    "first_seq": 691
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 690
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 690,
+    "value": "quản sự Yểm Nguyệt Tông (thu mua vật phẩm thế tục)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}
