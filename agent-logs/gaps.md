@@ -133,6 +133,7 @@
   - Lượt D4 24: nghi trùng x00151 ~ x00148, x00172 = x00044 (~x00210), x00166 = x00006/i00039/i00312... (Phệ Linh hỏa điểu). Gộp nhầm: x00154, x00161, x00164, x00165, x00170, x00171 (x00171 gần rỗng). Mốc ngoài arc chưa ghi: x00162 ch.1733/1970, x00172 ch.1784-1788, x00166 ch.2073/2290.
   - Lượt D4 25: nên gộp i00358 = i00173 (Thanh Ngưng Kính), i00357 = i00873. Lô 1900-1905 gộp nhầm hộp khác vào i00346 (relation id 8205; i02879/i02868/i02939/i02973). i00339 ~ công pháp Trường Xuân công; i00362 là loại nguyên liệu nhiều khối. Conf low: i00351 ch.210.
   - Lượt D4 26: nên gộp i00386 = i00004 = i00063 (Nguyên Từ sơn). Gộp nhầm theo tên chung: i00364, i00373, i00378, i00379; i00377 cần kiểm. i00369/i00370 nghi là chiêu của Thanh Nguyên Kiếm Quyết, không phải pháp bảo. Conf low: i00370 ch.322, i00375 ch.265.
+  - Lượt D4 27: i00405 ("bình đan dược") là tên chung, cả 3 mốc conf low, nên ẩn. Gộp nhầm: i00388 (cờ ch.841 cần tách). i00402 vật dụng chung, nên tách/ẩn. Kiểm i00408 ~ Âm Linh Thủy; link i00392 ch.528 nghi sai; i00391 thực là mồi bẫy (sửa mô tả).
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.
