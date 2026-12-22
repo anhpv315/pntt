@@ -1,0 +1,88 @@
+{
+ "id": "c00578",
+ "related_ids": [],
+ "note": "Lam tôn giả (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1882,
+  1883,
+  1886,
+  1887,
+  1888,
+  1889,
+  1890
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam huynh",
+    "first_seq": 1882
+   },
+   {
+    "name": "Lam tôn giả",
+    "first_seq": 1882
+   },
+   {
+    "name": "Lam đạo hữu",
+    "first_seq": 1882
+   },
+   {
+    "name": "Ma tộc lam vân",
+    "first_seq": 1882
+   },
+   {
+    "name": "Lam Vân tôn giả",
+    "first_seq": 1888
+   },
+   {
+    "name": "Lam văn Ma tộc",
+    "first_seq": 1888
+   },
+   {
+    "name": "Lam văn ma tôn",
+    "first_seq": 1888
+   },
+   {
+    "name": "Lam văn tôn giả",
+    "first_seq": 1888
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1886
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "trên đường tụ tập với Lực tôn giả",
+     "first_seq": 1883,
+     "n": 1
+    },
+    {
+     "place": "ma trận tạm thời trên tiểu sơn gần đó",
+     "first_seq": 1885,
+     "n": 1
+    },
+    {
+     "place": "chiến trường trước mặt Hàn Lập",
+     "first_seq": 1886,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

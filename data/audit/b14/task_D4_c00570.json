@@ -1,0 +1,72 @@
+{
+ "id": "c00570",
+ "related_ids": [],
+ "note": "Liễu Thanh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1727,
+  1728,
+  1729,
+  1730
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liễu Thanh",
+    "first_seq": 1727
+   },
+   {
+    "name": "Liễu di",
+    "first_seq": 1727
+   },
+   {
+    "name": "Liễu tiên tử",
+    "first_seq": 1727
+   },
+   {
+    "name": "Thiên Linh tiên tử",
+    "first_seq": 1727
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 1727
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1729
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1729,
+    "value": "Diệp gia (Thái Thượng Khách Khanh Trưởng Lão)"
+   },
+   {
+    "seq": 1730,
+    "value": "Diệp gia"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "tầng sáu Nghênh Tiên Cung, ở trên chỗ Hàn Lập",
+     "first_seq": 1728,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

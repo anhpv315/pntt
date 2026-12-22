@@ -1,0 +1,73 @@
+{
+ "id": "c00565",
+ "related_ids": [],
+ "note": "Nhạc Hoa tiên tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1716,
+  1717,
+  1719
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyệt Hoa Tiên Tử",
+    "first_seq": 1714
+   },
+   {
+    "name": "Nhạc Hoa",
+    "first_seq": 1714
+   },
+   {
+    "name": "Nhạc Hoa tiên tử",
+    "first_seq": 1714
+   },
+   {
+    "name": "Nhạc mẫu",
+    "first_seq": 1714
+   },
+   {
+    "name": "ngoại tổ mẫu",
+    "first_seq": 1714
+   },
+   {
+    "name": "thiếu phụ quần trắng",
+    "first_seq": 1714
+   },
+   {
+    "name": "Nguyệt Hoa tiên tử",
+    "first_seq": 1719
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 1719
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1716
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1719,
+    "value": "Kim Quảng Tông (nội môn đệ tử của Điền Thanh Diệp)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

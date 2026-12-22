@@ -1,0 +1,51 @@
+{
+ "id": "c00567",
+ "related_ids": [],
+ "note": "Hoàng Đãng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1717,
+  1718
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Đãng",
+    "first_seq": 1717
+   },
+   {
+    "name": "lão giả áo xám",
+    "first_seq": 1717
+   },
+   {
+    "name": "Hoàng đạo hữu",
+    "first_seq": 1718
+   },
+   {
+    "name": "khô gầy lão giả",
+    "first_seq": 1718
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1717
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

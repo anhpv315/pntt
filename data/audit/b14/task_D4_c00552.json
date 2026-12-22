@@ -1,0 +1,53 @@
+{
+ "id": "c00552",
+ "related_ids": [],
+ "note": "Huyết Anh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1558,
+  1584
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Anh",
+    "first_seq": 1558
+   },
+   {
+    "name": "huyết sắc cung trang nữ tử",
+    "first_seq": 1584
+   },
+   {
+    "name": "nữ tử huyết quang",
+    "first_seq": 1584
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "rời địa cung đi điều tra Chi tiên",
+     "first_seq": 1558,
+     "n": 1
+    },
+    {
+     "place": "bay đi bẩm báo phụ thân",
+     "first_seq": 1586,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

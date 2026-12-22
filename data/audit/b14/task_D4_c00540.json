@@ -1,0 +1,66 @@
+{
+ "id": "c00540",
+ "related_ids": [],
+ "note": "Bạch Châu nhi (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1477,
+  1478,
+  1479,
+  1482,
+  1484,
+  1485
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Châu nhi",
+    "first_seq": 1477
+   },
+   {
+    "name": "Châu nhi",
+    "first_seq": 1477
+   },
+   {
+    "name": "thiếu nữ",
+    "first_seq": 1477
+   },
+   {
+    "name": "cô gái",
+    "first_seq": 1480
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 1479
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1477,
+    "value": "Hỏa Dương Tộc; đệ tử của một thượng tộc đang tu bên ngoài"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "Hỏa Dương Thành (về lại tộc)",
+     "first_seq": 1477,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

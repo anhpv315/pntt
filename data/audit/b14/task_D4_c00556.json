@@ -1,0 +1,81 @@
+{
+ "id": "c00556",
+ "related_ids": [],
+ "note": "Hứa lão quái (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1596,
+  1600,
+  1601,
+  1602
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hứa huynh",
+    "first_seq": 1596
+   },
+   {
+    "name": "Hứa lão quái",
+    "first_seq": 1596
+   },
+   {
+    "name": "Hứa mỗ",
+    "first_seq": 1596
+   },
+   {
+    "name": "Hứa đạo hữu",
+    "first_seq": 1596
+   },
+   {
+    "name": "tử bào lão giả",
+    "first_seq": 1596
+   },
+   {
+    "name": "lão phu (Hứa)",
+    "first_seq": 1601
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1596,
+    "value": "dị tộc nhân trên Linh sơn (bị kiêng kỵ)"
+   },
+   {
+    "seq": 1600,
+    "value": "Vân tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "trước động phủ Hàn Lập",
+     "first_seq": 1600,
+     "n": 1
+    },
+    {
+     "place": "đại sảnh động phủ Hàn Lập",
+     "first_seq": 1600,
+     "n": 1
+    },
+    {
+     "place": "đỉnh linh sơn Vân Thành, rồi về động phủ riêng",
+     "first_seq": 1602,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

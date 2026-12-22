@@ -1,0 +1,106 @@
+{
+ "id": "c00577",
+ "related_ids": [],
+ "note": "Hư Linh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1738,
+  1739,
+  1741,
+  1793,
+  1794,
+  1795,
+  1796,
+  1797,
+  1798,
+  1876,
+  1877,
+  1878,
+  1883,
+  1884,
+  1897,
+  1900,
+  1901,
+  1959,
+  1963,
+  1965,
+  1972,
+  1973,
+  1975,
+  1979,
+  1980,
+  1983,
+  1984,
+  1985,
+  1986,
+  1987,
+  1988,
+  1990,
+  1991,
+  1996,
+  2002
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hư Linh",
+    "first_seq": 1793
+   },
+   {
+    "name": "Hư Linh huynh",
+    "first_seq": 1793
+   },
+   {
+    "name": "Hư Linh đạo hữu",
+    "first_seq": 1793
+   },
+   {
+    "name": "lão quái vật",
+    "first_seq": 1793
+   },
+   {
+    "name": "Hư Linh lão giả",
+    "first_seq": 1795
+   },
+   {
+    "name": "Hư linh lão giả",
+    "first_seq": 1795
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 1795
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1794,
+    "value": "Phù Du tộc"
+   },
+   {
+    "seq": 1797,
+    "value": "Thái thượng trưởng lão Phù Du Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Kim Diễm Đảo",
+     "first_seq": 1793,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

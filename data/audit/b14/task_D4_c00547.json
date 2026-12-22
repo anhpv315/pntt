@@ -1,0 +1,43 @@
+{
+ "id": "c00547",
+ "related_ids": [],
+ "note": "Tiêu Bố Y (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1536,
+  1537
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tiêu Bố Y",
+    "first_seq": 1536
+   },
+   {
+    "name": "Tiêu mỗ",
+    "first_seq": 1536
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1536
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}
