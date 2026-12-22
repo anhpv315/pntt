@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 879/934) và K1 logo PNTTWIKI bản premium
+task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 903/934) và K1 logo PNTTWIKI bản premium
 state: IN_PROGRESS
-stopped_at: B14 xong D4 lượt 37 (879 đối tượng), DB local 10441 mốc, 0 lỗi, chưa deploy; K1 SVG đã xuất vẫn là bản cũ
-next: Tiếp B14 D4 lượt 38 (còn 55 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
+stopped_at: B14 xong D4 lượt 38 (903 đối tượng), DB local 10598 mốc, 0 lỗi, chưa deploy; K1 SVG đã xuất vẫn là bản cũ
+next: Tiếp B14 D4 lượt 39 (còn 31 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
 blocker: -
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
@@ -17,7 +17,8 @@ changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 - Bản nháp: design/k1-logo/drafts/k1-logo-ban-nhap.pdf (tạo lại: export_pdf.py); chi tiết: changelog 2026-12-21-k1-logo.md
 - Chạy local: ~/.venvs/pntt/bin/python -m uvicorn web.app:app --port 8000
 
-### 🚧 2026-12-22 — 2026-12-22 — Dòng đời B14: D4 (879/934)
+### 🚧 2026-12-22 — 2026-12-22 — Dòng đời B14: D4 (903/934)
+- Lượt 38 đã nạp; DB local 10598 mốc, bỏ 1 mốc low; G-103.
 - Lượt 37 đã nạp; DB local 10441 mốc, bỏ 2 mốc low; G-102.
 - Lượt 36 đã nạp; DB local 10305 mốc, bỏ 1 mốc low; G-101.
 - Lượt 35 đã nạp; DB local 10185 mốc, bỏ 0 mốc low; G-100.
@@ -25,7 +26,7 @@ changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 - Lượt 33 (i00533–i00557) đã nạp; DB local 9930 mốc, bỏ 1 mốc low; G-098.
 - Lượt 32 (i00509–i00532) đã nạp; DB local 9779 mốc, bỏ 4 mốc low; G-097.
 - Lượt 31 (i00484–i00508) đã nạp; DB local 9649 mốc, 0 lỗi, chưa deploy; bỏ 1 mốc low i00501 ch.1606; vấn đề: G-096.
-- Còn 55: run_batches.py b14 D4 --dry --per 3 --limit 24, rồi --post.
+- Còn 31: run_batches.py b14 D4 --dry --per 3 --limit 24, rồi --post.
 - Trước khi lên wiki cần xử lý trùng/gộp nhầm (G-094).
 
 ### ✅ 2026-12-22 — Gộp nhánh web-wiki từ remote
