@@ -1,0 +1,71 @@
+{
+ "id": "x00223",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 2209,
+   "title": "Loại trùng hiếm quanh thủy ấn",
+   "desc": "Thân đỏ rực dài không quá một thước, chỉ có trong biển trùng quanh thủy ấn, khoảng không quá ngàn con, khí tức cỡ Luyện Hư.",
+   "place": "biển trùng quanh thủy ấn",
+   "quote": "Chúng chỉ tồn tại trong biển trùng quanh thủy ấn, hơn nữa số lượng cực kỳ thưa thớt",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": true,
+   "at": null,
+   "reveal": 2209,
+   "title": "Từng làm Thánh Tổ bị thương nặng",
+   "desc": "Chỉ với thuấn di và tự bạo, chúng khiến vài người định xâm nhập biển trùng suýt mất mạng.",
+   "place": "biển trùng quanh thủy ấn",
+   "quote": "đã khiến một số vị đạo hữu có ý định xâm nhập vào biển côn trùng bị thương nặng",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2212,
+   "reveal": 2212,
+   "title": "Liên quân chuẩn bị bảo vật khắc chế",
+   "desc": "Bảo Hoa đưa ra Lạc Tinh Phiên và Tiểu Huyễn Thiên Kính, mô phỏng hai Huyền Thiên Chi Bảo, để ngăn trùng tự bạo.",
+   "place": "Ma giới",
+   "quote": "hai bảo vật có thể ngăn cản minh trùng tự bạo đã luyện chế thành công hay chưa",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2216,
+   "reveal": 2216,
+   "title": "Đột kích đoàn thuyền liên quân",
+   "desc": "Những con sâu keo đỏ thẫm định tự bạo bị cột sáng đánh văng; sức nổ xé rách cả không gian.",
+   "place": "biển trùng quanh thủy ấn",
+   "quote": "Thật không ngờ uy lực tự bạo của loại sâu keo này khủng khiếp như vậy.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 2216,
+   "reveal": 2216,
+   "title": "Gần ngàn con vây Bảo Hoa",
+   "desc": "Hai lần tự bạo hụt khiến cả bầy nổi giận, hiện ra dày đặc gần ngàn con.",
+   "place": "biển trùng quanh thủy ấn",
+   "quote": "càng có nhiều đoàn ánh sáng đỏ thẫm hiện ra rậm rạp chằng chịt, có đến gần ngàn con",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 2216,
+   "reveal": 2216,
+   "title": "Bị Lạc Tinh Phiên và Huyễn Kính tiêu diệt",
+   "desc": "Dải ngân hà giam chúng lại, tia trăng diệt hơn nửa, sau đó lốc xoáy không gian của Bảo Hoa quét nốt đàn trùng.",
+   "place": "biển trùng quanh thủy ấn",
+   "quote": "mỗi một tia đều lao tới tiêu diệt một con Minh Trùng đỏ đậm có khả năng tự nổ",
+   "conf": "high"
+  }
+ ]
+}
