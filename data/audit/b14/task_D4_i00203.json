@@ -1,0 +1,42 @@
+{
+ "id": "i00203",
+ "related_ids": [],
+ "note": "Chân Thiềm Linh Huyết (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1274,
+  1275,
+  1328,
+  1330
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chân Thiềm Linh Huyết",
+    "first_seq": 1274
+   },
+   {
+    "name": "chân thiềm linh huyết",
+    "first_seq": 1328
+   },
+   {
+    "name": "Chân Thiềm linh huyết",
+    "first_seq": 1330
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

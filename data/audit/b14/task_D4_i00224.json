@@ -1,0 +1,33 @@
+{
+ "id": "i00224",
+ "related_ids": [],
+ "note": "Quang Âm Ti (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2260,
+  2261,
+  2262
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quang Âm Ti",
+    "first_seq": 2260
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

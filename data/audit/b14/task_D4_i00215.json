@@ -1,0 +1,58 @@
+{
+ "id": "i00215",
+ "related_ids": [],
+ "note": "Hư Linh đan (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [
+  1646,
+  1647,
+  1650,
+  1651,
+  2093,
+  2098
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hư Linh đan",
+    "first_seq": 1646
+   },
+   {
+    "name": "Hư Linh Đan",
+    "first_seq": 1730
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [
+    {
+     "place": "trong tay Hàn Lập",
+     "first_seq": 2098,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

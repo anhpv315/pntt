@@ -1,0 +1,53 @@
+{
+ "id": "i00217",
+ "related_ids": [],
+ "note": "ngọc giản trắng (nửa bộ pháp quyết) (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "ngọc giản trắng (danh sách tài liệu)",
+    "first_seq": 1689
+   },
+   {
+    "name": "Ngọc giản trắng",
+    "first_seq": 1750
+   },
+   {
+    "name": "ngọc giản trắng (nửa bộ pháp quyết)",
+    "first_seq": 1778
+   },
+   {
+    "name": "ngọc giản trắng",
+    "first_seq": 2432
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

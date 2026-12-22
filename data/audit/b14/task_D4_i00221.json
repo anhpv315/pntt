@@ -1,0 +1,50 @@
+{
+ "id": "i00221",
+ "related_ids": [],
+ "note": "ma giáp (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1688,
+  2136
+ ],
+ "summary_mentions": [
+  1913,
+  1981,
+  2073
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ma giáp",
+    "first_seq": 1959
+   },
+   {
+    "name": "Ma giáp",
+    "first_seq": 2073
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2088,
+    "kind": "hu_hai",
+    "form": "ma giáp (rách li ti)",
+    "desc": "Ma giáp hiện vô số vết rách li ti sau vụ tự bạo."
+   }
+  ]
+ }
+}
