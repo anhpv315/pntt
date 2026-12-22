@@ -53,6 +53,25 @@ Mạng Docker chung: `thuyengiay_default`.
 - Chỉnh hạn mức không cần sửa code: env `PNTT_LIMIT_PAGE`, `PNTT_LIMIT_HEAVY`, `PNTT_LIMIT_IP` (dạng `rate,burst,/phút,/ngày`), `PNTT_ACCESS_LOG=0` tắt log.
 - Gỡ: `cd ~/pntt && docker compose down`, xoá `/opt/thuyengiay/caddy-sites/pntt.caddy` rồi `caddy reload`.
 
+## Giám sát + thống kê (K4, code 2026-12-23, CHƯA deploy)
+
+- **Theo dõi sập từ ngoài**: `.github/workflows/uptime.yml` gọi `https://pnttwiki.io.vn/healthz` 10 phút/lần (thử 3 lần).
+  Chỉ chạy khi file nằm ở nhánh mặc định `main`. Sập → mở issue nhãn `uptime` (GitHub gửi email), có lại → đóng issue.
+  Telegram (tuỳ chọn): repo Settings → Secrets → `TG_TOKEN` (token bot từ @BotFather), `TG_CHAT` (chat id). Đổi URL: biến repo `PNTT_HEALTH_URL`.
+  Phương án thay thế không cần GitHub: UptimeRobot bản miễn phí, monitor HTTP(s) 5 phút → `/healthz`, từ khoá `ok`.
+- `/healthz` kiểm sâu: đọc bảng `characters`, trả `ok db=…ms`; DB lỗi/rỗng → 503 `fail db`. Không tính hạn mức, không ghi log.
+- **Cron trên máy chủ** (`deploy.sh` tự chép `monitor/` + cài dòng `*/5 * * * * /home/deploy/pntt/monitor/collect.sh`):
+  - `monitor/collect.py`: gom `docker logs` → `monitor/data/logs/YYYY-MM-DD.jsonl.gz` (giữ 30 ngày); 1 dòng chỉ số/5 phút
+    → `monitor/data/metrics/YYYY-MM.jsonl` (13 tháng); cảnh báo → `monitor/data/alerts.log` (+ Telegram nếu có `monitor/data/.env`
+    với `TG_TOKEN=…`, `TG_CHAT=…`, nên `chmod 600`). Ngưỡng ở biến `ALERTS` đầu file.
+  - 23:55 mỗi ngày `monitor/stats_build.py` dựng `monitor/data/stats.db` (bảng tổng hợp theo ngày, giữ mãi).
+  - Cần `python3` + `flock` trên máy chủ (deploy.sh cảnh báo nếu thiếu python3); user `deploy` phải chạy được `docker`.
+  - Kiểm tra sau deploy: `crontab -l`, `tail monitor/data/collect.out`, `tail -1 monitor/data/metrics/*.jsonl`;
+    thử cảnh báo: `docker stop pntt-wiki` → chờ ≤ 5 phút thấy "container không chạy" trong `alerts.log` → `docker start pntt-wiki`.
+- **Xem thống kê** (từ máy dev): `tools/stats_pull.sh` → dựng `data/monitor/dashboard.html` và mở.
+  Báo cáo nhanh 1 ngày log thô: `ssh … 'zcat ~/pntt/monitor/data/logs/2026-12-24.jsonl.gz' | python tools/log_report.py`.
+- Gỡ giám sát: `crontab -l | grep -v pntt/monitor | crontab -`, xoá `~/pntt/monitor/`.
+
 ## Quy tắc khi deploy pntt
 
 - Không đọc/sửa `.env`, `compose.yml`, `secrets/` của thuyengiay.

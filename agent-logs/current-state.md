@@ -5,12 +5,18 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
-state: IN_PROGRESS
-stopped_at: Xong chặng 0–4, 6, 7 (bỏ 5 beacon); bản nháp quyền riêng tư docs/k2-quyen-rieng-tu.md
-next: Chặng 8: ghi deploy/SERVER.md cách cài/xem giám sát (không deploy), đóng K4
+state: DONE
+stopped_at: K4 xong ở local (chặng 0–4, 6–8; beacon để sau): healthz sâu, uptime Actions, cron giám sát + thống kê, dashboard; chưa deploy (user dặn)
+next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-23 — K4 theo dõi dịch vụ + thống kê (không deploy)
+- Chặng 0 dd log · 1 /healthz sâu · 2 .github/workflows/uptime.yml · 3 deploy/monitor/collect.py+sh (cron 5 phút, 10 luật cảnh báo) · 4 stats_build.py → stats.db · 6 stats_html.py + tools/stats_pull.sh · 7 docs/k2-quyen-rieng-tu.md · 8 SERVER.md
+- Bỏ chặng 5 beacon (G-109c). Tự quyết: G-109, G-110; trang quyền riêng tư chưa gắn web: G-111; đếm thiếu do cache: G-108
+- Khi deploy: deploy.sh tự cài cron; gộp uptime.yml vào main; Telegram tuỳ chọn (secret TG_TOKEN/TG_CHAT, monitor/data/.env)
+- Chi tiết + checklist: changelog 2026-12-23-ke-hoach-k4.md
 
 ### ✅ 2026-12-23 — K3 đợt 2 (không deploy, thứ tự 3→1→2→4→5)
 - [x] 3 bắt lỗi: web/errors.py (MSG), handler 404/405/422/500 trong app, guard 403/429/503, Caddy 502/504; test TestClient OK
@@ -137,8 +143,8 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
   - 2026-12-19 user giao: icon pháp bảo phải tái hiện màu **Thanh Trúc Phong Vân Kiếm** (theo ảnh phim): thân kiếm lục lam sẫm `#0f3a40`, đốt trúc tối `#16302b`, viền phát sáng ngọc lục neon `#2fe3a0` (lõi sáng `#9dffd6`), quầng sáng lục `#1fbf8a` mờ, tia lửa/chuôi vàng đồng `#d9b45a`, chuôi đồng sẫm `#3a2f1c`.
 - [ ] **K2 — "Phòng thủ" (vỏ bọc hợp thức, tránh vi phạm bản quyền)**: thêm trang nội dung/giới thiệu (về dự án, mục đích bách khoa – phân tích – hỏi đáp, nguồn, liên hệ, điều khoản, quyền riêng tư), làm rõ site không đăng toàn văn; cơ chế khoá nội dung (chỉ tóm tắt/dữ kiện, giới hạn trích đoạn, khoá theo yêu cầu bản quyền). Gồm cả G-060 (nội dung `/dmca` chưa khớp site).
 - [ ] 🚧 **K3 — An toàn, bảo mật** (2026-12-20 đã code phần trong app/deploy, chờ deploy; còn lại xem G-059): chống sao chép hàng loạt (crawl/scrape: rate limit theo IP, chặn bot, giới hạn API JSON), chống chỉnh sửa/giả mạo (site chỉ đọc, CSP, toàn vẹn tài nguyên tĩnh), chống tấn công (DoS, header bảo mật, cập nhật phụ thuộc, giám sát log). Nối tiếp G-059.
-- [ ] **K4 — Service monitor + thống kê**: theo dõi dịch vụ (uptime, lỗi 5xx, thời gian phản hồi, CPU/RAM container, cảnh báo khi sập) và thống kê tương tác người dùng (lượt xem theo trang/nhân vật/thực thể, tìm kiếm, bấm đồ thị Quan hệ, mốc "đã đọc đến", nguồn truy cập). Ưu tiên tự host, nhẹ (máy chủ 1 vCPU/1,4 GB, G-054), tôn trọng riêng tư (không lưu IP thô, có ghi ở trang quyền riêng tư của K2).
-  - 2026-12-23 ĐÃ LÊN KẾ HOẠCH (chưa code, chờ user chốt Q1–Q4): checklist 9 bước, khoảng 10–12 giờ → `agent-logs/changelogs/2026-12-23-ke-hoach-k4.md`. Bắt đầu sau khi K3 đợt 2 đóng.
+- [x] ✅ **K4 — Service monitor + thống kê** (code xong 2026-12-23, chờ deploy): theo dõi dịch vụ (uptime, lỗi 5xx, thời gian phản hồi, CPU/RAM container, cảnh báo khi sập) và thống kê tương tác người dùng (lượt xem theo trang/nhân vật/thực thể, tìm kiếm, bấm đồ thị Quan hệ, mốc "đã đọc đến", nguồn truy cập). Ưu tiên tự host, nhẹ (máy chủ 1 vCPU/1,4 GB, G-054), tôn trọng riêng tư (không lưu IP thô, có ghi ở trang quyền riêng tư của K2).
+  - ✅ 2026-12-23 ĐÃ CODE (chưa deploy): uptime GitHub Actions, healthz sâu, cron collect/stats_build, dashboard + stats_pull.sh, bản nháp quyền riêng tư; beacon để sau. Trước đó: LÊN KẾ HOẠCH: checklist 9 bước, khoảng 10–12 giờ → `agent-logs/changelogs/2026-12-23-ke-hoach-k4.md`. Bắt đầu sau khi K3 đợt 2 đóng.
 - [x] ✅ **K5 — Đổi theme theo không khí phim Phàm Nhân Tu Tiên**: thay bảng màu tối xanh-xám hiện tại bằng bộ màu gợi đúng vibe tu tiên: xanh lục (núi rừng, linh thảo), màu gỗ (đình đài, hộp gỗ, giá sách), ngà của giấy cũ / ngọc giản (nền nội dung, thẻ), tia sét vàng hoặc xanh (Thiên Lôi, điểm nhấn, trạng thái chọn/hover). Áp dụng nhất quán: biến màu trong `site.css`/`graph.css`, màu cảnh giới, màu nhóm quan hệ, nền Hành trình/Dòng thời gian; giữ độ tương phản đọc được (WCAG AA) và kiểm tra lại các màu dữ liệu. Liên quan K1 (icon, logo cùng phong cách).
   - 2026-12-19 user chốt: sáng Ngọc giản là mặc định + nút chuyển sang tối "Ma hoá" (cảm giác hắc hoá, không giữ nền xanh-xám cũ). K1 để sau. Thiết kế chờ góp ý: canvas BarW7tySfP1Mk4z9Mqhytw. Phải gom ~300 màu ghi cứng (site.css, graph.css, journey.js, template) về biến trước.
   - ✅ 2026-12-19 user DUYỆT màu cảnh giới (dùng chung 2 theme, mỗi bậc 1 màu đặc, ánh mặt ngọc trên sáng/dưới tối + viền sáng + quầng cùng màu; bậc chưa đạt mờ, không quầng): Phàm nhân `#f4f6f4` · Luyện Khí `#1fb35a` · Trúc Cơ `#0c9a88` · Kết Đan `#0a7fc8` · Nguyên Anh `#1d4ce0` · Hoá Thần `#6a1fd6` · Luyện Hư `#b80f8e` · Hợp Thể `#d8121c` · Đại Thừa `#f5b000`.
