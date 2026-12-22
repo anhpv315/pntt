@@ -1,0 +1,59 @@
+{
+ "id": "i00173",
+ "related_ids": [],
+ "note": "Thanh Ngưng Kính (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  199,
+  266
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Ngưng kính",
+    "first_seq": 199
+   },
+   {
+    "name": "Thanh ngưng kính",
+    "first_seq": 266
+   },
+   {
+    "name": "Thanh Ngưng Kính",
+    "first_seq": 377
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 377,
+    "kind": "bi_huy",
+    "form": "chia hai nửa",
+    "desc": "Gương vỡ làm hai nửa, hoàn toàn bị hủy."
+   }
+  ]
+ }
+}

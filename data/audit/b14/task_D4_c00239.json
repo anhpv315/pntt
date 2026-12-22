@@ -1,0 +1,60 @@
+{
+ "id": "c00239",
+ "related_ids": [],
+ "note": "Hoa Tây tiên tử (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2342,
+  2358,
+  2361,
+  2362
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoa Tây tiên tử",
+    "first_seq": 2341
+   },
+   {
+    "name": "nữ tử kiều mỵ",
+    "first_seq": 2342
+   },
+   {
+    "name": "Hoa Tây",
+    "first_seq": 2358
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2341
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "trong Thiên Đỉnh cung",
+     "first_seq": 2342,
+     "n": 1
+    },
+    {
+     "place": "cửa ngoài bên bia lớn",
+     "first_seq": 2358,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

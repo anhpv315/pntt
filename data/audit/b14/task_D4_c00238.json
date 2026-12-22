@@ -1,0 +1,69 @@
+{
+ "id": "c00238",
+ "related_ids": [],
+ "note": "Vô Cấu lão tổ (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2342,
+  2358,
+  2360,
+  2361,
+  2362
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vô Cấu huynh",
+    "first_seq": 2341
+   },
+   {
+    "name": "Vô Cấu lão tổ",
+    "first_seq": 2341
+   },
+   {
+    "name": "phu quân",
+    "first_seq": 2342
+   },
+   {
+    "name": "Vô Cấu",
+    "first_seq": 2360
+   },
+   {
+    "name": "bóng xám",
+    "first_seq": 2360
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "trong Thiên Đỉnh cung",
+     "first_seq": 2342,
+     "n": 1
+    },
+    {
+     "place": "cửa ngoài bên bia lớn",
+     "first_seq": 2358,
+     "n": 1
+    },
+    {
+     "place": "rời đi bằng cầu vồng, rút lui",
+     "first_seq": 2362,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

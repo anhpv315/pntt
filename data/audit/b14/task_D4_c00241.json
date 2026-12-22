@@ -1,0 +1,79 @@
+{
+ "id": "c00241",
+ "related_ids": [],
+ "note": "Dương Lộc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2393,
+  2394,
+  2398,
+  2399,
+  2400,
+  2403,
+  2406,
+  2408,
+  2410,
+  2411
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chân linh Dương Lộc",
+    "first_seq": 2393
+   },
+   {
+    "name": "Dương Lộc",
+    "first_seq": 2393
+   },
+   {
+    "name": "Lộc huynh",
+    "first_seq": 2393
+   },
+   {
+    "name": "linh bộc",
+    "first_seq": 2393
+   },
+   {
+    "name": "quái thú đầu hươu thân gấu",
+    "first_seq": 2393
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2399,
+    "value": "thuộc hạ Mã Lương"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "được cử đi phá mắt trận",
+     "first_seq": 2408,
+     "n": 1
+    },
+    {
+     "place": "đối đầu Hàn Lập giữa trời",
+     "first_seq": 2410,
+     "n": 1
+    },
+    {
+     "place": "tiến về mắt trận của Hàn Lập",
+     "first_seq": 2410,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

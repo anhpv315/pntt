@@ -1,0 +1,43 @@
+{
+ "id": "i00170",
+ "related_ids": [],
+ "note": "Noãn dương bảo ngọc (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  61,
+  103,
+  116,
+  122,
+  125
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "noãn dương bảo ngọc",
+    "first_seq": 61
+   },
+   {
+    "name": "Noãn dương bảo ngọc",
+    "first_seq": 103
+   },
+   {
+    "name": "Noãn Dương bảo ngọc",
+    "first_seq": 122
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

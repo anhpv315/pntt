@@ -1,0 +1,66 @@
+{
+ "id": "x00054",
+ "related_ids": [],
+ "note": "Ngân sí dạ xoa (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  951,
+  952,
+  953,
+  955,
+  956,
+  957,
+  958,
+  959,
+  963,
+  970,
+  971,
+  976,
+  978,
+  983,
+  992,
+  997,
+  1007,
+  1009,
+  1013,
+  1016,
+  1019
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân sí dạ xoa",
+    "first_seq": 951
+   },
+   {
+    "name": "ngân sí dạ xoa",
+    "first_seq": 958
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "quảng trường có thúy lục cự trúc và cự trận",
+     "first_seq": 951,
+     "n": 1
+    },
+    {
+     "place": "theo dấu tu sĩ, ẩn thân đi cùng sư cầm thú và xú phụ",
+     "first_seq": 974,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

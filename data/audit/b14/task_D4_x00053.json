@@ -1,0 +1,55 @@
+{
+ "id": "x00053",
+ "related_ids": [],
+ "note": "Âm Chi Mã (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  940,
+  941,
+  945,
+  948,
+  949,
+  959
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Âm Chi Mã",
+    "first_seq": 940
+   },
+   {
+    "name": "Âm chi mã",
+    "first_seq": 948
+   },
+   {
+    "name": "Âm Chi mã",
+    "first_seq": 959
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "ở trên đầu thi lang",
+     "first_seq": 949,
+     "n": 1
+    },
+    {
+     "place": "không rõ",
+     "first_seq": 955,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

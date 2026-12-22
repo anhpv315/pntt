@@ -1,0 +1,69 @@
+{
+ "id": "c00240",
+ "related_ids": [],
+ "note": "Huyết Hợp Ngũ Tử (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2174,
+  2345,
+  2355,
+  2363
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Hợp",
+    "first_seq": 2341
+   },
+   {
+    "name": "Huyết Hợp Ngũ Tử",
+    "first_seq": 2341
+   },
+   {
+    "name": "Huyết Hợp ngũ tử",
+    "first_seq": 2342
+   },
+   {
+    "name": "năm tên thanh niên",
+    "first_seq": 2342
+   },
+   {
+    "name": "năm tên nam tử",
+    "first_seq": 2355
+   },
+   {
+    "name": "Huyết Hợp đạo hữu",
+    "first_seq": 2363
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2341,
+    "kind": "phan_than",
+    "form": "Huyết Hợp Ngũ Tử (5 phân thân Hợp Thể)",
+    "desc": "Huyết Hợp chia một Nguyên Anh thành năm và luyện năm đại phân thân để cùng tiến giai Đại Thừa."
+   },
+   {
+    "seq": 2363,
+    "kind": "dung_hop",
+    "form": "Huyết ảnh (hợp nhất)",
+    "desc": "Năm thanh niên bị lộ là huyết nhục khôi lỗi, huyết quang hội tụ thành một bóng người đỏ như máu (bản thể)."
+   }
+  ]
+ }
+}

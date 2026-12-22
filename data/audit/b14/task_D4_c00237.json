@@ -1,0 +1,116 @@
+{
+ "id": "c00237",
+ "related_ids": [],
+ "note": "Điền Phi Nhi (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2325,
+  2327,
+  2328,
+  2329,
+  2332,
+  2429,
+  2430
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "nam tử mặc hắc bào",
+    "first_seq": 2325
+   },
+   {
+    "name": "nam tử áo đen",
+    "first_seq": 2325
+   },
+   {
+    "name": "nam tử áo đen (Điền Phi Nhi)",
+    "first_seq": 2325
+   },
+   {
+    "name": "tiểu muội",
+    "first_seq": 2325
+   },
+   {
+    "name": "Điền Phi Nhi",
+    "first_seq": 2325
+   },
+   {
+    "name": "Điền Tiên Tử",
+    "first_seq": 2325
+   },
+   {
+    "name": "Điền mỗ",
+    "first_seq": 2325
+   },
+   {
+    "name": "Điền đạo hữu",
+    "first_seq": 2325
+   },
+   {
+    "name": "Điền tiên tử",
+    "first_seq": 2332
+   },
+   {
+    "name": "Điền Phi",
+    "first_seq": 2429
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2325
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2327,
+    "value": "Chân Long Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "tạm truyền tống xuống góc lòng đất (giả vờ rời Động Thiên)",
+     "first_seq": 2327,
+     "n": 1
+    },
+    {
+     "place": "mật thất của Hàn Lập",
+     "first_seq": 2327,
+     "n": 1
+    },
+    {
+     "place": "ẩn núp ở chỗ Hàn Lập chờ truyền tống",
+     "first_seq": 2328,
+     "n": 1
+    },
+    {
+     "place": "Huyết Thiên Đại Lục",
+     "first_seq": 2329,
+     "n": 1
+    },
+    {
+     "place": "rời đi",
+     "first_seq": 2332,
+     "n": 1
+    },
+    {
+     "place": "Mặc Linh Thánh Thuyền",
+     "first_seq": 2332,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
