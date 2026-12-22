@@ -1,0 +1,50 @@
+{
+ "id": "x00138",
+ "related_ids": [],
+ "note": "quỷ vương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  867,
+  1687
+ ],
+ "summary_mentions": [
+  975,
+  1264,
+  1319,
+  1435
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quỷ vương",
+    "first_seq": 941
+   },
+   {
+    "name": "quỷ vương",
+    "first_seq": 1443
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "x00140",
+ "related_ids": [],
+ "note": "Chí Dương Hỏa Nha (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "chí dương hỏa nha",
+    "first_seq": 975
+   },
+   {
+    "name": "Chí Dương Hỏa Nha",
+    "first_seq": 1044
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

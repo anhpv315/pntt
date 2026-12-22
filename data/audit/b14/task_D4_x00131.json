@@ -1,0 +1,32 @@
+{
+ "id": "x00131",
+ "related_ids": [],
+ "note": "Thiên Hổ Thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  739,
+  741
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Hổ Thú",
+    "first_seq": 739
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

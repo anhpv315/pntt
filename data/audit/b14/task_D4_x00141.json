@@ -1,0 +1,38 @@
+{
+ "id": "x00141",
+ "related_ids": [],
+ "note": "Tuyết Hống thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1042,
+  1043
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tuyết Hống thú",
+    "first_seq": 1042
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "sào huyệt giữ vạn niên huyền băng, băng hải",
+     "first_seq": 1042,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

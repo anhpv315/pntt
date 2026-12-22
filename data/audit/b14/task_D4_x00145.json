@@ -1,0 +1,52 @@
+{
+ "id": "x00145",
+ "related_ids": [],
+ "note": "Thiên Sát Ma Thi (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1133,
+  1137,
+  1139,
+  1141,
+  1143
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Sát ma thi",
+    "first_seq": 1133
+   },
+   {
+    "name": "Thiên Sát Ma Thi",
+    "first_seq": 1143
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1133,
+    "kind": "doat_xa",
+    "form": "Thân xác của đệ nhị Nguyên Anh",
+    "desc": "Đệ nhị Nguyên Anh lẻn vào Trụy Ma Cốc chiếm thân thể ma thi, nuốt tàn hồn còn lại."
+   },
+   {
+    "seq": 1144,
+    "kind": "hu_hai",
+    "form": "Ma khu bị luyện hóa hơn bán phần",
+    "desc": "Tam Diễm Phiến luyện hóa hơn nửa ma khu, vô tình giải trừ ma hoá, Nguyên Anh khôi phục linh trí."
+   }
+  ]
+ }
+}

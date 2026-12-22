@@ -1,0 +1,39 @@
+{
+ "id": "x00137",
+ "related_ids": [],
+ "note": "Ô phượng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  894,
+  895,
+  934,
+  935,
+  936
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ô Phượng",
+    "first_seq": 894
+   },
+   {
+    "name": "Ô phượng",
+    "first_seq": 934
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

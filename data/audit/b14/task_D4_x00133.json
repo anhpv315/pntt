@@ -1,0 +1,42 @@
+{
+ "id": "x00133",
+ "related_ids": [],
+ "note": "thiên lý ly (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  788
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "thiên lý ly",
+    "first_seq": 776
+   },
+   {
+    "name": "Thiên Lý ly",
+    "first_seq": 788
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 776,
+    "kind": "bi_huy",
+    "form": "bị cự mãng thôn phệ",
+    "desc": "Thiên lý ly bị yêu vật trong sương mù (cự mãng) nuốt mất."
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "x00136",
+ "related_ids": [],
+ "note": "viên thứu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  850,
+  851
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Viên Thứu",
+    "first_seq": 850
+   },
+   {
+    "name": "viên thứu",
+    "first_seq": 852
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

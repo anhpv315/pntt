@@ -1,0 +1,49 @@
+{
+ "id": "x00146",
+ "related_ids": [],
+ "note": "Ngũ Ma (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1034,
+  1063,
+  1066,
+  1069,
+  1079,
+  1080,
+  1081,
+  1161,
+  1162,
+  1187,
+  1195,
+  1197
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ Ma",
+    "first_seq": 1161
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1161,
+    "kind": "tien_hoa",
+    "form": "Ngũ Ma (ma khí tăng sau khi nuốt Cốt Phiên)",
+    "desc": "Ngũ Ma cắn nuốt ba đầu khô lâu rồi thôn phệ hoàn toàn Cốt Phiên, ma khí tăng thêm."
+   }
+  ]
+ }
+}

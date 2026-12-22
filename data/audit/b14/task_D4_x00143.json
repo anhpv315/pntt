@@ -1,0 +1,43 @@
+{
+ "id": "x00143",
+ "related_ids": [],
+ "note": "Thái Âm hỏa nha (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1072,
+  1076
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thái Âm hỏa nha",
+    "first_seq": 1065
+   },
+   {
+    "name": "Thái Âm Hỏa Nha",
+    "first_seq": 1072
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1069,
+    "kind": "tien_hoa",
+    "form": "Hỏa Nha lớn gấp 5-6 lần",
+    "desc": "Sau khi hút bạch khí Huyền Ngọc Bài, Hỏa Nha lớn gấp năm sáu lần, linh tính tăng."
+   }
+  ]
+ }
+}

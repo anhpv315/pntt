@@ -1,0 +1,42 @@
+{
+ "id": "x00142",
+ "related_ids": [],
+ "note": "Song vĩ nhân diện hạt (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1062
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Song Vĩ Nhân Diện Hạt",
+    "first_seq": 1062
+   },
+   {
+    "name": "Song vĩ nhân diện hạt",
+    "first_seq": 1157
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1062,
+    "kind": "bi_huy",
+    "form": "bị Phệ Kim Trùng cắn nuốt",
+    "desc": "Bị đàn Phệ Kim Trùng cắn chặt, chậm dần, chỉ còn đôi độc câu đen."
+   }
+  ]
+ }
+}

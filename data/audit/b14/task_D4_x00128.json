@@ -1,0 +1,43 @@
+{
+ "id": "x00128",
+ "related_ids": [],
+ "note": "Tam Sắc Phệ Kim Trùng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  671,
+  815,
+  911
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tam Sắc Phệ Kim Trùng",
+    "first_seq": 671
+   },
+   {
+    "name": "Tam sắc Phệ kim trùng",
+    "first_seq": 911
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

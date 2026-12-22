@@ -1,0 +1,35 @@
+{
+ "id": "x00132",
+ "related_ids": [],
+ "note": "Khôi lỗi ác quỷ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  816
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khôi Lỗi ác quỷ",
+    "first_seq": 770
+   },
+   {
+    "name": "Khôi lỗi ác quỷ",
+    "first_seq": 780
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}
