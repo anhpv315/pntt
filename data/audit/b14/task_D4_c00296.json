@@ -1,0 +1,50 @@
+{
+ "id": "c00296",
+ "related_ids": [],
+ "note": "Liễu nhi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1212,
+  1214
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam Sam thiếu nữ",
+    "first_seq": 1210
+   },
+   {
+    "name": "Liễu nhi",
+    "first_seq": 1210
+   },
+   {
+    "name": "Liễu nhi tỷ tỷ",
+    "first_seq": 1210
+   },
+   {
+    "name": "thiếu nữ vận áo lam",
+    "first_seq": 1210
+   },
+   {
+    "name": "Liễu Nhi",
+    "first_seq": 1224
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

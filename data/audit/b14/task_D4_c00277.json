@@ -1,0 +1,59 @@
+{
+ "id": "c00277",
+ "related_ids": [],
+ "note": "Mục Thượng Sư (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  669,
+  671,
+  672,
+  675
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mục Thượng Sư",
+    "first_seq": 669
+   },
+   {
+    "name": "Mục lão giả",
+    "first_seq": 671
+   },
+   {
+    "name": "Mục thượng sư",
+    "first_seq": 671
+   },
+   {
+    "name": "lão già họ Mộ",
+    "first_seq": 671
+   },
+   {
+    "name": "lão giả họ Mục",
+    "first_seq": 671
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 673,
+    "kind": "nhuc_than",
+    "form": "Nguyên Anh (bỏ nhục thân)",
+    "desc": "Bị Hàn Lập băng phong đầu, lão thoát Nguyên Anh khỏi thiên linh cái và chạy trốn, để lại thân xác."
+   }
+  ]
+ }
+}

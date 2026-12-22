@@ -1,0 +1,60 @@
+{
+ "id": "c00282",
+ "related_ids": [],
+ "note": "Thiên Khốc tiên sinh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  710,
+  711,
+  713,
+  714,
+  738,
+  751,
+  752
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc bào nhân",
+    "first_seq": 710
+   },
+   {
+    "name": "Thiên Khốc tiên sinh",
+    "first_seq": 710
+   },
+   {
+    "name": "Thiên Khốc",
+    "first_seq": 712
+   },
+   {
+    "name": "Thiên khốc tiên sinh",
+    "first_seq": 718
+   },
+   {
+    "name": "kêu trời khóc địa",
+    "first_seq": 718
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 714
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

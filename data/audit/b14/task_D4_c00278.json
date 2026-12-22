@@ -1,0 +1,51 @@
+{
+ "id": "c00278",
+ "related_ids": [],
+ "note": "Niếp Doanh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  687,
+  688
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Niếp Doanh",
+    "first_seq": 687
+   },
+   {
+    "name": "Niếp cô nương",
+    "first_seq": 708
+   },
+   {
+    "name": "Niếp sư tỷ",
+    "first_seq": 708
+   },
+   {
+    "name": "Niếp đạo hữu",
+    "first_seq": 708
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 688
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

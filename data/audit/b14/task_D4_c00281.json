@@ -1,0 +1,59 @@
+{
+ "id": "c00281",
+ "related_ids": [],
+ "note": "Cốc Song Bồ (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  707,
+  715,
+  716
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cốc Song Bồ",
+    "first_seq": 707
+   },
+   {
+    "name": "Cốc huynh",
+    "first_seq": 707
+   },
+   {
+    "name": "cưu diện lão giả",
+    "first_seq": 707
+   },
+   {
+    "name": "Cốc trưởng lão",
+    "first_seq": 713
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 716
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 716,
+    "kind": "dung_hop",
+    "form": "quái xà phụ linh (hợp song vĩ phỉ thúy xà)",
+    "desc": "Cốc Song Bồ dùng phụ linh thuật hợp làm một với song vĩ phỉ thúy xà, thành quái xà nửa người nửa yêu phủ lân phiến."
+   }
+  ]
+ }
+}

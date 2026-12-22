@@ -1,0 +1,51 @@
+{
+ "id": "c00293",
+ "related_ids": [],
+ "note": "Sư Cầm thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  960,
+  970,
+  976,
+  978,
+  983,
+  997,
+  1000,
+  1001,
+  1007,
+  1016,
+  1018
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Sư Cầm thú",
+    "first_seq": 978
+   },
+   {
+    "name": "Sư Cầm Thú",
+    "first_seq": 982
+   },
+   {
+    "name": "Sư cầm thú",
+    "first_seq": 992
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

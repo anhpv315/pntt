@@ -1,0 +1,48 @@
+{
+ "id": "c00283",
+ "related_ids": [],
+ "note": "Quật Diệu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  711,
+  712,
+  713,
+  718
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bái Hỏa Bộ Đại Thượng Sư",
+    "first_seq": 711
+   },
+   {
+    "name": "Quật Diệu",
+    "first_seq": 711
+   },
+   {
+    "name": "Quật Thượng Sư",
+    "first_seq": 712
+   },
+   {
+    "name": "Quật đạo hữu",
+    "first_seq": 712
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

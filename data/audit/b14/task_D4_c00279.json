@@ -1,0 +1,47 @@
+{
+ "id": "c00279",
+ "related_ids": [],
+ "note": "Ngụy Ly Thần (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  689,
+  690,
+  691,
+  694,
+  721
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngụy Ly Thần",
+    "first_seq": 689
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 689
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 694,
+    "value": "trưởng lão Hóa Ý Môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

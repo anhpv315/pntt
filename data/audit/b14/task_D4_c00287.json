@@ -1,0 +1,64 @@
+{
+ "id": "c00287",
+ "related_ids": [],
+ "note": "Liệt hỏa lão quái (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  832
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Liệt hỏa",
+    "first_seq": 831
+   },
+   {
+    "name": "Liệt hỏa lão quái",
+    "first_seq": 831
+   },
+   {
+    "name": "Liệt hỏa sư huynh",
+    "first_seq": 831
+   },
+   {
+    "name": "Liệt hỏa đạo hữu",
+    "first_seq": 831
+   },
+   {
+    "name": "Liệt Hỏa lão quái",
+    "first_seq": 1131
+   },
+   {
+    "name": "tử bào đại hán",
+    "first_seq": 1131
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1131
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

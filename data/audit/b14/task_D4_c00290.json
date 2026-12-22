@@ -1,0 +1,63 @@
+{
+ "id": "c00290",
+ "related_ids": [],
+ "note": "Kim Nguyên (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  870,
+  871,
+  872,
+  873,
+  874,
+  884
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Nguyên",
+    "first_seq": 870
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 870
+   },
+   {
+    "name": "Kim mỗ",
+    "first_seq": 870
+   },
+   {
+    "name": "nhĩ hầu lão giả",
+    "first_seq": 870
+   },
+   {
+    "name": "tiểu lão nhi",
+    "first_seq": 870
+   },
+   {
+    "name": "lão già",
+    "first_seq": 874
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 870
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "c00288",
+ "related_ids": [],
+ "note": "Minh Hĩnh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  831,
+  832,
+  833,
+  1131
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Hình",
+    "first_seq": 831
+   },
+   {
+    "name": "trung niên Cổ Kiếm Môn",
+    "first_seq": 831
+   },
+   {
+    "name": "Minh Hĩnh",
+    "first_seq": 832
+   },
+   {
+    "name": "Minh Hinh",
+    "first_seq": 1131
+   },
+   {
+    "name": "Minh Hinh tiên tử",
+    "first_seq": 1131
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 832
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

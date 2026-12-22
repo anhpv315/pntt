@@ -1,0 +1,87 @@
+{
+ "id": "c00297",
+ "related_ids": [],
+ "note": "Tư lão (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1233,
+  1666,
+  1669,
+  1670,
+  1675
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tư chưởng quỹ",
+    "first_seq": 1233
+   },
+   {
+    "name": "Tư lão",
+    "first_seq": 1233
+   },
+   {
+    "name": "chưởng quỹ",
+    "first_seq": 1233
+   },
+   {
+    "name": "Tư mỗ",
+    "first_seq": 1666
+   },
+   {
+    "name": "Tư đạo hữu",
+    "first_seq": 1666
+   },
+   {
+    "name": "Tử lão",
+    "first_seq": 1666
+   },
+   {
+    "name": "lão giả họ Tư",
+    "first_seq": 1666
+   },
+   {
+    "name": "Tư huynh",
+    "first_seq": 1670
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện thể",
+    "first_seq": 1233
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1233,
+    "value": "chủ Khung Vũ Cát"
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [
+    {
+     "place": "tiểu đảo gần đó khôi phục pháp lực",
+     "first_seq": 1670,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

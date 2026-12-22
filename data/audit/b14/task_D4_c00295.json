@@ -1,0 +1,82 @@
+{
+ "id": "c00295",
+ "related_ids": [],
+ "note": "Triệu lão (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  1112,
+  1113,
+  1137,
+  1138,
+  1331
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Triệu lão",
+    "first_seq": 1112
+   },
+   {
+    "name": "Triệu lão giả",
+    "first_seq": 1112
+   },
+   {
+    "name": "Triệu mỗ",
+    "first_seq": 1112
+   },
+   {
+    "name": "Triệu trưởng lão",
+    "first_seq": 1112
+   },
+   {
+    "name": "Họ Triệu",
+    "first_seq": 1113
+   },
+   {
+    "name": "Triệu đạo hữu",
+    "first_seq": 1330
+   },
+   {
+    "name": "lão giả áo bào trắng",
+    "first_seq": 1330
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1112
+   },
+   {
+    "realm": "Hóa Thần",
+    "first_seq": 1331
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "ở ngoài cự sơn, canh gác",
+     "first_seq": 1330,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

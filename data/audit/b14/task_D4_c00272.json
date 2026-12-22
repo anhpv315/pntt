@@ -1,0 +1,55 @@
+{
+ "id": "c00272",
+ "related_ids": [],
+ "note": "Hứa Vân (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  498,
+  499,
+  500,
+  501,
+  540
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hứa Vân",
+    "first_seq": 498
+   },
+   {
+    "name": "tu sĩ áo tro",
+    "first_seq": 498
+   },
+   {
+    "name": "Hứa huynh",
+    "first_seq": 499
+   },
+   {
+    "name": "Hứa đạo hữu",
+    "first_seq": 499
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Hắc Thạch thành, Kỳ Uyên đảo",
+     "first_seq": 499,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

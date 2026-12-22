@@ -1,0 +1,74 @@
+{
+ "id": "c00284",
+ "related_ids": [],
+ "note": "Điền Chung (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  739,
+  741,
+  742
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "cẩm bào đại hán",
+    "first_seq": 739
+   },
+   {
+    "name": "Điền Chung",
+    "first_seq": 739
+   },
+   {
+    "name": "Điền thần sư",
+    "first_seq": 739
+   },
+   {
+    "name": "đệ tứ thần sư",
+    "first_seq": 739
+   },
+   {
+    "name": "vị thần sư thứ tư",
+    "first_seq": 741
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 739
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 739,
+    "value": "thần sư thứ tư của Mộ Lan"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bỏ đối thủ, lao tới Hàn Lập",
+     "first_seq": 741,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 739,
+    "kind": "phan_than",
+    "form": "Thân Ngoại Hóa Thân màu xanh",
+    "desc": "Điền Chung tách ra một thân ảnh xanh giống hệt mình để giao chiến với Hàn Lập."
+   }
+  ]
+ }
+}

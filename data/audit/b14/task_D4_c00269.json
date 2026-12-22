@@ -1,0 +1,55 @@
+{
+ "id": "c00269",
+ "related_ids": [],
+ "note": "Hồ Nguyệt (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  409,
+  412,
+  413,
+  416,
+  417,
+  418
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồ Nguyệt",
+    "first_seq": 409
+   },
+   {
+    "name": "Hồ tu sĩ",
+    "first_seq": 409
+   },
+   {
+    "name": "Hồ đạo hữu",
+    "first_seq": 409
+   },
+   {
+    "name": "Hồ",
+    "first_seq": 416
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 418
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

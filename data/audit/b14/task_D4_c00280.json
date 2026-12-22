@@ -1,0 +1,66 @@
+{
+ "id": "c00280",
+ "related_ids": [],
+ "note": "Côn Bằng (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  582,
+  1687
+ ],
+ "summary_mentions": [
+  1120,
+  1121,
+  1135,
+  1347,
+  1352,
+  1353,
+  1354,
+  1357,
+  1358,
+  1447,
+  1448,
+  1511
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Côn Bằng",
+    "first_seq": 707
+   },
+   {
+    "name": "Côn Bằng chân thánh",
+    "first_seq": 1352
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

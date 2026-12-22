@@ -1,0 +1,52 @@
+{
+ "id": "c00274",
+ "related_ids": [],
+ "note": "Thi Tiêu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  593,
+  595,
+  600,
+  758,
+  759,
+  760
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "thi tiêu",
+    "first_seq": 593
+   },
+   {
+    "name": "thiếu phụ áo đen",
+    "first_seq": 593
+   },
+   {
+    "name": "Thi Tiêu",
+    "first_seq": 600
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bị bỏ lại trong thạch thất, chủ hồn bị hộp ngọc lấy đi",
+     "first_seq": 600,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
