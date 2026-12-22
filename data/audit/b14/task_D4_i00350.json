@@ -1,0 +1,36 @@
+{
+ "id": "i00350",
+ "related_ids": [],
+ "note": "Ngân Ti đỉnh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  155,
+  211
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Ti đỉnh",
+    "first_seq": 155
+   },
+   {
+    "name": "Ngân ti đỉnh",
+    "first_seq": 211
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

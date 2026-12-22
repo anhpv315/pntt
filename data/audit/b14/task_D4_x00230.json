@@ -1,0 +1,33 @@
+{
+ "id": "x00230",
+ "related_ids": [],
+ "note": "rắn lửa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Rắn Lửa",
+    "first_seq": 2304
+   },
+   {
+    "name": "rắn lửa",
+    "first_seq": 2399
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

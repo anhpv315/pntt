@@ -1,0 +1,39 @@
+{
+ "id": "x00208",
+ "related_ids": [],
+ "note": "Cự bằng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1891,
+  1913,
+  1917,
+  1941,
+  1993
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cự bằng",
+    "first_seq": 1891
+   },
+   {
+    "name": "Cự Bằng",
+    "first_seq": 1913
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

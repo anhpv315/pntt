@@ -1,0 +1,46 @@
+{
+ "id": "x00193",
+ "related_ids": [],
+ "note": "Cự thử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1558,
+  1578,
+  1586,
+  1587,
+  1588
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cự thử",
+    "first_seq": 1578
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "phi độn tới sơn cốc Ma ngạc",
+     "first_seq": 1578,
+     "n": 1
+    },
+    {
+     "place": "đuổi theo Hàn Lập",
+     "first_seq": 1586,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "i00384",
+ "related_ids": [],
+ "note": "Kỳ Trùng bảng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Kỳ trùng bảng",
+    "first_seq": 386
+   },
+   {
+    "name": "Kỳ Trùng bảng",
+    "first_seq": 782
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

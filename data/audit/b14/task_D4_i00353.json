@@ -1,0 +1,39 @@
+{
+ "id": "i00353",
+ "related_ids": [],
+ "note": "Hoàng tinh chi ngàn năm (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  222
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng tinh chi ngàn năm",
+    "first_seq": 163
+   },
+   {
+    "name": "Hoàng tinh chi ngàn năm (gốc thứ hai)",
+    "first_seq": 164
+   },
+   {
+    "name": "Hoàng Tinh chi ngàn năm",
+    "first_seq": 222
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

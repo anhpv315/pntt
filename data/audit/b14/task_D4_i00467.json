@@ -1,0 +1,32 @@
+{
+ "id": "i00467",
+ "related_ids": [],
+ "note": "Cực Hàn Chi Diễm (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1046,
+  1054
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cực Hàn Chi Diễm",
+    "first_seq": 1156
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

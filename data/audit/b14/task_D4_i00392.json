@@ -1,0 +1,41 @@
+{
+ "id": "i00392",
+ "related_ids": [],
+ "note": "Kim Ti cầu (Kim Ti võng) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  436
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Ti cầu (Kim Ti võng)",
+    "first_seq": 436
+   },
+   {
+    "name": "Kim Ti cầu",
+    "first_seq": 528
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "trong bụng Hàn Lập",
+     "first_seq": 528,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

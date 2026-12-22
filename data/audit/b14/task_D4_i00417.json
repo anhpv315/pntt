@@ -1,0 +1,34 @@
+{
+ "id": "i00417",
+ "related_ids": [],
+ "note": "Thái Diệu Thần Cấm (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  666,
+  677,
+  678,
+  683
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thái Diệu Thần Cấm",
+    "first_seq": 677
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

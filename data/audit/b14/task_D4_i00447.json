@@ -1,0 +1,35 @@
+{
+ "id": "i00447",
+ "related_ids": [],
+ "note": "Sát Hồn Ti (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  950,
+  951,
+  952,
+  956,
+  957
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Sát Hồn Ti",
+    "first_seq": 952
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "i00632",
+ "related_ids": [],
+ "note": "Lạc Tinh Phiên (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2212,
+  2216
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lạc Tinh Phiên",
+    "first_seq": 2212
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2216,
+    "kind": "hu_hai",
+    "form": "Lạc Tinh Phiên (linh tính hao)",
+    "desc": "Linh tính Lạc Tinh Phiên tổn hao rất lớn sau thần thông lốc xoáy không gian."
+   }
+  ]
+ }
+}

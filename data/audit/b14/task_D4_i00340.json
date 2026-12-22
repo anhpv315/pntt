@@ -1,0 +1,37 @@
+{
+ "id": "i00340",
+ "related_ids": [],
+ "note": "Thi trùng hoàn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  30,
+  31,
+  43
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thi Trùng Hoàn",
+    "first_seq": 30
+   },
+   {
+    "name": "Thi trùng hoàn",
+    "first_seq": 40
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

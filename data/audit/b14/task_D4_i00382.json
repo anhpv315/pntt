@@ -1,0 +1,35 @@
+{
+ "id": "i00382",
+ "related_ids": [],
+ "note": "Đan đạo bình giám (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  373
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đan đạo bình giám",
+    "first_seq": 373
+   },
+   {
+    "name": "Đan Đạo Bình Giám",
+    "first_seq": 378
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

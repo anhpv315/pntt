@@ -1,0 +1,38 @@
+{
+ "id": "x00173",
+ "related_ids": [],
+ "note": "Oán viên thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1377,
+  1378
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Oán viên thú",
+    "first_seq": 1377
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "đuổi theo nhóm Hàn Lập",
+     "first_seq": 1378,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "i00481",
+ "related_ids": [],
+ "note": "Thuyền Kim Đình (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1252,
+  1284
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thuyền Kim Đình",
+    "first_seq": 1252
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "i00465",
+ "related_ids": [],
+ "note": "Huyễn Linh Thảo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1130,
+  1131,
+  1132,
+  1145
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyễn Linh Thảo",
+    "first_seq": 1130
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

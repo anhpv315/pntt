@@ -1,0 +1,35 @@
+{
+ "id": "i00368",
+ "related_ids": [],
+ "note": "phù bảo tiểu thước (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  325
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "phù bảo tiểu thước",
+    "first_seq": 265
+   },
+   {
+    "name": "Phù bảo tiểu thước",
+    "first_seq": 325
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

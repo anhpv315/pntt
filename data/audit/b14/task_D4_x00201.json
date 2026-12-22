@@ -1,0 +1,51 @@
+{
+ "id": "x00201",
+ "related_ids": [],
+ "note": "Huyền Vũ (cự thú của Bá Hoàng) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Vũ (cự thú của Bá Hoàng)",
+    "first_seq": 1727
+   },
+   {
+    "name": "Huyền Vũ (Cự Quy)",
+    "first_seq": 2296
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "đến gần Cửu Tiên Sơn, hóa thành Hắc Sơn",
+     "first_seq": 1728,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

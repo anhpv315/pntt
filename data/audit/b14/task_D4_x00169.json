@@ -1,0 +1,39 @@
+{
+ "id": "x00169",
+ "related_ids": [],
+ "note": "Xương Nô (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1334,
+  1335,
+  1336
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Xương Nô",
+    "first_seq": 1334
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "không rõ",
+     "first_seq": 1336,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

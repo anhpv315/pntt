@@ -1,0 +1,35 @@
+{
+ "id": "x00224",
+ "related_ids": [],
+ "note": "Giao Long trắng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2242
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giao long trắng",
+    "first_seq": 2242
+   },
+   {
+    "name": "Giao Long trắng",
+    "first_seq": 2277
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

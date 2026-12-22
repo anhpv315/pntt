@@ -1,0 +1,33 @@
+{
+ "id": "i00531",
+ "related_ids": [],
+ "note": "siêu cấp truyền tống trận (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "siêu cấp truyền tống trận",
+    "first_seq": 1543
+   },
+   {
+    "name": "siêu cấp Truyền Tống Trận",
+    "first_seq": 1679
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

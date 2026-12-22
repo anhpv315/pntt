@@ -1,0 +1,49 @@
+{
+ "id": "i00548",
+ "related_ids": [],
+ "note": "hồ lô (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1371,
+  1505,
+  1585,
+  1587,
+  1596,
+  1649,
+  1650,
+  1875,
+  1880
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồ lô (Nguyên Khí Chi Kiếm)",
+    "first_seq": 1587
+   },
+   {
+    "name": "hồ lô",
+    "first_seq": 1889
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "i00482",
+ "related_ids": [],
+ "note": "kim thuyền (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1208,
+  2136
+ ],
+ "summary_mentions": [
+  1253
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Thuyền",
+    "first_seq": 1253
+   },
+   {
+    "name": "kim thuyền",
+    "first_seq": 2125
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "Thiên Uyên Thành (Truyền Tống Điện)",
+     "first_seq": 1253,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

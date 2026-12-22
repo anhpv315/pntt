@@ -1,0 +1,58 @@
+{
+ "id": "i00451",
+ "related_ids": [],
+ "note": "Ngọc Như Ý xanh biếc (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "ngọc như ý xanh biếc",
+    "first_seq": 975
+   },
+   {
+    "name": "Ngọc Như Ý xanh biếc",
+    "first_seq": 1695
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": [
+   {
+    "seq": 975,
+    "kind": "bi_huy",
+    "form": "mảnh vụn",
+    "desc": "Ngọc như ý nổi vết nứt rồi vỡ thành mảnh vụn sau đòn Tam Diễm phiến."
+   }
+  ]
+ }
+}

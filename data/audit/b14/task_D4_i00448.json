@@ -1,0 +1,37 @@
+{
+ "id": "i00448",
+ "related_ids": [],
+ "note": "Tinh bi (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  973,
+  1026,
+  1028
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tinh bi",
+    "first_seq": 963
+   },
+   {
+    "name": "tinh bi",
+    "first_seq": 973
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

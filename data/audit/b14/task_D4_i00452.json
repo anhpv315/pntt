@@ -1,0 +1,31 @@
+{
+ "id": "i00452",
+ "related_ids": [],
+ "note": "vạn niên linh thủy (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  982
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "vạn niên linh thủy",
+    "first_seq": 975
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

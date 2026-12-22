@@ -1,0 +1,33 @@
+{
+ "id": "i00453",
+ "related_ids": [],
+ "note": "Ánh Nguyệt Hoàn (phỏng chế) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Ánh Nguyệt hoàn",
+    "first_seq": 976
+   },
+   {
+    "name": "Ánh Nguyệt Hoàn (phỏng chế)",
+    "first_seq": 1004
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "i00400",
+ "related_ids": [],
+ "note": "Thiên Diệp Lộ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  488,
+  502
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Diệp lộ",
+    "first_seq": 488
+   },
+   {
+    "name": "Thiên Diệp Lộ",
+    "first_seq": 502
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

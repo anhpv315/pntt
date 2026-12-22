@@ -1,0 +1,44 @@
+{
+ "id": "x00162",
+ "related_ids": [],
+ "note": "Hắc phượng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1225,
+  1228,
+  1236,
+  1238,
+  1292,
+  1304,
+  1317,
+  1318,
+  1322,
+  1326
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc phượng",
+    "first_seq": 1304
+   },
+   {
+    "name": "Hắc Phượng",
+    "first_seq": 1318
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "i00407",
+ "related_ids": [],
+ "note": "Bát Môn Kim Quang Kính (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  560,
+  561
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bát Môn Kim Quang Kính",
+    "first_seq": 560
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

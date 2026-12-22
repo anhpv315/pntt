@@ -1,0 +1,31 @@
+{
+ "id": "i00533",
+ "related_ids": [],
+ "note": "pháp bàn truy tung Chi tiên (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1554
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "pháp bàn truy tung Chi tiên",
+    "first_seq": 1548
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

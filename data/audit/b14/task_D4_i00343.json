@@ -1,0 +1,41 @@
+{
+ "id": "i00343",
+ "related_ids": [],
+ "note": "kiếm phù (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  92,
+  94,
+  95,
+  125
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "kiếm phù",
+    "first_seq": 89
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": [
+   {
+    "seq": 95,
+    "kind": "hu_hai",
+    "form": "kiếm phù yếu dần",
+    "desc": "Hàn quang của bùa chú trên tiểu kiếm yếu dần theo số lần dùng, phù lục có thời hạn sử dụng."
+   }
+  ]
+ }
+}

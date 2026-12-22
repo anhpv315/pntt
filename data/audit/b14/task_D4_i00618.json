@@ -1,0 +1,35 @@
+{
+ "id": "i00618",
+ "related_ids": [],
+ "note": "Phong Viêm tinh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2035
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong Viêm Tinh",
+    "first_seq": 2035
+   },
+   {
+    "name": "Phong Viêm tinh",
+    "first_seq": 2036
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

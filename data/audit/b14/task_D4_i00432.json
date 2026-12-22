@@ -1,0 +1,36 @@
+{
+ "id": "i00432",
+ "related_ids": [],
+ "note": "họa trục (tranh chứa tinh hồn) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  794,
+  795
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "họa trục",
+    "first_seq": 794
+   },
+   {
+    "name": "họa trục (tranh chứa tinh hồn)",
+    "first_seq": 801
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

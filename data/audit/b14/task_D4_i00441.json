@@ -1,0 +1,35 @@
+{
+ "id": "i00441",
+ "related_ids": [],
+ "note": "Kim Cương xá lợi (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  873
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Cương xá lợi",
+    "first_seq": 887
+   },
+   {
+    "name": "kim cương xá lợi",
+    "first_seq": 903
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

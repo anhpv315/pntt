@@ -1,0 +1,35 @@
+{
+ "id": "i00525",
+ "related_ids": [],
+ "note": "độc mộc (thuyền độc mộc) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1496
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "độc mộc",
+    "first_seq": 1496
+   },
+   {
+    "name": "độc mộc (thuyền độc mộc)",
+    "first_seq": 1500
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

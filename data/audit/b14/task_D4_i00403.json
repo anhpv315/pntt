@@ -1,0 +1,34 @@
+{
+ "id": "i00403",
+ "related_ids": [],
+ "note": "Huyễn Mộng Thạch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  525,
+  541,
+  542,
+  544
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyễn Mộng Thạch",
+    "first_seq": 525
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

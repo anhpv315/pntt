@@ -130,6 +130,7 @@
   - Lượt D4 21: c00604 "Điệp tiên tử" nghi = một "Diệp tiên tử" (c00041/c02757/c02762/c03064/c03108); c00594 Lăng Phi Tiên còn tên "Thạch Tiêm Vân". Conf low: c00591 kết cục ch.2032 (nghi giả dạng), c00594 ch.2385.
   - Lượt D4 22: nghi trùng c00633 = c03589/c03590 (thẻ cặp đôi), x00115 = x00016/x00017/i00387. Owner sai ở x00112 (Hàn Lập) và x00113 (Liễu Ngọc). x00126 còn mốc ch.1133-1141 ngoài arc (nghi = đệ nhị Nguyên Anh). x00116, x00124 là thẻ loài/cả bộ.
   - Lượt D4 23: nghi trùng x00145 = x00040, x00146 = x00009/x00144/i00200. Gộp nhầm: x00138 (hai nhóm quỷ vương), x00129 (owner Mạc Giản Ly sai, nên tách). x00127 còn mốc ch.1637-1690 ngoài arc.
+  - Lượt D4 24: nghi trùng x00151 ~ x00148, x00172 = x00044 (~x00210), x00166 = x00006/i00039/i00312... (Phệ Linh hỏa điểu). Gộp nhầm: x00154, x00161, x00164, x00165, x00170, x00171 (x00171 gần rỗng). Mốc ngoài arc chưa ghi: x00162 ch.1733/1970, x00172 ch.1784-1788, x00166 ch.2073/2290.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

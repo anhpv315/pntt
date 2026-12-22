@@ -1,0 +1,41 @@
+{
+ "id": "i00388",
+ "related_ids": [],
+ "note": "Hắc kỳ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  413
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc Kỳ",
+    "first_seq": 412
+   },
+   {
+    "name": "Hắc kỳ",
+    "first_seq": 841
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

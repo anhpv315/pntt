@@ -1,0 +1,32 @@
+{
+ "id": "i00505",
+ "related_ids": [],
+ "note": "ngân châm (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1440,
+  1533
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ngân châm",
+    "first_seq": 1365
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

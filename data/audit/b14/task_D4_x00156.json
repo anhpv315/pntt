@@ -1,0 +1,35 @@
+{
+ "id": "x00156",
+ "related_ids": [],
+ "note": "Thượng Cổ Cự Nhân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1245
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thượng cổ cự nhân",
+    "first_seq": 1231
+   },
+   {
+    "name": "Thượng Cổ Cự Nhân",
+    "first_seq": 1245
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

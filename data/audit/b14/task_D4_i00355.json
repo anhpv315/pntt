@@ -1,0 +1,42 @@
+{
+ "id": "i00355",
+ "related_ids": [],
+ "note": "Tinh cương hoàn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  166
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tinh cương hoàn",
+    "first_seq": 166
+   },
+   {
+    "name": "Tinh Cương Hoàn",
+    "first_seq": 168
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": [
+   {
+    "seq": 166,
+    "kind": "bi_huy",
+    "form": "Tinh cương hoàn (vỡ nát)",
+    "desc": "Vòng thép chống đao phong bị đánh nát bấy trong trận với Lục sư huynh."
+   }
+  ]
+ }
+}

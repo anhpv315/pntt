@@ -1,0 +1,32 @@
+{
+ "id": "x00189",
+ "related_ids": [],
+ "note": "Ma Yên Điểu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1559,
+  1560
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma Yên Điểu",
+    "first_seq": 1559
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "x00231",
+ "related_ids": [],
+ "note": "Đề Long (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2393
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đề Long",
+    "first_seq": 2391
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

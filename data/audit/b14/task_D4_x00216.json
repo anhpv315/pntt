@@ -1,0 +1,32 @@
+{
+ "id": "x00216",
+ "related_ids": [],
+ "note": "Hàn Thủy Tê (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2078,
+  2079
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Thủy Tê",
+    "first_seq": 2076
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

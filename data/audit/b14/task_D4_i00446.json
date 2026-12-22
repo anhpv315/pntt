@@ -1,0 +1,33 @@
+{
+ "id": "i00446",
+ "related_ids": [],
+ "note": "Thiên Tang Thần Thụ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "thiên tang thần thụ",
+    "first_seq": 933
+   },
+   {
+    "name": "Thiên Tang Thần Thụ",
+    "first_seq": 934
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "i00503",
+ "related_ids": [],
+ "note": "Tinh hạch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1363
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "tinh hạch",
+    "first_seq": 1363
+   },
+   {
+    "name": "Tinh hạch",
+    "first_seq": 1366
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "chìm vào đầu Lôi thú",
+     "first_seq": 1363,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "i00491",
+ "related_ids": [],
+ "note": "sá linh tỳ bà (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1295
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Sá Linh Tỳ Bà",
+    "first_seq": 1295
+   },
+   {
+    "name": "sá linh tỳ bà",
+    "first_seq": 1315
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

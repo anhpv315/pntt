@@ -1,0 +1,47 @@
+{
+ "id": "i00371",
+ "related_ids": [],
+ "note": "Hỏa Vân phù (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  661
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Vân phù",
+    "first_seq": 308
+   },
+   {
+    "name": "Hỏa vân phù",
+    "first_seq": 661
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

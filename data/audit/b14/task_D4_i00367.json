@@ -1,0 +1,44 @@
+{
+ "id": "i00367",
+ "related_ids": [],
+ "note": "Già thiên chung (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  265,
+  304,
+  305
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Già thiên chung",
+    "first_seq": 265
+   },
+   {
+    "name": "Già Thiên chung",
+    "first_seq": 304
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": [
+   {
+    "seq": 305,
+    "kind": "bi_huy",
+    "form": "vỡ tan",
+    "desc": "Yêu vật bên trong làm chuông lồi lên rồi vỡ tan nhiều mảnh."
+   }
+  ]
+ }
+}

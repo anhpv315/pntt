@@ -1,0 +1,39 @@
+{
+ "id": "x00219",
+ "related_ids": [],
+ "note": "Hắc Giao ba đầu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "hắc giao ba đầu",
+    "first_seq": 2104
+   },
+   {
+    "name": "Hắc Giao ba đầu",
+    "first_seq": 2427
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

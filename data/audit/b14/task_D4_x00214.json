@@ -1,0 +1,36 @@
+{
+ "id": "x00214",
+ "related_ids": [],
+ "note": "Điệp Vĩ Thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2018,
+  2032
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Điệp Vĩ Thú",
+    "first_seq": 2018
+   },
+   {
+    "name": "Điệp Vĩ thú",
+    "first_seq": 2032
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

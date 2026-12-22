@@ -1,0 +1,38 @@
+{
+ "id": "i00614",
+ "related_ids": [],
+ "note": "Chấn Nguyên Giản (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2130
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chấn Nguyên Giản",
+    "first_seq": 2007
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2130,
+    "kind": "bi_huy",
+    "form": "tự bạo",
+    "desc": "Bảo Hoa tự bạo Chấn Nguyên Giản."
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "x00218",
+ "related_ids": [],
+ "note": "trùng vương (Phệ Kim Trùng sắp thành) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2174,
+  2183,
+  2198,
+  2203,
+  2241,
+  2251,
+  2252,
+  2267,
+  2310,
+  2311,
+  2312,
+  2314,
+  2344,
+  2363,
+  2370,
+  2371,
+  2372,
+  2405,
+  2417,
+  2418,
+  2439
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trùng Vương",
+    "first_seq": 2096
+   },
+   {
+    "name": "trùng vương (Phệ Kim Trùng sắp thành)",
+    "first_seq": 2177
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

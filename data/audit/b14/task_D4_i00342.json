@@ -1,0 +1,31 @@
+{
+ "id": "i00342",
+ "related_ids": [],
+ "note": "di thư của Mặc đại phu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  103
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "di thư của Mặc đại phu",
+    "first_seq": 61
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

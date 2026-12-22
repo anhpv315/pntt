@@ -1,0 +1,36 @@
+{
+ "id": "x00167",
+ "related_ids": [],
+ "note": "Ảnh trùng thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1327,
+  1328
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ảnh trùng thú",
+    "first_seq": 1327
+   },
+   {
+    "name": "Ảnh trùng thú",
+    "first_seq": 1331
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

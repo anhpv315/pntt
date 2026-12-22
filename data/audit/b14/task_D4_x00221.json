@@ -1,0 +1,31 @@
+{
+ "id": "x00221",
+ "related_ids": [],
+ "note": "Hoàng Kim Giải (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2384
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoàng Kim Giải",
+    "first_seq": 2150
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

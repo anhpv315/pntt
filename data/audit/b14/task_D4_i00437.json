@@ -1,0 +1,36 @@
+{
+ "id": "i00437",
+ "related_ids": [],
+ "note": "Hạo Nguyên đan (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  854,
+  855
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hạo Nguyên đan",
+    "first_seq": 854
+   },
+   {
+    "name": "hạo nguyên đan",
+    "first_seq": 860
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

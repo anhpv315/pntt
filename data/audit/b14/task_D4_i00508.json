@@ -1,0 +1,36 @@
+{
+ "id": "i00508",
+ "related_ids": [],
+ "note": "Lôi giao tiễn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1374,
+  1438
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lôi giao tiễn",
+    "first_seq": 1374
+   },
+   {
+    "name": "Lôi Giao Tiễn",
+    "first_seq": 1438
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

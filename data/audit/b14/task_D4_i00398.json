@@ -1,0 +1,32 @@
+{
+ "id": "i00398",
+ "related_ids": [],
+ "note": "Vạn niên linh nhũ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  484,
+  487
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn niên linh nhũ",
+    "first_seq": 484
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

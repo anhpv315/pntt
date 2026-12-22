@@ -1,0 +1,40 @@
+{
+ "id": "i00433",
+ "related_ids": [],
+ "note": "Hạo Dương Sa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hạo dương sa",
+    "first_seq": 797
+   },
+   {
+    "name": "Hạo Dương Sa",
+    "first_seq": 798
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 798,
+    "kind": "bi_huy",
+    "form": "vỡ tan",
+    "desc": "Hạo Dương Sa hóa quang mạc rồi vỡ tan trước công kích."
+   }
+  ]
+ }
+}

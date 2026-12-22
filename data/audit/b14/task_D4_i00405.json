@@ -1,0 +1,41 @@
+{
+ "id": "i00405",
+ "related_ids": [],
+ "note": "bình đan dược (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  551
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bình đan dược",
+    "first_seq": 527
+   },
+   {
+    "name": "bình đan dược (hỗ trợ tu vi, đột phá)",
+    "first_seq": 736
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

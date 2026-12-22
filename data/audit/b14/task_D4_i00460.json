@@ -1,0 +1,35 @@
+{
+ "id": "i00460",
+ "related_ids": [],
+ "note": "Minh Thanh Linh Mục (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  955,
+  1049,
+  1082,
+  1164,
+  1198
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Minh Thanh Linh Mục",
+    "first_seq": 1073
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

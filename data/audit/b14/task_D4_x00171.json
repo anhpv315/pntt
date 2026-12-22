@@ -1,0 +1,37 @@
+{
+ "id": "x00171",
+ "related_ids": [],
+ "note": "thanh điểu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1358
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "thanh điểu",
+    "first_seq": 1358
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

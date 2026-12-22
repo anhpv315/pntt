@@ -1,0 +1,32 @@
+{
+ "id": "i00624",
+ "related_ids": [],
+ "note": "Tham Thiên Tạo Hóa Lộ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2087,
+  2101
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tham Thiên Tạo Hóa Lộ",
+    "first_seq": 2087
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

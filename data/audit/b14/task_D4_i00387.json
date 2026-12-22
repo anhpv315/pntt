@@ -1,0 +1,43 @@
+{
+ "id": "i00387",
+ "related_ids": [],
+ "note": "Huyết Ngọc tri thù (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  381,
+  386,
+  392,
+  402,
+  466,
+  467,
+  473,
+  476,
+  477
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Ngọc Tri Thù",
+    "first_seq": 402
+   },
+   {
+    "name": "Huyết Ngọc tri thù",
+    "first_seq": 460
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "i00425",
+ "related_ids": [],
+ "note": "hỏa linh bình (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa linh bình",
+    "first_seq": 739
+   },
+   {
+    "name": "hỏa linh bình",
+    "first_seq": 742
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

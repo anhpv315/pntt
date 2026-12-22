@@ -1,0 +1,41 @@
+{
+ "id": "i00466",
+ "related_ids": [],
+ "note": "Côn Bằng Chi Vũ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  1135
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Côn Bằng Chi Vũ",
+    "first_seq": 1135
+   },
+   {
+    "name": "Côn Bằng chi vũ",
+    "first_seq": 1357
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

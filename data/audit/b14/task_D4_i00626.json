@@ -1,0 +1,36 @@
+{
+ "id": "i00626",
+ "related_ids": [],
+ "note": "Địa Sát Âm Khí (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2118,
+  2123
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Địa Sát Âm Khí",
+    "first_seq": 2118
+   },
+   {
+    "name": "Địa Sát Âm khí",
+    "first_seq": 2123
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

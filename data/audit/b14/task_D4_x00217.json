@@ -1,0 +1,35 @@
+{
+ "id": "x00217",
+ "related_ids": [],
+ "note": "Tam Thủ Ma Giao (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2105
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "tam thủ ma giao",
+    "first_seq": 2089
+   },
+   {
+    "name": "Tam Thủ Ma Giao",
+    "first_seq": 2105
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

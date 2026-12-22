@@ -1,0 +1,32 @@
+{
+ "id": "i00622",
+ "related_ids": [],
+ "note": "Thanh Loan chân huyết (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2066,
+  2074
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Loan chân huyết",
+    "first_seq": 2066
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

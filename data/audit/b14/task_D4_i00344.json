@@ -1,0 +1,32 @@
+{
+ "id": "i00344",
+ "related_ids": [],
+ "note": "Hủ tâm hoàn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  102,
+  124
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hủ tâm hoàn",
+    "first_seq": 102
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

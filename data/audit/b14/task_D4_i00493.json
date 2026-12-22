@@ -1,0 +1,40 @@
+{
+ "id": "i00493",
+ "related_ids": [],
+ "note": "Huyết Tinh Ma Ha Kiếm (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1316,
+  1318,
+  1320
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết Tinh Ma Ha Kiếm",
+    "first_seq": 1316
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1320,
+    "kind": "bi_huy",
+    "form": "Tự bạo, bị hủy",
+    "desc": "Huyết kiếm bị kiếm trận cuốn chặt, phát tiếng rồng ngâm rồi tự bạo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "i00439",
+ "related_ids": [],
+ "note": "tinh hóa yêu đan (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "tinh hóa yêu đan",
+    "first_seq": 876
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

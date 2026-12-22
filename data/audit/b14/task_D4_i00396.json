@@ -1,0 +1,41 @@
+{
+ "id": "i00396",
+ "related_ids": [],
+ "note": "Thiên Đô Thi Hỏa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  400
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên đô thi hỏa",
+    "first_seq": 463
+   },
+   {
+    "name": "Thiên Đô Thi Hỏa",
+    "first_seq": 727
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

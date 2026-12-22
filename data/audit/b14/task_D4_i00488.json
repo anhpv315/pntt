@@ -1,0 +1,31 @@
+{
+ "id": "i00488",
+ "related_ids": [],
+ "note": "Hoán Tâm Đan (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1273
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoán Tâm Đan",
+    "first_seq": 1273
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

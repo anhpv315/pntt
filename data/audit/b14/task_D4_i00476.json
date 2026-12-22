@@ -1,0 +1,45 @@
+{
+ "id": "i00476",
+ "related_ids": [],
+ "note": "Linh bảo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1260,
+  1273,
+  1274,
+  1326,
+  1679
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Bảo",
+    "first_seq": 1232
+   },
+   {
+    "name": "Linh bảo",
+    "first_seq": 1552
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

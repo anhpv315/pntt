@@ -1,0 +1,52 @@
+{
+ "id": "i00562",
+ "related_ids": [],
+ "note": "gương bạc (Bảo Hoa) (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1359,
+  2136
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "gương bạc",
+    "first_seq": 1645
+   },
+   {
+    "name": "gương bạc (Bảo Hoa)",
+    "first_seq": 2081
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1645,
+    "kind": "bi_huy",
+    "form": "nổ tung",
+    "desc": "Gương bạc bị tử sắc điện quang đánh, hóa thành ngân quang nổ tung."
+   }
+  ]
+ }
+}

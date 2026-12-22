@@ -1,0 +1,29 @@
+{
+ "id": "i00627",
+ "related_ids": [],
+ "note": "Huyền Thiên Hoa Thụ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Thiên Hoa Thụ",
+    "first_seq": 2126
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

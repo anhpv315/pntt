@@ -1,0 +1,35 @@
+{
+ "id": "i00584",
+ "related_ids": [],
+ "note": "túi Kim sắc (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1752
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Túi kim sắc",
+    "first_seq": 1752
+   },
+   {
+    "name": "túi Kim sắc",
+    "first_seq": 1757
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

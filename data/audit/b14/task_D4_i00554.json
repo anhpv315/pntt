@@ -1,0 +1,38 @@
+{
+ "id": "i00554",
+ "related_ids": [],
+ "note": "Thiên Biến Huyễn Diện (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1359,
+  2004
+ ],
+ "summary_mentions": [
+  1617,
+  1740
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Biến Huyễn Diện",
+    "first_seq": 1617
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

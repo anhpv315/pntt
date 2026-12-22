@@ -1,0 +1,49 @@
+{
+ "id": "i00427",
+ "related_ids": [],
+ "note": "Ngân Liên (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  759,
+  932,
+  984,
+  985,
+  1064,
+  1110,
+  1196,
+  1197,
+  1198
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân Liên",
+    "first_seq": 759
+   },
+   {
+    "name": "ngân liên",
+    "first_seq": 932
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

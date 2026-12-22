@@ -1,0 +1,38 @@
+{
+ "id": "i00430",
+ "related_ids": [],
+ "note": "Thanh Tàm bào (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  788
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Tàm bào",
+    "first_seq": 786
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": [
+   {
+    "seq": 788,
+    "kind": "hu_hai",
+    "form": "bị xé mất một góc",
+    "desc": "Hàn Lập xé một góc bào để lấy tấm địa đồ giấu bên trong."
+   }
+  ]
+ }
+}

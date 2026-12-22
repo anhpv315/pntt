@@ -1,0 +1,36 @@
+{
+ "id": "i00620",
+ "related_ids": [],
+ "note": "Hỏa Vân Thạch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2047,
+  2052
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Vân thạch",
+    "first_seq": 2047
+   },
+   {
+    "name": "Hỏa Vân Thạch",
+    "first_seq": 2052
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

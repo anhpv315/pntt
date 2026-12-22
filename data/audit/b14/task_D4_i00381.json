@@ -1,0 +1,31 @@
+{
+ "id": "i00381",
+ "related_ids": [],
+ "note": "Tuyết Linh Thủy (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  371
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tuyết Linh Thủy",
+    "first_seq": 371
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

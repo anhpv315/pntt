@@ -1,0 +1,32 @@
+{
+ "id": "i00354",
+ "related_ids": [],
+ "note": "Kim quang chuyên phù bảo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  203,
+  204
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim quang chuyên phù bảo",
+    "first_seq": 163
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

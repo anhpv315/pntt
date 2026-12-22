@@ -1,0 +1,33 @@
+{
+ "id": "i00397",
+ "related_ids": [],
+ "note": "Thiên La chân lôi (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  471,
+  474,
+  475
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên La chân lôi",
+    "first_seq": 471
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

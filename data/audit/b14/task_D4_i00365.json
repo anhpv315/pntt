@@ -1,0 +1,54 @@
+{
+ "id": "i00365",
+ "related_ids": [],
+ "note": "Thanh Nguyên kiếm quyết (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  146,
+  866
+ ],
+ "summary_mentions": [
+  213,
+  214,
+  215,
+  238,
+  260,
+  407,
+  515,
+  667
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Nguyên kiếm quyết",
+    "first_seq": 228
+   },
+   {
+    "name": "Thanh Nguyên Kiếm Quyết",
+    "first_seq": 626
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

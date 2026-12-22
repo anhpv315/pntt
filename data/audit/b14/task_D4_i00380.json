@@ -1,0 +1,33 @@
+{
+ "id": "i00380",
+ "related_ids": [],
+ "note": "Huyết ngưng ngũ hành đan (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết ngưng ngũ hành đan",
+    "first_seq": 368
+   },
+   {
+    "name": "Huyết Ngưng Ngũ Hành Đan",
+    "first_seq": 380
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

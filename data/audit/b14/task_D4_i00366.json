@@ -1,0 +1,39 @@
+{
+ "id": "i00366",
+ "related_ids": [],
+ "note": "Khôi Lỗi chân kinh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Khôi Lỗi Chân Kinh",
+    "first_seq": 261
+   },
+   {
+    "name": "Khôi Lỗi chân kinh",
+    "first_seq": 393
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

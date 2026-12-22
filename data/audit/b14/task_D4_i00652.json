@@ -1,0 +1,35 @@
+{
+ "id": "i00652",
+ "related_ids": [],
+ "note": "Bắc Cực Nguyên Tinh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2437
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bắc Cực nguyên tinh",
+    "first_seq": 2435
+   },
+   {
+    "name": "Bắc Cực Nguyên Tinh",
+    "first_seq": 2437
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

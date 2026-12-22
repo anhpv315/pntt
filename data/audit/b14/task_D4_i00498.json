@@ -1,0 +1,45 @@
+{
+ "id": "i00498",
+ "related_ids": [],
+ "note": "thạch đôn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1343,
+  1344,
+  1459
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "thạch đôn",
+    "first_seq": 1343
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "hai khối giấu bí mật trong động phủ Bảo Quang, sau ảo trận",
+     "first_seq": 1344,
+     "n": 1
+    }
+   ],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

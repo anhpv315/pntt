@@ -1,0 +1,42 @@
+{
+ "id": "i00409",
+ "related_ids": [],
+ "note": "Thông linh khí (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  572,
+  573
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thông linh khí",
+    "first_seq": 574
+   },
+   {
+    "name": "Thông Linh khí",
+    "first_seq": 582
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

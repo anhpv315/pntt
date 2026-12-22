@@ -1,0 +1,33 @@
+{
+ "id": "i00394",
+ "related_ids": [],
+ "note": "Bạch Tê bội (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  445,
+  446,
+  481
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Tê bội",
+    "first_seq": 445
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

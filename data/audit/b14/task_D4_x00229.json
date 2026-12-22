@@ -1,0 +1,39 @@
+{
+ "id": "x00229",
+ "related_ids": [],
+ "note": "Tử Sắc Khổng Tước (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2276,
+  2277
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử Sắc Khổng Tước",
+    "first_seq": 2276
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 2285,
+    "kind": "bi_huy",
+    "form": "bị nuốt",
+    "desc": "Khổng tước tím bị chim khổng lồ bạc nuốt trọn."
+   }
+  ]
+ }
+}

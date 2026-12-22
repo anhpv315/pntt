@@ -1,0 +1,31 @@
+{
+ "id": "i00420",
+ "related_ids": [],
+ "note": "Tử Vân Đâu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  699
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử Vân Đâu",
+    "first_seq": 699
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

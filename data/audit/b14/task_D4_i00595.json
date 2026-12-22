@@ -1,0 +1,33 @@
+{
+ "id": "i00595",
+ "related_ids": [],
+ "note": "tinh tráo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1887,
+  1888,
+  1891
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "tinh tráo",
+    "first_seq": 1887
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

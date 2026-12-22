@@ -1,0 +1,39 @@
+{
+ "id": "i00431",
+ "related_ids": [],
+ "note": "thiên nguyên quả (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên nguyên quả",
+    "first_seq": 791
+   },
+   {
+    "name": "thiên nguyên quả",
+    "first_seq": 797
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "trên bàn trong đại sảnh dưới đất, có Tiểu tu di kim cương tr",
+     "first_seq": 791,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

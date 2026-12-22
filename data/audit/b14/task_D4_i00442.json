@@ -1,0 +1,33 @@
+{
+ "id": "i00442",
+ "related_ids": [],
+ "note": "Liễm Tức Phù (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "liễm tức phù",
+    "first_seq": 897
+   },
+   {
+    "name": "Liễm Tức Phù",
+    "first_seq": 1125
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

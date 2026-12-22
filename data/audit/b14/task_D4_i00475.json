@@ -1,0 +1,33 @@
+{
+ "id": "i00475",
+ "related_ids": [],
+ "note": "Địa Giao Cân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1217,
+  1219,
+  1235
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Địa Giao Cân",
+    "first_seq": 1217
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

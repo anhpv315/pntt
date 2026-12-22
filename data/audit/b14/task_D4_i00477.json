@@ -1,0 +1,34 @@
+{
+ "id": "i00477",
+ "related_ids": [],
+ "note": "Thần Huyết (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1235,
+  1243,
+  1247,
+  1250
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thần Huyết",
+    "first_seq": 1241
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

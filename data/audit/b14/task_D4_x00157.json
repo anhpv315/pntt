@@ -1,0 +1,83 @@
+{
+ "id": "x00157",
+ "related_ids": [],
+ "note": "Linh tộc (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  1208,
+  2136
+ ],
+ "summary_mentions": [
+  1235,
+  1236,
+  1238,
+  1239,
+  1240,
+  1241,
+  1242,
+  1247,
+  1250,
+  1292,
+  1346,
+  1368,
+  1370,
+  1372,
+  1378,
+  1389,
+  1390,
+  1391,
+  1472,
+  1474,
+  1736,
+  2001,
+  2002,
+  2004,
+  2013,
+  2020,
+  2033,
+  2061,
+  2075,
+  2076,
+  2080
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Tộc",
+    "first_seq": 1231
+   },
+   {
+    "name": "Linh tộc",
+    "first_seq": 2024
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "i00393",
+ "related_ids": [],
+ "note": "Hoa lam (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  471,
+  472,
+  491,
+  558,
+  560
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hoa lam",
+    "first_seq": 438
+   },
+   {
+    "name": "hoa lam",
+    "first_seq": 491
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

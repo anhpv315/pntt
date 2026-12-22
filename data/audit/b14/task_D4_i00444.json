@@ -1,0 +1,36 @@
+{
+ "id": "i00444",
+ "related_ids": [],
+ "note": "Huyễn Quang Tinh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  920,
+  921
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyễn Quang Tinh",
+    "first_seq": 920
+   },
+   {
+    "name": "Huyễn Quang tinh",
+    "first_seq": 987
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

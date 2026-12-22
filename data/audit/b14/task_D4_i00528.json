@@ -1,0 +1,44 @@
+{
+ "id": "i00528",
+ "related_ids": [],
+ "note": "ma hạch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1519,
+  1520,
+  1556,
+  1557,
+  1569,
+  1570,
+  1581,
+  1591
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "ma hạch",
+    "first_seq": 1519
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "hộp ngọc đen dán hai phù lục bạc",
+     "first_seq": 1570,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
