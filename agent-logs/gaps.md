@@ -128,6 +128,7 @@
   - Lượt D4 19: c00534 lẫn bí danh/hồ sơ 1419-1424 của c00536 (Bạch Quỷ), giới tính sai; nghi trùng c03635 = c00101; c00509/c00510 là danh xưng tập thể (mốc trùng nhau). Conf low: ket_cuc 1246 của c00511/512/516.
   - Lượt D4 20: nghi trùng c00550 ~ c00207 (và c02514), c00555 = c00319. c00558 cần bổ sung mốc ch.2191/2199/2249 (arc task dừng 2004), nghi gộp "Bạch Quả" dị tộc ch.1659. Hint sai cảnh giới Luyện Hư ở c00562. c00538 nghi gộp 2 cá thể. Conf low: c00579 ch.1918, c00538 Minh Hà chi địa.
   - Lượt D4 21: c00604 "Điệp tiên tử" nghi = một "Diệp tiên tử" (c00041/c02757/c02762/c03064/c03108); c00594 Lăng Phi Tiên còn tên "Thạch Tiêm Vân". Conf low: c00591 kết cục ch.2032 (nghi giả dạng), c00594 ch.2385.
+  - Lượt D4 22: nghi trùng c00633 = c03589/c03590 (thẻ cặp đôi), x00115 = x00016/x00017/i00387. Owner sai ở x00112 (Hàn Lập) và x00113 (Liễu Ngọc). x00126 còn mốc ch.1133-1141 ngoài arc (nghi = đệ nhị Nguyên Anh). x00116, x00124 là thẻ loài/cả bộ.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

@@ -1,0 +1,36 @@
+{
+ "id": "x00126",
+ "related_ids": [],
+ "note": "Mộc Linh Anh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  631,
+  637,
+  643,
+  648,
+  651,
+  758
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộc Linh Anh",
+    "first_seq": 631
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

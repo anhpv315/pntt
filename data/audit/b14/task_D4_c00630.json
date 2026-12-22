@@ -1,0 +1,75 @@
+{
+ "id": "c00630",
+ "related_ids": [],
+ "note": "Đồ Giảo (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2380,
+  2381
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nhân Diện Giao",
+    "first_seq": 2380
+   },
+   {
+    "name": "Đồ Giảo",
+    "first_seq": 2380
+   },
+   {
+    "name": "Đồ huynh",
+    "first_seq": 2380
+   },
+   {
+    "name": "Đồ mỗ",
+    "first_seq": 2380
+   },
+   {
+    "name": "Đồ đạo hữu",
+    "first_seq": 2380
+   },
+   {
+    "name": "Đồ tiền bối",
+    "first_seq": 2382
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2380
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2381,
+    "value": "giúp Hàn Lập tìm cửa vào Tiểu Linh Thiên đáy biển"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "lên Mặc Linh Thánh Thuyền",
+     "first_seq": 2381,
+     "n": 1
+    },
+    {
+     "place": "trên Mặc Linh Thánh Thuyền cùng nữ đồng áo tím",
+     "first_seq": 2381,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

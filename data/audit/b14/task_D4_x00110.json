@@ -1,0 +1,31 @@
+{
+ "id": "x00110",
+ "related_ids": [],
+ "note": "Ngân giáp giác mãng (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  171
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngân giáp giác mãng",
+    "first_seq": 171
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

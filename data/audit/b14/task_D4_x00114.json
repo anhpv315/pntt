@@ -1,0 +1,44 @@
+{
+ "id": "x00114",
+ "related_ids": [],
+ "note": "Bọ ngựa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  336,
+  337,
+  338,
+  340
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bọ ngựa (Kim bối yêu lang)",
+    "first_seq": 336
+   },
+   {
+    "name": "Bọ ngựa",
+    "first_seq": 349
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

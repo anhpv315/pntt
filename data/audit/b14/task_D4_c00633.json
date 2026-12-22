@@ -1,0 +1,52 @@
+{
+ "id": "c00633",
+ "related_ids": [],
+ "note": "Vân Đạm Nguyệt (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2404,
+  2405,
+  2417
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vân Đạm Nguyệt",
+    "first_seq": 2403
+   },
+   {
+    "name": "huynh muội Vân Đạm",
+    "first_seq": 2403
+   },
+   {
+    "name": "thiếu nữ tên Nguyệt",
+    "first_seq": 2403
+   },
+   {
+    "name": "Vân Đạm Sở",
+    "first_seq": 2405
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 2403,
+    "value": "tộc Thiên Thiền"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

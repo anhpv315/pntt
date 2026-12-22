@@ -1,0 +1,47 @@
+{
+ "id": "x00115",
+ "related_ids": [],
+ "note": "Bạch tri chu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  341
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch Tri chu",
+    "first_seq": 341
+   },
+   {
+    "name": "Bạch tri chu",
+    "first_seq": 349
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "túi da Hàn Lập mang theo người",
+     "first_seq": 341,
+     "n": 1
+    }
+   ],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

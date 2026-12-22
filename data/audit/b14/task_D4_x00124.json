@@ -1,0 +1,39 @@
+{
+ "id": "x00124",
+ "related_ids": [],
+ "note": "Âm thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  566,
+  568,
+  577,
+  578,
+  580
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "âm thú",
+    "first_seq": 565
+   },
+   {
+    "name": "Âm thú",
+    "first_seq": 568
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

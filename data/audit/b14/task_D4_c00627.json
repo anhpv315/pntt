@@ -1,0 +1,62 @@
+{
+ "id": "c00627",
+ "related_ids": [],
+ "note": "Hung Tư Vương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2369,
+  2370,
+  2371,
+  2372,
+  2373
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hung Ti Vương",
+    "first_seq": 2368
+   },
+   {
+    "name": "Hung Tư Vương",
+    "first_seq": 2368
+   },
+   {
+    "name": "Ác Ma Hung Tư Vương",
+    "first_seq": 2368
+   },
+   {
+    "name": "Hung Ty Vương",
+    "first_seq": 2371
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "đỉnh núi quyết đấu với Hàn Lập",
+     "first_seq": 2369,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2373,
+    "kind": "bi_huy",
+    "form": "chết (tinh hồn tan vỡ)",
+    "desc": "Bị chém ngang eo, tinh hồn tan vỡ để lại viên châu."
+   }
+  ]
+ }
+}

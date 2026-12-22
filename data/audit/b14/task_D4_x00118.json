@@ -1,0 +1,35 @@
+{
+ "id": "x00118",
+ "related_ids": [],
+ "note": "Quỷ Dạ Xoa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  430
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quỷ Dạ Xoa",
+    "first_seq": 430
+   },
+   {
+    "name": "quỷ dạ xoa",
+    "first_seq": 431
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "x00125",
+ "related_ids": [],
+ "note": "Hỏa Lân thú (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  564
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hỏa Lân Thú",
+    "first_seq": 565
+   },
+   {
+    "name": "Hỏa Lân thú",
+    "first_seq": 570
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

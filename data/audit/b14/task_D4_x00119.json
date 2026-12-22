@@ -1,0 +1,33 @@
+{
+ "id": "x00119",
+ "related_ids": [],
+ "note": "Thiết Hỏa Kiến (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  449,
+  450,
+  452
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiết Hỏa Kiến",
+    "first_seq": 448
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}
