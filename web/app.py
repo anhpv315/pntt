@@ -8,22 +8,26 @@ Biến môi trường:
                  Wiki không bao giờ hiện toàn văn chương (bản quyền, G-054).
   PNTT_CONTACT_EMAIL  email nhận thông báo bản quyền, hiện ở /dmca (rỗng = ghi "đang cập nhật").
 """
+import logging
 import os
 from urllib.parse import quote, urlsplit
 
 from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.gzip import GZipMiddleware
 
-from . import db
+from . import db, errors
 from .guard import ROBOTS, Guard
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONTACT_EMAIL = os.environ.get('PNTT_CONTACT_EMAIL', '').strip()
 READ_URL = os.environ.get('PNTT_READ_URL', 'https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/').strip()
 COOKIE = 'doc_den'
+log = logging.getLogger('pntt')
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(GZipMiddleware, minimum_size=2048)
@@ -68,8 +72,7 @@ def no_progress(request):
     """API dữ liệu chỉ trả khi đã chọn mốc (cookie doc_den): chặn cào cả truyện không qua chọn mốc (G-059(7))."""
     if COOKIE in request.cookies:
         return None
-    return JSONResponse({'error': 'chua_chon_moc', 'message': 'Hãy chọn mốc "đã đọc đến chương" trước.'},
-                        status_code=428, headers={'Cache-Control': 'no-store'})
+    return err_json('chua_chon_moc')
 
 
 def page(request, name, code=200, **ctx):
@@ -84,9 +87,31 @@ def page(request, name, code=200, **ctx):
     return tpl.TemplateResponse(request, name, ctx, status_code=code)
 
 
+def err_json(code, headers=None):
+    status, _, text = errors.MSG[code]
+    return JSONResponse({'error': code, 'message': text}, status_code=status,
+                        headers={'Cache-Control': 'no-store', **(headers or {})})
+
+
+def err_page(request, code, headers=None):
+    """Lỗi cho người dùng: JSON ở /api, trang msg.html ở chỗ khác; trang lỗi hỏng (vd DB) thì dùng bản nhẹ."""
+    if errors.wants_json(request.url.path):
+        return err_json(code, headers)
+    status, title, text = errors.MSG[code]
+    try:
+        r = page(request, 'msg.html', status, title=title, text=text, locked=None)
+    except Exception:
+        log.exception('trang lỗi %s hỏng, dùng bản nhẹ', code)
+        r = HTMLResponse(errors.lite_html(code, request.cookies.get('theme', 'ngoc')), status_code=status)
+    r.headers['Cache-Control'] = 'no-store'
+    for k, v in (headers or {}).items():
+        r.headers[k] = v
+    return r
+
+
 def gone(request, what, title):
     if what is None:
-        return page(request, 'msg.html', 404, title='Không tìm thấy', locked=None)
+        return err_page(request, 'not_found')
     return page(request, 'msg.html', 200, title=title, locked=what)
 
 
@@ -299,13 +324,27 @@ def pair_data(request: Request, a: str = '', b: str = ''):
     _, L = progress(request)
     r = db.pair(a, b, L)
     if r is None:
-        return JSONResponse({'error': 'not found'}, status_code=404)
+        return err_json('not_found')
     return JSONResponse(r, headers={'Cache-Control': 'private, max-age=300', 'Vary': 'Cookie'})
 
 
-@app.exception_handler(404)
-def not_found(request: Request, exc):
-    return page(request, 'msg.html', 404, title='Không tìm thấy', locked=None)
+@app.exception_handler(StarletteHTTPException)
+def http_error(request: Request, exc):
+    """404/405/... từ router: không lộ chi tiết, chỉ thông báo chung."""
+    return err_page(request, errors.code_of(exc.status_code), getattr(exc, 'headers', None))
+
+
+@app.exception_handler(RequestValidationError)
+def bad_args(request: Request, exc):
+    """422 (vd /chuong/abc): coi như đường dẫn sai."""
+    return err_page(request, 'not_found')
+
+
+@app.exception_handler(Exception)
+def server_error(request: Request, exc):
+    """Lỗi chưa lường trước: traceback chỉ vào log server (Starlette vẫn log lại), người dùng thấy thông báo chung."""
+    log.error('500 %s %s: %r', request.method, request.url.path, exc)
+    return err_page(request, 'server_error')
 
 
 tpl.env.globals['quote'] = quote

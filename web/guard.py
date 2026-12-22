@@ -17,6 +17,8 @@ import secrets
 import time
 from http.cookies import SimpleCookie
 
+from . import errors
+
 # --- tham số (đổi bằng biến môi trường khi cần, vd thử tải) ---
 RATE = float(os.environ.get('PNTT_RATE', '3'))            # request/giây mỗi IP (bucket chung)
 BURST = float(os.environ.get('PNTT_BURST', '90'))
@@ -41,6 +43,7 @@ BAD_UA = re.compile(
 CSP = ("default-src 'self'; script-src 'self' 'nonce-{n}'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; "
        "base-uri 'self'; form-action 'self'; frame-ancestors 'none'")
+LITE_CSP = CSP.replace("'nonce-{n}'", "'none'").replace("script-src 'self' 'none'", "script-src 'none'").encode()
 STATIC_HEADERS = [
     (b'x-content-type-options', b'nosniff'),
     (b'x-frame-options', b'DENY'),
@@ -112,11 +115,16 @@ class Guard:
             return None
         return c.value[:6] if c else None
 
-    @staticmethod
-    async def _reply(send, status, text, retry=None):
-        body = text.encode('utf-8')
-        headers = [(b'content-type', b'text/plain; charset=utf-8'), (b'content-length', str(len(body)).encode()),
-                   (b'cache-control', b'no-store')] + STATIC_HEADERS
+    async def _reply(self, scope, send, code, retry=None):
+        """Trả lỗi bằng thông báo chung (web/errors.py): JSON cho /api, trang HTML nhẹ cho trình duyệt."""
+        status = errors.MSG[code][0]
+        if errors.wants_json(scope['path']):
+            body, ctype = errors.json_body(code), b'application/json'
+        else:
+            body = errors.lite_html(code, errors.theme_of_cookie(self._header(scope, b'cookie')))
+            ctype = b'text/html; charset=utf-8'
+        headers = [(b'content-type', ctype), (b'content-length', str(len(body)).encode()),
+                   (b'cache-control', b'no-store')] + STATIC_HEADERS + [(b'content-security-policy', LITE_CSP)]
         if retry:
             headers.append((b'retry-after', str(max(1, int(retry + 0.999))).encode()))
         await send({'type': 'http.response.start', 'status': status, 'headers': headers})
@@ -141,7 +149,7 @@ class Guard:
 
         if BAD_UA.search(self._header(scope, b'user-agent')):
             self.stats['ua'] += 1
-            return await self._reply(send, 403, 'Truy cập tự động bị chặn. Xem /robots.txt.')
+            return await self._reply(scope, send, 'bot')
 
         ip = (scope.get('client') or ('?',))[0]
         now = time.monotonic()
@@ -151,7 +159,7 @@ class Guard:
             wait = self.heavy.setdefault(ip, _Bucket(HEAVY_BURST)).take(HEAVY_RATE, HEAVY_BURST, now)
         if wait:
             self.stats['rate'] += 1
-            return await self._reply(send, 429, 'Bạn đang truy cập quá nhanh, vui lòng thử lại sau ít giây.', wait)
+            return await self._reply(scope, send, 'slow_down', wait)
 
         moc = self._moc(scope)
         if moc:
@@ -159,8 +167,7 @@ class Guard:
             if moc not in used and sum(1 for t in used.values() if now - t < MOC_WINDOW) >= MOC_MAX:
                 self.stats['moc'] += 1
                 oldest = min(used.values())
-                return await self._reply(send, 429, 'Bạn đổi mốc chương quá nhiều lần, vui lòng thử lại sau ít phút.',
-                                         MOC_WINDOW - (now - oldest))
+                return await self._reply(scope, send, 'slow_down', MOC_WINDOW - (now - oldest))
             used[moc] = now
 
         if self.sem is None:
@@ -169,7 +176,7 @@ class Guard:
             await asyncio.wait_for(self.sem.acquire(), QUEUE_WAIT)
         except asyncio.TimeoutError:
             self.stats['busy'] += 1
-            return await self._reply(send, 503, 'Máy chủ đang bận, vui lòng thử lại sau ít giây.', 5)
+            return await self._reply(scope, send, 'busy', 5)
         try:
             await self.app(scope, receive, send_h)
         finally:
