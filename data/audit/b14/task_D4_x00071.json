@@ -1,0 +1,48 @@
+{
+ "id": "x00071",
+ "related_ids": [],
+ "note": "thi lang (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  949,
+  950,
+  954,
+  955,
+  958
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "thi lang",
+    "first_seq": 949
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "dưới lòng đất (cùng Ngân Sí Dạ Xoa)",
+     "first_seq": 954,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 955,
+    "kind": "tien_hoa",
+    "form": "Thi lang (thi khí tăng mạnh)",
+    "desc": "Thi lang nuốt viên châu Ngân Sí Dạ Xoa ném cho, thi khí bộc phát mạnh."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "x00078",
+ "related_ids": [],
+ "note": "Mặc kỳ lân (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1208,
+  1687
+ ],
+ "summary_mentions": [
+  1275,
+  1560,
+  1573,
+  1574
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mặc Kỳ Lân",
+    "first_seq": 1275
+   },
+   {
+    "name": "Mặc Kỳ lân",
+    "first_seq": 1560
+   },
+   {
+    "name": "Mặc kỳ lân",
+    "first_seq": 1573
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

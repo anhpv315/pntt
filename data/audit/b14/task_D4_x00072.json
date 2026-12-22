@@ -1,0 +1,56 @@
+{
+ "id": "x00072",
+ "related_ids": [],
+ "note": "Cự Cầm (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  867,
+  2004
+ ],
+ "summary_mentions": [
+  1096,
+  1349,
+  1787,
+  1879
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "cự cầm",
+    "first_seq": 1096
+   },
+   {
+    "name": "Cự Cầm",
+    "first_seq": 1786
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "x00070",
+ "related_ids": [],
+ "note": "Thiên Lan thánh thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  582,
+  2442
+ ],
+ "summary_mentions": [
+  1010,
+  1021,
+  1120,
+  1121,
+  1122,
+  1135,
+  1136,
+  1147,
+  1148,
+  1150,
+  1155,
+  1161,
+  1164,
+  1165,
+  1194,
+  2182
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Lan thánh thú",
+    "first_seq": 860
+   },
+   {
+    "name": "Thiên Lan Thánh Thú",
+    "first_seq": 2182
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "hoang địa giao giới Khê Quốc và Hoa Vũ Quốc",
+     "first_seq": 1147,
+     "n": 1
+    }
+   ],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": [],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": [
+   {
+    "seq": 861,
+    "kind": "phan_than",
+    "form": "Phân thân thánh thú (đúc lại linh thân)",
+    "desc": "Nghi thức tế đàn triệu phân thân thánh thú xuống nhân giới, đang đúc lại linh thể trong cự đỉnh."
+   }
+  ]
+ }
+}

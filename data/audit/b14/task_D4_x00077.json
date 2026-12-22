@@ -1,0 +1,61 @@
+{
+ "id": "x00077",
+ "related_ids": [],
+ "note": "Kỳ lân (Kỳ ảnh) (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  },
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1208,
+  2004
+ ],
+ "summary_mentions": [
+  1275,
+  1389,
+  1545,
+  1546,
+  1559,
+  1560,
+  1571,
+  1572,
+  1573,
+  1574,
+  1976
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "kì lân",
+    "first_seq": 1259
+   },
+   {
+    "name": "Kỳ lân (Kỳ ảnh)",
+    "first_seq": 1591
+   },
+   {
+    "name": "Kỳ Lân",
+    "first_seq": 1690
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": [],
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

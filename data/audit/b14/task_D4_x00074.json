@@ -1,0 +1,39 @@
+{
+ "id": "x00074",
+ "related_ids": [],
+ "note": "La Miên Thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "La Miên Thú",
+    "first_seq": 1121
+   },
+   {
+    "name": "La Miên thú",
+    "first_seq": 1136
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

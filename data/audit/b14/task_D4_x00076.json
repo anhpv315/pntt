@@ -1,0 +1,39 @@
+{
+ "id": "x00076",
+ "related_ids": [],
+ "note": "Sa Trùng Thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1212,
+  1213,
+  1214,
+  1222,
+  1227
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Sa Trùng Thú",
+    "first_seq": 1212
+   },
+   {
+    "name": "Sa Trùng thú",
+    "first_seq": 1225
+   }
+  ],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}
