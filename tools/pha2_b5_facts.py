@@ -22,6 +22,13 @@ ETYPE_TABLE = {"character": "character", "creature": "creature", "item": "item",
                "location": "location"}
 
 
+def clamp(e, skip):
+    """Chương kết thúc rơi vào skip_seq (vd khối trùng 1808-1870, G-036) -> lùi về seq hợp lệ gần nhất."""
+    while e is not None and e in skip:
+        e -= 1
+    return e
+
+
 def norm(s):
     s = unicodedata.normalize("NFC", s or "").lower().strip()
     for a, b in [("hoá", "hóa"), ("thuỷ", "thủy"), ("nguỵ", "ngụy"), ("kì", "kỳ"), ("uý", "úy")]:
@@ -157,6 +164,10 @@ def main():
         with open(p, encoding="utf-8") as f:
             d = json.load(f)
         b = d.get("batch") or os.path.basename(p)[:-5]
+        lo, _, hi = b.partition("-")
+        if lo.isdigit() and hi.isdigit() and all(x in skip for x in range(int(lo), int(hi) + 1)):
+            n["batch_skipped"] += 1  # lô nằm trọn trong skip_seq: bỏ cả mục không ghi chương (G-036)
+            continue
         for c in d.get("chapters", []):
             s = c.get("seq")
             if s in ro and s not in skip:
@@ -168,7 +179,7 @@ def main():
             s = r.get("start_chapter")
             if s in skip:
                 continue
-            e = r.get("end_chapter")
+            e = clamp(r.get("end_chapter"), skip)
             con.execute("INSERT INTO relations(batch,source,source_id,relation,rel_group,target,target_id,start_seq,"
                         "end_seq,start_ro,end_ro,note,quote,kind) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
                             b, r.get("source"), L.link(r.get("source"), b, s), r.get("relation"),
@@ -179,6 +190,7 @@ def main():
             s, e = ev.get("chapter_start"), ev.get("chapter_end") or ev.get("chapter_start")
             if s in skip:
                 continue
+            e = clamp(e, skip)
             cur = con.execute(
                 "INSERT INTO events(batch,name,type,start_seq,end_seq,start_ro,end_ro,location,location_id,cause,outcome,"
                 "consequences,winner,methods,time_marker,kind) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
