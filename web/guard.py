@@ -234,8 +234,9 @@ class Guard:
 
         async def send_h(msg):
             if msg['type'] == 'http.response.start':
-                msg['headers'] = (list(msg.get('headers', [])) + STATIC_HEADERS
-                                  + [(b'content-security-policy', csp)] + extra)
+                # 304: không gửi CSP mới, nếu không trình duyệt ghép nonce mới với HTML cũ đã cache -> chặn script
+                c = [] if msg['status'] == 304 else [(b'content-security-policy', csp)]
+                msg['headers'] = list(msg.get('headers', [])) + STATIC_HEADERS + c + extra
             await send(msg)
 
         if path.startswith(EXEMPT):

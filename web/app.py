@@ -21,6 +21,7 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.gzip import GZipMiddleware
 
 from . import db, errors
+from .cache import Cache
 from .guard import ROBOTS, Guard
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +32,7 @@ log = logging.getLogger('pntt')
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(GZipMiddleware, minimum_size=2048)
+app.add_middleware(Cache)          # ETag/304 trước khi render (K3 đợt 2, mục 2)
 app.add_middleware(Guard)          # thêm sau cùng = lớp ngoài cùng (K3)
 app.mount('/static', StaticFiles(directory=os.path.join(HERE, 'static')), name='static')
 tpl = Jinja2Templates(directory=os.path.join(HERE, 'templates'))
