@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
 state: IN_PROGRESS
-stopped_at: Xong chặng 0–4 (dd log; healthz; GitHub uptime; collect.py; stats_build.py → stats.db)
-next: Chặng 6: deploy/monitor/stats_html.py dashboard tĩnh + tools/stats_pull.sh (bỏ chặng 5 beacon, G-109)
+stopped_at: Xong chặng 0–4, 6 (bỏ 5 beacon); dashboard stats_html.py + tools/stats_pull.sh
+next: Chặng 7: đoạn quyền riêng tư cho K2 (docs), chặng 8: ghi deploy/SERVER.md cách cài/xem giám sát
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
 <!-- STATUS:END -->
