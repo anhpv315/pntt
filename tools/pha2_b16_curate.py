@@ -1,6 +1,6 @@
 """Pha 2 - B16: tách / gộp thực thể đã duyệt (data/audit/curate.json), chạy SAU B14.
 
-  python3 tools/pha2_b16_curate.py split|merge|cross [--db PATH] [--write]
+  python3 tools/pha2_b16_curate.py split|merge|cross|hidden [--db PATH] [--write]
 
 Không có --write: chạy trong transaction rồi rollback, chỉ in số liệu. Có --write: commit và (chỉ với DB chính)
 cập nhật data/pha2/{char,ent}_redirects.json. Chạy lại được: id đã gộp thì chỉ đổi các dòng còn sót (vd sau B14 load).
@@ -168,7 +168,17 @@ def main():
     con = sqlite3.connect(db)
     ro = dict(con.execute('SELECT seq, read_order FROM chapters'))
     before = con.execute('SELECT count(*) FROM life_events').fetchone()[0]
-    for x in spec[cmd]:
+    if cmd == 'hidden':  # ẩn khỏi danh sách + tìm kiếm (web/db.py Meta.hidden); trang vẫn mở được từ liên kết
+        for i in spec['hidden']:
+            r = con.execute('SELECT flags FROM entities WHERE id=?', (i,)).fetchone()
+            if not r:
+                print('không có', i)
+            elif 'hidden' not in (r[0] or ''):
+                con.execute('UPDATE entities SET flags=? WHERE id=?', (','.join(x for x in (r[0], 'hidden') if x), i))
+        for i, t in spec.get('retype', {}).items():
+            con.execute('UPDATE entities SET type=? WHERE id=?', (t, i))
+        print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
+    for x in spec[cmd] if cmd != 'hidden' else []:
         print(x['code'], split(con, x, ro) if cmd == 'split' else merge(con, x, ro, None))
     # không để id mồ côi
     ok = {r[0] for r in con.execute('SELECT id FROM entities UNION ALL SELECT id FROM characters')}

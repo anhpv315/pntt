@@ -79,6 +79,8 @@ class Meta:
         self.named = {r['id']: dict(r) for r in q("SELECT * FROM web_char")}
         self.entities = {r['id']: (r['name'], r['etype'], r['first_ro'])
                          for r in q("SELECT id, name, etype, first_ro FROM entities")}
+        # ẩn khỏi danh sách và tìm kiếm (tên chung, khái niệm; B16 hidden) — trang vẫn mở được từ liên kết
+        self.hidden = {r['id'] for r in q("SELECT id FROM entities WHERE flags LIKE '%hidden%'")}
         # chỉ mục tên cho tìm kiếm: (tên gấp, tên, id, loại, first_ro, nặng)
         idx = []
         # nhân vật: mốc lộ TỪNG tên gọi (B3 `character_names.first_ro`, G-071); tên hiển thị theo mốc: cname()
@@ -102,6 +104,8 @@ class Meta:
                    "FROM entity_names n JOIN entities e ON e.id = n.entity_id"):
             first = max(r['first_ro'] or 0, r['nro'] or 0)
             self.name_first[(r['entity_id'], r['name'])] = first
+            if r['entity_id'] in self.hidden:
+                continue
             idx.append((fold(r['name']), r['name'], r['entity_id'], r['etype'], first, r['n_batches'] or 0))
         self.names = idx
         # tên chủ sở hữu -> id (nhân vật ưu tiên, rồi thế lực/địa danh/sinh vật); tên trùng nhiều id thì bỏ
@@ -458,7 +462,7 @@ def home(L, N):
     stats = {
         'chapters': L,
         'chars': sum(1 for c in m.named.values() if (c['first_ro'] or 0) <= L),
-        'entities': sum(1 for e in m.entities.values() if (e[2] or 0) <= L),
+        'entities': sum(1 for i, e in m.entities.items() if i not in m.hidden and (e[2] or 0) <= L),
         'events': one("SELECT count(DISTINCT coalesce(group_id, id)) n FROM events WHERE start_ro<=?", L)['n'],
     }
     return {'arcs': arcs, 'stats': stats, 'realm': hl_realm_at(L), 'ladder': realm_runs(HL, L)}
@@ -847,7 +851,8 @@ def entities_list(L, etype='', text='', pick=(), flt=None, group='', sort='', on
     if pick:
         rows, text = [(x, m.entities[x]) for x in pick], ''
     else:
-        rows = [(eid, e) for eid, e in m.entities.items() if (e[2] or 0) <= L and (not etype or e[1] == etype)]
+        rows = [(eid, e) for eid, e in m.entities.items()
+                if eid not in m.hidden and (e[2] or 0) <= L and (not etype or e[1] == etype)]
     if text:
         f = fold(text)
         ids = {n[2] for n in m.names if n[3] != 'c' and f in n[0] and (n[4] or 0) <= L}
@@ -1662,7 +1667,7 @@ def journey(N):
                   FROM state_changes s JOIN entities e ON e.id = s.entity_id
                   WHERE s.value_id=? AND s.attribute='owner' AND s.ro<=? GROUP BY s.entity_id
                   ORDER BY e.n_batches DESC""", HL, L):
-        if 'generic' in (r['flags'] or ''):
+        if 'generic' in (r['flags'] or '') or r['id'] in m.hidden:
             continue
         things.append({'id': r['id'], 'name': r['name'], 'etype': r['etype'], 'type': r['type'] or '',
                        'a': goc(r['ro']), 'n': r['w'] or 0})

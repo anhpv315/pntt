@@ -5,11 +5,11 @@ project: pntt
 updated: 2026-12-22
 branch: web-wiki
 task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
-state: IN_PROGRESS
-stopped_at: M4 xong (dòng đời 10399 mốc); web/app.py redirect chéo đã sửa
-next: M5 cờ hidden cho mục D: curate.json hidden + web/db.py (idx tìm kiếm, entities_list)
-blocker: -
-changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
+state: PAUSED
+stopped_at: M0–M6 xong: 9 tách, 34+11 nhóm gộp, 97 mục ẩn; DB local 10399 mốc, web local kiểm ổn, chưa deploy
+next: M7: đọc chương cho các dòng "?" (G-105), bắt đầu từ A35–A52; hoặc deploy trước nếu user chốt
+blocker: Chờ user chốt M7 hay deploy trước
+changelog: agent-logs/changelogs/2026-12-22-b16-gop-thuc-the.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-22 — Gộp/tách/ẩn thực thể (user duyệt phần đã rõ, làm theo mốc nhỏ)
@@ -20,8 +20,8 @@ Cách làm: script hậu xử lý `tools/pha2_b16_curate.py` + `data/audit/curat
 - [x] M2 áp dụng B1–B8 (tách rõ chỗ cắt), trước khi gộp
 - [x] M3 áp dụng A ✓ (34 nhóm), khử mốc dòng đời trùng
 - [x] M4 áp dụng C (khác loại, trừ C10, C13)
-- [ ] M5 cờ ẩn D + web bỏ khỏi danh sách/tìm kiếm
-- [ ] M6 kiểm tra web local, đóng gaps, commit
+- [x] M5 cờ ẩn D + web bỏ khỏi danh sách/tìm kiếm
+- [x] M6 kiểm tra web local, đóng gaps, commit
 - [ ] M7 (đợt sau) đọc chương cho các dòng "?"
 
 ### ✅ 2026-12-22 — K1 logo PNTTWIKI gắn web
