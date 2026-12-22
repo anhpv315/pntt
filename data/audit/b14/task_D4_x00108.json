@@ -1,0 +1,51 @@
+{
+ "id": "x00108",
+ "related_ids": [],
+ "note": "Dương Lộc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2393,
+  2394,
+  2398,
+  2399,
+  2400,
+  2403,
+  2406,
+  2408,
+  2410,
+  2411
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dương Lộc",
+    "first_seq": 2391
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "lòng núi cạnh tiểu bình xanh",
+     "first_seq": 2394,
+     "n": 1
+    },
+    {
+     "place": "Phong Nguyên đại lục (cấm địa Giáp Đồn tộc)",
+     "first_seq": 2398,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

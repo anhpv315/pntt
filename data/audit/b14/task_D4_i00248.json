@@ -1,0 +1,42 @@
+{
+ "id": "i00248",
+ "related_ids": [],
+ "note": "Huyền Âm Kinh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  346,
+  866
+ ],
+ "summary_mentions": [
+  505,
+  636
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyền Âm Kinh",
+    "first_seq": 505
+   },
+   {
+    "name": "Huyền Âm kinh",
+    "first_seq": 527
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

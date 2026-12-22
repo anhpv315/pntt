@@ -117,6 +117,7 @@
   - Lượt D4 8: gộp nhầm c00303 Chuyển Luân Vương (tộc Dạ Xoa seq 1334–1337 ≠ Âm Ty Quỷ Vương seq 2374–2375); c00324 có mốc seq 1699 conf low cần rà.
   - Lượt D4 9: nghi trùng x00002 Đề Hồn Thú ← x00066. Gộp nhầm/tên chung: x00060 phi xà, x00061 huyết quỷ (để rỗng), x00064 cự quy, x00068 giao long bạc (seq 1554–1572 là vật khác). Rà: c00613 mốc "bỏ mạng" conf low (seq 2236 ước đoán).
   - Lượt D4 10, nghi trùng: x00006 Phệ Linh Hỏa Điểu còn ← x00087, x00089, x00091, x00567, i00039, i00312, t00022; x00093 Phệ Kim Trùng ~ thực thể Trùng Vương Kim Đồng; x00090 Oa oa là khôi lỗi (trùng i00210). Gộp nhầm/tên loài: x00069 cự mãng, x00072 Cự Cầm, x00075, x00076, x00077, x00079, x00080, x00085, x00086 (cá thể theo Mã Lương nên tách riêng), x00092.
+  - Lượt D4 11: nghi trùng x00099 Hoàng Lương thạch linh ~ c02914; x00105 chim lửa bạc là Phệ Linh Hỏa Điểu (x00006). Gộp nhầm/tên chung: x00096, x00098 Thanh Giao, x00101 (3 loại thú kéo xe), x00103 Kim Long (nên tách linh huyết), x00100 (thuật biến hoá, không phải sinh vật), i00232 hộp vàng.
   - Alias: c00193 Anh Trữ = Lý Anh Ninh (theo chú thích seq 709), kiểm và thêm nếu thiếu.
 
 - **G-095** ⚪ 🔓 (2026-12-22) Bảng `transforms` (B13) sai ở c00240 Huyết Hợp Ngũ Tử, ord 1 (seq 2363): ghi năm phân thân dung hợp thành Huyết ảnh, nhưng seq 2345/2355 cho thấy Huyết Ảnh là kẻ khác đã tấn công rồi khống chế năm người. Cần bỏ hoặc sửa mốc trong nguồn `data/audit/b13/` rồi nạp lại.

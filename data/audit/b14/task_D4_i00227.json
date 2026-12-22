@@ -1,0 +1,70 @@
+{
+ "id": "i00227",
+ "related_ids": [],
+ "note": "bình thần bí (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  },
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  },
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1,
+  1687
+ ],
+ "summary_mentions": [
+  65,
+  150,
+  1265,
+  1266
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "bình thần bí",
+    "first_seq": 64
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": [],
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": [],
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

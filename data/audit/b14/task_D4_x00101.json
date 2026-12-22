@@ -1,0 +1,33 @@
+{
+ "id": "x00101",
+ "related_ids": [],
+ "note": "ma thú kéo xe (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "ma thú kéo xe (như lộc như mã)",
+    "first_seq": 2040
+   },
+   {
+    "name": "ma thú kéo xe",
+    "first_seq": 2110
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

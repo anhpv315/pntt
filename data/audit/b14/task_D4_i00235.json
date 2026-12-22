@@ -1,0 +1,42 @@
+{
+ "id": "i00235",
+ "related_ids": [],
+ "note": "Luyện khí tán (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  },
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  146,
+  581
+ ],
+ "summary_mentions": [
+  233,
+  240
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Luyện Khí tán",
+    "first_seq": 234
+   },
+   {
+    "name": "Luyện khí tán",
+    "first_seq": 240
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [],
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

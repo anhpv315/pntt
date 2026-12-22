@@ -1,0 +1,31 @@
+{
+ "id": "x00100",
+ "related_ids": [],
+ "note": "Ngũ Sắc Thải Phượng (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2074
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ Sắc Thải Phượng",
+    "first_seq": 2033
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

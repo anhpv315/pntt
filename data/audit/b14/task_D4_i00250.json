@@ -1,0 +1,35 @@
+{
+ "id": "i00250",
+ "related_ids": [],
+ "note": "Thuần dịch (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  613,
+  615,
+  616,
+  618,
+  625
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thuần dịch",
+    "first_seq": 582
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

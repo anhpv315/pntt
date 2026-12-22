@@ -1,0 +1,40 @@
+{
+ "id": "i00259",
+ "related_ids": [],
+ "note": "Yêu Đan Hỏa thiềm thú (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  827,
+  836
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "yêu đan Hỏa Thiềm thú",
+    "first_seq": 786
+   },
+   {
+    "name": "Yêu Đan Hỏa thiềm thú",
+    "first_seq": 822
+   },
+   {
+    "name": "Yêu đan Hỏa Thiềm Thú",
+    "first_seq": 836
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

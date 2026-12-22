@@ -1,0 +1,32 @@
+{
+ "id": "i00244",
+ "related_ids": [],
+ "note": "Thanh Hỏa Lôi (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  451,
+  461
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Hỏa Lôi",
+    "first_seq": 450
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "i00240",
+ "related_ids": [],
+ "note": "Hồng tuyến độn quang châm (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  351
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồng tuyến độn quang châm",
+    "first_seq": 351
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

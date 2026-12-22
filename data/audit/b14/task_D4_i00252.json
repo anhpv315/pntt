@@ -1,0 +1,36 @@
+{
+ "id": "i00252",
+ "related_ids": [],
+ "note": "Linh nhãn chi ngọc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  593,
+  594
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh nhãn chi ngọc",
+    "first_seq": 593
+   },
+   {
+    "name": "Linh Nhãn Chi Ngọc",
+    "first_seq": 613
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

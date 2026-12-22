@@ -1,0 +1,35 @@
+{
+ "id": "i00256",
+ "related_ids": [],
+ "note": "Lam Quang Thuẫn (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  704
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam Quang Thuẫn",
+    "first_seq": 704
+   },
+   {
+    "name": "lam quang thuẫn",
+    "first_seq": 863
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "x00105",
+ "related_ids": [],
+ "note": "chim lửa bạc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2154,
+  2161,
+  2197,
+  2277
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "chim lửa bạc",
+    "first_seq": 2154
+   },
+   {
+    "name": "Chim Lửa bạc",
+    "first_seq": 2277
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

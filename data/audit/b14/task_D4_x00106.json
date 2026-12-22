@@ -1,0 +1,46 @@
+{
+ "id": "x00106",
+ "related_ids": [],
+ "note": "Ngụy Phệ Kim Trùng Vương (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2198,
+  2203,
+  2241
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngụy Phệ Kim Trùng Vương",
+    "first_seq": 2198
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "linh thú hoàn",
+     "first_seq": 2242,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": [
+   {
+    "seq": 2241,
+    "kind": "hu_hai",
+    "form": "Cơ thể mất ổn định sau nuốt tinh hạch",
+    "desc": "Ba con cắn xé nhau giành rồi chia nuốt tinh hạch, khí tức rối loạn."
+   }
+  ]
+ }
+}

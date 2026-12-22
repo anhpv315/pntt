@@ -1,0 +1,42 @@
+{
+ "id": "i00243",
+ "related_ids": [],
+ "note": "Hàn băng châu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  446,
+  449
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Băng châu",
+    "first_seq": 446
+   },
+   {
+    "name": "Hàn băng châu",
+    "first_seq": 452
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "thu vào túi trữ vật, không dám đeo",
+     "first_seq": 486,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
