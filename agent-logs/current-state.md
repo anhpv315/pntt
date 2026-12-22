@@ -2,15 +2,21 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-21
+updated: 2026-12-22
 branch: web-wiki
-task: Dòng đời B14 mở rộng theo nhóm số lô: D1 (40), D2 (95) xong; D3 xong 224/232; tiếp D3 (còn 8), D4 (934)
+task: Hai việc song song: Dòng đời B14 (D1 40, D2 95 xong; D3 224/232; D4 0/934) và K1 logo PNTTWIKI bản premium
 state: IN_PROGRESS
-stopped_at: Xong 10 lượt D3 (224 đối tượng); lượt 10 bị ngắt nên 8 bảo vật chưa làm; DB local 4947 mốc, 0 lỗi, quote 2175/2175; chưa deploy
-next: Phiên mới (Sonnet) gõ 'tiếp tục': tự chạy trong phiên 8 bảo vật D3 còn lại rồi D4 theo lượt (run_batches --dry/--post, checkpoint mỗi lượt); deploy DB khi user chốt
-blocker: -
+stopped_at: B14 dừng sau lượt D3 10, còn 8 bảo vật, DB local 4947 mốc, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
+next: Gõ 'tiếp tục': chạy 8 bảo vật D3 còn lại rồi D4 (run_batches --dry/--post); K1: khi user duyệt thì xuất lại SVG từ build_logo.py, gắn web
+blocker: B14: -; K1: chờ user duyệt bản premium
 changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-22 — Gộp nhánh web-wiki từ remote
+- Merge ab747bc (K1 logo) vào bản local (B14 D3 + tối ưu token); chỉ xung đột khối STATUS, đã giữ thông tin cả hai việc
+- Số liệu B14 lấy theo tools/status.py; dòng 'tạm dừng ở D2 48/95' từ phía remote đã cũ nên bỏ
+- K1: chi tiết và quyết định ở changelog 2026-12-21-k1-logo.md; B14/token: changelog 2026-12-21-token-optimization.md
+- ~4.500 file báo đổi chỉ do CRLF, không commit (G-093)
 
 ### ✅ 2026-12-21 — Tối ưu token: luật + workflow
 - CLAUDE.md rule 18–24 (việc hàng loạt ngoài hội thoại, quy đổi thói quen, checkpoint, 1 phiên 1 chủ đề, model, định dạng báo cáo) + bảng model/quy đổi ở Ghi chú dự án
@@ -62,6 +68,15 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] Tra cứu (user góp ý 2026-12-20, commit 2fd096f): nền nhóm trong suốt (màu chip phủ 11%/17%); bộ lọc xuống dưới Nhóm theo/Sắp xếp, 1 dòng "Lọc theo" với icon phễu, bấm tiêu đề mới xổ lựa chọn (không nền), bấm ngoài/Esc ẩn; icon ↺ bỏ lọc cuối dòng
 - [x] Deploy prod 2026-12-20: code 2fd096f + DB (2 mốc Ngân Nguyệt); prod có bộ lọc mới, icon bỏ lọc, mốc Ngân Nguyệt
 - Chạy lại dữ liệu nếu cần: `tools/pha2_b3_characters.py` → `pha2_b12_looks.py load` → `pha2_b13_transforms.py load` → `pha2_b14_life.py load` (kết quả subagent ở `data/audit/b12|b13|b14/`). Nhớ khởi động lại server sau khi thêm bảng mới (`_has_table` cache).
+
+### 🚧 2026-12-21 — K1 logo PNTTWIKI
+- [x] Chốt: phiến ngọc giản (nắp có lỗ + 2 gờ mây, thân đáy nhọn), chữ 凡 nét sắc có thanh đậm, **bản có vòng tròn mảnh** quanh chữ (vòng = màu chữ pha 30% màu phiến, đặc)
+- [x] Màu: Ngọc giản xanh `#1c8a6a` (chữ `#d6f2e4`); Ma hoá đỏ son `#d9341f` (chữ `#ffd9cf`, vệt sáng cam `#ff9a4d`). Bỏ vàng/hồng
+- [x] Xuất `design/k1-logo/logo-{xanh,do}.svg` (nắp khoét lỗ thật, nền trong suốt) và `favicon-{xanh,do}.svg` (bỏ vòng + quầng cho cỡ nhỏ)
+- [ ] Logo ngang (chữ PNTTWIKI Cinzel) chưa xuất SVG — cần đổi chữ sang đường nét
+- [x] 2026-12-21 Bản tinh chỉnh (premium), artboard "Bản tinh chỉnh" trên canvas: nguồn `design/k1-logo/build_logo.py` (+ `bamboo_alpha.svgfrag`, `bamboo_nodes.svgfrag`, `slash_veins.svgfrag`); chi tiết + các quyết định của user trong changelog `2026-12-21-k1-logo.md`
+- [ ] Xuất lại `logo-*.svg`, `favicon-*.svg` từ bản premium (file hiện tại là bản đầu, trước tinh chỉnh)
+- [ ] Gắn vào web + icon nhân vật/thực thể; canvas thiết kế: claude.ai/artifact/KWE1MVJnEbB1iPntBPpZKw
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)
 - [ ] **K1 — Thiết kế icon**: logo PNTTWIKI, icon nhân vật (theo giới tính/chủng tộc/vai trò), icon thực thể (5 loại: địa danh, thế lực, vật phẩm, công pháp, sinh vật; có thể chia nhỏ theo `type`). Dùng thống nhất ở menu, danh sách, đồ thị Quan hệ, Hành trình.
