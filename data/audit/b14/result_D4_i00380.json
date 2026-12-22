@@ -1,0 +1,60 @@
+{
+ "id": "i00380",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 326,
+   "title": "Việt hoàng nuôi Huyết thị để luyện đan",
+   "desc": "Theo suy đoán của Hàn Lập, Việt hoàng không tiếc máu huyết bồi dưỡng Tứ đại huyết thị để họ ngưng luyện ra đan này trong cơ thể.",
+   "place": "",
+   "quote": "không tiếc máu huyết của mình để bồi dưỡng Tứ đại huyết thị ngưng luyện xuất ra",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 325,
+   "reveal": 326,
+   "title": "Hàn Lập thu đủ năm viên",
+   "desc": "Sau khi diệt Hắc Sát giáo chủ, Hàn Lập có năm viên đan trong túi trữ vật, kiểm tra xác nhận là thật rồi cất vào hộp ngọc.",
+   "place": "",
+   "quote": "Hàn Lập liếc mắt một cái vào trong túi trữ vật đã thu được năm khỏa",
+   "conf": "med"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 326,
+   "reveal": 326,
+   "title": "Rõ công dụng: kết Sát Đan",
+   "desc": "Ngọc giản cho biết tu sĩ Trúc Cơ hậu kỳ ăn đan này theo Sát Đan thuật có 1/3 cơ hội kết thành Sát Đan (ngụy kim đan).",
+   "place": "",
+   "quote": "chỉ cần ăn vào “Huyết ngưng ngũ hành đan”, đều sẽ có 1/3 cơ hội",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 368,
+   "reveal": 368,
+   "title": "Định dùng cho phân thân Khúc Hồn",
+   "desc": "Nghiên cứu Thân Ngoại Hóa Thân, Hàn Lập tính dùng đan giúp Khúc Hồn làm phân thân kết Sát Đan, thành một hộ vệ cấp Kết Đan.",
+   "place": "Tiểu Hoàn Đảo",
+   "quote": "Hàn Lập có “Huyết ngưng ngũ hành đan” trên tay, hắn có cơ hội rất lớn có thể cho phân thân kết thành",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 380,
+   "reveal": 380,
+   "title": "Khúc Hồn luyện hóa, kết Sát Đan",
+   "desc": "Khúc Hồn lần lượt nuốt đan, luyện hóa đan lực cùng linh dược phụ trợ và kết thành Sát Đan.",
+   "place": "",
+   "quote": "mà là trước sau ăn vào “Huyết Ngưng Ngũ Hành Đan”, trực tiếp luyện hóa đan lực",
+   "conf": "high"
+  }
+ ]
+}
