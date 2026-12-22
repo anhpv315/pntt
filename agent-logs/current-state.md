@@ -7,7 +7,7 @@ branch: web-wiki
 task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 711/934) và K1 logo PNTTWIKI bản premium
 state: IN_PROGRESS
 stopped_at: B14 xong D4 lượt 30 (711 đối tượng), DB local 9510 mốc, 0 lỗi, chưa deploy; K1 bản premium gần xong, SVG đã xuất vẫn là bản cũ
-next: Gõ 'tiếp tục': chạy tiếp D4 (run_batches b14 D4 --dry/--post, 24 đối tượng/lượt); K1: khi user duyệt thì xuất lại SVG, gắn web
+next: Tiếp B14 D4 lượt 31 (còn 223 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
 blocker: B14: -; K1: chờ user duyệt bản premium
 changelog: agent-logs/changelogs/2026-12-21-token-optimization.md
 <!-- STATUS:END -->
