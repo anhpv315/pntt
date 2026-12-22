@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
 state: IN_PROGRESS
-stopped_at: Xong chặng 0 (trường dd trong log)
-next: Chặng 1: /healthz kiểm sâu (truy vấn DB, trả ms)
+stopped_at: Xong chặng 0, 1 (dd trong log; healthz kiểm sâu)
+next: Chặng 2: .github/workflows/uptime.yml gọi /healthz, cảnh báo khi sập
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
 <!-- STATUS:END -->

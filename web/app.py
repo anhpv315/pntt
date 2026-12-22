@@ -10,6 +10,7 @@ Biến môi trường:
 """
 import logging
 import os
+import time
 from urllib.parse import quote, urlsplit
 
 from fastapi import FastAPI, Request
@@ -126,8 +127,17 @@ def int_arg(v, default=1):
 
 @app.get('/healthz')
 def healthz():
-    db.one('SELECT 1')
-    return PlainTextResponse('ok', headers={'Cache-Control': 'no-store'})
+    """Kiểm sâu cho giám sát (K4): đọc thật 1 bảng của DB; lỗi DB → 503 (healthcheck Docker, cron, GitHub Actions)."""
+    t0 = time.perf_counter()
+    try:
+        n = db.one('SELECT count(*) AS n FROM characters')['n']
+        if not n:
+            raise ValueError('DB rỗng')
+    except Exception as e:
+        log.error('healthz: %s', e)
+        return PlainTextResponse('fail db', status_code=503, headers={'Cache-Control': 'no-store'})
+    return PlainTextResponse(f'ok db={(time.perf_counter() - t0) * 1000:.1f}ms',
+                             headers={'Cache-Control': 'no-store'})
 
 
 @app.get('/robots.txt')
