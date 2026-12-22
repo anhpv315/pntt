@@ -26,7 +26,8 @@ mkdir -p "$tmp/app"
 cp deploy/Dockerfile "$tmp/app/"
 tar --exclude='__pycache__' -cf - web | tar -xf - -C "$tmp/app"
 cp deploy/compose.yml deploy/pntt.caddy "$tmp/"
-tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml pntt.caddy
+mkdir -p "$tmp/monitor" && cp deploy/monitor/*.py deploy/monitor/*.sh "$tmp/monitor/"   # K4: dữ liệu ở monitor/data, không bị ghi đè
+tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml pntt.caddy monitor
 
 echo "== chép code"
 $SSH "mkdir -p $DIR/data"
@@ -65,6 +66,13 @@ if docker exec thuyengiay-caddy-1 caddy validate --config /etc/caddy/Caddyfile >
 else
   echo "Caddy validate lỗi: trả lại bản cũ"; if [ -f "$SITES/.pntt.caddy.bak" ]; then mv "$SITES/.pntt.caddy.bak" "$SITES/pntt.caddy"; else rm -f "$SITES/pntt.caddy"; fi; exit 1
 fi'
+
+echo "== giám sát K4 (cron 5 phút)"
+# Cài 1 dòng crontab cho user deploy (chạy lại không nhân đôi). Cảnh báo Telegram: tạo monitor/data/.env (TG_TOKEN, TG_CHAT).
+$SSH "chmod +x $DIR/monitor/collect.sh $DIR/monitor/*.py
+command -v python3 >/dev/null || echo 'CẢNH BÁO: máy chủ không có python3 — giám sát K4 không chạy'
+(crontab -l 2>/dev/null | grep -v 'pntt/monitor/collect.sh'; echo '*/5 * * * * $DIR/monitor/collect.sh') | crontab -
+crontab -l | grep -c 'pntt/monitor/collect.sh' | sed 's/^/dòng cron: /'"
 
 rm -rf "$tmp"
 echo "== xong: https://pnttwiki.io.vn"

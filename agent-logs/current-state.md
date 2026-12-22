@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
 state: IN_PROGRESS
-stopped_at: Xong chặng 0–2 (dd log; healthz sâu; GitHub Actions uptime)
-next: Chặng 3: deploy/monitor/collect.sh (cron 5 phút: gom log, docker stats, cảnh báo ngưỡng)
+stopped_at: Xong chặng 0–3 (dd log; healthz; GitHub uptime; collect.py cron 5 phút + deploy.sh cài cron)
+next: Chặng 4: deploy/monitor/stats_build.py → monitor/data/stats.db (bảng theo ngày)
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
 <!-- STATUS:END -->
