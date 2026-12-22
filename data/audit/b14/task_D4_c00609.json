@@ -1,0 +1,66 @@
+{
+ "id": "c00609",
+ "related_ids": [],
+ "note": "Kim Soa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2208,
+  2211
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Kim Soa",
+    "first_seq": 2208
+   },
+   {
+    "name": "Kim huynh",
+    "first_seq": 2208
+   },
+   {
+    "name": "Kim đạo hữu",
+    "first_seq": 2208
+   },
+   {
+    "name": "nam tử trọc đầu",
+    "first_seq": 2208
+   },
+   {
+    "name": "Kim mỗ",
+    "first_seq": 2211
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2208
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Triêu Thiên Phong",
+     "first_seq": 2208,
+     "n": 1
+    },
+    {
+     "place": "ở nhờ Triêu Thiên Phong",
+     "first_seq": 2210,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

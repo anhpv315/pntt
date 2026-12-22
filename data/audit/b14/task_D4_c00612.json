@@ -1,0 +1,38 @@
+{
+ "id": "c00612",
+ "related_ids": [],
+ "note": "Linh Dẫn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2257
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Dẫn",
+    "first_seq": 2257
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2257
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

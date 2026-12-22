@@ -1,0 +1,54 @@
+{
+ "id": "c00603",
+ "related_ids": [],
+ "note": "Thôn Thiên (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2136,
+  2151
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thôn Thiên",
+    "first_seq": 2136
+   },
+   {
+    "name": "Thôn Thiên đại nhân",
+    "first_seq": 2136
+   },
+   {
+    "name": "ông lão tóc bạc",
+    "first_seq": 2136
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Linh Giới, trên ma thuyền tiến về Mộc Miên thành",
+     "first_seq": 2151,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "c00601",
+ "related_ids": [],
+ "note": "Quang Ương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2109,
+  2110
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quan Ương",
+    "first_seq": 2109
+   },
+   {
+    "name": "Quang Ương",
+    "first_seq": 2109
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

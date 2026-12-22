@@ -1,0 +1,61 @@
+{
+ "id": "c00591",
+ "related_ids": [],
+ "note": "Dương lão nhị (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2025,
+  2029,
+  2030
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dương lão nhị",
+    "first_seq": 2025
+   },
+   {
+    "name": "Dương mỗ",
+    "first_seq": 2025
+   },
+   {
+    "name": "Dương Lão Nhị",
+    "first_seq": 2030
+   },
+   {
+    "name": "Dương lão",
+    "first_seq": 2030
+   },
+   {
+    "name": "Dương đạo hữu",
+    "first_seq": 2030
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2029
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2029,
+    "value": "tán tu xuất thân Lôi hải"
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "c00608",
+ "related_ids": [],
+ "note": "Hắc Kiêu Vương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2196,
+  2197,
+  2198,
+  2203
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Dạ mỗ",
+    "first_seq": 2196
+   },
+   {
+    "name": "Hắc Kiêu",
+    "first_seq": 2196
+   },
+   {
+    "name": "Hắc Kiêu Vương",
+    "first_seq": 2196
+   },
+   {
+    "name": "Hắc mỗ",
+    "first_seq": 2196
+   },
+   {
+    "name": "bổn tọa",
+    "first_seq": 2196
+   },
+   {
+    "name": "Hắc Kiêu vương",
+    "first_seq": 2199
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2198
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2196,
+    "value": "Dạ Xoa Tộc"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "bỏ chạy khỏi thành Thiên Uyên",
+     "first_seq": 2198,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

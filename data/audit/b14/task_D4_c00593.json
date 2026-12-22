@@ -1,0 +1,79 @@
+{
+ "id": "c00593",
+ "related_ids": [],
+ "note": "Phúc Thiên Cư Sĩ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2039,
+  2045,
+  2046,
+  2048,
+  2050,
+  2051,
+  2053,
+  2054,
+  2055,
+  2056
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bạch gia lão tổ",
+    "first_seq": 2039
+   },
+   {
+    "name": "Phúc Thiên Cư Sĩ",
+    "first_seq": 2039
+   },
+   {
+    "name": "Phúc Thiên gia tổ",
+    "first_seq": 2039
+   },
+   {
+    "name": "Phúc Thiên tiền bối",
+    "first_seq": 2039
+   },
+   {
+    "name": "Phúc Thiên cư sĩ",
+    "first_seq": 2045
+   },
+   {
+    "name": "Phúc Thiên lão tổ",
+    "first_seq": 2045
+   },
+   {
+    "name": "Phúc Thiên tiên tử",
+    "first_seq": 2045
+   },
+   {
+    "name": "Phúc Thiên đạo hữu",
+    "first_seq": 2045
+   },
+   {
+    "name": "nữ tử tóc tím",
+    "first_seq": 2045
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Ma tôn",
+    "first_seq": 2046
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

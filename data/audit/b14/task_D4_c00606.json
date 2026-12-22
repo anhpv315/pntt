@@ -1,0 +1,74 @@
+{
+ "id": "c00606",
+ "related_ids": [],
+ "note": "Đỗ Vũ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2186,
+  2187,
+  2188,
+  2189,
+  2190,
+  2191
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vũ đạo hữu",
+    "first_seq": 2186
+   },
+   {
+    "name": "Đỗ Vũ",
+    "first_seq": 2186
+   },
+   {
+    "name": "Đỗ đạo hữu",
+    "first_seq": 2186
+   },
+   {
+    "name": "bạch y nam tử",
+    "first_seq": 2188
+   },
+   {
+    "name": "thanh niên mặc áo trắng",
+    "first_seq": 2188
+   },
+   {
+    "name": "Đỗ mỗ",
+    "first_seq": 2188
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2187
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2187,
+    "value": "Thánh đảo (sứ giả)"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "Thiên Uyên thành",
+     "first_seq": 2186,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

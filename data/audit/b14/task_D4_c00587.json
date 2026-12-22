@@ -1,0 +1,91 @@
+{
+ "id": "c00587",
+ "related_ids": [],
+ "note": "Hung (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1712,
+  1713,
+  1741,
+  1757,
+  1889,
+  1898,
+  1935,
+  1979,
+  1983,
+  1987,
+  1990,
+  1991,
+  1992,
+  1993
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hung",
+    "first_seq": 1983
+   },
+   {
+    "name": "Hung huynh",
+    "first_seq": 1983
+   },
+   {
+    "name": "Hung mỗ",
+    "first_seq": 1983
+   },
+   {
+    "name": "đại hán họ Hung",
+    "first_seq": 1983
+   },
+   {
+    "name": "đệ nhất ma tôn",
+    "first_seq": 1983
+   },
+   {
+    "name": "Ma tộc đại hán",
+    "first_seq": 1990
+   },
+   {
+    "name": "nam tử họ Hung",
+    "first_seq": 1990
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Ma tôn",
+    "first_seq": 1990
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1983,
+    "value": "tạm hợp tác với Huyết Quang Thánh tổ (được thuê, thù lao gấp đôi)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "Linh giới",
+     "first_seq": 1983,
+     "n": 1
+    },
+    {
+     "place": "thú xa trong đại quân Ma tộc ngoài Thiên Uyên Thành",
+     "first_seq": 1987,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

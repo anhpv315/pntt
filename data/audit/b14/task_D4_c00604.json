@@ -1,0 +1,37 @@
+{
+ "id": "c00604",
+ "related_ids": [],
+ "note": "Điệp tiên tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2145
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Điệp tiên tử",
+    "first_seq": 2140
+   },
+   {
+    "name": "Điệp nha đầu",
+    "first_seq": 2145
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

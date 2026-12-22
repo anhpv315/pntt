@@ -1,0 +1,47 @@
+{
+ "id": "c00581",
+ "related_ids": [],
+ "note": "Yên tôn giả (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  }
+ ],
+ "seq_range": [
+  1688,
+  2004
+ ],
+ "summary_mentions": [
+  1906,
+  1907
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Yên tôn giả",
+    "first_seq": 1903
+   },
+   {
+    "name": "Hỏa giáp cự nhân",
+    "first_seq": 1906
+   },
+   {
+    "name": "cự nhân mặc hỏa giáp",
+    "first_seq": 1906
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1907
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": []
+  },
+  "b13_draft": []
+ }
+}

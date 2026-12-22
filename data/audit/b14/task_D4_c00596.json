@@ -1,0 +1,38 @@
+{
+ "id": "c00596",
+ "related_ids": [],
+ "note": "Hàn Kỳ Tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2053,
+  2054
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hàn Kỳ Tử",
+    "first_seq": 2048
+   },
+   {
+    "name": "Hàn Kì Tử",
+    "first_seq": 2054
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "c00595",
+ "related_ids": [],
+ "note": "Loan Long Thiên Quân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2050,
+  2051,
+  2053,
+  2054,
+  2057
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Loan Long",
+    "first_seq": 2048
+   },
+   {
+    "name": "Loan Long Thiên Quân",
+    "first_seq": 2048
+   },
+   {
+    "name": "Long Loan thiên quân",
+    "first_seq": 2048
+   },
+   {
+    "name": "Long Thiên quân",
+    "first_seq": 2048
+   },
+   {
+    "name": "tên béo",
+    "first_seq": 2048
+   },
+   {
+    "name": "Loan Long thiên quân",
+    "first_seq": 2054
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "rời đi, về động phủ tĩnh dưỡng",
+     "first_seq": 2058,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

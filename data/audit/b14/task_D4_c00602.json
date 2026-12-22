@@ -1,0 +1,61 @@
+{
+ "id": "c00602",
+ "related_ids": [],
+ "note": "Chu Di (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2113,
+  2116,
+  2133
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chu Di",
+    "first_seq": 2113
+   },
+   {
+    "name": "Chu di",
+    "first_seq": 2113
+   },
+   {
+    "name": "Ma tộc phụ nhân",
+    "first_seq": 2113
+   },
+   {
+    "name": "thiếu phụ",
+    "first_seq": 2113
+   },
+   {
+    "name": "vị phu nhân Ma tộc",
+    "first_seq": 2116
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Ma tôn",
+    "first_seq": 2113
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 2114,
+    "value": "hạ nhân của Lam Dĩnh"
+   }
+  ],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

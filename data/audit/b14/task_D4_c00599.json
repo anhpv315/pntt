@@ -1,0 +1,50 @@
+{
+ "id": "c00599",
+ "related_ids": [],
+ "note": "Lăng Nguyên Thánh tổ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2067,
+  2074
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lăng Nguyên Thánh tổ",
+    "first_seq": 2067
+   },
+   {
+    "name": "Lăng Nguyên thánh tổ",
+    "first_seq": 2067
+   },
+   {
+    "name": "Lăng Nguyên Thánh Tổ",
+    "first_seq": 2072
+   },
+   {
+    "name": "Lăng Nguyên đại nhân",
+    "first_seq": 2072
+   },
+   {
+    "name": "Thánh Tổ đại nhân",
+    "first_seq": 2072
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": []
+  },
+  "b13_draft": []
+ }
+}

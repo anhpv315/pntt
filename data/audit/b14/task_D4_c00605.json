@@ -1,0 +1,67 @@
+{
+ "id": "c00605",
+ "related_ids": [],
+ "note": "Phỉ Tiểu Tịch (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2148,
+  2149,
+  2154,
+  2155
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phi Tiểu Tịch",
+    "first_seq": 2148
+   },
+   {
+    "name": "Phi tiên tử",
+    "first_seq": 2148
+   },
+   {
+    "name": "Phỉ Tiểu Tịch",
+    "first_seq": 2148
+   },
+   {
+    "name": "Phi Tiêu Tịch",
+    "first_seq": 2153
+   },
+   {
+    "name": "Phi đạo hữu",
+    "first_seq": 2153
+   },
+   {
+    "name": "cô gái tộc Dạ Xoa",
+    "first_seq": 2153
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2154
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "quay về mắt trận canh giữ",
+     "first_seq": 2157,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
