@@ -1,0 +1,56 @@
+{
+ "id": "c00399",
+ "related_ids": [],
+ "note": "Băng Yêu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  307,
+  313,
+  314,
+  316,
+  317,
+  318,
+  319
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Băng Yêu",
+    "first_seq": 307
+   },
+   {
+    "name": "Bạch y nhân",
+    "first_seq": 307
+   },
+   {
+    "name": "bóng người áo trắng",
+    "first_seq": 307
+   },
+   {
+    "name": "Băng đại nhân",
+    "first_seq": 314
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 314,
+    "value": "Hắc Sát giáo (Tứ đại huyết thị)"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

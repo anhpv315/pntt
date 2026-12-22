@@ -1,0 +1,37 @@
+{
+ "id": "c00388",
+ "related_ids": [],
+ "note": "Tần Quý (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  275
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quý gia",
+    "first_seq": 275
+   },
+   {
+    "name": "Tần Quý",
+    "first_seq": 275
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "c00404",
+ "related_ids": [],
+ "note": "Vương Trường Thanh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  346,
+  361,
+  362,
+  387,
+  453,
+  455,
+  473,
+  487,
+  493,
+  540,
+  549,
+  554,
+  568,
+  569,
+  574,
+  575
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vương Trường Thanh",
+    "first_seq": 361
+   },
+   {
+    "name": "Vương tiên sinh",
+    "first_seq": 361
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 361
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

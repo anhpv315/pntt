@@ -1,0 +1,59 @@
+{
+ "id": "c00413",
+ "related_ids": [],
+ "note": "Thạch Điệp (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  409,
+  410,
+  411,
+  414,
+  416,
+  417,
+  418
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thạch cô nương",
+    "first_seq": 409
+   },
+   {
+    "name": "Thạch tiên tử",
+    "first_seq": 409
+   },
+   {
+    "name": "Thạch Điệp",
+    "first_seq": 409
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 409
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": [
+   {
+    "seq": 416,
+    "kind": "bien_the",
+    "form": "bị ăn mòn mặt",
+    "desc": "Mặt Thạch Điệp bị nước độc ăn mòn."
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "c00395",
+ "related_ids": [],
+ "note": "Hắc Sát giáo chủ (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  295,
+  306,
+  307,
+  308,
+  319,
+  320,
+  321,
+  322,
+  326
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Giáo chủ",
+    "first_seq": 300
+   },
+   {
+    "name": "Hắc Sát giáo chủ",
+    "first_seq": 300
+   },
+   {
+    "name": "Lý Phá Vân",
+    "first_seq": 300
+   },
+   {
+    "name": "Lam bào nhân",
+    "first_seq": 321
+   },
+   {
+    "name": "hóa thân của Việt hoàng",
+    "first_seq": 321
+   },
+   {
+    "name": "lão giả mặc áo lam",
+    "first_seq": 321
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "trốn ở hoàng thành đại nội (bế quan), nghe nói là thái giám ",
+     "first_seq": 306,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

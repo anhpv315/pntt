@@ -1,0 +1,65 @@
+{
+ "id": "c00421",
+ "related_ids": [],
+ "note": "Vân Thiên Khiếu (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  522,
+  524,
+  542,
+  543,
+  544,
+  545,
+  576
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vân Khiếu Thiên",
+    "first_seq": 522
+   },
+   {
+    "name": "Vân Thiên Khiếu",
+    "first_seq": 522
+   },
+   {
+    "name": "nho sinh họ Vân",
+    "first_seq": 522
+   },
+   {
+    "name": "Vân Trưởng lão",
+    "first_seq": 540
+   },
+   {
+    "name": "Vân đạo hữu",
+    "first_seq": 540
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 522
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 524,
+    "value": "trưởng lão Diệu Âm Môn"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

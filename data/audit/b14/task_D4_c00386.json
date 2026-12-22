@@ -1,0 +1,42 @@
+{
+ "id": "c00386",
+ "related_ids": [],
+ "note": "Lữ Thiên Mông (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  264,
+  265
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lỗ Thiên Mông",
+    "first_seq": 263
+   },
+   {
+    "name": "Lữ Thiên Mông",
+    "first_seq": 263
+   },
+   {
+    "name": "Lữ huynh",
+    "first_seq": 263
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

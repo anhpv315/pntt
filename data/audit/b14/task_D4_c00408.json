@@ -1,0 +1,43 @@
+{
+ "id": "c00408",
+ "related_ids": [],
+ "note": "Thanh Toán Tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  373
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Toán Tử",
+    "first_seq": 373
+   },
+   {
+    "name": "Thanh đạo hữu",
+    "first_seq": 373
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "Kim Miết Đảo (ẩn tu)",
+     "first_seq": 373,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

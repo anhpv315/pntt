@@ -1,0 +1,43 @@
+{
+ "id": "c00416",
+ "related_ids": [],
+ "note": "Tam Dương lão ma (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Tam Dương lão ma",
+    "first_seq": 461
+   },
+   {
+    "name": "Tam Dương Lão Ma",
+    "first_seq": 548
+   },
+   {
+    "name": "Tam Dương thượng nhân",
+    "first_seq": 548
+   },
+   {
+    "name": "Tam Dương tổ sư",
+    "first_seq": 548
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

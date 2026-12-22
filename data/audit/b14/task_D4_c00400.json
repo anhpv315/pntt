@@ -1,0 +1,43 @@
+{
+ "id": "c00400",
+ "related_ids": [],
+ "note": "Thanh Văn (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  314,
+  315,
+  319
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộc Ma hóa thân",
+    "first_seq": 307
+   },
+   {
+    "name": "Thanh Văn",
+    "first_seq": 307
+   },
+   {
+    "name": "Thanh Văn đạo sĩ",
+    "first_seq": 314
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "c00401",
+ "related_ids": [],
+ "note": "Diệp Xà (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  314
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Diệp Xà",
+    "first_seq": 307
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 314
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "Huyết Lao",
+     "first_seq": 314,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

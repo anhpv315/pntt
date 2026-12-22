@@ -1,0 +1,52 @@
+{
+ "id": "c00419",
+ "related_ids": [],
+ "note": "Công Tôn Hạnh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  517,
+  519
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Công Tôn Hạnh",
+    "first_seq": 515
+   },
+   {
+    "name": "Hạnh nhi",
+    "first_seq": 515
+   },
+   {
+    "name": "thiếu nữ áo vàng",
+    "first_seq": 515
+   },
+   {
+    "name": "Hạnh Nhi",
+    "first_seq": 519
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [
+    {
+     "place": "động phủ trong sơn cốc lạ",
+     "first_seq": 518,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

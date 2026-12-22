@@ -1,0 +1,53 @@
+{
+ "id": "c00389",
+ "related_ids": [],
+ "note": "Hinh Vương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  281,
+  282,
+  283,
+  286,
+  289,
+  290,
+  295,
+  301,
+  302,
+  304,
+  305,
+  306,
+  309
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hinh Vương",
+    "first_seq": 281
+   },
+   {
+    "name": "Hinh vương gia",
+    "first_seq": 281
+   },
+   {
+    "name": "Vương gia",
+    "first_seq": 281
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

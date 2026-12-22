@@ -1,0 +1,47 @@
+{
+ "id": "c00398",
+ "related_ids": [],
+ "note": "Thiết La (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  307,
+  308,
+  314
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lão Thiết",
+    "first_seq": 307
+   },
+   {
+    "name": "Sát Yêu",
+    "first_seq": 307
+   },
+   {
+    "name": "Thiết La",
+    "first_seq": 307
+   },
+   {
+    "name": "đại hán đầu bóng lưỡng",
+    "first_seq": 307
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

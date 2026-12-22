@@ -1,0 +1,54 @@
+{
+ "id": "c00391",
+ "related_ids": [],
+ "note": "Đồng Cảnh (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  285
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đồng Cảnh",
+    "first_seq": 285
+   },
+   {
+    "name": "Đồng bàn tử",
+    "first_seq": 286
+   },
+   {
+    "name": "Đồng cảnh",
+    "first_seq": 286
+   },
+   {
+    "name": "Đồng thế chất",
+    "first_seq": 286
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 285,
+    "value": "đệ tử Ngô tiên sư"
+   },
+   {
+    "seq": 286,
+    "value": "đồ đệ của Ngô tiên sư"
+   }
+  ],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

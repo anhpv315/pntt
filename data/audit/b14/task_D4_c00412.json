@@ -1,0 +1,70 @@
+{
+ "id": "c00412",
+ "related_ids": [],
+ "note": "Xích Hỏa lão quái (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  397,
+  400,
+  401,
+  402
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Xích Hỏa lão quái",
+    "first_seq": 397
+   },
+   {
+    "name": "Xích huynh",
+    "first_seq": 397
+   },
+   {
+    "name": "Xích lão quái",
+    "first_seq": 397
+   },
+   {
+    "name": "Xích đạo hữu",
+    "first_seq": 397
+   },
+   {
+    "name": "Xích đảo chủ",
+    "first_seq": 397
+   },
+   {
+    "name": "Xích Hỏa",
+    "first_seq": 402
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Kết Đan",
+    "first_seq": 397
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 397,
+    "value": "được Uông Ngưng mời giúp phe Diệu Âm môn"
+   },
+   {
+    "seq": 401,
+    "value": "phe Cực Âm lão tổ"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

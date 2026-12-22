@@ -1,0 +1,38 @@
+{
+ "id": "c00411",
+ "related_ids": [],
+ "note": "Trác Như Đình (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  396,
+  397
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hữu sứ",
+    "first_seq": 396
+   },
+   {
+    "name": "Trác Như Đình",
+    "first_seq": 396
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "c00392",
+ "related_ids": [],
+ "note": "Huyết Thị (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  295,
+  303,
+  304,
+  305,
+  306,
+  307,
+  315,
+  320
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Huyết thị",
+    "first_seq": 295
+   },
+   {
+    "name": "tứ đại Huyết thị",
+    "first_seq": 295
+   },
+   {
+    "name": "Huyết Thị",
+    "first_seq": 302
+   },
+   {
+    "name": "đại hán đầu bóng lưỡng",
+    "first_seq": 302
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Trúc Cơ",
+    "first_seq": 302
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": []
+  },
+  "b13_draft": []
+ }
+}

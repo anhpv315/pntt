@@ -1,0 +1,47 @@
+{
+ "id": "c00406",
+ "related_ids": [],
+ "note": "Phùng Tam Nương (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  }
+ ],
+ "seq_range": [
+  346,
+  581
+ ],
+ "summary_mentions": [
+  374,
+  375
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phùng Tam Nương",
+    "first_seq": 373
+   },
+   {
+    "name": "Phùng đạo hữu",
+    "first_seq": 373
+   },
+   {
+    "name": "Phùng tam nương",
+    "first_seq": 375
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 373,
+    "value": "Lục Liên Điện"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": []
+  },
+  "b13_draft": []
+ }
+}

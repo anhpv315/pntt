@@ -1,0 +1,64 @@
+{
+ "id": "c00390",
+ "related_ids": [],
+ "note": "Ngô tiên sư (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Hoàng Phong Cốc",
+   "seq_from": 146,
+   "seq_to": 345
+  }
+ ],
+ "seq_range": [
+  146,
+  345
+ ],
+ "summary_mentions": [
+  283,
+  285,
+  286,
+  289,
+  290,
+  291,
+  293,
+  294,
+  295
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngô tiên sư",
+    "first_seq": 283
+   },
+   {
+    "name": "lão đạo đầu bạc",
+    "first_seq": 283
+   },
+   {
+    "name": "thần tiên sống",
+    "first_seq": 283
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 286
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Khí",
+    "first_seq": 283
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Hoàng Phong Cốc": [
+    {
+     "place": "ở lại Hinh Vương phủ vài tháng",
+     "first_seq": 283,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}
