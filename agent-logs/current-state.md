@@ -2,15 +2,20 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-22
+updated: 2026-12-23
 branch: web-wiki
-task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
-state: DONE
-stopped_at: Đã deploy prod: DB 10197 mốc (B14+B15+B16), logo K1, site.css/base.html; kiểm trang chính trên pnttwiki.io.vn ổn
-next: -
+task: Lên kế hoạch G-036 (khối chương trùng) và K3 đợt 2 (chống bot theo ngưỡng, cache, bắt lỗi)
+state: PAUSED
+stopped_at: Đã chốt kế hoạch, ngưỡng và câu thông báo lỗi; chưa đổi code
+next: Phiên mới: làm G-036 (~1 giờ) theo changelog; phiên sau đó: K3 đợt 2 thứ tự 3→1→2→4→5
 blocker: -
-changelog: agent-logs/changelogs/2026-12-22-b16-gop-thuc-the.md
+changelog: agent-logs/changelogs/2026-12-23-ke-hoach-g036-k3.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-23 — 2026-12-23 — Kế hoạch G-036 + K3 đợt 2
+- G-036 (~1 giờ): DB chỉ còn 2 event #2246, #2247 end_seq=1808 → sửa 1807 (qua curate.json); quét cột văn bản/JSON; rà G-027/028/030; deploy DB; đóng gap.
+- K3 đợt 2 (~6 giờ): bắt lỗi giọng đồng môn → giới hạn giây/phút/ngày (2/s burst 20, 60/phút, 500/ngày; trang nặng 0,5/s burst 5, 15, 150; trần IP ~3000/ngày) → cache 1 ngày + ETag → log + log_report → test + deploy.
+- Nguyên tắc user chốt, bảng ngưỡng và câu thông báo: xem changelog 2026-12-23-ke-hoach-g036-k3.md.
 
 ### 🚧 2026-12-22 — Gộp/tách/ẩn thực thể (user duyệt phần đã rõ, làm theo mốc nhỏ)
 Danh sách: data/audit/entity_review_2026-12-22.md. Quy tắc: ghi log TRƯỚC mỗi mốc; mốc đang dở thì khôi phục từ bản sao lưu của mốc đó rồi làm lại.
