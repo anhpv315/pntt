@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-22
 branch: web-wiki
 task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
-state: BLOCKED
-stopped_at: User đã chốt deploy nhưng máy Linux không có ~/.ssh/id_ed25519 (và chưa có known_hosts) nên chưa deploy; prod không đổi
-next: Đặt khoá SSH vào máy này (hoặc chép data/pntt.db sang máy Windows có khoá) rồi chạy deploy/deploy.sh
-blocker: Thiếu khoá SSH tới server prod
+state: DONE
+stopped_at: Đã deploy prod: DB 10197 mốc (B14+B15+B16), logo K1, site.css/base.html; kiểm trang chính trên pnttwiki.io.vn ổn
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-22-b16-gop-thuc-the.md
 <!-- STATUS:END -->
 

@@ -25,3 +25,8 @@ Xử lý phần đã rõ của G-094, G-096–G-104 theo danh sách user duyệt
 - Tách: mốc dòng đời đi theo lần nhắc gần nhất. Giữ nguyên, không tách: c00374, c00392, c00538, i00265, i00276, i00648, x00177, x00191.
 - Sau `b14 load`, lệnh `split` bỏ qua phần đã tách nên mốc của chúng về lại id gốc; cần bổ sung nếu nạp lại B14.
 - Sao lưu trước M7: data/pntt.db.bak-b16-m6.
+
+## Deploy
+- Đã deploy prod từ máy Linux: khoá SSH ở /run/media/munbox/HDD/backup/.ssh/ (chạy `PNTT_KEY=<bản sao quyền 600> deploy/deploy.sh`); đã thêm host key của server vào ~/.ssh/known_hosts.
+- Rollback: `deploy/deploy.sh --rollback` (DB cũ ở pntt.db.prev trên server).
+- Bản đã deploy gồm web/static/site.css, web/templates/base.html chưa commit.
