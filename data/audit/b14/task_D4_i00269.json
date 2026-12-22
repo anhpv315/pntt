@@ -1,0 +1,47 @@
+{
+ "id": "i00269",
+ "related_ids": [],
+ "note": "tử u châu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  941,
+  944
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tử U Châu",
+    "first_seq": 941
+   },
+   {
+    "name": "Tử U châu",
+    "first_seq": 948
+   },
+   {
+    "name": "tử u châu",
+    "first_seq": 989
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 989,
+    "kind": "hu_hai",
+    "form": "vỡ mất hơn nửa",
+    "desc": "Tử u châu trong tay bộ xương lão giả họ Phú đã vỡ rơi mất hơn phân nửa."
+   }
+  ]
+ }
+}

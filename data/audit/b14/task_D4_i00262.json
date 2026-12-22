@@ -1,0 +1,40 @@
+{
+ "id": "i00262",
+ "related_ids": [],
+ "note": "Ô Phượng Linh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  895,
+  936
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ô Phượng linh",
+    "first_seq": 894
+   },
+   {
+    "name": "Ô Phượng Linh",
+    "first_seq": 927
+   },
+   {
+    "name": "Ô phượng linh",
+    "first_seq": 935
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

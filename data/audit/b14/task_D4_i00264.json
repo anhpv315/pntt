@@ -1,0 +1,41 @@
+{
+ "id": "i00264",
+ "related_ids": [],
+ "note": "Ngũ Hành Ngọc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  920,
+  921,
+  922
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngũ Hành Ngọc",
+    "first_seq": 920
+   },
+   {
+    "name": "ngũ hành ngọc",
+    "first_seq": 922
+   },
+   {
+    "name": "Ngũ Hành ngọc",
+    "first_seq": 936
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

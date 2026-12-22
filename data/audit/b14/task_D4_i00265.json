@@ -1,0 +1,38 @@
+{
+ "id": "i00265",
+ "related_ids": [],
+ "note": "Ma Long Nhận (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  988,
+  989,
+  1006,
+  1026
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ma Long nhận",
+    "first_seq": 923
+   },
+   {
+    "name": "Ma Long Nhận",
+    "first_seq": 932
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

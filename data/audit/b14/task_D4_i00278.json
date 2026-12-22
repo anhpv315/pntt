@@ -1,0 +1,40 @@
+{
+ "id": "i00278",
+ "related_ids": [],
+ "note": "Xích Hồn Phiên (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  1165,
+  1166,
+  1193,
+  1195
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Xích Hồn Phiên",
+    "first_seq": 1165
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

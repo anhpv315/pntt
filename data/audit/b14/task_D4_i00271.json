@@ -1,0 +1,43 @@
+{
+ "id": "i00271",
+ "related_ids": [],
+ "note": "Hỏa Long Trụ (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  975,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "hỏa long trụ",
+    "first_seq": 975
+   },
+   {
+    "name": "Hỏa Long Trụ",
+    "first_seq": 1157
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1157,
+    "kind": "luyen_lai",
+    "form": "pháp bảo luyện cùng độc câu Song vĩ nhân diện hạt",
+    "desc": "Hàn Lập luyện Hỏa Long Trụ cùng độc câu Song vĩ nhân diện hạt thành hai pháp bảo mới."
+   }
+  ]
+ }
+}

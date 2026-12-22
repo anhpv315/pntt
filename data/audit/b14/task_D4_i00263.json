@@ -1,0 +1,32 @@
+{
+ "id": "i00263",
+ "related_ids": [],
+ "note": "Diệu Âm bảo kính (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  915,
+  917
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Diệu Âm bảo kính",
+    "first_seq": 915
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

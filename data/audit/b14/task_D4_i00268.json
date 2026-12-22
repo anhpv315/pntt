@@ -1,0 +1,40 @@
+{
+ "id": "i00268",
+ "related_ids": [],
+ "note": "Đại Diễn Bảo Kinh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  },
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  867,
+  1358
+ ],
+ "summary_mentions": [
+  937,
+  1139,
+  1147,
+  1158
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Đại Diễn Bảo Kinh",
+    "first_seq": 937
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [],
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

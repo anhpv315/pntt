@@ -1,0 +1,42 @@
+{
+ "id": "i00270",
+ "related_ids": [],
+ "note": "Di Thiên trạc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  969
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Di Thiên trạc",
+    "first_seq": 969
+   },
+   {
+    "name": "Di Thiên Trạc",
+    "first_seq": 1005
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": [
+   {
+    "seq": 1005,
+    "kind": "bi_huy",
+    "form": "bị hủy hoại",
+    "desc": "Di Thiên Trạc bị cơn lốc đen hủy hoại, chủ nhân bỏ trạc mà liều mạng."
+   }
+  ]
+ }
+}

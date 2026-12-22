@@ -1,0 +1,42 @@
+{
+ "id": "i00276",
+ "related_ids": [],
+ "note": "Càn Lam Đỉnh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1054,
+  1055,
+  1059,
+  1060,
+  1064,
+  1190
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Càn Lam Đỉnh",
+    "first_seq": 1054
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "treo lơ lửng dưới cửa vào Huyền Ngọc Động, cao hơn trăm trượ",
+     "first_seq": 1054,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

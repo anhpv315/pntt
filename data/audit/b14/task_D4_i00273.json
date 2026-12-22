@@ -1,0 +1,39 @@
+{
+ "id": "i00273",
+ "related_ids": [],
+ "note": "Thái Dương Tinh Hỏa (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  1046,
+  1050,
+  1070,
+  1168,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thái Dương Tinh Hỏa",
+    "first_seq": 1031
+   },
+   {
+    "name": "thái dương tinh hỏa",
+    "first_seq": 1185
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}
