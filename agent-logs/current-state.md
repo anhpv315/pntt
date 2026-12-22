@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 783/934) và K1 logo PNTTWIKI bản premium
+task: Hai việc song song: Dòng đời B14 (D1, D2, D3 xong; D4 783/934) và K1 logo PNTTWIKI (chọn kiểu chữ tên)
 state: IN_PROGRESS
-stopped_at: B14 xong D4 lượt 33 (783 đối tượng), DB local 9930 mốc, 0 lỗi, chưa deploy; dừng sau 1 lượt theo yêu cầu; K1 SVG đã xuất vẫn là bản cũ
+stopped_at: B14 xong D4 lượt 33 (783), DB local 9930 mốc, chưa deploy; K1 đã chốt 3 logo + xuất SVG, còn chọn kiểu chữ PNTT/wiki, chưa gắn web
 next: Tiếp B14 D4 lượt 34 (còn 151 đối tượng): run_batches.py b14 D4 --dry --per 3 --limit 24
-blocker: B14: -; K1: chờ user duyệt bản premium
+blocker: B14: -; K1: chờ user chọn kiểu chữ A–D trên canvas (artboard PNTT)
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
 
@@ -80,10 +80,11 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] Chốt: phiến ngọc giản (nắp có lỗ + 2 gờ mây, thân đáy nhọn), chữ 凡 nét sắc có thanh đậm, **bản có vòng tròn mảnh** quanh chữ (vòng = màu chữ pha 30% màu phiến, đặc)
 - [x] Màu: Ngọc giản xanh `#1c8a6a` (chữ `#d6f2e4`); Ma hoá đỏ son `#d9341f` (chữ `#ffd9cf`, vệt sáng cam `#ff9a4d`). Bỏ vàng/hồng
 - [x] Xuất `design/k1-logo/logo-{xanh,do}.svg` (nắp khoét lỗ thật, nền trong suốt) và `favicon-{xanh,do}.svg` (bỏ vòng + quầng cho cỡ nhỏ)
-- [ ] Logo ngang (chữ PNTTWIKI Cinzel) chưa xuất SVG — cần đổi chữ sang đường nét
+- [ ] Tên "PNTT" trắng + "wiki" viết thường vàng, dòng diễn giải "Bách Khoa Toàn Thư Phàm Nhân Tu Tiên" (Be Vietnam Pro). Không chữ có chân. ⏸ chờ user chọn PNTT: A vẽ riêng (đề xuất, `letters_pntt.py`), B Proza Libre, C Rosario, D Alegreya Sans; "wiki" đang thử Mali. Bảng: `canvas_pntt.py`, `canvas_brand.py`
 - [x] 2026-12-21 Bản tinh chỉnh (premium), artboard "Bản tinh chỉnh" trên canvas: nguồn `design/k1-logo/build_logo.py` (+ `bamboo_alpha.svgfrag`, `bamboo_nodes.svgfrag`, `slash_veins.svgfrag`); chi tiết + các quyết định của user trong changelog `2026-12-21-k1-logo.md`
-- [ ] 2026-12-22 Biến thể `trang` (bạch ngọc bán trong suốt) cho header nền xanh: đã có trong `build_logo.py` + canvas, ⏸ chờ user duyệt
-- [ ] Xuất lại `logo-*.svg`, `favicon-*.svg` từ bản premium (file hiện tại là bản đầu, trước tinh chỉnh)
+- [x] 2026-12-22 User chốt 3 logo: bạch ngọc `trang` / nền header xanh, ngọc xanh / nền trắng, ngọc đỏ / nền đen
+- [x] 2026-12-22 Đã xuất lại `logo-{trang,xanh,do}.svg` và bản thu nhỏ `logo-nho-*.svg` (dùng từ 64px trở xuống) bằng `python3 design/k1-logo/build_logo.py`
+- [ ] Sau khi chốt chữ: dọn các bảng font cũ trên canvas, xuất logo ngang (chữ thành đường nét), làm favicon cắt sát (`favicon-*.svg` vẫn là bản cũ; 16px chữ 凡 khó đọc)
 - [ ] Gắn vào web + icon nhân vật/thực thể; canvas thiết kế: claude.ai/artifact/KWE1MVJnEbB1iPntBPpZKw
 
 ## Kế hoạch lớn (user giao 2026-12-19, chưa bắt đầu)

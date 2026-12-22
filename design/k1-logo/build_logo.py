@@ -2,13 +2,21 @@ import sys
 def mix(h1,h2,k):
     p=lambda h:[int(h[i:i+2],16) for i in (1,3,5)]
     return '#'+''.join('%02x'%round(a*(1-k)+b*k) for a,b in zip(p(h1),p(h2)))
-T={'xanh':dict(jade='#1c8a6a',char='#d6f2e4',hl='#ffffff',bg='#f4f1ea'),
-   'do':dict(jade='#d9341f',char='#ffd9cf',hl='#ff9a4d',bg='#0b0c11')}
+T={'xanh':dict(jade='#1c8a6a',small='#d6f2e4',char='#a9dfc8',ringc='#a9dfc8',light='#a9dfc8',hl='#ffffff',bg='#f4f1ea'),
+   # char, ring, their highlights and the slash core share one soft pale-jade red (no white: too much contrast)
+   'do':dict(jade='#d9341f',small='#ffd9cf',char='#ffa595',ringc='#ffa595',light='#ffa595',core='#ffa595',hl='#ff9a4d',bg='#0b0c11'),
+   # translucent white jade, for green backgrounds (the site header of the Ngoc gian theme):
+   # the background shows through the slab; shading uses deep green instead of black
+   'trang':dict(jade='#c6f3de',small='#1d6a50',char='#5aa58b',light='#e2f5ec',hl='#ffffff',bg='#193b33',lite='#ffffff',dark='#5d9580',
+                shade='#2a7a60',ringc='#5aa58b',alpha=(.90,.62,.44),halo=('#9df0cb',.26),cut='#377a63',glow='#d9ffee')}
 # silhouette
 CAP_TOP='M36 11.2 Q36 7.5 39.7 7.5 H60.3 Q64 7.5 64 11.2 V12.5 Q64 13.5 65 13.5 H67.8 A4 4 0 0 1 71.8 17.5 V23 H28.2 V17.5 A4 4 0 0 1 32.2 13.5 H35 Q36 13.5 36 12.5Z'
 SLOT='M44.1 12.4 H55.9 A2.6 2.6 0 0 1 55.9 17.6 H44.1 A2.6 2.6 0 0 1 44.1 12.4Z'
 BAND='M28.6 23 V20 Q28.6 18 30.6 18 H69.4 Q71.4 18 71.4 20 V23Z'
-BODY='M24 23 H76 V77.5 L50 92.5 L24 77.5Z'
+# slab: every corner very slightly rounded, like ground stone
+_SIDES='V76.3 Q76 77.5 74.96 78.1 L51.4 91.69 Q50 92.5 48.6 91.69 L25.04 78.1 Q24 77.5 24 76.3'
+BODY=f'M25.4 23 H74.6 Q76 23 76 24.4 {_SIDES} V24.4 Q24 23 25.4 23Z'
+BODY_UP=f'M24 10 H76 {_SIDES}Z'   # same slab running up past the top edge, so the round bevel skips that edge
 INNER='M26.2 25.2 H73.8 V76.23 L50 89.96 L26.2 76.23Z'
 # left cloud curl (ruyi) – mirrored for right
 EAR_C=(32.2,15.3,4.0)
@@ -32,10 +40,9 @@ def _mirror(d):
 EAR_SP_R=_mirror(EAR_SP)
 import os as _os
 BAMBOO=open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'bamboo_alpha.svgfrag')).read()
-SLASH_VEINS=open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'slash_veins.svgfrag')).read()
 BAMBOO_NODES=open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'bamboo_nodes.svgfrag')).read()
-# horizontal carved line under the slot: centred between slot bottom (17.6) and head base (23)
-MID_LINE='M42 20.3 H58'
+# horizontal carved line under the slot: a touch below the middle of slot bottom (17.6) and head base (23)
+MID_LINE='M42 20.9 H58'
 def vcut(fid,sigma,shapes,deep,elev=35,k=2.6,light="#ffffff",lk=None):
     lk=k if lk is None else lk
     lr,lg,lb=[int(light[i:i+2],16)/255 for i in (1,3,5)]
@@ -107,24 +114,42 @@ def _slash():
     vt=f'translate({x0} {y0}) rotate({rot:.3f}) scale({sc:.4f}) translate({-bx0} {-by0})'
     return core,vt
 
+import re as _re
+def _slash_src(u):
+    """slash-r.svg without its animation, ids made unique"""
+    a=open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'../../web/static/fx/slash-r.svg')).read()
+    a=_re.sub(r'<style>.*?</style>','',a[a.index('>')+1:a.rindex('</svg>')],flags=_re.S)
+    for i in set(_re.findall(r' id="([^"]+)"',a)):
+        a=a.replace(f'id="{i}"',f'id="{i}{u}"').replace(f'url(#{i})',f'url(#{i}{u})')
+    return a
+def slash_art(u,vt,core):
+    # logo only: the core (#fffbea) and the yellow glow hugging it (#ffd25a) take the theme's reddish core colour
+    a=_slash_src(u).replace('#fffbea',core).replace('#ffd25a',mix(core,'#ff3a1e',.6))
+    return f'<g transform="{vt}">{a}</g>'
 
 import math
-def emblem(n,ring=True,halo=True,detail=True,uid=''):
+def emblem(n,ring=True,halo=True,detail=True,uid='',small=False):
+    # small: for 48px and below (header, favicon). Keeps the slab and its bevel; drops the ring, the
+    # carvings and the glow, and draws a bigger character in the theme's stronger colour
+    if small: ring=halo=False
     t=T[n]; j=t['jade']
     lite=mix(j,'#ffffff',.22); dark=mix(j,'#000000',.28); deep=mix(j,'#000000',.45)
     ringc=mix(t['char'],j,.3); shadow=mix(j,'#000000',.35)
+    lite=t.get('lite',lite); dark=t.get('dark',dark); ringc=t.get('ringc',ringc)
+    shade=t.get('shade','#000'); cut=t.get('cut',dark); hc,ho=t.get('halo',(j,'.55'))
+    # slab opacity at the top / middle / bottom of the gradient (opaque unless the theme sets alpha)
+    a0,a1,a2=(f' stop-opacity="{a}"' for a in t['alpha']) if 'alpha' in t else ('','','')
     u=uid
     o=[]
-    o.append(f'<defs><linearGradient id="f{u}" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="{lite}"/><stop offset=".55" stop-color="{j}"/><stop offset="1" stop-color="{dark}"/></linearGradient>'
-             f'<linearGradient id="h{u}" x1="0" x2="1"><stop offset="0.000" stop-color="{t["hl"]}" stop-opacity="0.260"/><stop offset="0.083" stop-color="{t["hl"]}" stop-opacity="0.241"/><stop offset="0.167" stop-color="{t["hl"]}" stop-opacity="0.189"/><stop offset="0.250" stop-color="{t["hl"]}" stop-opacity="0.121"/><stop offset="0.333" stop-color="{t["hl"]}" stop-opacity="0.057"/><stop offset="0.417" stop-color="{t["hl"]}" stop-opacity="0.013"/><stop offset="0.500" stop-color="#000" stop-opacity="0.000"/><stop offset="0.583" stop-color="#000" stop-opacity="0.013"/><stop offset="0.667" stop-color="#000" stop-opacity="0.057"/><stop offset="0.750" stop-color="#000" stop-opacity="0.121"/><stop offset="0.833" stop-color="#000" stop-opacity="0.189"/><stop offset="0.917" stop-color="#000" stop-opacity="0.241"/><stop offset="1.000" stop-color="#000" stop-opacity="0.260"/></linearGradient>'
-             f'<linearGradient id="c{u}" gradientUnits="userSpaceOnUse" x1="0" y1="7.5" x2="0" y2="23"><stop offset="0" stop-color="{lite}"/><stop offset="1" stop-color="{j}"/></linearGradient>'
+    o.append(f'<defs><linearGradient id="f{u}" x1="0" y1="0" x2=".25" y2="1"><stop offset="0" stop-color="{lite}"{a0}/><stop offset=".55" stop-color="{j}"{a1}/><stop offset="1" stop-color="{j if a2 else dark}"{a2}/></linearGradient>'
+             f'<linearGradient id="h{u}" x1="0" x2="1"><stop offset="0.000" stop-color="{t["hl"]}" stop-opacity="0.260"/><stop offset="0.083" stop-color="{t["hl"]}" stop-opacity="0.241"/><stop offset="0.167" stop-color="{t["hl"]}" stop-opacity="0.189"/><stop offset="0.250" stop-color="{t["hl"]}" stop-opacity="0.121"/><stop offset="0.333" stop-color="{t["hl"]}" stop-opacity="0.057"/><stop offset="0.417" stop-color="{t["hl"]}" stop-opacity="0.013"/><stop offset="0.500" stop-color="{shade}" stop-opacity="0.000"/><stop offset="0.583" stop-color="{shade}" stop-opacity="0.013"/><stop offset="0.667" stop-color="{shade}" stop-opacity="0.057"/><stop offset="0.750" stop-color="{shade}" stop-opacity="0.121"/><stop offset="0.833" stop-color="{shade}" stop-opacity="0.189"/><stop offset="0.917" stop-color="{shade}" stop-opacity="0.241"/><stop offset="1.000" stop-color="{shade}" stop-opacity="0.260"/></linearGradient>'
+             f'<linearGradient id="c{u}" gradientUnits="userSpaceOnUse" x1="0" y1="7.5" x2="0" y2="23"><stop offset="0" stop-color="{lite}"{a0}/><stop offset="1" stop-color="{j}"{a1}/></linearGradient>'
              f'<clipPath id="k{u}"><path d="{BODY}"/></clipPath>'
-             f'<linearGradient id="ch{u}" gradientUnits="userSpaceOnUse" x1="28.2" y1="0" x2="71.8" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".30"/></linearGradient>'
-             f''
-             f'<x gradientUnits="userSpaceOnUse" x1="0" y1="18" x2="0" y2="20.4"><stop offset="0" stop-color="#000" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>')
+             f'<linearGradient id="ch{u}" gradientUnits="userSpaceOnUse" x1="28.2" y1="0" x2="71.8" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="{shade}" stop-opacity="0"/><stop offset="1" stop-color="{shade}" stop-opacity=".30"/></linearGradient>'
+             '</defs>')
     sil=f'<path fill-rule="evenodd" d="{CAP_TOP} {SLOT}"/><path d="{BODY}"/>'
     if halo:
-        o.append(f'<filter id="g{u}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter><g fill="{j}" opacity=".55" filter="url(#g{u})">{sil}</g>')
+        o.append(f'<filter id="g{u}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter><g fill="{hc}" opacity="{ho}" filter="url(#g{u})">{sil}</g>')
     # cap
     o.append(f'<path fill-rule="evenodd" d="{CAP_TOP} {SLOT}" fill="url(#c{u})"/>')
     o.append(f'<path fill-rule="evenodd" d="{CAP_TOP} {SLOT}" fill="url(#ch{u})"/>')
@@ -134,11 +159,11 @@ def emblem(n,ring=True,halo=True,detail=True,uid=''):
                  f'<feOffset in="b" dx="1.1" dy="1.1" result="o1"/><feComposite in="SourceAlpha" in2="o1" operator="out" result="r1"/>'
                  f'<feFlood flood-color="#fff" flood-opacity=".45"/><feComposite in2="r1" operator="in" result="hi"/>'
                  f'<feOffset in="b" dx="-1.1" dy="-1.1" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="r2"/>'
-                 f'<feFlood flood-color="#000" flood-opacity=".32"/><feComposite in2="r2" operator="in" result="sh"/>'
+                 f'<feFlood flood-color="{shade}" flood-opacity=".32"/><feComposite in2="r2" operator="in" result="sh"/>'
                  f'<feMerge><feMergeNode in="hi"/><feMergeNode in="sh"/></feMerge></filter>'
                  f'<clipPath id="hc{u}"><path clip-rule="evenodd" d="{CAP_TOP} {SLOT}"/></clipPath>'
                  f'<g clip-path="url(#hc{u})"><path fill-rule="evenodd" d="{CAP_TOP.replace("V23 H28.2","V34 H28.2")} {SLOT}" fill="#000" filter="url(#bv{u})"/></g>')
-    if detail:
+    if detail and not small:
         sp=''.join(f'<path d="{d}" stroke="#000" stroke-width=".6" fill="none" stroke-linecap="round"/>' for d in (EAR_SP,EAR_SP_R,MID_LINE))
         o.append(f'<filter id="fs{u}" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".09"/></filter>')
         o.append(f'<g filter="url(#fs{u})">'+''.join(f'<path d="{d}" stroke="{lite}" stroke-opacity=".3" stroke-width=".6" fill="none" stroke-linecap="round"/>' for d in (EAR_SP,EAR_SP_R,MID_LINE))+'</g>')
@@ -152,53 +177,57 @@ def emblem(n,ring=True,halo=True,detail=True,uid=''):
                  f'<feOffset in="b" dx="1.5" dy="1.5" result="o1"/><feComposite in="SourceAlpha" in2="o1" operator="out" result="r1"/>'
                  f'<feFlood flood-color="#fff" flood-opacity=".42"/><feComposite in2="r1" operator="in" result="hi"/>'
                  f'<feOffset in="b" dx="-1.5" dy="-1.5" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="r2"/>'
-                 f'<feFlood flood-color="#000" flood-opacity=".34"/><feComposite in2="r2" operator="in" result="sh"/>'
+                 f'<feFlood flood-color="{shade}" flood-opacity=".34"/><feComposite in2="r2" operator="in" result="sh"/>'
                  f'<feMerge><feMergeNode in="hi"/><feMergeNode in="sh"/></feMerge></filter>'
                  f'<clipPath id="bk{u}"><path d="{BODY}"/></clipPath>'
-                 f'<g clip-path="url(#bk{u})"><path d="{BODY.replace('M24 23 H76','M24 10 H76')}" fill="#000" filter="url(#bb{u})"/></g>'
+                 f'<g clip-path="url(#bk{u})"><path d="{BODY_UP}" fill="#000" filter="url(#bb{u})"/></g>'
                  f'<linearGradient id="tf{u}" gradientUnits="userSpaceOnUse" x1="0" y1="23" x2="0" y2="24.3"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>'
-                 f'<path d="M24 23 H76 L74.8 24.2 H25.2Z" fill="url(#tf{u})"/>')
+                 f'<path d="M25.4 23 H74.6 Q75.4 23 75.7 23.5 L74.8 24.2 H25.2 L24.3 23.5 Q24.6 23 25.4 23Z" fill="url(#tf{u})"/>')
     o.append(f'<rect x="24" y="23" width="52" height="70" fill="url(#h{u})" clip-path="url(#k{u})"/>')
+    if 'glow' in t:
+        # translucent stone: light entering top-left leaves on the far side, so the lower right glows softly
+        o.append(f'<radialGradient id="gl{u}" gradientUnits="userSpaceOnUse" cx="63" cy="76" r="30"><stop offset="0" stop-color="{t["glow"]}" stop-opacity=".5"/><stop offset=".5" stop-color="{t["glow"]}" stop-opacity=".2"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>'
+                 f'<path d="{BODY}" fill="url(#gl{u})"/>')
     cx,cy=50,54.5
+    R=20.47      # ring radius: gap from its outer edge (R+.6) to the slab side (x=76) is 4.93, 2/3 of the former 7.4
     if ring:
-        o.append(f'<circle cx="{cx}" cy="{cy}" r="18" fill="none" stroke="{ringc}" stroke-width="1.2"/>')
-        s=.272
+        o.append(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="{ringc}" stroke-width="1.2"/>')
+        s=.3411
     else:
-        s=.4
+        s=.52 if small else .425
     g=f'transform="translate({cx} {cy}) scale({s}) translate(-54.5 -52)"'
     chars=''.join(f'<path d="{d}"/>' for d in FAN)
-    o.append(f'<g fill="{t["char"]}" {g}>{chars}</g>')
-    if detail:
+    # the outline thickens the strokes a little so the character still reads at small sizes
+    fat='stroke-width="3.4" stroke-linejoin="round"'
+    ink=t['small'] if small else t['char']
+    o.append(f'<g fill="{ink}" stroke="{ink}" {fat} {g}>{chars}</g>')
+    if detail and not small:
         # incised ring + character, light from top-left: soft shadow on the upper-left inner wall, soft light on the lower-right inner wall
         if ring:
-            o.append(vcut(f'vk{u}',.32,f'<circle cx="{cx}" cy="{cy}" r="18" fill="none" stroke="#000" stroke-width="1.2"/>',dark,k=2.0))
-        o.append(vcut(f'vc{u}',.42,f'<g fill="#000" {g}>{chars}</g>',dark,k=2.0))
+            o.append(vcut(f'vk{u}',.32,f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="none" stroke="#000" stroke-width="1.2"/>',cut,k=2.0,light=t.get('light','#ffffff')))
+        o.append(vcut(f'vc{u}',.42,f'<g fill="#000" stroke="#000" {fat} {g}>{chars}</g>',cut,k=2.0,light=t.get('light','#ffffff')))
         # bamboo clump from the site background (web/static/fx/bamboo-l.svg, lightning removed), carved faintly,
         # leaning top-right -> bottom-left, shown only outside the ring
         bam=(f'<g transform="translate(38 88) rotate(2) scale(.135) translate(-172 -444)">'
              f'<g mask="url(#nm{u})">{BAMBOO}</g></g>')
         if n=='do':
-            core,vt=_slash()
-            o.append(f'<mask id="rm{u}" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="19.6" fill="#000"/></mask>')
-            sl=f'<path d="{core}" fill="#000"/>'
-            vn=f'<g transform="{vt}">{SLASH_VEINS}</g>'
-            o.append(f'<g clip-path="url(#k{u})"><g mask="url(#rm{u})">'
-                     # veins: shallower and fainter than the cut
-                     f'<g opacity=".17">{vn.replace("#000",lite)}</g>'+vcut(f'vv{u}',.15,vn,dark,k=.95,light=lite,lk=1.1)+
-                     # the cut itself: deeper
-                     f'<g opacity=".26">{sl.replace("#000",lite)}</g>'+vcut(f'vb{u}',.26,sl,dark,k=1.6,light=lite,lk=1.8)+'</g></g>')
+            # the slash covers the ring's dark outer rim and stops at the pale line itself (R + half of 1.2)
+            _,vt=_slash()
+            o.append(f'<mask id="rm{u}" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="{R+.5:.2f}" fill="#000"/></mask>')
+            # the site background's slash (web/static/fx/slash-r.svg), all its layers and colours, on the cut's axis
+            art=slash_art(u,vt,t['core'])
+            o.append(f'<g clip-path="url(#k{u})"><g mask="url(#rm{u})">{art}</g></g>')
         else:
             o.append(f'<mask id="nm{u}" maskUnits="userSpaceOnUse" x="-200" y="-400" width="800" height="1000"><rect x="-200" y="-400" width="800" height="1000" fill="#fff"/>{BAMBOO_NODES}</mask>')
-            o.append(f'<mask id="rm{u}" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="19.6" fill="#000"/></mask>')
+            o.append(f'<mask id="rm{u}" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="{cx}" cy="{cy}" r="{R+1.6:.2f}" fill="#000"/></mask>')
             o.append(f'<g clip-path="url(#k{u})"><g mask="url(#rm{u})"><g opacity=".22">{bam.replace("#000",lite)}</g>'+vcut(f'vb{u}',.22,bam,dark,k=1.1,light=lite,lk=1.4)+'</g></g>')
     return ''.join(o)
+VB='8 -4 84 108'; VB_SMALL='22 5 56 90'
+def svg(n,small=False,uid=''):
+    vb=VB_SMALL if small else VB; w,h=vb.split()[2:]
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="{w}" height="{h}">{emblem(n,uid=uid,small=small)}</svg>'
 if __name__=='__main__':
-    html=['<body style="margin:0;display:flex;flex-wrap:wrap">']
+    d=_os.path.dirname(_os.path.abspath(__file__))
     for n in T:
-        bg=T[n]['bg']
-        html.append(f'<div style="background:{bg};padding:24px;width:520px">'
-          f'<svg viewBox="8 -4 84 108" width="360" height="474">{emblem(n,uid=n+"a")}</svg>'
-          f'<svg viewBox="8 -4 84 108" width="96">{emblem(n,uid=n+"b")}</svg>'
-          f'<svg viewBox="8 -4 84 108" width="32">{emblem(n,ring=False,halo=False,detail=False,uid=n+"c")}</svg>'
-          f'<svg viewBox="8 -4 84 108" width="16">{emblem(n,ring=False,halo=False,detail=False,uid=n+"d")}</svg></div>')
-    open('prev.html','w').write(''.join(html)+'</body>')
+        for small,pre in ((False,'logo'),(True,'logo-nho')):
+            open(_os.path.join(d,f'{pre}-{n}.svg'),'w').write(svg(n,small,uid='-'+n+('-s' if small else '')))
