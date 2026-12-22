@@ -1,0 +1,194 @@
+"""Pha 2 - B16: tách / gộp thực thể đã duyệt (data/audit/curate.json), chạy SAU B14.
+
+  python3 tools/pha2_b16_curate.py split|merge|cross [--db PATH] [--write]
+
+Không có --write: chạy trong transaction rồi rollback, chỉ in số liệu. Có --write: commit và (chỉ với DB chính)
+cập nhật data/pha2/{char,ent}_redirects.json. Chạy lại được: id đã gộp thì chỉ đổi các dòng còn sót (vd sau B14 load).
+Dòng đời khi gộp: giữ trọn bộ của id nhiều mốc nhất, chỉ thêm mốc của id khác nếu cách mọi mốc đã giữ > 1 chương.
+"""
+import json
+import os
+import sqlite3
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MAIN = os.path.join(ROOT, 'data/pntt.db')
+REFS = [('relations', 'source_id'), ('relations', 'target_id'), ('events', 'location_id'),
+        ('event_participants', 'ref_id'), ('state_changes', 'entity_id'), ('state_changes', 'value_id'),
+        ('transforms', 'subj_id'), ('transforms', 'rel_id'), ('appearances', 'ref_id'), ('appearance_parts', 'ref_id'),
+        ('life_events', 'place_id'), ('life_looks', 'subj_id'), ('entities', 'parent_id')]
+
+
+def is_char(i):
+    return i[0] == 'c'
+
+
+def tabs(i):
+    return ('characters', 'character_names', 'character_mentions', 'char_id') if is_char(i) else \
+        ('entities', 'entity_names', 'entity_mentions', 'entity_id')
+
+
+def refresh(con, i, ro):
+    """Tính lại first/last/n_batches từ lần nhắc."""
+    main, _, men, col = tabs(i)
+    ms = con.execute(f'SELECT batch, first_chapter FROM {men} WHERE {col}=?', (i,)).fetchall()
+    rs = [ro[s] for _, s in ms if s in ro]
+    if not rs:
+        return
+    con.execute(f'UPDATE {main} SET first_ro=?, last_ro=?, n_batches=? WHERE id=?',
+                (min(rs), max(rs), len({b for b, _ in ms}), i))
+    if is_char(i):
+        con.execute('UPDATE characters SET n_mentions=? WHERE id=?', (len(ms), i))
+        con.execute('UPDATE web_char SET first_ro=?, last_ro=?, n_mentions=? WHERE id=?', (min(rs), max(rs), len(ms), i))
+
+
+def split(con, s, ro):
+    src, seqs = s['from'], s['seqs']
+    main, nam, men, col = tabs(src)
+    q = ','.join('?' * len(seqs))
+    moved = con.execute(f'SELECT DISTINCT name FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs)).fetchall()
+    if not moved:
+        return 'bỏ qua (đã tách)'
+    batches = [r[0] for r in con.execute(f'SELECT DISTINCT batch FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs))]
+    new = s.get('to')
+    if not new:
+        n = con.execute(f"SELECT max(CAST(substr(id,2) AS INTEGER)) FROM {main} WHERE id GLOB ?", (src[0] + '[0-9]*',)).fetchone()[0]
+        new = f'{src[0]}{n + 1:05d}'
+        for t in [main] + (['web_char'] if is_char(src) else ['entity_class']):
+            k = 'entity_id' if t == 'entity_class' else 'id'
+            cols = [r[1] for r in con.execute(f'PRAGMA table_info({t})')]
+            con.execute(f"INSERT INTO {t} SELECT {','.join('?' if c == k else c for c in cols)} FROM {t} WHERE {k}=?", (new, src))
+        con.execute(f'UPDATE {main} SET name=? WHERE id=?', (s['name'], new))
+        if is_char(src):
+            con.execute('UPDATE web_char SET name=? WHERE id=?', (s['name'], new))
+        else:  # mô tả/chủ của thực thể gốc không chắc thuộc phần tách
+            con.execute("UPDATE entities SET description='', extra='', extra_ro='{}' WHERE id=?", (new,))
+    con.execute(f'UPDATE {men} SET {col}=? WHERE {col}=? AND first_chapter IN ({q})', (new, src, *seqs))
+    if is_char(src):
+        con.execute(f"UPDATE character_profiles SET char_id=? WHERE char_id=? AND batch IN ({','.join('?' * len(batches))})",
+                    (new, src, *batches))
+    ncols = [r[1] for r in con.execute(f'PRAGMA table_info({nam})')]
+    for (nm,) in moved:
+        con.execute(f"INSERT INTO {nam} SELECT {','.join('?' if c == col else c for c in ncols)} FROM {nam} WHERE {col}=? AND name=?",
+                    (new, src, nm))
+        if not con.execute(f'SELECT 1 FROM {men} WHERE {col}=? AND name=?', (src, nm)).fetchone():
+            con.execute(f'DELETE FROM {nam} WHERE {col}=? AND name=?', (src, nm))
+    # bản ghi của cùng lô trích xuất đi theo lần nhắc
+    left = {r[0] for r in con.execute(f'SELECT batch FROM {men} WHERE {col}=?', (src,))}
+    n = 0
+    for b in batches:
+        if b in left:
+            continue
+        for t, c in (('state_changes', 'entity_id'), ('state_changes', 'value_id'), ('relations', 'source_id'), ('relations', 'target_id')):
+            n += con.execute(f'UPDATE {t} SET {c}=? WHERE {c}=? AND batch=?', (new, src, b)).rowcount
+        n += con.execute('UPDATE event_participants SET ref_id=? WHERE ref_id=? AND event_id IN (SELECT id FROM events WHERE batch=?)',
+                         (new, src, b)).rowcount
+    lo, hi = min(seqs), max(seqs)
+    n += con.execute('UPDATE life_events SET subj_id=? WHERE subj_id=? AND at_seq BETWEEN ? AND ?', (new, src, lo, hi)).rowcount
+    for i in (src, new):
+        refresh(con, i, ro)
+    return f'-> {new}, {n} bản ghi chuyển theo'
+
+
+def merge(con, m, ro, red):
+    keep, olds = m['keep'], m['from']
+    ids = [keep] + olds
+    # dòng đời
+    by = {i: con.execute('SELECT rowid, at_seq FROM life_events WHERE subj_id=?', (i,)).fetchall() for i in ids}
+    order = sorted(ids, key=lambda i: -len(by[i]))
+    kept, drop = [], []
+    for k, i in enumerate(order):
+        add = []
+        for rid, at in by[i]:
+            if k and (at is None or any(abs(at - x) <= 1 for x in kept)):
+                drop.append(rid)
+            elif at is not None:
+                add.append(at)
+        kept += add
+    con.executemany('DELETE FROM life_events WHERE rowid=?', [(r,) for r in drop])
+    kt, kn, km, kc = tabs(keep)
+    if not con.execute(f'SELECT 1 FROM {kt} WHERE id=?', (keep,)).fetchone():
+        raise SystemExit(f'không có {keep}')
+    for o in olds:
+        con.execute('UPDATE life_events SET subj_id=? WHERE subj_id=?', (keep, o))
+        for t, c in REFS:
+            con.execute(f'UPDATE {t} SET {c}=? WHERE {c}=?', (keep, o))
+        con.execute('UPDATE OR IGNORE transform_start SET subj_id=? WHERE subj_id=?', (keep, o))
+        con.execute('DELETE FROM transform_start WHERE subj_id=?', (o,))
+        ot, on, om, oc = tabs(o)
+        con.execute(f'INSERT INTO {km} SELECT ?, batch, name, first_chapter FROM {om} WHERE {oc}=?', (keep, o))
+        if is_char(keep) and is_char(o):
+            con.execute('UPDATE character_names SET char_id=? WHERE char_id=?', (keep, o))
+            con.execute('UPDATE character_profiles SET char_id=? WHERE char_id=?', (keep, o))
+        elif is_char(keep):
+            f = con.execute('SELECT first_ro FROM entities WHERE id=?', (o,)).fetchone()
+            con.execute("INSERT INTO character_names SELECT ?, name, key, 'alias', ? FROM entity_names WHERE entity_id=?",
+                        (keep, f and f[0], o))
+        else:
+            et = con.execute('SELECT etype FROM entities WHERE id=?', (keep,)).fetchone()[0]
+            con.execute(f'INSERT INTO entity_names SELECT ?, ?, name, key FROM {on} WHERE {oc}=?', (keep, et, o))
+        con.execute(f'DELETE FROM {on} WHERE {oc}=?', (o,))
+        con.execute(f'DELETE FROM {om} WHERE {oc}=?', (o,))
+        if is_char(o):
+            con.execute('DELETE FROM character_profiles WHERE char_id=?', (o,))
+            d = con.execute('SELECT death_ro, death_note, death_low FROM web_char WHERE id=? AND death_ro IS NOT NULL', (o,)).fetchone()
+            if d and is_char(keep):  # giữ thông tin tử vong của id bị gộp
+                con.execute('UPDATE web_char SET death_ro=?, death_note=?, death_low=? WHERE id=? AND death_ro IS NULL', (*d, keep))
+            con.execute('DELETE FROM web_char WHERE id=?', (o,))
+        else:
+            con.execute('DELETE FROM entity_class WHERE entity_id=?', (o,))
+        con.execute(f'DELETE FROM {ot} WHERE id=?', (o,))
+        t = 'char_redirect' if is_char(o) else 'ent_redirect'
+        con.execute(f'UPDATE {t} SET new_id=? WHERE new_id=?', (keep, o))
+        con.execute(f'INSERT OR REPLACE INTO {t} VALUES(?,?)', (o, keep))
+    con.execute(f'DELETE FROM {kn} WHERE {kc}=? AND rowid NOT IN (SELECT min(rowid) FROM {kn} WHERE {kc}=? GROUP BY name)', (keep, keep))
+    con.execute('DELETE FROM appearance_parts WHERE ref_id=? AND rowid NOT IN (SELECT min(rowid) FROM appearance_parts '
+                'WHERE ref_id=? GROUP BY ro, text, aspect)', (keep, keep))
+    con.execute('DELETE FROM transforms WHERE subj_id=? AND rowid NOT IN (SELECT min(rowid) FROM transforms '
+                'WHERE subj_id=? GROUP BY seq, kind)', (keep, keep))
+    for k, (rid,) in enumerate(con.execute('SELECT rowid FROM transforms WHERE subj_id=? ORDER BY ro, ord', (keep,)).fetchall()):
+        con.execute('UPDATE transforms SET ord=? WHERE rowid=?', (k, rid))
+    con.execute('DELETE FROM relations WHERE source_id=? AND target_id=?', (keep, keep))
+    if m.get('named'):  # nhân vật có tên riêng bị gắn nhầm generic -> tạo trang
+        con.execute("UPDATE characters SET flags=trim(replace(flags,'generic',''),',') WHERE id=?", (keep,))
+        con.execute('INSERT OR IGNORE INTO web_char SELECT id, name, first_ro, last_ro, n_mentions, gender, race, flags, ?, ?, 0 '
+                    'FROM characters WHERE id=?', (ro.get(m.get('death_seq')), m.get('death_note'), keep))
+    refresh(con, keep, ro)
+    if m.get('name'):
+        con.execute(f'UPDATE {kt} SET name=? WHERE id=?', (m['name'], keep))
+    n = con.execute('SELECT count(*) FROM life_events WHERE subj_id=?', (keep,)).fetchone()[0]
+    return f"{keep} <- {','.join(olds)} | dòng đời {'+'.join(str(len(by[i])) for i in ids)} -> {n}"
+
+
+def main():
+    cmd = sys.argv[1]
+    db = sys.argv[sys.argv.index('--db') + 1] if '--db' in sys.argv else MAIN
+    write = '--write' in sys.argv
+    spec = json.load(open(os.path.join(ROOT, 'data/audit/curate.json'), encoding='utf-8'))
+    con = sqlite3.connect(db)
+    ro = dict(con.execute('SELECT seq, read_order FROM chapters'))
+    before = con.execute('SELECT count(*) FROM life_events').fetchone()[0]
+    for x in spec[cmd]:
+        print(x['code'], split(con, x, ro) if cmd == 'split' else merge(con, x, ro, None))
+    # không để id mồ côi
+    ok = {r[0] for r in con.execute('SELECT id FROM entities UNION ALL SELECT id FROM characters')}
+    for t, c in REFS + [('life_events', 'subj_id'), ('entity_names', 'entity_id'), ('character_names', 'char_id')]:
+        bad = {r[0] for r in con.execute(f"SELECT DISTINCT {c} FROM {t} WHERE {c} GLOB '[cxitlf][0-9]*'")} - ok
+        if bad:
+            print('MỒ CÔI', t, c, len(bad), sorted(bad)[:5])
+    print('mốc:', before, '->', con.execute('SELECT count(*) FROM life_events').fetchone()[0], '| GHI' if write else '| chạy thử')
+    if not write:
+        con.rollback()
+        return
+    con.commit()
+    if os.path.abspath(db) == MAIN:
+        for t, f in (('char_redirect', 'char_redirects.json'), ('ent_redirect', 'ent_redirects.json')):
+            p = os.path.join(ROOT, 'data/pha2', f)
+            d = json.load(open(p, encoding='utf-8'))
+            d['redirects'] = dict(con.execute(f'SELECT old_id, new_id FROM {t} ORDER BY old_id'))
+            with open(p, 'w', encoding='utf-8') as fh:
+                json.dump(d, fh, ensure_ascii=False, indent=1)
+
+
+if __name__ == '__main__':
+    main()

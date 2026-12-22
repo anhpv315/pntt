@@ -1,0 +1,360 @@
+{
+ "_note": "B16: tách/gộp/ẩn thực thể sau B14. Nguồn duyệt: entity_review_2026-12-22.md. Khoá theo id của DB 2026-12-22.",
+ "split": [
+  {
+   "code": "B1",
+   "from": "i00222",
+   "seqs": [
+    2098,
+    2178
+   ],
+   "name": "hồ lô vàng (Tẩy Linh Trì)"
+  },
+  {
+   "code": "B2",
+   "from": "i00482",
+   "seqs": [
+    2125
+   ],
+   "name": "kim thuyền (Lục Cực)"
+  },
+  {
+   "code": "B3",
+   "from": "i00423",
+   "seqs": [
+    1657
+   ],
+   "name": "Thanh Đồng đăng (seq 1657)"
+  },
+  {
+   "code": "B4",
+   "from": "i00261",
+   "seqs": [
+    2286
+   ],
+   "name": "Khôi Lỗi (Mạc Giản Ly)"
+  },
+  {
+   "code": "B5a",
+   "from": "i00294",
+   "seqs": [
+    1390
+   ],
+   "name": "kim sắc hồ lô (seq 1390)"
+  },
+  {
+   "code": "B5b",
+   "from": "i00294",
+   "seqs": [
+    2030
+   ],
+   "name": "kim sắc hồ lô (seq 2030)"
+  },
+  {
+   "code": "B6",
+   "from": "c00534",
+   "seqs": [
+    1419
+   ],
+   "to": "c00536"
+  },
+  {
+   "code": "B7",
+   "from": "x00058",
+   "seqs": [
+    2419
+   ],
+   "name": "Thanh Long (seq 2419)"
+  },
+  {
+   "code": "B8",
+   "from": "c00379",
+   "seqs": [
+    219
+   ],
+   "name": "Tiểu Hắc (tiệm luyện khí)"
+  }
+ ],
+ "merge": [
+  {
+   "code": "A1",
+   "keep": "c00026",
+   "from": [
+    "c00479"
+   ]
+  },
+  {
+   "code": "A2",
+   "keep": "c00101",
+   "from": [
+    "c03635"
+   ]
+  },
+  {
+   "code": "A3",
+   "keep": "c00174",
+   "from": [
+    "c00331",
+    "c03272"
+   ],
+   "named": true,
+   "death_seq": 1977,
+   "death_note": "Trúng độc, bị Báo Lân thú giết"
+  },
+  {
+   "code": "A4",
+   "keep": "c00247",
+   "from": [
+    "c00400"
+   ]
+  },
+  {
+   "code": "A5",
+   "keep": "c00207",
+   "from": [
+    "c00550",
+    "c02514"
+   ]
+  },
+  {
+   "code": "A6",
+   "keep": "c00319",
+   "from": [
+    "c00555"
+   ]
+  },
+  {
+   "code": "A7",
+   "keep": "c00411",
+   "from": [
+    "c00270"
+   ]
+  },
+  {
+   "code": "A8",
+   "keep": "c00633",
+   "from": [
+    "c03589",
+    "c03590"
+   ]
+  },
+  {
+   "code": "A9",
+   "keep": "c00225",
+   "from": [
+    "c00539"
+   ]
+  },
+  {
+   "code": "A10",
+   "keep": "c00079",
+   "from": [
+    "c02036",
+    "c02053",
+    "c02224",
+    "c02744"
+   ]
+  },
+  {
+   "code": "A11",
+   "keep": "x00002",
+   "from": [
+    "x00066"
+   ]
+  },
+  {
+   "code": "A12",
+   "keep": "x00040",
+   "from": [
+    "x00145"
+   ]
+  },
+  {
+   "code": "A13",
+   "keep": "x00018",
+   "from": [
+    "x00033",
+    "x00127"
+   ]
+  },
+  {
+   "code": "A14",
+   "keep": "x00054",
+   "from": [
+    "x00474"
+   ]
+  },
+  {
+   "code": "A15",
+   "keep": "x00049",
+   "from": [
+    "x00070",
+    "x00436"
+   ]
+  },
+  {
+   "code": "A16",
+   "keep": "x00006",
+   "from": [
+    "x00056",
+    "x00087",
+    "x00089",
+    "x00091",
+    "x00105",
+    "x00166",
+    "x00194",
+    "x00567",
+    "x00706",
+    "x00758",
+    "x00822",
+    "x01236"
+   ]
+  },
+  {
+   "code": "A17",
+   "keep": "x00016",
+   "from": [
+    "x00017",
+    "x00115"
+   ]
+  },
+  {
+   "code": "A18",
+   "keep": "x00029",
+   "from": [
+    "x00221",
+    "x00232"
+   ]
+  },
+  {
+   "code": "A19",
+   "keep": "x00090",
+   "from": [
+    "x00182"
+   ]
+  },
+  {
+   "code": "A20",
+   "keep": "i00017",
+   "from": [
+    "i00163",
+    "i00211"
+   ]
+  },
+  {
+   "code": "A21",
+   "keep": "i00126",
+   "from": [
+    "i00486"
+   ]
+  },
+  {
+   "code": "A22",
+   "keep": "i00023",
+   "from": [
+    "i00221",
+    "i00598"
+   ]
+  },
+  {
+   "code": "A23",
+   "keep": "i00004",
+   "from": [
+    "i00063",
+    "i00386",
+    "i00529",
+    "i00557"
+   ]
+  },
+  {
+   "code": "A24",
+   "keep": "i00567",
+   "from": [
+    "i00324",
+    "i00568",
+    "i00590",
+    "i02520"
+   ],
+   "name": "Hỗn Nguyên Xích"
+  },
+  {
+   "code": "A25",
+   "keep": "i00014",
+   "from": [
+    "i00208"
+   ]
+  },
+  {
+   "code": "A26",
+   "keep": "i00060",
+   "from": [
+    "i00261"
+   ],
+   "name": "nhân hình Khôi Lỗi"
+  },
+  {
+   "code": "A27",
+   "keep": "i00256",
+   "from": [
+    "i00257"
+   ]
+  },
+  {
+   "code": "A28",
+   "keep": "i00173",
+   "from": [
+    "i00358"
+   ]
+  },
+  {
+   "code": "A29",
+   "keep": "i00238",
+   "from": [
+    "i00375"
+   ]
+  },
+  {
+   "code": "A30",
+   "keep": "i00423",
+   "from": [
+    "i00426"
+   ],
+   "name": "Nguyên minh đăng"
+  },
+  {
+   "code": "A31",
+   "keep": "i00481",
+   "from": [
+    "i00482"
+   ]
+  },
+  {
+   "code": "A32",
+   "keep": "i00636",
+   "from": [
+    "i00222",
+    "i03633"
+   ],
+   "name": "hồ lô vàng nhạt (Liệt Sát Kim Cương Sa)"
+  },
+  {
+   "code": "A33",
+   "keep": "i00294",
+   "from": [
+    "i02833"
+   ],
+   "name": "Kim Hồ Lô (ngũ hành phi kiếm)"
+  },
+  {
+   "code": "A34",
+   "keep": "i00039",
+   "from": [
+    "i00312",
+    "i00321",
+    "i02996"
+   ]
+  }
+ ],
+ "cross": [],
+ "hidden": []
+}

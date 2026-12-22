@@ -4,13 +4,25 @@
 project: pntt
 updated: 2026-12-22
 branch: web-wiki
-task: Dòng đời B14 xong (D1–D4), K1 logo đã chốt và gắn web; còn xử lý thực thể trùng và deploy
+task: Gộp/tách/ẩn thực thể trùng sau B14 (G-094, G-096–G-104)
 state: IN_PROGRESS
-stopped_at: B14 934/934 (DB local 10790 mốc) và K1 logo đều chưa deploy; web/static/site.css, web/templates/base.html còn sửa chưa commit (không thuộc phiên B14)
-next: Chờ user chốt: gộp thực thể trùng/gộp nhầm (G-094, G-096–G-104) trước hay deploy luôn
-blocker: Chờ user chốt gộp thực thể/deploy
+stopped_at: M3 xong: 34 nhóm đã gộp, dòng đời 10790 -> 10470 mốc; DB local, chưa deploy
+next: M4 gộp khác loại (mục C, trừ C10, C13): điền cross trong data/audit/curate.json, sửa redirect chéo ở web/app.py
+blocker: -
 changelog: agent-logs/changelogs/2026-12-22-b14-d4.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-22 — Gộp/tách/ẩn thực thể (user duyệt phần đã rõ, làm theo mốc nhỏ)
+Danh sách: data/audit/entity_review_2026-12-22.md. Quy tắc: ghi log TRƯỚC mỗi mốc; mốc đang dở thì khôi phục từ bản sao lưu của mốc đó rồi làm lại.
+Cách làm: script hậu xử lý `tools/pha2_b16_curate.py` + `data/audit/curate.json` (đổi id trên mọi bảng, chạy lại được), không chạy lại B3/B4.
+- [x] M0 sao lưu DB → data/pntt.db.bak-b16
+- [x] M1 viết script, chạy thử trên bản sao (gộp cùng loại)
+- [x] M2 áp dụng B1–B8 (tách rõ chỗ cắt), trước khi gộp
+- [x] M3 áp dụng A ✓ (34 nhóm), khử mốc dòng đời trùng
+- [ ] M4 áp dụng C (khác loại, trừ C10, C13)
+- [ ] M5 cờ ẩn D + web bỏ khỏi danh sách/tìm kiếm
+- [ ] M6 kiểm tra web local, đóng gaps, commit
+- [ ] M7 (đợt sau) đọc chương cho các dòng "?"
 
 ### ✅ 2026-12-22 — K1 logo PNTTWIKI gắn web
 - Chốt chữ phương án A + logo full ở header; favicon bản thu nhỏ; chưa deploy
