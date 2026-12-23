@@ -21,7 +21,7 @@ from fastapi.templating import Jinja2Templates
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.middleware.gzip import GZipMiddleware
 
-from . import db, errors
+from . import db, errors, monitor_api
 from .cache import Cache
 from .guard import ROBOTS, Guard
 
@@ -141,6 +141,13 @@ def healthz():
         return PlainTextResponse('fail db', status_code=503, headers={'Cache-Control': 'no-store'})
     return PlainTextResponse(f'ok db={(time.perf_counter() - t0) * 1000:.1f}ms',
                              headers={'Cache-Control': 'no-store'})
+
+
+@app.get('/api/monitor')
+def monitor(request: Request, since: str = ''):
+    if not monitor_api.allowed(request.headers.get('authorization', '')):
+        return err_json('not_found')
+    return JSONResponse(monitor_api.snapshot(since), headers={'Cache-Control': 'no-store'})
 
 
 @app.get('/robots.txt')

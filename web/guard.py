@@ -66,7 +66,7 @@ UA_FAMILY = re.compile(r'(googlebot|bingbot|yandex|baiduspider|duckduckbot|apple
 
 HEAVY = ('/tim', '/api/quan-he.json', '/dong-thoi-gian')
 SUGGEST = '/api/goi-y'
-EXEMPT = ('/static/', '/healthz', '/robots.txt', '/favicon.ico')
+EXEMPT = ('/static/', '/healthz', '/robots.txt', '/favicon.ico', '/api/monitor')
 
 BAD_UA = re.compile(
     r'gptbot|chatgpt-user|oai-searchbot|ccbot|claudebot|claude-web|anthropic-ai|bytespider|perplexitybot|'

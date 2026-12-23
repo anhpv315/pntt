@@ -53,7 +53,7 @@ Mạng Docker chung: `thuyengiay_default`.
 - Chỉnh hạn mức không cần sửa code: env `PNTT_LIMIT_PAGE`, `PNTT_LIMIT_HEAVY`, `PNTT_LIMIT_IP` (dạng `rate,burst,/phút,/ngày`), `PNTT_ACCESS_LOG=0` tắt log.
 - Gỡ: `cd ~/pntt && docker compose down`, xoá `/opt/thuyengiay/caddy-sites/pntt.caddy` rồi `caddy reload`.
 
-## Giám sát + thống kê (K4, code 2026-12-23, CHƯA deploy)
+## Giám sát + thống kê (K4, deploy 2026-12-23)
 
 - **Theo dõi sập từ ngoài**: `.github/workflows/uptime.yml` gọi `https://pnttwiki.io.vn/healthz` 10 phút/lần (thử 3 lần).
   Chỉ chạy khi file nằm ở nhánh mặc định `main`. Sập → mở issue nhãn `uptime` (GitHub gửi email), có lại → đóng issue.
@@ -71,6 +71,20 @@ Mạng Docker chung: `thuyengiay_default`.
 - **Xem thống kê** (từ máy dev): `tools/stats_pull.sh` → dựng `data/monitor/dashboard.html` và mở.
   Báo cáo nhanh 1 ngày log thô: `ssh … 'zcat ~/pntt/monitor/data/logs/2026-12-24.jsonl.gz' | python tools/log_report.py`.
 - Gỡ giám sát: `crontab -l | grep -v pntt/monitor | crontab -`, xoá `~/pntt/monitor/`.
+
+## Trung tâm giám sát trên server munbox (deploy/hub, 2026-12-23)
+
+- Địa chỉ: `https://pnttwiki.munbox.io.vn` (Basic auth). Server: `ssh munbox` (192.168.0.8), thư mục `~/pntt-monitor`,
+  container `pnttwiki-monitor`, SQLite ở `data/hub.db`. NPM (`nginx-proxy-app-1`, quản trị cổng 81) trỏ tới
+  `http://pnttwiki-monitor:8000` qua mạng `nginx-proxy_npm_net`.
+- `hub.py`: 1 phút gọi `/healthz`; 5 phút kéo `/api/monitor` (Bearer token) và kiểm TLS; cảnh báo ghi DB + Telegram nếu có.
+  `dashboard.html`: giao diện, đọc `/api/data?range=24h|7d|30d`.
+- `/api/monitor` (`web/monitor_api.py`) đọc `monitor/data` gắn chỉ đọc; không token hoặc sai token → 404. `collect.sh` dựng lại
+  `stats.db` mỗi lượt để có số trong ngày.
+- Bí mật (chmod 600, không commit): `~/pntt-monitor/.env` trên munbox (`HUB_PASSWORD` ≥ 8 ký tự, `PNTT_MONITOR_TOKEN`,
+  `TG_TOKEN`, `TG_CHAT`) và `~/pntt/monitor.env` trên VPS (cùng `PNTT_MONITOR_TOKEN`).
+- Cập nhật: `scp deploy/hub/{hub.py,dashboard.html,compose.yml} munbox:pntt-monitor/` rồi trên munbox
+  `cd ~/pntt-monitor && docker compose up -d --force-recreate`.
 
 ## Quy tắc khi deploy pntt
 

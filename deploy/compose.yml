@@ -10,8 +10,12 @@ services:
     environment:
       PNTT_READ_URL: "https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/"
       PNTT_CONTACT_EMAIL: "munbox.dev@gmail.com"   # email nhận thông báo DMCA (hiện ở /dmca)
+    env_file:                     # PNTT_MONITOR_TOKEN cho /api/monitor (tạo tay trên máy chủ, chmod 600)
+      - path: ./monitor.env
+        required: false
     volumes:
       - ./data/pntt.db:/data/pntt.db:ro
+      - ./monitor/data:/monitor:ro
     mem_limit: 320m
     cpus: 0.8                     # chừa CPU cho API thuyengiay trên cùng máy (1 vCPU)
     pids_limit: 128

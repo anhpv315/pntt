@@ -13,7 +13,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE_CC = b'private, max-age=86400'
-SKIP = ('/static/', '/healthz', '/robots.txt', '/doc-den', '/api/goi-y', '/api/giao-dien')
+SKIP = ('/static/', '/healthz', '/robots.txt', '/doc-den', '/api/goi-y', '/api/giao-dien', '/api/monitor')
 
 
 def _code_version():
