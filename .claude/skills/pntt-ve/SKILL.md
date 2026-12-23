@@ -61,7 +61,7 @@ Thêm một `NS(...)`; bảng tự xuống hàng.
 | `phu=[...]` | bộ phận riêng: `dao`, `ho_lo`, `hac_khi`, `khi_tim`, `vong_vang`, `lua_doc` (xanh lá), `lua_lam`, `canh_phuong`, `mao_vu`, `kim_quang`, `ong_truc`, `xam_am`, `kiem_luc`, `moc_kiem`, `quat`, `bang_diem`, `hoa_sau`+`hoa_truoc`, `tai_dai`, `an_sen`, `khan_che`, `tran_ban`, `chan_tran`, `tai_soi`, `soc_den`, `cang_cua`, `canh_mau`, `duoi_ngac`, `bua`, `canh_trung`, `tay_phu`, `tai_nhon`, `tinh_thach`, `tinh_thach_den`, `sung` |
 | `da2` | màu nửa thân bên phải (nửa kim loại) |
 
-Riêng `luot_lon.py` (`kieu`/`mat` ghép từ `bo_phan.py`): `lot` ghép nhiều lớp bằng `+` (`khoac`, `vien`, `vat`, `vay` váy màu `ao2`, hoa văn gấu áo `hoa` `la` `sao` `tuyet` `may` `soc` màu `van`) · `tay` màu tay áo · `canh_kieu` (`xoe`, `cao`, `cup`) · `dinh='buom'`, `sau='duoi_thap'`.
+Riêng `luot_lon.py` (`phu` có thêm `ran`: độc xà cuộn cạnh chân; `kieu`/`mat` ghép từ `bo_phan.py`): `lot` ghép nhiều lớp bằng `+` (`khoac`, `vien`, `vat`, `vay` váy màu `ao2`, hoa văn gấu áo `hoa` `la` `sao` `tuyet` `may` `soc` màu `van`) · `tay` màu tay áo · `canh_kieu` (`xoe`, `cao`, `cup`) · `dinh='buom'`, `sau='duoi_thap'`.
 
 Râu và tóc phải **cùng một mã màu** (`rau` = `toc`); người cao tuổi thì râu tóc bạc hoặc hoa râm. Nếu truyện không tả màu, chọn rồi báo user là tự chọn.
 Cần bộ phận mới (sừng, cánh, vảy...): viết hàm nhỏ rồi đăng ký vào `SAU` (sau lưng), `TRUOC` (trên thân) hoặc `DAU` (trên mặt), khai tên trong `phu`.

@@ -6,9 +6,9 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: Đã vẽ 136 người, rà lại với chương gốc, bỏ kéo giãn đầu; chờ user góp ý
-next: Sửa theo góp ý lượt lớn, bổ sung người có ảnh phim
-blocker: user duyệt lượt lớn, ảnh phim
+stopped_at: Đã vẽ 136 người; sửa Ngụy Vô Nhai (tóc hoa râm, độc xà đen xanh rêu); user sẽ tự rà những người còn lại
+next: Sửa từng người khi user góp ý, bổ sung người có ảnh phim
+blocker: user rà lượt lớn, ảnh phim
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
 
@@ -19,7 +19,7 @@ changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 - Thêm nhân vật: khai báo trong NV của ve_nhan_vat.py; tra ngoại hình trong truyện trước khi vẽ
 - Quy tắc user chốt: mức chi tiết đồng đều (tối đa 3 dấu nhận diện), phe thiện sáng màu, ma/yêu trầm tối, cổ áo theo thân phận; ảnh phim chỉ lấy màu và dáng chính
 - User chọn khác truyện: Nguyên Dao áo đỏ cổ V (truyện: lục, ch. 1789), Cực Âm lửa xanh lá (truyện: đen, ch. 400)
-- Còn mở: Tử Linh có cần bản áo trắng không
+- User chốt: Tử Linh chưa cần bản áo trắng; Ngụy Vô Nhai tóc hoa râm, kèm độc xà. User sẽ tự rà và góp ý dần những người còn lại
 
 ### ✅ 2026-12-23 — Footer + chú thích (đã deploy)
 - Footer: chữ hiệu + tên đầy đủ + lời giới thiệu, 2 cột liên kết (Về trang, Quy định), dòng MunBox team

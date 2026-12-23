@@ -55,3 +55,4 @@ Bộ nhân vật vẽ đơn giản, dùng chung một khung, khác nhau ở màu
 - Đối chiếu chương gốc, sửa: Hắc Phượng (áo đen, cao; trước là áo trắng, nhỏ), Càn lão ma (tóc hoa râm, khí che mặt), Lục Cực (mặt giáp kín), Địa Huyết (mặt tối, huyết vụ), Thạch Côn (giáp vàng), Thiết Long (chuỳ đen), Vạn Thiên Minh (bỏ ria), Lý Hóa Nguyên (DB gán nhầm câu tả của Hồng Phất). Mộc Thanh da đen là đúng (ch. 1408).
 - Tách các nhóm giống nhau, chủ yếu nữ tu áo sáng tóc đen và nam tu chải ngược: kiểu tóc, tay áo, váy hai màu, hoa văn gấu áo, ba dáng cánh. 36 người đầu không đổi.
 - User chê đầu bị bóp méo ở 14 người → bỏ hẳn phép kéo giãn đầu (`bop`), mọi người dùng lại tỉ lệ đầu chuẩn của khung A.
+- Ngụy Vô Nhai (user góp ý): tóc râu xám hoa râm, thêm độc xà đen xanh rêu (độc công, ch. 782, 813).

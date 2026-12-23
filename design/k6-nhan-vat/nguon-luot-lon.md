@@ -60,7 +60,7 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Ô Sửu | thân hình khô gầy, vẻ mặt âm hiểm (376); thấp lùn, mặt xấu xí (399); thanh niên thấp bé vô cùng xấu xí (441) | thấp lùn, xấu xí, âm hiểm |
 | Thanh Dịch cư sĩ | áo vàng, lông mi trắng, nho sinh gầy gò cầm thẻ tre (424); nho sinh lão giả (442); áo nho sam, cánh tay khô gầy (452); mặc nho sam, vuốt râu (473); nho sinh lão giả (485) | nho sinh già, thẻ tre |
 | Vạn Thiên Minh | trung niên áo tím đai ngọc, mặt chữ điền, mày rậm (426); mặc tử bào, mặt chữ điền, lông mày rậm (1160); không tả râu | môn chủ Vạn Pháp, tử bào đai ngọc, không râu |
-| Ngụy Vô Nhai | thanh sam lão giả (771); thanh sam lão giả (790); ẩn trong lục vụ (khói xanh) (804); mặt trắng bệch, hai mắt ảm đạm khi bị thương (811); da tay trong suốt, sắc mặt hồng nhuận (834) | lão giả thanh sam, khói xanh độc |
+| Ngụy Vô Nhai | thanh sam lão giả (771); thanh sam lão giả (790); ẩn trong lục vụ (khói xanh) (804); mặt trắng bệch, hai mắt ảm đạm khi bị thương (811); da tay trong suốt, sắc mặt hồng nhuận (834); chủ tu độc công, Phúc Thi chi độc (độc rắn) (782); độc vụ ngưng thành Độc Giao bích lục (813) | lão giả thanh sam, độc vụ, độc xà đen xanh rêu; tóc hoa râm theo user |
 | Cát Thiên Hào | hắc bào, mặt có tầng hắc khí do ma công, khuôn mặt khá thanh tú (908) | Âm La tông, mặt phủ hắc khí |
 | Hoa Thiên Kỳ | đầu quấn khăn xanh (964); mặt vằn (975); lam bào, khăn đỏ quấn đầu, mặt có bích văn chớp động (977); mặc lam bào Độc Thánh Môn, mặt xăm đồ hình màu xanh (996) | Độc Thánh Môn, khăn đỏ, xăm xanh |
 | Vân Lộ lão ma | trông hơn hai mươi tuổi, cẩm bào, tuấn mỹ, mắt tang thương (728); thanh niên tuấn mỹ âm nhu (744) | Hợp Hoan tông, tuấn mỹ âm nhu |
