@@ -105,7 +105,9 @@ Vẽ 350 người, bỏ 18 (trùng người đã vẽ, nhóm không tách đư�
 - Cách chạy: `hang-doi/hang-doi.json` → 8 subagent/lượt theo `hang-doi/prompt.md` → `gop_luot.py <n>` ghi `bang_them.py` + `nguon-luot-lon.md` → soi, `hang-doi/giong_bang.py` (thay `tat-ca.png` khi bộ lớn) → sửa bằng `_sua()` cuối `bang_them.py`.
 - Quy tắc thêm vào prompt sau khi soi: chia đều kiểu tóc (tránh khuôn tóc đen dài + búi + áo trơn); mái bằng + mắt to chỉ cho trẻ dưới ~15 (user góp ý Diệp gia lão tổ); răng nanh, mắt trắng chỉ khi truyện tả hoặc là yêu/ma.
 - `tat-ca.png` chụp ở nửa cỡ (2280 px ngang) vì Chrome không vẽ nổi ảnh cao 30.000 px.
-- Chờ user: Bất Diệt (Dạ Xoa Vương, ch. ~1330) có phải Bất Diệt Thiên Tôn không; Phúc Thiên Cư Sĩ (nữ tóc tím, ch. 2045) có phải lão tổ Bạch gia không; Tần Mị Nhi để mặt trẻ con theo truyện ("mặt trẻ con", ch. 1744).
+- User chốt: Bất Diệt (Dạ Xoa Vương) và Bất Diệt Thiên Tôn là 2 người; Phúc Thiên Cư Sĩ là lão tổ Bạch gia (đã ghi trong `ta`); Tần Mị Nhi giữ mặt trẻ con.
+- **Nhóm chỉ có hình thú: vẽ cùng đợt linh trùng, linh thú** (user dặn): Sư Cầm thú, Tam thủ thanh hoa cự mãng, tam thủ cự mãng (có thể là 1 con), Minh lão quái (hoá thân giao), Thiên Vu (thi cốt nửa người nửa ngựa); thêm các yêu thú bị bỏ ở đợt sau. Nhóm nhiều đầu/nhiều tay (Huyết Diễm, Phạm Thánh kim thân) cũng để đợt đó.
+- Người không có câu tả: vẽ chung một hình bóng (đang chọn mẫu, xem `bong.py`).
 
 ## Cần ảnh phim
 - [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
