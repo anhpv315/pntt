@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: Trung tâm giám sát PNTTWIKI trên server munbox + deploy K2, G-112
+task: Thiết kế lại footer, chuyển chú thích về cuối main
 state: DONE
-stopped_at: https://pnttwiki.munbox.io.vn chạy đủ số liệu, giao diện mới; prod đã có K2, G-112 và /api/monitor
+stopped_at: Đã deploy prod, 12 đường dẫn kiểm đúng, footer và chú thích mới đã lên
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-23-hub-giam-sat-munbox.md
+changelog: agent-logs/changelogs/2026-12-23-footer-chu-thich.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-23 — Footer + chú thích (đã deploy)
+- Footer: chữ hiệu + tên đầy đủ + lời giới thiệu, 2 cột liên kết (Về trang, Quy định), dòng MunBox team
+- Chú thích: `<li>` trong `{% block notes %}`, base.html render `ul.page-notes` cuối main, mỗi ý 1 dòng, CSS thêm `** `. Thay `.page-note` cũ. Trang thông tin/lỗi bỏ `notes_common`
+- Kiểm: 17 đường dẫn đúng mã; chụp 4 trang (2 theme, desktop + mobile) không tràn ngang
+- Deploy `--no-db` (DB không đổi); prod kiểm 12 đường dẫn đúng mã, đúng footer mới
 
 ### ✅ 2026-12-23 — Trung tâm giám sát trên munbox + deploy K2, G-112
 - deploy/hub chạy ở munbox:~/pntt-monitor sau NPM; kiểm web 1 phút/lần, kéo /api/monitor 5 phút/lần; vận hành xem deploy/SERVER.md
@@ -146,7 +152,7 @@ Chi tiết: changelog `2026-12-20-g071-k3-bao-mat.md`. Tóm tắt trạng thái 
 - [x] User duyệt Dòng đời (G-075); chốt cách rà ngoại hình: thiếu trước, chính sau, chỉ đọc đoạn nhắc tên, Hàn Lập ưu tiên thấp, phần chưa rà → G-077
 - [ ] ⏸ Chờ user đồng ý chạy subagent đợt rà ngoại hình (1a 209 / 1b 441 / 2 204 đối tượng) + mở rộng Dòng đời
 - [x] Ngân Nguyệt: đối chiếu văn bản — không trở lại vương phi (từ chối Lang Vương ch. 2298, Đại Thừa, tiễn Hàn Lập phi thăng); +2 mốc sửa tay, DB local đã nạp lại (chưa deploy)
-- [x] Chú thích trang (user yêu cầu 2026-12-20): đặt cuối trang, in nghiêng, bắt đầu bằng `**` — class `.page-note` (CSS thêm `** ` bằng `::before`); áp ở Tra cứu, Dòng thời gian (chuyển từ hàng chú giải màu), Tìm kiếm (chuyển từ dưới ô tìm). Chú thích mới sau này dùng `<p class="page-note muted">` ở cuối block main
+- [x] Chú thích trang (user yêu cầu 2026-12-20): đặt cuối trang, in nghiêng, bắt đầu bằng `**` — class `.page-note` (CSS thêm `** ` bằng `::before`); áp ở Tra cứu, Dòng thời gian (chuyển từ hàng chú giải màu), Tìm kiếm (chuyển từ dưới ô tìm). Từ 2026-12-23 thay bằng `{% block notes %}`, xem mục Footer + chú thích
 - [x] Deploy prod 2026-12-20 (code + DB): trước đó kiểm tra CDP 12 trang × 2 theme không lỗi CSP/JS; bỏ `interest-cohort` khỏi Permissions-Policy (Chrome báo lỗi header). Prod: HSTS, CSP nonce, API 428 khi chưa chọn mốc OK
 - [x] Commit toàn bộ phiên (user yêu cầu 2026-12-20)
 - [x] Tra cứu (user góp ý 2026-12-20, commit 2fd096f): nền nhóm trong suốt (màu chip phủ 11%/17%); bộ lọc xuống dưới Nhóm theo/Sắp xếp, 1 dòng "Lọc theo" với icon phễu, bấm tiêu đề mới xổ lựa chọn (không nền), bấm ngoài/Esc ẩn; icon ↺ bỏ lọc cuối dòng
