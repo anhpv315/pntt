@@ -1,0 +1,31 @@
+[
+{"ten":"Chỉ Thủy","co_ban":{"gioi":"nam","tuoi":"thanh niên","tam_voc":"không tả","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"lech","trich":"Thanh niên sắc mặt tái nhợt cuối cùng thì theo như lời nữ tử áo vàng nói, là một trưởng lão Khí Linh Tử vừa mới tiến giai Hợp Thể Kỳ tên là Chỉ Thủy","chuong":2005,"co_so":"Truyện không tả mắt trắng; Linh tộc không phải yêu/ma/thi","sua":{"nhin":"sac"}},
+ {"muc":"QT8 nét mặt/miệng","ket_luan":"khop","trich":"một người vẻ mặt đờ đẫn không chút phản ứng","chuong":2005,"co_so":"miệng mím hợp","sua":{}},
+ {"muc":"giáp bạc","ket_luan":"khop","trich":"trên người xuất hiện một bộ ngân sắc chiến giáp","chuong":2016,"co_so":"","sua":{}}],
+ "can_chot":[]},
+{"ten":"Bích Ảnh","co_ban":{"gioi":"nam","tuoi":"lão giả","tam_voc":"không tả","khop_khai_bao":false},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"suy_doan","trich":"Con mắt đục ngầu lạ thường, giống như còn chưa tỉnh ngủ.","chuong":2330,"co_so":"Câu này tả lão tăng (hóa thân/thần niệm trong tranh), không tả rõ trắng dã; nên dùng mắt sắc, không mắt trắng","sua":{"nhin":"sac"}},
+ {"muc":"QT6 áo/hình dạng","ket_luan":"suy_doan","trich":"Hàn Lập khẽ nhíu mày nhìn một lão tăng mặc áo bào tro đang nhắm mắt ngồi đó.","chuong":2330,"co_so":"Không tìm thấy trong chương 2330-2331, 2366 câu tả bản thể lão già nhăn nheo áo lục (chỉ có trong DB); 2366 chỉ nói Bích Ảnh ngồi sau bàn gỗ tím, không tả ngoại hình","sua":{}}],
+ "can_chot":[{"chi_tiet":"Ngoại hình bản thể (lão già khô héo, áo lục, râu)","thong_tin":"chỉ DB; chương gốc chỉ tả lão tăng áo bào tro (ch. 2330)","muc_tin":"chỉ DB","goi_y":"giữ lão già áo lục như đã vẽ, hoặc đổi sang lão tăng áo bào tro","co_so":"DB nói bản thể; chương 2330 tả hóa thân"}]},
+{"ten":"Huyết Nhiên","co_ban":{"gioi":"nam","tuoi":"trưởng thành","tam_voc":"Đại Thừa ngoại tộc","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT4 da vảy, hào quang đỏ","ket_luan":"khop","trich":"làn da xù xì đen xạm giống như có một lớp vảy sừng trùm lên khắp toàn thân","chuong":2259,"co_so":"số chương nguồn lệch (2257 -> 2259)","sua":{}},
+ {"muc":"QT4 hào quang","ket_luan":"khop","trich":"Trong hai bọn họ, một người tỏa sát khí cuồn cuộn, tạo thành một màn hào quang màu đỏ tươi bao kín toàn thân.","chuong":2259,"co_so":"","sua":{}},
+ {"muc":"QT5 mắt trắng","ket_luan":"lech","trich":"Hai gã đàn ông khác tộc có khuôn mặt khá giống nhau","chuong":2259,"co_so":"Chỉ tả khác tộc, không tả mắt trắng","sua":{"nhin":"sac"}}],
+ "can_chot":[]},
+{"ten":"Hắc Lân","co_ban":{"gioi":"nam","tuoi":"trưởng thành","tam_voc":"Đại Thừa ngoại tộc","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT4 khí đen","ket_luan":"khop","trich":"quanh thân lại như có như không vô số sợi không khí đen nhạt bay lượn","chuong":2259,"co_so":"số chương nguồn lệch (2257 -> 2259)","sua":{}},
+ {"muc":"QT5 mắt trắng","ket_luan":"lech","trich":"Hai gã đàn ông khác tộc có khuôn mặt khá giống nhau","chuong":2259,"co_so":"Không tả mắt trắng","sua":{"nhin":"sac"}},
+ {"muc":"QT5 nanh","ket_luan":"lech","trich":"Người khác lại thả ra khí tức âm trầm lạnh ngắt","chuong":2259,"co_so":"Không tả nanh; dữ tợn thì miệng méo/mím","sua":{"mieng":"mim"}}],
+ "can_chot":[{"chi_tiet":"Chủng tộc thật (có phải yêu/giao tộc để giữ nanh, mắt trắng)","thong_tin":"đảo Địa Giao, Đại Thừa ngoại tộc (ch. 2259)","muc_tin":"mơ hồ","goi_y":"giữ bỏ nanh/mắt trắng","co_so":"địa danh Địa Giao có thể là giao tộc nhưng truyện không nói"}]},
+{"ten":"Oa oa","co_ban":{"gioi":"nữ","tuoi":"thiếu phụ/thanh niên (khôi lỗi)","tam_voc":"oai hùng","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"lech","trich":"không những trong mắt có thêm một viên châu lam sắc cỡ ngón cái, giống như được khảm vào trong đó","chuong":1690,"co_so":"Mắt có châu lam khảm, không phải mắt trắng; giữ màu mắt lam (mong), đổi kiểu nhìn","sua":{"nhin":"sac"}},
+ {"muc":"QT6 áo trắng, mỹ mạo","ket_luan":"khop","trich":"hoá thành một mỹ mạo nữ tử tư thế oai hùng","chuong":1594,"co_so":"mai=bang hợp mặt vô cảm, nữ trưởng thành; có thể xem lại mai","sua":{}},
+ {"muc":"QT8 nét mặt","ket_luan":"khop","trich":"Khuôn mặt Oa oa nguyên bản vốn vô cảm dị thường","chuong":1594,"co_so":"miệng mím hợp","sua":{}}],
+ "can_chot":[]}
+]

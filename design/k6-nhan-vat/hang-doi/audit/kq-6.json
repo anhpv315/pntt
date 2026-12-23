@@ -1,0 +1,30 @@
+[
+{"ten":"Kim Hoa lão tổ","co_ban":{"gioi":"nam","tuoi":"không rõ tuổi, đại hán","tam_voc":"đại hán to lớn","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"khop","trich":"một gã đại hán đầu bóng lưỡng.","chuong":1117,"co_so":"đầu trọc nên tóc sẫm không còn ý nghĩa; khai báo đã tran=True (sau _sua tran=False không còn hiệu lực tóc vì cờ chỉ do tên 'lão tổ')","sua":{}},
+ {"muc":"QT5 nanh","ket_luan":"khop","trich":"Người này thần tình dữ tợn, toàn thân kim quang sáng giới, vận trường bào mà trường bào này giống như được làm ra từ vàng ròng.","chuong":1117,"co_so":"truyện không tả nanh; _sua đã đổi mieng='meo'","sua":{}},
+ {"muc":"QT4 kim quang","ket_luan":"lech","trich":"toàn thân kim quang sáng giới","chuong":1117,"co_so":"truyện có tả kim quang nên 'tu_them' ghi 'không bịa quang' là chưa đúng; tuỳ user có muốn vẽ không","sua":{"phu":["quang_vang"]}}],
+ "can_chot":[{"chi_tiet":"Kim quang toàn thân","thong_tin":"toàn thân kim quang sáng giới (ch. 1117)","muc_tin":"truyện","goi_y":"thêm quang vàng nhạt nếu có phu tương ứng","co_so":"QT0 ưu tiên chi tiết đã tả; tên phu 'quang_vang' chỉ là giả định, cần kiểm có thật"}]},
+{"ten":"Thuyên nhi","co_ban":{"gioi":"nữ","tuoi":"thiếu nữ, nhỏ tuổi nhất trong tứ nữ, chưa phải trẻ con","tam_voc":"không tả","khop_khai_bao":false},
+ "chi_tiet":[
+ {"muc":"QT7 mặt trẻ con","ket_luan":"suy_doan","trich":"Thuyên nhi chỉ là tuổi nhỏ thích đùa giỡn","chuong":1212,"co_so":"truyện gọi 'Hồng Sam thiếu nữ nhỏ tuổi nhất', ch.1215 'nàng cũng nhỏ tuổi'; thiếu nữ không phải trẻ con (QT7), nhưng vẫn trẻ nhất nên giữ dáng nhỏ co .88, đổi mặt sang thiếu nữ","sua":{"mai":"giua","nhin":"nu"}}],
+ "can_chot":[{"chi_tiet":"Tuổi thật (trẻ con hay thiếu nữ 14-16)","thong_tin":"nhỏ tuổi nhất, thích đùa (ch. 1212, 1215)","muc_tin":"mơ hồ","goi_y":"thiếu nữ ~15, mai giua nhin nu","co_so":"QT18 bước 1; không có con số tuổi"}]},
+{"ten":"Hoàng Thạch Công","co_ban":{"gioi":"nam","tuoi":"lão ông","tam_voc":"thân nhỏ (vóc dáng tương đối, Linh tộc)","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 nanh / mắt dữ","ket_luan":"lech","trich":"cùng lúc hiện ra một lão ông vóc dáng tương đối, trong tay nắm một bạch sắc thạch quải, sắc mặt lạnh lùng dò xét nữ tử.","chuong":1241,"co_so":"không có nanh hay mắt trắng cho ông (nanh chỉ tả cho viên hầu, ch.1235); là Linh tộc không phải yêu/ma; tính nóng nảy chỉ cần mày rậm, miệng méo","sua":{"mieng":"meo","nhin":"sac"}},
+ {"muc":"QT6 râu tóc","ket_luan":"suy_doan","trich":"","chuong":1241,"co_so":"truyện không tả; lão ông nên tóc xám là hợp lý, hệ Thổ (QT18 bước 1 và 3)","sua":{}}],
+ "can_chot":[]},
+{"ten":"Mộc Thụy","co_ban":{"gioi":"nam","tuoi":"không tả","tam_voc":"cao lớn","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"lech","trich":"toàn bộ da thịt có màu xanh biếc, ngũ quan tương đồng trừ hai mắt màu tím","chuong":1310,"co_so":"truyện tả mắt tím, có đồng tử màu; nhin='trang' (mắt trắng dã) là sai; giữ mong tím","sua":{"nhin":"sac"}},
+ {"muc":"QT8 mặt","ket_luan":"khop","trich":"Tên Mộc Tộc cao lớn không chút biểu tình lên tiếng","chuong":1310,"co_so":"miệng mím khớp","sua":{}},
+ {"muc":"QT6 tóc/màu dây","ket_luan":"khop","trich":"Tên Mộc Tộc cao lớn tại dây lưng của hắn ngoài màu cam còn có một đường chỉ màu bạc.","chuong":1310,"co_so":"da xanh biếc, đai cam đã khớp; tóc không tả nên là suy đoán theo tộc Mộc","sua":{}}],
+ "can_chot":[]},
+{"ten":"Kim Soa","co_ban":{"gioi":"nam","tuoi":"không tả, tu sĩ Đại Thừa","tam_voc":"lực lưỡng","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"khop","trich":"hai mắt thì chói rực một màu bạc, có điều hình như không có đồng tử, nhìn qua rất kì quặc.","chuong":2208,"co_so":"truyện tả rõ mắt bạc không đồng tử, nên nhin='trang' hợp lệ","sua":{}},
+ {"muc":"QT5 răng/miệng","ket_luan":"khop","trich":"Nam tử trọc đầu ngoác cái miệng rộng ra, để lộ hàm răng trắng như tuyết","chuong":2208,"co_so":"không nanh; mieng mim chưa khớp lắm với miệng rộng cười nhưng chấp nhận được","sua":{}},
+ {"muc":"QT4 linh văn","ket_luan":"khop","trich":"trên mặt và cánh tay lại xăm muôn linh văn màu đỏ thẫm","chuong":2208,"co_so":"truyện tả đỏ thẫm; cần kiểm màu phu linh_van khi render","sua":{}},
+ {"muc":"QT6 đầu trọc","ket_luan":"khop","trich":"Một người trong đó đầu trọc sáng bóng, tóc chỉ mới nhú mầm","chuong":2208,"co_so":"đầu trọc khớp","sua":{}}],
+ "can_chot":[]}
+]

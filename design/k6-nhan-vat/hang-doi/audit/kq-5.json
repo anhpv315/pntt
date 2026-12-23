@@ -1,0 +1,172 @@
+[
+ {
+  "ten": "Ngân Cương Tử",
+  "co_ban": {
+   "gioi": "nam",
+   "tuoi": "tu sĩ Đại Thừa, dạng khổng lồ",
+   "tam_voc": "khổng lồ cao mười trượng",
+   "khop_khai_bao": true
+  },
+  "chi_tiet": [
+   {
+    "muc": "QT0.1 tóc",
+    "ket_luan": "khop",
+    "trich": "Người khổng lồ này có đầu tóc xanh biếc bay phấp phới, miệng sư tử, mắt trâu.",
+    "chuong": 2402,
+    "co_so": "Cờ máy sai: truyện tả đúng tóc xanh biếc, khai báo #2FB09E khớp.",
+    "sua": null
+   },
+   {
+    "muc": "QT0.1 khố/ngực trần",
+    "ket_luan": "khop",
+    "trich": "Nguyên nửa thân trên của hắn để trần, ngang hông quấn bởi một tấm vảy cá màu xanh",
+    "chuong": 2402,
+    "co_so": "Khớp ngực trần, khố vảy cá xanh.",
+    "sua": null
+   },
+   {
+    "muc": "QT5 răng/mắt",
+    "ket_luan": "khop",
+    "trich": null,
+    "chuong": 2402,
+    "co_so": "nhin=trang, mieng=toe: tộc Thiên Kỵ dạng khổng lồ, miệng sư tử mắt trâu; chấp nhận, không đổi.",
+    "sua": null
+   }
+  ],
+  "can_chot": []
+ },
+ {
+  "ten": "Tiểu Hắc",
+  "co_ban": {
+   "gioi": "nam",
+   "tuoi": "trung niên/thanh niên",
+   "tam_voc": "tráng hán vạm vỡ",
+   "khop_khai_bao": true
+  },
+  "chi_tiet": [
+   {
+    "muc": "QT0.1 tóc",
+    "ket_luan": "khop",
+    "trich": "bên cạnh còn một tráng hán da ngăm đen đầy vẻ cung kính đứng chờ.",
+    "chuong": 219,
+    "co_so": "Cờ sai: 'tóc bạc trắng' là của lão giả chủ tiệm (đầu tóc bạc trắng, mặt đầy hồng quang), không phải Tiểu Hắc. Truyện không tả tóc Tiểu Hắc; tóc đen ngắn giữ là suy đoán QT18 bước 1 (tráng hán trẻ hơn lão giả).",
+    "sua": null
+   },
+   {
+    "muc": "QT18 áo/khăn",
+    "ket_luan": "suy_doan",
+    "trich": null,
+    "chuong": 219,
+    "co_so": "Áo vải nâu, khăn buộc trán: suy từ nghề thợ tiệm pháp khí, địa vị phụ việc (QT18 bước 2); giữ nguyên.",
+    "sua": null
+   }
+  ],
+  "can_chot": []
+ },
+ {
+  "ten": "Đồng Cảnh",
+  "co_ban": {
+   "gioi": "nam",
+   "tuoi": "thanh niên",
+   "tam_voc": "béo mập",
+   "khop_khai_bao": true
+  },
+  "chi_tiet": [
+   {
+    "muc": "QT0.1 áo",
+    "ket_luan": "suy_doan",
+    "trich": "Chỉ thấy một thanh niên dáng vẻ bụ bẫm, ngơ ngác đứng trước mặt vị Ngô tiên sư",
+    "chuong": 285,
+    "co_so": "Cờ sai: 'áo tím' là của cha ('trung niên nhân to béo, mặc áo tím'). Truyện không tả áo Đồng Cảnh nên áo xanh lá là suy đoán (QT18 bước 2: gia đình khá giả). Suy theo cha (cha con, ch.285) có thể dùng tông tím nhưng sẽ trùng cha; giữ xanh lá, không sửa.",
+    "sua": null
+   },
+   {
+    "muc": "QT6/QT7 vóc",
+    "ket_luan": "khop",
+    "trich": "Như vậy là càng thấy thanh niên béo mập “Đồng cảnh” kia là quý hiếm",
+    "chuong": 286,
+    "co_so": "Béo mập, thanh niên: khớp vai rộng, co thấp.",
+    "sua": null
+   }
+  ],
+  "can_chot": []
+ },
+ {
+  "ten": "Huyết Thị",
+  "co_ban": {
+   "gioi": "nam",
+   "tuoi": "trung niên",
+   "tam_voc": "đại hán to lớn cường tráng",
+   "khop_khai_bao": true
+  },
+  "chi_tiet": [
+   {
+    "muc": "QT0.1 đầu/mày/áo",
+    "ket_luan": "khop",
+    "trich": "một gã đại hán to lớn cường tráng, đầu bóng lưỡng, không có lông mày... Hắn cũng mặc trang phục màu đỏ máu",
+    "chuong": 302,
+    "co_so": "Khớp đầu trọc, không mày, đồ đỏ máu.",
+    "sua": null
+   },
+   {
+    "muc": "QT5 mắt trắng",
+    "ket_luan": "lech",
+    "trich": "Đại hán đầu bóng lưỡng thấy vậy, hai mắt và toàn thân bắn ra hào quang màu đỏ quái dị",
+    "chuong": 303,
+    "co_so": "Truyện không tả mắt trắng dã; ma tu người Hắc Sát giáo, 'giương mắt... tràn ngập sát khí' → mắt sắc.",
+    "sua": {
+     "nhin": "sac"
+    }
+   },
+   {
+    "muc": "QT5 nanh",
+    "ket_luan": "lech",
+    "trich": "lộ vẻ hung sát khát máu",
+    "chuong": 302,
+    "co_so": "Không tả nanh (ch.303 chỉ 'nhe răng ra cười'); QT5: dữ tợn → mày/miệng méo, không nanh.",
+    "sua": {
+     "mieng": "meo"
+    }
+   }
+  ],
+  "can_chot": []
+ },
+ {
+  "ten": "Thiên Phong chân quân",
+  "co_ban": {
+   "gioi": "nam",
+   "tuoi": "lão giả",
+   "tam_voc": "không tả",
+   "khop_khai_bao": true
+  },
+  "chi_tiet": [
+   {
+    "muc": "DB mặt ngựa/mắt nhỏ",
+    "ket_luan": "khop",
+    "trich": "Người lên tiếng chính là Thiên Phong đạo quân, một lão giả mặt ngựa màu ngăm đen với đôi mắt rất nhỏ.",
+    "chuong": 884,
+    "co_so": "Xác nhận ở ch.884 (nguồn cũ ghi c.881 không thấy là do lệch chương): mặt ngựa, da ngăm, mắt nhỏ khớp.",
+    "sua": null
+   },
+   {
+    "muc": "QT6 tóc",
+    "ket_luan": "suy_doan",
+    "trich": "một lão giả mặt ngựa màu ngăm đen",
+    "chuong": 884,
+    "co_so": "Truyện gọi lão giả, không tả màu tóc; Nguyên Anh lão tu → tóc hoa râm theo QT6 (QT18 bước 1). Tóc sẫm #3A3236 nên đổi.",
+    "sua": {
+     "toc": "#A9A8A4"
+    }
+   },
+   {
+    "muc": "QT5 miệng",
+    "ket_luan": "suy_doan",
+    "trich": null,
+    "chuong": 884,
+    "co_so": "Gọi 'Phương Tiêm sơn song ma / nhị yêu' (ch.874, 883) nhưng truyện không tả nanh; giữ mieng=meo, không đổi.",
+    "sua": null
+   }
+  ],
+  "can_chot": []
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "ten": "Trữ hiền chất",
+  "bang": 25,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2E2A30"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Trữ hiền chất', 'nho sinh áo bào trắng, khăn nho', DA, '#2E2A30', '#F4F2EA', '#B9C2D2', '#5E6C86', sau='vai', mai='giua', cai='khan_nho', tram='#5E6C86', nhin='thuong', mieng='cuoi', co_ao='cheo', lot='vien'),"
+  ],
+  "sua_sau": [],
+  "nguon": "nho sinh áo bào trắng, đối thoại ung dung với lão giả (1160)",
+  "chuong": [
+   1160
+  ],
+  "tu_them": "DB đúng với chương 1160 (chỉ tả áo bào trắng nho sinh). Tóc, tuổi, khăn nho là suy đoán; gọi \"hiền chất\" nên trẻ hơn lão giả đối thoại. Chọn trang phục tách khỏi Thanh Dịch cư sĩ (áo vàng).",
+  "ta_ve": "nho sinh áo bào trắng, khăn nho",
+  "quan_he_da_ve": [],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Thủy Mị",
+  "bang": 26,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT4",
+    "có quang #BFE6F2 mà nguồn không tả hào quang/khí"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Thủy Mị', 'Thủy Linh Tộc, thủy nhân óng ánh xanh trong, vô cảm', '#CDEBF3', '#7FC4DE', '#8FD0E6', '#E4F6FB', '#4F93B5', sau='vai', dinh='khong', mai='giua', cai='khong', nhin='hien', may='khong', mieng='mim', mong='#2F8FC0', co_ao='tron', quang='#BFE6F2', phu=['quang']),"
+  ],
+  "sua_sau": [],
+  "nguon": "Thủy Linh Tộc, thủy nhân óng ánh, không rõ nam nữ, âm lệ điềm tĩnh (1237)",
+  "chuong": [
+   1237
+  ],
+  "tu_them": "Truyện chỉ tả \"thủy nhân óng ánh, không nhìn ra nam hay nữ\", dùng M trung tính; da/tóc/áo xanh nước nhạt, không râu, tóc xoã ngắn là suy đoán. Là thủ lĩnh nhóm Ngũ Hành Linh Tộc đuổi bắt tên phản nghịch (1238), nên chỉ thêm quang nước nhẹ (tả \"óng ánh\", \"thủy quang\").",
+  "ta_ve": "Thủy Linh Tộc, thủy nhân óng ánh xanh trong, vô cảm",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Thủy Linh Tộc (thành viên)"
+  ]
+ },
+ {
+  "ten": "Hoa tiên tử (Thiên Hồ)",
+  "bang": 28,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #6A2E36"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "F('Hoa tiên tử (Thiên Hồ)', 'yêu nữ Thiên Hồ, kiều diễm, khoác lụa trắng mỏng', '#FEEFE8', '#6A2E36', '#F7EEEA', '#E8C8CC', '#B87A86', ho=True, sau='vai', dinh='cao', cai='no', tram='#E6B8C0', mai='bay', nhin='nu_sac', mong='#B04A66', may='lieu', mieng='son', moi='#C42E4E', co_ao='ngang', ngoai='lua', ao2='#FFFFFF'),"
+  ],
+  "sua_sau": [],
+  "nguon": "yêu nữ Thiên Hồ, kiều diễm, mị lực kinh người, khoác lụa trắng mỏng, thông Vạn Huyễn Huyền thuật (giả làm thị thiếp của một lão đạo), từng thoát khỏi tộc, tai tiếng hút chân dương (1725–1726)",
+  "chuong": [
+   1725,
+   1726
+  ],
+  "tu_them": "KHÔNG phải Hoa Tây tiên tử: Hoa Tây là đạo lữ của Vô Cấu lão tổ (chương 2341+, đã vẽ), còn đây là Thiên Hồ tộc ở Nghênh Tiên cung, truyện không nối hai người. Để an toàn đặt tên \"(Thiên Hồ)\" và tách kiểu: tóc nâu đỏ búi cao cài hoa nhỏ (`cai='no'`) thay vì song+hoa hồng của Hoa Tây; lụa trắng dùng `ngoai='lua'`, áo trong trắng ngà. Nếu user xác nhận cùng người thì bỏ phiếu này.",
+  "ta_ve": "yêu nữ Thiên Hồ, kiều diễm, khoác lụa trắng mỏng",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Vạn Cốt chân nhân (đồng minh)",
+   "Thiên Hồ nhất tộc (thành viên)",
+   "Thiên Hồ Vương (kẻ thù)"
+  ]
+ },
+ {
+  "ten": "Việt Liên Thiên",
+  "bang": 30,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #3A2A2C"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Việt Liên Thiên', 'lão ma mặt ngăm đen, trán nhăn sâu', '#9A7458', '#3A2A2C', '#7A2230', '#C9A24A', '#3E1218', sau='khong', dinh='cao', cai='tram', tram='#C9A24A', mai='nguoc', rau=True, rau_kieu='ngan', nhin='sac', mong='#C0343A', may='ram', mieng='meo', gia=2, co_ao='dung'),"
+  ],
+  "sua_sau": [],
+  "nguon": "ma nhân già nua mặt ngăm đen, trán nhăn sâu, trưởng lão Huyết Nha thành, chủ trì đấu giá (2024)",
+  "chuong": [
+   2024
+  ],
+  "tu_them": "Truyện có già nua, mặt ngăm đen, nếp nhăn trán, Ma tộc Luyện Hư, trưởng lão Huyết Nha thành. Áo đỏ sẫm, tóc búi cao, râu dê ngắn là suy đoán.",
+  "ta_ve": "lão ma mặt ngăm đen, trán nhăn sâu",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Huyết Nha thành (thành viên)"
+  ]
+ },
+ {
+  "ten": "Thạch Định",
+  "bang": 30,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=mim nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Thạch Định', 'da ngăm, tóc bù xù, giáp xám bạc, linh văn đỏ, mắt bạc', '#9A7456', '#2A2426', '#7C8086', '#B84A44', '#4A4E55', vai=(1.22, 1.2), sau='xu', mai='xu', may='ram', nhin='trang', mong='#D6DCE4', mieng='mim', ngoai='giap', ao2='#A9ADB4', phu=['linh_van']),"
+  ],
+  "sua_sau": [],
+  "nguon": "c.2208: nam nhân lực lưỡng da ngăm đen, chiến giáp xám bạc, xăm linh văn đỏ thẫm, mắt bạc không đồng tử, tóc bù xù, vòng vàng nặng ở hai cánh tay; điềm nhiên ít nói (DB chỉ có tóc và vòng vàng; da, giáp, mắt lấy từ chương gốc)",
+  "chuong": [
+   2208
+  ],
+  "tu_them": "Bạch Quang giới (dị giới). Đi cặp với Kim Soa (đầu trọc), chỉ vẽ riêng Thạch Định. Thiếu bộ phận vòng vàng tay nên bỏ; dấu: tóc bù xù, linh văn đỏ, mắt trắng bạc.",
+  "ta_ve": "da ngăm, tóc bù xù, giáp xám bạc, linh văn đỏ, mắt bạc",
+  "quan_he_da_ve": [
+   {
+    "ten": "Kim Soa",
+    "id": "c00609",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Kim Soa",
+    "khai": {
+     "da": "#A9825E",
+     "toc": "#3A2A22",
+     "ao": "#8E949C",
+     "vien": "#C8CDD3",
+     "mai": "troc",
+     "nhin": "trang",
+     "mieng": "mim",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1.14,
+      1.1
+     ],
+     "phu": [
+      "linh_van"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ }
+]

@@ -39,10 +39,10 @@ Chạy cả quy trình trên lượt L5 (44 người): đo số cờ, chất lư
 🔴 trước (sai giới/tuổi/tầm vóc → cặp giống không quan hệ → chi tiết tả bị lệch), rồi 🟠, cuối cùng ⚪ (máy sửa được, không cần agent).
 
 ## Checklist
-- [ ] P0 viết `kiem_ve.py`, chạy trên cả bộ, báo số cờ theo mức
-- [ ] P1 chạy thử L5, user xem
-- [ ] P2–P3 các lượt 🔴
-- [ ] P2–P3 các lượt 🟠
-- [ ] Sửa ⚪ bằng máy
-- [ ] P4 user chốt bảng `can-chot.md`, áp dụng
-- [ ] Ghi log, đóng audit
+- [x] P0 viết `kiem_ve.py`, chạy trên cả bộ, báo số cờ theo mức
+- [x] P1 chạy thử L5: bỏ qua, user chốt chạy tự động cả bộ (2026-12-23)
+- [x] P2–P3 các lượt 🔴
+- [x] P2–P3 các lượt 🟠 (40 người, 8 worker; thêm lọc QT5 lần 2, râu QT6)
+- [ ] Sửa ⚪: còn 86 cặp giống 6–8 chưa xem hết bằng mắt (đã soi 10 cặp thấp nhất)
+- [ ] P4 user chốt bảng `can-chot.md` (11 dòng), áp dụng
+- [x] Ghi log đợt 1 (báo cáo `hang-doi/audit/bao-cao.md`)

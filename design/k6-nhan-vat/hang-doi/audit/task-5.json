@@ -1,0 +1,218 @@
+[
+ {
+  "ten": "Ngân Cương Tử",
+  "bang": 12,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "tóc truyện tả thanh mà khai báo toc=#2FB09E"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Ngân Cương Tử', 'cự nhân bạc tộc Thiên Kỵ, tóc xanh biếc, ngực trần, khố vảy cá', '#C9D2DA', '#2FB09E', '#2F8F86', '#9FD8D0', '#2A6F6A', vai=(1.22, 1.22), tran=True, sau='xu', mai='xu', nhin='trang', mong='#E8D070', may='ram', mieng='toe', co_ao='ho'),"
+  ],
+  "sua_sau": [],
+  "nguon": "tu sĩ Đại Thừa tộc Thiên Kỵ, giọng oang oang, sảng khoái (2402); khi biến thân (Tạo Hoá Thân): người khổng lồ màu bạc cao mười trượng, tóc xanh biếc bay, miệng sư tử mắt trâu, nửa thân trên trần, quấn tấm vảy cá xanh ngang hông, cơ bắp như đúc bằng bạc (2402, 2412). DB \"miệng hổ\" → chương gốc là \"miệng sư tử\"; dạng thường không tả → vẽ dạng khổng lồ bạc.",
+  "chuong": [
+   2402,
+   2412
+  ],
+  "tu_them": "",
+  "ta_ve": "cự nhân bạc tộc Thiên Kỵ, tóc xanh biếc, ngực trần, khố vảy cá",
+  "quan_he_da_ve": [],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Tiểu Hắc",
+  "bang": 14,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "tóc truyện tả bac mà khai báo toc=#1E1B1A"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Tiểu Hắc', 'tráng hán da ngăm, thợ tiệm pháp khí, áo vải nâu', '#8A6248', '#1E1B1A', '#7A6A58', '#B8A890', '#4A3E32', vai=(1.2, 1.12), sau='khong', mai='ngan', cai='khan_dau', tram='#6A5A48', nhin='ti', may='ram', mieng='mim', co_ao='tron'),"
+  ],
+  "sua_sau": [],
+  "nguon": "tráng hán da ngăm đen, cung kính đứng cạnh lão giả tóc bạc trong tiệm pháp khí (0219); DB đúng, tên lấy từ lời lão giả",
+  "chuong": [
+   219
+  ],
+  "tu_them": "áo vải nâu xám, khăn buộc trán, tóc ngắn đen là SUY ĐOÁN (thợ tiệm luyện khí); chỉ tả da ngăm và vạm vỡ.",
+  "ta_ve": "tráng hán da ngăm, thợ tiệm pháp khí, áo vải nâu",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Đồng Cảnh",
+  "bang": 14,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "áo truyện tả tim mà khai báo ao=#8FB07A vien=#E2EDD4"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Đồng Cảnh', 'thanh niên béo mập ham ăn, mặt phính, áo vải xanh lá', '#F6D8BC', '#2A2220', '#8FB07A', '#E2EDD4', '#587A48', co=.94, vai=(1.22, 1.1), dinh='bui', cai='tram', tram='#587A48', mai='nguoc', nhin='ti', may='xuoi', mieng='cuoi', co_ao='tron'),"
+  ],
+  "sua_sau": [],
+  "nguon": "thanh niên bụ bẫm, béo mập, ham ăn lười nhác, được Ngô tiên sư xác nhận có tiên duyên, cha to béo áo tím (0285-0286)",
+  "chuong": [
+   285,
+   286
+  ],
+  "tu_them": "áo vải xanh lá nhạt (thường dân khá giả), tóc búi đơn giản là SUY ĐOÁN; béo thể hiện bằng vai rộng và co thấp.",
+  "ta_ve": "thanh niên béo mập ham ăn, mặt phính, áo vải xanh lá",
+  "quan_he_da_ve": [
+   {
+    "ten": "Ngô tiên sư",
+    "id": "c00390",
+    "rel": "sư phụ",
+    "nhom": "su",
+    "da_ve": "Ngô tiên sư",
+    "khai": {
+     "da": "#F4CFB0",
+     "toc": "#E6E8EA",
+     "ao": "#8A8E94",
+     "vien": "#D6D8DA",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "mim",
+     "rau": true,
+     "gia": 1,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Huyết Thị",
+  "bang": 15,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=nanh nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Huyết Thị', 'đại hán đầu bóng không mày, Hắc Sát giáo, đồ đỏ máu', '#C98E6E', '#C98E6E', '#9A1A22', '#4A0D13', '#3A1014', vai=(1.22, 1.15), sau='khong', mai='troc', cai='khong', nhin='trang', may='khong', mieng='nanh', co_ao='ho'),"
+  ],
+  "sua_sau": [],
+  "nguon": "đại hán to lớn cường tráng, đầu bóng lưỡng, không lông mày, mặc đồ đỏ máu, Trúc Cơ, hung sát khát máu, người Hắc Sát giáo bị Hàn Lập bắt (0302-0304)",
+  "chuong": [
+   302,
+   304
+  ],
+  "tu_them": "mặt dữ, miệng nanh nhẹ là SUY ĐOÁN từ \"hung sát\"; không thêm huyết khí (truyện không tả).",
+  "ta_ve": "đại hán đầu bóng không mày, Hắc Sát giáo, đồ đỏ máu",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Hắc Sát giáo (thành viên)"
+  ]
+ },
+ {
+  "ten": "Thiên Phong chân quân",
+  "bang": 15,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #3A3236"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Thiên Phong chân quân', 'Nguyên Anh Phương Tiêm sơn, mặt ngựa ngăm đen, mắt nhỏ gian xảo', '#A8805C', '#3A3236', '#4A4248', '#8C8590', '#2A2428', dinh='nho', mai='nguoc', nhin='ti', may='xuoi', mieng='meo', gia=1),"
+  ],
+  "sua_sau": [],
+  "nguon": "c.874: đạo hữu Phương Tiêm sơn, dạy cách giấu nguyên thần; c.879–883: ẩn trong cụ phong, tham Thiên Thi châu, bạn lão ma, Nguyên Anh; DB: mặt ngựa ngăm đen, mắt nhỏ (c.881 không thấy câu này, chỉ DB có)",
+  "chuong": [
+   874,
+   879,
+   881,
+   883
+  ],
+  "tu_them": "suy đoán phe ma/tà nên áo xám đen, tóc bạc nhẹ vì Nguyên Anh lão tu; không râu vì truyện không tả.",
+  "ta_ve": "Nguyên Anh Phương Tiêm sơn, mặt ngựa ngăm đen, mắt nhỏ gian xảo",
+  "quan_he_da_ve": [
+   {
+    "ten": "đại vương (thi vương nam)",
+    "id": "c00206",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Huyễn vương",
+    "khai": {
+     "da": "#DCDDE0",
+     "toc": "#4B2F5E",
+     "ao": "#3A3148",
+     "vien": "#C9A24A",
+     "mai": "nguoc",
+     "nhin": "trang",
+     "mieng": "nanh",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "vuot"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "kẻ thanh âm chói tai (đồng minh)",
+   "Cuồng Sa thượng nhân (đồng minh)"
+  ]
+ }
+]

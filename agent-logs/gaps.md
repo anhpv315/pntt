@@ -166,6 +166,7 @@
 
 ### G-117 ⚪ 🔓 Skill pntt-ve: công cụ thiếu trên máy
 - `render.sh` gọi `google-chrome` (máy chỉ có Google Chrome.app) và không có quyền chạy; `giong.py` cần numpy, pillow (venv dự án không có). Phiên 2026-12-23 chạy tạm qua scratchpad. User đang sửa skill.
+- 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
 ## Đã đóng

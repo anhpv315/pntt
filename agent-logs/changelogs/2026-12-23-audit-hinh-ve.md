@@ -18,3 +18,9 @@ Dựng quy trình rà soát 585 nhân vật chibi đã vẽ, theo góp ý của 
 - Skill mới `.claude/skills/pntt-ve-audit/` (SKILL.md: quy trình; quy-tac.md: chuyển từ `design/k6-nhan-vat/quy-tac-audit.md`, thêm mục 0, 9b, 18–20).
 - `design/k6-nhan-vat/ke-hoach-audit.md`: các pha P0–P5 (kiem_ve.py gắn cờ 🔴/🟠/⚪ kèm quan hệ từ DB `relations` → chạy thử L5 → agent rà nguồn + kiểm chéo → sửa, kiểm lại → bảng chờ chốt → checkpoint mỗi lượt).
 - `pntt-ve` SKILL.md: nhắc chạy audit sau mỗi lượt lớn.
+
+## Đợt 1 chạy tự động (cả bộ 585 người)
+- Công cụ: `design/k6-nhan-vat/hang-doi/kiem_ve.py` (cờ QT0.1 màu áo/tóc đã tả, QT4, QT5, QT6, QT7, QT9 giống kèm quan hệ DB, QT18.2b, QT19) → `hang-doi/audit/co.json|co.md`; danh sách báo nhầm `audit/da-ra.json`; prompt worker `audit/prompt.md`.
+- Phát hiện: lần 1 có 166 người bị cờ (🔴 5, 🟠 36). Worker xác nhận 22 cờ là báo nhầm, phần lớn do câu tả trong DB/nguồn là của người khác cùng cảnh. Regex "yêu/ma" khớp cả tên người khác trong nguồn (Thiết La lọt vì nguồn có tên "Băng Yêu"), nên đã lọc lại lần 2, lần 3 sau khi bỏ tên người khác.
+- Quyết định tự áp dụng: thiếu nữ không vẽ mặt trẻ con (QT7); bỏ nanh/mắt trắng không có nguồn (QT5); bỏ râu tự thêm ở lượt 1–5 khi người không phải lão giả (QT6, 14 người); không sửa khung A. Các việc cần user quyết định được đưa vào `can-chot.md`, không tự áp dụng.
+- Thay đổi: sửa 44 người, render lại 16 bảng và tat-ca.png (nửa cỡ). Kết quả cuối: 0 cờ 🔴/🟠, cặp giống thấp nhất 6.1.

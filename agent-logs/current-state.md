@@ -5,17 +5,19 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: Audit hình vẽ 585 nhân vật chibi (skill pntt-ve-audit)
-state: PAUSED
-stopped_at: Đã tạo skill pntt-ve-audit và kế hoạch design/k6-nhan-vat/ke-hoach-audit.md; chưa viết kiem_ve.py
-next: User chốt chế độ tự động -> P0 viết hang-doi/kiem_ve.py, chạy cả bộ -> P1 chạy thử L5
-blocker: User chốt: chạy tự động (ghi vào skill + CLAUDE.md?), kiểm chéo chỉ kết luận 🔴, chạy thử L5
+state: IN_PROGRESS
+stopped_at: Đợt 1 xong: 0 cờ đỏ/cam, sửa 44 người, không cặp giống <6; can-chot.md 11 dòng chờ user
+next: User chốt hang-doi/can-chot.md -> áp dụng; soi mắt 86 cặp giống 6-8 (kiem_ve.py --giong)
+blocker: User chốt can-chot.md (11 dòng)
 changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-23 — Audit hình vẽ nhân vật
 - Skill .claude/skills/pntt-ve-audit/ (quy trình + quy-tac.md 20 mục); kế hoạch design/k6-nhan-vat/ke-hoach-audit.md (P0–P5).
-- Đề xuất chờ user chốt: chạy tự động đến hết (chỉ gom can-chot.md cuối), dừng nếu L5 có >10% trích sai hoặc >30% bất đồng 🔴.
-- Kiểm chéo: chỉ kết luận làm đổi chi tiết 🔴 (giới, tuổi, tầm vóc, màu đã tả) giao agent thứ 2.
+- User chốt chạy tự động cả bộ (bỏ P1 chạy thử L5). Đợt 1 xong: `hang-doi/kiem_ve.py --giong` gom cờ; 8 worker Sonnet rà chương gốc 40 người; sửa 44 người (cuối bang_them.py, mục `# ---- audit 2026-12-23`).
+- Kết quả: 0 cờ 🔴/🟠, không cặp giống < 6; báo nhầm đã rà ghi `hang-doi/audit/da-ra.json` (kiem_ve bỏ qua). Báo cáo `hang-doi/audit/bao-cao.md`.
+- Chờ user: `hang-doi/can-chot.md` 11 dòng (Huyền Cốt lửa lam, Kim Hoa kim quang, Mặc Thải Hoàn giai đoạn, Hoa tiên tử = Hoa Tây?...). Thuyên nhi đã tạm đổi mặt thiếu nữ.
+- Còn: 86 cặp giống 6–8 chưa soi hết bằng mắt. Chạy kiem_ve cần numpy/pillow (venv scratchpad) và Chrome.app trực tiếp (G-117).
 - Quan hệ lấy từ DB relations: vừa xét cặp giống (QT9b), vừa làm cơ sở suy đoán (QT18.2b).
 - Việc vẽ còn dở: mẫu bóng thu-bong.png chờ user duyệt; user rà bảng 13-31.
 

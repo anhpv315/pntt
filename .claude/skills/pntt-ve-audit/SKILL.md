@@ -23,7 +23,8 @@ Xác định người cần rà: một lượt (`hang-doi/phieu-L<N>-*.md`), m�
 ### 2. Kiểm máy (lọc cờ trước, AI chỉ xem người bị cờ)
 - Na ná: render `tat-ca.svg` → `python3 -B design/k6-nhan-vat/hang-doi/giong_bang.py` (đo **cả bộ**). Cặp < 6 phải xử lý; 6–8 xem mắt.
 - Các cờ khai báo trong `quy-tac.md`: mặt trẻ con (`mai='bang'` + mắt to), `mieng='nanh'`/`nhin='trang'`, `quang`/`khoi`/`phu` không có nguồn, tên có "lão/tổ/bà" mà tóc đen, số lá `la_ky` ≠ số người.
-- Chưa có script gom các cờ này (`kiem_ve.py`): khi chưa viết thì lọc bằng grep trên khai báo và ghi chú trong báo cáo.
+- Gom cờ: `python3 -B design/k6-nhan-vat/hang-doi/kiem_ve.py --giong` → `hang-doi/audit/co.json`, `co.md` (cần numpy, pillow: venv riêng nếu python hệ thống thiếu; `--giong` đọc bang-*.png nên render trước). Cờ đã rà là báo nhầm ghi vào `hang-doi/audit/da-ra.json` (`"<tên>|<QT>": lý do`) để lần sau bỏ qua.
+- Worker rà nguồn: prompt mẫu `hang-doi/audit/prompt.md` (task-N.json → kq-N.json); báo cáo đợt 2026-12-23 ở `hang-doi/audit/bao-cao.md`.
 
 ### 3. Rà từng người bị cờ
 Mỗi người theo đúng thứ tự:

@@ -440,3 +440,58 @@ _sua('Lao Ai', sau='duoi')
 _sua('Giản Phi Thiên', cai='quan', tram='#5E6A78', dinh='bui')
 _sua('Tiểu Thanh', dinh='tron')
 _sua('Linh Chích', rau=None)  # râu đỏ cùng màu tóc lửa trông như vệt máu; truyện không tả râu
+# ---- audit 2026-12-23 (skill pntt-ve-audit, báo cáo hang-doi/audit/bao-cao.md)
+_sua('Lãnh', ao='#A88A5A', vien='#EFE4CC', sau='duoi_thap')  # QT9 giống Vương Tử Lăng 6.0: đạo bào vàng đất (màu áo là suy đoán), tóc tết thấp
+# QT7 thiếu nữ/người lớn không vẽ mặt trẻ con
+_sua('Kim Duyệt', mai='giua', nhin='nu')  # đại trưởng lão Thiên Bằng, dáng thiếu nữ (ch. 1777)
+_sua('Diệp Dĩnh', mai='giua', nhin='nu')  # 16-17 tuổi (ch. 1292)
+_sua('Ngao Thanh', mai='giua', nhin='nu', dinh='nho')  # khô gầy thấp bé, không tả trẻ nhỏ (ch. 1374); bỏ ba chỏm trẻ con
+_sua('Thuyên nhi', mai='giua', nhin='nu')  # "thiếu nữ nhỏ tuổi nhất" (ch. 1212, 1215); tuổi thật chờ chốt
+# QT5 mắt trắng / nanh không có nguồn
+_sua('Chỉ Thủy', nhin='sac')  # ch. 2005
+_sua('Bích Ảnh', nhin='sac')  # mắt đục ngầu (ch. 2330)
+_sua('Huyết Nhiên', nhin='sac')  # ch. 2259
+_sua('Hắc Lân', nhin='sac', mieng='mim')  # ch. 2259; chủng tộc chờ chốt
+_sua('Oa oa', nhin='sac')  # mắt khảm châu lam (ch. 1690), giữ màu mắt
+_sua('Chi tiên', nhin='sac')  # mắt ánh bạc, linh thảo hoá linh (ch. 1598)
+_sua('Vô Cấu lão tổ', nhin='sac')  # đại hán da ngăm thật thà (ch. 2341)
+_sua('Huyết Thị', nhin='sac', mong='#E0353A', mieng='meo')  # hai mắt bắn hào quang đỏ (ch. 303), không tả nanh
+_sua('Hoàng Thạch Công', nhin='sac', mieng='meo')  # ch. 1241
+_sua('Mộc Thụy', nhin='sac')  # da xanh biếc, mắt tím (ch. 1310)
+# QT4 quang/khói không có nguồn
+_sua('Mã Lương', phu=[])  # hào quang vàng là của tấm phù (ch. 2412)
+_sua('Thủy Mị', phu=[])  # chỉ tả "óng ánh" (ch. 1237)
+_sua('Mộc Linh Anh', phu=['tay_kim'])  # không tả khói (ch. 1133)
+# QT6 lão giả không tả tóc -> hoa râm
+_sua('Thiên Phong chân quân', toc=HOARAM)  # lão giả mặt ngựa ngăm đen (ch. 884)
+_sua('Chiêu Tiều', toc=HOARAM, tram=HOARAM)  # lão giả vuốt chòm râu (ch. 554)
+_sua('Việt Liên Thiên', toc=HOARAM)  # ma nhân già nua (ch. 2024)
+_sua('Mộc Thụy', cai='khong')  # đầu trọc, trâm lơ lửng trên đầu (QT13)
+_sua('Thiên Phong chân quân', sau='duoi_thap', dinh='bui')  # QT9 tách Vi lão (cùng lão, tóc hoa râm) bằng kiểu tóc
+_sua('Vương Tuyệt Sở', sau='duoi_thap')  # QT9 giống Hiên Cửu Linh 6.2 / Liệt hỏa lão quái 6.3
+# QT6 râu tự thêm (truyện không tả râu, không phải lão giả) -> bỏ
+_sua('Vương Thiên Cổ', rau=None)
+_sua('Hoàng Nguyên Tử', rau=None)
+_sua('Tần tiên sư', rau=None)
+_sua('Ngô Minh Thụy', rau=None)
+_sua('Hắc Hùng', rau=None)
+_sua('Hác Viễn Thiên', rau=None)
+_sua('Vương Thiết Thương', rau=None)
+_sua('Cam Trì', rau=None)
+_sua('Lý Trung Khiêm', rau=None)
+_sua('Triệu Thống lĩnh', rau=None)
+_sua('Phạm bàn tử', rau=None)
+_sua('Điền Hưng', rau=None)
+_sua('Thiết thống lĩnh', rau=None)
+_sua('Vạn Phong', rau=None)
+# QT5 (lọc lần 2, regex chặt hơn): người, dị tộc không tả nanh/mắt trắng
+_sua('Càn lão ma', nhin='sac')  # ma tu nhân tộc, mặt bị bụi khí che (ch. 964), không tả mắt
+_sua('Ngân Cương Tử', nhin='sac', mieng='cuoi')  # giọng oang oang sảng khoái (ch. 2402), không tả mắt trắng
+_sua('Ác Hỏa đầu đà', nhin='sac', mieng='meo')  # "thần tình dữ tợn" (ch. 924) -> mắt sắc, miệng méo (QT5)
+_sua('Hắc Hùng', mieng='meo')  # phàm nhân, không tả nanh (ch. 99-100)
+_sua('Vương quản gia', nhin='sac')  # mặt lạnh như băng (ch. 866)
+_sua('Ô Ích', mieng='meo')  # mắt trợn trừng hung bạo (ch. 909), không tả nanh
+_sua('Khôn Vô Cực', nhin='sac')  # ma đạo nhân tộc (ch. 921), không tả mắt
+_sua('Lãnh Hàn', nhin='sac', mieng='meo')  # Giác Xi tộc, chỉ tả vảy + sừng, bưu hãn (ch. 1659)
+_sua('Lãnh Hàn', phu=['giac_ngan', 'vay'])  # QT0.1 truyện tả ĐÔI sừng lam cong (ch. 1659); sung_cong chỉ có 1 sừng
+_sua('Thiết La', nhin='sac', mieng='meo')  # tà tu nhân tộc cuồng bạo (ch. 307, 314), không tả nanh/mắt trắng (lọt lần 1 vì nguồn nhắc tên Băng Yêu)

@@ -1,0 +1,27 @@
+[
+{"ten":"Huyền Cốt","co_ban":{"gioi":"nam","tuoi":"thân xác thiếu niên, hồn lão ma trên 1000 tuổi","tam_voc":"cao (tán Nguyên Anh, tu Huyền Hồn thân)","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"suy_doan","trich":"Thiếu niên cúi đầu nhìn, khôi phục lại thái độ bình thường, lãnh đạm nói.","chuong":421,"co_so":"Cờ 'lão' là dương tính giả: truyện tả thân xác thiếu niên (ch.421), không có câu tả màu tóc; tóc sẫm hợp thân thiếu niên, giữ nguyên (QT18 bước 1).","sua":{}},
+ {"muc":"QT4 khí/lửa","ket_luan":"khop","trich":"Thân thể của thiếu niên bất động, chỉ có huyết quang hai mắt lóe lên, nhìn chằm chằm ngọc giản.","chuong":421,"co_so":"Truyện tả hắc khí, huyết quang mắt; 'lửa lam' trong khai báo là chi tiết DB, chưa xác nhận trong ch.421-427 (xem can_chot).","sua":{}}],
+ "can_chot":[{"chi_tiet":"Lửa lam quanh người","thong_tin":"ch.421 chỉ thấy hắc khí, lục mang, huyết quang mắt; không thấy lửa lam","muc_tin":"chỉ DB","goi_y":"Bỏ lửa lam nếu user không nhớ nguồn","co_so":"QT4 không bịa lửa"}]},
+{"ten":"Hoa Thạch lão tổ","co_ban":{"gioi":"nam","tuoi":"không tả (yêu tu Hợp Thể sơ kỳ)","tam_voc":"Hợp Thể sơ kỳ, Thủy tộc","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 nanh/mắt độc","ket_luan":"khop","trich":"Gã yêu tu này thuộc về Thủy tộc, có tu vi Hợp Thể Sơ Kỳ!","chuong":2252,"co_so":"Là yêu tu nên nanh hợp lệ; truyện tả 'cặp mắt hung tợn'.","sua":{}},
+ {"muc":"giáp vảy","ket_luan":"khop","trich":"Gần nửa thân trên của gã được bảo phủ một lớp giáp bằng vẩy cá, dưới chân đang đứng lên một con trăn màu xanh rất lớn.","chuong":2252,"co_so":"Khớp ngoai=giap, vay.","sua":{}},
+ {"muc":"QT6 tóc","ket_luan":"suy_doan","trich":"","chuong":2252,"co_so":"Truyện không tả tuổi/tóc; tên 'lão tổ' nhưng yêu tu hình người có thể trẻ. Tóc xanh thẫm theo Thủy tộc (QT18 bước 2): giữ.","sua":{}}],
+ "can_chot":[{"chi_tiet":"Tuổi/màu tóc","thong_tin":"không tả (ch.2252)","muc_tin":"không có","goi_y":"Giữ tóc xanh thẫm, hoặc hoa râm nếu muốn ra vẻ lão","co_so":"QT6 vs yêu tộc"}]},
+{"ten":"Xa lão yêu","co_ban":{"gioi":"nam","tuoi":"hóa thân ấu đồng","tam_voc":"cao (Xa lão yêu Vạn Yêu Cốc)","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"khop","trich":"hóa thân là ấu đồng đầu ba chỏm, đeo ngân tỏa trước ngực","chuong":1073,"co_so":"Cờ 'lão' dương tính giả: hóa thân trẻ con, tóc sẫm hợp; truyện không tả màu tóc, mắt phiếm hồng (ch.1050) đã khớp mong đỏ.","sua":{}}],
+ "can_chot":[]},
+{"ten":"Kim Duyệt","co_ban":{"gioi":"nữ","tuoi":"thiếu nữ trưởng thành, đại trưởng lão Thiên Bằng tộc","tam_voc":"cao","khop_khai_bao":false},
+ "chi_tiet":[
+ {"muc":"QT7 mặt trẻ con","ket_luan":"lech","trich":"Thiếu nữ này chính là Thiên Bằng bộ tộc đại trưởng lão Kim Duyệt!","chuong":1777,"co_so":"Truyện tả 'duyên dáng yêu kiều', là đại trưởng lão, giọng khàn, không tả trẻ nhỏ: dùng dáng nữ trưởng thành.","sua":{"mai":"giua","nhin":"nu"}},
+ {"muc":"cánh/áo","ket_luan":"khop","trich":"một bạch y thiếu nữ duyên dáng yêu kiều sau lưng có đôi cánh kim sắc","chuong":1777,"co_so":"Khớp áo trắng, cánh vàng.","sua":{}}],
+ "can_chot":[]},
+{"ten":"Mã Lương","co_ban":{"gioi":"nam","tuoi":"thanh niên","tam_voc":"Chân Tiên","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT4 quang","ket_luan":"lech","trich":"Tấm phù lóe sáng, lập tức hóa thành một làn hào quang vàng rực dài mấy trượng xé gió bay lên bao bọc lấy toàn thân Mã Lương","chuong":2412,"co_so":"Hào quang vàng chỉ là hiệu ứng nhất thời của bùa; không có hào quang thường trực. Bỏ quang.","sua":{"phu":[],"quang":null}},
+ {"muc":"áo/mặt","ket_luan":"khop","trich":"một thanh niên thân mặt áo đen có khuôn mặt trắng bệch","chuong":2399,"co_so":"Khớp áo đen, da nhợt.","sua":{}}],
+ "can_chot":[]}
+]

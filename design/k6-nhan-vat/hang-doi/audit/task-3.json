@@ -1,0 +1,411 @@
+[
+ {
+  "ten": "Hợp Hoan lão ma",
+  "bang": 4,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2A2428"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Hợp Hoan lão ma', 'đại hán hắc bào', NGAM, '#2A2428', '#2C2A33', '#8E3A5A', '#8E3A5A', vai=(1.16, 1.1), sau='xu', mai='toi', rau=True, rau_kieu='chom', nhin='sac', may='ram', co_ao='dung', lot='vien'),"
+  ],
+  "sua_sau": [],
+  "nguon": "hắc bào đại hán (834); đại hán mặc hắc bào (840)",
+  "chuong": [
+   834,
+   840
+  ],
+  "tu_them": "",
+  "ta_ve": "đại hán hắc bào",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Âm La Tông tông chủ (kẻ thù)",
+   "Hợp Hoan Tông (thành viên)"
+  ]
+ },
+ {
+  "ten": "Diệp Dĩnh",
+  "bang": 6,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🔴",
+    "QT7",
+    "mặt trẻ con (mai=bang, nhin=nu_to) mà nguồn không tả trẻ nhỏ"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "F('Diệp Dĩnh', 'lanh lợi, hay cười, bạch bào', '#FDEADF', '#3A2C2A', '#FFFFFF', '#F2B66A', '#E08A4A', co=.94, sau='vai', mai='bang', nhin='nu_to', mieng='toe', cai='no', tram='#E08A4A', co_ao='cheo', dinh='thap', tay='#F6B77A'),"
+  ],
+  "sua_sau": [],
+  "nguon": "bạch bào, khuôn mặt xinh xắn thơ ngây (1292); bạch bào, mắt hắc bạch phân minh (1295); áo choàng trắng (1300); thiếu nữ áo bào trắng, tiếng cười khanh khách (1307); mặc áo bào trắng (1312)",
+  "chuong": [
+   1292,
+   1295,
+   1300,
+   1307,
+   1312
+  ],
+  "tu_them": "",
+  "ta_ve": "lanh lợi, hay cười, bạch bào",
+  "quan_he_da_ve": [
+   {
+    "ten": "Du Hồng",
+    "id": "c00080",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Tiểu Hồng",
+    "khai": {
+     "da": "#FBE9E0",
+     "toc": "#2A1D24",
+     "ao": "#2C2830",
+     "vien": "#C2452F",
+     "mai": "bay",
+     "nhin": "nu_sac",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "long_den"
+     ],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Mộc Thụy",
+    "id": "c00525",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Mộc Thụy",
+    "khai": {
+     "da": "#7FB67A",
+     "toc": "#2E5A34",
+     "ao": "#3F7A4A",
+     "vien": "#CDE6B8",
+     "mai": "troc",
+     "nhin": "trang",
+     "mieng": "mim",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1.16,
+      1.14
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Diệp Sở",
+    "id": "c00302",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Diệp Sở",
+    "khai": {
+     "da": "#FBEFE9",
+     "toc": "#26282C",
+     "ao": "#A9CDA0",
+     "vien": "#F4F0D8",
+     "mai": "giua",
+     "nhin": "nu_sac",
+     "mieng": "mim",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Lũng gia lão tổ",
+    "id": "c00015",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Lũng gia lão tổ",
+    "khai": {
+     "da": "#EBCF8C",
+     "toc": "#3A342C",
+     "ao": "#B8862E",
+     "vien": "#F6E2A8",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "mim",
+     "rau": true,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "canh_giac"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Chân Linh Thế Gia (thành viên)",
+   "Bích Ngọc Tỳ Bà (chủ sở hữu)",
+   "tỳ bà phỏng chế Linh Bảo (chủ sở hữu)",
+   "Diệp gia (thành viên)",
+   "Lũng gia (kẻ thù)",
+   "mẫu thân của Diệp Dĩnh (cha mẹ)",
+   "gia mẫu của Diệp Dĩnh (con)"
+  ]
+ },
+ {
+  "ten": "Mặc Thải Hoàn",
+  "bang": 6,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🔴",
+    "QT7",
+    "mặt trẻ con (mai=bang, nhin=nu_to) mà nguồn không tả trẻ nhỏ"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "F('Mặc Thải Hoàn', 'con gái Mặc đại phu, tinh nghịch', '#FDE6D6', '#2F2624', '#F29A6A', '#FFF1DE', '#C25B3A', co=.92, dinh='hai_bui', cai='no2', tram='#D2402E', mai='bang', nhin='nu_to', mieng='toe', co_ao='lech', tay='#FFF1DE'),"
+  ],
+  "sua_sau": [],
+  "nguon": "giống mẹ Nghiêm thị bảy tám phần (103); đáng yêu (109); tú lệ, kiều diễm (247)",
+  "chuong": [
+   103,
+   109,
+   247
+  ],
+  "tu_them": "",
+  "ta_ve": "con gái Mặc đại phu, tinh nghịch",
+  "quan_he_da_ve": [
+   {
+    "ten": "Mặc đại phu",
+    "id": "c00024",
+    "rel": "cha mẹ",
+    "nhom": "than",
+    "da_ve": "Mặc đại phu",
+    "khai": {
+     "da": "#CDBFA5",
+     "toc": "#DAD8D0",
+     "ao": "#8C7354",
+     "vien": "#E3D6B8",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": true,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "ho_lo",
+      "hac_khi"
+     ],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Nghiêm thị",
+    "id": "c00151",
+    "rel": "cha mẹ",
+    "nhom": "than",
+    "da_ve": "Nghiêm thị",
+    "khai": {
+     "da": "#FBE6D8",
+     "toc": "#2D262C",
+     "ao": "#4F6379",
+     "vien": "#E6DCC8",
+     "mai": "giua",
+     "nhin": "nu",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Mặc Phượng Vũ",
+    "id": "c00152",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Mặc Phượng Vũ",
+    "khai": {
+     "da": "#FDEBDD",
+     "toc": "#322A28",
+     "ao": "#F6DE8E",
+     "vien": "#FFFFFF",
+     "mai": "bay",
+     "nhin": "nu_to",
+     "mieng": "hong",
+     "rau": false,
+     "gia": 0,
+     "co": 0.95,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Mộc Linh Anh",
+  "bang": 7,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT4",
+    "phu khoi mà nguồn không tả khí/khói"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Mộc Linh Anh', 'đệ nhị Nguyên Anh, khô lâu hắc bào, tay vàng bạc', '#E6E2D2', '#24222B', '#2C2E35', '#55705E', '#3A4A40', vai=(1.08, 1.06), kieu='trum', mat='kho_lau', mong='#6FE07A', co_ao='choang', phu=['tay_kim', 'khoi'], quang='#6E7A74'),"
+  ],
+  "sua_sau": [],
+  "nguon": "trường bào đen, bộ khô lâu, răng nanh, một cánh tay như vàng bạc (1133)",
+  "chuong": [
+   1133
+  ],
+  "tu_them": "",
+  "ta_ve": "đệ nhị Nguyên Anh, khô lâu hắc bào, tay vàng bạc",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Ngao Thanh",
+  "bang": 8,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🔴",
+    "QT7",
+    "mặt trẻ con (mai=bang, nhin=nu_to) mà nguồn không tả trẻ nhỏ"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "F('Ngao Thanh', 'Thất Việt tộc, đen gầy, cổ xăm đen, răng trắng', '#7E5A45', '#1E1B20', '#5C7A3E', '#C9B46A', '#3A4E28', co=.88, sau='khong', mai='bang', dinh='ba_chom', nhin='nu_to', mieng='toe_trang', ma=False, co_ao='v', phu=['xam_co']),"
+  ],
+  "sua_sau": [],
+  "nguon": "khô gầy thấp bé, da ngăm, cổ xăm đen, răng trắng bóc (1374)",
+  "chuong": [
+   1374
+  ],
+  "tu_them": "",
+  "ta_ve": "Thất Việt tộc, đen gầy, cổ xăm đen, răng trắng",
+  "quan_he_da_ve": [
+   {
+    "ten": "Phí Dạ",
+    "id": "c00310",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Phí Dạ",
+    "khai": {
+     "da": "#D8B48C",
+     "toc": "#2A2420",
+     "ao": "#3E5A6E",
+     "vien": "#D9B24A",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "toe",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1.16,
+      1.1
+     ],
+     "phu": [
+      "kiem_to"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Thất Việt tộc (thành viên)",
+   "mẫu thân Ngao Thanh (cha mẹ)"
+  ]
+ }
+]

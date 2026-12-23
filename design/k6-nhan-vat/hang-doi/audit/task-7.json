@@ -1,0 +1,165 @@
+[
+ {
+  "ten": "Vũ tiên tử",
+  "bang": 20,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "áo truyện tả den mà khai báo ao=#8CCFD0 vien=#E4F5F2"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "F('Vũ tiên tử', 'mỹ nữ Ma tộc nhỏ xinh, trường y xanh thuỷ', '#F2E2E4', '#2B2433', '#8CCFD0', '#E4F5F2', '#4A8E94', co=.95, sau='song', dinh='khong', cai='khong', mai='giua', nhin='nu', mong='#9A6FC0', mieng='son', moi='#9E3F6A', co_ao='v'),"
+  ],
+  "sua_sau": [],
+  "nguon": "1898: mỹ nữ Ma tộc vóc người nhỏ xinh, trường y thuỷ sắc, cười khẽ không nói; 1899: nữ tử xinh đẹp, hay nhíu mày, nóng tính; đồng bọn với Lãnh huynh, hắc giáp đại hán",
+  "chuong": [
+   1898,
+   1899
+  ],
+  "tu_them": "DB đúng chương gốc (\"thuỷ sắc\"=xanh nước nhạt, hợp \"y phục màu thủy\"). Là Ma tộc nên da hơi tái, mắt tím nhạt: suy đoán; tóc đen dài ngang lưng: suy đoán.",
+  "ta_ve": "mỹ nữ Ma tộc nhỏ xinh, trường y xanh thuỷ",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Minh La (khác)"
+  ]
+ },
+ {
+  "ten": "Chiêu Tiều",
+  "bang": 22,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #5C5650"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Chiêu Tiều', 'lão Thái Dương Tông, chòm râu, xảo quyệt', '#EBC49C', '#5C5650', '#C4602E', '#F2C98A', '#6E2E14', dinh='cao', cai='quan', tram='#5C5650', mai='nguoc', rau=True, rau_kieu='chom', nhin='sac', may='kiem', mieng='meo', gia=1, co_ao='dung'),"
+  ],
+  "sua_sau": [],
+  "nguon": "lão giả họ Chiêu, Thái Dương Tông, có chòm râu, xảo quyệt, dẫn đệ tử (0554)",
+  "chuong": [
+   554
+  ],
+  "tu_them": "Chòm râu theo truyện. Suy đoán: áo đỏ cam hợp tên Thái Dương Tông, búi cao, mắt hẹp.",
+  "ta_ve": "lão Thái Dương Tông, chòm râu, xảo quyệt",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Bộ Điên (sư phụ)"
+  ]
+ },
+ {
+  "ten": "Hoàng Thiên Minh",
+  "bang": 23,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2E2A26"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Hoàng Thiên Minh', 'hán tử gầy gò hơn bốn mươi, vẻ sợ hãi', '#E6C9A8', '#2E2A26', '#8A7A5A', '#D6C9A0', '#4E4430', vai=(.94, 1), sau='vai', dinh='nho', cai='khong', mai='lech', nhin='thuong', may='xuoi', mieng='mim', co_ao='tron'),"
+  ],
+  "sua_sau": [],
+  "nguon": "hán tử gầy gò hơn bốn mươi, cúi người sợ hãi trước ba vị lão tổ (0776)",
+  "chuong": [
+   776
+  ],
+  "tu_them": "Chương 0776 xác nhận gầy gò, ~40 tuổi, sợ hãi. Áo nâu xám, không râu, dáng gầy `vai=(.94,1)` là suy đoán.",
+  "ta_ve": "hán tử gầy gò hơn bốn mươi, vẻ sợ hãi",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "chính đạo liên minh (thành viên)"
+  ]
+ },
+ {
+  "ten": "Linh Long",
+  "bang": 25,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "tóc truyện tả bac mà khai báo toc=#2C2A30"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Linh Long', 'Diệp gia, thanh niên trận pháp sư', '#F0D3B4', '#2C2A30', '#5C7A8C', '#C9D8DF', '#364C5A', sau='duoi_thap', dinh='khong', mai='lech', nhin='thuong', may='thang', mieng='mim', co_ao='cheo'),"
+  ],
+  "sua_sau": [],
+  "nguon": "Diệp gia, \"hiền chất\" của lão giả tóc bạc, trận pháp sư giải phong ấn, bị trói vì nghi lầm (0957)",
+  "chuong": [
+   957
+  ],
+  "tu_them": "DB ghi \"tóc bạc\" là NHẦM: chương tả lão giả bạch phát (chú/bác của Linh Long) chứ không phải Linh Long. Linh Long thuộc thế hệ \"hiền chất\" -> trẻ, tóc đen, không râu (suy đoán). Áo xanh xám trầm cho nghề trận pháp; không thêm trận bàn.",
+  "ta_ve": "Diệp gia, thanh niên trận pháp sư",
+  "quan_he_da_ve": [],
+  "quan_he_khac": [
+   "Diệp gia (thành viên)"
+  ]
+ },
+ {
+  "ten": "Cam Lâm",
+  "bang": 25,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=mim nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Cam Lâm', 'trưởng lão Hoàng Sa Môn, cao gầy, mặt vàng nến, mắt xám trắng', '#D9BE6A', '#2E2A26', '#8A6A3C', '#D8C08A', '#4A3A24', vai=(.94, 1.04), sau='vai', dinh='khong', mai='giua', nhin='trang', mong='#B8B8B0', may='thang', mieng='mim', co_ao='cheo'),"
+  ],
+  "sua_sau": [],
+  "nguon": "trưởng lão Hoàng Sa Môn, trung niên cao gầy, mặt vàng như nến, hai mắt xám trắng như người mù (ch.1084–1085)",
+  "chuong": [
+   1084,
+   1085
+  ],
+  "tu_them": "DB đúng với chương 1084 (mặt vàng, mắt xám trắng, cao gầy). Màu áo nâu đất theo \"Hoàng Sa\" (suy đoán); tóc đen xoã vai, không búi (suy đoán). Vóc cao gầy dùng vai hẹp nhẹ.",
+  "ta_ve": "trưởng lão Hoàng Sa Môn, cao gầy, mặt vàng nến, mắt xám trắng",
+  "quan_he_da_ve": [
+   {
+    "ten": "Thạch Tuyên",
+    "id": "c01876",
+    "rel": "đệ tử",
+    "nhom": "su",
+    "da_ve": "Thạch Tuyên",
+    "khai": {
+     "da": "#E6C8A2",
+     "toc": "#B8B8B2",
+     "ao": "#5F8C72",
+     "vien": "#C6DDBE",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "mim",
+     "rau": true,
+     "gia": 1,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Hoàng Sa Môn (thành viên)"
+  ]
+ }
+]

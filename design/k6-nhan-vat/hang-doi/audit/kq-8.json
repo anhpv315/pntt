@@ -1,0 +1,28 @@
+[
+{"ten":"Trữ hiền chất","co_ban":{"gioi":"nam","tuoi":"nho sinh trẻ hơn lão giả đối thoại (gọi 'hiền chất')","tam_voc":"không tả","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"suy_doan","trich":"Một gã nho sinh mặc áo bào trắng trong đám, đứng đối diện với một lão giả sắc mặt ửng xanh, mỉm cười hỏi.","chuong":1160,"co_so":"Cờ 'lão/tổ' là báo nhầm (chữ 'chất'). Là vãn bối của lão giả nên tóc đen sẫm hợp lý (QT18 bước 1: tuổi)","sua":{}},
+ {"muc":"áo","ket_luan":"khop","trich":"Một gã nho sinh mặc áo bào trắng","chuong":1160,"co_so":"áo bào trắng đúng truyện","sua":{}}],
+ "can_chot":[]},
+{"ten":"Thủy Mị","co_ban":{"gioi":"không rõ (truyện không phân biệt)","tuoi":"không tả","tam_voc":"không tả","khop_khai_bao":false},
+ "chi_tiet":[
+ {"muc":"QT4 quang","ket_luan":"lech","trich":"xuất hiện một thủy nhân óng ánh, cũng không có cách nào nhìn ra là nam hay nữ.","chuong":1237,"co_so":"Truyện chỉ tả thân óng ánh, không tả hào quang/khí; 'quang' là tự thêm, bỏ (QT4)","sua":{"quang":null,"phu":[]}},
+ {"muc":"giới tính","ket_luan":"khop","trich":"cũng không có cách nào nhìn ra là nam hay nữ","chuong":1237,"co_so":"giữ hình trung tính","sua":{}}],
+ "can_chot":[]},
+{"ten":"Hoa tiên tử (Thiên Hồ)","co_ban":{"gioi":"nữ","tuoi":"trưởng thành, Hợp Thể kỳ, dung mạo kiều diễm","tam_voc":"không tả","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"suy_doan","trich":"Nữ tử này thân khoác một tấm lụa trắng mỏng, khuôn mặt kiều diễm như hoa","chuong":1725,"co_so":"Cờ 'lão/tổ' báo nhầm (tiên tử). Truyện không tả tóc; nâu đỏ là suy đoán QT18 bước 3 (hồ yêu mị), giữ","sua":{}},
+ {"muc":"áo lụa trắng","ket_luan":"khop","trich":"thân khoác một tấm lụa trắng mỏng","chuong":1725,"co_so":"đúng truyện","sua":{}},
+ {"muc":"tuổi/mặt","ket_luan":"khop","trich":"khuôn mặt kiều diễm như hoa","chuong":1725,"co_so":"mai='bay', nhin='nu_sac' là dáng trưởng thành, đúng","sua":{}}],
+ "can_chot":[{"chi_tiet":"Có cùng người với Hoa Tây tiên tử (đạo lữ Vô Cấu lão tổ, đã vẽ) không","thong_tin":"ch.1725 'Hoa tiên tử' của Thiên Hồ tộc; truyện không nối rõ với Hoa Tây (ch.2341+)","muc_tin":"mơ hồ","goi_y":"giữ 2 người riêng như hiện tại","co_so":"khác tộc/bối cảnh theo ghi chú cũ"}]},
+{"ten":"Việt Liên Thiên","co_ban":{"gioi":"nam","tuoi":"lão (ma nhân già nua)","tam_voc":"Luyện Hư theo DB","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT6 tóc","ket_luan":"suy_doan","trich":"Đây là một tên ma nhân già nua với khuôn mặt ngăm đen, trên trán có một nếp nhăn thật sâu.","chuong":2024,"co_so":"Già nua mà truyện không tả màu tóc: QT6 ưu tiên hoa râm. Đã khai gia=2 nên đồng bộ tóc/râu hoa râm","sua":{"toc":"#A9A8A4"}},
+ {"muc":"da/nếp nhăn","ket_luan":"khop","trich":"khuôn mặt ngăm đen, trên trán có một nếp nhăn thật sâu","chuong":2024,"co_so":"da ngăm và gia=2 đúng","sua":{}}],
+ "can_chot":[]},
+{"ten":"Thạch Định","co_ban":{"gioi":"nam","tuoi":"không tả","tam_voc":"không tả; người Bạch Quang giới","khop_khai_bao":true},
+ "chi_tiet":[
+ {"muc":"QT5 mắt trắng","ket_luan":"khop","trich":"hai mắt thì chói rực một màu bạc, có điều hình như không có đồng tử, nhìn qua rất kì quặc.","chuong":2208,"co_so":"truyện tả mắt bạc không đồng tử: cờ báo nhầm vì nguồn tóm tắt thiếu","sua":{}},
+ {"muc":"da/giáp/linh văn","ket_luan":"khop","trich":"Hai người này da dẻ ngăm đen, mặc một bộ chiến giáp màu xám bạc, nhưng trên mặt và cánh tay lại xăm muôn linh văn màu đỏ thẫm","chuong":2208,"co_so":"đúng khai báo","sua":{}}],
+ "can_chot":[]}
+]

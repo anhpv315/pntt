@@ -1,0 +1,346 @@
+[
+ {
+  "ten": "Kim Hoa lão tổ",
+  "bang": 17,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2A2420"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Kim Hoa lão tổ', 'đại hán đầu bóng lưỡng, mặt dữ tợn, trường bào vàng ròng', '#DDB58A', '#2A2420', '#E3B72C', '#F6E08A', '#7A5A14', vai=(1.2, 1.15), tran=True, sau='khong', mai='troc', cai='khong', nhin='ti', may='ram', mieng='nanh', co_ao='ho'),"
+  ],
+  "sua_sau": [
+   "_sua('Kim Hoa lão tổ', mieng='meo', co_ao='dung', tran=False)  # truyện: trường bào vàng ròng; nanh là tự thêm"
+  ],
+  "nguon": "đại hán đầu bóng lưỡng, mặt dữ tợn, toàn thân kim quang, trường bào như vàng ròng (1117)",
+  "chuong": [
+   1117
+  ],
+  "tu_them": "vóc to vai (1.2,1.15); không vẽ Kim Thuẫn/Kim Trảo (pháp bảo); kim quang bỏ vì không bịa quang; đai nâu sẫm là suy đoán.",
+  "ta_ve": "đại hán đầu bóng lưỡng, mặt dữ tợn, trường bào vàng ròng",
+  "quan_he_da_ve": [
+   {
+    "ten": "Thái sư tỉ",
+    "id": "c01923",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Thái sư tỉ",
+    "khai": {
+     "da": "#FBE6DC",
+     "toc": "#24202A",
+     "ao": "#E26C84",
+     "vien": "#FBD3DC",
+     "mai": "bay",
+     "nhin": "nu_sac",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Quỷ Cưu (chủ sở hữu)"
+  ]
+ },
+ {
+  "ten": "Thuyên nhi",
+  "bang": 17,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🔴",
+    "QT7",
+    "mặt trẻ con (mai=bang, nhin=nu_to) mà nguồn không tả trẻ nhỏ"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "F('Thuyên nhi', 'thiếu nữ nhỏ tuổi nhất, áo hồng đỏ, nghịch ngợm thích đùa', TRANG, '#3A2A28', '#E0607A', '#FBE0E4', '#A83A52', co=.88, sau='duoi', dinh='ba_chom', mai='bang', nhin='nu_to', mieng='toe', co_ao='ngang'),"
+  ],
+  "sua_sau": [],
+  "nguon": "thiếu nữ nhỏ tuổi nhất, áo hồng/đỏ (Hồng Sam), nghịch ngợm thích đùa (1210, 1212, 1215)",
+  "chuong": [
+   1210,
+   1212,
+   1215
+  ],
+  "tu_them": "chương 1212 gọi \"Hồng Sam thiếu nữ nhỏ tuổi nhất\" khớp DB; kiểu ba chỏm và co .88 là suy đoán (trẻ nhất), phân biệt với Hương nhi bằng áo và kiểu tóc.",
+  "ta_ve": "thiếu nữ nhỏ tuổi nhất, áo hồng đỏ, nghịch ngợm thích đùa",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Phương phu nhân (khác)"
+  ]
+ },
+ {
+  "ten": "Hoàng Thạch Công",
+  "bang": 19,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=nanh nhin=doc nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Hoàng Thạch Công', 'lão ông Linh Tộc thân nhỏ, hoàng bào, quải trượng trắng, hiếu sát nóng nảy', '#D8B878', '#B0A48C', '#D9A82E', '#8A6A22', '#6E5A2E', co=.88, sau='khong', dinh='nho', mai='ngan', rau=True, rau_kieu='ba_chom', gia=2, nhin='doc', may='ram', mieng='nanh', co_ao='cheo', phu=['quai_truong']),"
+  ],
+  "sua_sau": [],
+  "nguon": "lão ông Linh Tộc thân nhỏ xíu, hoàng bào, cầm quải trượng bạch sắc bằng đá, hiếu sát nóng nảy; hiện ra từ thạch nhân (1235, 1241)",
+  "chuong": [
+   1235,
+   1241
+  ],
+  "tu_them": "chương gốc khớp DB. Râu tóc xám nâu đất và da vàng đất là suy đoán theo hệ Thổ; co .88 vì thân nhỏ; mày rậm miệng nanh cho tính nóng nảy hiếu sát.",
+  "ta_ve": "lão ông Linh Tộc thân nhỏ, hoàng bào, quải trượng trắng, hiếu sát nóng nảy",
+  "quan_he_da_ve": [
+   {
+    "ten": "Thiên Anh",
+    "id": "c00511",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Thiên Anh",
+    "khai": {
+     "da": "#F5E6D6",
+     "toc": "#3E8F5A",
+     "ao": "#4FA06A",
+     "vien": "#CFEAD0",
+     "mai": "giua",
+     "nhin": "nu_sac",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 0.86,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hoàn Thương Kì",
+    "id": "c00517",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hoàn Thương Kì",
+    "khai": {
+     "da": "#EBC9A8",
+     "toc": "#C9A24A",
+     "ao": "#6B7F3A",
+     "vien": "#C9B070",
+     "mai": "lech",
+     "nhin": "sac",
+     "mieng": "nhech",
+     "rau": false,
+     "gia": 0,
+     "co": 0.92,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Mộc Thụy",
+  "bang": 19,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=mim nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Mộc Thụy', 'Mộc tộc cao lớn da xanh biếc, mắt tím, đai cam', '#7FB67A', '#2E5A34', '#3F7A4A', '#CDE6B8', '#E08A2E', vai=(1.16, 1.14), sau='khong', dinh='khong', mai='troc', cai='tram', tram='#C9CED6', nhin='trang', mong='#8A4FC0', mieng='mim', co_ao='cheo'),"
+  ],
+  "sua_sau": [],
+  "nguon": "Mộc tộc cao lớn, da xanh biếc, mắt tím, dây lưng cam có chỉ bạc, mặt đờ đẫn lạnh lùng, ngân giai linh sư (1310)",
+  "chuong": [
+   1310
+  ],
+  "tu_them": "ngoài mũ/tóc: truyện không tả tóc; chọn tóc xanh rêu ngắn dựng (tự chọn). Dạng cự nhân cây 1324 không vẽ (dạng quen thuộc trước).",
+  "ta_ve": "Mộc tộc cao lớn da xanh biếc, mắt tím, đai cam",
+  "quan_he_da_ve": [
+   {
+    "ten": "Diệp Dĩnh",
+    "id": "c00041",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Diệp Dĩnh",
+    "khai": {
+     "da": "#FDEADF",
+     "toc": "#3A2C2A",
+     "ao": "#FFFFFF",
+     "vien": "#F2B66A",
+     "mai": "bang",
+     "nhin": "nu_to",
+     "mieng": "toe",
+     "rau": false,
+     "gia": 0,
+     "co": 0.94,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Mộc Tộc (thành viên)"
+  ]
+ },
+ {
+  "ten": "Kim Soa",
+  "bang": 19,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=mim nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "bang_them.py",
+   "M('Kim Soa', 'Thánh tổ Bạch Quang giới, đầu trọc, giáp xám bạc, xăm linh văn', '#A9825E', '#3A2A22', '#8E949C', '#C8CDD3', '#5A5E66', vai=(1.14, 1.1), sau='khong', dinh='khong', mai='troc', nhin='trang', mong='#DDE6F2', may='ram', mieng='mim', co_ao='ho', ngoai='giap', ao2='#B9BFC6', phu=['linh_van']),"
+  ],
+  "sua_sau": [],
+  "nguon": "Thánh tổ Bạch Quang giới, da ngăm, đầu trọc, giáp xám bạc, xăm linh văn đỏ, mắt bạc không đồng tử (2208, 2211)",
+  "chuong": [
+   2208,
+   2211
+  ],
+  "tu_them": "Đủ tả ở chương gốc, không suy đoán thêm. Mắt bạc vẽ bằng mong sáng, linh văn dùng phu 'linh_van' (chưa chắc đúng màu đỏ, kiểm khi render).",
+  "ta_ve": "Thánh tổ Bạch Quang giới, đầu trọc, giáp xám bạc, xăm linh văn",
+  "quan_he_da_ve": [
+   {
+    "ten": "Thạch Định",
+    "id": "c03308",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Thạch Định",
+    "khai": {
+     "da": "#9A7456",
+     "toc": "#2A2426",
+     "ao": "#7C8086",
+     "vien": "#B84A44",
+     "mai": "xu",
+     "nhin": "trang",
+     "mieng": "mim",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1.22,
+      1.2
+     ],
+     "phu": [
+      "linh_van"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ }
+]

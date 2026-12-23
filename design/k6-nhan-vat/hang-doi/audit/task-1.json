@@ -1,0 +1,554 @@
+[
+ {
+  "ten": "Huyền Cốt",
+  "bang": 0,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2E2629"
+   ]
+  ],
+  "khai_bao": [
+   "ve_nhan_vat.py",
+   "NS(ten='Huyền Cốt', co_ao='dung', ta='lão ma trong thân thiếu niên, lửa lam', nu=False, da='#F1D3BD', toc='#2E2629', kieu='mai', rau=None, mat='tham',"
+  ],
+  "sua_sau": [],
+  "nguon": "",
+  "chuong": [],
+  "tu_them": "",
+  "ta_ve": "lão ma trong thân thiếu niên, lửa lam",
+  "quan_he_da_ve": [
+   {
+    "ten": "Cực Âm tổ sư",
+    "id": "c00020",
+    "rel": "sư phụ",
+    "nhom": "su",
+    "da_ve": "Cực Âm tổ sư",
+    "khai": {
+     "da": "#E4E3DC",
+     "toc": "#7C808B",
+     "ao": "#33486B",
+     "vien": "#5C7596",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": true,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "lua_doc",
+      "xam_am"
+     ],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Man Hồ Tử",
+    "id": "c00028",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Man Hồ Tử",
+    "khai": {
+     "da": "#D7AC62",
+     "toc": "#E3AE2E",
+     "ao": "#3F6FA8",
+     "vien": "#D8B27A",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": true,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1.22,
+      1.18
+     ],
+     "phu": [],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Ô Sửu",
+    "id": "c00061",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Ô Sửu",
+    "khai": {
+     "da": "#B5A67E",
+     "toc": "#2E2926",
+     "ao": "#34486B",
+     "vien": "#7C8CA8",
+     "mai": "xu",
+     "nhin": "sac",
+     "mieng": "mim",
+     "rau": false,
+     "gia": 0,
+     "co": 0.88,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "ham_xuong",
+      "nep_mat",
+      "mui_be"
+     ],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Cực Huyễn (sư phụ)"
+  ]
+ },
+ {
+  "ten": "Hoa Thạch lão tổ",
+  "bang": 2,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=nanh nhin=doc nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ],
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2F5A66"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Hoa Thạch lão tổ', 'Thủy tộc, giáp vảy cá', '#8FB8AE', '#2F5A66', '#3D7C86', '#BFE3D6', '#2A4F58', mai='nguoc', dinh='nho', may='ram', nhin='doc', mong='#F0D35A', mieng='nanh', ngoai='giap', ao2='#79B5B0', vay='#4F8F88', phu=['vay'], gia=1),"
+  ],
+  "sua_sau": [],
+  "nguon": "nửa thân trên mặc giáp vảy cá, đi trên con trăn xanh (2252)",
+  "chuong": [
+   2252
+  ],
+  "tu_them": "",
+  "ta_ve": "Thủy tộc, giáp vảy cá",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "đệ tử",
+    "nhom": "su",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Xa lão yêu",
+  "bang": 2,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2A2529"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Xa lão yêu', 'hoá thân ấu đồng ba chỏm, khoá bạc', '#FBE3D6', '#2A2529', '#B23A3A', '#F0D9A0', '#5A2424', co=.86, sau='khong', dinh='ba_chom', mai='tre', nhin='thuong', mong='#E0353A', may='xech', mieng='nhech', ma=True, co_ao='tron', phu=['ngan_toa']),"
+  ],
+  "sua_sau": [],
+  "nguon": "hóa thân là nam đồng mi thanh mục tú, mắt phiếm hồng như có huyết sắc, khóe miệng luôn cười nhạt (1050); hóa thân thành tiểu đồng tử (1056); hóa thân là ấu đồng đầu ba chỏm, đeo ngân tỏa trước ngực (1073); hóa thân có dạng ấu đồng (1077)",
+  "chuong": [
+   1050,
+   1056,
+   1073,
+   1077
+  ],
+  "tu_them": "",
+  "ta_ve": "hoá thân ấu đồng ba chỏm, khoá bạc",
+  "quan_he_da_ve": [
+   {
+    "ten": "Phượng tiên tử",
+    "id": "c00009",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Băng Phượng",
+    "khai": {
+     "da": "#FCF1EC",
+     "toc": "#5D80AE",
+     "ao": "#DFE6EE",
+     "vien": "#8DBBE0",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "canh_phuong",
+      "mao_vu"
+     ],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Lung Linh tiên tử",
+    "id": "c00002",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Ngân Nguyệt",
+    "khai": {
+     "da": "#FBE9DF",
+     "toc": "#CDD3E0",
+     "ao": "#FCFBFE",
+     "vien": "#D3CCE6",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Hùng sư",
+    "id": "c00089",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Vạn Niên Thi Hùng",
+    "khai": {
+     "da": "#CFC8BA",
+     "toc": "#EEEDE8",
+     "ao": "#6B7560",
+     "vien": "#D8D6C4",
+     "mai": "nguoc",
+     "nhin": "trang",
+     "mieng": "mim",
+     "rau": true,
+     "gia": 1,
+     "co": 1,
+     "vai": [
+      1.16,
+      1.08
+     ],
+     "phu": [
+      "tai_gau"
+     ],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hoàng Tuyền Quỷ Mẫu",
+    "id": "c00489",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hoàng Tuyền quỷ mẫu",
+    "khai": {
+     "da": "#CBD4C8",
+     "toc": "#1E1F26",
+     "ao": "#2F4A3C",
+     "vien": "#78A98A",
+     "mai": "bay",
+     "nhin": "nu_sac",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "khoi"
+     ],
+     "quang": "#4FA865"
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Vạn Yêu Cốc (thành viên)",
+   "Vạn Yêu Phiên (chủ sở hữu)",
+   "Tiểu Cực Cung (kẻ thù)"
+  ]
+ },
+ {
+  "ten": "Kim Duyệt",
+  "bang": 2,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🔴",
+    "QT7",
+    "mặt trẻ con (mai=bang, nhin=nu_to) mà nguồn không tả trẻ nhỏ"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "F('Kim Duyệt', 'thiếu nữ Thiên Bằng, lông vàng', '#FDE8DA', '#5A4028', '#FFFFFF', '#F0CF72', '#D19A2A', co=.93, dinh='hai_bui', cai='no2', tram='#D19A2A', mai='bang', nhin='nu_to', canh=('#FBE28C', '#E0AE3A'), phu=['canh']),"
+  ],
+  "sua_sau": [],
+  "nguon": "đôi kim sí sau lưng (1354); dáng thiếu nữ, cánh có lông vàng (1366); bạch y thiếu nữ, cánh kim sắc (1777); dáng thiếu nữ, cánh lông vàng sau lưng, áo bào trắng (2302)",
+  "chuong": [
+   1354,
+   1366,
+   1777,
+   2302
+  ],
+  "tu_them": "",
+  "ta_ve": "thiếu nữ Thiên Bằng, lông vàng",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "đồng minh",
+    "nhom": "dong",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Thiên Bằng tộc (thành viên)"
+  ]
+ },
+ {
+  "ten": "Mã Lương",
+  "bang": 3,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT4",
+    "có quang #F6E3A0 mà nguồn không tả hào quang/khí"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Mã Lương', 'Chân Tiên ốm yếu, hắc bào', '#F0F0EC', '#26262C', '#2B2C33', '#8C8F9A', '#4A4C56', vai=(.92, 1), mai='toi', sau='vai', nhin='sac', mong='#C9A02E', may='kiem', mieng='meo', phu=['quang'], quang='#F6E3A0'),"
+  ],
+  "sua_sau": [],
+  "nguon": "thanh niên ốm yếu, gầy gò mặc hắc bào (2378); gã thanh niên gầy yếu mặc áo bào đen (2393); thanh niên áo đen, mặt trắng bệch (2399); thanh niên áo đen; hóa Kim Sắc cự nhân cao hơn ngàn trượng (2411)",
+  "chuong": [
+   2378,
+   2393,
+   2399,
+   2411
+  ],
+  "tu_them": "",
+  "ta_ve": "Chân Tiên ốm yếu, hắc bào",
+  "quan_he_da_ve": [
+   {
+    "ten": "Lục Dực",
+    "id": "c00093",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Lục Dực",
+    "khai": {
+     "da": "#F4EFEA",
+     "toc": "#E6ECF2",
+     "ao": "#FAFBFD",
+     "vien": "#B9C9DA",
+     "mai": "lech",
+     "nhin": "sac",
+     "mieng": "meo",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "canh_ve",
+      "linh_van"
+     ],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Dương Lộc",
+    "id": "c00241",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Dương Lộc",
+    "khai": {
+     "da": "#B98756",
+     "toc": "#6E4A2E",
+     "ao": "#5C4030",
+     "vien": "#A8835A",
+     "mai": "chop",
+     "nhin": "nu_to",
+     "mieng": null,
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1.22,
+      1.1
+     ],
+     "phu": [
+      "gac_giao",
+      "tai_huou",
+      "mui_huou",
+      "vuot_to"
+     ],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Minh Tôn",
+    "id": "c00071",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Minh Tôn",
+    "khai": {
+     "da": "#EFC9A4",
+     "toc": "#B8402A",
+     "ao": "#5E4A6E",
+     "vien": "#E4C27A",
+     "mai": "nguoc",
+     "nhin": "ti",
+     "mieng": null,
+     "rau": true,
+     "gia": 1,
+     "co": 0.93,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Hỏa Tu Thú (chủ sở hữu)",
+   "Ngụy Thiên Bình (chủ sở hữu)",
+   "Hỏa Tu Tử (đồng minh)",
+   "Cửu Nguyên Đạo Tổ (sư phụ)"
+  ]
+ }
+]

@@ -1,0 +1,370 @@
+[
+ {
+  "ten": "Chi tiên",
+  "bang": 8,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT5",
+    "mieng=mim nhin=trang nhưng nguồn không tả yêu/ma/thi/nanh/mắt trắng"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Chi tiên', 'chi thảo thành linh, da xanh, tay chân tím', '#9CCB97', '#3F7F55', '#6FB083', '#E4F3D2', '#7A5CA0', sau='dai', mai='lech', nhin='trang', mong='#D9F2D8', may='thang', mieng='mim', giay='#A286C8', co_ao='tron', phu=['la_sam', 'tay_tim'], lot='la', van='#3F7F55'),"
+  ],
+  "sua_sau": [],
+  "nguon": "mặt xanh biếc, ánh bạc trong mắt, bốn chân tím hoá tay chân người (1598)",
+  "chuong": [
+   1598
+  ],
+  "tu_them": "",
+  "ta_ve": "chi thảo thành linh, da xanh, tay chân tím",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "chủ sở hữu",
+    "nhom": "owner",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Lão Ảnh",
+  "bang": 8,
+  "gioi": "nữ",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #24222C"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "F('Lão Ảnh', 'mặt nạ sói đồng xanh, hắc bào, găng đen', '#2E2D35', '#24222C', '#393A45', '#5E8E86', '#1E1E25', dinh='khong', sau='duoi_thap', mai='giua', ma=False, co_ao='dung', phu=['na_soi']),"
+  ],
+  "sua_sau": [],
+  "nguon": "hắc bào, mặt nạ sói xanh, găng đen (1965)",
+  "chuong": [
+   1965
+  ],
+  "tu_them": "",
+  "ta_ve": "mặt nạ sói đồng xanh, hắc bào, găng đen",
+  "quan_he_da_ve": [
+   {
+    "ten": "Ngao Khiếu lão tổ",
+    "id": "c00019",
+    "rel": "chủ sở hữu",
+    "nhom": "owner",
+    "da_ve": "Ngao Khiếu",
+    "khai": {
+     "da": "#F6DFCF",
+     "toc": "#DDE1E8",
+     "ao": "#BFC6D1",
+     "vien": "#2F333B",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [
+      "tai_soi",
+      "soc_den"
+     ],
+     "quang": null
+    }
+   },
+   {
+    "ten": "Ngân Nguyệt",
+    "id": "c00002",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Ngân Nguyệt",
+    "khai": {
+     "da": "#FBE9DF",
+     "toc": "#CDD3E0",
+     "ao": "#FCFBFE",
+     "vien": "#D3CCE6",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Vô Cấu lão tổ",
+  "bang": 8,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT6",
+    "tên/tả có 'lão/tổ' mà tóc sẫm #2C2826"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Vô Cấu lão tổ', 'nửa người nửa thi, da ngăm, thật thà đờ đẫn', '#94705A', '#2C2826', '#7E8A92', '#D2D4CC', '#474F56', vai=(1.16, 1.08), sau='khong', dinh='nho', cai='dai', tram='#474F56', mai='nguoc', nhin='trang', mong='#C9CCC4', may='thang', mieng='mim', co_ao='tron'),"
+  ],
+  "sua_sau": [],
+  "nguon": "da ngăm, thật thà (2341), đờ đẫn (2342)",
+  "chuong": [
+   2341,
+   2342
+  ],
+  "tu_them": "",
+  "ta_ve": "nửa người nửa thi, da ngăm, thật thà đờ đẫn",
+  "quan_he_da_ve": [
+   {
+    "ten": "Hoa Tây tiên tử",
+    "id": "c00239",
+    "rel": "đạo lữ",
+    "nhom": "than",
+    "da_ve": "Hoa Tây tiên tử",
+    "khai": {
+     "da": "#FEEBE2",
+     "toc": "#4A2430",
+     "ao": "#F2789A",
+     "vien": "#FFF0E4",
+     "mai": "bay",
+     "nhin": "nu_sac",
+     "mieng": "son",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Việt hoàng",
+  "bang": 10,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "áo truyện tả lam mà khai báo ao=#6E1E24 vien=#C9A24A"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Việt hoàng', 'vua nước Việt, ma tu hút huyết, răng nanh', DA, '#1E1C20', '#6E1E24', '#C9A24A', '#3A1014', sau='dai', dinh='bui', mai='nguoc', cai='quan', tram='#C9A24A', nhin='sac', mong='#B8323A', may='ram', mieng='nanh', co_ao='dung'),"
+  ],
+  "sua_sau": [],
+  "nguon": "vua nước Việt bị bắt (320); thực ra tu sĩ Trúc Cơ hậu kỳ luyện tà công hút huyết, răng nanh trắng, âm hiểm (321); tóc đen dài khi bỏ mũ miện (chỉ DB, chương gốc không thấy câu này); hút huyết Lam bào nhân thì trẻ lại còn ~30 tuổi (321), sau đó mặt già đi tiều tụy khi phun tinh huyết (324, DB). Màu áo không tả",
+  "chuong": [
+   30,
+   320,
+   321,
+   324
+  ],
+  "tu_them": "",
+  "ta_ve": "vua nước Việt, ma tu hút huyết, răng nanh",
+  "quan_he_da_ve": [
+   {
+    "ten": "Lam bào nhân",
+    "id": "c00395",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Hắc Sát giáo chủ",
+    "khai": {
+     "da": "#E0C4A2",
+     "toc": "#8A8A8E",
+     "ao": "#2F4670",
+     "vien": "#A83A34",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "toe",
+     "rau": true,
+     "gia": 1,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": []
+ },
+ {
+  "ten": "Húc Thiên",
+  "bang": 11,
+  "gioi": "nam",
+  "co": [
+   [
+    "🟠",
+    "QT0.1",
+    "áo truyện tả den mà khai báo ao=#3E3B55 vien=#B7B2D0"
+   ]
+  ],
+  "khai_bao": [
+   "luot_lon.py",
+   "M('Húc Thiên', 'Khí Linh tộc, Huyền Linh, bào tím than, mắt sắc', '#EFE3D8', '#1F1D26', '#3E3B55', '#B7B2D0', '#26243A', mai='nguoc', cai='quan', tram='#B7B2D0', nhin='sac', may='kiem', mieng='meo', co_ao='dung'),"
+  ],
+  "sua_sau": [],
+  "nguon": "nam tử Linh tộc mặc trường bào, song mục sắc bén dị thường, đứng trên đoá Huyết Liên, hay mỉm cười, tàn nhẫn coi thường vãn bối (1242, 1240); một trong Bát Đại Huyền Linh Khí Linh tộc, thủ lĩnh truy sát (1238, 1242); nguyên thần cao vài tấc trong Huyết Vân (1248). DB ghi \"tiểu ảnh hắc bào\" là SAI người: đó là một trong ba tiểu ảnh ở 1240, không phải Húc Thiên. Chương gốc không tả màu bào, tóc, tuổi (chỉ \"nam tử\")",
+  "chuong": [
+   1238,
+   1240,
+   1242,
+   1248
+  ],
+  "tu_them": "",
+  "ta_ve": "Khí Linh tộc, Huyền Linh, bào tím than, mắt sắc",
+  "quan_he_da_ve": [
+   {
+    "ten": "Phệ Viêm",
+    "id": "c00299",
+    "rel": "khác",
+    "nhom": "other",
+    "da_ve": "Phệ Viêm",
+    "khai": {
+     "da": "#EFE3D8",
+     "toc": "#7A2A22",
+     "ao": "#B8392B",
+     "vien": "#F0B8A0",
+     "mai": "nguoc",
+     "nhin": "sac",
+     "mieng": "meo",
+     "rau": false,
+     "gia": 0,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#E8826A"
+    }
+   },
+   {
+    "ten": "Hoàn Thiên Kỳ",
+    "id": "c00517",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hoàn Thương Kì",
+    "khai": {
+     "da": "#EBC9A8",
+     "toc": "#C9A24A",
+     "ao": "#6B7F3A",
+     "vien": "#C9B070",
+     "mai": "lech",
+     "nhin": "sac",
+     "mieng": "nhech",
+     "rau": false,
+     "gia": 0,
+     "co": 0.92,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": "#FFFFFF"
+    }
+   },
+   {
+    "ten": "Hàn Lập",
+    "id": "c00001",
+    "rel": "kẻ thù",
+    "nhom": "thu",
+    "da_ve": "Hàn Lập",
+    "khai": {
+     "da": "#D9A673",
+     "toc": "#2B2A33",
+     "ao": "#5FA08F",
+     "vien": "#DCEBDD",
+     "mai": null,
+     "nhin": null,
+     "mieng": null,
+     "rau": false,
+     "gia": null,
+     "co": 1,
+     "vai": [
+      1,
+      1
+     ],
+     "phu": [],
+     "quang": null
+    }
+   }
+  ],
+  "quan_he_khac": [
+   "Khí Linh Tộc (thành viên)",
+   "Linh Tộc (thành viên)"
+  ]
+ }
+]
