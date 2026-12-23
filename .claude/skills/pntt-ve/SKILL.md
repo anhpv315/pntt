@@ -84,6 +84,8 @@ Mở PNG bằng Read và sửa xong mới gửi. Kiểm:
 - [ ] Không ai na ná ai: render `tat-ca.svg` rồi chạy `python3 -B .claude/skills/pntt-ve/giong.py`; xem bằng mắt các cặp đầu bảng (khoảng dưới 9). Tách bằng kiểu tóc, râu, `tay` (tay áo khác màu), `lot`, `canh_kieu`; không tách bằng vật bịa, **không kéo giãn đầu** (tóc, búi méo theo; user đã chê).
 - [ ] Nhân vật cũ không đổi: sao `khung-a.svg` ra scratchpad trước khi sửa hàm dùng chung, rồi so lại.
 
+Xong lượt lớn: rà theo skill `pntt-ve-audit` (quy tắc ở `.claude/skills/pntt-ve-audit/quy-tac.md`; chi tiết truyện tả phải giống, suy đoán phải có cơ sở).
+
 ### 5. Gửi user và nhận góp ý
 - **Cần ảnh phim:** ai có quá ít thông tin, hoặc vẽ xong không có điểm nhấn lấy từ truyện (điểm nhấn tự bịa không tính), thì ghi vào mục "Cần ảnh phim" trong `ke-hoach.md` (thiếu gì, cần ảnh thấy rõ gì) và hỏi user khi gửi bảng.
 - Gửi đường dẫn PNG, nêu chi tiết tự thêm và điểm còn phân vân.

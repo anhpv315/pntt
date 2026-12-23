@@ -4,18 +4,25 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: Vẽ bộ nhân vật chibi khung A
-state: IN_PROGRESS
-stopped_at: 585 người có tả đã vẽ (bảng 2-31); mẫu bóng mực khói cho 365 người không có tả ở thu-bong.png
-next: User duyệt mẫu bóng -> lọc thú/nhóm/pháp bảo -> dựng bảng bóng cho người không có tả (bong.py)
-blocker: user duyệt mẫu bóng; user rà bảng 13-31
-changelog: agent-logs/changelogs/2026-12-23-ve-hang-loat.md
+task: Audit hình vẽ 585 nhân vật chibi (skill pntt-ve-audit)
+state: PAUSED
+stopped_at: Đã tạo skill pntt-ve-audit và kế hoạch design/k6-nhan-vat/ke-hoach-audit.md; chưa viết kiem_ve.py
+next: User chốt chế độ tự động -> P0 viết hang-doi/kiem_ve.py, chạy cả bộ -> P1 chạy thử L5
+blocker: User chốt: chạy tự động (ghi vào skill + CLAUDE.md?), kiểm chéo chỉ kết luận 🔴, chạy thử L5
+changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-23 — Audit hình vẽ nhân vật
+- Skill .claude/skills/pntt-ve-audit/ (quy trình + quy-tac.md 20 mục); kế hoạch design/k6-nhan-vat/ke-hoach-audit.md (P0–P5).
+- Đề xuất chờ user chốt: chạy tự động đến hết (chỉ gom can-chot.md cuối), dừng nếu L5 có >10% trích sai hoặc >30% bất đồng 🔴.
+- Kiểm chéo: chỉ kết luận làm đổi chi tiết 🔴 (giới, tuổi, tầm vóc, màu đã tả) giao agent thứ 2.
+- Quan hệ lấy từ DB relations: vừa xét cặp giống (QT9b), vừa làm cơ sở suy đoán (QT18.2b).
+- Việc vẽ còn dở: mẫu bóng thu-bong.png chờ user duyệt; user rà bảng 13-31.
 
 ### 🚧 2026-12-23 — Hình bóng cho người không có câu tả
 - Mẫu: design/k6-nhan-vat/bong.py -> thu-bong.png (bóng mực khói, nam đội quan, nữ búi đuôi, giữ dải đai + lá chữ ký)
 - Còn 365 người không có tả (46 nữ); cần lọc thú, nhóm, pháp bảo sang đợt linh thú trước khi dựng
-- Quy tắc audit gom ở design/k6-nhan-vat/quy-tac-audit.md (đầu vào skill audit sắp tới)
+- Quy tắc audit hình vẽ: skill pntt-ve-audit (.claude/skills/pntt-ve-audit/)
 
 ### ✅ 2026-12-23 — Lượt lớn 368 người có tả
 - Vẽ 350, bỏ 18 (lý do ở hang-doi/bao-cao-L1..5.md); tổng bộ 585 người, bảng 2–31; tat-ca.png chụp nửa cỡ

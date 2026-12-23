@@ -166,7 +166,7 @@
 
 ### G-117 ⚪ 🔓 Skill pntt-ve: công cụ thiếu trên máy
 - `render.sh` gọi `google-chrome` (máy chỉ có Google Chrome.app) và không có quyền chạy; `giong.py` cần numpy, pillow (venv dự án không có). Phiên 2026-12-23 chạy tạm qua scratchpad. User đang sửa skill.
-- Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở quy-tac-audit.md mục H).
+- Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
 ## Đã đóng
 - **G-111** 🟠 ✅ (2026-12-23) K4 thu thập log truy cập (cookie `vid` 400 ngày, từ khoá tìm kiếm, mốc `doc_den`, referer) nhưng web CHƯA có trang Quyền riêng tư: phải gắn `docs/k2-quyen-rieng-tu.md` vào trang K2 trước hoặc cùng lần deploy K3 đợt 2 + K4. Lưu ý: log 30 ngày có `vid` nên nối được các lượt của cùng 1 trình duyệt trong 30 ngày (đã nêu trong bản nháp). **2026-12-23:** đã có /quyen-rieng-tu (+ /gioi-thieu, /dieu-khoan, footer); chờ deploy. **Đóng 2026-12-23:** đã deploy, /quyen-rieng-tu trả 200.
