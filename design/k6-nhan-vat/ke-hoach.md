@@ -1,6 +1,6 @@
 # Kế hoạch vẽ nhân vật chibi (khung A)
 
-Phạm vi: 81 nhân vật xuất hiện từ 10 lô trở lên (DB `web_char.n_mentions`). Đã xong 13 (4 người đầu, đợt 1, Huyền Cốt), đợt 2–4 thêm 23, còn 45 xếp sau.
+Phạm vi: 81 nhân vật xuất hiện từ 10 lô trở lên (DB `web_char.n_mentions`). Đã vẽ hết 81, cộng thêm người ít xuất hiện hơn: tổng 136 hình (36 ở `khung-a`, 100 ở lượt lớn `bang-2` đến `bang-6`).
 
 ## Quy trình cho mỗi nhân vật
 Không vẽ chỉ theo câu tả ngoại hình (bài học Ngân Nguyệt). Làm phiếu tạo hình đủ 5 mục rồi mới vẽ:
@@ -32,7 +32,7 @@ Kiểm sau khi vẽ: che tên vẫn đoán được; đặt cạnh nhân vật c
 | Mặc đại phu | phàm nhân, "quỷ thủ" Lam Châu, thầy thuốc Thất Huyền môn | hiền từ bề ngoài, bệnh tật, mưu mô | mặt xám có hắc khí, tóc bạc khô gầy (ch. 56); *râu dài bạc, hồ lô thuốc* | dễ |
 | Lệ Phi Vũ | phàm nhân, đệ tử giang hồ Thất Huyền môn | hiệp khách trẻ, lãnh khốc, sống gấp | cẩm bào trắng, trường đao; *tóc đuôi ngựa* | dễ |
 | Tử Linh | Diệu Âm Môn, Loạn Tinh Hải | mỹ nhân bí ẩn, mang thù | áo tím, che mặt bằng khí tím | dễ |
-| Cực Âm tổ sư | chủ Cực Âm đảo, ma đạo, tu Huyền Âm đại pháp | lạnh, nham hiểm | mặt tái, mắt dài nhỏ, hắc bào, râu ngắn, áo trùm xanh đậm, lửa xanh lá (theo phim, user chọn; truyện tả lửa đen ch. 400, 463); *mắt đỏ sẫm* | dễ |
+| Cực Âm tổ sư | chủ Cực Âm đảo, ma đạo, tu Huyền Âm đại pháp | lạnh, nham hiểm | mặt tái, mắt dài nhỏ, hắc bào, râu ngắn, áo trùm xanh đậm, lửa xanh lá, hình xăm trên trán, râu tóc xám (theo phim, user chọn; truyện tả lửa đen ch. 400, 463); *mắt đỏ sẫm* | dễ |
 | Nguyên Dao | tán tu, về sau nửa người nửa quỷ | diễm lệ, kiều mị, trọng tình; phe thiện nên sáng màu | da trắng tuyết, tóc xoã, vòng vàng trán (ch. 431), áo đỏ cổ chữ V (user chọn; truyện tả cung trang lục ch. 1789). Hắc bào chỉ là áo trùm giấu thân phận; về sau áo trắng (ch. 2305) | vừa |
 | Khúc Hồn | thi thể Trương Thiết bị luyện thành thi nhân | to lớn, vô hồn, trung thành | cao hơn người thường hai cái đầu, nón tre, áo xanh; *da xám, mắt trống* | vừa |
 | Băng Phượng | thập cấp yêu thú, chủ Băng Hải, hậu duệ Thiên Phượng | cao ngạo, băng giá | ngân sam, da tuyết, mắt ánh bạc; đôi cánh băng (ch. 1055, 1077); *tóc xanh băng, lông vũ trên tóc* | vừa |
@@ -40,9 +40,54 @@ Kiểm sau khi vẽ: che tên vẫn đoán được; đặt cạnh nhân vật c
 
 *Chữ nghiêng*: tự thêm, truyện chưa thấy tả.
 
-## Các đợt sau
-- **Đợt 2, Nhân giới:** Mộ Phái Linh, Lâm Ngân Bình, Tân Như Âm, Nghiên Lệ, Hướng Chi Lễ, Vương Thiền, Ngao Khiếu. Huyền Cốt đã vẽ: thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
-- **Đợt 3, Linh giới:** Thanh Nguyên Tử, Mạc Giản Ly, Băng Phách, Bảo Hoa, Hải Đại Thiếu, Khí Linh Tử, Chu Quả Nhi, Bạch Quả Nhi.
-- **Đợt 4, Ma tộc và dị tộc:** Hoàng Kim Cự Giải, Nguyên Yểm, Huyết Quang, Hắc Ngạc, Tiêm Tiêm, Lục Túc, Đoạn Thiên Nhận, Minh Trùng Mẫu.
+## Đợt 2 (đã vẽ, user đã góp ý)
+| Nhân vật | Truyện có | Tự thêm |
+|---|---|---|
+| Mộ Phái Linh | hoàng sam (ch. 1130), diễm lệ, lạnh ngạo | theo phim (user đưa ảnh): búi cao với một vòng cài vàng, đai xanh lục (user: bớt trang sức, bỏ dây chuyền); áo giữ màu truyện, vàng nhạt để khác Hướng Chi Lễ |
+| Lâm Ngân Bình | ngân bào, lụa trắng che mặt, tóc xoã vai (ch. 860), ngân vân trên trán (ch. 863) | theo phim (user đưa ảnh): khăn trùm xanh ngọc, vương miện bạc; áo ngân bào và lụa che mặt như truyện |
+| Tân Như Âm | áo lam (ch. 273), ốm yếu tiều tụy (ch. 346), trận pháp sư | trận bàn cầm tay, tóc vắt vai |
+| Nghiên Lệ | mặt tròn, chân trần, kim hoàn trên trán (ch. 370), nhỏ nhắn, áo trắng (ch. 2305); là sư tỷ Nguyên Dao nên phải chững chạc hơn | búi cao cài trâm, đai hồng |
+| Hướng Chi Lễ | hoàng bào, thân mập (ch. 1680), mắt ti hí, nếp nhăn (ch. 963), có râu | dáng râu; vàng đất trầm |
+| Vương Thiền | mặt nạ bạc, lục bào, mắt đỏ (ch. 254) | cổ đỏ sẫm |
+| Ngao Khiếu | tóc dài bạc trắng, ngân bào sọc đen (ch. 1962, 2139, 2246), Ngân Nguyệt Lang tộc | tai sói (theo loài) |
 
-Vibe của đợt 2–4 chưa chốt: lập phiếu tạo hình khi tới đợt.
+## Đợt 3 (đã vẽ, chờ user góp ý)
+| Nhân vật | Truyện có | Tự thêm |
+|---|---|---|
+| Thanh Nguyên Tử | hôi bào, râu dài ba xích (ch. 1449), kiếm lục oánh trên lưng (Nguyên Anh, ch. 1789) | râu tóc bạc một phần (user dặn, vì cao tuổi) |
+| Mạc Giản Ly | tóc trắng, tai to dài, hiền từ (ch. 2144), có chòm râu (ch. 2254) | màu áo lam nhạt |
+| Băng Phách | áo vàng (ch. 2356), mắt lấp lánh như sao (ch. 1270), tổ sư sáng tạo Kiền Lam Băng Diễm (ch. 1082) | búi tóc, cầm lửa trên tay |
+| Bảo Hoa | bạch y, chân trần, đóa hoa hồng phấn dưới chân (ch. 1804) | màu tóc tím sẫm |
+| Hải Đại Thiếu | nho bào trắng, mày kiếm, quạt xanh biếc (ch. 1712) | viền xanh |
+| Khí Linh Tử | đạo bào vàng, mặt tròn, mộc kiếm đen (ch. 1712, 1713) | búi đạo sĩ |
+| Chu Quả Nhi | hoàng sam, mặt tròn (ch. 2042), mắt to đen láy (ch. 2142) | hai búi, đai cam |
+| Bạch Quả Nhi | bạch y, dáng 17–18, liên hoa lam đậm trên trán (ch. 1800) | tóc buộc hai bên |
+
+## Đợt 4 (đã vẽ, user duyệt hướng giữ nét bản thể)
+| Nhân vật | Truyện có | Tự thêm |
+|---|---|---|
+| Hoàng Kim Cự Giải (Giải Đạo Nhân) | áo xanh (ch. 2206), đạo sĩ trẻ (ch. 2362), mặt đờ đẫn (ch. 2142), mắt ngân quang; bản thể cua vàng (ch. 2102) | giữ đôi càng vàng ở dạng người; búi đạo sĩ |
+| Nguyên Yểm | hắc bào, da trắng như ngọc, mắt tím nhạt, mày như kiếm tới thái dương (ch. 2081) | mũ quan, viền và đai tím |
+| Huyết Quang | thiếu niên thanh tú, huyết bào (ch. 1914, 1942), mắt đỏ; cánh huyết hồng khi ma hóa (ch. 1925) | tóc mái lệch; bỏ vòng tám đầu quỷ cho gọn |
+| Hắc Ngạc | đại hán ngăm đen xấu xí, hắc bào, bản thể Hắc Uyên ngạc (ch. 1592), búa đen lớn (ch. 1952) | đuôi cá sấu, răng nhọn (theo loài), tóc xù; bỏ búa cho gọn |
+| Tiêm Tiêm | da trong như tuyết, tai dài nhọn, tinh thạch trắng trên trán (ch. 1518) | màu áo xanh nhạt, tóc xanh đêm |
+| Lục Túc | áo choàng đen trùm kín, tay thô to có phù văn xám trắng (ch. 1409), mắt xanh biếc, mắt kép; Phù Du tộc | da xám xanh |
+| Đoạn Thiên Nhận | nửa thân thịt nửa kim loại, mắt mũi to, sừng nhọn, lông xanh (ch. 1531) | áo nâu |
+| Minh Trùng Mẫu | hoá thân bé gái 11–12 tuổi, da đen, đồ đen, mắt xám trắng, tinh thạch đen (ch. 2225); bản thể sâu ba đầu, bốn đôi cánh | giữ bốn đôi cánh ở dạng người; kiểu tóc |
+
+## Lượt lớn (100 hình, đã vẽ, chờ user góp ý)
+Khai báo ở `luot_lon.py`, bộ phận ghép ở `bo_phan.py`, truyện tả gì ở `nguon-luot-lon.md`. Bảng 2 yêu tộc, linh vật; 3 Ma giới, dị tộc; 4 lão quái, ma đạo; 5 tu sĩ Nhân giới, Linh giới; 6 nữ tu. `tat-ca.png` gộp cả 136.
+Đã rà lại với chương gốc (sửa 9 người) và tách các nhóm giống nhau (đo bằng `giong.py` của skill).
+
+## Cần ảnh phim
+- [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
+- [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mai Ngưng, Trần Xảo Thiến, Yến Như Yên, Văn Tư Nguyệt, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma, Lý Hóa Nguyên (chương gốc không tả áo, tóc).
+Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyện; hỏi user có ảnh chụp từ hoạt hình không.
+- [x] **Mộ Phái Linh:** user đã đưa ảnh; dặn màu áo theo truyện.
+- [x] **Tân Như Âm:** user duyệt bản hiện tại, không cần ảnh.
+- [ ] **Chu Quả Nhi:** chỉ có áo vàng, mặt tròn, mắt to; không có vật hay kiểu tóc đặc trưng. Cần ảnh nếu có.
+- [x] **Cực Âm tổ sư:** user đã đưa ảnh; hình xăm bên phải trán, râu tóc xám.
+
+## Các đợt sau
+- Huyền Cốt (đợt 2, vẽ sớm): thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
+- Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: chưa lên kế hoạch.

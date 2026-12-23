@@ -31,3 +31,27 @@ Bộ nhân vật vẽ đơn giản, dùng chung một khung, khác nhau ở màu
 - User: hai người vẽ theo ảnh phim quá nhiều chi tiết → lược choàng vảy, khóa xương, khói, khuyên tai, giáp cổ. Ảnh phim chỉ lấy màu và dáng chính.
 - Thêm khoá `co_ao` (8 kiểu cổ, chọn theo thân phận); Băng Phượng cánh một lớp, bỏ ngọc trán.
 - User chọn Nguyên Dao áo đỏ, cổ chữ V (thay cung trang lục).
+- Vẽ xong đợt 2 (7 người) → bảng 20 người. Quy tắc mới của user: ai thiếu thông tin hoặc không có điểm nhấn từ truyện thì ghi vào mục "Cần ảnh phim" của `ke-hoach.md` và hỏi user.
+- Góp ý đợt 2: Lâm Ngân Bình theo ảnh phim (khăn trùm xanh ngọc, vương miện bạc); Nghiên Lệ chững chạc hơn Nguyên Dao; tách hai sắc vàng Mộ Phái Linh và Hướng Chi Lễ.
+- Mộ Phái Linh theo ảnh phim: búi cao cài vàng, dây chuyền; màu áo giữ theo truyện (user dặn).
+- Cực Âm thêm hình xăm trên trán, râu tóc xám (ảnh phim); Lâm Ngân Bình đổi sang ngân bào; user duyệt Tân Như Âm và Ngao Khiếu.
+- Mộ Phái Linh bớt trang sức: bỏ dây chuyền, mão vàng thành một vòng cài trơn.
+- Vẽ xong đợt 3, Linh giới (8 người) → bảng 28 người.
+- Góp ý đợt 3: tai Mạc Giản Ly thu nhỏ; Thanh Nguyên Tử râu tóc bạc một phần.
+
+### Râu tóc cùng màu, đợt 4
+- User: râu và tóc phải cùng màu → `rau` = `toc` cho cả 7 người có râu.
+- Vẽ đợt 4 (8 người Ma tộc, dị tộc), tổng 36. Nguồn từng chi tiết ở `design/k6-nhan-vat/ke-hoach.md`.
+- Giữ nét bản thể khi vẽ dạng người (càng cua, đuôi cá sấu, cánh trùng), giống cách làm với Ngân Nguyệt; chờ user duyệt.
+- User duyệt cách giữ nét bản thể; dặn để ý số chi tiết và tầm vóc. Thu chênh lệch chiều cao cả bộ từ 74–118% về khoảng 80–112% (Man Hồ Tử, Khúc Hồn, Đại Diễn, Hắc Ngạc, Lục Túc, Đoạn Thiên Nhận, Minh Trùng Mẫu); bỏ búa Hắc Ngạc, răng nanh và đinh tán Đoạn Thiên Nhận, gân cánh Minh Trùng Mẫu.
+
+### Lượt lớn 100 người
+- User yêu cầu chạy một lượt khoảng 100 nhân vật. Vẽ hết nhóm từ 10 lô, nhóm 7–9 lô và 13 người 6 lô → tổng 136 hình, chia 5 bảng mới. 36 người cũ giống hệt từng byte SVG.
+- Tách `bo_phan.py` (tóc, mặt, râu, lớp áo ghép tự do) để 100 người không trùng nhau; nguồn ở `nguon-luot-lon.md`.
+- 7 người không vẽ vì truyện không tả; 15 người thiếu điểm nhấn, ghi ở mục "Cần ảnh phim".
+- Phong Hi: tóc bạc → tóc xanh. DB ghi "đầu bạc" do hiểu nhầm mũ quan bạc (ch. 528); ch. 1195 tả rõ "mái tóc xanh". Hồ sơ ngoại hình trong DB có thể sai, cần mở chương gốc khi màu tóc mâu thuẫn.
+
+### Rà lại lượt lớn (user: "chú ý 1 số nhân vật bị giống nhau")
+- Đối chiếu chương gốc, sửa: Hắc Phượng (áo đen, cao; trước là áo trắng, nhỏ), Càn lão ma (tóc hoa râm, khí che mặt), Lục Cực (mặt giáp kín), Địa Huyết (mặt tối, huyết vụ), Thạch Côn (giáp vàng), Thiết Long (chuỳ đen), Vạn Thiên Minh (bỏ ria), Lý Hóa Nguyên (DB gán nhầm câu tả của Hồng Phất). Mộc Thanh da đen là đúng (ch. 1408).
+- Tách các nhóm giống nhau, chủ yếu nữ tu áo sáng tóc đen và nam tu chải ngược: kiểu tóc, tay áo, váy hai màu, hoa văn gấu áo, ba dáng cánh. 36 người đầu không đổi.
+- User chê đầu bị bóp méo ở 14 người → bỏ hẳn phép kéo giãn đầu (`bop`), mọi người dùng lại tỉ lệ đầu chuẩn của khung A.
