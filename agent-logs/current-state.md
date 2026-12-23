@@ -5,11 +5,11 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: K2 trang thông tin + G-112 + soát Opus
-state: DONE
+state: PAUSED
 stopped_at: Đã commit, chưa deploy; prod còn mốc dòng đời sai chỗ ở phần gộp/tách
-next: Deploy lại khi user bảo; push nhánh uptime-main lên main
-blocker: -
-changelog: -
+next: Deploy lại khi user bảo; push nhánh uptime-main hoặc dùng UptimeRobot
+blocker: User: cho phép deploy, chọn cách theo dõi sập và chỗ dựng dashboard
+changelog: agent-logs/changelogs/2026-12-23-g059-k2-g112-deploy.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-23 — K2 + G-112 + soát Opus (chưa deploy)
