@@ -4,17 +4,23 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: K2 trang thông tin + G-112 + soát Opus
-state: PAUSED
-stopped_at: Đã commit, chưa deploy; prod còn mốc dòng đời sai chỗ ở phần gộp/tách
-next: Deploy lại khi user bảo; push nhánh uptime-main hoặc dùng UptimeRobot
-blocker: User: cho phép deploy, chọn cách theo dõi sập và chỗ dựng dashboard
-changelog: agent-logs/changelogs/2026-12-23-g059-k2-g112-deploy.md
+task: Trung tâm giám sát PNTTWIKI trên server munbox + deploy K2, G-112
+state: DONE
+stopped_at: https://pnttwiki.munbox.io.vn chạy đủ số liệu, giao diện mới; prod đã có K2, G-112 và /api/monitor
+next: -
+blocker: -
+changelog: agent-logs/changelogs/2026-12-23-hub-giam-sat-munbox.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-23 — K2 + G-112 + soát Opus (chưa deploy)
+### ✅ 2026-12-23 — Trung tâm giám sát trên munbox + deploy K2, G-112
+- deploy/hub chạy ở munbox:~/pntt-monitor sau NPM; kiểm web 1 phút/lần, kéo /api/monitor 5 phút/lần; vận hành xem deploy/SERVER.md
+- Prod: K2, G-112, DB mới và /api/monitor đã lên; DB prod khớp local (thay cho ghi chú 'chưa deploy' ở mục dưới)
+- Deploy từ máy Linux: bash deploy/deploy.sh (file không có quyền chạy)
+- Tuỳ chọn còn lại: Telegram (TG_TOKEN, TG_CHAT trong .env trên munbox); G-114, G-115
+
+### ✅ 2026-12-23 — K2 + G-112 + soát Opus (đã deploy cùng mục trên)
 - K2: /gioi-thieu (/about), /dieu-khoan, /quyen-rieng-tu, /dmca sửa, footer
-- G-112: load B14 tự áp gộp/tách; DB local 10224 mốc, khớp bản đã duyệt + D4. **Prod đang có mốc sai chỗ, cần deploy lại**
+- G-112: load B14 tự áp gộp/tách; DB local 10224 mốc, khớp bản đã duyệt + D4. Đã deploy.
 - uptime.yml: commit ở nhánh uptime-main, user push `git push origin uptime-main:main`
 - Còn: mốc pre không được split chuyển (i00509 → i03915); ngưỡng 150/3 trong resplit_life là heuristic; kiểm log lỗi Caddy có ghi IP
 - Chờ: G-055/G-076/G-067 (lập kế hoạch), G-001/002/015/016 (cần văn bản), số 429, Telegram, chỗ đặt dashboard
