@@ -5,17 +5,23 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
-state: DONE
-stopped_at: Xong 368 người có tả: vẽ 350, bỏ 18; tổng 585 (bảng 2-31). Chữ ký phiến lá trên đai cả bộ
-next: -
-blocker: user rà bảng 13-31; 3 câu hỏi trùng người ở ke-hoach.md
+state: IN_PROGRESS
+stopped_at: 585 người có tả đã vẽ (bảng 2-31); mẫu bóng mực khói cho 365 người không có tả ở thu-bong.png
+next: User duyệt mẫu bóng -> lọc thú/nhóm/pháp bảo -> dựng bảng bóng cho người không có tả (bong.py)
+blocker: user duyệt mẫu bóng; user rà bảng 13-31
 changelog: agent-logs/changelogs/2026-12-23-ve-hang-loat.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-23 — Lượt lớn 368 người có tả
-- Hàng đợi: design/k6-nhan-vat/hang-doi/hang-doi.json; phiếu agent: hang-doi/phieu-L<n>-<k>.md; ghép: gop_luot.py <n> -> bang_them.py (bảng 13+)
+### 🚧 2026-12-23 — Hình bóng cho người không có câu tả
+- Mẫu: design/k6-nhan-vat/bong.py -> thu-bong.png (bóng mực khói, nam đội quan, nữ búi đuôi, giữ dải đai + lá chữ ký)
+- Còn 365 người không có tả (46 nữ); cần lọc thú, nhóm, pháp bảo sang đợt linh thú trước khi dựng
+- Quy tắc audit gom ở design/k6-nhan-vat/quy-tac-audit.md (đầu vào skill audit sắp tới)
+
+### ✅ 2026-12-23 — Lượt lớn 368 người có tả
+- Vẽ 350, bỏ 18 (lý do ở hang-doi/bao-cao-L1..5.md); tổng bộ 585 người, bảng 2–31; tat-ca.png chụp nửa cỡ
+- Hàng đợi: design/k6-nhan-vat/hang-doi/hang-doi.json; phiếu agent: hang-doi/phieu-L<n>-<k>.md; ghép: gop_luot.py <n> -> bang_them.py (bảng 13+); sửa sau soi: _sua() cuối bang_them.py; đo giống: hang-doi/giong_bang.py
 - Chữ ký phiến lá trên đai (la_ky trong ve_nhan_vat.py), user chốt: lá to nghiêng trái, viền đen 4px, gân 3px
-- Người không có tả: tạm chưa vẽ (user dặn)
+- User chốt: Dạ Xoa Vương ≠ Bất Diệt Thiên Tôn; Phúc Thiên Cư Sĩ = lão tổ Bạch gia; Tần Mị Nhi giữ mặt trẻ
 
 ### 🚧 2026-12-23 — Khung nhân vật chibi (tạm chốt khung A)
 - Đã vẽ 186 người: 36 ở khung-a (ve_nhan_vat.py), 150 ở bang-2..9 (luot_lon.py + bo_phan.py); gộp ở design/k6-nhan-vat/tat-ca.png; cách vẽ ở skill pntt-ve
