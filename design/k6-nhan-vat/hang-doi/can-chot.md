@@ -5,7 +5,6 @@ Mức tin: truyện / chỉ DB / mơ hồ / mâu thuẫn / không có.
 
 | Nhân vật | Chi tiết cần chốt | Thông tin đã có (chương) | Mức tin | Phương án gợi ý | Cơ sở gợi ý | User chốt |
 |---|---|---|---|---|---|---|
-| Hợp Hoan lão ma | Ngoại hình: user nhớ là cha Đổng Huyên Nhi, ái nam ái nữ, trẻ | Truyện tả Hợp Hoan lão ma (danh hiệu Đại trưởng lão Hợp Hoan Tông, họ Dịch) là "hắc bào đại hán" (730, 839, 747). Người trẻ âm nhu, "âm dương đồng thể" đi cùng Đổng Huyên Nhi là Cổ lão ma = Vân Lộ lão ma (728), đã vẽ ở bảng 4 | mâu thuẫn | giữ Hợp Hoan lão ma = đại hán hắc bào (đã bỏ râu tự thêm); Vân Lộ lão ma giữ dáng tuấn mỹ âm nhu | QT0: chi tiết truyện đã tả; truyện không nói ai là cha Đổng Huyên Nhi | |
 
 ## Đã chốt
 
@@ -22,3 +21,5 @@ Mức tin: truyện / chỉ DB / mơ hồ / mâu thuẫn / không có.
 | Linh Long | tuổi/tóc Linh Long | chỉ biết là hiền chất của đại trưởng lão Diệp gia, giải pháp trận (ch. 957) | mơ hồ | giữ thanh niên tóc đen | hậu bối, không tả thêm | tóc đen (2026-12-23) |
 | Hoa tiên tử (Thiên Hồ) | Có cùng người với Hoa Tây tiên tử (đạo lữ Vô Cấu lão tổ, đã vẽ) không | ch.1725 'Hoa tiên tử' của Thiên Hồ tộc; truyện không nối rõ với Hoa Tây (ch.2341+) | mơ hồ | giữ 2 người riêng như hiện tại | khác tộc/bối cảnh theo ghi chú cũ | giữ 2 người khác nhau (2026-12-23) |
 | Thuyên nhi | ĐÃ ÁP DỤNG TẠM: mặt thiếu nữ (mai=giua, nhin=nu) thay mặt trẻ con | "thiếu nữ nhỏ tuổi nhất", "tuổi nhỏ thích đùa giỡn" (1210, 1212, 1215) | mơ hồ | giữ thiếu nữ; nếu truyện có tuổi < 15 thì trả lại mặt trẻ con | QT7: thiếu nữ không phải trẻ con | giữ thiếu nữ (2026-12-23) |
+
+| Hợp Hoan lão ma | Ngoại hình: user nhớ là cha Đổng Huyên Nhi, ái nam ái nữ, trẻ | Truyện tả Hợp Hoan lão ma (danh hiệu Đại trưởng lão Hợp Hoan Tông, họ Dịch) là "hắc bào đại hán" (730, 839, 747). Người trẻ âm nhu, "âm dương đồng thể" đi cùng Đổng Huyên Nhi là Cổ lão ma = Vân Lộ lão ma (728), đã vẽ ở bảng 4 | mâu thuẫn | giữ Hợp Hoan lão ma = đại hán hắc bào (đã bỏ râu tự thêm); Vân Lộ lão ma giữ dáng tuấn mỹ âm nhu | QT0: chi tiết truyện đã tả; truyện không nói ai là cha Đổng Huyên Nhi | giữ Hợp Hoan lão ma = hắc bào đại hán (đại trưởng lão); người trẻ ái nam ái nữ là Vân Lộ lão ma = lão tổ Hợp Hoan Tông, cha Đổng Huyên Nhi, đã vẽ đúng (2026-12-23) |

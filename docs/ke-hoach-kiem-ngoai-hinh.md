@@ -8,7 +8,7 @@ Audit hình vẽ có 22 cờ báo nhầm. Nguyên nhân chia làm hai nhóm:
 1. **DB gán nhầm hoặc ghi lệch** (khoảng 1/3). Ví dụ:
    - Câu tả của người khác cùng cảnh bị gán cho nhân vật: tóc bạc của Linh Long (ch. 957), bản thể "lão già áo lục" của Bích Ảnh (chương gốc không có), lửa lam của Huyền Cốt (ch. 421 không có), "nhỏ nhắn áo trắng" của Hắc Phượng Yêu Vương, áo trắng của Triệu lão, thủ trạc của Liễu nhi, tóc xoăn của Kim lão quái.
    - Số chương lệch 1–10: Huyết Nhiên và Hắc Lân ghi ch. 2257, thật ra ở 2259. Thiên Phong chân quân thật ra ở 884.
-   - Danh hiệu dùng chung: "Hợp Hoan lão ma" là danh hiệu đại trưởng lão Hợp Hoan Tông. Người trẻ âm nhu đi cùng Đổng Huyên Nhi là Vân Lộ lão ma, dễ bị lẫn.
+   - Danh hiệu dùng chung: "Hợp Hoan lão ma" là danh hiệu đại trưởng lão Hợp Hoan Tông. Người trẻ âm nhu đi cùng Đổng Huyên Nhi là Vân Lộ lão ma (lão tổ Hợp Hoan Tông, cha Đổng Huyên Nhi theo user), dễ bị lẫn. DB đang ghi quan hệ Vân Lộ ↔ Đổng Huyên Nhi là "khác", và "Vân Lộ huynh đệ hắc bào đại hán" cần kiểm lại; P3 nên kèm sửa `relations` cho các trường hợp user đã chốt.
 2. **Công cụ audit đọc cả câu ngữ cảnh** (khoảng 2/3). Nguồn tóm tắt (`nguon-luot-lon.md`, phiếu) có nhắc người khác trong cảnh, ví dụ cha của Đồng Cảnh hay lão chủ tiệm cạnh Tiểu Hắc. Regex của `kiem_ve.py` bắt nhầm những câu đó. Đây không phải lỗi DB.
 
 Đo nhanh: 414/2545 câu tả ngoại hình (16%) nằm ở chương không có tên hay tên khác của nhân vật. Trong đó 314 câu thì cả ±1 chương cũng không có tên. Đây chỉ là tín hiệu, chưa chắc là sai, vì truyện hay gọi "lão giả", "nữ tử". Dữ liệu này hiện lên web (mục ngoại hình, `db.looks`) nên lỗi ảnh hưởng cả web lẫn hình vẽ.

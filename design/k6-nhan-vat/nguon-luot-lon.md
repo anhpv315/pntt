@@ -63,7 +63,7 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Ngụy Vô Nhai | thanh sam lão giả (771); thanh sam lão giả (790); ẩn trong lục vụ (khói xanh) (804); mặt trắng bệch, hai mắt ảm đạm khi bị thương (811); da tay trong suốt, sắc mặt hồng nhuận (834); chủ tu độc công, Phúc Thi chi độc (độc rắn) (782); độc vụ ngưng thành Độc Giao bích lục (813) | lão giả thanh sam, độc vụ, độc xà đen xanh rêu; tóc hoa râm theo user |
 | Cát Thiên Hào | hắc bào, mặt có tầng hắc khí do ma công, khuôn mặt khá thanh tú (908) | Âm La tông, mặt phủ hắc khí |
 | Hoa Thiên Kỳ | đầu quấn khăn xanh (964); mặt vằn (975); lam bào, khăn đỏ quấn đầu, mặt có bích văn chớp động (977); mặc lam bào Độc Thánh Môn, mặt xăm đồ hình màu xanh (996) | Độc Thánh Môn, khăn đỏ, xăm xanh |
-| Vân Lộ lão ma | trông hơn hai mươi tuổi, cẩm bào, tuấn mỹ, mắt tang thương (728); thanh niên tuấn mỹ âm nhu (744) | Hợp Hoan tông, tuấn mỹ âm nhu |
+| Vân Lộ lão ma | trông hơn hai mươi tuổi, cẩm bào, tuấn mỹ, mắt tang thương (728); thanh niên tuấn mỹ âm nhu (744); user chốt 2026-12-23: lão tổ Hợp Hoan Tông, cha của Đổng Huyên Nhi (bản dịch không nói thẳng); chương gốc 728: hơn hai mươi tuổi, cẩm bào hoa lệ, da trắng, tuấn mỹ, khí âm nhu như nữ giả nam trang, "âm dương đồng thể" | Hợp Hoan tông, tuấn mỹ âm nhu |
 | Thất thúc | đầu to, tướng mạo kì lạ (958); đầu to (963); đầu to (969); đầu to, quái dị (975); đầu to (992) | Diệp gia, đầu to kì dị |
 | Phong lão quái | tóc búi hình tam giác, chân trần, mặt ngựa dài (1178); lão giả mặt ngựa (1179) | mặt ngựa, búi tam giác, chân trần |
 | Đông Môn Đồ | râu dài, sắc mặt âm trầm, áo lục bào (780); áo xanh lục (790); lục bào (819) | Lục bào, râu dài, âm trầm |
