@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: 235 người + chữ ký phiến lá trên đai; bắt đầu chạy 368 người có tả còn lại, 5 lượt x 80 (hang-doi/)
-next: Chạy lượt 1: 8 subagent tra phiếu -> gop_luot.py 1 -> render, soi -> commit
+stopped_at: Lượt 1/5 xong: 73 người (bảng 13-16), bỏ 7; tổng 308. Tách cặp giống bằng _sua() cuối bang_them.py
+next: Chạy lượt 2 (hàng đợi 80-159) theo hang-doi/prompt.md -> gop_luot.py 2 -> soi, giong_bang.py -> commit
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
