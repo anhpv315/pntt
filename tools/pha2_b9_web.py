@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, 'data', 'pntt.db')
 
 INDEXES = [
+    "CREATE INDEX IF NOT EXISTS web_ep_event ON event_participants(event_id, ref_id)",   # thiếu thì journey() quét cả bảng
     "CREATE INDEX IF NOT EXISTS web_rel_src_ro ON relations(source_id, start_ro)",
     "CREATE INDEX IF NOT EXISTS web_rel_tgt_ro ON relations(target_id, start_ro)",
     "CREATE INDEX IF NOT EXISTS web_sc_ent_attr ON state_changes(entity_id, attribute, ro)",

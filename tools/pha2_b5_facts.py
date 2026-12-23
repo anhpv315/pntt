@@ -148,6 +148,7 @@ def main():
     CREATE INDEX events_ro ON events(start_ro); CREATE INDEX events_group ON events(group_id);
     CREATE TABLE event_participants(event_id INTEGER REFERENCES events(id), name TEXT, ref_id TEXT, role TEXT);
     CREATE INDEX event_participants_ref ON event_participants(ref_id);
+    CREATE INDEX web_ep_event ON event_participants(event_id, ref_id);
     CREATE TABLE state_changes(id INTEGER PRIMARY KEY, batch TEXT, entity TEXT, entity_type TEXT, entity_id TEXT,
       attribute TEXT, old_value TEXT, new_value TEXT, seq INTEGER, ro INTEGER, note TEXT, quote TEXT, kind TEXT,
       realm_id TEXT, stage_rank INTEGER, reliable INTEGER, value_id TEXT, audit TEXT);

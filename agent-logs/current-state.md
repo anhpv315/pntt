@@ -4,13 +4,17 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: B14 D4 nốt 4 đối tượng còn lại
+task: G-059: giảm CPU trang chủ theo mốc chương
 state: DONE
-stopped_at: B14 D1–D4 xong hết (D4 938/938); DB local 10225 mốc / 1195 đối tượng; chưa deploy
+stopped_at: journey(N) 1,6 s → 0,03 s nhờ index web_ep_event; output không đổi; chưa deploy
 next: -
 blocker: -
 changelog: -
 <!-- STATUS:END -->
+
+### ✅ 2026-12-23 — G-059: journey(N) 1,6 s → 0,03 s (chưa deploy)
+- web/db.py CROSS JOIN; index web_ep_event trong pha2_b5_facts.py, pha2_b9_web.py, đã thêm vào DB local
+- Code cần index trong DB: khi deploy phải đẩy cả DB (deploy.sh đã làm)
 
 ### ✅ 2026-12-23 — B14 D4 nốt 4 đối tượng (938/938)
 - i03896, x01253, x01254, x01255: check_b14 bad=0; đã nạp DB local và áp lại B16 → 10225 mốc / 1195 đối tượng; bản sao trước khi áp lại: data/pntt.db.bak-d4

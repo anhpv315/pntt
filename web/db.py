@@ -1647,7 +1647,7 @@ def journey(N):
                 roles[x['id']] = (x['role'], g)
     evs = defaultdict(dict)
     for r in q("""SELECT p2.ref_id id, coalesce(e.group_id, e.id) g, min(e.start_ro) ro
-                  FROM event_participants p1 JOIN event_participants p2 ON p2.event_id = p1.event_id
+                  FROM event_participants p1 CROSS JOIN event_participants p2 ON p2.event_id = p1.event_id
                   JOIN events e ON e.id = p1.event_id
                   WHERE p1.ref_id=? AND p2.ref_id LIKE 'c%' AND p2.ref_id<>? AND e.start_ro<=?
                   GROUP BY p2.ref_id, g""", HL, HL, L):
