@@ -396,7 +396,21 @@ HONG_A = [(46, -205), (66, -180), (88, -70), (100, -16)]  # mép thân bên ph�
 def x_hong(y): return next(q[0] for q in (bez(HONG_A, t/400)[0] for t in range(401)) if q[1] >= y)
 def dai_eo(c, y1, y2):  # đai chạy hết hai mép hông, hơi võng theo thân
     a, b = x_hong(y1), x_hong(y2)
-    return p(f'M{-a},{y1} Q0,{y1+9} {a},{y1} L{b},{y2} Q0,{y2+9} {-b},{y2}Z', c.dai)
+    return p(f'M{-a},{y1} Q0,{y1+9} {a},{y1} L{b},{y2} Q0,{y2+9} {-b},{y2}Z', c.dai) + (la_ky(a, b, y1, y2) if (y1, y2) == (-95, -70) else '')
+
+# Chữ ký của bộ: phiến lá (hoa văn lá trên Chưởng Thiên Bình, ch. 11–12) giấu trên đai, nhìn qua như thớ dây lưng xoắn.
+# Lá to, nghiêng trái: đầu trên chạm viền trên đai gần mép hông phải, đầu dưới chạm viền dưới đúng chỗ dải đai thõng (x=38).
+# Bụng lá phình lệch kiểu vặn xoắn để nằm gọn trong đai; viền đen 4px, gân chữ S nhẹ 3px. User chốt 2026-12-23.
+def la_ky(a, b, y1, y2, x_tren=72, x_duoi=38, w=18):
+    mep = lambda x, y, r: y + 2 * ((x / r + 1) / 2) * (1 - (x / r + 1) / 2) * 9  # y viền đai (Q võng 9) tại x
+    ax, ay, bx, by = x_tren, mep(x_tren, y1, a), x_duoi, mep(x_duoi, y2, b)
+    dx, dy = bx - ax, by - ay; d = (dx*dx + dy*dy) ** .5; nx, ny = -dy / d * w, dx / d * w
+    if ny < 0: nx, ny = -nx, -ny  # n luôn chỉ phía dưới trục
+    q = lambda k, s: f'{ax + dx*k + nx*s:.1f},{ay + dy*k + ny*s:.1f}'
+    A, B = f'{ax:.1f},{ay:.1f}', f'{bx:.1f},{by:.1f}'
+    return (f'<g fill="none" stroke="{LINE}" stroke-linecap="round" stroke-linejoin="round">'
+            f'<path d="M{A} C{q(.45, -1)} {q(.85, -1)} {B} C{q(.55, 1)} {q(.15, 1)} {A}Z" stroke-width="4"/>'
+            f'<path d="M{A} C{q(.35, .18)} {q(.65, -.18)} {B}" stroke-width="3"/></g>')
 def A(c):
     # tay áo mọc liền từ cổ vai: kẻ mép ngoài và nét trong dừng ở nách, không kẻ lên vai
     ngoai = [(45, -205), (78, -190), (105, -130), (89, -99)]

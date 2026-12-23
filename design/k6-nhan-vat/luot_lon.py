@@ -1,4 +1,4 @@
-"""Lượt lớn: 150 nhân vật trên khung A, chia 8 bảng -> bang-2.svg ... bang-9.svg, và tat-ca.svg (cả 186 người).
+"""Lượt lớn: 199 nhân vật trên khung A, chia 11 bảng -> bang-2.svg ... bang-12.svg, và tat-ca.svg (cả 235 người).
 Nguồn từng chi tiết: nguon-luot-lon.md."""
 import pathlib
 from types import SimpleNamespace as NS
@@ -181,6 +181,61 @@ BANG = {
     F('Tà Liên', 'mặt giống Bảo Hoa, lạnh như băng, cung trang lục', '#FBEFEA', '#3A2436', '#2F7F56', '#BFE3C4', '#1E4E3A', sau='dai', dinh='vong1', cai='dai', tram='#BFE3C4', mai='giua', nhin='nu_sac', mong='#8E4A78', may='xech', mieng='mim', ma=False, co_ao='ngang', lot='soc', van='#1E5E40'),
     M('Bất Diệt Thiên Tôn', 'cự hán da ngăm, sừng cong, gai xương sau lưng', '#6E5548', '#28242A', '#4A4048', '#8E7A6A', '#2A2329', vai=(1.22, 1.16), tran=True, sau='khong', mai='ngan', nhin='ti', mong='#E8A03A', may='thang', mieng='toe_trang', co_ao='ho', sung='#D9CDB2', phu=['gai_lung', 'sung_cong']),
     M('Dương Lộc', 'chân linh đầu hươu thân gấu', '#B98756', '#6E4A2E', '#5C4030', '#A8835A', '#38261C', vai=(1.22, 1.1), sau='xu', mai='chop', nhin='nu_to', mong='#6E4A22', may='ram', mieng=None, co_ao='ho', sung='#D9C098', phu=['gac_giao', 'tai_huou', 'mui_huou', 'vuot_to']),
+]),
+10: ('Nhân giới: bang phái, Mộ Lan, ma tu', [
+    M('Kim lão quái', 'Cổ Kiếm Môn, lão giả to béo mặt hồng, tay to', '#F2C2A2', BAC, '#A8843A', '#EFE3C0', '#5A4220', vai=(1.2, 1.1), sau='khong', dinh='khong', mai='nguoc', nhin='sac', may='ram', mieng='cuoi', gia=1, ma=True, phu=['tay_to']),
+    M('Cổ Thiên Long', 'Dã Lang bang chủ "Kim lang", gầy tái nhợt tuấn tú', '#F3E1D3', '#24222B', '#2B2A38', '#C9A24A', '#17161E', vai=(.93, 1.0), sau='duoi_thap', dinh='khong', mai='bay', nhin='sac', may='kiem', mieng='mim', co_ao='dung'),
+    M('Trầm Trọng Sơn', 'Tứ Bình bang chủ "Viên tí", lông ngực, tay dài', '#D3A077', '#1E1C22', '#6A3A2E', '#4A2A22', '#2A1C18', vai=(1.2, 1.1), tran=True, co_ao='ho', sau='khong', mai='troc', nhin='ti', may='ram', mieng='meo', phu=['long_nguc']),
+    M('Ngô Kiếm Minh', 'công tử bạch diện mày kiếm, mặt lạnh kiêu ngạo', '#FBEEE4', '#24222B', '#E8EAF0', '#2F3E5A', '#2F3E5A', vai=(.96, 1.06), sau='duoi', dinh='bui', mai='nguoc', nhin='sac', may='kiem', mieng='mim', co_ao='dung'),
+    F('Hồ Bình Cô', 'tán tu Thiên Thủy trại, thiếu phụ thanh tú có sẹo', '#F6DCC8', '#2B2628', '#8FB59A', '#E6F0E4', '#4E7A5E', dinh='cao', cai='tram', tram='#C9A24A', sau='duoi_thap', nhin='nu', may='xuoi', mieng='cuoi', ma=False, co_ao='tron', phu=['seo']),
+    M('Phù Vân Tử', 'Thanh Hư môn, trung niên đạo sĩ gian trá, phất trần', DA, '#26242E', '#B9BEC4', '#F1F1EC', '#6B7480', dinh='cao', mai='nguoc', sau='khong', nhin='ti', may='xuoi', mieng='cuoi', gia=1, phu=['phat_tran']),
+    M('Phong Nhạc', 'Thiên Khuyết Bảo, trung niên sẹo mặt, mũi ưng, áo lam', '#E6C3A0', '#1F1D24', '#2E4468', '#8FA3BF', '#1C2A44', sau='khong', mai='ngan', nhin='ti', may='ram', mieng='meo', co_ao='lech', gia=1, phu=['seo', 'mui_nhon']),
+    M('Từ chủ tiệm', 'chủ tiệm luyện khí họ Từ, tóc bạc mặt hồng', '#F2C2A2', BAC, '#9C7A4E', '#EAD9B5', '#5A4630', co=.94, sau='khong', dinh='nho', mai='nguoc', nhin='hien', may='xuoi', mieng='cuoi', gia=1, ma=True, tui=True),
+    M('Hoàng Long', 'Thiên Trúc Giáo Hộ Pháp, đại hán tóc vàng hoe, áo choàng', '#E2B78F', '#D9B54A', '#4A3F36', '#8A7A5E', '#2A231E', vai=(1.2, 1.1), sau='khong', mai='ngan', nhin='sac', may='ram', mieng='meo', co_ao='choang'),
+    M('Điền Bất Khuyết', 'con thứ Hợp Hoan Tông, mỹ nam âm nhu, độc ác', '#F6E3D6', '#1E1C26', '#3A2A52', '#9C86C4', '#23182F', sau='dai', dinh='bui', cai='tram', tram='#C9CCD6', mai='lech', nhin='sac', mong='#7E5BAA', may='lieu', mieng='son', moi='#8E2E4A', co_ao='lech', vai=(.93, 1)),
+    M('Việt hoàng', 'vua nước Việt, ma tu hút huyết, răng nanh', DA, '#1E1C20', '#6E1E24', '#C9A24A', '#3A1014', sau='dai', dinh='bui', mai='nguoc', cai='quan', tram='#C9A24A', nhin='sac', mong='#B8323A', may='ram', mieng='nanh', co_ao='dung'),
+    M('Cố đông chủ', 'thương nhân trung niên ăn mặc xa hoa, Khôi Tinh Đảo', '#F0CDA9', '#2E2A28', '#2F6A5E', '#E2C060', '#7A5524', dinh='bui', cai='tram', tram='#E2C060', mai='nguoc', rau=True, rau_kieu='ngan', nhin='thuong', may='thang', mieng='cuoi', co_ao='cheo', tui=True),
+    M('Văn Tường', 'thanh niên áo trắng thanh tú, văn nhược', '#FCE3D2', '#2A2A30', '#F6F8FA', '#8FA3C4', '#8C9AB4', sau='duoi_thap', dinh='bui', cai='dai', tram='#8FA3C4', mai='lech', nhin='thuong', may='thang', mieng='cuoi', co_ao='cheo', vai=(.94, 1)),
+    F('Phạm Tĩnh Mai', 'phu nhân Diệu Âm Môn, khăn che mặt, kiều mị', TRANG, '#2A1D24', '#E49AA8', '#FBE9E0', '#B5546A', dinh='cao', cai='tram_cao', tram='#E0B070', mai='bay', nhin='nu', mong='#4A3A44', may='cong', mieng='son', moi='#B5485E', co_ao='v', phu=['khan_che']),
+    M('Hứa Vân', 'tu sĩ áo tro, mặt sẹo, Trúc Cơ vãng lai', '#E6C4A0', '#3A3430', '#8E8E8A', '#C9C7BE', '#55534E', sau='khong', mai='ngan', nhin='thuong', may='thang', mieng='mim', co_ao='cheo', tui=True, phu=['seo']),
+    M('Mục Thượng Sư', 'pháp sĩ Mộ Lan khô gầy, xăm xanh hai má', '#D2B48C', '#A9A8A4', '#4A3B30', '#B08A4E', '#2E2620', vai=(.9, 1), dinh='nho', mai='nguoc', nhin='sac', mong='#5A6A5E', may='xuoi', mieng='mim', co_ao='dung', gia=1, phu=['xam_xanh']),
+    M('Cốc Song Bồ', 'lão giả Ngự Linh Tông áo xanh, mặt âm trầm, rắn phỉ thúy', '#E6CDA8', '#A9A8A4', '#5E9C7E', '#E3F0E4', '#33604A', dinh='nho', mai='nguoc', rau=True, rau_kieu='ngan', nhin='sac', mong='#4A5A40', may='xuoi', mieng='mim', co_ao='cheo', gia=1, phu=['ran']),
+    M('Thiên Khốc tiên sinh', 'pháp sĩ hắc bào trùm kín, hắc khí yêu dị', '#2C2430', '#26222A', '#23202A', '#4A4458', '#18161C', kieu='trum', mat='ghep', nhin='trang', may='khong', mieng='mim', co_ao='choang', vai=(1.05, 1), quang='#6E6A80', phu=['khoi']),
+    M('Điền Chung', 'thần sư thứ tư Mộ Lan, đại hán cẩm bào', '#D8B48A', '#2A2220', '#7A3E2A', '#D9B45A', '#4A2A1E', vai=(1.18, 1.1), dinh='nho', mai='nguoc', nhin='sac', mong='#6A4A30', may='ram', mieng='mim', co_ao='dung'),
+    M('Quật Diệu', 'pháp sĩ Mộ Lan Bái Hỏa Bộ, hỏa mãng quấn người', '#D9A57C', '#2A2024', '#8E2A22', '#E0B890', '#4A2A22', dinh='bui', cai='khong', mai='nguoc', may='ram', nhin='sac', mong='#E0A030', mieng='meo', co_ao='ho', phu=['ran_do']),
+]),
+11: ('Nhân giới, Linh giới: Tinh Cung, Thiên Bằng, Xích Dung', [
+    M('Âu Dương', 'Tiểu Cực Cung, thanh sam nho sinh', DA, '#2E2A2C', '#8DB5D6', '#EEF4FA', '#46688A', cai='khan_nho', tram='#46688A', mai='nguoc', sau='khong', nhin='thuong', may='thang', mieng='cuoi', gia=1),
+    M('Liệt hỏa lão quái', 'trung niên Bách Xảo Viện, tử bào, mày rậm, mắt to', '#EFC9A4', '#2B2428', '#6B4A94', '#D8C8EE', '#3F2C5E', dinh='bui', cai='tram', tram='#4A3470', mai='nguoc', may='ram', nhin='doc', mong='#3A2F4A', mieng='mim', co_ao='dung', gia=1),
+    M('Kim Nguyên', 'lão tán tu Liêu châu, tai vượn, mắt híp, hay cười', '#E8C7A0', '#A9A8A4', '#9C7A4A', '#E6D3A8', '#5E4A2E', dinh='khong', cai='khong', mai='nguoc', rau=True, rau_kieu='chom', nhin='cuoi', may='xuoi', mieng='cuoi', co_ao='cheo', gia=2, phu=['tai_khi']),
+    M('Vân Dật', 'lão giả đội ô quan, cẩm bào, thận trọng', '#EBCBA4', '#A9A8A4', '#7A3E34', '#E6CC8C', '#3E2A24', dinh='khong', cai='quan', tram='#26242E', mai='nguoc', rau=True, rau_kieu='chom', nhin='ti', may='xuoi', mong='#3A332E', mieng='mim', co_ao='cheo', gia=2),
+    M('Triệu lão', 'trưởng lão Tinh Cung, tóc hoa râm, mày dài nhỏ, ngọc đeo lưng', '#EFD0AC', '#A9A8A4', '#4F7098', '#D6E2EF', '#7FB8A4', dinh='khong', cai='khong', mai='nguoc', rau=True, rau_kieu='chom', may='lieu', may_mau='#8A8884', nhin='sac', mong='#3A3A40', mieng='cuoi', co_ao='dung', gia=2),
+    F('Liễu nhi', 'thiếu nữ Đông Thương Hào, áo lam, khôn khéo', '#FCE6D8', '#2C2628', '#5B8CC4', '#E1ECF8', '#35598A', dinh='hai_bui', mai='bang', nhin='nu_sac', mong='#3A2F2C', mieng='cuoi', co_ao='v'),
+    M('Tư lão', 'lão chủ tiệm Lạc Nhật Thành, da khô vàng, mũi ưng', '#D2B66A', '#A9A8A4', '#5E6A78', '#C9D0D8', '#3A424C', dinh='khong', cai='khong', mai='nguoc', rau=True, rau_kieu='ria', nhin='ti', may='xuoi', mong='#3A332E', mieng='mim', co_ao='cheo', gia=2, phu=['mui_nhon']),
+    M('Kim Bàn Tử', 'gã béo mắt nhỏ xíu, cười xảo, lái buôn Thiên Uyên Thành', '#F2D2B0', '#2E2628', '#C99A3E', '#F0DCA0', '#6A4E22', vai=(1.2, 1.15), dinh='tron', cai='khong', mai='bang', nhin='cuoi', may='cong', mieng='cuoi', ma=True, co_ao='tron', gia=0),
+    M('Lam thị Song Ma', 'ma đầu huynh muội Ma Nghiệt đảo, đại hán tóc xõa, lưỡi đỏ', '#EBD0B6', '#1F1C24', '#27315A', '#B0384A', '#1E1C2A', vai=(1.2, 1.1), sau='dai', dinh='khong', cai='khong', mai='bay', may='ram', nhin='sac', mong='#C8303C', mieng='toe', co_ao='ho', ma=False),
+    M('Tàng Hình', 'Linh tộc, lão nho sinh, trận pháp', '#EAD3B5', HOARAM, '#9DBBA8', '#F2EEDC', '#5E7A68', mai='nguoc', sau='duoi_thap', cai='khan_nho', tram='#5E7A68', rau=True, rau_kieu='chom', nhin='thuong', may='ram', mieng='mim', gia=1),
+    M('Húc Thiên', 'Khí Linh tộc, Huyền Linh, bào tím than, mắt sắc', '#EFE3D8', '#1F1D26', '#3E3B55', '#B7B2D0', '#26243A', mai='nguoc', cai='quan', tram='#B7B2D0', nhin='sac', may='kiem', mieng='meo', co_ao='dung'),
+    F('Diệp Sở', 'Diệp gia nằm vùng Mộc tộc, mắt phượng, đai cam', '#FBEFE9', '#26282C', '#A9CDA0', '#F4F0D8', '#E58A2C', dinh='cao', cai='tram', tram='#C9A24A', nhin='nu_sac', mieng='mim', ma=False),
+    M('Thiên Minh', 'Xích Dung tộc, đại hán đầu trọc, hồng bào, cánh lửa', NGAM, '#2A1F1C', '#A8302E', '#D9A23C', '#5A1E1C', vai=(1.18, 1.14), sau='khong', mai='troc', nhin='ti', may='ram', mieng='meo', co_ao='lech', canh=('#F26A3A', '#B8321E'), phu=['canh'], canh_kieu='cao'),
+    M('Bạch Lôi', 'Thiên Bằng tộc, huynh của Bạch Ngưng, cánh bạc', DA, '#2F3A4A', '#EEF0F3', '#4F6A8F', '#3E4F6B', sau='duoi', cai='dai', tram='#B9C4D6', mai='nguoc', lot='khoac', ao2='#CBE3EA', canh=('#E6EBF2', '#A3B0C4'), phu=['canh'], canh_kieu='xoe'),
+    F('Bạch Ngưng', 'Thiên Bằng tộc, muội của Bạch Lôi, cánh bạc', '#FBEDE6', '#3A2E32', '#F7F8FA', '#8FB4D0', '#5F8FBC', sau='duoi', dinh='cao', cai='dai_duoi', tram='#8FB4D0', nhin='nu_sac', mong='#5F8FBC', canh=('#E6EBF2', '#A3B0C4'), phu=['canh'], canh_kieu='xoe'),
+    M('Chúc Âm Tử', 'Xích Dung tộc, thánh tử, da đỏ thẫm, mặt âm lệ', '#8E3F3A', '#201A1E', '#E07A6A', '#4A1E22', '#4A1E22', vai=(.95, 1.06), sau='duoi_thap', mai='chop', nhin='sac', may='kiem', mieng='mim', co_ao='dung', canh=('#F26A3A', '#B8321E'), phu=['canh'], canh_kieu='cao'),
+    F('Hồng Sa', 'Xích Dung tộc, nữ kiều mị, cánh lửa', '#FBEFE9', '#2A1A1C', '#D2584A', '#F5D9A8', '#8E2A26', dinh='cao', cai='tram', tram='#E0A23A', mai='bay', nhin='nu_sac', mieng='son', moi='#B3262E', ma=False, canh=('#F26A3A', '#B8321E'), phu=['canh'], canh_kieu='xoe'),
+    M('Phí Dạ', 'Nam Lũng tộc, đại hán cuồng ngạo, vác cự kiếm', '#D8B48C', '#2A2420', '#3E5A6E', '#D9B24A', '#26323E', vai=(1.16, 1.1), sau='xu', mai='nguoc', nhin='sac', may='ram', mieng='toe', co_ao='lech', phu=['kiem_to']),
+    F('Tần Hiểu', 'Dạ Lục tộc, mỹ nữ cánh trắng, tóc xanh biếc', '#FBEFE9', '#3FB59A', '#CFEAD8', '#4FA88A', '#3C8F78', dinh='thap', nhin='nu', mong='#3FB59A', mieng='hong', ma=True, canh=('#FFFFFF', '#C9D3DC'), phu=['canh'], canh_kieu='cup'),
+]),
+12: ('Linh giới yêu tộc, Ma giới', [
+    M('Huyết Độc', 'huyết giao hoá nho sinh trung niên, đầu đỏ tươi, huyết vụ', '#EBC9A8', '#C0282E', '#4A1F2C', '#B8424A', '#2A1218', dinh='bui', cai='tram', tram='#7A1E22', mai='nguoc', nhin='doc', mong='#E0353A', may='ram', mieng='nhech', co_ao='cheo', quang='#C8404A', sung='#8E2A2E', phu=['khoi', 'giac_ngan']),
+    M('Ly Hoả Giao Vương', 'yêu vương cao hai trượng, một sừng đỏ sẫm, mắt xanh biếc, hồng bào', '#EBC9A8', '#2A1E22', '#B8302E', '#F0D08A', '#5A1A1C', vai=(1.22, 1.22), mai='nguoc', nhin='doc', mong='#2FC0B0', may='ram', mieng='mim', co_ao='dung', lot='vien', sung='#7A1F26', phu=['sung_mot']),
+    F('Tần Tố Nhi', 'bạch y nữ tử Thiên Hồ Tộc, mặt trái xoan', TRANG, '#2B2532', '#FFFFFF', '#A9C8E4', '#8FA3C4', ho=True, sau='dai', mai='giua', nhin='nu_sac', mong='#6E5A9A', mieng='son', moi='#B8485A', co_ao='v'),
+    F('Anh Nhi', 'thiếu nữ Tu La Thù kiều mị, váy ngắn đỏ, lẵng hoa xanh biếc', TRANG, '#2A2028', '#C23A3E', '#F6DDD0', '#8E2430', dinh='hai_bui', cai='no2', tram='#E8C24A', mai='bang', nhin='nu_sac', mong='#8E3A5A', mieng='son', moi='#B8262E', co_ao='ngang', lot='vay', ao2='#E0505A', phu=['lang_hoa_xanh']),
+    M('Việt Long', 'lão giả Phi Linh tộc xấu xí, vũ y sặc sỡ, bản thể chim chín đầu', '#CDB48E', '#B8B2A6', '#D9573B', '#F0C25A', '#8A3A22', vai=(1.2, 1.12), sau='khong', mai='nguoc', nhin='ti', mong='#6E5A2E', may='xuoi', mieng='meo', gia=2, lot='soc', van='#3FA88A', co_ao='lech', canh=('#E65A3C', '#2F9C8C'), phu=['canh', 'quai_truong']),
+    M('Huyết Sát', 'nam trung niên bình thường, áo xám, trâm đỏ máu, râu ngắn', '#E6C8A8', '#2A2428', '#8E8E92', '#5E5E64', '#7A1E26', sau='khong', dinh='bui', cai='tram', tram='#C2182E', mai='nguoc', rau=True, rau_kieu='ngan', nhin='sac', mong='#4A3A30', may='ram', mieng='nhech', co_ao='cheo'),
+    M('Ngân Cương Tử', 'cự nhân bạc tộc Thiên Kỵ, tóc xanh biếc, ngực trần, khố vảy cá', '#C9D2DA', '#2FB09E', '#2F8F86', '#9FD8D0', '#2A6F6A', vai=(1.22, 1.22), tran=True, sau='xu', mai='xu', nhin='trang', mong='#E8D070', may='ram', mieng='toe', co_ao='ho'),
+    M('Ngũ Khấp', 'ma thú hai sừng, chiến giáp đen, mặt dữ tợn', '#8E8088', '#1E1B22', '#2A2A32', '#6A6470', '#1A1A20', vai=(1.12, 1.08), sau='khong', mai='ngan', nhin='doc', mong='#E0A030', may='ram', mieng='nanh', co_ao='dung', ngoai='giap', ao2='#3A3A44', sung='#1E1C22', phu=['canh_giac']),
+    M('Ma viên (Ma tôn)', 'cự viên ma thú đầu trọc ba sừng vàng, giáp tím, răng nanh', '#5A4A66', '#2A2230', '#6E4A9A', '#B8A0D8', '#32204A', vai=(1.22, 1.22), sau='khong', mai='troc', nhin='trang', mong='#C07AF0', may='ram', mieng='nanh', co_ao='ho', ngoai='giap', ao2='#8A5AC0', sung='#E8C24A', phu=['giac_ngan', 'sung_mot']),
+    M('Vô Ưu', 'thanh niên Ma tộc, ấn ma văn đỏ giữa trán, cầm đầu nhóm đào quặng', '#E2C2A4', '#1F1D26', '#3A3844', '#A8323E', '#25232C', sau='duoi', cai='dai_duoi', tram='#A8323E', mai='lech', nhin='sac', mong='#C23A34', may='kiem', mieng='nhech', co_ao='cheo', phu=['phu_do']),
 ])}
 
 # vài nét chỉ dùng ở đây
@@ -248,14 +303,24 @@ v.DAU.update(
     van_tim=lambda c: both(net('M74,-6 Q64,4 72,16 M76,26 Q66,34 72,44', '#8A5CB0', 5)),
     ma_hop=lambda c: both(net('M72,34 Q50,44 46,68', '#96703C', 4)),
     mui_huou=lambda c: el(0, 58, 32, 25, '#E3C39A') + p('M-13,42 Q0,35 13,42 Q9,55 0,56 Q-9,55 -13,42Z', LINE) + net('M0,56 L0,66 M-13,70 Q0,64 13,70'))
+# ---- bộ phận của lượt 50 người (bảng 10–12)
+v.SAU['ran_do'] = lambda c: b._ran(c, '#9E2A1E', '#F0803A', '#F7C27A')  # hỏa mãng của Quật Diệu
+v.SAU['kiem_to'] = lambda c: '<g transform="translate(0,-128) scale(1.15) translate(0,128)">' + v.kiem_lung(58, '#E0B84A', '#5A4228', '#8A6A2A') + '</g>'  # cự kiếm của Phí Dạ
+v.TRUOC['long_nguc'] = lambda c: net('M-16,-176 Q-11,-167 -16,-158 M0,-180 Q5,-171 0,-162 M16,-176 Q21,-167 16,-158', '#24222B', 3.5)  # lông ngực đen, Trầm Trọng Sơn
+v.TRUOC['tay_to'] = lambda c: f'<g transform="scale({c.vai[0]},{c.vai[1]})">' + el(0, -107, 27, 20, c.da) + '</g>'  # tay to gấp đôi, Kim lão quái
+v.TRUOC['lang_hoa_xanh'] = lambda c: v.TRUOC['lang_hoa'](c).replace('#A778D6', '#3FB0A0')  # lẵng hoa xanh biếc, Anh Nhi
 _mieng_cu = b._mieng
 b._mieng = lambda c: p('M-19,46 Q0,51 19,46 Q14,66 0,66 Q-14,66 -19,46Z', '#fff') + net('M-16,56 Q0,60 16,56', LINE, 2.5) if c.mieng == 'toe_trang' else _mieng_cu(c)
+
+# bảng 13 trở đi: các lượt chạy hàng loạt (gop_luot.py ghi vào bang_them.py)
+_them = pathlib.Path(__file__).with_name('bang_them.py')
+if _them.exists(): exec(_them.read_text(encoding='utf8'))
 
 if __name__ == '__main__':
     d = pathlib.Path(__file__).parent
     tat = list(v.NV)
     for k, (ten, ds) in BANG.items():
-        assert len(ds) == (10 if k == 9 else 20), (k, len(ds))
+        assert 1 <= len(ds) <= 20, (k, len(ds))
         for c in ds:
             la = [x for x in c.phu if not any(x in b_ for b_ in (v.SAU, v.TRUOC, v.NEN_DAU, v.DAU))]
             assert not la, (c.ten, la)

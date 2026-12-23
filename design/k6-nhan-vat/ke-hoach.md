@@ -85,6 +85,21 @@ Người có từ 3 lô trở lên và có câu tả ngoại hình. Bảng 7 Nh�
 - Bỏ vì chương gốc không đủ tả: Tôn Hỏa (áo đen là của Mạnh Địch), Minh lão quái, Thanh nhi, Vũ Huyễn, Đỗ Đông, Anh Trữ, Tần Ngôn.
 - Góp ý của user cùng lượt: Diệu Hạc vẽ lại dạng trung niên; Ô Sửu thêm xương (`o-suu-thu.png` có 2 bản, đang dùng bản 2).
 
+## Lượt 49 người (bảng 10–12, đã vẽ, chờ user góp ý)
+Người từ 3 lô trở lên có tả ngoại hình, chọn người có dấu nhận diện rõ. Bảng 10 Nhân giới, 11 Nhân giới và Linh giới, 12 Linh giới yêu tộc và Ma giới; nguồn ở `nguon-luot-lon.md`.
+- Bộ phận mới: `ran_do` (hỏa mãng Quật Diệu), `kiem_to` (cự kiếm Phí Dạ), `tay_to` (Kim lão quái), `long_nguc` (Trầm Trọng Sơn), `lang_hoa_xanh` (Anh Nhi).
+- Chọn dạng: Huyết Độc dạng nho sinh tóc đỏ (tách khỏi Độc Giao), Văn Tường dạng trẻ, Cố đông chủ dạng trung niên, Thiên Khốc dạng hắc bào trùm kín (chưa vẽ dạng cự hán có sừng), Diệp Sở da thật (không phải dạng giả Mộc Linh), Lam thị Song Ma vẽ người anh.
+- DB gán nhầm, đã bỏ: áo trắng của Triệu lão, thủ trạc của Liễu nhi, đại hán áo xanh của Âu Dương (người khác cùng tên), tóc xoăn của Kim lão quái, hắc bào của Húc Thiên.
+- Bỏ khỏi lượt: Băng Phách tiên tử (chính là Băng Phách ở khung A).
+
+## Chữ ký của bộ: phiến lá trên đai (user chốt 2026-12-23)
+Hoa văn lá trên Chưởng Thiên Bình (ch. 11–12: "hoa văn hình dạng như phiến lá") giấu trên đai lưng, nhìn qua như thớ dây lưng xoắn, soi kỹ mới thấy là lá.
+- Vẽ ở `la_ky` trong `ve_nhan_vat.py`, gọi từ `dai_eo(c, -95, -70)` nên mọi người khung A tự có, không khai trong `phu`.
+- Lá to, nghiêng trái: đầu trên chạm viền trên đai (x=72), đầu dưới chạm viền dưới đúng chỗ dải đai thõng (x=38); bụng phình lệch kiểu xoắn để nằm gọn trong đai.
+- Viền đen 4px như nét chung, gân chữ S đen 3px. Không tô màu, không đổi theo màu đai.
+- Đã loại: lá ở nếp vạt áo (quá lộ), lá màu theo đai (gân lạc quẻ), lá nghiêng phải, lá nhỏ.
+- Vật che một phần lá là chấp nhận được (ống tay áo rỗng của Thi Tiêu, lẵng hoa của Anh Nhi); đai đen thì lá chìm.
+
 ## Cần ảnh phim
 - [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
 - [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mai Ngưng, Trần Xảo Thiến, Yến Như Yên, Văn Tư Nguyệt, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma, Lý Hóa Nguyên (chương gốc không tả áo, tóc); lượt 50: Nghiêm thị, Trương Tụ Nhi, Hoa Tây tiên tử, Triệu Vô Quy, Vô Cấu lão tổ, Đồng Nha.

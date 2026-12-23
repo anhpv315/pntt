@@ -6,11 +6,16 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: Đã vẽ 186 người (thêm 50 ở bang-7..9); sửa Diệu Hạc, Ô Sửu; còn 782 người, 81 người từ 3 lô có tả
-next: User chọn bản Ô Sửu và dạng Báo Lân thú; nếu user nhắn 'tiếp tục' thì vẽ khoảng 50 người nhóm từ 3 lô trở lên
-blocker: user rà bang-7..9, ảnh phim
+stopped_at: 235 người + chữ ký phiến lá trên đai; bắt đầu chạy 368 người có tả còn lại, 5 lượt x 80 (hang-doi/)
+next: Chạy lượt 1: 8 subagent tra phiếu -> gop_luot.py 1 -> render, soi -> commit
+blocker: -
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-23 — Lượt lớn 368 người có tả
+- Hàng đợi: design/k6-nhan-vat/hang-doi/hang-doi.json; phiếu agent: hang-doi/phieu-L<n>-<k>.md; ghép: gop_luot.py <n> -> bang_them.py (bảng 13+)
+- Chữ ký phiến lá trên đai (la_ky trong ve_nhan_vat.py), user chốt: lá to nghiêng trái, viền đen 4px, gân 3px
+- Người không có tả: tạm chưa vẽ (user dặn)
 
 ### 🚧 2026-12-23 — Khung nhân vật chibi (tạm chốt khung A)
 - Đã vẽ 186 người: 36 ở khung-a (ve_nhan_vat.py), 150 ở bang-2..9 (luot_lon.py + bo_phan.py); gộp ở design/k6-nhan-vat/tat-ca.png; cách vẽ ở skill pntt-ve
