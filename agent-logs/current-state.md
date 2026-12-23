@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: Audit hình vẽ 585 nhân vật chibi (skill pntt-ve-audit)
+task: Audit hình vẽ xong đợt 1; kế tiếp G-118 kiểm ngoại hình gán nhầm trong DB
 state: PAUSED
-stopped_at: Audit đợt 1 xong, can-chot.md đã chốt hết; kế hoạch G-118 (ngoại hình DB) chờ chạy
-next: Phiên mới: chạy docs/ke-hoach-kiem-ngoai-hinh.md P0; soi 86 cặp giống 6-8 (kiem_ve.py --giong)
+stopped_at: Audit hình vẽ đợt 1 + can-chot đã chốt hết; kế hoạch G-118 đã lập (docs/ke-hoach-kiem-ngoai-hinh.md), chưa chạy
+next: Phiên mới: G-118 P0a lập data/audit/looks/loi-chuan.json rồi P0 viết tools/audit_looks.py (đo recall >= 90% trước khi chạy cả bộ)
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
 <!-- STATUS:END -->

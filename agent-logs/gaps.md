@@ -171,7 +171,9 @@
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
 - Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
-- Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0 `tools/audit_looks.py` → rà cờ → bảng `look_fixes` cho B12). Chưa chạy.
+- Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.
+- Vì sao các lần kiểm trước lọt: chỉ kiểm câu trích có tồn tại, không kiểm câu tả ai; người rà xem DB trước (thiên lệch xác nhận); không kiểm chéo giữa các nhân vật; không có bộ lỗi chuẩn để đo recall.
+- Quan hệ user xác nhận chưa có trong DB: Đổng Huyên Nhi là con của Vân Lộ lão ma (lão tổ Hợp Hoan Tông, nửa nam nửa nữ) và Hồng Phất (DB chỉ có Hồng Phất là sư phụ).
 
 ## Đã đóng
 - **G-111** 🟠 ✅ (2026-12-23) K4 thu thập log truy cập (cookie `vid` 400 ngày, từ khoá tìm kiếm, mốc `doc_den`, referer) nhưng web CHƯA có trang Quyền riêng tư: phải gắn `docs/k2-quyen-rieng-tu.md` vào trang K2 trước hoặc cùng lần deploy K3 đợt 2 + K4. Lưu ý: log 30 ngày có `vid` nên nối được các lượt của cùng 1 trình duyệt trong 30 ngày (đã nêu trong bản nháp). **2026-12-23:** đã có /quyen-rieng-tu (+ /gioi-thieu, /dieu-khoan, footer); chờ deploy. **Đóng 2026-12-23:** đã deploy, /quyen-rieng-tu trả 200.

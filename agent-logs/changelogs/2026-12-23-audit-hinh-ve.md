@@ -24,3 +24,7 @@ Dựng quy trình rà soát 585 nhân vật chibi đã vẽ, theo góp ý của 
 - Phát hiện: lần 1 có 166 người bị cờ (🔴 5, 🟠 36). Worker xác nhận 22 cờ là báo nhầm, phần lớn do câu tả trong DB/nguồn là của người khác cùng cảnh. Regex "yêu/ma" khớp cả tên người khác trong nguồn (Thiết La lọt vì nguồn có tên "Băng Yêu"), nên đã lọc lại lần 2, lần 3 sau khi bỏ tên người khác.
 - Quyết định tự áp dụng: thiếu nữ không vẽ mặt trẻ con (QT7); bỏ nanh/mắt trắng không có nguồn (QT5); bỏ râu tự thêm ở lượt 1–5 khi người không phải lão giả (QT6, 14 người); không sửa khung A. Các việc cần user quyết định được đưa vào `can-chot.md`, không tự áp dụng.
 - Thay đổi: sửa 44 người, render lại 16 bảng và tat-ca.png (nửa cỡ). Kết quả cuối: 0 cờ 🔴/🟠, cặp giống thấp nhất 6.1.
+
+## User chốt bảng can-chot và phát hiện lỗi DB
+- Áp dụng 11 dòng chốt và thêm quy tắc QT21–24. Hợp Hoan lão ma giữ dáng đại hán hắc bào. Vân Lộ lão ma là người nửa nam nửa nữ, lão tổ Hợp Hoan Tông; Đổng Huyên Nhi là con của Vân Lộ và Hồng Phất (user xác nhận). Hình của ba người đã khớp, không phải vẽ lại.
+- Khoảng 1/3 cờ báo nhầm là do DB gán nhầm ngoại hình hoặc lệch chương → G-118, kế hoạch `docs/ke-hoach-kiem-ngoai-hinh.md` (có bộ lỗi chuẩn đo recall và cách rà mù để bắt loại lỗi các lần kiểm trước bỏ lọt).
