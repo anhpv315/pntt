@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: Lượt 3/5 xong: 77 người (bảng 21-24), bỏ 3; tổng 464. Sửa mặt trẻ con cho người lớn (Diệp gia lão tổ + 9 người), thêm quy tắc tuổi vào prompt
-next: Chạy lượt 4 (hàng đợi 240-319) -> gop_luot.py 4 -> soi, giong_bang.py -> commit
+stopped_at: Lượt 4/5 xong: 77 người (bảng 25-28), bỏ 3; tổng 541
+next: Chạy lượt 5 (hàng đợi 320-367, 48 người) -> gop_luot.py 5 -> soi -> commit -> báo cáo tổng
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
