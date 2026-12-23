@@ -4,13 +4,20 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: Thiết kế lại footer, chuyển chú thích về cuối main
-state: DONE
-stopped_at: Đã deploy prod, 12 đường dẫn kiểm đúng, footer và chú thích mới đã lên
-next: -
+task: Khung nhân vật chibi, hình tĩnh (design/k6-nhan-vat)
+state: IN_PROGRESS
+stopped_at: Bảng khung A có 13 người (4 đầu, đợt 1, Huyền Cốt), đã sửa theo góp ý; áo đỏ Nguyên Dao là bản sửa cuối
+next: Vẽ đợt 2 còn 7 người: Mộ Phái Linh, Lâm Ngân Bình, Tân Như Âm, Nghiên Lệ, Hướng Chi Lễ, Vương Thiền, Ngao Khiếu (skill pntt-ve)
 blocker: -
-changelog: agent-logs/changelogs/2026-12-23-footer-chu-thich.md
+changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-23 — Khung nhân vật chibi (tạm chốt khung A)
+- Đã vẽ 13 người trên khung A (4 người đầu, đợt 1, Huyền Cốt); cách vẽ ở skill pntt-ve → design/k6-nhan-vat/khung-a.png
+- Thêm nhân vật: khai báo trong NV của ve_nhan_vat.py; tra ngoại hình trong truyện trước khi vẽ
+- Quy tắc user chốt: mức chi tiết đồng đều (tối đa 3 dấu nhận diện), phe thiện sáng màu, ma/yêu trầm tối, cổ áo theo thân phận; ảnh phim chỉ lấy màu và dáng chính
+- User chọn khác truyện: Nguyên Dao áo đỏ cổ V (truyện: lục, ch. 1789), Cực Âm lửa xanh lá (truyện: đen, ch. 400)
+- Còn mở: hình xăm trên trán Cực Âm (user hỏi, truyện không tả, ảnh bị cắt trán); Tử Linh có cần bản áo trắng không
 
 ### ✅ 2026-12-23 — Footer + chú thích (đã deploy)
 - Footer: chữ hiệu + tên đầy đủ + lời giới thiệu, 2 cột liên kết (Về trang, Quy định), dòng MunBox team
