@@ -20,3 +20,5 @@
 - c00065|1328|2 «áo trắng» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1328 | Nàng mặc một bộ bạch ngân trắng muốt, tướng mạo thanh tú dị thường.
 - c00065|1330|0 «nhỏ nhắn xinh xắn» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1331 | Tiêu nữ tu vóc người nhỏ nhắn xinh xắn
 - c00065|1330|1 «thanh tú» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1329 | hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.
+- c00102|1224|0 «vóc dáng thon thả» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
+- c00102|1224|1 «gương mặt thanh tú» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
