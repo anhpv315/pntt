@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: G-059: giảm CPU trang chủ theo mốc chương
+task: Deploy prod K3 đợt 2 + K4 + G-059
 state: DONE
-stopped_at: journey(N) 1,6 s → 0,03 s nhờ index web_ep_event; output không đổi; chưa deploy
-next: -
+stopped_at: Đã deploy https://pnttwiki.io.vn, kiểm sau deploy đạt
+next: Sau 1–2 ngày xem số 429; gộp uptime.yml vào main khi user đồng ý
 blocker: -
 changelog: -
 <!-- STATUS:END -->
+
+### ✅ 2026-12-23 — Deploy prod: K3 đợt 2 + K4 + G-059 + dữ liệu D4/G-036
+- Kiểm sau deploy: các trang 200, trang chủ 0,4–0,8 s (gồm mạng), RAM container 63/320 MB, cron giám sát ghi metrics, 0 lỗi 5xx
+- Máy Linux: khoá SSH ở /run/media/munbox/HDD/backup/.ssh/id_ed25519 (quyền 755, phải chép tạm quyền 600, đặt PNTT_KEY); chạy `bash deploy/deploy.sh`
+- Còn: xem số 429 sau 1–2 ngày; uptime.yml chưa gộp vào main; Telegram chưa cấu hình
 
 ### ✅ 2026-12-23 — G-059: journey(N) 1,6 s → 0,03 s (chưa deploy)
 - web/db.py CROSS JOIN; index web_ep_event trong pha2_b5_facts.py, pha2_b9_web.py, đã thêm vào DB local
