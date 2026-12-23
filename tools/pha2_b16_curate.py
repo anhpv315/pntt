@@ -56,13 +56,34 @@ def mention_desc(con, i):
     return ''
 
 
+def resplit_life(con, s):
+    """Đối tượng đã tách từ trước: B14 load nạp lại mốc dưới id gốc, chuyển lại sang id đã tách (G-112)."""
+    src, seqs, new = s['from'], s['seqs'], s.get('to')
+    main, _, men, col = tabs(src)
+    if not new:
+        ids = [r[0] for r in con.execute(f'SELECT id FROM {main} WHERE name=?', (s['name'],))]
+        if len(ids) != 1:
+            return f'KHÔNG CHUYỂN được mốc: {len(ids)} id tên {s["name"]}'
+        new = ids[0]
+    # như split gốc (theo lần nhắc gần nhất) nhưng giới hạn khoảng cách: file kết quả sinh SAU khi tách không được kéo đi.
+    # Gốc đã bị gộp đi (hết lượt nhắc) thì không so được, chỉ chuyển mốc sát chương đã tách.
+    rest = {r[0] for r in con.execute(f'SELECT DISTINCT first_chapter FROM {men} WHERE {col}=?', (src,))}
+    far = 150 if rest else 3
+    n = 0
+    for rid, at in con.execute('SELECT rowid, at_seq FROM life_events WHERE subj_id=? AND at_seq IS NOT NULL', (src,)).fetchall():
+        near = min(sorted(rest | set(seqs)), key=lambda x: abs(x - at))
+        if near in seqs and abs(near - at) <= far:
+            n += con.execute('UPDATE life_events SET subj_id=? WHERE rowid=?', (new, rid)).rowcount
+    return f'chuyển {n} mốc {src} -> {new}'
+
+
 def split(con, s, ro):
     src, seqs = s['from'], s['seqs']
     main, nam, men, col = tabs(src)
     q = ','.join('?' * len(seqs))
     moved = con.execute(f'SELECT DISTINCT name FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs)).fetchall()
     if not moved:
-        return 'bỏ qua (đã tách)'
+        return 'đã tách; ' + resplit_life(con, s)
     allm = [r[0] for r in con.execute(f'SELECT DISTINCT first_chapter FROM {men} WHERE {col}=?', (src,))]
     batches = [r[0] for r in con.execute(f'SELECT DISTINCT batch FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (src, *seqs))]
     new = s.get('to')

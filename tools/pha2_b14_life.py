@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sqlite3
+import subprocess
 import sys
 from collections import Counter, defaultdict
 
@@ -189,6 +190,15 @@ def load():
     print('loại:', Counter(r[6] for r in keep).most_common())
     for b in bad[:15]:
         print('  lỗi:', b)
+    con.close()
+    # load dựng lại life_events từ file kết quả (id cũ) -> áp lại gộp/tách đã duyệt (G-112)
+    for step in ('split', 'merge', 'cross', 'hidden'):
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/pha2_b16_curate.py'), step, '--write'],
+                           check=True, capture_output=True, text=True, env=dict(os.environ, PYTHONUTF8='1'))
+        print(f'áp lại {step}:', r.stdout.strip().splitlines()[-1])
+        for line in r.stdout.splitlines():
+            if 'KHÔNG CHUYỂN' in line or (step == 'hidden' and line.startswith('MỒ CÔI')):   # mồ côi giữa chừng là bình thường
+                print('  ', line)
 
 
 if __name__ == '__main__':
