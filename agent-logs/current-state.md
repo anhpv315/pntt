@@ -6,7 +6,7 @@ updated: 2026-12-24
 branch: web-wiki
 task: G-118 rà toàn bộ ngoại hình DB bằng worker (76 task), rồi vẽ lại người bị ảnh hưởng, rồi gắn hình lên web
 state: IN_PROGRESS
-stopped_at: Xong đợt t009-t016; task 17/76 có kq; còn 59: t018 t019 t020 t021 t022 t023 t024 t025 t026 t027 t028 t029 ...
+stopped_at: Xong đợt t017-t024; task 26/76 có kq; còn 50: t025 t028 t029 t030 t031 t032 t033 t034 t035 t036 t037 t038 ...
 next: Chạy tiếp đến t076: mỗi lượt check -> fixes -> log -> commit -> push; sau đó P3 áp DB, P4 vẽ lại, P5 gắn hình web
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
