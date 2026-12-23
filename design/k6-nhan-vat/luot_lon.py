@@ -1,4 +1,4 @@
-"""Lượt lớn: 100 nhân vật trên khung A, chia 5 bảng -> bang-2.svg ... bang-6.svg, và tat-ca.svg (cả 136 người).
+"""Lượt lớn: 150 nhân vật trên khung A, chia 8 bảng -> bang-2.svg ... bang-9.svg, và tat-ca.svg (cả 186 người).
 Nguồn từng chi tiết: nguon-luot-lon.md."""
 import pathlib
 from types import SimpleNamespace as NS
@@ -65,7 +65,7 @@ BANG = {
     M('Hợp Hoan lão ma', 'đại hán hắc bào', NGAM, '#2A2428', '#2C2A33', '#8E3A5A', '#8E3A5A', vai=(1.16, 1.1), sau='xu', mai='toi', rau=True, rau_kieu='chom', nhin='sac', may='ram', co_ao='dung', lot='vien'),
     M('Lục Đạo Cực Thánh', 'sáu hư ảnh yêu ma sau lưng', '#DCD3CC', '#2A2636', '#4A3E66', '#B9A4D8', '#2A2240', cai='quan', tram='#7E6CA6', dinh='bui', mai='chop', nhin='sac', mong='#A060D0', may='kiem', mieng='nhech', co_ao='dung', phu=['sau_quy']),
     M('Vương Thiên Cổ', 'môn chủ Quỷ Linh Môn, nho nhã', '#EFD9C2', '#2B2A33', '#2E2E36', '#6E9A72', '#48644C', dinh='bui', cai='quan', tram='#6E9A72', mai='chop', rau=True, rau_kieu='chom', nhin='sac', may='xech', mieng='mim', lot='khoac', ao2='#3E5A48'),
-    M('Ô Sửu', 'thấp lùn, xấu xí, âm hiểm', '#C2B48E', '#3A3530', '#34486B', '#7C8CA8', '#22304A', co=.88, sau='vai', mai='toi', nhin='ti', mong='#8A2A2A', may='ram', mieng='nhech', phu=['mui_be', 'nep_mat']),
+    M('Ô Sửu', 'thấp lùn, xấu xí, hung ác, hàm xương che cằm', '#B5A67E', '#2E2926', '#34486B', '#7C8CA8', '#22304A', co=.88, sau='xu', mai='xu', nhin='sac', mong='#B8342E', may='ram', mieng='mim', co_ao='ho', phu=['ham_xuong', 'nep_mat', 'mui_be']),
     M('Thanh Dịch cư sĩ', 'nho sinh già, thẻ tre', '#EACBA4', '#E4E4DE', '#E2C05A', '#FFF4CE', '#8A6A2C', vai=(.95, 1), cai='khan_nho', tram='#6E5A3A', mai='nguoc', rau=True, rau_kieu='ba_chom', nhin='ti', may='xuoi', mieng='mim', gia=1, phu=['the_tre']),
     M('Vạn Thiên Minh', 'môn chủ Vạn Pháp, tử bào đai ngọc', DA, '#2B2A33', '#7A4F9A', '#E3CFF0', '#A9D8B8', vai=(1.08, 1.04), dinh='bui', cai='quan', tram=v.GOLD, mai='nguoc', may='ram', mieng='mim', rau=None, rau_kieu='ria', co_ao='dung', lot='vien'),
     M('Ngụy Vô Nhai', 'lão giả thanh sam hoa râm, độc công, độc xà', '#F2CDB0', '#8E8E8C', '#4F8F7A', '#CFE8DA', '#2F5E4E', dinh='bui', cai='tram', tram='#6E4A35', mai='nguoc', rau=True, rau_kieu='dai', nhin='sac', may='xuoi', gia=1, quang='#7FD08A', phu=['khoi', 'ran'], lot='vien'),
@@ -77,7 +77,7 @@ BANG = {
     M('Đông Môn Đồ', 'Lục bào, râu dài, âm trầm', '#D9C6A6', '#4A4A4E', '#3F7F4A', '#A9D49A', '#244C2C', mai='nguoc', dinh='nho', cai='quan', tram='#55705A', rau=True, rau_kieu='dai', nhin='sac', may='ram', co_ao='dung', lot='soc', van='#2C5E36'),
     M('Huyền Thanh Tử', 'Thái Nhất Môn, tiên phong đạo cốt', '#F6CDB4', '#EDEFF0', '#7FB2CC', '#FFFFFF', '#4E7E98', cai='mu_dao', tram='#4E7E98', mai='nguoc', rau=True, rau_kieu='ba_xich', nhin='thuong', may='xuoi', gia=1, lot='may', van='#FFFFFF'),
     M('Thiên Ngộ Tử', 'lão đạo tóc bạc, mặt hồng', '#F4BFA2', '#E3E5E6', '#EDE8DA', '#5E7FA0', '#5E7FA0', sau='khong', dinh='nho', cai='dai', tram='#5E7FA0', mai='nguoc', rau=True, rau_kieu='ba_chom', nhin='thuong', may='xuoi', gia=1, ma=True, lot='vien'),
-    M('Diệu Hạc', 'đạo sĩ hạc sam, trẻ lại', '#F6DEC8', '#2A2A32', '#FCFCFA', '#33363E', '#33363E', sau='khong', dinh='nho', cai='mu_dao', tram='#33363E', mai='lech', phu=['dau_hac']),
+    M('Diệu Hạc', 'Diệu Hạc chân nhân, trung niên đạo sĩ, áo trắng thêu hạc', '#EBCBA8', '#4A4850', '#FCFCFA', '#33363E', '#33363E', sau='khong', dinh='nho', cai='mu_dao', tram='#33363E', mai='nguoc', nhin='ti', may='xuoi', mieng='mim', gia=1, rau=True, rau_kieu='ba_chom', phu=['dau_hac']),
     M('Lỗ Vệ Anh', 'từ mi thiện mục, bạch bào', '#F0CFB0', '#CFCFCB', '#F7F5EE', '#C9A96A', '#A8884A', mai='nguoc', dinh='bui', cai='tram', nhin='cuoi', may='dai', rau=True, rau_kieu='dai', gia=1),
     M('Lệnh Hồ lão tổ', 'mặt vàng vọt, mắt nhỏ, áo gấm vàng', '#D9BE72', BAC, '#C79A34', '#7A5420', '#7A5420', sau='vai', mai='nguoc', dinh='bui', cai='quan', tram='#8A6420', nhin='ti', may='xuoi', rau=True, rau_kieu='chom', gia=2, lot='sao', van='#F0D488'),
     M('Hàn Ly', 'lão lùn râu tuyết, ấn sen', '#F3D6C0', '#F2F5F7', '#4F88B8', '#DDEEF8', '#2F5A80', co=.86, mai='nguoc', dinh='nho', cai='dai', tram='#2F5A80', rau=True, rau_kieu='ba_xich', nhin='thuong', may='xuoi', gia=1, phu=['an_sen']),
@@ -125,6 +125,62 @@ BANG = {
     F('Lâm Loan tiên tử', 'Ỷ Thiên thành, lẵng hoa tím', '#FCE8DC', '#2E2A34', '#5EAE8E', '#E8DCF6', '#6E4F9A', dinh='lech', cai='khong', mai='giua', co_ao='v', phu=['lang_hoa'], tay='#A8DCC4'),
     F('Mặc Ngọc Châu', 'trưởng nữ Mặc phủ, thích võ', '#FDF0E8', '#1F1E26', '#C23A48', '#FBE3DC', '#5A1A24', sau='duoi', cai='dai_duoi', tram='#C23A48', mai='giua', nhin='nu', mong=None, may='xech', mieng='son', moi='#C8202E', co_ao='lech', ma=False, lot='vay', ao2='#5A1A24', tay='#D9606C'),
     F('Phượng Băng', 'Loan Minh Tông, mỹ phụ hồng y', '#FCE6DC', '#33222A', '#E8708A', '#FFE9EC', '#9E3450', dinh='vong1', cai='luoc', tram=v.GOLD, mieng='son', moi='#B82038', co_ao='ngang', ngoai='lua', ao2='#F9C9D2', lot='hoa', van='#FFE3E8'),
+]),
+7: ('Nhân giới: tu sĩ, phàm nhân, yêu quỷ', [
+    M('Chung Ngô', 'hán tử xấu xí, mặt lốm đốm, đeo đầy túi', '#D8B384', '#3A3430', '#77805A', '#C6C8A0', '#4A4A32', sau='vai', mai='xu', nhin='ti', may='ram', mieng='meo', co_ao='lech', phu=['dom_den', 'bao_tui', 'mui_be']),
+    F('Bạch Mộng Hinh', 'Bắc Minh đảo, giống Bạch Dao Di, mặt lạnh như băng', '#FDF4F1', '#23263A', '#FBFCFE', '#C4D3E4', '#A3B7CE', dinh='vong1', cai='dai', tram='#8FB2D4', mai='bay', sau='duoi_thap', nhin='nu_sac', mong='#7FA6CB', may='xech', mieng='mim', ma=False, co_ao='dung', lot='khoac+tuyet', ao2='#C9DDEF', van='#8DAECB'),
+    M('Ngô Cửu Chỉ', 'thanh niên áo vàng, cười hì hì, giỏi móc túi', DA, '#33292A', '#E9BE3E', '#FFF3C4', '#7A4E24', sau='duoi', cai='dai_duoi', tram='#7A4E24', mai='toi', nhin='thuong', may='xech', mieng='toe', co_ao='lech', co=.95, quang='#F8E08A', phu=['quang']),
+    F('Nghiêm thị', 'chính thất Mặc phủ, mỹ phụ đoan trang', '#FBE6D8', '#2D262C', '#4F6379', '#E6DCC8', '#2F3E50', dinh='cao', cai='mien', nhin='nu', may='lieu', mieng='son', moi='#A8433E', ma=False, co_ao='cheo', lot='khoac', ao2='#E6DCC8'),
+    F('Mặc Phượng Vũ', 'nghĩa nữ Mặc đại phu, áo vàng, giỏi y thuật', '#FDEBDD', '#322A28', '#F6DE8E', '#FFFFFF', '#7FA36A', co=.95, sau='bim', mai='bay', dinh='nho', cai='dai', tram='#7FA36A', nhin='nu_to', may='lieu', mieng='hong', co_ao='cheo', lot='vay', ao2='#FFF9E6'),
+    F('Trương Tụ Nhi', 'Thất Huyền môn, người Lệ Phi Vũ thương', '#FBEEE6', '#2B2628', '#FFFFFF', '#E3C9C9', '#C49A9A', co=.94, sau='bim', dinh='khong', mai='bang', nhin='nu_to', may='lieu', mieng='hong', ma=False, co_ao='tron', tay='#F8EEEE'),
+    M('Chu Nho', 'Kim Quang thượng nhân, lùn, đeo đầy vàng', '#E6BE92', '#3A322E', '#C23B32', '#F0C341', '#F0C341', co=.86, vai=(.96, .96), dinh='nho', cai='dai', tram='#F0C341', sau='khong', mai='nguoc', nhin='ti', may='xech', mieng='toe', gia=1, co_ao='tron', lot='vien', phu=['rang_vang', 'day_vang', 'chuong_vang']),
+    M('Tùng Văn', 'đạo sĩ mặt trắng, phất trần, đạo bào xanh', '#FAEBDD', '#2C2B33', '#6FA0A8', '#F2F6F2', '#3E646C', sau='khong', dinh='nho', cai='mu_dao', tram='#3E646C', mai='nguoc', may='thang', mieng='cuoi', phu=['phat_tran']),
+    F('Chung Vệ Nương', 'thất sư tỷ, mặt tròn, má lúm đồng tiền', '#FEEFE6', '#3A2A2C', '#F0A58C', '#FFF4EA', '#B8604A', dinh='hai_bui', cai='no2', tram='#FFF4EA', mai='giua', nhin='nu_to', mieng='toe', co_ao='v', phu=['lum'], lot='vien', sau='vai'),
+    F('Trác Như Đình', 'hữu sứ Diệu Âm Môn, áo lục, cao ngạo', TRANG, '#241F28', '#3F9A5E', '#E4F2C8', '#C9A24A', dinh='buom', cai='luoc', nhin='nu_sac', may='xech', mieng='son', moi='#B8323E', ma=False, co_ao='ngang', lot='vay', ao2='#2B6E48', sau='duoi_thap', mai='bay'),
+    F('Thi Tiêu', 'thiếu phụ thi yêu cụt một tay, áo đen, trâm gỗ', '#DDE5DC', '#22262A', '#35343E', '#7A8A80', '#59665E', dinh='lech', cai='tram_cao', tram='#8A5A36', mai='giua', nhin='nu_sac', mong='#5FAE7A', may='lieu', mieng='son', moi='#8E3A48', ma=False, phu=['tay_cut'], sau='song'),
+    M('Hô lão ma', 'Thiên Ma tông, mộc quan, xanh xao ốm yếu', '#CCD3B8', '#B9B8B2', '#4B3A52', '#A78BB0', '#2D2234', dinh='bui', cai='khan_nho', tram='#7A5232', sau='vai', mai='nguoc', rau=True, rau_kieu='chom', nhin='sac', mong='#B8342E', may='xuoi', mieng='nhech', gia=2, co_ao='dung'),
+    M('Huyễn vương', 'thi vương cổ mộ, cao quan, mặt không huyết sắc', '#DCDDE0', '#4B2F5E', '#3A3148', '#C9A24A', '#8A6A2C', cai='mu_cao', tram='#2E2838', mai='nguoc', nhin='trang', mong='#8FD08A', may='kiem', mieng='nanh', co_ao='dung', lot='vien', phu=['vuot']),
+    M('Anh Lộ', 'lão giả Đột Ngột, mũ cáo lửa, đai ba màu', '#D9A878', '#8E8A86', '#A8814E', '#F2E2C2', '#5E4028', vai=(1.06, 1.02), sau='bim', cai='mu_long', tram='#D9583A', mai='nguoc', rau=True, rau_kieu='ngan', nhin='thuong', may='xuoi', mieng='cuoi', gia=1, co_ao='lech', phu=['day_tam']),
+    M('Phong tiên sư', 'Phong Nhạc (Đột Ngột), lam bào, nón lá xanh', '#F6EDE6', '#2F2E38', '#4C7FC0', '#CFE0F4', '#2E4F80', sau='vai', cai='non_xanh', tram='#6FA86A', mai='lech', nhin='sac', may='thang', mieng='meo', co_ao='choang'),
+    M('Phùng Chẩm', 'lão giả mắt ưng, tử bào', '#D9B48C', '#8A878C', '#6A4488', '#CDB4DE', '#412A56', dinh='bui', cai='quan', tram='#A98BC0', sau='vai', mai='chop', rau=True, rau_kieu='ria', nhin='doc', mong='#F0C850', may='kiem', mieng='meo', gia=1, phu=['mui_nhon']),
+    M('Mộc Linh Anh', 'đệ nhị Nguyên Anh, khô lâu hắc bào, tay vàng bạc', '#E6E2D2', '#24222B', '#2C2E35', '#55705E', '#3A4A40', vai=(1.08, 1.06), kieu='trum', mat='kho_lau', mong='#6FE07A', co_ao='choang', phu=['tay_kim', 'khoi'], quang='#6E7A74'),
+    M('Độc Giao', 'yêu tu đầu giao, vảy đỏ, mắt lục', '#CE6350', '#7A2A26', '#5A3034', '#D98A5A', '#33191C', vai=(1.12, 1.08), sau='khong', mai='troc', nhin='doc', mong='#7FE070', may='ram', may_mau='#7A2A26', mieng='nanh', co_ao='ho', vay='#8E2F28', duoi='#C0503F', sung='#E8C9A0', phu=['giac_ngan', 'vay', 'vay_tran', 'duoi']),
+    M('Đề Hồn', 'Đề Hồn thú hoá hình giống Hàn Lập, hắc bào', '#D9A066', '#26242B', '#34343D', '#6E6E7C', '#1F1F26', kieu='bui', mat=None, phu=['tai_khi', 'duoi_khi']),
+    M('Kim Linh', 'thương viên lông vàng, râu tóc bạc, song kiếm', '#F0C98E', '#F2F1EA', '#E3AE38', '#FFF0C0', '#9A6A20', co=.86, vai=(1.08, 1), sau='vai', mai='xu', rau=True, rau_kieu='quai', nhin='thuong', mong='#C98A1E', may='xuoi', mieng='cuoi', co_ao='tron', phu=['song_kiem', 'tai_khi']),
+]),
+8: ('Linh giới: nhân tộc, dị tộc', [
+    M('Hỏa Lão', 'Linh tộc, tay trần khô như dây leo, móng dài hồng quang', '#D9A07A', '#A6A29C', '#B5452E', '#F2B870', '#5E241C', tran=True, sau='xu', mai='nguoc', nhin='sac', mong='#E8622E', may='dai', mieng='mim', gia=1, co_ao='ho', phu=['mong_do', 'tay_kho']),
+    M('Hoàng Lương Linh Quân', 'hoàng bào rộng, mặt tái nhợt, vuốt râu', '#F0EBE0', '#2E2C34', '#D6B24C', '#FFF6D2', '#8A7030', vai=(1.14, 1), dinh='bui', cai='tram', tram='#8A7030', mai='nguoc', rau=True, rau_kieu='dai', nhin='ti', may='thang', mieng='mim', lot='soc', van='#B8942F'),
+    M('Triệu Vô Quy', 'tu sĩ Kim Giáp, mặt trắng không râu, vận nho sinh', '#FBEDE2', '#2B2A33', '#8FB0A0', '#FBFBF4', '#4E6E62', dinh='bui', cai='khan_nho', tram='#35524A', mai='nguoc', nhin='sac', may='kiem', mieng='mim', lot='khoac', ao2='#F2F4EA', sau='vai'),
+    M('Phong Khiếu', 'Thiên Bằng tộc, áo trắng đai bạc, cánh bạc', '#F8E4D4', '#4A4E5E', '#FFFFFF', '#C6CEDA', '#A9B4C4', sau='duoi', cai='dai_duoi', tram='#A9B4C4', mai='lech', nhin='sac', may='kiem', mieng='cuoi', canh=('#DCE3EC', '#8E9BB0'), canh_kieu='xoe', phu=['canh']),
+    F('Ngao Thanh', 'Thất Việt tộc, đen gầy, cổ xăm đen, răng trắng', '#7E5A45', '#1E1B20', '#5C7A3E', '#C9B46A', '#3A4E28', co=.88, sau='khong', mai='bang', dinh='ba_chom', nhin='nu_to', mieng='toe_trang', ma=False, co_ao='v', phu=['xam_co']),
+    F('Thanh Tiểu', 'cung trang xanh, cao quý', '#FDF0EA', '#26242F', '#4E9FC0', '#E6F5FA', '#2F6E8C', dinh='lech', cai='mien', tram='#E3EEF4', mai='bay', sau='duoi_thap', nhin='nu', may='lieu', mieng='son', moi='#C6453F', co_ao='ngang', ao2='#E6F5FA', lot='vay'),
+    M('Giáp Thiên Mộc', 'Vạn Cổ tộc, tóc xám bù xù, khôi lỗi sư', '#DDB48A', '#B0ACA6', '#6E6455', '#C8B690', '#40382C', sau='xu', mai='xu', nhin='ti', may='ram', mieng='mim', gia=2, co_ao='lech', rau=True, rau_kieu='ngan'),
+    M('Việt Tông', 'dị tộc tráng kiện, áo đen, mặt đầy sẹo', '#C69A8C', '#2C2630', '#33323B', '#7E5C94', '#4E3A5E', vai=(1.16, 1.08), sau='khong', mai='ngan', nhin='sac', may='ram', mieng='mim', co_ao='lech', phu=['seo_nhieu', 'van_tim']),
+    M('Chi tiên', 'chi thảo thành linh, da xanh, tay chân tím', '#9CCB97', '#3F7F55', '#6FB083', '#E4F3D2', '#7A5CA0', sau='dai', mai='lech', nhin='trang', mong='#D9F2D8', may='thang', mieng='mim', giay='#A286C8', co_ao='tron', phu=['la_sam', 'tay_tim'], lot='la', van='#3F7F55'),
+    M('Lôi Vân Tử', 'Minh tộc, tóc đỏ râu quai nón, cánh đỏ phát điện', '#E0AE86', '#B23A26', '#D3D9E0', '#8E99A8', '#6E7A8C', vai=(1.12, 1.08), sau='vai', mai='nguoc', rau=True, rau_kieu='quai', nhin='sac', may='ram', mieng='mim', canh=('#E8614A', '#9E2A20'), canh_kieu='cao', phu=['canh', 'tia_dien', 'mui_nhon']),
+    F('Báo Lân thú', 'nữ đồng mũm mĩm, sừng xanh biếc, đốm báo', '#FDE6D2', '#D9A23A', '#F3C95A', '#FFF6DC', '#B8782A', co=.86, vai=(1.06, .96), sau='khong', dinh='hai_bui', mai='bang', nhin='nu_to', mong='#C98A1E', mieng='toe', co_ao='tron', sung='#4FC0A8', phu=['giac_ngan', 'dom_bao']),
+    F('Diệp gia lão tổ', 'dáng thiếu nữ, võ y ngũ sắc, giống Diệp Dĩnh', '#FDEADF', '#3A2C2A', '#4F8FCB', '#FFF3D8', '#D2503E', sau='duoi', cai='dai_duoi', tram='#D2503E', mai='bang', nhin='nu_to', may='xech', mieng='cuoi', co_ao='lech', lot='ngu_sac', tay='#F0C64E'),
+    M('Kim Diễm Hậu', 'kim quan kim bào, mặt như bạch ngọc, râu đen', '#FBF1E8', '#25242C', '#E8B93A', '#FFF4CC', '#A8482E', cai='mu_dao', tram='#F0C341', mai='nguoc', rau=True, rau_kieu='dai', nhin='thuong', may='kiem', mieng='mim', co_ao='dung', lot='may', van='#FFF0B8'),
+    M('Thiên Thiền', 'tăng nhân béo trắng, tai to, cà sa tím', '#FCE8DA', '#8E7A6E', '#C7A6DC', '#8E5FB0', '#6A4490', vai=(1.22, 1), sau='khong', mai='troc', nhin='ti', may='xuoi', mieng='cuoi', ma=True, co_ao='tron', ngoai='ca_sa', ao2='#7A4C9E', phu=['cham_gioi', 'tai_to', 'mo_cam']),
+    F('Lão Ảnh', 'mặt nạ sói đồng xanh, hắc bào, găng đen', '#2E2D35', '#24222C', '#393A45', '#5E8E86', '#1E1E25', dinh='khong', sau='duoi_thap', mai='giua', ma=False, co_ao='dung', phu=['na_soi']),
+    M('Hoàng Nguyên Tử', 'Trường Nguyên tộc, gầy như củi, áo vàng', '#D2B07A', '#5E5648', '#CFA63C', '#F4E6B0', '#6A5222', vai=(.86, 1.04), sau='khong', dinh='tam_giac', cai='dai', tram='#6A5222', mai='nguoc', nhin='ti', may='xech', mieng='nhech', rau=True, rau_kieu='ria', phu=['ma_hop']),
+    F('Điền Phi Nhi', 'Chân Long tộc, da trắng, sừng ngắn xanh biếc', '#FEF4EF', '#1F1E28', '#8CCB9E', '#F4FBF0', '#3F9A78', sau='dai', mai='bay', nhin='nu', mong='#3FA88A', may='lieu', mieng='son', moi='#D2505A', co_ao='v', sung='#3FC7A6', phu=['giac_ngan'], lot='may', van='#F4FBF0'),
+    M('Vô Cấu lão tổ', 'nửa người nửa thi, da ngăm, thật thà đờ đẫn', '#94705A', '#2C2826', '#7E8A92', '#D2D4CC', '#474F56', vai=(1.16, 1.08), sau='khong', dinh='nho', cai='dai', tram='#474F56', mai='nguoc', nhin='trang', mong='#C9CCC4', may='thang', mieng='mim', co_ao='tron'),
+    F('Hoa Tây tiên tử', 'đạo lữ Vô Cấu, kiều mị như hoa', '#FEEBE2', '#4A2430', '#F2789A', '#FFF0E4', '#C23A62', sau='song', dinh='tron', cai='hoa', tram='#FFD0DC', mai='bay', nhin='nu_sac', mong='#B0486A', may='lieu', mieng='son', moi='#D21E3E', co_ao='v', lot='vay', ao2='#FBD2C4'),
+    M('Kim Đồng', 'Phệ Kim Trùng Vương, tiểu nhân tử kim', '#D9AE5E', '#5C3A78', '#7A4C9A', '#F0C858', '#F0C858', co=.86, sau='khong', mai='ngan', nhin='nu_to', mong='#9A5CD0', may='kiem', mieng='mim', co_ao='tron', phu=['rau_trung', 'canh_giap'], lot='vien'),
+]),
+9: ('Ma giới, giới ngoại', [
+    M('Phi Nha', 'thiếu niên ma tộc gầy yếu, áo trắng, lạnh như băng', '#EEF1F6', '#5A5F78', '#F6F8FC', '#8A90AC', '#5A5F78', co=.93, vai=(.9, 1), sau='vai', mai='toi', nhin='sac', mong='#7A8FD0', may='kiem', mieng='meo', co_ao='dung'),
+    F('Cửu Dạ', 'ma thú hoá hình, tai nhọn, đuôi lông bạc', '#FDE6E0', '#5E6076', '#6E5A86', '#D9D2EA', '#3E3352', sau='song', dinh='khong', mai='bay', nhin='nu_sac', mong='#C09AE8', may='lieu', mieng='son', moi='#C23A5A', co_ao='v', phu=['tai_nhon', 'duoi_long'], duoi='#CDD3E0'),
+    M('Lực tôn giả', 'lão giả ma tộc một sừng, giáp trắng', '#C9A79A', '#C4C2C0', '#D6D5D8', '#5E5866', '#4A4552', vai=(1.12, 1.04), sau='vai', mai='nguoc', rau=True, rau_kieu='chom', nhin='sac', mong='#C23A34', may='ram', mieng='meo', gia=1, ngoai='giap', ao2='#F1F1EE', sung='#E9E2D0', phu=['sung_mot'], co_ao='dung'),
+    M('Thiên Khấp', 'đại hán ma tộc giáp xanh, uy nghiêm', '#D8B79E', '#23252E', '#3F6E66', '#A9C9BC', '#23403C', vai=(1.18, 1.1), dinh='bui', cai='quan', tram='#5F8E84', mai='nguoc', nhin='sac', mong='#6FC0A8', may='kiem', mieng='mim', co_ao='dung', ngoai='giap', ao2='#5FA092'),
+    F('Hạc Nhan', 'bà lão ma tộc xấu xí, hồng bào, quải trượng', '#CDAE90', '#BDB9B6', '#A34A5E', '#E0B8B4', '#5A2432', co=.93, dinh='nho', cai='tram', tram='#5A2432', mai='nguoc_nu', nhin='ti', mong='#A83A34', may='ram', mieng='meo', gia=2, ma=False, co_ao='cheo', phu=['quai_truong', 'mui_nhon'], sau='khong'),
+    M('Đồng Nha', 'Đại Thừa Thiên Nha giới, mặt vàng vọt, âm trầm', '#DCC06A', '#7E7C78', '#3E3A34', '#8E7A4A', '#26231F', dinh='nho', cai='mu_dao', tram='#4E463A', sau='vai', mai='chop', rau=True, rau_kieu='ba_chom', nhin='sac', may='xuoi', mieng='meo', gia=2, co_ao='dung'),
+    M('Phong Tà', 'ma tướng hắc giáp, râu quai nón, tươi cười', '#C89A78', '#2A2024', '#2F3038', '#8E4A3A', '#4A221E', vai=(1.18, 1.08), sau='xu', mai='nguoc', rau=True, rau_kieu='quai', nhin='ti', mong='#E0703A', may='kiem', mieng='cuoi', co_ao='dung', ngoai='giap', ao2='#4A4B56'),
+    F('Tà Liên', 'mặt giống Bảo Hoa, lạnh như băng, cung trang lục', '#FBEFEA', '#3A2436', '#2F7F56', '#BFE3C4', '#1E4E3A', sau='dai', dinh='vong1', cai='dai', tram='#BFE3C4', mai='giua', nhin='nu_sac', mong='#8E4A78', may='xech', mieng='mim', ma=False, co_ao='ngang', lot='soc', van='#1E5E40'),
+    M('Bất Diệt Thiên Tôn', 'cự hán da ngăm, sừng cong, gai xương sau lưng', '#6E5548', '#28242A', '#4A4048', '#8E7A6A', '#2A2329', vai=(1.22, 1.16), tran=True, sau='khong', mai='ngan', nhin='ti', mong='#E8A03A', may='thang', mieng='toe_trang', co_ao='ho', sung='#D9CDB2', phu=['gai_lung', 'sung_cong']),
+    M('Dương Lộc', 'chân linh đầu hươu thân gấu', '#B98756', '#6E4A2E', '#5C4030', '#A8835A', '#38261C', vai=(1.22, 1.1), sau='xu', mai='chop', nhin='nu_to', mong='#6E4A22', may='ram', mieng=None, co_ao='ho', sung='#D9C098', phu=['gac_giao', 'tai_huou', 'mui_huou', 'vuot_to']),
 ])}
 
 # vài nét chỉ dùng ở đây
@@ -139,11 +195,67 @@ v.DAU['day_tran'] = lambda c: v.vong_vang(c)
 def _le(c): return (el(-35, 20, 11, 12, '#fff') + el(-29, 23, 5, 6, LINE, '') + el(35, 20, 9, 10, '#fff') + el(28, 17, 5, 6, LINE, '') + net('M-52,-2 L-20,-12') + net('M20,-2 L50,6') + net('M-14,56 Q4,64 20,48') + p('M2,59 L10,58 L8,67Z', '#fff'))
 v.MAT['le'] = _le
 
+# ---- bộ phận của lượt 50 người (bảng 7–9)
+_tay = lambda c, m=None: el(0, -107, 17, 13, m or c.da)
+def _kho_lau(c): return (p('M-70,-24 C-66,-62 66,-62 70,-24 C76,10 62,34 44,42 L40,84 Q0,98 -40,84 L-44,42 C-62,34 -76,10 -70,-24Z', c.da) + both(el(30, 6, 20, 19, '#24222B') + el(30, 7, 8, 8, c.mong, ''))
+                         + p('M0,24 L9,42 L-9,42Z', '#24222B', '') + net('M-34,60 L34,60 M-18,50 L-18,72 M0,50 L0,74 M18,50 L18,72', LINE, 3.5) + both(p('M24,60 L29,80 L35,60Z', '#fff')))
+v.MAT['kho_lau'] = _kho_lau
+v.CAI.update(
+    mu_long=lambda c: p('M-92,-52 C-100,-128 -46,-150 0,-150 C46,-150 100,-128 92,-52Z', c.tram) + p('M-112,-40 L-104,-54 L-110,-68 L-92,-70 L-84,-84 L-64,-76 L-46,-90 L-26,-80 L0,-92 L26,-80 L46,-90 L64,-76 L84,-84 L92,-70 L110,-68 L104,-54 L112,-40 Q0,-74 -112,-40Z', '#F2B08A'),
+    non_xanh=lambda c: p('M-154,-26 Q-72,-112 0,-130 Q72,-112 154,-26 Q0,10 -154,-26Z', c.tram) + net('M0,-130 Q-62,-84 -84,-14 M0,-130 Q-24,-76 -30,-9 M0,-130 Q24,-76 30,-9 M0,-130 Q62,-84 84,-14 M-88,-80 Q0,-52 88,-80', '#477A48', 3))
+v.AO_LOT['ngu_sac'] = lambda c: ''.join(p(f'M{x*.86},-84 L{(x+36)*.86},-84 L{(x+36)*1.09},{-5-abs(x+36)*.1} L{x*1.09},{-5-abs(x)*.1}Z', m, '') for x, m in zip((-90, -54, -18, 18, 54), ('#D2503E', '#F0C64E', '#FFF7E6', '#4FA86E', '#4F8FCB'))) + net('M-46,-205 C-66,-180 -88,-70 -100,-16 Q0,8 100,-16 C88,-70 66,-180 46,-205')
+v.SAU.update(
+    song_kiem=lambda c: v.kiem_lung(-56, '#8E5A2A', '#6A3E1E', GOLD) + v.kiem_lung(56, '#8E5A2A', '#6A3E1E', GOLD),
+    gai_lung=lambda c: both(''.join(f'<g transform="translate({x},{y}) rotate({g})">' + p(f'M-13,8 L0,{-h} L13,8Z', '#E3D9C2') + '</g>' for x, y, g, h in ((98, -218, 48, 50), (118, -176, 68, 54), (124, -130, 84, 50), (124, -88, 100, 40)))),
+    duoi_long=lambda c: p('M40,-20 C90,14 156,-4 164,-66 C170,-120 138,-140 150,-186 C104,-168 86,-128 94,-96 C96,-70 74,-60 40,-60Z', c.duoi) + net('M84,-28 Q126,-34 130,-76 M116,-128 Q112,-108 122,-90', '#8E95AA', 3.5),
+    duoi_khi=lambda c: net('M50,-26 C110,6 150,-30 136,-74 C128,-104 160,-116 166,-92', LINE, 19) + net('M50,-26 C110,6 150,-30 136,-74 C128,-104 160,-116 166,-92', '#4A4650', 11),
+    canh_giap=lambda c: both(p('M46,-190 C96,-206 148,-150 138,-74 C130,-50 104,-44 84,-60Z', '#E0B040') + net('M66,-178 C104,-160 122,-116 116,-68', '#A87A20', 4)),
+    tia_dien=lambda c: both(p('M142,-196 L118,-160 L134,-160 L116,-122 L158,-168 L140,-168 L156,-196Z', '#BFE6FF')))
+v.TRUOC.update(
+    day_vang=lambda c: net('M-46,-180 Q0,-126 46,-180', LINE, 14) + net('M-46,-180 Q0,-126 46,-180', '#F6D24A', 7) + el(0, -148, 11, 11, '#F6D24A'),
+    chuong_vang=lambda c: ''.join(p(f'M{x-11},-46 C{x-11},-70 {x+11},-70 {x+11},-46Z', '#F6D24A') + el(x, -44, 4, 4, LINE, '') for x in (-52, 52)),
+    phat_tran=lambda c: p('M62,-160 C96,-172 118,-132 112,-52 Q100,-38 90,-52 Q82,-40 72,-54 C80,-100 74,-130 56,-146Z', '#FBFBF7') + net('M84,-140 Q98,-104 92,-62', '#C9CBC8', 3) + net('M-30,-86 L62,-154', LINE, 14) + net('M-30,-86 L62,-154', '#7A4E32', 7) + _tay(c),
+    quai_truong=lambda c: ''.join(net('M-92,-4 L112,-206 C140,-234 172,-206 150,-184 C140,-174 128,-182 132,-194', m, w) for m, w in ((LINE, 20), ('#7A5638', 12))) + _tay(c),
+    day_tam=lambda c: ''.join(p(f'M{x},-82 L{x+13},-82 L{x+13},-26 L{x+6.5},-34 L{x},-26Z', m) for x, m in ((-20, '#D2402E'), (-7, '#F0C341'), (6, '#3F78B8'))),
+    vuot_to=lambda c: f'<g transform="scale({c.vai[0]},{c.vai[1]})">' + v.TRUOC['vuot'](c) + '</g>',
+    chuoi_xuong=lambda c: net('M-50,-182 Q0,-112 50,-182', LINE, 5) + ''.join(f'<g transform="translate({x},{y}) rotate({g})">' + p('M-7,-4 L7,-4 L0,26Z', '#EDE6D2') + '</g>' for x, y, g in ((-40, -166, 28), (-23, -152, 14), (23, -152, -14), (40, -166, -28))) + '<g transform="translate(0,-138) scale(.42)">' + p('M-34,-12 C-34,-48 34,-48 34,-12 L20,4 L18,22 L-18,22 L-20,4Z', '#EDE6D2') + both(el(14, -12, 9, 9, LINE, '')) + '</g>',
+    tay_kim=lambda c: f'<g transform="scale({c.vai[0]},{c.vai[1]})">' + p('M0,-122 C-22,-122 -40,-129 -47,-152 L-88,-150 C-104,-130 -100,-112 -89,-99 C-70,-84 -28,-86 0,-92Z', '#E0B84A') + net('M-74,-150 Q-66,-120 -76,-94 M-44,-132 Q-40,-108 -46,-90', '#F6F2E0', 5) + el(0, -107, 17, 13, '#D9DEE4') + '</g>',
+    mong_do=lambda c: both(p('M4,-100 L5,-66 L13,-96 L18,-64 L23,-98 L32,-70 L31,-106Z', '#F0553C')) + both(el(17, -108, 17, 12, c.da)),
+    tay_kho=lambda c: both(net('M92,-136 Q82,-124 88,-106 M72,-116 Q64,-106 68,-94 M50,-112 Q46,-104 48,-94', '#96603F', 3)),
+    tay_tim=lambda c: el(0, -107, 17, 13, '#A286C8'),
+    xam_co=lambda c: net('M-19,-168 L-8,-158 L-13,-150 M19,-168 L8,-158 L13,-150 M0,-172 L0,-146', '#16141A', 5),
+    dom_bao=lambda c: ''.join(el(x, y, 6, 5, '#9A6224', '') for x, y in ((-62, -34), (-34, -20), (-10, -40), (24, -24), (58, -36), (80, -20), (-82, -18), (-78, -140), (78, -140), (-66, -112), (66, -112))),
+    tay_cut=lambda c: p('M8,-126 L88,-150 L92,-92 L8,-86Z', c.ao, '') + v.dai_eo(c, -95, -70) + p('M0,-122 L16,-122 L16,-94 L0,-92Z', c.ao, '')
+        + p('M45,-205 C80,-190 100,-142 104,-88 C108,-66 104,-50 96,-40 L80,-52 L68,-38 C60,-60 60,-104 46,-150Z', '#55545F') + net('M66,-78 Q84,-68 104,-78', c.vien, 6) + _tay(c))
+v.NEN_DAU.update(
+    tai_khi=lambda c: both(el(107, 14, 25, 28, c.da) + el(108, 14, 13, 16, '#B97F58', '')),
+    tai_to=lambda c: both(el(103, 24, 17, 32, c.da)),
+    tai_huou=lambda c: both(p('M84,-50 C110,-84 146,-86 160,-68 C150,-40 118,-22 92,-24Z', c.da) + p('M104,-48 C120,-66 136,-70 146,-64 C136,-48 120,-40 104,-38Z', '#E9C9A6', '')),
+    rau_trung=lambda c: both(net('M22,-104 C28,-150 58,-168 84,-160', LINE, 12) + net('M22,-104 C28,-150 58,-168 84,-160', '#E0B040', 5) + el(86, -160, 9, 9, '#E0B040')))
+def _na_soi(c): return (both(p('M30,-72 L64,-128 L88,-44Z', '#5F9A8C')) + p('M-86,-46 Q0,-88 86,-46 C92,10 70,34 44,46 L22,88 Q0,100 -22,88 L-44,46 C-70,34 -92,10 -86,-46Z', '#6FA898')
+                        + both(p('M16,14 L62,-6 L56,20 L26,26Z', '#1E1F24') + el(40, 11, 6, 6, '#F2E6A8', '') + net('M20,-34 L58,-42 M60,34 L42,40', '#3F6E64', 4) + p('M8,76 L13,90 L19,75Z', '#fff')) + p('M-13,48 Q0,42 13,48 L0,62Z', LINE) + net('M0,62 L0,74 M-24,74 Q0,80 24,74 M0,-64 L0,-20'))
+v.DAU.update(
+    na_soi=_na_soi,
+    ham_xuong=lambda c: p('M-92,14 L-74,22 Q-66,42 -40,42 Q0,36 40,42 Q66,42 74,22 L92,14 C96,60 58,104 28,106 L0,98 L-28,106 C-58,104 -96,60 -92,14Z', '#EDE6D2') + p('M-46,52 Q0,46 46,52 L42,76 Q0,84 -42,76Z', '#3A3530') + ''.join(p(f'M{x-7},50 L{x+7},50 L{x},63Z', '#F8F4E6', '') + p(f'M{x-7},78 L{x+7},78 L{x},65Z', '#F8F4E6', '') for x in (-32, -16, 0, 16, 32)) + both(net('M66,48 L76,56 M58,72 L68,78', '#A89B7C', 4)),
+    dom_den=lambda c: ''.join(el(x, y, r, r*.85, '#6E4E34', 'opacity=".8"') for x, y, r in ((-62, 30, 7), (-50, 52, 5), (-26, 70, 6), (62, 34, 6), (50, 56, 7), (22, 74, 5), (-12, -24, 6), (30, -26, 5), (-46, -14, 4))),
+    rang_vang=lambda c: p('M-17,47 Q0,52 17,47 L14,56 Q0,60 -14,56Z', '#F6D24A') + net('M-6,50 L-6,57 M6,50 L6,57', LINE, 2),
+    lum=lambda c: both(net('M34,52 Q40,58 35,64', '#C9786A', 4)),
+    vay_tran=lambda c: ''.join(net(f'M{x-9},{y} Q{x},{y+12} {x+9},{y}', c.vay, 5) for x, y in ((-20, -56), (0, -56), (20, -56), (-10, -40), (10, -40), (0, -72))),
+    giac_ngan=lambda c: both(p('M38,-92 C38,-118 46,-132 60,-142 C68,-124 68,-102 62,-80Z', c.sung)),
+    sung_mot=lambda c: p('M-17,-88 C-14,-118 -6,-138 4,-150 C14,-134 18,-112 17,-88 Q0,-80 -17,-88Z', c.sung) + net('M-12,-104 L13,-104 M-7,-120 L11,-120', '#A89B7C', 3),
+    sung_cong=lambda c: p('M-24,-90 C-34,-140 0,-176 58,-172 C30,-156 20,-128 24,-90 Q0,-80 -24,-90Z', c.sung) + net('M-23,-110 L20,-108 M-14,-132 L24,-126 M4,-152 L32,-146', '#A89B7C', 3),
+    seo_nhieu=lambda c: net('M-66,-2 L-40,48 M22,-36 L52,-14 M58,30 L30,66 M-20,72 L4,80', '#8A4A44', 6) + net('M-62,20 L-46,14 M52,50 L40,42', '#8A4A44', 4),
+    van_tim=lambda c: both(net('M74,-6 Q64,4 72,16 M76,26 Q66,34 72,44', '#8A5CB0', 5)),
+    ma_hop=lambda c: both(net('M72,34 Q50,44 46,68', '#96703C', 4)),
+    mui_huou=lambda c: el(0, 58, 32, 25, '#E3C39A') + p('M-13,42 Q0,35 13,42 Q9,55 0,56 Q-9,55 -13,42Z', LINE) + net('M0,56 L0,66 M-13,70 Q0,64 13,70'))
+_mieng_cu = b._mieng
+b._mieng = lambda c: p('M-19,46 Q0,51 19,46 Q14,66 0,66 Q-14,66 -19,46Z', '#fff') + net('M-16,56 Q0,60 16,56', LINE, 2.5) if c.mieng == 'toe_trang' else _mieng_cu(c)
+
 if __name__ == '__main__':
     d = pathlib.Path(__file__).parent
     tat = list(v.NV)
     for k, (ten, ds) in BANG.items():
-        assert len(ds) == 20, (k, len(ds))
+        assert len(ds) == (10 if k == 9 else 20), (k, len(ds))
         for c in ds:
             la = [x for x in c.phu if not any(x in b_ for b_ in (v.SAU, v.TRUOC, v.NEN_DAU, v.DAU))]
             assert not la, (c.ten, la)

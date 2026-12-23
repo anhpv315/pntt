@@ -6,20 +6,23 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: Đã vẽ 136 người; sửa Ngụy Vô Nhai (tóc hoa râm, độc xà đen xanh rêu); user sẽ tự rà những người còn lại
-next: Sửa từng người khi user góp ý, bổ sung người có ảnh phim
-blocker: user rà lượt lớn, ảnh phim
+stopped_at: Đã vẽ 186 người (thêm 50 ở bang-7..9); sửa Diệu Hạc, Ô Sửu; còn 782 người, 81 người từ 3 lô có tả
+next: User chọn bản Ô Sửu và dạng Báo Lân thú; nếu user nhắn 'tiếp tục' thì vẽ khoảng 50 người nhóm từ 3 lô trở lên
+blocker: user rà bang-7..9, ảnh phim
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-23 — Khung nhân vật chibi (tạm chốt khung A)
-- Đã vẽ 136 người: 36 ở khung-a (ve_nhan_vat.py), 100 ở bang-2..6 (luot_lon.py + bo_phan.py); gộp ở design/k6-nhan-vat/tat-ca.png; cách vẽ ở skill pntt-ve
+- Đã vẽ 186 người: 36 ở khung-a (ve_nhan_vat.py), 150 ở bang-2..9 (luot_lon.py + bo_phan.py); gộp ở design/k6-nhan-vat/tat-ca.png; cách vẽ ở skill pntt-ve
 - Lượt lớn đã rà với chương gốc và tách nhóm giống nhau (đo bằng giong.py của skill); không kéo giãn đầu
 - Chờ ảnh phim: 7 người chưa vẽ, 17 người thiếu điểm nhấn (mục "Cần ảnh phim" trong ke-hoach.md)
 - Thêm nhân vật: khai báo trong NV của ve_nhan_vat.py; tra ngoại hình trong truyện trước khi vẽ
 - Quy tắc user chốt: mức chi tiết đồng đều (tối đa 3 dấu nhận diện), phe thiện sáng màu, ma/yêu trầm tối, cổ áo theo thân phận; ảnh phim chỉ lấy màu và dáng chính
 - User chọn khác truyện: Nguyên Dao áo đỏ cổ V (truyện: lục, ch. 1789), Cực Âm lửa xanh lá (truyện: đen, ch. 400)
 - User chốt: Tử Linh chưa cần bản áo trắng; Ngụy Vô Nhai tóc hoa râm, kèm độc xà. User sẽ tự rà và góp ý dần những người còn lại
+- Lượt 50 (bang-7 Nhân giới, bang-8 Linh giới, bang-9 Ma giới) chờ user góp ý; nguồn ở nguon-luot-lon.md
+- Chờ user chọn: Ô Sửu hàm xương (đang dùng) hay chuỗi xương (o-suu-thu.png, `chuoi_xuong`); Báo Lân thú giữ dạng nữ đồng (đang dùng) hay dạng báo
+- Còn 782/969 người chưa vẽ, khoảng 366 có câu tả; nhóm từ 3 lô còn 120, trong đó 81 có tả. Đã đề xuất vẽ thêm khoảng 50 người nhóm này rồi dừng, user chưa trả lời
 
 ### ✅ 2026-12-23 — Footer + chú thích (đã deploy)
 - Footer: chữ hiệu + tên đầy đủ + lời giới thiệu, 2 cột liên kết (Về trang, Quy định), dòng MunBox team

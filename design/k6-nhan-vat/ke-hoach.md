@@ -1,6 +1,6 @@
 # Kế hoạch vẽ nhân vật chibi (khung A)
 
-Phạm vi: 81 nhân vật xuất hiện từ 10 lô trở lên (DB `web_char.n_mentions`). Đã vẽ hết 81, cộng thêm người ít xuất hiện hơn: tổng 136 hình (36 ở `khung-a`, 100 ở lượt lớn `bang-2` đến `bang-6`).
+Phạm vi: 81 nhân vật xuất hiện từ 10 lô trở lên (DB `web_char.n_mentions`). Đã vẽ hết 81, cộng thêm người ít xuất hiện hơn: tổng 186 hình (36 ở `khung-a`, 150 ở lượt lớn `bang-2` đến `bang-9`).
 
 ## Quy trình cho mỗi nhân vật
 Không vẽ chỉ theo câu tả ngoại hình (bài học Ngân Nguyệt). Làm phiếu tạo hình đủ 5 mục rồi mới vẽ:
@@ -76,12 +76,18 @@ Kiểm sau khi vẽ: che tên vẫn đoán được; đặt cạnh nhân vật c
 | Minh Trùng Mẫu | hoá thân bé gái 11–12 tuổi, da đen, đồ đen, mắt xám trắng, tinh thạch đen (ch. 2225); bản thể sâu ba đầu, bốn đôi cánh | giữ bốn đôi cánh ở dạng người; kiểu tóc |
 
 ## Lượt lớn (100 hình, đã vẽ, chờ user góp ý)
-Khai báo ở `luot_lon.py`, bộ phận ghép ở `bo_phan.py`, truyện tả gì ở `nguon-luot-lon.md`. Bảng 2 yêu tộc, linh vật; 3 Ma giới, dị tộc; 4 lão quái, ma đạo; 5 tu sĩ Nhân giới, Linh giới; 6 nữ tu. `tat-ca.png` gộp cả 136.
+Khai báo ở `luot_lon.py`, bộ phận ghép ở `bo_phan.py`, truyện tả gì ở `nguon-luot-lon.md`. Bảng 2 yêu tộc, linh vật; 3 Ma giới, dị tộc; 4 lão quái, ma đạo; 5 tu sĩ Nhân giới, Linh giới; 6 nữ tu. `tat-ca.png` gộp cả 186.
 Đã rà lại với chương gốc (sửa 9 người) và tách các nhóm giống nhau (đo bằng `giong.py` của skill).
+
+## Lượt 50 người (đã vẽ, chờ user góp ý)
+Người có từ 3 lô trở lên và có câu tả ngoại hình. Bảng 7 Nhân giới, 8 Linh giới, 9 Ma giới và giới ngoại; nguồn từng người ở `nguon-luot-lon.md`.
+- Tự thêm đáng chú ý: tai và đuôi khỉ của Đề Hồn, râu và cánh trùng của Kim Đồng, chồi lá của Chi tiên, đốm báo của Báo Lân thú (đều theo bản thể); Dương Lộc mặc áo, đứng như người.
+- Bỏ vì chương gốc không đủ tả: Tôn Hỏa (áo đen là của Mạnh Địch), Minh lão quái, Thanh nhi, Vũ Huyễn, Đỗ Đông, Anh Trữ, Tần Ngôn.
+- Góp ý của user cùng lượt: Diệu Hạc vẽ lại dạng trung niên; Ô Sửu thêm xương (`o-suu-thu.png` có 2 bản, đang dùng bản 2).
 
 ## Cần ảnh phim
 - [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
-- [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mai Ngưng, Trần Xảo Thiến, Yến Như Yên, Văn Tư Nguyệt, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma, Lý Hóa Nguyên (chương gốc không tả áo, tóc).
+- [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mai Ngưng, Trần Xảo Thiến, Yến Như Yên, Văn Tư Nguyệt, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma, Lý Hóa Nguyên (chương gốc không tả áo, tóc); lượt 50: Nghiêm thị, Trương Tụ Nhi, Hoa Tây tiên tử, Triệu Vô Quy, Vô Cấu lão tổ, Đồng Nha.
 Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyện; hỏi user có ảnh chụp từ hoạt hình không.
 - [x] **Mộ Phái Linh:** user đã đưa ảnh; dặn màu áo theo truyện.
 - [x] **Tân Như Âm:** user duyệt bản hiện tại, không cần ảnh.
@@ -90,4 +96,4 @@ Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyệ
 
 ## Các đợt sau
 - Huyền Cốt (đợt 2, vẽ sớm): thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
-- Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: chưa lên kế hoạch.
+- Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: đã vẽ 50 người ở bảng 7–9, số còn lại chưa lên kế hoạch.

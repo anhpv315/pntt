@@ -56,3 +56,11 @@ Bộ nhân vật vẽ đơn giản, dùng chung một khung, khác nhau ở màu
 - Tách các nhóm giống nhau, chủ yếu nữ tu áo sáng tóc đen và nam tu chải ngược: kiểu tóc, tay áo, váy hai màu, hoa văn gấu áo, ba dáng cánh. 36 người đầu không đổi.
 - User chê đầu bị bóp méo ở 14 người → bỏ hẳn phép kéo giãn đầu (`bop`), mọi người dùng lại tỉ lệ đầu chuẩn của khung A.
 - Ngụy Vô Nhai (user góp ý): tóc râu xám hoa râm, thêm độc xà đen xanh rêu (độc công, ch. 782, 813).
+
+### Lượt 50 người (tổng 186)
+- User yêu cầu "50 người tiếp theo": chọn người từ 3 lô trở lên có tả ngoại hình, đối chiếu chương gốc; chi tiết chỉ có trong DB được ghi rõ ở `nguon-luot-lon.md`. Bảng 2, 3, 5, 6 không đổi.
+- Thêm bộ phận ở cuối `luot_lon.py` (sừng đơn, song kiếm, phất trần, quải trượng, mặt khô lâu, mặt nạ sói, tay cụt, đuôi và tai thú...). Tách lại Thanh Tiểu, Bạch Mộng Hinh, Phùng Chẩm vì giống người khác.
+- Diệu Hạc (user góp ý quá trẻ): vẽ lại dạng trung niên ở ch. 544, trước khi đoạt xá; dạng trẻ là ch. 1099.
+- Ô Sửu (user muốn man rợ hơn): tóc xù, mắt đỏ, hàm xương che cằm; làm thêm bản chuỗi xương để user so.
+- Báo Lân thú: bản thể là báo vàng hai sừng xanh biếc (ch. 1968), hoá nữ đồng sau độ kiếp (ch. 1967).
+- DB gán nhầm ngoại hình thêm vài chỗ: G-116.

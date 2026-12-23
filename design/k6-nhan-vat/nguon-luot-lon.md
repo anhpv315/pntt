@@ -1,4 +1,4 @@
-# Lượt lớn: truyện tả gì về 100 nhân vật
+# Lượt lớn: truyện tả gì về 150 nhân vật
 
 Trích từ `character_profiles` trong DB (số trong ngoặc là số file chương). Chi tiết trên hình mà không có ở cột này là tự thêm.
 
@@ -57,7 +57,7 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Hợp Hoan lão ma | hắc bào đại hán (834); đại hán mặc hắc bào (840) | đại hán hắc bào |
 | Lục Đạo Cực Thánh | khi lộ diện thì mặt và dáng người khác hẳn Vạn Thiên Minh; sau lưng hiện sáu hư ảnh yêu ma (1160) | sáu hư ảnh yêu ma sau lưng |
 | Vương Thiên Cổ | hắc bào, mặt nho nhã (665) | môn chủ Quỷ Linh Môn, nho nhã |
-| Ô Sửu | thân hình khô gầy, vẻ mặt âm hiểm (376); thấp lùn, mặt xấu xí (399); thanh niên thấp bé vô cùng xấu xí (441) | thấp lùn, xấu xí, âm hiểm |
+| Ô Sửu | thân hình khô gầy, vẻ mặt âm hiểm (376); thấp lùn, mặt xấu xí (399); thanh niên thấp bé vô cùng xấu xí (441) | man rợ hơn theo ý user: hàm xương che cằm, tóc xù, mắt đỏ (tự thêm) |
 | Thanh Dịch cư sĩ | áo vàng, lông mi trắng, nho sinh gầy gò cầm thẻ tre (424); nho sinh lão giả (442); áo nho sam, cánh tay khô gầy (452); mặc nho sam, vuốt râu (473); nho sinh lão giả (485) | nho sinh già, thẻ tre |
 | Vạn Thiên Minh | trung niên áo tím đai ngọc, mặt chữ điền, mày rậm (426); mặc tử bào, mặt chữ điền, lông mày rậm (1160); không tả râu | môn chủ Vạn Pháp, tử bào đai ngọc, không râu |
 | Ngụy Vô Nhai | thanh sam lão giả (771); thanh sam lão giả (790); ẩn trong lục vụ (khói xanh) (804); mặt trắng bệch, hai mắt ảm đạm khi bị thương (811); da tay trong suốt, sắc mặt hồng nhuận (834); chủ tu độc công, Phúc Thi chi độc (độc rắn) (782); độc vụ ngưng thành Độc Giao bích lục (813) | lão giả thanh sam, độc vụ, độc xà đen xanh rêu; tóc hoa râm theo user |
@@ -69,7 +69,7 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Đông Môn Đồ | râu dài, sắc mặt âm trầm, áo lục bào (780); áo xanh lục (790); lục bào (819) | Lục bào, râu dài, âm trầm |
 | Huyền Thanh Tử | tóc bạc mặt hồng, tiên phong đạo cốt, áo bào xanh (972); lão đạo (994); đầu bạc, mặt hồng hào, đạo cốt tiên phong (1011); đạo cốt tiên phong (1015); lão đạo (1021) | Thái Nhất Môn, tiên phong đạo cốt |
 | Thiên Ngộ Tử | lão đạo tóc bạc, mặt hồng hào (426) | lão đạo tóc bạc, mặt hồng |
-| Diệu Hạc | trung niên đạo sĩ, áo trắng thêu bạch hạc (544); đạo sĩ (547); đạo bào hạc sam, dung mạo giống hệt trước kia nhưng trẻ hơn (1098); khuôn mặt còn trẻ sau đoạt xá, mặc trang phục đạo sĩ (1101) | đạo sĩ hạc sam, trẻ lại |
+| Diệu Hạc | trung niên đạo sĩ, áo trắng thêu bạch hạc (544); đạo sĩ (547); đạo bào hạc sam, dung mạo giống hệt trước kia nhưng trẻ hơn (1098); khuôn mặt còn trẻ sau đoạt xá, mặc trang phục đạo sĩ (1101) | Diệu Hạc chân nhân; user chọn dạng trung niên (trước khi đoạt xá, 544); râu và nếp nhăn tự thêm |
 | Lỗ Vệ Anh | bạch bào, tóc xám trắng, từ mi thiện mục (701); bạch phát lão giả (768); lão giả mi dài áo bào trắng (775); lão giả, Nguyên anh nhỏ giống hệt mặt (798) | từ mi thiện mục, bạch bào |
 | Lệnh Hồ lão tổ | áo gấm, râu tóc bạc phơ, mặt vàng vọt, mắt nhỏ ảm đạm, xấu xí (342); hoàng bào, sắc mặt vàng vọt (701); hoàng bào lão giả, sắc mặt sốt ruột (770); sắc mặt vàng vọt, mặc hoàng bào (806) | mặt vàng vọt, mắt nhỏ, áo gấm vàng |
 | Hàn Ly | thân cao ba thước, mặt đầy nếp nhăn, râu dài trắng như tuyết, lam bào, giọng như trẻ con (1039); thân cao hơn trượng, cực kỳ cường tráng; sau đột phá giữa mi có ấn ký hoa sen (1054) | lão lùn râu tuyết, ấn sen |
@@ -121,3 +121,65 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Lâm Loan tiên tử | mặt trái dưa, cung trang xanh, xách lẵng hoa tím (1896); nữ tử mỹ mạo, bên hông đeo lãng hoa tử sắc (1976) | Ỷ Thiên thành, lẵng hoa tím |
 | Mặc Ngọc Châu | da trắng, mắt đen sáng, môi đỏ, rất xinh đẹp (103); xinh đẹp (113); dung nhan khuynh thành (331) | trưởng nữ Mặc phủ, thích võ |
 | Phượng Băng | hồng sam mỹ phụ (739); hồng y mỹ phụ (741) | Loan Minh Tông, mỹ phụ hồng y |
+
+## Bảng 7: Nhân giới: tu sĩ, phàm nhân, yêu quỷ
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Chung Ngô | khoảng bốn mươi, mặt lốm đốm vết đen, xấu xí, bảy tám cái túi (190) | hán tử xấu xí, mặt lốm đốm, đeo đầy túi |
+| Bạch Mộng Hinh | DB: giống Bạch Dao Di, mặt lạnh như băng, bạch sam (1046–1059); phóng băng diễm trắng (1048) | Bắc Minh đảo, giống Bạch Dao Di, mặt lạnh như băng |
+| Ngô Cửu Chỉ | thanh niên áo vàng, hào quang vàng cổ quái, cười hì hì, kỹ thuật móc túi (315) | thanh niên áo vàng, cười hì hì, giỏi móc túi |
+| Nghiêm thị | mỹ phụ (108–110); về già bệnh tật (248). Màu áo không tả | chính thất Mặc phủ, mỹ phụ đoan trang |
+| Mặc Phượng Vũ | áo vàng, mặt trái xoan, 16–17 tuổi, tú khí (121); học y thuật (123) | nghĩa nữ Mặc đại phu, áo vàng, giỏi y thuật |
+| Trương Tụ Nhi | DB: áo trắng, sắc mặt tái nhợt (79); rà chương gốc 73–85 chưa thấy câu này | Thất Huyền môn, người Lệ Phi Vũ thương |
+| Chu Nho | cao ba thước, gầy, hồng bào thêu chỉ vàng, dây chuyền, chuông vàng, răng vàng (81) | Kim Quang thượng nhân, lùn, đeo đầy vàng |
+| Tùng Văn | đạo sĩ mặt trắng không râu, phất trần (129); DB gán thêm đạo bào xanh (314), nhưng chương 314–315 gọi người đó là Thanh Văn, có thể là một người | đạo sĩ mặt trắng, phất trần, đạo bào xanh |
+| Chung Vệ Nương | mặt tròn, trắng, hai lúm đồng tiền (309) | thất sư tỷ, mặt tròn, má lúm đồng tiền |
+| Trác Như Đình | lục y, lông mày cong vút, mắt phượng, sát khí (396) | hữu sứ Diệu Âm Môn, áo lục, cao ngạo |
+| Thi Tiêu | thiếu phụ áo đen, mặt trắng tái xanh, cụt một tay (593–594); DB: trâm gỗ | thiếu phụ thi yêu cụt một tay, áo đen, trâm gỗ |
+| Hô lão ma | mộc quan, xanh xao ốm yếu (1181) | Thiên Ma tông, mộc quan, xanh xao ốm yếu |
+| Huyễn vương | cao quan, mặt không chút huyết sắc (881); DB: tóc tím đen, nanh, móng khi hiện hình | thi vương cổ mộ, cao quan, mặt không huyết sắc |
+| Anh Lộ | mũ cáo lửa màu hồng, dây lưng ba màu (845) | lão giả Đột Ngột, mũ cáo lửa, đai ba màu |
+| Phong tiên sư | tên Phong Nhạc (c00204), khác cuồng nhân Phong Nhạc; lam bào, nón lá xanh (850) | Phong Nhạc (Đột Ngột), lam bào, nón lá xanh |
+| Phùng Chẩm | lão giả mắt ưng (853); DB: tử bào | lão giả mắt ưng, tử bào |
+| Mộc Linh Anh | trường bào đen, bộ khô lâu, răng nanh, một cánh tay như vàng bạc (1133) | đệ nhị Nguyên Anh, khô lâu hắc bào, tay vàng bạc |
+| Độc Giao | đầu giao, cả người lân phiến đỏ, mắt lục (530) | yêu tu đầu giao, vảy đỏ, mắt lục |
+| Đề Hồn | giống hệt Hàn Lập, mặc hắc bào (1265); bản thể vượn | Đề Hồn thú hoá hình giống Hàn Lập, hắc bào |
+| Kim Linh | thương viên kim quang, cao ba thước, song kiếm bắt chéo, râu tóc bạc (1408) | thương viên lông vàng, râu tóc bạc, song kiếm |
+
+## Bảng 8: Linh giới: nhân tộc, dị tộc
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Hỏa Lão | tóc xám trắng, trán nhăn, tay trần như dây leo khô, móng dài hồng quang (1250); DB: mày lớn | Linh tộc, tay trần khô như dây leo, móng dài hồng quang |
+| Hoàng Lương Linh Quân | hoàng bào rộng, mặt tái nhợt (1236), vuốt râu (1241) | hoàng bào rộng, mặt tái nhợt, vuốt râu |
+| Triệu Vô Quy | khoảng ba mươi, mặt trắng không râu, trang phục nho sinh (1252, 1255) | tu sĩ Kim Giáp, mặt trắng không râu, vận nho sinh |
+| Phong Khiếu | anh tuấn, áo dài trắng, dây lưng bạc, có cánh (1346); DB: cánh bạc | Thiên Bằng tộc, áo trắng đai bạc, cánh bạc |
+| Ngao Thanh | khô gầy thấp bé, da ngăm, cổ xăm đen, răng trắng bóc (1374) | Thất Việt tộc, đen gầy, cổ xăm đen, răng trắng |
+| Thanh Tiểu | cung trang nữ tử (1487); DB: áo xanh, khí phái cao quý | cung trang xanh, cao quý |
+| Giáp Thiên Mộc | tóc xám trắng bù xù, phong trần, 50–60 tuổi (1508) | Vạn Cổ tộc, tóc xám bù xù, khôi lỗi sư |
+| Việt Tông | tráng kiện, hắc y, tia tím nhạt trên mặt (1544), đầy sẹo (1545) | dị tộc tráng kiện, áo đen, mặt đầy sẹo |
+| Chi tiên | mặt xanh biếc, ánh bạc trong mắt, bốn chân tím hoá tay chân người (1598) | chi thảo thành linh, da xanh, tay chân tím |
+| Lôi Vân Tử | tóc đỏ, râu quai nón, mũi ưng, có cánh, lôi điện quấn thân (1951); DB: ngân bào | Minh tộc, tóc đỏ râu quai nón, cánh đỏ phát điện |
+| Báo Lân thú | nữ đồng nhỏ hơn Khúc Nhi (1967); DB: bản thể thú vàng, hai sừng xanh biếc | nữ đồng mũm mĩm, sừng xanh biếc, đốm báo |
+| Diệp gia lão tổ | thiếu nữ 17–18, võ y ngũ sắc, giống Diệp Dĩnh năm sáu phần (1762) | dáng thiếu nữ, võ y ngũ sắc, giống Diệp Dĩnh |
+| Kim Diễm Hậu | kim quan, kim bào, mặt bạch ngọc, râu đen (1792) | kim quan kim bào, mặt như bạch ngọc, râu đen |
+| Thiên Thiền | béo trắng, tai to, cà sa tím (1932) | tăng nhân béo trắng, tai to, cà sa tím |
+| Lão Ảnh | hắc bào, mặt nạ sói xanh, găng đen (1965) | mặt nạ sói đồng xanh, hắc bào, găng đen |
+| Hoàng Nguyên Tử | gầy như củi, áo bào vàng (2299) | Trường Nguyên tộc, gầy như củi, áo vàng |
+| Điền Phi Nhi | áo lục nhạt, da tuyết, tóc đen, cặp sừng ngắn xanh biếc (2332) | Chân Long tộc, da trắng, sừng ngắn xanh biếc |
+| Vô Cấu lão tổ | da ngăm, thật thà (2341), đờ đẫn (2342) | nửa người nửa thi, da ngăm, thật thà đờ đẫn |
+| Hoa Tây tiên tử | thiên kiều bá mị (2341). Màu áo không tả | đạo lữ Vô Cấu, kiều mị như hoa |
+| Kim Đồng | tiểu nhân tử kim cao vài tấc, Phệ Kim Trùng Vương (2291) | Phệ Kim Trùng Vương, tiểu nhân tử kim |
+
+## Bảng 9: Ma giới, giới ngoại
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Phi Nha | thiếu niên 15–16 gầy yếu, bào trắng, lạnh như băng (1895) | thiếu niên ma tộc gầy yếu, áo trắng, lạnh như băng |
+| Cửu Dạ | tai nhọn, mặt như hoa đào, đuôi lông xù, ngân quang (1558) | ma thú hoá hình, tai nhọn, đuôi lông bạc |
+| Lực tôn giả | bạch giáp lão giả (1882), một sừng ngắn (1883); bỏ dạng ba đầu sáu tay | lão giả ma tộc một sừng, giáp trắng |
+| Thiên Khấp | thanh giáp đại hán, ngoài ba mươi, uy nghiêm (2105) | đại hán ma tộc giáp xanh, uy nghiêm |
+| Hạc Nhan | bà lão xấu xí, hồng bào, quải trượng (2105) | bà lão ma tộc xấu xí, hồng bào, quải trượng |
+| Đồng Nha | lão già mặt vàng vọt, âm trầm (2211) | Đại Thừa Thiên Nha giới, mặt vàng vọt, âm trầm |
+| Phong Tà | râu quai nón, chiến giáp đen, tươi cười (1938) | ma tướng hắc giáp, râu quai nón, tươi cười |
+| Tà Liên | giống Bảo Hoa, lạnh như băng, cung trang lục (2207–2208) | mặt giống Bảo Hoa, lạnh như băng, cung trang lục |
+| Bất Diệt Thiên Tôn | da ngăm, một sừng cong, gai xương sau lưng, có phần chất phác (2306) | cự hán da ngăm, sừng cong, gai xương sau lưng |
+| Dương Lộc | quái thú đầu hươu thân gấu (2393); truyện không có dạng người | chân linh đầu hươu thân gấu |

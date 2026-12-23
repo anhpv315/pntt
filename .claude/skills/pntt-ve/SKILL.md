@@ -7,7 +7,7 @@ description: Vẽ nhân vật chibi tĩnh cho truyện Phàm Nhân Tu Tiên (SVG
 
 Mọi file nằm ở `design/k6-nhan-vat/`:
 - `ve_nhan_vat.py`: script chính, xuất `khung-a.svg` (bảng đang chốt, 4 người một hàng) và `nhan-vat.svg` (so khung A, C, F).
-- `luot_lon.py`: 100 người lượt lớn, xuất `bang-2..6.svg` và `tat-ca.svg`; `bo_phan.py`: bộ phận ghép. Người mới nên khai theo cách này: `M(...)` nam, `F(...)` nữ, tóc = `sau` + `dinh` + `mai` + `cai` (màu `tram`), mặt = `nhin` + `may` + `mieng` + `mong`, tuỳ chọn `gia`, `ma`, `rau`+`rau_kieu`, `lot`, `ngoai`, `canh`, `quang`. Tên hợp lệ xem các dict trong `bo_phan.py`.
+- `luot_lon.py`: 150 người lượt lớn, xuất `bang-2..9.svg` và `tat-ca.svg`; `bo_phan.py`: bộ phận ghép. Người mới nên khai theo cách này: `M(...)` nam, `F(...)` nữ, tóc = `sau` + `dinh` + `mai` + `cai` (màu `tram`), mặt = `nhin` + `may` + `mieng` + `mong`, tuỳ chọn `gia`, `ma`, `rau`+`rau_kieu`, `lot`, `ngoai`, `canh`, `quang`. Tên hợp lệ xem các dict trong `bo_phan.py`.
 - `ke-hoach.md`: 9 nhóm, danh sách từng đợt, vibe đợt 1.
 - `ve_nhap.py`: kho phương án khung A–G của Hàn Lập. Giữ lại, không xoá.
 
@@ -61,7 +61,7 @@ Thêm một `NS(...)`; bảng tự xuống hàng.
 | `phu=[...]` | bộ phận riêng: `dao`, `ho_lo`, `hac_khi`, `khi_tim`, `vong_vang`, `lua_doc` (xanh lá), `lua_lam`, `canh_phuong`, `mao_vu`, `kim_quang`, `ong_truc`, `xam_am`, `kiem_luc`, `moc_kiem`, `quat`, `bang_diem`, `hoa_sau`+`hoa_truoc`, `tai_dai`, `an_sen`, `khan_che`, `tran_ban`, `chan_tran`, `tai_soi`, `soc_den`, `cang_cua`, `canh_mau`, `duoi_ngac`, `bua`, `canh_trung`, `tay_phu`, `tai_nhon`, `tinh_thach`, `tinh_thach_den`, `sung` |
 | `da2` | màu nửa thân bên phải (nửa kim loại) |
 
-Riêng `luot_lon.py` (`phu` có thêm `ran`: độc xà cuộn cạnh chân; `kieu`/`mat` ghép từ `bo_phan.py`): `lot` ghép nhiều lớp bằng `+` (`khoac`, `vien`, `vat`, `vay` váy màu `ao2`, hoa văn gấu áo `hoa` `la` `sao` `tuyet` `may` `soc` màu `van`) · `tay` màu tay áo · `canh_kieu` (`xoe`, `cao`, `cup`) · `dinh='buom'`, `sau='duoi_thap'`.
+Riêng `luot_lon.py` (`phu` có thêm `ran`: độc xà cuộn cạnh chân; `kieu`/`mat` ghép từ `bo_phan.py`): `lot` ghép nhiều lớp bằng `+` (`khoac`, `vien`, `vat`, `vay` váy màu `ao2`, hoa văn gấu áo `hoa` `la` `sao` `tuyet` `may` `soc` màu `van`) · `tay` màu tay áo · `canh_kieu` (`xoe`, `cao`, `cup`) · `dinh='buom'`, `sau='duoi_thap'` · bộ phận khai cuối `luot_lon.py`: sừng `sung_mot` `sung_cong` `giac_ngan` (màu `sung`), `song_kiem`, `phat_tran`, `quai_truong`, `ham_xuong`, `chuoi_xuong`, `na_soi`, `tay_cut`, `tai_khi`, `duoi_khi`, `duoi_long`, `gai_lung`, `tia_dien`, `mat='kho_lau'`, `cai='mu_long'`/`'non_xanh'`, `mieng='toe_trang'`.
 
 Râu và tóc phải **cùng một mã màu** (`rau` = `toc`); người cao tuổi thì râu tóc bạc hoặc hoa râm. Nếu truyện không tả màu, chọn rồi báo user là tự chọn.
 Cần bộ phận mới (sừng, cánh, vảy...): viết hàm nhỏ rồi đăng ký vào `SAU` (sau lưng), `TRUOC` (trên thân) hoặc `DAU` (trên mặt), khai tên trong `phu`.

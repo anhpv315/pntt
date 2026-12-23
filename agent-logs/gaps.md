@@ -162,6 +162,7 @@
 
 - **G-114** 🟠 🔓 (2026-12-23) Giám sát trên munbox (`deploy/hub`): (a) munbox hoặc mạng nhà mất thì không có cảnh báo nào; (b) Telegram chưa cấu hình nên cảnh báo chỉ hiện trên dashboard; (c) dashboard công khai, Basic auth chưa giới hạn số lần thử (chỉ chậm 1 giây/lần sai), mật khẩu tối thiểu 8 ký tự.
 - **G-115** ⚪ 🔓 (2026-12-23) NPM trên munbox: backend từng treo ở bước tải IP ranges từ 17/12 (trang cổng 81 mở được nhưng API trả 502, không đăng nhập được); khởi động lại `nginx-proxy-app-1` thì hết. Chưa rõ vì sao treo, có thể lặp lại.
+- **G-116** ⚪ 🔓 Cột ngoại hình trong `character_profiles` có chỗ gán nhầm người hoặc sai: Tôn Hỏa "áo đen" (thật là Mạnh Địch, seq 611), Lực tôn giả thiếu chi tiết một sừng (seq 1883), Trương Tụ Nhi "áo trắng, tái nhợt" (rà seq 73-85 chưa thấy câu này), Tùng Văn "đạo bào xanh" (seq 314-315 gọi là Thanh Văn, chưa rõ có phải một người); trước đó đã gặp Phong Hi, Hắc Phượng, Lý Hóa Nguyên. Ảnh hưởng: web hiển thị sai, vẽ nhân vật phải mở chương gốc. Chưa rà cả bảng.
 
 ## Đã đóng
 - **G-111** 🟠 ✅ (2026-12-23) K4 thu thập log truy cập (cookie `vid` 400 ngày, từ khoá tìm kiếm, mốc `doc_den`, referer) nhưng web CHƯA có trang Quyền riêng tư: phải gắn `docs/k2-quyen-rieng-tu.md` vào trang K2 trước hoặc cùng lần deploy K3 đợt 2 + K4. Lưu ý: log 30 ngày có `vid` nên nối được các lượt của cùng 1 trình duyệt trong 30 ngày (đã nêu trong bản nháp). **2026-12-23:** đã có /quyen-rieng-tu (+ /gioi-thieu, /dieu-khoan, footer); chờ deploy. **Đóng 2026-12-23:** đã deploy, /quyen-rieng-tu trả 200.
