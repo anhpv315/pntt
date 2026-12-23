@@ -6,8 +6,8 @@ updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
 state: IN_PROGRESS
-stopped_at: Lượt 2/5 xong: 79 người (bảng 17-20), bỏ 1; tổng 387. Đã tách Cốc Song Bồ khỏi Ngụy Vô Nhai (user góp ý)
-next: Chạy lượt 3 (hàng đợi 160-239) -> gop_luot.py 3 -> soi, giong_bang.py -> commit
+stopped_at: Lượt 3/5 xong: 77 người (bảng 21-24), bỏ 3; tổng 464. Sửa mặt trẻ con cho người lớn (Diệp gia lão tổ + 9 người), thêm quy tắc tuổi vào prompt
+next: Chạy lượt 4 (hàng đợi 240-319) -> gop_luot.py 4 -> soi, giong_bang.py -> commit
 blocker: -
 changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
 <!-- STATUS:END -->
