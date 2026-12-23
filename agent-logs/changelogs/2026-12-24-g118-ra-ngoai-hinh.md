@@ -1,0 +1,26 @@
+# G-118: rà toàn bộ ngoại hình trong DB bằng worker
+
+date: 2026-12-24
+state: IN_PROGRESS
+commit: -
+
+## Mục tiêu
+Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề / 1.780 nhân vật) có tả đúng người, đúng chương; áp bản sửa vào DB và web; vẽ lại người đã vẽ bị ảnh hưởng.
+
+## Phát hiện
+- Bộ lỗi chuẩn (`data/audit/looks/loi-chuan.json`): phần lớn "lỗi đã biết" trong kế hoạch thật ra là DB đúng người, chỉ lệch chương (Triệu lão, Liễu nhi, Thiên Phong, Huyết Nhiên/Hắc Lân). Audit hình vẽ 12-23 kết luận sai 2 chỗ: Bích Ảnh bản thể đúng là lão già nhăn nheo áo xanh lục (s2332), Húc Thiên đúng là tiểu ảnh hắc bào (s1240).
+- Máy định vị được câu nguồn cho 96% mệnh đề, nhưng xác định chủ thể bằng máy chỉ đạt recall 44% (truyện tả người ẩn danh rồi mới nêu tên). Vì vậy chuyển sang cách AI rà toàn bộ, máy chỉ định vị.
+- `ro` của mô tả là chương đầu nhân vật xuất hiện trong lô, nên rất nhiều mệnh đề lệch 1–6 chương (lượt 1: 265/460).
+- Lỗi gộp tên (G-119): Nam Cung Bình, "Nguyệt tiên tử" (Nghiễm Hàn Giới), "Đại trưởng lão Yểm Nguyệt Tông" là tên gọi khác của Nam Cung Uyển trong DB.
+
+## Quyết định
+- Gói việc rà mù: worker chỉ thấy tên, tên gọi khác, mệnh đề và đoạn nguồn ±1.500 ký tự, không thấy kết luận của máy. Mỗi task khoảng 75 mệnh đề, 76 task, người đã vẽ nằm ở t001–t045.
+- Mục chuyển chỉ tự gán id khi khớp tên chính của nhân vật. Trùng alias hoặc trùng chính nhân vật thì đưa vào `chuyen-chua-ro.md` để chốt tay (`chuyen-chot.json`). Chưa chốt thì chỉ gỡ mệnh đề khỏi người sai.
+
+## Thay đổi quan trọng
+- `tools/audit_looks.py`: định vị câu nguồn (từ quy về lớp nghĩa + IDF), có `--gold`.
+- `tools/looks_review.py`: pack / check (câu trích có thật) / status / fixes → `data/audit/looks/look_fixes.json`.
+- `tools/pha2_b12_looks.py`: `apply_fixes` (gọi cuối `load`, hoặc chạy riêng bằng `fixes`) + bảng `look_src_hidden`. `web/db.py looks()` ẩn mô tả gốc đã gỡ và vẫn hiện nhân vật chỉ có mệnh đề được chuyển sang.
+
+## Tiến độ
+- Lượt 1 (t001–t008: Hàn Lập, Ngân Nguyệt, Nam Cung Uyển, Tử Linh, Đại Diễn Thần Quân): 460 mệnh đề, giữ 443 (265 trong đó lệch chương), sửa 2, chuyển 10, xoá 3, không rõ 2.

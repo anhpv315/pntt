@@ -299,6 +299,14 @@ def look_compose(parts):
     return groups, temp
 
 
+def _fold_b12(s):
+    """fold giống tools/pha2_b12_looks.py (khoá mô tả gốc trong look_src_hidden)."""
+    s = (s or '').replace('đ', 'd').replace('Đ', 'D')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    return ' '.join(unicodedata.normalize('NFC', s).lower().split()).strip(' .;,')
+
+
 def looks(ref_id, L):
     """Ngoại hình tới mốc L: {'sum': [[{t, goc, src}]] theo khía cạnh, 'temp': [...], 'raw': mô tả gốc}.
     Nguồn: character_profiles (nhân vật) + `appearances` (B10); tổng hợp từ `appearance_parts` (B12) nếu có.
@@ -313,6 +321,9 @@ def looks(ref_id, L):
         rows += [(r['ro'], r['text']) for r in q(
             "SELECT ro, text FROM appearances WHERE ref_id=? AND text<>'' AND ro<=? ORDER BY ro", ref_id, L)]
     rows.sort(key=lambda r: r[0])
+    if _has_table('look_src_hidden'):          # G-118: mô tả gốc mà mọi mệnh đề đã chuyển/xoá sau rà chương
+        hid = {r['fsrc'] for r in q("SELECT fsrc FROM look_src_hidden WHERE ref_id=?", ref_id)}
+        rows = [r for r in rows if _fold_b12(r[1]) not in hid]
     raw = dedupe([{'goc': m.goc(ro), 'text': t.strip()} for ro, t in rows if t and t.strip()],
                  lambda x: fold(x['text']).strip(' .'))
     stages = []
@@ -320,13 +331,13 @@ def looks(ref_id, L):
         stages = [{'stage': r['stage'], 'goc': m.goc(r['at_ro']), 'look': r['look'], 'quote': r['quote'],
                    'low': r['conf'] == 'low'}
                   for r in q("SELECT * FROM life_looks WHERE subj_id=? AND reveal_ro<=? ORDER BY at_ro, ord", ref_id, L)]
-    if not raw:
-        return {'sum': [], 'temp': [], 'raw': [], 'stages': stages}
     parts = []
     if _has_table('appearance_parts'):
         parts = [(r['ro'], r['aspect'], r['kind'], r['text'], r['src']) for r in q(
             "SELECT ro, aspect, kind, text, src FROM appearance_parts WHERE ref_id=? AND ro<=? ORDER BY ro, src, ord",
             ref_id, L)]
+    if not raw and not parts:
+        return {'sum': [], 'temp': [], 'raw': [], 'stages': stages}
     item = lambda x: {'t': x[3], 'goc': m.goc(x[0]), 'src': x[4]}
     if parts:
         groups, temp = look_compose(parts)

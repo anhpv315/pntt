@@ -1,0 +1,953 @@
+[
+ {
+  "char": "c00001",
+  "ten": "Hàn Lập",
+  "ten_khac": [
+   "Hàn Lập",
+   "Hàn đạo hữu",
+   "Hàn mỗ",
+   "Hàn huynh",
+   "Hàn tiền bối",
+   "Hàn sư đệ",
+   "Hàn tiểu tử",
+   "Hàn trưởng lão",
+   "công tử",
+   "Hàn huynh đệ",
+   "Hàn sư thúc",
+   "Hàn công tử"
+  ],
+  "da_ve": true,
+  "mo_ta": [
+   {
+    "ro": 1222,
+    "seq_db": 1222,
+    "tim_trong_seq": [
+     1222,
+     1222
+    ],
+    "mo_ta": "khuôn mặt bình thường, hai mắt đầy thần quang; mặc áo giáp, cầm hậu bối đao",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "khuôn mặt bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "hai mắt đầy thần quang",
+      "aspect": "mat2",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "mặc áo giáp",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 3,
+      "text": "cầm hậu bối đao",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1222,
+      "text": " Cuối cùng Trương Khuê cười lạnh một tiếng liền dẫn theo Hàn Lập quay về khách **** trong thành.\n\nQuả nhiên thủ vệ trong khách **** đã nhận được mệnh lệnh truyền đến của An Viễn Thành phải lập tức xuất phát, tiến đến nơi nào đó để tập trung lại.\n\nCẩm bào nam tử và nhóm đồng môn huynh đệ Kim Ngọc Tông đã sớm rời đi trước rồi.\n\nTrương Khuê một tia chần chừ cũng không có, lập tức truyền lệnh xuống, hơn hai trăm thủ vệ Thiên Đông Thương Hành đều xuất phát, chậm rãi ra khỏi khách ****.\n\nLúc này bên ngoài ngã tư đường, từng hiệu buôn tư nhân đều bị điều động nhân mã cùng với luyện thể sĩ chỗ nào cũng có, nhân số tuy đông nhưng không chỉnh tề bằng vệ binh của Thiên Đông Thương Hành, chậm thì năm sáu người, lâu lâu có mấy chục người đi cùng một chỗ.\n\nQua một lúc có đoàn người đi tới khiến nhiều người chú ý, trong đó có hơn năm mươi kỵ sĩ cưỡi Độc Giác Cự Lang, càng làm tăng thêm sự chú ý của mọi người.\n\nDù sao đây chính là tọa kỵ Cự Lang, là một trong vài loại chiến thú mà nhân loại ở Linh giới thu phục được, mỗi con đều được cẩn thận bồi dưỡng từ khi còn nhỏ, sau khi đem triệt tiêu hết dã tính mới có thể phối hợp cùng kỵ sĩ phát huy hết thực lực siêu cường, vì thế giá cả cũng không rẽ.\n\nCũng chỉ cỡ như Thiên Đông Thương Hành tài lực lớn lao mới có đủ khả năng vì đội hộ vệ của mình mà trang bị toàn chiến lang thú nhiều đến như vậy.\n\nMọi người trên ngã tư đường đều tập trung vào mặt tường thành phụ cận quảng trường lớn, mặt tường thành này đúng là nơi đối mặt với Thanh Lang thú đàn.\n\nNơi đấy sớm đã tụ tập mấy vạn tráng hán phục sức khác nhau cùng rãi rác vài luyện thể sĩ trong đội ngũ, trong đó cá biệt cũng có người cưỡi Toan Lang Thú, nhưng quá nữa là chúng kỵ sĩ của Thiên Đông Thương Hành, bất quá số lượng chưa vượt quá hai trăm người. Ở bốn phía quảng trường xa xa là đám sĩ binh trang bị cường giáp giữ trật tự an ninh An Viễn Thành.\n\nMột gã trung niên ngân sắc khôi giáp tựa như là thủ lĩnh đang ở một bên quảng trường cùng với một Nho một Tăng đứng cạnh bên bàn bạc gì đó.\n\nHàn Lập ánh mặt dừng lại nhìn người này liền phát hiện đây chính là tên Thống Lĩnh Thủ Vệ hắn đã gặp ngay cổng thành.\n\nTăng nhân cùng Nho sinh bên cạnh hiển nhiên lĩnh mệnh kiểm tra đội ngũ tu tiên của họ, cũng không biết Ngân Giáp trung niên nhân này có bổn sự gì mà dưới tình huống này có thể lưu họ ở lại.\n\nLúc này, người Ngân Giáp trung niên thấy mọi người đã tập trung đầy đủ, không nói hai lời trực tiếp vung tay lên.\n\nMột gã sĩ binh lớn tiếng lập tứ"
+     },
+     {
+      "seq": 1222,
+      "text": "g chống cự đàn sói này.\n\nỞ trên tường thành một đám đội trưởng cấp đê giai quan quân chuẩn bị các mệnh lệnh tác chiến, chuẩn bị trận địa sẳn sang đón địch. Bầy sói nhìn như di động không mau, nhưng do mọi người chăm chú nhìn nên rốt cuộc dần rỏ rang.\n\nTrong bầy sói có 1 ít thanh lang biến dị to ghấp đôi các con khác nên củng rỏ ràng. Nhử cự lang này phân tán khắp nơi trong bầy sói cả than xanh nhạt, nhưng hai mắt lại từ hắc sắc biến thành xanh biếc, ánh mắt chớp động giống như là có linh tính.\n\nXem đến nơi đây, Hàn Lập lơ đãng một chút. Những biến dị lang thú tựa hồ có bộ dáng không tốt lắm, huống hồ có số lượng không lớn. Giờ phút này hắn đang cùng một gã cự hán cao lớn vạm vỡ than cao hai trượng phụ trách một đoạn tường thành cách xa quan quân phía sau.\n\nDù sao Hàn Lập và hai người chuyên môn phụ trách bảo hộ người chỉ huy nếu để người này xảy ra vấn đề thì khả năng phòng thủ chắc chắn rơi vào hổn loạn.\n\nTên cự hán là một gã kêu đỗ khiếu thích luyện thể tu sỉ thuộc thiên đông hiệu buôn, tu luyện chính là một loại có thể có thân thể thậ lớn hóa thành đồng thời sinh ra một cổ cự lực cổ quái.\n\nDáng người càng lớn thì cổ cự lực càng lớn. Nghe nói đả tu luyện tới mức cao canh giới. Ở phía trước Hàn Lập là yêu đông hiệu buôn hộ vệ đội trung đệ nhất lực sĩ.\n\nHắn đảm nhiệm hộ vệ đội phó dẩn đầu, không phục cũng nghĩ muốn khiêu khích Hàn Lập. Bất quá, Hàn Lập đem một đỉnh giả thạch mấy ngàn cân hai tay bạo khởi dể dàng quang lên không trung.\n\nHắn vô cùng hoảng sợ tự nhận không bằng. Hiện tại Hàn Lập một tay cầm lấy một thanh bối đao dầy, mặc một than áo giáp, bên hông khóa một ngụm dài thăng(không biết là cái gì), tuy rằng khuôn mặt bình thương nhưng hai mắt chuyện động đầy thần quang, tạo thành một khí thế không giận mà uy.\n\nXem ra tuy là trong quan quân bình thường nhưng là một gã tu vi không thấp luyện thể tu sỉ. Này vẩn chưa có gì kỳ quái, linh giới phàm nhân trung tu luyện hơi có thành tựu luyện thể tu sĩ gia nhập nhân loại thành thị quân đội nguyên bản đều chiếm hơn phân nửa.\n\nTrong đó đủ y luyện thể thuật tu luyện đến mức tận cùng là sự tồn tại đáng sợ.\n\nNgay tại Hàn Lập mặt không chút thay đổi nhìn chăm chú vào thú đàn giống như thủy triều ngày càng gần áp sát tường thành.\n\nBổng nhiên phía sau truyền ra “ bang bang “ một trận trầm thấp tiếng nổ, tiếp theo hơn trăm khỏa hỏa cầu đỏ đậm theo trong thành nơi nào đó bắn ra hung hăng nện lên tường thành.\n\nẦm từng tiếng động lớn, mấy trăm đoàn hỏa vân ở trong"
+     },
+     {
+      "seq": 1222,
+      "text": "ờng thành cao hơn mười trượng lại căn bản không có nghĩa lý gì với các con Xích Mãng.\n\nNhững người mới tới trợ giúp, mặc dù đa số đã có kinh nghiệm giết Xích Mãng Thú nhưng phương thức công kích quỷ dị của Xích mãng lần này thì cũng mới thấy lần đầu.\n\nVì vậy nhất thời bọn họ đại loạn, chân tay luống cuống.\n\nTrái lại, các binh lính bình thường của An Viễn Thành lại sớm có kinh nghiệm đối phó với trường hợp này. Các binh lính liền tụ tập thành nhiều nhóm. Nhóm thì đồng giương cung nỏ bắn ra. Nhóm còn lại thì thì một tay đưa lên dùng khiên che ở đỉnh đầu, tay còn lại thì thủ sẵn vũ khí chờ đợi. Công thủ vô cùng nghiêm mật.\n\nTrên đầu tường, các cự nỏ cũng bộc phát tiếng kêu vèo vèo thê lương. Mỗi cự nỏ bắn ra mũi tên dài hơn trượng, tốc độ kinh nhân.\n\nChỉ thấy hàn quang chớp động, các cây gồm nhiều con Xích mãng liên kết với nhau còn chưa bay đến đầu tường đã bị nỏ tiễn xuyên phá đánh rơi xuống chân thành. Hơn mười cây Xích mãng huyết nhục tung tóe.\n\nSau khi trải qua một chút luống cuống, đám luyện thể sĩ đến trợ giúp cuối cùng cũng ổn định đầu trận tuyến. Bí khí trong tay bọn này vũ động phi khoái, dễ dàng trảm các cây mãng xà thành nhiều đoạn.\n\nThân thể bọn luyện thể sĩ mạnh mẽ, khí lực kinh người, khiến cho các mãng xà bình thường vô phương đối phó.\n\nHàn Lập đứng tại một góc của lỗ châu mai, hai chân như chôn chặt một chỗ, nhưng hàn quang chớp động liên tiếp trong không trung, đánh cho mãng xà nháo nhác bay rớt ra ngoài, biến thành hơn mười đoạn. Xà huyết phun xuống như mưa.\n\nHiện tại Hàn Lập đã tu luyện qua Kim Cương Quyết, nên đã dễ dàng trong nháy mắt học được võ công kiếm pháp của phàm nhân, thanh hậu bối đao bình thường trong tay vũ động đến xuất thần nhập hóa.\n\nThanh đao khi phát ra chẵng những nhanh vô cùng, vô thanh vô tức mà còn ẩn chứa bên trong khí lực to lớn, không gì sánh kịp. Đừng nói là mãng xà bình thường mà dù là một kiện linh khí cấp thấp chân chánh cũng có thể bị đao này chém cho tan nát.\n\nCho nên căn bản tâm tư Hàn Lập không đặt vào đám mãng xà phổ thông này mà hai mắt nhìn về phía đám mãng xà phía xa xa.\n\nĐối với ba đầu mãng xà cầm đầu khi nãy đã gây cho hắn cảm thấy chút hứng thú.\n\nNhưng vào lúc này, đột nhiên ở phụ cận truyền đến một tiếng nổ oanh động. Lập tức có tiếng người kêu thảm thiết truyền ra.\n\nHàn Lập ngẩn người không khỏi quét mắt nhìn qua.\n\nChỉ thấy ở xa hơn mười trượng, một con biến dị cự mãng hình thể to kinh người "
+     }
+    ]
+   },
+   {
+    "ro": 1223,
+    "seq_db": 1223,
+    "tim_trong_seq": [
+     1223,
+     1228
+    ],
+    "mo_ta": "thanh niên nam tử",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên nam tử",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1227,
+      "text": "ốc” hai tiếng, hai cây cốt mâu từ bên dưới mặt đất bắn lên đem hai tên kỵ sĩ sét đánh không kịp bưng tai xuyên thủng thân thể mà mất mạng.\n\nNhững người khác thấy vậy thì kinh hãi bỏ chạy, đột nhiên ba cái đầu rắn phi ra đem những người này phanh thây tại chỗ.\n\nSau đó, hai con Xà Yêu cùng một con Sa Trùng thú thật lớn từ dưới mô đất chui lên.\n\nLúc này Tử bào đại hán mới chậm rãi xuất hiện nhàn nhạt nhìn qua một cái rồi phân phó:\n\n“Đem tất cả thu thập sạch sẽ đi, không được để lại bất cứ dấu vết gì”.\n\nSau đó hắn mang theo Nữ đồng nhảy ra khỏi cự lang rồi lạnh lùng hướng thủ cấp nó vỗ ra một chưởng.\n\n“Phanh” một tiếng, Lang thú không kịp rên lên một tiếng quỵ ngã xuống mà chết, cái đầu đã hoàn toàn vỡ nát.\n\n“Ngu xuẩn! Hừ, thiếu chút nữa khiến ta bại lộ chân tướng” Đại hán lạnh lùng nói ra một câu.\n\nNói ra cũng thật kỳ quái, dù cho những yêu thú ra tay đánh gục đám thủ hạ hay là Đại hán đánh chết toạ kỵ đều có máu tanh dị thường, nhưng Nữ đồng đang trong lòng Đại hán thần sắc vẫn bình tĩnh dị thường, không hề có chút biểu hiện của một bé gái.\n\nNhững yêu thú này động tay động chân một hồi đã đem thi thể của người cùng thú cắn nuốt sạch sẽ, phảng phất những thứ đó chưa từng tồn tại vậy.\n\nTriệu thành chủ thấy vậy gật đầu ra vẻ hài lòng, đột nhiên nhấc tay một cái, luồng hắc khí quay cuồng một lát đã ngưng tụ lại thành một thanh đoản thương dài chừng ba bốn thước, ô quang loé lên, hắc thương như thiểm điện bắn tới một chỗ không một bóng người, phát ra tiếng xé gió kinh người.\n\n“Oanh” một tiếng, một đầu quyền màu vàng rực hiện ra đem hắc thương đánh tan nát, sau đó kim mang loé sáng hiện ra một thanh niên nam tử.\n\nĐúng là Hàn Lập!\n\nCũng không biết hắn dùng thủ đoạn gì mà có thể theo sát cự lang hơn trăm dặm, lại còn có thể ẩn tàng khiến đám người đại hán không sớm phát hiện ra tung tích.\n\n“Giết hắn!” Hai mắt Tử bào đại hán nhíu lại phân phó thủ hạ.\n\nLập tức Xà Yêu cùng Sa Trùng thú hướng Hàn Lập công tới.\n\nTrong đó con Xà yêu đầu người thân ngựa tựa hồ nhận ra Hàn Lập chính là tên mà ngày đó nó tập kích xa đội của hắn, trong miệng gầm nhẹ một tiếng, bắn ra hai cây cốt mâ về phía trước còn Tam Đầu Quái Xà bên cạnh thì ba đầu va chạm vào nhau, thân thể bay thẳng lên trời.\n\nSau đó con Sa Trùng cự thú há miệng phun một cỗ lục dịch về phía Hàn Lập.\n\n“Đừng!” Nữ đồng thấy cảnh này liền phát ra một tiếng t"
+     }
+    ]
+   },
+   {
+    "ro": 1229,
+    "seq_db": 1229,
+    "tim_trong_seq": [
+     1229,
+     1234
+    ],
+    "mo_ta": "ở Ngu Dương Thành dịch dung thành trung niên có râu đen; thật là thanh niên trẻ",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "ở Ngu Dương Thành: dịch dung thành trung niên có râu đen",
+      "aspect": "dang",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "thật là thanh niên trẻ",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1229,
+      "text": " dù chúng không thể học được hoàn toàn nhưng cũng đã được hơn phân nửa y bát, sau này cũng đủ để ứng phó. Ngươi hẳn cũng đã rõ, ta dồn toàn tâm toàn ý vào việc tu Luyện thể quyết, việc chế tạo linh cụ chỉ là thuận tay mà làm thôi, ta mà tiếp tục lưu lại nơi này tương lai sẽ không thể tiến thêm được nữa” Trung niên nhân từ từ nói.\n\n“Chẳng lẽ việc tu luyện của Hàn huynh lại một lần nữa gặp phải bình cảnh sao?” Bàn Tử sau khi nghe thấy trung niên nói thì trong lòng cảm thấy lo lắng.\n\nSau khi nghe qua, trung niên như cười như không khiến cho Bàn Tử cảm thấy ngơ ngác.\n\nNgười khác có thể không hiểu nhưng hắn lại cảm thấy rất rõ ràng.\n\nMười năm trước trong một lần hắn gặp nạn thì vị hảo hữu này đột nhiên ra tay, kích sát hơn mười tên trung giai Luyện thể sĩ xâm nhập vào phủ đệ, hiển lộ một thân tu vi không hề kém mấy tên cao giai Luyện thể sĩ trong thành. Hiện tại nếu gặp phải bình cảnh thì chẳng lẽ chỉ cần vượt qua là có thể tăng tiến vượt bậc sao? Đến lúc đó thì trình độ của vị này chẳng phải là vô cùng đáng sợ à?.\n\n“Phạm lão đệ chỉ cần biết việc này là được, lại nói ta muốn cảm tạ lão đệ mấy năm nay vẫn luôn thủ khẩu như bình, không hề đem sự tồn tại của ta công bố ra ngoài lại còn thay ta sưu tập đại lượng đan dược rất hữu dụng cho việc thúc đẩy Luyện thể thuật tăng tiến, bất quá hiện nay chúng ta duyên phận đã hết, Hàn mỗ chỉ có thể cáo từ mà thôi” Trung niên nhân sau khi nói xong liền đứng dậy chắp tay cáo từ rồi quay lưng hướng đi ra.\n\nBàn Tử chỉ kịp thốt lên “Nhưng... nhưng” vài cái, rốt cuộc cũng không tiếp tục khuyên can nữa, nhìn thấy thân ảnh trung niên biến mất sau cửa thì trên mặt bỗng nhiên hiện lên vẻ buồn bã.\n\nViệc ra tay cứu giúp đối phương có thể xem là chuyện đúng đắn nhất mà hắn thực hiện từ trước tới nay, đối phương chỉ bằng vào thần thông của bản thân mà trợ giúp hắn từ một tên vô danh tiểu tốt trở thành một thương nhân danh tiếng, hiện tại là một đại nhân vật ở Ngu Dương Thành, do vậy mà đối phương cảm thấy đã báo được ân tình liền không chút do dự mà ra đi.\n\nHắn dù muốn cũng không cách nào có thể mở miệng giữ đối phương lại được.\n\nTrung niên nhân vừa ra khỏi đại môn liền cưỡi một chiến thú hình thù tựa con hươu chạy thẳng đến cửa thành gần nhất.\n\nMấy canh giờ sau, hắn đã xuất hiện cách Ngu Dương Thành hơn mười dặm, đứng trên sườn núi liếc mắt nhìn thấy tường thành xa xa rồi đột nhiên nh"
+     },
+     {
+      "seq": 1233,
+      "text": "rỉ, lúc này trong lòng mới buông lỏng.\n\nHàn Lập liền nhìn tới đôi nam nữ này.\n\nĐôi nam nữ này tuổi cũng không lớn lắm. nam thì tuấn tú hiên ngang còn nữ thì dung nhan tú lệ thật đúng là một đôi kim đồng ngọc nữ. Hơn nữa linh áp của hai người không thấp có thể đã là Kết Đan Kỳ tu sĩ rồi.\n\nHàn Lập thấy hai người này còn trẻ mà có tu vị như vậy thực sự là vô cùng kinh ngạc.\n\nMặc dù nói ở linh giới linh khí nồng đậm cùng với cao giai linh thạch và số lượng lớn thiên tài địa bảo tồn tại nên tu sĩ Trúc và Kết Đan hơn xa Nhân giới. Nhưng mà hai người này, tuổi còn trẻ lại có tu vi như vậy thực là làm cho người ta giật mình không ít.\n\n“Các ngươi là người phụ trách cửa hàng?” Nam tử liếc mắt nhìn tới Hàn Lập và Điền Hưng, thần niệm sau khi hướng Điền Hưng quét qua một lần, phát hiện hắn bất quá chỉ là Luyện Khí kỳ tu sĩ. Lúc này mới quát hỏi tới, trong lời nói không dấu vẻ ngạo nghễ.\n\nMặc dù có thấy trên tay Hàn Lập có đeo một cái giới chỉ thì biết ngay đây là một tên Luyện Thể Sĩ, nhưng mà lại cùng với một tên Luyện Khí Kỳ tu sĩ đi chung, thanh niên cũng không buồn hỏi đến.\n\n“Không phải, bọn ta cũng chỉ là khách nhân tới trước mua đồ mà thôi. “Điền Hưng thấy hai người này đều là Kết Đan Ký tu sĩ trong lòng sợ hãi vội vàng cười xòa trả lời.\n\n“Khách nhân? Vậy chưởng quỹ của Khung Vũ Cát ở đâu!. “ Người thanh niên hừ một tiếng hỏi.\n\n“Tư lão đã đi lấy đồ. Nhị vị tiền bối giờ hãy chờ một chút. ““ Điền Hưng cẩn thận trả lời.\n\n“Lữ sư muội, tạm thời chịu khó chờ một chút, không có việc sao?” Vị thanh niên này không để ý gì tới lời nói của Điền Hưng mà lại quay đầu hướng tới vị nữ tu trẻ tuổi ôn nhu nói.\n\n“Không có việc gì. Có lẽ hiện giờ Gia tổ và lệnh sư đang nói chuyện. Chúng ta không cần phải quấy rầy bọn họ. Bất quá của hàng này thực sự có đồ gì tốt sao?” Vị nữ tử tú lệ kia đôi mắt đẹp vừa chuyển hiển nhiên đã nhìn thấy cửa hàng này trống không không có vật gì cả nên có chút tò mò.\n\n“Ta cũng chỉ nghe nói cửa hàng này cũng có chút đồ vật. Theo bằng hữu của ta nói thì cửa hàng này có rất nhiều đồ vật ly kỳ cổ quái. Coi như dù không tìm được đồ vật sư muội thích thì đến để kiến thức một chút cũng không tồi. “ Người thanh niên nam tử ngữ khí thật là êm dịu ra vẻ muốn lấy lòng người này.\n\n“Nếu Tiền sư huynh đã nói như thế, vậy tiểu muội nhất định phải xem mới được. “ vị nữ tử trẻ tuổi vui "
+     }
+    ]
+   },
+   {
+    "ro": 1235,
+    "seq_db": 1235,
+    "tim_trong_seq": [
+     1235,
+     1240
+    ],
+    "mo_ta": "vận thanh bào, chiến giáp xám tro, đeo trường thương sau lưng",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "vận thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "chiến giáp xám tro",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "đeo trường thương sau lưng",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1235,
+      "text": "Chương 1242: Linh Tộc hiện ra\n\nHàn Lập chỉ mới dừng lại một chút ở gần chổ ra vào của cốc khẩu mà đã cảm thấy có hơn mười đạo thần niệm quét qua người mình.\n\nHắn vẫn bất động thanh sắc và đứng đó thêm một lúc. Liên tiếp có những đạo thần niệm quét qua sau đó bọn họ đều nhận ra được hắn là một tên cao giai luyện thể sĩ cho nên liền vội vàng đi tới mời hắn gia nhập vào nhóm của mình rồi cùng nhau đi vào trong hạp cốc.\n\nCái hạp cốc này, chính là một cửa ra vào Lạc Nhật Chi Mộ thuộc Nhân Tộc quản lý còn các cửa khác còn lại đều bị các vị tu sĩ phong tỏa bằng loại kỳ trận. Mà cái cửa ra vào duy nhất này đều có tu sĩ của Lạc Nhật Thành phân ra giám thị ở khắp nơi gần đó để chuyên giám sát mọi tình huống để ngừa những phát sinh ngoài ý muốn.\n\nNhưng mà những vị tu sĩ này đều ẩn tàng trong bóng tối mà thôi. Nghe nói trong đó người có tu vi thấp nhất cũng là Kết Đan Kỳ hơn nữa còn có một vị là Hóa Thần Kỳ tu sĩ trấn giữ.\n\nBên trong hạp cốc, Hàn Lập chậm rãi đi tới vừa thầm suy nghĩ lại những tin tức mà hắn có được từ những người khác sưu tập được về lạc Nhật Chi Mộ.\n\nLúc này hắn vận thanh bào, bên ngoài là một kiện chiến giáp màu xám tro còn phía sau lưng thì mang theo một cây trường thương được vải che lại.\n\nCán thương đen nhánh, nhưng ở chuôi thương đặt một khỏa tinh thạch màu xanh, tỏa ra ánh sáng mờ mờ.\n\nThân của trường thương thì một màu xám bạc, nhất thời mới nhìn qua thì không biết được luyện chế từ loại tài liệu gì nữa. Còn cái Địa Giao Cân thì quấn ở cổ tay được tay áo che khuất không thấy gì hết.\n\nHơn nữa còn có một đòn sát thủ để Hàn Lập có thể dám mạo hiểm tiến vào Lạc Nhật Chi Mộ đó chính là trong túi trữ vật có hai khỏa Diệt Tiên Châu. Có được hai viên chí bảo này thì chỉ cần không đụng phải cấp bậc Luyện Hư Kỳ thì hắn có thể an toàn rồi.\n\nHạp cốc càng tới càng lớn. Khi Hàn Lập đi trên một con đường khoảng một trăm dặm thì con đường này từ từ biến mất không thấy nữa.\n\nHàn Lập đứn"
+     }
+    ]
+   },
+   {
+    "ro": 1241,
+    "seq_db": 1241,
+    "tim_trong_seq": [
+     1241,
+     1246
+    ],
+    "mo_ta": "thanh niên",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1242,
+      "text": "nh trướng to lớn, hiện ra hình thể còn to lớn hơn Hắc Sắc Cự Nhân.\n\nĐây chính là vị Thiết Nhận của Kim Linh Tộc.\n\nMặt đất rung rinh lên, Ngân Sắc Nhân Ảnh liền bước mấy bước dài vọt tới trước mặt Hắc Sắc Cự Nhân, hai nắm tay chớp lóe ngân sắc điên cuồng đánh ra.\n\nHắc Sắc Cự Nhân cũng không cam yếu thế, đồng dạng vung quyền đánh trả.\n\nThanh âm “Bang, bang” va chạm như tiếng sét nổ vang lên, Yêu – Nhân lưỡng tộc đứng gần đó đều bị chấn động hai tai, hoảng hốt nhao nhao rời xa vị trí chiến đấu của hai tên khổng lồ này.\n\nĐột nhiên một con Hắc sắc Hỏa Phượng từ trong nhóm yêu thú phi ra. Hắc Sắc Hỏa Diễm phún ra đem hơn trăm Mộc Điểu hóa thành tro tàn.\n\nTiếp theo thân hình Hắc Phượng nhoáng lên, bỗng nhiên biến mất vào hư không, nhưng một khắc sau, lại nghe tiếng phượng gáy tức thì con Hắc Phượng này lại xuất hiện nơi lối vào cốc khẩu, hắc diễm cuộn lại một vòng hóa thành Cung trang thiếu phụ.\n\nVị Hóa Thần yêu tu của Hắc Phượng Tộc cũng không quay đầu lại, hắc quang lóe lên thân đã độn nhập vào trong cốc.\n\n“Bất hảo!”\n\nLam thành chủ nhìn thấy cảnh này trong lòng trở nên khẩn trương.\n\nHắn hít sâu một hơi, bảy khẩu lam sắc phi kiếm đang xoay quanh trước người đột nhiên nhắm ngay một đám thạch nhân, không tiếc pháp lực bổ mạnh ra hơn trăm đạo kiếm khí, cường ngạnh dọn dẹp sạch sẽ lối đi, mở ra một thông đạo, rồi hắn đồng dạng cũng hóa thành một đạo lam hồng bắn nhanh vào trong Hỗn Độn Cốc.\n\nBảy tám Nhân - Yêu ở phụ cận chớp lấy cơ hội này, cũng độn quang theo sát tiến vào trong Cốc.\n\nNgười sau cùng nhập cốc chính là một thanh niên được bao bọc trong hồng quang, hẳn nhiên đó là Hàn Lập.\n\nDo bản thân hắn không có pháp lực, nên đã khu sử Hỏa Linh Khí nồng đậm, tốc độ độn quang cũng cực nhanh tiến nhập cốc khẩu.\n\nKhi Hàn Lập tiến vào trong đó, lập tức phát hiện vì sao nơi này có tên là Hỗn Độn Cốc.\n\nTrong Cốc, vô luận bầu trời, mặt đất, vách núi đều mang một màu xám của tro bụi, giống như có một tầng cát bụi không thể lau sạch bao phủ cả sơn cốc.\n\nBỗng nhiên Hàn Lập ngừng độn quang.\n\nHắn nhìn vài tên tu sĩ Nhân Tộc và Yêu Tộc đang bay sâu vào trong, hai mắt nheo lại, đột nhiên hai tay kháp quyết, miệng hé ra, phún xuất một đoàn ngân sắc hỏa cầu.\n\nTrong hỏa cầu truyền ra một tiếng kêu thanh thúy. Một tiếng “Phốc…” vang lên, hỏa diễm tăng vọt… hóa thành một con đại hỏa điểu cỡ"
+     }
+    ]
+   },
+   {
+    "ro": 1247,
+    "seq_db": 1247,
+    "tim_trong_seq": [
+     1247,
+     1252
+    ],
+    "mo_ta": "có lúc biến thành trung niên ba chòm râu dài, sau là thanh niên luyện thể sĩ mặt lạ",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "có lúc biến thành trung niên ba chòm râu dài",
+      "aspect": "dang",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "sau là thanh niên luyện thể sĩ mặt lạ",
+      "aspect": "dang",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1250,
+      "text": "Chương 1257: Thiên Kiếp hàng lâm\n\nLúc này Hàn Lập đã ở cách xa ngoài hai nghìn dặm, trên một tòa tiểu sơn, dung nhan biến đổi, hóa thành một trung niên nhân có ba chòm râu dài, thân hình cũng thấp xuống vài tấc.\n\nGiờ phút này toàn bộ linh khí trên người hắn đã tiêu sạch, một lần nữa trở thành một tên luyện thể sĩ phổ thông. Hai mắt hắn khép hờ ngồi đả tọa trên một tảng đá, mặt không chút biểu tình.\n\nMột lát sau, đột nhiên Hàn Lập mở hai mắt ra, khóe miệng mỉm cười, thì thào:\n\n“Lúc tối hậu cũng tán hết một tia Hỏa Linh cuối cùng. Trừ phi bọn chúng đến trước mặt kiểm tra, nếu không tuyệt đối vô phương dò xét được”.\n\nBất quá ngay cả như vậy, Hàn Lập cũng không có ý tứ rời đi ngay.\n\nDanh tiếng của hắn lúc này đã vang dậy, cho dù hắn đã biến đổi dung mạo và khí tức nhưng cũng nguyện không dám mạo hiểm.\n\nVì vậy hắn nhảy xuống khỏi tảng đá, phóng chạy lên núi.\n\nSau một lúc, hắn đi đến một vách núi bị vô "
+     },
+     {
+      "seq": 1250,
+      "text": "\n\nHàn Lập chau mày, từ đầu ngón tay chợt lóe kim quang, liền ngăn cách giọt chất lỏng này bên ngoài, sau đó ngón tay nhẹ nhàng rung lên, giọt chất lỏng này lại rơi vào bát ngọc.\n\n“Không sai. Chính là Linh Tộc Thần Huyết, không phải đồ giả” Trong mắt Hàn Lập hiện sự hưng phấn.\n\nHắn đổ các giọt chất lỏng này vào tiểu bình, sau đó cẩn thận bỏ tiểu bình lại vào trong trữ vật thủ trạc. Bản thân mình thì tĩnh tâm ngồi xuống nghỉ ngơi trong sơn động.\n\nMặc dù hiện tại hắn không có pháp lực, nhưng năng lực tích cốc không mất, căn bản không cần ăn uống.\n\nSau đó không lâu, nhiều đạo thần niệm quét qua tiểu sơn của Hàn Lập, nhưng trên người hắn không còn linh khí, tự nhiên các đạo thần niệm này đều bỏ qua không chú ý đến sự hiện hữu của hắn.\n\nMấy ngày sau, tần suất lục soát của thần niệm ngay càng thường xuyên, thậm chí có ngày hơn mười lần. Nhưng nửa tháng trôi qua, chỉ còn có hai ba lần. Rồi sau hai tháng thì thi thoảng mấy ngày một lần. Mà thần niệm lục soát cũng kém cường đại hơn mấy lần đầu, rõ ràng là đã thay đổi người lục soát.\n\nNhưng Hàn Lập vẫn yên lặng trốn trong thạch động. Nửa năm nhanh chóng trôi qua, không còn thần niệm quát qua. Hàn Lập cảm ứng được biến hóa này, trong lòng vui vẻ.\n\nNhưng hắn vẫn tiếp tục chờ thêm mấy tháng nữa, mới chọn một ngày lành phá cửa động, chậm rãi đi ra.\n\nHắn nhìn phụ cận xung quang, thấy cũng có gì biến hóa khác thường, bèn cười hăng hắc, vung tay áo, sải bước chạy thẳng xuống chân núi.\n\nKhông lâu sau, thân hình hắn đã biến mất trong rừng rậm.\n\nMột năm sau, trong một tòa tiểu thành gần Lạc Nhật Thành, có một tên luyện thể sĩ thanh niên có khuôn mặt xa lạ, vội vã mua đồ ăn cùng một số đồ vật, rồi nghênh ngang rời đi, không biết tung tích.\n\nBởi vì việc truy tìm không có kết quả nên chuyện tình Thần Huyết dần dần được truyền khai. Hơn nữa lại có một số tu sĩ và luyện thể sĩ có tham gia cuộc chiến giữa tam tộc chứng minh, sự thật quả thật oanh động mấy năm liền.\n\nĐẳng cấp Luyện Hư cỡ Hoàng Lương Linh Quân trực tiếp xuất thủ lại bị một tên Hóa Thần tu sĩ cướp đồ trên tay khiến cho thiên hạ không khỏi lấy làm kỳ quái.\n\nHoàng Lương Linh Quân vẫn có chút không cam lòng. Sau khi trở lại Lạc Nhật Thành, vẫn điều tra chuyện này trong nhiều năm liên tiếp, đồng thời tìm hiểu thân phận của gã tu sĩ đoạt bảo nhưng kết quả khiến hắn cực kỳ bất đắc dĩ. Tên đoạt bảo kia không biết chui ra từ lỗ nào, hoàn toàn không có chút đầu mối.\n\nTiếp th"
+     }
+    ]
+   },
+   {
+    "ro": 1270,
+    "seq_db": 1270,
+    "tim_trong_seq": [
+     1270,
+     1273
+    ],
+    "mo_ta": "cải trang thành đại hán mặt đen, rồi đại hán râu quai nón",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "cải trang thành đại hán mặt đen",
+      "aspect": "dang",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "cải trang thành đại hán râu quai nón",
+      "aspect": "dang",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1273,
+      "text": "Chương 1280: Vật đấu giá ngoài ý muốn\n\nLúc Hàn Lập bay đến phường thị là là đã gần giữa trưa. Hắn dùng bí thuật trong chốc lát đã biến thành một đại hán có râu quai nón đi vào toà Thái Huyền Điện.\n\nNgay cửa đã có nhiều người lục tục giao linh thạch để nhận miếng ngọc bội ẩn đi dung diện đi vào trong điện.\n\nTất cả đều là từ cấp Hoá Thần trở lên.\n\nThậm chí Hàn Lập còn tận mắt chứng kiến hai ba người là Luyện Hư tu sĩ tiến vào.\n\nHắn một phen tư lự rồi cũng đồng dạng đi ra phía trước đưa cho thủ vệ một cái túi da chứa linh thạch.\n\nThần niệm của thủ vệ quét qua túi da, gật đầu, cấp cho Hàn Lập một miếng ngọc bội, rồi đứng tránh qua một bên để Hàn Lập đi vào, miệng lạnh nhạt nói:\n\n“Vào đi, hướng bên trái đi thẳng”.\n\nHàn Lập nghe vậy có chút ngẩn người có chút nghi hoặc nhưng vẫn đi theo chỉ dẫn.\n\nKhi tiến vào thông đạo hắn liền phát hiện nguyên thông đạo vốn thẳng tắp ở lần trước, bây giờ"
+     }
+    ]
+   },
+   {
+    "ro": 1274,
+    "seq_db": 1274,
+    "tim_trong_seq": [
+     1274,
+     1280
+    ],
+    "mo_ta": "thanh niên mặt mũi bình thường",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "mặt mũi bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1278,
+      "text": " Thành, bảo vật thuộc linh địa của chủ nhân nào khi phát hiện sẽ thuộc về chủ nhân đó” Khẩu khí của Kim sắc tiêu nhân trở nên ngưng trọng.\n\nÁnh mắt của Phỉ Thuý Giao Long chớp động mấy cái, rồi mới thở dài, bất đắc dĩ nói:\n\n“Hảo! Tạm thời Minh mỗ đáp ứng chuyện hợp tác nhưng tuyệt đối không chia đều bảo vật. Điều kiện hợp tác cụ thể ta và ngươi sẽ tìm một chỗ thích hợp để thương lượng. Nơi này không tiện lưu lại. Nghe tiều đồ nói tên chủ nhân ở đây mặc dù chỉ là Hoá Thần tu sĩ nhưng thần thức cực cao, đừng để hắn phát hiện ra tung tích của chúng ta”.\n\n“Ha ha, có những lời này của đạo hữu là được. Bọn ta đi thôi” Kim sắc tiểu nhân gật đầu vừa lòng, đan thủ trảo vào hư không, trong tay bỗng nhiên xuất hiện ra một cái dù nhỏ màu tím.\n\nCái tiểu tán này nhẹ nhàng nhoáng lên hoá thành một vầng sáng tròn màu tím bao người lùn và Kim Bàn Tử vào bên trong, sau đó loé một cái, cả hai tiêu biến vào hư không.\n\n“Tử Phong Tán! Cả bậc Linh Bảo này mà Kim lão ma cũng đã xuất ra, xem ra bọn chúng đã có chuẩn bị. Chúng ta cũng đi thôi”.\n\nPhỉ Thuý Tiểu Giao nhìn thấy Tử sắc tiểu tán liền ngẩn ra, trong lòng rất là buồn bực bèn gọi hán tử mày xếch một tiếng, cũng phun ra một cây quạt nhỏ ngũ sắc.\n\nPhiên này quay tròn huyễn hoá ra ngũ sắc thải vân bao hai người lại rồi chui xuống đất không còn bóng dáng.\n\nNơi này lại trở nên vô cùng yên tĩnh, phảng phất như từ nãy đến giờ không có ai đến vậy.\n\nSau thời gian ăn xong một bữa cơm, một thanh quang từ phía xa trong bầu trời loé lên lướt bắn nhanh đến. Trong thanh quang là một thanh niên mặt mũi bình thường, rõ ràng chính là Hàn Lập.\n\nKhi thanh quang bay đến khu đất trũng thì dừng lại, tiếp theo quang mang tắt đi. Thân hình Hàn Lập trôi nổi trong không trung, ánh mắt hắn quét qua mọi nơi, nét mặt ẩn một nét kinh nghi.\n\nVừa rồi hắn mơ hồ cảm thấy nơi này có một tia ba động của linh khí do tranh đấu, mặc dù cực kỳ yếu ớt chỉ loé lên rồi biến mất nhưng tuyệt không sai.\n\nDù sao vừa rồi một cái hồn thân tranh đấu với một cái hoá thân, nhưng do Hàn Lập tu luyện qua Đại Diễn Quyết nên thần thức cường đại trên cấp Hoá Thần tu sĩ, thậm chí có thể so sánh với cấp bậc Luyện Hư sơ kỳ, nên động tác của bọn họ tuy nhanh nhưng đã bị Hàn Lập nhận ra nơi này có điều bất thường, độn tốc của hắn tăngthêm vài phần nhưng xem ra vẫn bị muộn"
+     }
+    ]
+   },
+   {
+    "ro": 1281,
+    "seq_db": 1281,
+    "tim_trong_seq": [
+     1281,
+     1287
+    ],
+    "mo_ta": "sau lưng có hai cánh (Phong Lôi Sí) khi độn",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "khi độn: sau lưng có hai cánh (Phong Lôi Sí)",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1283,
+      "text": " nhưng bản thân lại chẳng có chút hành động nào.\n\nTrên mặt Giao Long thoáng hiện ra nét như nhìn một kẻ sắp chết, trong miệng gầm lên một tiếng rồi độn xuất lướt qua quang cầu.\n\nGã không sợ Hàn Lập nhân cơ hội này chạy trốn.\n\nDo quang cầu này đã dung hợp chân nguyên lực của gã và Tiểu đồng tử, nếu không tự hắn dẫn đi theo thì căn bản vô phương xuyên thấu qua thông đạo này.\n\nKim sắc đồng tử thấy Giao Long đã đi trước một bước, lúc này cũng lẳng lặng hóa thành một phiến kim hà cuốn theo Kim Bàn Tử, phóng thẳng đến chướng bích trước mặt, đồng dạng muốn độn xuất ra ngoài.\n\nNhưng vào lúc này ở phụ cận quang cầu bỗng nhiên vang lên một tiếng như sét đánh, tiếp theo không gian trở nên dao động, một đạo nhân ảnh sau lưng có hai cánh chợt lóe hiện ra.\n\nĐầu vai của nhân ảnh này rung lên, nhất thời một mảnh hào quang trắng xám mù mịt chụp về phía Kim sắc đồng tử.\n\nTiểu đồng tử liền cảm thấy một cỗ hấp lực, trong lúc không phòng bị liền bị nhân ảnh này dán chặt vào kim hà phía sau, từ đó truyền đến một thanh âm lạnh nhạt:\n\n“Tiền bối muốn thoát thân thì nên phải mang vãn bối cùng theo”.\n\nThanh âm này chính là của Hàn Lập.\n\nKim sắc đồng tử sửng sốt, ánh mắt hướng về phía vị trí của Hàn Lập lúc nãy thì vẫn thấy có một vị Hàn Lập khác đứng yên đó, nị “Hàn Lập” này thấy Tiểu đồng tử nhìn lại liền há miệng cười, rồi tức thì thân hình kia chợt tán loạn biến mất, trong chớp mắt hóa thành một đạo thúy lục sắc linh phù, nhẹ nhàng nhoáng lên không biến mất.\n\nĐây chính là Hóa Linh Phù của Hàn Lập.\n\nThì ra Hàn Lập thấy hai tên Luyện Hư tu sĩ muốn động thủ phá bích chướng, trong lòng liền tính toán, dùng Hóa Linh Phù biến ảo thành thế thân, bản thân mình thì âm thầm sử dụng Phong Lôi Sí lặng lẽ độn nhập vào hư không thuấn di đến phụ cận của quang cầu.\n\nĐạo Hóa Linh Phù này đã được Hàn Lập bồi dưỡng hơn mấy trăm năm nên có thần thông tạo ra hóa thân thay thế vô cùng thần diệu, mặt khác trong lúc vội vàng nên Phỉ Thúy Giao Long và Kim sắc đồng tử cũng không phát hiện ra điều gì kỳ hoặc.\n\nKết quả đã bị Hàn Lập chớp lấy cơ hội, vận dụng Nguyên Từ Thần Quang giống như một loại keo dính, một tấc cũng không rời đính chặt vào độn quang của Kim sắc đồng tử.\n\nTiểu đồng tử này là nhân vật nào chứ, mặc dù giật mình một chút, nhưng đã rõ ràng trò hí lộng của Hàn Lập, Lão dừng độn quang lại, phát ra thanh âm đe dọa:\n\n“Tiểu bối, ngươi muốn chết?”.\n\nLập tức từ trong kim hà phóng ra vạn đạo kim quang cuốn về phía Hàn Lập không chút khách khí.\n\nNhưng khi"
+     }
+    ]
+   },
+   {
+    "ro": 1288,
+    "seq_db": 1288,
+    "tim_trong_seq": [
+     1288,
+     1293
+    ],
+    "mo_ta": "thanh bào, gương mặt lạnh lùng",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "gương mặt lạnh lùng",
+      "aspect": "khi",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1287,
+      "text": " lời tán dương.\n\nHàn Lập lãnh đạm nói vài câu xã giao, rồi cáo từ hóa thành một đạo thanh hồng phá không rời đi.\n\n“Nghe nói khi vừa tới Thiên Uyên Thành thì Hàn tiền bối chỉ có tu vi Hóa Thần sơ kỳ nhưng thần thông đã không dưới cấp trung kỳ. Mười năm trước đã tiến giai trung kỳ, chẳng phải là thần thông lại càng sâu khôn lường sao” Tên đại hán mặt mũi hung ác nhìn theo bóng Hàn Lập mất hút phía chân trời, thì thào nói.\n\n“Há chỉ như thế. Nghe nói vị tiền bối này lĩnh nhiệm vụ tuần tra chỉ có hơn mười năm, nhưng trước sau đã diệt sát được bảy, tám tên dị tộc. Thanh Minh Vệ bình thường không thể sánh bằng, chẵng lẽ phi thăng tu sĩ đều đáng sợ như vậy sao?!” Một tên Hắc Thiết Vệ khác cũng đầy hâm mộ nói.\n\n“Hừ! Cố nhiên phi thăng tu sĩ có đấu pháp chiến đấu cao cường hơn một bậc so với tu sĩ tại bổn giới. Nhưng… vị Hàn tiền bối này chỉ sợ cũng chỉ là một ngoại lệ trong phi thăng tu sĩ mà thôi” Tên trung niên nữ tu lại lạnh lùng nói xen vào.\n\nLời này khiến chúng tu sĩ đều cảm thấy nao nao.\n\nThanh Giáp lão giả nhìn Hàn Lập mất hút, vuốt râu do dự một chút. Sau một lúc lâu, bỗng nhiên lão vung tay *** lĩnh đội ngũ rời khỏi nơi này.\n\nCác đó mấy trăm dặm, trên không trung của một khu đồi núi, đạo thanh hồng phá không bắn nhanh tới, độn quang dừng lại, hiện ra thân hình Hàn Lập phiêu phù trong không trung. Từ phía dưới hơn mười đạo độn quang bay lên, trong phút chốc hiện ra hơn mười tên nam nữ mặc hắc giáp xuất hiện trước mặt Hàn Lập khoanh tay thi lễ:\n\n“Đội trưởng”.\n\n“Hàn tiền bối”.\n\nHơn mười năm trôi qua, đám Bích Nhãn đại hán đều bình yên sống sót, nên lúc này khi bọn họ đối mặt với Hàn Lập, trên mặt thể hiện ra sự cung kính tâm phục khẩu phục xuất phát từ nội tâm.\n\nNgẫm lại thì đó cũng là việc bình thường. Dù cho tiểu đội nào khi chấp hành nhiệm vụ gì, trong thời gian mười năm này đều xuất hiện thương vong kinh người, thậm chí có tiểu đội mất hơn nửa nhân số. Trong khi tiểu đội do Hàn Lập thống lĩnh dù có gặp nhiều sự hung hiểm nhưng đều được hắn hóa giải nhẹ nhàng. Do đó cả bọn đều cực kỳ phục tùng đối với vị đội trưởng này.\n\nĐương nhiên dưới sự thống lĩnh của Hàn Lập, cả bọn cũng thu được không ít lợi lộc, tự nhiên không ai có bất cứ một ý bất mãn nào.\n\n“Đi thôi. Ảnh Tộc Lục Ảnh đã được giải quyết” Hàn Lập gật đầu, nhẹ nhàng nói một câu.\n\n“Lục Ảnh! Ha, ha. Con này cũng là gặp đại xui xẻo. Nguyên Từ Thần Quang của đội trưởng vừa lúc khắc chế nó. Đừ"
+     },
+     {
+      "seq": 1292,
+      "text": "Chương 1299: Nhiệm vụ\n\nTrong một rừng cây bí ẩn đầy những quái thụ đỏ thẩm, các cành cây vặn vẹo vươn dài như những con trường xà, có năm tên nam nữ trẻ tuổi đang đứng tách ra mấy trượng giằng co với nhau.\n\nMột Nam tử chừng hơn ba mươi tuổi vận cẩm bào, có đôi lông mày trắng như tuyết, ánh mắt chớp động như thiểm điện.\n\nMột thiếu phụ mặc váy đen, vóc người thon dài, đang chau mày đầy vẻ sát khí.\n\nMột Tử bào thanh niên chừng hai mươi bảy tuổi, trên miệng có một nốt ruồi đỏ như máu, dáng vẻ anh tuấn hùng tráng đang mỉm cười.\n\nMột Bạch bào nữ tử chừng mười sáu mười bảy tuổi, khuôn mặt xinh xắn thơ ngây.\n\nCuối cùng là một nam tử hai mươi ba hai mươi bốn tuổi, mình vận thanh bào, gương mặt lạnh lùng, chính là Hàn Lập.\n\nThoạt nhìn năm người này ai cũng trẻ tuổi nhưng đều đã có tu vi Hóa Thần kỳ, hơn nữa chỉ có Hàn Lập và Bạch bào nữ tử là cấp trung kỳ, còn lại ba người kia đều là Hóa Thần hậu kỳ đại thành.\n\nTrong đó Thiếu phụ mặc váy đen là nữ tử Hắc Phượng Tộc, chính là người mà Hàn Lập đã từng gặp qua lúc thú triều khi xưa.\n\nNàng này mặt mũi âm lãnh nhìn Hàn Lập, mặc dù không nói một lời nhưng trong mắt mang đầy vẻ kinh nghi.\n\n“Thật không nghĩ tới Nhân Tộc các ngươi lần này phái ra ba tên tu sĩ mà trong đó có hai người chỉ ở tu vi trung kỳ, chẳng lẽ quý tộc cố ý muốn xem nhẹ lần hành động này sao?” Cẩm bào nam tử có lông mày trắng mở miệng lạnh lùng nói, mặc dù thanh âm trong trẻo không lớn lắm nhưng k"
+     }
+    ]
+   },
+   {
+    "ro": 1300,
+    "seq_db": 1300,
+    "tim_trong_seq": [
+     1300,
+     1305
+    ],
+    "mo_ta": "có cánh sau lưng khi dùng Phong Lôi Sí; giữa hai lông mày có Phá Diệt Pháp Mục",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "khi dùng Phong Lôi Sí: có cánh sau lưng",
+      "aspect": "than",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "giữa hai lông mày có Phá Diệt Pháp Mục",
+      "aspect": "mat2",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1303,
+      "text": " có gì khác thường, hơi do dự một chút rồi bước theo. Hàn Lập mặt không đổi sắc chậm rãi đi qua hai hàng Trúc Cơ tu sĩ.\n\nTất cả đều bình thường như vậy!\n\nNhưng lúc này, bỗng nhiên trên không trung truyền đến một tiếng thanh minh, một đoàn lửa bạc đột ngột bắn ra, ầm một tiếng, đánh lên người một tu sĩ bên cạnh.\n\nNgọn lửa màu bạc bùng lên dữ dội, bao vây người kia ở bên trong.\n\nĐám người thiếu phụ trợn mắt há mồm.\n\n“Các hạ là ý gì, lão phu có lòng tốt chiêu đãi các ngươi, ngươi dám ra tay với vãn bối của bần đạo. “ Đi phía trước lão đạo biến sắc hét lớn một tiếng, thân hình chợp lóe, hiện ra trước mặt Hàn Lập, một tay vừa nhấc, một bàn tay bằng hồng quang lớn liền chụp xuống.\n\nHàn Lập vốn khó hiểu, nhưng khi ngọn lửa bạc kia trùm lấy tên Trúc Cơ tu sĩ kia, lập tức hiểu rõ, nhưng lúc này, bàn tay lớn kia đã chụp xuống, một cỗ lực lượng vô hình khiến thân thể cứng nhắc, đột nhiên áp xuống. Nếu là tu sĩ thường, lúc này không nói thoát thân, chỉ sợ miệng cũng còn không kịp kêu mộ tiếng.\n\nNhưng Hàn Lập là pháp thể song tu, hơn nữa còn được Long Dung quả, Thiên thi châu, bí thuật Thối cốt quyết đằng cải tạo, cho dù bất động dùng Phạm thánh chân ma công, thân thể so với bạch mi thanh niên và Du Hồng còn cứng rắn hơn.\n\nDưới tình huống này, đối với tu sĩ bình thường sẽ rất khó khăn, nhưng hắn chỉ nhún đầu vai nhoáng lên một cái, thân hình uốn éo, liền tiêu thất tại chỗ. Ngay sau đó, dùng thân pháp quỷ dị hiên ra ở phía xa hơn mười hai trượng. Đây đúng là thân pháp Tật phong cửu biến.\n\nLấy tu vi cùng thân thể hiện tại của hắn, cho dù không dùng phong lôi sí, cũng dễ dàng thi triển thân pháp này.\n\n“Đi mau, bọn họ đều bị Ảnh tộc dùng làm con rối phụ thể. “ Hàn Lập trong lúc thoát thân, trong miệng rống lớn, lập tức thân hình nhoáng lên, hóa thành một đạo thanh hồng phá không bay đi.\n\nCùng lúc đó, tu sĩ bị lửa bạc bao phủ tru lên một tiếng thống khổ, đột nhiên trên người hắn bắn ra một đạo bóng xám. Nhưng cái bóng này liền bị lửa bạc cuốn lấy, trong nháy lửa bạc mắt bùng cháy, bị cắn nuốt sạch sẽ.\n\nTừ khi Hàn Lập bắn ra lửa bạc, sau đó bị lão đạo sĩ đột nhiên ra tay công kích rồi xảo diệu đào tẩu, bất quá chỉ là chớp mắt công phu.\n\nĐám người thiếu phụ đầu tiên là không hiểu ra sao, chưa biết làm gì, lại nghe được cảnh báo của Hàn Lập, liếc mắt nhìn qua cái bóng bên trong ngọn lửa, bi"
+     },
+     {
+      "seq": 1305,
+      "text": " địa vị đối phương trong tộc tuyệt đó là không nhỏ. Quá nửa là tồn tại Luyện Hư cấp như Xích Ảnh.\n\nTồn tại cai giai như thế, nếu là dị tộc khác thì có lẽ Hàn Lập còn có vài phần kiêng kị nhưng đối với Ảnh tộc, các loại thần thông hắn nắm giữ đề có thể khắc chế tộc này. Đúng là có một chút niềm tin vào trận chiến.\n\nHơn nữa sau khi tiến vào Thiên Uyên thành, hắn đã tế luyện mấy bảo vật và luyện thành công pháp. Chưa từng thi triển trước mặt người khác. Nó có uy lực cụ thể là bao nhiêu thì hắn cũng không rõ. Chỉ biế là uy lực chắc chắn rất lớn. Bây giờ dùng trên người vị Xích Ảnh này cũng coi như thử nghiệm vậy.\n\nTâm niệm xoay chuyển nhanh như điện. Hàn Lập sau khi thuấn di một lần nữa, hai cánh sau lưng run lên, thân hình đột nhiên khựng lại giữa không trung.\n\nCùng lúc đó, đoàn hắc khí cũng nhanh như chớp đã đuổi đến phía sau Hàn Lập hơn trăm trượng. Nhưng nó không hề có ý định dừng lại mà nhào thẳng vào Hàn Lập. Cái này cũng không có gì kì quái!\n\nThần thông Ảnh tộc am hiểu nhất chính là mạnh mẽ cắn nuốt nguyên thần và tinh hồn, trực tiếp điều khiển thân thể và cướp lấy hơn nửa năng lực của đối phương.\n\nNhưng Hàn Lập làm sao có thể để đối phương dễ dàng áp sát. Hắn không nói không rằng, hai tay chập lại rồi đẩy ra phía ngoài. “Ầm ầm” tiếng sấm động vang lên. Một đạo kim hồ to như cánh tay từ khoảng không giữa hai bàn tay phóng ra, bất ngờ tấn công hắc khí.\n\nMột tiếng hô kinh ngạc truyền ra. Hắc khí đột nhiên lóe lên rồi biết mất không chút bóng dáng.\n\nHàn Lập hừ lạnh một tiếng. Lớp da giữa hai đầu lông mày đột nhiên tách ra, Phá Diệt Pháp Mục lập tức hiện ra, bắn ra một đạo hắc tuyến. Hắc tuyến cũng chỉ lóe lên một cái rồi biến mất.\n\nSau một tiếng nổ đinh tai nhức óc, trong khoảng không cách đó chừng mười trượng bỗng truyền tới một luồng sóng chấn động. Thân hình lão đạo nấp trong đám hắc vụ nhoáng lên một cái đã hiện ra. Trong miệng ngạc nhiên thốt lên: “Phá Diệt Pháp Mục! Không ngờ người lại tu luyện được thần thông này!”\n\nKhóe miệng Hàn Lập hơi giật giật, không nói gì nhưng âm thầm thôi động pháp quyết. Đạo kim hồ vừa bắn ra lập tức bòng trở lại, tập kích phía sau lão đạo.\n\nLãđạo thầm kêu không ổn, vừa định né tránh thì Hàn Lập phía xa lại hai mắt đại phóng lam quang, miệng quát lớn một tiếng.\n\nThanh âm không lớn nhưng khi truyền đến tai lại gây ra cảm giác chuông ch"
+     }
+    ]
+   },
+   {
+    "ro": 1306,
+    "seq_db": 1306,
+    "tim_trong_seq": [
+     1306,
+     1311
+    ],
+    "mo_ta": "người thanh niên nhân tộc, nhìn chẳng có gì đáng chú ý",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên nhân tộc",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "nhìn chẳng có gì đáng chú ý",
+      "aspect": "mat",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1306,
+      "text": "n đẩy được hắc vụ ra nhưng dần dần vẫn bị dám hắc vụ cuốn lấy khiến tốc độ phi kiếm giảm xuỗng rõ rệt.\n\nCùng lúc đó, con quái thú kia đột nhiên nhoáng lên một cái, lặng lẽ biến thành một luồng hắc khí rồi chui vào trong hắc vụ ẩn nấp.\n\nNgay sau đó trong hắc vụ đột nhiên bắn ra hai đạo hồng ảnh dài ngoằng, chỉ trong chớp mắt đã xuất hiện mọt cách quỷ dị trước người Hàn Lập. Một đạo nhắm vào đầu, đạo còn lại nhỉ nhắm thẳng vào tim. Tốc độ nhanh hơn cả thiểm điện.\n\nNếu Hàn Lập không vận chuyển công pháp toàn thân, phát huy thần thông Minh Thanh Linh Mục tới tận cùng thì chỉ bằng thần thức cũng không thể phát hiện ra kịp công kích nhanh như vậy.\n\nSắc mặt Hàn Lập trầm xuống, không cần pháp bảo gì, kim quang lóe lên, hai cánh tay mạnh mẽ đỡ lấy hai đạo hồng ảnh.\n\nNếu nhìn kỹ có thể thấy được hai bàn tay của hắn lúc này đã có màu kim sắc lóng lánh, chẳng khác nào cảnh tay dùng vàng ròng đúc thành cả.\n\n“Bang Bang” Hai tiếng va đập vang lên. Hai cánh tay kim sắc đã bắt được hai cái lưỡi đỏ lòm. Một luồng cự lực dọc theo cánh tay bỗng truyền đến.\n\nNhưng đầu vai Hàn Lập chỉ thoáng run nhẹ một cái rồi lại trở lại bình thường, như không có chuyện gì xảy ra vậy.\n\nNhìn thấy cảnh này, lão đạo liền cả kinh, trong mắt hiện lên một tia kinh ngạc.\n\nPhải biết rằng con quái thú này không những thiên phú huyễn hóa thần thông xuất thần nhập hóa mà lực lượng cũng vang danh trong Ảnh tộc. Vừa rồi cả tòa cự sơn hơn trăm trượng còn bị nó đánh bay, từ đó có thể thấy được nó có sức mạnh lớn đến mức nào.\n\nThế mà người thanh niên của nhân tộc trước mắt này, thoạt nhìn chẳng có gì đáng chú ý lại chỉ dùng hai tay đã có thể đỡ được hai cái lưỡi của nó. Hơn nữa bộ dáng còn có vẻ cực kỳ dễ dàng. Cái này cũng không thể không làm lão đạo bất ngờ.\n\nBất quá lão đạo cũng không lo lắng gì. Quái thú cũng không phải là loại chỉ biết cậy mạnh.\n\nQuả nhiên hai cái lưỡi quái thú bị Hàn Lập bắt được, cố gắng kéo mà không suy chuyển liền đại phóng ra bạch quang, huyễn hóa thành hai con cự mãng đỏ lòm, hung dữ há miệng táp thẳng vào đầu Hàn Lập.\n\nHàn Lập chỉ thấy mười ngón tay chấn động, trong lòng bàn tay có cảm giác đang nắm một thức lạnh lẽo, trơn trợt vô cùng. Con cự mạng này có vẻ như đang muốn giãy ra.\n\nLam mang trong mắt đại phóng, hai cánh tay vàng rực rỡ của Hàn Lập nhoáng lên một cái đã biến thành hai màu đen trắng một cách quỷ dị. Lưng bàn tay"
+     }
+    ]
+   },
+   {
+    "ro": 1324,
+    "seq_db": 1324,
+    "tim_trong_seq": [
+     1324,
+     1329
+    ],
+    "mo_ta": "thanh niên",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1327,
+      "text": "Chương 1334: Tụ tập\n\nCầm chiếc lông cánh trong suốt trong tay ném đi, Hàn Lập phun ra một cỗ thanh hà, loáng một cái đã đem nhất khẩu nuốt vào trong bụng.\n\nTrong thời gian tiếp theo sau đó, Hàn Lập lấy mấy thanh trúc phong vân kiếm ra dùng nhất khẩu kia để luyện chế, chậm rãi khôi phục linh tính của chúng nó.\n\nMột năm sau, tại một ngọn núi vô danh của thế giới hoang dã, có một đạo thanh quang thản nhiên như ẩn như hiện vụt bay tới.\n\nỞ trong độn quang là một thanh niên thần sắc thản nhiên, hai tay chắp sau lưng, đúng là Hàn Lập vừa mới rời đi sau mấy tháng giấu thân ở thổ sơn nơi đây.\n\nMấy phi kiếm của hắn đều đã được tu bổ xong, đương nhiên không còn lý do gì để lưu lại nơi đó, liền khống chế độn quang ở tốc độ vừa phải thẳng tiến tới nơi đây.\n\nBởi vì lần này đi lẻ loi một mình, Hàn Lập vô cùng cẩn thận, mặc dù vậy, suốt hơn nửa năm bay liên tục cũng có thể coi là bình yên vô sự.\n\nMà phiến núi non vô danh này lại nhìn thoạt có chút không bình thường.\n\nVô luận trên núi hay dưới chân núi, tất cả cây cối đều có một vẻ thấp bé lạ thường. Mặc dù phảng phất có một vài cây cổ thụ rậm rạp nhưng cũng một bực như nhau không cao là mấy. Thêm vào đó, chỉ cần bay thấp một chút là ngay lập tức có thể cảm nhận được một luồng khí nồng đậm ẩm ướt như muốn đánh thẳng vào mặt.\n\nMà tại ch"
+     }
+    ]
+   },
+   {
+    "ro": 1348,
+    "seq_db": 1348,
+    "tim_trong_seq": [
+     1348,
+     1353
+    ],
+    "mo_ta": "mặc thanh bào, dung nhan bình thường, sau lưng có cánh trắng/bạc giống Thiên Bằng",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "dung nhan bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "sau lưng có cánh trắng/bạc giống Thiên Bằng",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1348,
+      "text": "hong bay quay tròn bốn phía, lại tụ về một nơi, tất cả hướng về một chỗ, trên dưới quay tròn không ngừng.\n\nTại sao lại chỉ tìm thấy một tên Thiên Bằng tộc.\n\nTất cả những người của Xích Dung tộc đều có chút mơ hồ, không hiểu.\n\nNhưng đại hán trọc đầu lại quyết đoán dị thường, lập tức phản ứng lại, bống nhiên há mồm phun ra hai chữ “động thủ”.\n\nNhưng chưa đợi mấy con hỏa điểu bay tới, thì ở nơi mà những con linh phong bao vây lại hiện ra một nam tử, trên không trung bỗng phát ra những quang hà màu xám, linh quang lướt qua trong hư không, những thứ bị linh quang quét vào trong thì lập tức biến mất hình mất dạng.\n\nMấy con hỏa điểu vô cùng kinh ngạc, không nghĩ ngợi gì mà há to mồm ra, lập tức những tiếng gào thét không ngừng vang lên.\n\nMột màn quỷ dị xuất hiện. Chỉ nhìn thấy phía dưới ánh sáng xám đó là những cây cột lửa đang làm tan chảy mọi thứ bên trong quang hà, thoắt cái tất cả đã hoá thành hư không.\n\nLần này, những con hỏa điểu đều bị dọa một trận, thân hình vốn khí thế hừng hực đang xông lên lập tức dừng lại, đều nhìn chằm chằm kinh ngạc vào bóng một nam tử lạ mặt đang dần dần xuất hiện từ trong ánh sáng xám ra.\n\nNgười này toàn thân mặc thanh bào, dung nhan bình thường, đằng sau lưng có mang một đôi cánh màu trắng, đó cũng là người của Phi Linh tộc, nhưng hoàn toàn không phải là một trong ba người của Thiên Bằng tộc.\n\n“Các hạ là ai?” Đại hán trọc đầu ngạc nhiên, lập tức quát lớn lên, trên người bỗng phát ra một khí thế cực kì đáng sợ.\n\n“Là ai chẳng nhẽ ngươi không nhận ra?” Người mặc thanh bào mìm cười trả lời, đó chính là Hàn Lập, người bị lộ thân phận ngoài ý muốn.\n\nVẻ mặt hắn trông rất ung dung, nhưng trong lòng thì thầm oán trách.\n\nĐang là cuộc tranh đấu của người dị tộc, tại sao đột nhiên lại lôi hắn vào. Hắn không phải là người của Thiên Bằng tộc, những con linh phong đấy tại sao lại tìm thấy hắn?\n\nHàn Lập thầm nghĩ, có lẽ việc này có liên quan đến mình luyện hoá xương cánh của lôi bằng vào Phong Lôi Sí.\n\nCũng may lúc hắn hiện hình thì không những cánh Phong Lôi đã biến đổi màu sắc, mà còn hoá thành đôi cánh có kích cỡ và hình dáng giống với người của Thiên Bằng tộc, như vậy cũng không sợ ai nhận ra sơ hở gì.\n\n“Thiên Bằng nnhân?” Ánh mắt đại hán trọc đầu lướt nhìn quan khuôn mặt và đằng sau Hàn Lập, sát khí lập tức hiện lên.\n\nHàn Lập mỉm cười khô"
+     },
+     {
+      "seq": 1352,
+      "text": "àn Lập có chút kinh ngạc, thế nhưng nếu như nơi đây được đám Thiên Bằng nhân coi là cấm địa, vậy hắn tự nhiên sẽ không cố ý khơi chuyện làm gì.\n\nLúc này bắt chước những người khác, độn quang lướt qua, muốn vòng qua đường phụ cận mà bay.\n\nThế nhưng khi Hàn Lập nghiêng người bay đi cách cự tháp trăm trượng! Đột nhiên một cỗ khí tức làm cho toàn thân người ta run rẩy từ trong cự tháp bộc phát lên ngút trời.\n\nHàn khí sau lưng bốc lên, hắn giật mình một cái, thân hình lại hơi khựng lại.\n\nĐây là...\n\nHàn Lập ngừng độn quang, quay đầu lại, hai mắt thoáng cái gắt gao nhìn thẳng về phía cự tháp.\n\nChỉ thấy cự tháp ở phía xa tản mát ra hắc minh vụ, chẳng biết lúc nào thoáng cái biến thành nước sơn nồng đặc đen như mực. Ký hiệu bên ngoài của tòa tháp không ngừng chớp động lên lên đủ các loại ánh sáng, thế nhưng vô pháp ngăn được hắc khí đang trào ra bên ngoài.\n\nThế nhưng cũng may thất sắc quang mạc ở trên đỉnh tháp không ngừng phát sáng, tất cả đám hắc khí này đều bị cấm chế của thạch tháp vây trong một phạm vi nhất định. Thế nhưng chỉ một lát sau, hắc vụ tràn đầy bên trong quang mạc, khiến thất sắc quang mạc lắc lư dữ dội, giống như tùy thời đều có thể nứt vỡ ra vậy.\n\nĐám Thiên Bằng nhân đang phi hành ở gần đấy mỗi người đều trợn mắt há hốc mồm, tất cả đều ngừng lại, lăng không nhìn dị biến phát sinh trên Phong Linh tháp.\n\nHàn Lập cảm giác đôi cánh của mình đột nhiên run lên rồi trở nên nóng rực, trên lưng hắn truyền đến cảm giác đau đớn cùng bỏng rát.\n\nSắc mặt hắn thoáng cái biến đổi.\n\nĐúng lúc này, trong tháp phát ra một tiếng trường minh dị thường ngân cao, hàng trăm Thiên Bằng nhân ở gần vừa nghe tiếng thét này, không ngờ hai mắt khép lại, thân thể từ trên không trung rơi xuống.\n\nHàn Lập mặc dù vẫn chịu được, thế nhưng khi nghe thanh âm này cũng cảm thấy thần niệm có chút mơ hồ, đồng thời sau lưng lại càng nóng, đôi cánh trong nháy mắt mất đi công hiệu, thân hình thoáng cái lắc lư muốn rơi xuống.\n\nThế nhưng cũng may là hắn phi hành không dựa cả vào Phong Lôi Sí. Lúc này thanh quang trên người lóe lên, thân thể ổn định lại. Thế nhưng khi ánh mắt nhìn về phía cự tháp, lại tràn đầy vẻ hoảng sợ.\n\n“Oanh” Một tiếng động lớn vang lên, tinh thạch trên đỉnh tháp đại phóng ra hào quang, thất sắc quang mạc thoáng cái cũng đại phóng, đồng thời từng đợt chú ngữ tối nghĩa từ trong cự tháp truyền ra, phảng phất như có hơn một trăm người đồng thời niệm pháp quyết vậy.\n\nLập tức đá"
+     },
+     {
+      "seq": 1352,
+      "text": " sẽ không nhìn lầm. Hàn huynh tốt hơn theo là theo chúng ta đi gặp chư vị trưởng lão thôi. Nếu có thể trở thành Thánh tử của tộc, đó là đại sự trong tộc đó. “ Tên lông cánh kim sắc vũ sí kia căn bản không nghe lời Hàn Lập giải thích, cười hì hì nói.\n\nHàn Lập âm thầm kêu khổ, ánh mắt xoay chuyển, thấy sắc mặt đám thiên bằng nhân khác đều lộ vẻ hưng phấn, hiển nhiên đều xác nhận là hắn.\n\n“Tại hạ quả thực không phải là Thánh tử gì cả, mấy vị không tin cũng được. Thế nhưng Hàn mỗ còn có chuyện quan trọng trên người, trước hết xin cáo từ trước. “ Hàn Lập trong lòng quyết định, trong miệng nhanh chóng giải thích hai câu, thân hình giống như hồ đúc, liền biến thành một đoàn hư ảnh nhàn nhạt, lóe lên chui qua chính giữa hai lão giả.\n\nHai cánh sau lưng hắn khẽ động, muốn thi triển thần thông bỏ chạy. Nhưng vào lúc này, đột nhiên một thanh âm nhàn nhạt truyền đến tai.\n\n“Chậm đã, dị tộc nhân! Ngươi thật sự cứ như vậy rời đi sao? Nếu muốn đi, cũng phải để đôi cánh ở lại Thiên Bằng tộc chúng ta. “ Thanh âm không lớn, hơn nữa lại ôn hòa dễ nghe, thế nhưng khi Hàn Lập nghe được, lại giống như tiếng sấm khiến thần niệm hắn chấn động, sắc mặt thoáng cái trở nên rất khó coi.\n\nĐồng thời khi thanh âm này truyền tới, không gian phụ cận bỗng nhiên ba động, cách đỉnh đầu Hàn Lập mấy trượng, một đạo thân ảnh thon thả từ hư không, không tiếng động nào như thiểm điện hiện ra, là một áo bào trắng thiếu nữ sau lưng mọc lên kim sắc vũ sí.\n\nHàn Lập ngưng thần nhìn tới, lập tức hít vào một hơi lương khí.\n\nNgười này dung nhan thoạt nhìn bình thường, trên mặt có một tầng oánh quang lưu chuyển bất định, khí tức trên người áp súc không lộ, Hàn Lập không ngờ lại không cách nào nhìn ra tu vi sâu cạn của đối phương, là một vị lánh ngoại cao nhân sao, lại còn có loại nữ tử tu vi ngoài Hợp Thể trung kỳ tồn tại a.\n\nKhóe mắt Hàn Lập bỗng nhiên nháy mạnh vài cái.\n\n“Tham kiến đại trưởng lão!” Đám thiên bằng nhân hóa thần cấp vừa thấy thiếu nữ, mỗi người đều cung kính dị thường, đều dùng đại lễ để thăm hỏi.\n\nNàng này không ngờ lại là đại trưởng lão của Thiên Bằng tộc! Hàn Lập chỉ cảm thấy trong miệng khô khốc.\n\n“Người này giao cho ta xử lý đi, các ngươi trở lại trong tháp gia cố phong ấn, đem Côn Bằng Thánh linh một lần nữa trấn áp lại đi. “ Thiếu nữ thong dong phân phó nói.\n\n“Tuân mệnh!” Hiển nhiên thiếu nữ này ở trong lòng của đám tộc nhân Thiên Bằng rất uy nghiêm, bọn họ không hề chần chờ, đều mở đôi cánh bay trở lại tháp.\n\nMà ánh mắt thiếu nữ chợt xoay chuyển, rốt cục đã tiến lại gần chỗ Hàn Lập.\n"
+     }
+    ]
+   },
+   {
+    "ro": 1354,
+    "seq_db": 1354,
+    "tim_trong_seq": [
+     1354,
+     1359
+    ],
+    "mo_ta": "sau lưng có đôi cánh Phong Lôi Sí; biến thân thành thanh điểu khổng lồ",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "sau lưng có đôi cánh Phong Lôi Sí",
+      "aspect": "than",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "biến thân thành thanh điểu khổng lồ",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1353,
+      "text": "g, cũng không thể khiến Thánh linh xao động như vậy được sao”. Thiếu nữ có chút không tin nổi.\n\n“Tôi cũng không biết”. Hàn Lập lắc đầu, hắn đúng là cũng chẳng hiểu chuyện này ra sao.\n\n“Lấy bảo vật Vũ sí của ngươi ra cho ta xem thử!” Thiếu nữ trầm ngâm một lát, đột nhiên hời hợt mà nói như vậy.\n\nTrong lòng Hàn Lập trầm xuống, nhưng sau khi thấy đôi mắt sáng long lanh giống như thủy tinh của thiếu nữ, chỉ lưỡng lự một chút rồi đầu vai run lên, quang mang Vũ sí (cánh) màu trắng sau lưng liền chợt lóe, thoáng cái đã biến mất vô ảnh vô tung.\n\nMà cùng lúc đó, trong tay Hàn Lập lại có thêm một cọng lông óng ánh dài vài tấc.\n\nTay nhấc một cái, không ngờ lại đưa tới thật.\n\nHàn Lập dứt khoát như thế, hiển nhiên là khiến vị đại trưởng lão tộc Thiên Bằng này cũng có chút ngẩn ra.\n\nCon mắt của nàng nhìn khuôn mặt bình tĩnh của Hàn Lập hồi lâu, cuối cùng đôi mắt lộ nét cười nhận lấy. Nét mặt Hàn Lập không thấy chút khác thường nào, nhưng trong lòng lại cười khổ không thôi.\n\nNếu không phải trước mặt là một tồn tại đã trên Hợp Thể trung kỳ, Phong Lôi Sí lại sớm được luyện hóa đến độ tùy tâm, dù đối phương cưỡng chế giữ tạm, hắn cũng có sáu bảy phần nắm chắc có thể kích phát thần thông không gian của bảo vật, nháy mắt gọi về thì hắn quyết sẽ không giao trọng bảo này cho đối phương.\n\nThiếu nữ một tay cầm Phong Lôi sí, cẩn thận xem kỹ, một lát sau, trên mặt liền hiện ra biểu tình cực kỳ cổ quái.\n\nTay nàng chỉ một cái, Vũ sí trong tay đã bay ra ngoài.\n\nLúc này trả Phong Lôi sí lại cho Hàn Lập.\n\nTrong lòng Hàn Lập thả lỏng, hai tay không hề động, nhưng bạch quang Phong Lôi sí chợt lóe rồi biến mất giữa hư không.\n\nSau đó một khắc, chúng lại không chút tiếng động mà hiện ra sau lưng Hàn Lập lần nữa.\n\nThấy một màn như vậy, thiếu nữ vẫn im lặng, trì hoãn một chút rồi nói: “Thật không ngờ, bảo vật linh vũ này của ngươi chẳng những có chân thánh Côn Bằng, lại còn dung nhập vào một cọng Phượng yêu. Ta đại khái đã hiểu được là chuyện gì xảy ra. Có điều vẫn muốn nghe một chút, cọng lông của Côn Bằng này ngươi làm sao lấy được?”\n\nHàn Lập nghe vậy có chút bất ngờ. Nhưng chuyện này ngược lại cũng chẳng có gì để giấu diếm, lúc này kể sơ qua về chuyện ở nhân giới thấy đại chiến cách giới giữa Côn Bằng và La Côn.\n\nThiếu nữ sau khi nghe xong, lại trầm ngâm. Một lúc lâu sau, mới dùng ánh mắt đánh giá Hàn Lập một l"
+     },
+     {
+      "seq": 1358,
+      "text": "iểu tỳ lập tức đối cái khác. “ Thị nữ có chút bất an, giải thích.”\n\n“Không cần, viên này được rồi. “ Thiếu nữ quét mắt nhìn đáo hoa sen đỏ, vẻ mặc khôi phục lại như bình thường. Lúc này, hoa văn màu lục bên ngoài hoa sen bắt đầu vặn vẹo to hơn, cả đóa hoa sen đều bắt đầu bành trướng...\n\nHai ngày sau, trên bầu trời của ngọc đài.\n\nMột con thanh điểu hóa thành một đạo tàn ảnh bay lúc lên lúc xuống trên không trung, bên ngoài thân thể hiện ra một đạo ánh sáng màu vàng và màu xanh, đột nhiên thân hình của nó dừng lại ở chỗ cũ, không động đậy, song trảo tóm mạnh một cái vào hư không.\n\nMười móng vuốt màu trắng bắn ra, vẽ một đạo bạch ngân nhàn nhạt trong không trung, hơn nữa chỉ vừa lóe lên là biến mất không thấy đâu.\n\nHai cánh bỗng nhiên vỗ về phía trước, ánh sáng mờ cuộn cuộn vòng một vòng về phía trước, hóa thành phong nhận to cỡ bàn tay, dày đặc trong phạm vi hơn trăm trượng, bao bọc toàn bộ mọi thứ vào trong.\n\nMột tiếng “ầm” vang lên, thanh điểu há to miệng, không ngờ lại phun ra từng quả lôi cầu màu vàng, khiến chỗ ở trước mặt hóa thành một mảng lôi quang.\n\nSau một tiếng rít bén nhọn, hai cánh của thanh điểu vỗ một cái, đột nhiên biến mất trong một cỗ cuồng phong.\n\nMột khắc sau, trong cuồng phong ở trên không trung, thân hình của thanh điểu lại một lần nữa hiện ra, nhưng trong luồng sáng xanh, thân hình của thanh điểu phồng lên, nháy mắt đã to cỡ hơn một trượng, rồi lại hóa thành một vật không lồ to hơn trăm trượng, dưới một cái vỗ cánh, bao phủ toàn bộ ngọc đài ở phía dưới.\n\nMà trên ngọc đài có ba người đang dứng, nhìn lên thân hình khổng lồ của thanh điểu trên không trung, sắc mặt có chút thay đổi.\n\n“Đại trưởng lão, ngài cho hắn phục dụng viên xá lợi tàn tổn của đại trưởng lão đời thứ chín ư. “ Khi sắc mặt của Kim Duyệt đang âm tình bất định thì bên cạnh truyền tới giọng nói khó tin của lão già râu đỏ.\n\n“Sao vậy, Tư trưởng lão hoài nghi ta cho tên dị tộc nhân này phục dụng linh đan diệu dược gì khác ư. “ Thiếu nữ sắc mặt trầm xuống, lạnh lùng trả lời.\n\n“Tư mỗ sao dám nghĩ vậy. Chỉ là người này nắm bắt thuật ảo hóa biến thân nhanh như vậy, hơn nữ còn biển ảo ra bằng điểu chân thân, e rằng cấp bậc linh soái cũng chẳng qua là như vậy mà thôi. Có thật là người xuất thân từ nhân tộc không vậy. “ Lão già có chút hoài nghi.\n\n“Ngươi tự mình giúp hắn dung hợp Côn Bằng chân huyết, người này có"
+     }
+    ]
+   },
+   {
+    "ro": 1366,
+    "seq_db": 1366,
+    "tim_trong_seq": [
+     1366,
+     1371
+    ],
+    "mo_ta": "Có hai cánh sau lưng, lúc biến thân hóa thanh bạch điện; mắt lam linh mục",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "có hai cánh sau lưng",
+      "aspect": "than",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "lúc biến thân: hóa thành bạch điện",
+      "aspect": "than",
+      "kind": "temp"
+     },
+     {
+      "ord": 2,
+      "text": "mắt lam linh mục",
+      "aspect": "mat2",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1366,
+      "text": "nói không chừng còn có thể tìm được đầu mối nào đó”, thanh niên trong mắt hàn quang lóe lên, không cam lòng nói.\n\nHắc giáp đại hán sau khi do dự một chút, thì đồng ý. Ánh mắt Hàn Lập lóe lên, lắc đầu nói:\n\n“Tu vi của tại hạ thấp, lần này có thể giữ được tánh mạng, cho dù là may mắn nhưng cũng không dám nghĩ sẽ tiếp tục truy cứu việc này. Tại đây ta đành cáo từ hai vị tiền bối.”\n\nVừa nghe Hàn Lập nói lời này, đại hán và thanh niên cùng khẽ giật mình, không khỏi liếc mắt nhìn nhau.\n\n“Hàn huynh đệ, Ngư lão tặc trêu chọc chúng ta như thế, ngươi thật có thể nhịn được cơn tức này? Ta xem Hàn huynh đệ có một thân thần thông Lôi Điện không phải chuyện đùa, điều này chứng tỏ cũng là người có lai lịch lớn. Cho dù lão tặc này tu vi hơn xa chúng ta, nhưng hắn lúc trước thi pháp lấy ra tinh hồn của Lôi thú, rõ ràng đã nguyên khí đại thương. Nếu chúng ta liên thủ với nhau, thì hắn không quá đáng sợ. Còn nếu thật sự không được, thì ba người chúng ta cũng có thể đi tìm mấy vị trưởng lão để nói rõ. mặc dù tu vi của hắn mạnh, nhưng chẳng lẽ còn dám chống đối được với trưởng lão trong tộc?” Thanh niên nghiến răng nghiến lợi khuyên bảo.\n\n“Trưởng lão trong tộc… không cần phải kinh động tới bọn họ. Việc này chúng ta tự mình xử lý là được rồi. “ Hắc giáp đại hán sắc mặt biến đổi, nói như vậy.\n\n“Quên đi. Tại hạ tại Thánh thành còn có chuyện quan trọng khác, lần này cũng là thuận thế làm. Giờ sự tình đã xảy ra biến hóa khác, thì sẽ không quá để tâm tới việc này. Hai vị tiền bối, vãn bối xin cáo từ. “ Hàn Lập bình tĩnh lắc đầu nói, ôm quyền chào hai người, hai cánh sau lưng khẽ vỗ, người bỗng nhiên đằng không bay lên, hóa thành một đoàn thanh quang đã bay xa.\n\n“Không biết điều. Chỉ cần có thể tìm được Ngư lão tặc, hai người chúng ta liên thủ cũng đủ để ứng phó rồi.”\n\nÂm nhu thanh niên nhìn phía Hàn Lập đã độn quang đi xa, gương mặt âm trầm xuống, quay đầu nhìn đại hán nói.\n\n“Hắc hắc, chỉ là một gã nhất danh phi linh, thêm hắn cũng không thừa, vắng hắn cũng không thiếu. nhưng Ngư lão tặc dám làm ra chuyện tình này, chỉ sợ còn lưu lại hậu chước ở phía sau, cơ hội của chúng ta cũng không quá lớn. “ Hắc giáp đại hán có chút lo lắng nói.\n\n“Không đích thân tra xét một phen, thì làm thế sao biết được không có cách nào ngăn chặn lão tặc. “ Âm nhu thanh niên nghe vậy liền lắc đầu phản đối.\n\n“Nói thế, cũng có chút đạo lý. Chúng ta đi thôi. “ Hắc giáp đại"
+     },
+     {
+      "seq": 1367,
+      "text": "hạch trưởng lão, ngài cũng ra tay mở ấn đi chứ. “ Thiếu nữ làm phép xong, quay đầu về phía nam tử mặc áo đen nói.\n\n“Việc này liên quan đến sự tồn vong của bản tộc, ta sẽ ráng hết sức. “ Người mặc áo đen mỉm cười nói, đôi cánh phía sau bắn ra một đường ánh sáng đen như thế, cũng hướng một chiếc lông bắn vào phía trong quyển trục. Về phần lão xích tu và mỹ phụ, không đợi thiếu nữ nói gì, đã làm ra động tác có một không hai. Một lúc đã hút vào quyển trục, bốn tên Thiên Bằng trưởng tộc linh vũ, cuối cùng trong không trung đã hiện lên sự biến hoá.\n\nDưới tia chớp toàn một màu đỏ, nó liền bành trướng lên mấy lần, đồng thời đôi mắt nhắm chặt của đầu quỷ ở hai bên dần dần mở ra, lộ ra con ngươi đỏ tươi như máu, hai miệng buông lỏng ra, quyển trục vốn bị khoá chặt cuối cùng đã được mở ra.\n\nÁnh sáng đỏ trong quyển trục chớp động, rồi vô vàn những kí hiệu không giống nhau cũng quay cuồng không yên.\n\nTrong mắt Hàn Lập chợt loé lên một tia màu lam, đem nội dung quyển trục này đọc không bỏ sót một từ.\n\nTại những ô đỏ rõ ràng là toàn những chữ nhỏ san sát nhau, quá nửa đều là những cái tên người. Phía trên đỉnh quyển trục, lại dùng văn tự của Phi Linh tộc viết “Thiên Bằng chi thệ” bốn chữ vàng lớn.\n\nPhía dưới thì viết ra một cách có sắp xếp nội dung của thệ ước bằng chữ màu trắng bạc, nội dung đều độc nhất vô nhị như quyển Thiên Bằng tộc điển tịch. Nhìn xuống dưới mới là một loạt những cái tên tên người viết bằng màu xanh đen. Hàn Lập hướng về phía trên quyển trục mà cẩn thận đọc lướt qua.\n\nKết quả tiếp đến những rặng mây hồng, thì đột nhiên có một âm thanh rõ ràng, kéo dài từ quyển trục phát ra, lập tức sau đó những đám mây sáng quay cuồng một trận, từ bức hình trong quyển trục bay ra một con đại ngạ hư ảnh màu xanh, lúc bay ra chỉ có không hơn một thước, nhưng ngay lập tức toàn thân linh quang lớn dần ra, chớp mắt đã biến cao lớn như quả núi, bao trùm cả một nửa của đại điện, khiến cho đám người của Hàn Lập đều bị che khuất ở dưới.\n\nHàn Lập và cả đám người Bạch Bích đều kinh ngạc, Kim Duyệt chờ mấy vị trưởng lão mà bất động thanh sắc, như thể không phải lần đầu nhìn thấy cảnh tượng kinh người này.\n\n“Lùi lại”\n\nKim Duyệt một tay xuất chiêu, trong tay hiện ra một chiếc gương đồng chói sáng, hình ảnh con chim đối diện chỉ là một thoáng nhỏ.\n\nLập tức hư ảnh đó vang lên một âm thanh nhỏ, toàn thân liền vỡ vụn, cuối cùng hoá thành một đám khói xanh nhập lại vào quyển trục.\n\n“Ngươi dùng tinh huyết của chính mình, viết tên lên phía trước đi. Nhất định phải dùng tên thật của mình, nếu không thệ ước có phản lại, cũng không ai có thể cứu được ngươi. “ Kim Duyệt thu lại gương đồng, quay lại nói với Hàn Lập. Hàn Lập rùng mình, hoá"
+     },
+     {
+      "seq": 1371,
+      "text": " dáng.\n\nDần dần lôi điện hộ thân xung quanh bạch điểu do Lôi Lan biến thành từ màu ngân bạch chuyển dần sang màu tím nhạt.\n\nXem ra tử quang này có rất nhiều lai lịch.\n\nHồng Sa ngoài ý muốn bị áp chế dần dần rơi vào thế hạ phong, trong lòng cực kỳ kinh sợ.\n\nMặc dù nàng hiển nhiên không biết đối phương dùng thủ đoạn gì, nhưng đoán chắc phải có gì đó ám muội, bằng không lấy tu vi mà nói, đối phương không thể là đối thủ của nàng được.\n\nĐúng lúc này, bên tai nàng truyền tới âm thanh của một nam tử. Thanh âm tuy không lớn nhưng nữ tử này nghe được thì trong lòng nhộn lên một phen. Lúc này nàng cuối cùng cũng không chần chờ nữa, hai cánh khẽ buông xuống, chuẩn bị dùng sát chiêu thí luyện của mình. Trên đỉnh đầu hỏa ô xuất hiện một chiếc linh vũ dài bắn vụt ra.\n\nKhúc khích vài tiếng, linh vũ chợt biến ảo thành một hỏa điểu độc nhất vô nhị. Tiếp đó hỏa điểu há mồm, một khối hỏa cầu lập tức phun ra, tiến thẳng vào giữa quầng lửa to lớn.\n\nCục diện ngay lập tức có chút thay đổi. Vừa mới chiếm được chút thượng phong, đột nhiên lại bị hỏa điểu lấy lại thế trận, bằng điểu lập tức nổi giận, phát ra một tiếng kêu dài.\n\nTheo đó những tử điện hình cung phát ra nhiều hơn, mạnh mẽ hơn, khiến cho không khí phụ cận vặn vẹo.\n\nHào quang dày đặc khiến cho hỏa điểu và bạch điểu trở nên mờ ảo trước mắt mọi người.\n\nThế nhưng lúc này đa phần đều có thể nhận ra bạch điểu đang mất dần ưu thế, rơi vào hạ phong ngày một nhanh, căn bản không trụ được bao lâu nữa. Thậm chí có thể bị trọng thương mà rơi xuống.\n\nĐúng lúc này, Hàn Lập vốn đang đứng bất động quan sát, đột nhiên hai cánh hiện ra, sau một tiếng sét, hóa thành một đạo thanh bạch điện biến mất tại chỗ.\n\nCơ hồ ngay lúc đó, tại một chỗ khác, một bóng đen đứng giữa mọi người cũng chợt lóe lên, không một tiếng động biến mất tại chỗ.\n\n“Bịch” một tiếng, một đạo kiếm quang màu vàng dài hơn mười trượng từ trong hư không thoáng hiện, hướng lôi điện hình cung trảm xuống.\n\nKiếm quang chưa tiếp cận mục tiêu thì đột nhiên một đạo bạch ngân hiện ra chặn lại, kèm theo một tiếng ông minh thê lương.\n\nHỏa diễm cùng với bạch ngân điện hồ phảng phất lập tức tiêu tán.\n\nGiữa chiến đoàn hỏa điểu cùng bạch ngân điểu chỉ cảm thấy kim quang chợt lóe lên, một cái gì đó sắc bén dị thường không chút khách khí trảm thẳng xuống đầu mấy người.\n\nHọ căn bản không thể ngăn cản.\n\nNhị điểu kinh hãi, bất chấp tất cả, đồng lo"
+     }
+    ]
+   },
+   {
+    "ro": 1385,
+    "seq_db": 1385,
+    "tim_trong_seq": [
+     1385,
+     1391
+    ],
+    "mo_ta": "có hai cánh sau lưng",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "có hai cánh sau lưng",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1385,
+      "text": "ngừng lại.\n\nThấy Hàn Lập dừng lại, đám người Lôi Lan cũng dừng theo, nhưng đều dùng ánh mắt nghi hoặc nhìn lại. Hàn Lập không nói một lời, chỉ là lam mang trong mắt chợt lóe nhìn về phía trước. Không chờ những người khác mở miệng hỏi gì, hắn đánh một chưởng về phía hư không trước mặt.\n\nMột đạo kim quang từ tay phát ra, trực tiếp chem. Về chỗ sâu trong hạp cốc.\n\nSau nhiều tiếng ầm ầm, trong bóng đêm chợt lóe kim quang, đáy hạp cốc bị trảm thành hai, hiện ra một vết nứt thật dài.\n\nMột tiếng quái khiếu từ dưới lòng đất truyền ra, lập tức vô số hắc khí từ trong băng tuôn ra, trong nháy mắt ngưng tụ thành một hắc sắc vụ cầu đường kính mười trượng. “Băng sát yêu vương, là băng sát yêu vương! Nơi đây dĩ nhiên có loại yêu vật này. “ Bạch Bích có chút thất thanh la lên, nhị nữ Lôi Lan và Tần Hiểu nghe vậy thì cũng lập tức cả kinh.\n\nĐúng lúc này, cự đại vụ cầu xoay tròn trong hư không, vô số băng vụn từ dưới đất bay lên, đem phương viên xung quanh vây chặt, hắc quang đại phóng!\n\nMột hắc sắc băng phượng hơn hai mươi trượng hiện ra, toàn thân trong suốt tối đen, hai mắt chớp động hắc mang quỷ dị, gắt gao nhìn chằm chằm Hàn Lập.\n\nKhông, chính xác là nhìn tiểu thú ở đầu vai Hàn Lập, bộ dáng như gặp sinh tử đại địch.\n\nBáo lân thú thấy vậy, trong miệng gầm nhẹ không thôi, nhưng trong cặp mắt xanh biếc lại hiện lên lửa nóng, muốn thử sức. Hàn Lập nhíu mày, trầm ngâm một chút.\n\nHắn đột nhiên giơ tay ôm lấy tiểu thú, rồi dưới ánh mắt kinh ngạc của mọi người, hắn dùng sức ném tiểu thú lên cao.\n\nTiếp theo hai cánh sau lưng Hàn Lập vỗ lên, hóa thành một đạo thanh bạch điện hồ, biến mất không thấy.\n\nTiếp theo trên đỉnh đầu băng phượng hiện lên tiếng xé gió, Hàn Lập quỷ dị hiện ra. Nhưng vai khẽ động, liên tiếp tàn ảnh hạ xuống thân hình khổng lồ của băng phượng. Băng phượng đầu tiên là ngẩn ngơ, nhưng lập tức phát cuồng.\n\nNó nổi giận kêu to một tiếng, một đôi cự trảo đen thui xuất ra, lập tức đánh vào thân hình Hàn Lập.\n\nNhưng Hàn Lập coi như không nhìn thấy cự trảo, hai cánh hơi đập, hai hắc bạch quyền ảnh hiện ra, trực tiếp nghênh đón. Tiếng “phanh phanh” phát ra liên miên không dứt, hắc bạch quang mang chạm vào cự trảo thì hiện ra một màn quỷ dị!\n\nSau khi hai cự trảo va chạm, liền phát ra tiếng vỡ giòn tan như đồ sứ bị nghiền nát, tiếp theo liền vỡ vụn, biến mất.\n\nHắc sắc băng phư"
+     }
+    ]
+   },
+   {
+    "ro": 1399,
+    "seq_db": 1399,
+    "tim_trong_seq": [
+     1399,
+     1405
+    ],
+    "mo_ta": "mặc thanh sắc trường bào, khuôn mặt còn trẻ, có đôi cánh sau lưng",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "mặc thanh sắc trường bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "khuôn mặt còn trẻ",
+      "aspect": "mat",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "có đôi cánh sau lưng",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1398,
+      "text": "có chút khó giải quyết. Ta nghĩ thế này, từ bây giờ đến lúc diễn ra đại sự còn mấy năm thời gian, hai năm đầu để hắn theo Mộc tiên tử học khu lôi chi đạo, hai năm sau lại làm môn hạ của Lam đạo hữu. Hai năm cuối cùng sẽ để Hàn đạo hữu tự mình lĩnh ngộ. Hai vị thấy được chứ!”\n\nLục Túc không chút cảm tình nói, nghe Lục Túc nói thế, mỹ phụ cùng Mộc Thanh đều giật mình.\n\n“Ha ha, Lục Túc huynh đề nghị rất tốt, ta xem hai vị đạo hữu không nên cãi nhau nữ, cứ làm như thế là được. “ Một gã huyết bào nhân xoa tay nói.\n\n“Nếu Lục Túc đạo hữu và Địa Huyết cũng cảm thấy cách này tốt thì lão thân không có ý kiến gì. “ Mỹ phụ tóc bạc trầm ngâm một chút rồi chậm rãi gật đầu đồng ý, nhưng Mộc Thanh thì lại không nói gì.\n\n“Như thế nào, Mộc tiên tử cảm thấy cách này không được sao?” Ánh mắt Lục Túc trong áo choàng lạnh lẽo, trầm giọng hỏi. “Đương nhiên không phải, cứ y như lời ba vị. “ Mộc Thanh rùng mình, sau một hồi lâu thì miễn cưỡng cười nói.\n\n“Tốt, tất cả chỉ là chuyện nhỏ, mưu đồ đại sự mới chuyện lớn. Hàn đạo hữu, cho ngươi thời gian sáu năm, nếu trong sáu năm có thể luyện thành công khu lôi chi đạo mà ta truyền thụ, phát ra uy lực chính thức của Ích Tà Thần Lôi thì ta sẽ mang ngươi đến một nơi thần bí, nơi đó có rất nhiều thứ tốt chờ ngươi. Nhưng nếu ngược lại, ngươi trong vòng sáu năm không thể nắm giữ được uy lực chính thức của thần lôi thì đến lúc đó…. hắc hắc. “ Một gã huyết bào nhân cười, nhìn Hàn Lập uy hiếp nói. Mặc dù hắn chưa nói xong, nhưng ý tứ trong đó thì ai cũng hiểu được. Hàn Lập sau khi nghe xong thì sắc mặt có chút khó coi.\n\n“Hàn đạo hữu cứ việc yên tâm, ngươi còn trẻ mà đã có thần thông như vậy, nghĩ rằng thiên phú phải hơn người, sáu năm tu thành thần lôi pháp môn thì tuyệt không thành vấn đề. Nhưng vì phòng ngừa đạo hữu có tâm tư gì khác, ta sẽ hạ chút cấm chế nhỏ trên người đạo hữu. “ Mỹ phụ tóc bạc nói, đột nhiên khoát tay, một đạo hôi ti không chút dấu hiệu bắn nhanh ra, sau khi chợt lóe thì đã tới ngay trước người Hàn Lập.\n\nSắc mặt Hàn Lập đại biến, thân hình dưới tiềm thức muốn tránh, nhưng không gian gần đó lại ba động, tiếp theo đầu vai bị một cổ cự lực vô hình đè xuống. Thân hình hắn ngưng trệ, không thể động đậy.\n\nHàn Lập nhíu mày, tâm niệm xoay chuyển nhanh như điện, không hề điều động thần lực g"
+     },
+     {
+      "seq": 1400,
+      "text": "ực kỳ lợi hại, không có ta tự mình mở ra thì ngươi không thể ra ngoài. “ Mộc Thanh thản nhiên nói, trong lời nói ẩn chứ sự tự tin. Hàn Lập giật mình, vẫn chưa nói gì, yên lặng đi theo nữ tử này vào một thông đạo khác.\n\nXuyên qua một đại hoa viên toàn kỳ hoa dị thảo, Hàn Lập bị đưa đến trước một hoàng sắc đại môn, không biết dùng kim loại gì luyện thành. Mộc Thanh bước về phía trước.\n\n“Đây là một tòa mật thất ta thường dùng, trước tiên để ngươi tạm thời ở lại tu luyện, bắt đầu từ ngày mai, cứ cách bảy ngày ta sẽ chỉ điểm khu lôi chi đạo cho ngươi một lần. Giờ ngọ bảy ngày sau, ngươi đến thính đường tìm ta là được. Được rồi, ngươi vào đi, ta đến một mật thất khác. Nơi đây ngoại trừ mấy nơi được ta bày cấm chế, thì những nơi còn lại ngươi được phép ra vào. “ Biểu hiện của Mộc Thanh cũng cực kỳ hào phóng. “Đa tạ tiền bối ưu ái!” Hàn Lập vội vàng cảm tạ vài câu, nhưng Mộc Thanh sau khi nói xong thì chỉ nhìn Hàn Lập một cái liền xoay người rời đi.\n\nThấy nữ tử này đã đi khuất, Hàn Lập mới thở dài một hơi, đẩy đại môn đi vào mật thất. Thời gian như thoi đưa, chớp mắt đã không biết trôi qua bao nhiêu năm tháng. Một ngày nọ, trong sương mù, trên một tiểu sơn bỗng xuất hiện dị triệu!\n\nVô số mấy đen tụ tập, tiếp theo là thanh sắc điện quang chớp động, một trận lôi minh từ không trung truyền ra, phảng phất như trong mây đen đang sinh ra một mãnh thú đáng sợ.\n\nĐột nhiên trên mặt đất tiểu sơn hiện ra hơn mười pháp trận màu đen, mặt ngoài chợt lóe hắc quang, nhất thời có hai người hiện ra.\n\nMột người vây trong hắc hà, vóc người thon thả, một người mặc thanh sắc trường bào, khuôn mặt còn trẻ.\n\nĐúng là hai người Mộc Thanh và Hàn Lập!\n\nTrong nháy mắt khi hai người xuất hiện, trên không trung vang lên tiếng nổ lớn, mây đen kịch liệt cuồn cuộn, thanh sắc điện hồ trong mây đen trở nên dày đặc, thanh thế cực kỳ kinh người. Mộc Thanh ngẩng đầu nhìn khoảng không, bình tĩnh nói:\n\n“Không nghĩ tới lại vừa đúng lúc như thế, thiên kiếp của ngươi đã tới. Nhưng ngươi có Ích Tà Thần Lôi, cộng thêm sự hiểu biết sơ bộ về khu lôi chi đạo, loại lôi kiếp trình độ này có thể dễ dàng ứng phó, nhân cơ hội này ma luyện thêm một phen, đối với ngươi cũng có lợi. “ Mộc Thanh nói xong thì quang mang pháp trận dưới chân chợt lóe, cả người bỗng biến mất. Trong khoảnh khắc, trên đỉnh núi chỉ còn lại một mình "
+     },
+     {
+      "seq": 1404,
+      "text": " rốt cục dời ánh mắt khỏi khôi lỗi, cười khổ nói.\n\n“Tiểu hữu cũng từng thấy qua khôi lỗi của tại hạ, biết lão phu vì sao muốn đạo hữu tới Huyết Diễm Cung, ngây ngốc trong thời gian dài như thế. Ta cũng không muốn tiểu hữu làm chuyện gì khác, chỉ cần tiểu hữu quán chú vào khôi giáp một chút Ích Tà Thần Lôi là được. Sau đó ta căn cứ vào biến hóa của thần lôi, tùy thời làm một trân cải biến. Trong quá trình đó không được có chút phân tâm, nếu không sẽ uổng phí tất cả công sức trước đó. “ Lời nói của Huyết lão quái chợt trở nên nghiêm trọng. “Vâng, vãn bối tất cả đều nghe theo tiền bối chỉ huy, chắc chắn sẽ làm người hết sức hài lòng!” Hàn Lập nói.\n\n“Tốt lắm, tiểu hữu yên tâm, lão phu sẽ không để ngươi không công, sau khi luyện chế xong khôi lỗi, ngoại trì phương pháp luyện chế Linh Thị lúc trước, lão phu sẽ cấp cho đạo hữu một số đồ vật khác. “ Huyết lão quái sau khi nghe xong thì dường như cực kỳ cao hứng, vui vẻ cười lớn nói.\n\nLập tức chỉ thấy huyết bào nhân bắt quyết, đồng thời trong miệng niệm chú.\n\nMột màn khó tin xuất hiện trước mắt.\n\nChỉ thấy đầu khôi lỗi phía dưới chợt động, sáu con mắt đỏ tươi đồng thời chớp động, hay tay cũng bắt quyết, nhất thời quanh thân phát ra vạn đạo tử mang.\n\nNơi tử mang đi qua, dung nham lập tức thối lui, trong nháy mắt kết thành một tử sắc kết giới thật lớn phía dưới.\n\nCơ hồ đồng thời lúc đó, bạch quang dưới chân huyết bào nhân chợt lóe, nguyên bản mặt thủy tinh cực kỳ kiên cố bỗng hư ảo rồi biến mất, thân hình hai người nhất thời rơi xuống.\n\nMặc dù Hàn Lập có chút ngoài ý muốn nhưng đôi cánh sau lưng run lên, tự ổn định thân hình. Mà Huyết lão quái thì thả ra huyết quang.\n\nThân hình Hàn Lập hạ xuống, nháy mắt đã đứng tại một chỗ cao trên đầu khôi lỗi. Con mắt đỏ của khôi lỗi chợt động, nhìn thẳng vào Hàn Lập.\n\nHàn khí sau lưng Hàn Lập nổi lên, thân hình ngưng trệ, phảng phất như bị một cổ cự lực vô hình vây lấy. Trong nháy mắt sắc mặt Hàn Lập đại biến, mồ hôi hột xuất đầy trên trán. Cũng may yêu mục chuyển qua chỗ khác, lập tức khôi phục vẻ bình thường. Lúc này Hàn Lập mới thở nhẹ một hơi, vuốt mồ hôi trên trán. Giờ phút này hắn mới hiểu được tại sao Huyết lão quái lại coi trọng khôi lỗi này như thế.\n\nNếu chỉ luận về thực lực của Tử Huyết khôi lỗi thì sợ rằng còn mạnh hơn cả Huyết lão quái, nếu không sẽ không thể tạ"
+     }
+    ]
+   },
+   {
+    "ro": 1406,
+    "seq_db": 1406,
+    "tim_trong_seq": [
+     1406,
+     1412
+    ],
+    "mo_ta": "thanh niên mặc thanh bào",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1405,
+      "text": "Chương 1411: Hai loại phù lục\n\nChuyện đem Ích Tà Thần Lôi quán chú vào Phù Trận so với được nói hoàn toàn khác nhau.\n\nLúc trước thì bảo dễ, lúc sau lại bảo phải phối hợp kỹ từng bước, rồi lại hao phí nhiều tâm thần, chẳng lẽ đây là lý do đối phương đối xử tốt với hắn.\n\nTrong lòng Hàn Lập không quá xác định, bất quá mặt vẫn không biến sắc, đáp ứng.\n\nThấy biểu hiện cung thuận của Hàn Lập, Huyết lão quái gật đầu hài lòng.\n\nThân hình Huyết lão quái hạ xuống, bay tới phía trước vài bước tới trước ngực khôi lỗi.\n\nTay áo phất một cái, một cái bình nhỏ màu đỏ nhạt bắn ra.\n\nHuyết lão quái khoát tay, mở nắp bình ra.\n\nNhất thời một đoàn chất lỏng màu tím bay ra, xoay đó lơ lửng trên không trung, linh quang thản nhiên chớp động.\n\nMà cả người Huyết lão quái lại bị huyết bào bao phủ, thần quang trong mắt ngưng trọng, pháp quyết trong tay biến ảo không ngừng, cực kỳ huyền ảo.\n\n“Hàn đạo hữu cần phải nhìn thật kỹ! Phù trận này có thể tạo ra nhiều chỗ thần diệu, lát nữa ta sẽ giảng giải kỹ hơn, có thể lĩnh ngộ được bao nhiêu thì phải xem ngộ tính của đạo hữu. Nếu lĩnh ngộ nhiều, phối hợp với phù trận của lão phu cũng dễ dàng hơn. “ Mọt thanh âm quái dị đột nhiên vang lên phía sau Hàn Lập.\n\nHàn Lập cả kinh, quay đầu lại mới phát hiện ở phía sau không biết từ khi nào xuất hiện một huyết bào nhân khác.\n\nĐối phương phảng phất đã đứng đó từ lâu, nhưng hắn lại không hề cảm nhận được.\n\n“Đa tạ tiền bối truyền thụ phù trận chi đạo, vãn bối nhất định dụng tâm lắng nghe, Hàn Lập ôm quyền cung kính nói.\n\nHuyết bào nhân khoát tay, bảo Hàn Lập tập trung chú ý cử động của một huyết bào nhân khác.\n\nChỉ thấy huyết bào nhân kia bắt quyết, hai tay vẽ vài cái lên không trung.\n\n“Phanh. “ Một khối tử dạ lập tức văng ra, hóa thành một ký hiệu cỡ nắm tay, bắn thật nhanh đến chiến giáp.\n\nLinh quang chợt lóe, ký hiệu chui vào trong chiến giáp không thấy bóng dáng, nhưng lập tức lại truyền đến từng t"
+     },
+     {
+      "seq": 1409,
+      "text": "i Địa, chiếm được vật kia làm khôi lỗi lần nữa tiến giai, bổn tọa mượn khôi lỗi chi khu tiến vào đại đạo cũng không phải là mộng tưởng nữa rồi. Hắc hắc, bảo vật trong ma phần, hiển nhiên sẽ không thể để hai nàng các ngươi độc chiếm. “ Một thanh âm nam tử xa lạ từ trong thân thể khôi lỗi truyền ra, làm rung chuyển cả kết giới. Mà hai gã huyết bào nhân thì lại lộ vẻ đã hiểu, thúc thủ mà đứng, một tiếng cũng không nói.\n\nMột chỗ sâu trong Uyên Canh, trong một hạp cốc hắc phong cuồng vũ, mỹ phụ tóc bạc phiêu phù giữa không trung, trong tay đang cầm một vật, ánh mắt thản nhiên quét xuống phía dưới. Bên dưới là kình phong, mơ hồ có thể thấy được vô số nhân ảnh dưới đó. Những nhân ảnh này cao mấy trượng, bên ngoài bao bọc bởi hắc sắc quái giáp, diện mạo mơ hồ. Mỹ phụ tóc bạc đánh giá nhân ảnh trong chốc lát rồi thu ánh mắt lại, nhìn vật trong tay, đây là một viên châu xanh biếc, không biết là loại bảo vật nào, toàn thân phát ra mộc linh khí vô cùng tinh thuần. Nhưng thần sắc mỹ phụ tóc bạc lại bất định, tựa hồ đang suy nghĩ cái gì đó.\n\nMà trong một tầng thần bí khác, có một tế đàn cao hơn trăm trượng, một viên hôi bạch nhãn cầu cực lớn đang phun ra vô số hôi ti, đem tất cả âm khí gần đó hút vào.\n\nLục Túc mặc một bộ áo choàng màu đen, đối với tất cả những việc này nhìn kỹ, chỉ là hai tay chắp sau lưng, thâm thúy nhìn trời cao, thân hình vẫn không nhúc nhích.\n\nThứ duy nhất lộ ra ngoài áo choàng là đôi tay, dĩ nhiên lại vô cùng thô to, mặt ngoài có phù văn màu xám trắng không đồng nhất. Mà bên kia, một đạo thanh hồng từ từ phi hành, trong độn quang là một thanh niên mặc thanh bào, đúng là Hàn Lập vừa rời khỏi Mộc Thanh không bao lâu. Bởi vì trên người mang ấn ký của bốn gã yêu vương, cho nên bất luận đi đến đâu cũng không có khả năng giấu diếm được bọn chúng, Hàn Lập muốn tìm một ỗ hẻo lánh hạ xuống.\n\nVề phần nhân cơ hội chạy trốn thì hắn cũng chỉ nghĩ mà thôi. Một ngày không giải quyết được ấn ký, tuyệt không thể chạy thoát.\n\nNhững yêu vương này cho hắn thời gian cũng không nhiều, nhưng trong vòng mấy năm này cũng đủ để hắn luyện hóa được nửa bình linh huyết của ngũ sắc khổng tước, vì thế tu thành biến thân chi thuật.\n\nNguyên bổn chân linh chi huyết nhập vào không phải là chuyện tùy ý là có thể, mà bản thân phải có huyết mạch đặc thù hoặc là có bí thuật đặc biệt gì đó trợ giúp.\n\nNhưng mười hai quyết trong Kinh Chập lạ"
+     }
+    ]
+   },
+   {
+    "ro": 1413,
+    "seq_db": 1413,
+    "tim_trong_seq": [
+     1413,
+     1418
+    ],
+    "mo_ta": "có hai cánh sau lưng khi thi triển",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "khi thi triển: có hai cánh sau lưng",
+      "aspect": "than",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": []
+   },
+   {
+    "ro": 1455,
+    "seq_db": 1455,
+    "tim_trong_seq": [
+     1455,
+     1460
+    ],
+    "mo_ta": "thanh bào",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1455,
+      "text": "h đã ra ngoài rồi sao?” Nguyên Dao tuy quan sát hết thảy nhưng lúc này cũng không tiếp tục che dấu sự quan tâm của mình, trục tiếp hỏi lão giả.\n\n“Dao nhi không cần lo lắng, thi pháp đã thành công. Hiện tại hẳn là hắn đã về tới Linh giới. Nếu như có duyên thì ngắn thì mấy trăm năm lâu là hơn ngàn năm hắn tất nhiên sẽ trở lại Minh Hà chi địa. Bản thân con sẽ còn cơ hội gặp lại. “ Lão giả họ Khương ha ha cười nói.\n\nXem ra ông ta cũng đã nhìn thấu một số điều nên trong lời nói có vài phần trêu chọc! Vẻ mặt Nguyên Dao hồng lên, không khỏi đưa mắt nhìn về không trung.\n\nChỉ thấy vết nứt màu đen kia đã gần khép lại như cũ, một lần nữa hóa thành một đạo bạch ngân, sau đó dần dần trở nên mơ hồ.\n\n“Sư muội, chúng ta trở về thôi. Khương tiền bối nói không sai, có duyên tất gặp lại. Đừng nhìn tu vị thần thông của sư muội hiện tại không bằng Hàn đạo hữu, có Khương tiền bối chỉ dẫn, tin tưởng sau trăm năm tu vị cảnh giới của sư muội nhất định không dưới hắn. “ Nghiên Lệ bước tới khẽ đặt tay lên vai Nguyên Dao, mỉm cười nói.\n\n“Hắc hắc, nha đầu kia nói không sai, cho dù Hàn tiểu tử không đơn giản chút nào nhưng lão phu tự mình ra tay trợ giúp Dao nhi thì việc tiến vào Luyện Hư kỳ là nắm chắc. Ngay cả việc giúp ngươi tiến vào cảnh giới Hợp Thể lão phu cũng có bốn thành nắm chắc. “ Khương lão giả tỏ ra vô cùng tự tin nói.\n\n“Để đền đáp đại ân của sư phụ, Dao nhi sẽ tận tâm tu luyện!” Nguyên Dao dù sao cũng không phải nữ tử yếu mềm, nghe vậy liền điều chỉnh tâm tình, quay về phía lão giả thi lễ.\n\nNgay tại lúc Hàn Lập được lão giả họ Khương phá toái hư không đưa ra khỏi Minh Hà chi địa thì cách hôi bạch sắc sơn mạch không biết bao nhiêu ngàn dặm, tại một phiến hoang nguyên mênh mông, Lục Túc, mỹ phụ đầu bạc, huyết bào nhân cùng với tử huyết khôi lỗi đang khổ sở chống đỡ một phiến trùng hải.\n\nVô luận là trên không hay dưới đất đều có một loại quái trùng giống như con rết nhưng trên lưng lại có một đôi cánh, phần đuôi có một cái móc câu – bọn chúng che kín đất trời vây công đám yêu vương này.\n\nQuái trùng này lớn độ ba bốn thước, vô cùng dỡ tợn, hung hãn không sợ chết.\n\nLúc này Lục Túc cũng đã hóa thân thành một hắc sắc cự trùng, trên người bắn ra vô số đạo hắc sắc tiêm mang xuyên thủng thân thể đám quái trùng xông tới.\n\nTử huyết khôi lỗi dưới sự thôi động của huyết bào nhân cũng nhanh chóng biến lớn đến nghìn lần, trên người kim hồ lượn lờ, sáu mắt không ngừng phóng ra huyết sắc quang trụ.\n\nMỹ phụ đầu bạc cũng đã mặc vào hắc sắc chiến giáp, không ngừng thôi động quái chùy trên "
+     }
+    ]
+   },
+   {
+    "ro": 1480,
+    "seq_db": 1480,
+    "tim_trong_seq": [
+     1480,
+     1485
+    ],
+    "mo_ta": "mặc thanh bào, mặt bình thường, hai mắt oánh quang",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "mặt bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "hai mắt oánh quang",
+      "aspect": "mat2",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1480,
+      "text": "ân đảo đã trở nên sâm nghiêm gấp mấy lần.\n\nChẳng những Hỏa Dương Tộc xà nhân trên đảo không hề rời đảo đi săn thú hay tìm kiếm tài liệu mà hơn mười vạn tộc nhân tất cả đều co cụm lại ở trong thổ thành. Mà mấy tòa đại hình cấm chế trong thành cũng không tiếc linh thạch mà đều mở ra.\n\nTường đất nguyên bản nhìn như không chịu nổi công kích nhất thời được ba tầng quầng sáng xích hoàng lục bao phủ trong đó. Mà trong thổ thành còn có mấy ngàn xà nhân tinh nhuệ và một đám võ trang hạng nặng thay phiên nhau tuần tra các nơi trong thành. Mà ở chỗ trung tâm thành, tất cả tế tự của Hỏa Dương Tộc đều tề tụ cùng nhau, dưới sự dẫn dắt của phụ nhân cùng thiếu nữ, cả đám đều kéo đến đại điện ngồi xuống nghỉ ngơi dưỡng sức.\n\nĐại điện này đồng dạng cũng được một tầng ngũ sắc quang hà bao phủ trong đó, tựa hồ có một sự huyền diệu khác mà nơi phát ra ngũ sắc quang hà rõ ràng là cái pháp khí hình nón ở giữa sân kia.\n\nVề phần đám xà nhân bình thường trong thổ thành đã được cao tầng trong tộc phân phó nên rất ít khi xuất môn, đại bộ phận đều ở trong nhà không ra. Dưới sự đề phòng như thế làm cho cả thổ thành bất giác sinh ra một cỗ sát khí kinh người.\n\nMột ngày, trong đại điện, phụ nhân, thiếu nữ cùng đám tế tự có liên quan đang ngồi tĩnh dưỡng thì bỗng nhiên có một âm thanh thản nhiên trực tiếp xuyên qua cấm chế vang vọng vào trong đại điện nói: “Hỏa đạo hữu, tại hạ đã luyện hóa xong đan dược mà xuất quan. Xin mở cấm chế cho Hàn mỗ tiến vào”.\n\nThanh âm đàm thoại này đúng là thanh âm của Hàn Lập.\n\nVừa nghe thấy thanh âm này, đám tế tự áo bào trắng ở đây đều xôn xao một trận, ngay cả phụ nhân vẻ mặt cũng lộ ra vẻ mừng rỡ.\n\nNếu nói nàng lúc trước không lo lắng việc Hàn Lập hủy ước thì tự nhiên là có chút giả dối nhưng lúc này nguy cơ diệt tộc đang như lửa sém lông mày, căn bản không có lựa chọn nào khác. Chỉ có thể đem đan dược cấp cho đối phương thì mới có thể mượn một cánh tay đắc lực. Nếu không, ngay cả một đường cơ hội cũng khôgn có.\n\nLúc này có vẻ như nàng đã thành công, Hàn Lập quả nhiên không phải hạng người xuất ngôn phản ngữ.\n\nPhụ nhân vui sướng một tay vừa lật chuyển, trong tay bỗng nhiên xuất hiện một cát ngọc bàn màu hồng, một tay nhắm ngọc bàn điểm chỉ vài cái. Ngũ sắc quang hà bảo vệ đại điện chợt lóe lên rồi nhất thời tách ra, để lộ ra một cái khe hở nhưng chỉ trong mấy cái hô hấp, quang hà lại chợt lóe lên rồi hợp lại như lúc ban đầu.\n\nMà trong một khắc công phu này, chỗ cửa điện chợt có ánh kim quang lóe lên, một đạo nhân ảnh quỷ dị đã hiện ra tại nơi đó và từ từ hướng vào trong điện không chút hoang mang tiêu sái đi đến.\n\nBóng người này mặc thanh bào, khuôn mặt bình thường nhưng hai mắt oánh quang lưu chuyển, đúng là Hàn Lập. Khí tức của hắn so với hơn mười ngày trước hoàn toàn bất đồng, hiển nhiên dược lực của Liệt Dương thần đan hoàn toàn bất phàm.\n\n“Đa tạ tiên sinh đã đến tương trợ, pháp lực của tiền bối đã được khôi phục”. Phụ nhân chủ động đứng dậy đón chào, nhiệt tình dị thường hỏi thăm.\n\nThiếu nữ Châu nhi kia mặc dù có chút khôgn tình nguyện nhưng cũng chỉ có thể chu miệng đồng dạng dứng dậy.\n\n“Liệt Dương đan tuy rằng bất phàm nhưng thương thế của ta cũng thật sự không tầm thường, mới chỉ khôi phục được bảy tám phần mà thôi. Bộ phận còn lại không phải chỉ dùng đan dược là có thể chữa khỏi. Bất quá nếu địch nhân của quý tộc không phải là quá mạnh mẽ mà nói thì tại hạ tự hỏi là còn có thể xuất ra một chút "
+     }
+    ]
+   },
+   {
+    "ro": 1491,
+    "seq_db": 1491,
+    "tim_trong_seq": [
+     1491,
+     1496
+    ],
+    "mo_ta": "thiếu niên hơn hai mươi tuổi",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thiếu niên hơn hai mươi tuổi",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1492,
+      "text": "Chương 1498: Nhị thú\n\nHơn hai tháng sau, tại một nơi trên mặt biển có một đạo thanh quang đang chậm rãi phi hành.\n\nBỗng nhiên từ dưới mặt biển có một đạo thanh quang đang chậm rãi phi hành.\n\nBỗng nhiên từ dưới mặt biển có một tiếng thú rống truyền lên, tùy theo từ mặt biển nổi lên một con sóng lớn cao hơn mười trượng, lướt theo cơn sóng đó là một con quái ngư một sừng cả người đen thui, cái mồm tràn đầy răng nanh của nó hung hăng nhằm thanh quang táp một cái, bộ dáng tính toán đem thanh quang nuốt vào trong bụng.\n\nThanh quang bỗng nhiên đại phóng rồi xoay quanh một cái, lấy tốc độ so với trước nhanh gấp mấy lần mà quỷ dị lướt ra xa xa biến mất rồi hiện ra cách đó vài chục trượng.\n\nQuái ngư cắn vào hư không nhưng lại lập tức vẫy đuôi một cái rồi liền chuyển hướng quay đầu đánh tới mà đúng lúc này, trong thanh quang có tiếng thanh minh nổi lên, hơn mười đạo thanh ti chợt lóe lên vây quanh quái ngư một vòng. Con hải thú thể tích không nhỏ này lập tức biến thành vô số mảnh vụn, một đám huyết nhục hỗn loạn nhanh chóng chìm xuống đáy biển đồng thời khí tức huyết tanh từ từ lan ra mặt biển xung quanh.\n\nhơn chục đạo thanh ti chợt lóe lên quay về mà thanh quang thì lại khôi phục lại như lúc ban đầu, độn tốc từ từ đi tới.\n\nTrong thanh quang là một gã thiếu niên hơn hai mươi tuổi đang thong dong đứng trên một thanh cự kiếm dài hơn chục trượng, biểu tình thản nhiên dị thường. Đây đúng là Hàn Lập đã quần thảo hải vực nơi đầu Hải thú kia thường lui tới mất hơn mười ngày.\n\nTuy thời gian tiến vào hải vực này không dài nhưng Hàn Lập đã cảm thấy việc tìm được đầu Hải thú trong truyền thuyết kia thực sự là một loại công việc tìm kim đáy bể.\n\nMấy ngày nay, hắn ngoại trừ việc chém giết mấy đầu quái ngư bình thường không biết tốt xấu kia thì đều khôgn có chút manh mối nào về con Hải thú kia.\n\nBất quá cũng may phiến hải vực này rất nhiều đảo lớn nhỏ khác nhau, nhỏ thì chừng một dặm, lớn thì hơn mười dặm cho nên Hàn lập không sợ tiêu hao linh lực, cứ cách một đoạn thời gian lại tùy tiện tìm một nơi yên ổn ngồi xuống đả tọa một hai ngày là pháp lực lại hồi phục như lúc ban "
+     }
+    ]
+   },
+   {
+    "ro": 1510,
+    "seq_db": 1510,
+    "tim_trong_seq": [
+     1510,
+     1516
+    ],
+    "mo_ta": "mặc thanh bào, trông rất trẻ",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "trông rất trẻ",
+      "aspect": "dang",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1511,
+      "text": "hẩu khí có chút tùy ý, giống như là bạn thân.\n\n“Truyền tống?”\n\nHàn Lập nhìn bốn tên nói chuyện, cũng nghe được vài chỗ mấu chốt. Ánh mắt sau khi đảo qua chiến thuyền thì đối với việc mấy người này quỷ dị xuất hiện cũng có vài phần sáng tỏ.\n\nTrên chiế thuyền lại có truyền tống pháp trận, đúng là khó tin.\n\nBất quá loại truyền tống này khẳng định khác xa truyền tống pháp trận bình thường, sợ rằng rất tốn kém.\n\nHơn nữa nghe khẩu khí mấy người này thì hóa ra còn có một đội khác được truyền tống tới, nhưng bởi vì một chiến thuyền đã bị hủy nên chỉ có mấy người bọn họ được truyền tới đây.\n\nVì một gã Hóa thần kỳ mà điều động nhiều tồn tại Luyện Hư kỳ như vậy, xem ra dị tộc nhân điều khiển khôi lỗi này thật sự là nhân vật cực kỳ quan trọng. Bất quá khi thấy chúng cũng nhận ra mình thì hắn có chút bất ngờ.\n\nTên Hợp thể kỳ ở Lục Quang thành kia vẫn muốn bắt hắn, không, đúng hơn là hai cái ngọc hạp mà hắn đang giữ trong vòng trữ vật. Xem ra vật trong ngọc hạp cũng không phải chuyện đùa, tên đầu to kia không quá mức thổi phồng. Mà thần sắc Hàn Lập vẫn không đổi, trong nháy mắt đã nghỉ sáng tỏ.\n\nLúc này, báo lân thú và đề hồn đã sớm ngưng việc đuổi giết pháp sĩ, không một tiếng động bay về cạnh Hàn Lập, sau đó mắt lộ hung quang nhìn chằm chằm bốn người. Chúng nó cũng biết rằng mấy người lại không giống với những tên vừa giết, không nên tùy tiện công kích.\n\nTên Xích Túc quái nhân đối diện nghe đồng bạn mình nói xong, ánh mắt chợt hiện vài cái, mở miệng tựa hồ muốn nói với Hàn Lập điều gì.\n\nNhưng lúc này, Hàn Lập đột nhiên phất tay áo về phía bốn người.\n\nTiếng xé gió phá không vang lên, hơn mười thanh ti một chút chia làm bốn, bắn thẳng về phía bốn người.\n\nĐộn tốc cực nhanh, có thể nói là chớp giật, chi chợt lóe lên đã tới trước bốn người.\n\nCả bốn tên Luyện Hư kỳ đều nhất thời đại kinh.\n\nPhải biết rằng, lúc trước cảnh Hàn Lập dùng kiếm ti giết chết giáp sĩ cũng bị mấy người này nhìn thấy, nhưng khi đó tốc độ kiếm ti còn chưa bằng một thành hiện tại, căn bản không thể so sánh về tốc độ. Kết quả bốn người cả kinh, đều lựa chọn tránh né.\n\nXích Túc quái nhân thân hình thoáng một cái, tỏa ra một luồng khói trắng rồi biến mất khôgn thấy.\n\nLão ẩu tì hà quang trên người chợt lóe, huyễn hóa ra mấy cái hư ảnh giống y chang. Thanh ti chợt lóe xuyên "
+     },
+     {
+      "seq": 1514,
+      "text": "Chương 1520: Yêu cầu\n\nMột tòa thành thị thật lớn bị bao phủ bởi hoàng sắc quang lung tráo, bên ngoài có hơn trăm ngân sắc chiến thuyền đang huyền phù, chiếc nhỏ thì cỡ ngàn trượng, lớn thì vạn trượng.\n\nTrên chiếc thuyền to nhất có hơn mười tồn tại Luyện hư kỳ của Giác Xi tộc đang đứng tại một lầu các cao nhất, nhìn tình hình cự thành phía xa. Phía sau bọn họ là những nam nữ trẻ tuổi đang chỉ chỉ trỏ trỏ cự thành phía dưới, mà một nữ tử tuổi còn trẻ lại lộ ra vẻ trầm ngâm, tựa hồ đang tự định giá thứ gì đó.\n\nĐột nhiên lối vào lầu các chợt lóe linh quang, một đạo hồng quang bay vụt đến, sau khi xoay tròn thì bắn về phía nữ tử trẻ tuổi đó. nữ tử trẻ tuổi hơi nhíu đôi mi thanh tú, tay vỗ về phía hồng quang. Hồng quang hóa thành một đoàn hồng sắc quang diễm rơi xuống. Nữ tử nâng quang diễm lên, thần thức nhập vào trong. “Lại có chuyện như vậy, thật sự là một đám phế vật!” Sau một lúc lâu, đột nhiên sắc mặt nữ tử trầm xuống, lạnh như băng nói một câu. Những người khác vừa nghe lời ấy thì rùng mình, không tự chủ im lặng, hướng nữ tử nhìn lại: “Tôn giả đại nhân, xảy ra chuyện gì mà làm đại nhân tức giận như thế”. Một hán tử lưng gù cẩn thận hỏi.\n\n“Hừ, một đám thượng tộc cấp bảy, tám đi bắt Giáp Thiê"
+     }
+    ]
+   },
+   {
+    "ro": 1531,
+    "seq_db": 1531,
+    "tim_trong_seq": [
+     1531,
+     1537
+    ],
+    "mo_ta": "đang che mặt bằng hắc sa và huyễn hóa; ở đấu giá sắc mặt tái nhợt, áo đen",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "đang che mặt bằng hắc sa và huyễn hóa",
+      "aspect": "y",
+      "kind": "temp"
+     },
+     {
+      "ord": 1,
+      "text": "ở đấu giá: sắc mặt tái nhợt",
+      "aspect": "mat",
+      "kind": "temp"
+     },
+     {
+      "ord": 2,
+      "text": "ở đấu giá: áo đen",
+      "aspect": "y",
+      "kind": "temp"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1531,
+      "text": "ng biết dụng ý của đối phương, nào dám trả lời tên thật, chỉ có thể hàm hồ trả lời.\n\n“Được, tốt lắm! Ta là Đoạn Thiên Nhận Thạch Kiến Tộc, sau này nếu ngươi gặp phiền toái gì ở Thiên Vân thì cứ nói tên của ta ra.”\n\nCũng không biết lão quái vật này có thật sự tin lời Hàn Lập hay không, thân hình đột nhiên mơ hồ, nhưng lập tức khôi phục như lúc ban đầu. Nhưng Hàn Lập ở phía đối diện là thần sắc đại biến.\n\nHắn có thể cảm nhận rõ ràng, đầu vai của mình trong nháy mắt đã bị đối phương dùng tay vỗ một cái. Ngay khi hắn có linh mục thần thông thì cũng không tìm được dấu vết đối phương đã ra tay. Nhưng động tác thật sự là quá nhanh, căn bản không thể tránh kịp.\n\nMà từ bàn tay của đối phương truyền tới một đạo linh khí quỷ dị, sau khi lưu chuyển trên cánh tay một trận, mới tự động tản mát.\n\n“Tiền bối, đây là ý gì?”\n\nSắc mặt Hàn Lập có chút xanh mét.\n\nMới vừa rồi đại hán vỗ vài vai Hàn Lập, những dị tộc nhân ở đây có thể nhìn ra chỉ không quá mười người, trogn nháy mắt phần lớn những người tại đây, Hàn Lập tự nhiên hỏi quái nhân câu này làm cho ánh mắt cùng ngữ khí của họ có chút kỳ quái.\n\nThấy Hàn Lập biến sắc hỏi, ánh mắt quái nhân đảo qua người Hàn Lập, nhưng lại không chút tức giận cười hắc hắc nói:\n\n“Không có gì, lão phu thấy đạo hữu tựa hồ cũng tu luyện Luyện Thể Thuật nào đó, hơn nữa có chút thần diệu nên muốn cùng đạo hữu trao đổi một hai công pháp tâm đắc gì đó mà thôi.”\n\nHàn Lập bị quái nhân nhìn, chỉ cảm thấy trên mặt truyền đến cảm giác đau nhức, trong lòngkhỏi hoảng hốt.\n\nNgay cả khi hắn dùng hắc sa kết hợp với huyễn hóa chi thuật mà mình mới tham ngộ, ẩn diện mục, nhưng tu vi đối phương hơn mình quá xa, có giấu được hay không thì không nắm chắc.\n\nBất quá Hàn Lập hiển nhiên không tin đối phương chỉ muốn trao đổi công pháp, hơn nữa mới vừa rồi đối phương vỗ một chưởng, rốt cục là ý gì.\n\nSắc mặt Hàn Lập âm trầm, tâm niệm nhanh chóng xoay chuyển, nhất thời không thể nghĩ ra đối phương đột nhiên nhắm vào hắn là vì mục đích gì.\n\nHắn tuyệt đối lần đầu tiên nhìn thấy quái nhân này.\n\n“Tiểu tử kia, không cần nghĩ làm gì cho mệt, bây giờ ta đến Thuần Hương Các phía trước chờ ngươi, không nên có ý nghĩ bỏ trốn, một chưởng vừa rồi mặc dù vẫn không động tay động chân gì, nhưng đã lưu lại trong cơ thể ngươi ấn ký, đủ để ta quan sát ngươi vài canh giờ.”\n\nBên tai Hàn Lập truyền tới tiếng của quái nhân.\n\nTiếp theo đại hán không giải thích gì thêm, "
+     },
+     {
+      "seq": 1532,
+      "text": "Chương 1538: Cửu Hương linh tửu\n\nBan đầu Hàn Lập định sau khi dịch dung sẽ lặng lẽ đem một phần linh dược trong tay bán ra, thu lấy linh thạch. Nhưng hiện tại bởi vì vừa gặp lão quái vật kia cho nên không thể bán trước mắt nhiều người. Trong lòng hắn tự định giá, lập tức bỏ đi ý định này.\n\nHàn Lập bình tĩnh từ trong thiên điện đi ra, tới một đấu giá đại điện, sau đó sắc mặt âm trầm nhìn về phía đối diện.\n\nKhi vừa mới tới, hắn cũng không chú ý tới Thuần Hương Các gì đó, nhưng hiện tại cẩn thận nhìn thì quả thật thấy một chỗ như vậy.\n\nLầu các này cũng không quá lớn nhưng đấu giá đại điện lại đối diện lại cao đến ba tầng, trước cửa treo tấm biển vẽ rồng bay phượng múa.\n\nBất quá Hàn Lập chú ý tới chính là một toà lầu các không bắt mắt, hồi lâu vẫn không có khách vào. Đây chính là lầu các mà quái nhân Đoạn Thiên Nhận bảo đến!\n\nHàn Lập tự định giá, trong lòng không khỏi có chút chần chừ không quyết. Đấu giá hội còn phải một đoạn thời gian nữa mới bắt đầu, mà hắn cũng không biết lão quái Thạch Kiến Tộc này tìm hắn là có ý gì.\n\nĐột nhiên hắn phất tay áo, một khối hắc sắc tiểu sơn bay ra, đúng là Nguyên Từ Thần Quang, mặt hắn không chút thay đổi nhìn vật này, chân mày cau lại.\n\nMới vừa rồi mặc dù Đoạn Thiên Nhận cực lực che dấu nhưng nhờ linh mục thần thông nên hắn vẫn cảm ứng được đối phương vừa quét ánh mắt về phía tay áo hắn.\n\nKhông biết tại sao đối phương lại chú ý đến cánh tay này. Không biết có phải hắn có hứng thú với Nguyên Từ Sơn hay là...\n\nTâm Hàn Lập có chút trầm xuống.\n\nNghĩ đến cánh tay, Hàn Lập bỗng nhiên nhấc tay áo lên, sờ soạng bên trong một chút. Mặc dù hắn không cảm thấy điều dị thường nào khác, nhưng Huyền Thiên Chi Bảo biến thành quả thực đang bị phong ấn tại đó. Chẳng lẽ đối phương cảm ứng đ"
+     },
+     {
+      "seq": 1537,
+      "text": "g “ầm ầm” nặng nề vang lên, hoả dịch phảng phất như hoả phượng trọng sinh, hung hăng bốc cháy, biến thành một đoàn hoả cầu cỡ đầu người. Một cổ nhiệt hoả toả ra từ trên đài cao nhanh chóng lan ra.\n\nTrong lúc nhất thời, cả đại điện đều ở trong nhiệt độ cao, vài dị tộc nhân gần đài thậm chí phảng phất như bản thân đang trong dung nham biển lửa.\n\nThần thông của đám người trong điện rất lớn, hiển nhiên sẽ không bị chút nhiệt độ ấy mà ảnh hưởng nhưng không ít người lại biến sắc!\n\nLấy kiến thức của mọi người ở đây, hiển nhiên nhìn ra mới vừa rồi Tiêu Bố Y bất quá chỉ dùng một đoàn tinh thuần linh khí dụ luồng hoả lăng này mà thôi, hiện tại tuôn ra toàn bộ đều là uy lực của bản thân hoả dịch. Lưu Ly Thiên Hoả Dịch tỳ vết này mà lại có uy lực to lớn như thế thì thật sự đã nằm ngoài dự đoán của hơn phân nửa số người.\n\nNguyên bản đại điện yên tĩnh thì lại bắt đầu nổi lên tiếng bàn tán xì xầm, không ít người nhìn hoả dịch với ánh mắt nóng bỏng. Tiêu Bố Y biết mục đích của mình đã đạt, tay áo phất một cái tuỳ ý thu hoả cầu lại.\n\nMột phiến hà quang bay ra, nhiệt độ lập tức hạ xuống, lần nữa hiện ra hoả dịch, chợt loé liền chui vào trong miệng bình.\n\nTiêu Bố Y hư không đánh một trảo, miệng bình khép lại, rơi vào bàn tay hắn.\n\n“Đấu giá Lưu Ly Thiên Hoả Dịch bắt đầu!”\n\nTrung niên nam tử không hề chần chừ tuyên bố.\n\n“Ba ngàn vạn!”\n\nMột cái giá kinh người phát ra từ một góc đại điện, một chút đã đẩy giá lên rất cao.\n\nKhông ít người nguyên bổn đang nghĩ giá để mua không khỏi cả kinh nhìn lại.\n\nChỉ thấy người ra giá là một gã nam tử sắc mặt tái nhợt, mặc một bộ trường bào màu đen. Đúng là Hàn Lập!\n\nThấy kẻ hét giá là một dị tộc nhân không phải bản địa Vân thành, không ít người thầm nghĩ hay là từ bỏ ý định ra giá.\n\nMặc dù Lưu Ly Thiên Hoả Dịch tỳ vết vẫn trân quý nhưng giá cả lại cao như thế thì hiển nhiên có cảm giác cái được không bù nổi cái mất.\n\nMà Hàn Lập ngồi bất động tại chỗ, nhìn thần sắc có vẻ bình thường nhưng trong lòng đã có một tia hưng phấn.\n\nMặc dù hoả dịch này có tỳ vết, hiệu năng giảm đi nhưng vẫn là Lưu Ly Thiên Hoả Dịch, hơn phân nửa sẽ có hữu dụng với Thanh Nguyên Tử. Mà nếu bỏ qua cơ hội này thì sau này cơ bản sẽ không còn cơ hội có được Lưu Ly Thiên Hoả Dịch chánh phẩm, dù chỉ là hà tỳ phẩm thì hắn vẫn phải có được. Cho nên Hàn Lập không khách "
+     }
+    ]
+   },
+   {
+    "ro": 1544,
+    "seq_db": 1544,
+    "tim_trong_seq": [
+     1544,
+     1548
+    ],
+    "mo_ta": "thanh niên khuôn mặt bình thường, thanh bào",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "khuôn mặt bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1543,
+      "text": " Trúc này đối với Liệt mỗ phi thường trọng yếu, mong đạo hữu có thể thành toàn cho ta.”\n\nNam tử họ Liệt tựa hồ do dự một chút rồi lại báo giá mới, đồng thời đột nhiên hướng về phía đối phương khách khí dị thường nòi.\n\n“Liệt huynh nói lời này không đúng rồi. Tại hạ nguyện ra giá cả như thế thì Kim Lôi Trúc tự nhiên đối với mỗ đồng dạng rất quang trọng. Chỉ sợ vô pháp nhường cho. Ba triệu hai ngàn vạn.”\n\nNam tử phát giá đầu tiên cười nhẹ, một chút ý tứ buông tay cũng không có lại hô lên một tiếng ra giá.\n\n“Hảo, nếu Trần đạo hữu nói như thế, Liệt mỗ cũng không đoạt vật yêu thích của người khác. Kim Lôi Trúc cấp cho các hạ thôi.”\n\nNam tử cương cường này tựa hồ biết rõ thân phận của đối phương nên sau khi thấy đối phương ép hắn vào tình thế bắt buộc thì lập tức bỏ khỏi cạnh tranh nhưng trong lòng tự nhiên vẫn có chút buồn bực.\n\n“Hắc hắc, đa tạ Liệt huynh thành toàn.”\n\nVị nam tử họ Trần kia thanh âm có hơi chút đắc ý nhưng chợt có âm thanh khác phát ra.\n\n“Ba triệu hai trăm ngàn.”\n\nTừ một nơi trong đại điện truyền đến thanh âm ra giá. Thanh âm dễ nghe thanh thúy, đúng là thanh âm của một nữ tử.\n\nLần này, hơn phân nửa mọi người đều sửng sốt, không khỏi nhìn về phía nơi phát ra thanh âm. Người ra giá kia rõ ràng là nữ tử lúc trước mới mua được Đại U chiến xa. Bao gồm cà Hàn Lập ở bên trong, tất cả mọi người đều có chút run sợ.\n\nVừa rồi nàng này đã tiêu phí đại lượng linh thạch như thế mà hiện tại vẫn có thể chào giá trên trời như vậy. Cái này cũng không tránh khỏi rất khoa trương a.\n\nĐương nhiên, cái này cũng không phải nói là thân gia của nàng thật sự là hơn xa thánh tộc bình thường nhưng ở phương diện số lượng linh thạch thì hiện nay xác thực không phải là thánh tộc bình thường nào có thể sánh bằng.\n\n“Ba triệu bốn trăm ngàn.”\n\nNam tử họ Kinh thanh âm có chút âm trầm xuống.\n\n“Ba triệu năm trăm ngàn.”\n\nNữ tử che mặt cũng không hoảng không vội vẫn báo ra một cái giá mới.\n\nMà nam tử họ Kinh lại yên lặng, một lát sau mới dùng một thanh âm cực kỳ băng hàn lạnh lùng nói:\n\n“Ba triệu sáu trăm ngàn. Chỉ cần có người có người ra giá cao hơn một khối linh thạch Kính mỗ lập tức chắp tay nhường.”\n\nNhưng hắn vừa nói dứt, nữ tử che mặt liền cực kỳ bình tĩnh báo ra giá.\n\n“Ba triệu bảy trăm ngàn.”\n\nNghe được giá này, cả ba tầng đều vang lên một tiếng cười giận dữ của nam tử họ Kinh.\n\n“Hảo, tốt lắm! Nếu các hạ đối với Kim Lôi Trúc có tinh thần ăn cả ngã về không như thế thì hy vọng đạo hữu có thể rời kh"
+     },
+     {
+      "seq": 1544,
+      "text": "ực biến thành tinh ti này dưới sự thôi động của Hàn Lập thì bắt đầu hơi hạo động lên, đồng thời mặt ngoài những tinh ti này xuất hiện quang mang kỳ lạ, chợt ám chợt minh. Lúc này nếu có người có thể dùng ánh mắt nhìn thấu qua ngũ sắc quang mạc trên pháp trận kia thì có thể trực tiếp thấy rõ ràng. Tại trung tâm quang trận, đoàn Lưu Ly Thiên Hỏa Dịch kia đang quay tròn rất nhanh mà xung quanh nó có vô số ký hiệu lớn nhỏ không đồng nhất đang liều mạng nhằm hướng hỏa dịch mà chui vào, đồng thời lại có vô số ký hiệu khác từ trong hỏa dịch tuôn ra. Mười cái tinh ti vừa tiến vào đã làm cho đoàn hỏa dịch mặt ngoài xuất hiện hồng quang quay cuồng, phảng phất như nồi nước sôi tuôn trào.\n\nSau thời gian chừng bữa cơm, thần sắc Hàn Lập khẽ động, tựa hồ đã có kết quả gì đó nhưng sau khi do dự một chút thì mười ngón tay hắn run lên, mười sợi tinh ti đồng thời vỡ vụn ra. Tiếp theo, Hàn Lập đưa tay bấm pháp quyết, pháp trận liền phát ra thanh âm ông minh!\n\nNgũ sắc quang hà quay cuồng một trận rồi đoàn hỏa dịch thể tích nhỏ đi hơn so với trước kia rất nhiều từ trong quang trận phóng lên cao, bay ra khỏi quang mạc. Hàn Lập sắc mặt ngưng trọng, hướng về phía hỏa dịch này giơ tay điểm một cái.\n\nPhệ Linh hỏa điểu nguyên bản đang bay quanh đó, chớp động một cái rồi quỷ dị xuất hiện ngay bên cạnh hỏa dịch, đồng thời há miệng nuốt vào trong bụng. Hỏa điểu kêu lên một tiếng vui mừng rồi xoay người bay về chỗ Hàn Lập, tiếp theo liền hóa thành một đoàn hỏa cầu tiến vào trong thân thể Hàn Lập biến mất.\n\nHàn Lập hít một hơi sâu, một tay áo bào bỗng vung ra phía trước run lên. Nhất thời một mảnh thanh hà cuộn ran “phanh” một tiếng, nơi nào có thanh hà đi qua thì ngũ sắc quang mạc đều tán loạn để lộ ra quang trận bên trong. Hàn Lập mặt không biểu tình nhìn về hướng quang trận, bàn tay vung lên một cái. Sau vài tiếng “Vù vù”, mấy đạo linh mang từ trong quang trận bay ra, đến trước người Hàn Lập thì một lần nữa dừng lại biến thành vài cây trận kỳ. Tay áo Hàn Lập vung lên, những cây trận kỳ này hóa thành linh quang chớp động rồi biến mất không thấy. Xa xa quang trận đã vô thanh vô tức tiêu tán đi. Chỉ chốc lát công phu sau, chỗ cũ chỉ còn lại một đoàn hỏa dịch to cỡ nắm tay lẳng lặng huyền phù giữa không trung. Hàn Lập nhìn về hướng hỏa dịch vẫy một cái, một cái bìn"
+     },
+     {
+      "seq": 1549,
+      "text": "này khó có thể kịp thời chạy tới nơi thánh giai ma thú nọ ẩn thân.”\n\nHàn Lập đang đứng ở một bên thờ ơ lạnh nhạt thì bên tai đột nhiên có thanh âm của Tiêm Tiêm cấp bách truyền đến.\n\nHàn Lập bất động thanh sắc hướng nữ tử này thoáng nhìn một cái. Chỉ thấy nữ tử này đang nhìn hắn, trên mặt lộ ra vẻ lo âu.\n\n“Đạo hữu cũng đánh giá ta quá cao rồi. Ta chỉ là thượng tộc thất giai mà thôi, sao có thể ngăn cản được việc này.”\n\nHàn Lập quay đầu lại, mấp máy môi truyền âm nói.\n\n“Hàn Tiền bối cần dì dấu diếm ta, vãn bối mặc dù tu vi thấp nhưng tin tức tự hỏi coi như là linh thông. Tiền bối lúc trước cứu Vạn Cổ Tộc Giáp tiền bối đã từng lấy sức một người trong nháy mắt chém giết mấy tên tồn tại cùng giai. Thần thông to lớn sợ rằng hơn xa thượng tộc cửu giai bình thường.”\n\nTinh Tộc nữ tử cắn răng một cái, đột nhiên nói ra lời làm cho Hàn Lập cảm thấy ngoài ý muốn. Ánh mắt Hàn Lập ngưng trọng, im lặng trong chốc lát rồi lạnh nhạt truyền âm nói:\n\n“Nghĩ không ra, ngươi lại điều tra về ta rõ ràng nhưu thế. Ngay cả những chuyện này cũng biết được. Được rồi, coi như vì Thiên ngoại ma gia giáp mà ta sẽ giúp ngươi một lần.”\n\n“Đa tạ tiền bối!”\n\nTiêm Tiêm nghe vậy thì mừng rỡ.\n\nSau một khắc, Hàn Lập đột nhiên sắc mặt bình tĩnh mở miệng nói:\n\n“Thật sự chỉ có hai loại này thôi ư? Hàn mỗ cảm giác được còn một lựa chọn thứ ba thì tốt hơn một chút. Việt đạo hữu cùng chúng ta đã có ước hẹn trước nên sẽ không đi theo các ngươi.”\n\nVừa nói xong, Hàn Lập liền bước về phía trước, đi tới trước người Việt Tông. Vừa nghe Hàn Lập nói, đám người cung trang nữ tử cùng bạch diện thanh niên không khỏi hai mắt nhìn nhau mà Việt Tông thì lộ ra vẻ ngoài ý muốn.\n\nChỉ có lão giả họ Ngạn nọ đầu tiên là sửng sốt nhưng lại lập tức nhìn Hàn Lập trên dưới đánh giá một lần nữa, thần sắc có vài phần chần cờ.\n\n“Ngươi là người phương nào? Muốn chêt hay sao mà có ý định thay hắn cùng ta bàn luận.”\n\nDị tộc nhân tóc xanh nghe nói vậy thì đầu tiên là ngẩn ra nhưng rồi lập tức giận dữ trừng mắt nhìn Hàn Lập liếc mắt một cái, nanh nọc nói.\n\nTiếp theo hắn không đứ Hàn Lập nói thêm cái gì nẵ, đột nhiên tiến lên vung cánh tay tóm lấy Hàn Lập. Cũng không biết hắn tu luyện công pháp gì mà bàn tay vừa vươn ra đã biến ảo to như cái quạt, năm ngón tay chìa ra đem cả thân thể Hàn Lập chộp lấy. Giữa năm ngón tay có hoàng quang chớp động rồi một cỗ cự lực từ hư không hướng "
+     }
+    ]
+   },
+   {
+    "ro": 1578,
+    "seq_db": 1578,
+    "tim_trong_seq": [
+     1578,
+     1583
+    ],
+    "mo_ta": "thanh niên mặc thanh bào",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "thanh niên",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1578,
+      "text": "thử hiển nhiên cũng không hy vọng nhiều đối với lời nói của tên ma thú phía sau nên thản nhiên nói một câu.\n\nViệc này cũng khó trách! Nó mang theo đám trung giai cao ma thú, sau khi từ Ma Kim Sơn Mạch lao ra tuy đã một hơi đánh chết hơn phân nửa Linh giới nhân từ bên ngoài tiến vào và sử dụng pháp bàn điều tra mọi nơi để tìm Chi tiên kia nhưng cũng không có được manh mối hữu dụng gì.\n\nCăn cứ hơn mười lần pháp bàn phản ứng mà tìm nhưng vẫn chưa phát hiện ra bóng dáng của Chi tiên kia. Kể từ đó, tâm tư con ma thú này khó tránh khỏi nản lòng đối với hành động lần này. Nó thậm chí bắt đầu lo lắng, nếu lúc này đi sơn cốc mà không có thu hoạch gì thì nên đi theo phương hướng nào để tiếp tục đều tra nữa.\n\nVề phần đám cao giai ma thú đi theo phía sau bởi vì mấy ngày nay liên tiếp vồ hụt mà bộ dáng có chút uể oải. Đám Cự thử không yên lòng chạy đi nhưng không phát giác ra cách chúng nó hơn mười dặm phía trước có một đoàn huyết vụ mỏng, từ xa xa theo chúng. Mà ở trong huyết vụ có một bóng dáng thon thả như ẩn như hiện.\n\nHàn Lập cùng Tinh Tộc nữ tử sau khi ly khai chỗ ở của con Ma viên thì lộ trình tiếp theo thuận lợi dị thường. Trên đường đi không gặp phải phiền toái gì nên trong ngắn ngủi năm ngày đã một hơi đi được hơn phân nửa lộ trình, hôm nay đã đi tới nơi ngày trước đánh chết đám Nhân diện thứu kia.\n\nNhìn thấy đám sương mù này, cho dù hắn nôn nóng vội chạy đi thì cũng không thể đem độn tốc chậm lại, sau khi thoáng thương lượng vài câu thì liền cẩn thận bay vào trong đám sương mù. Trong độn quang, Hàn Lập không chút thay đổi nhưng trong mắt lam mang khẽ lấp loé đồng thời hai tay đều cầm lấy một cái linh thạch cực phẩm trong suốt mà không ngừng hấp thu linh khí tinh thuần.\n\nTuy rằng phải bay đi không thể hảo hảo ngồi xuống khôi phục pháp lực nhưng mấy ngày nay nhờ có đại lượng đan dược quý hiếm cùng với đỉnh giai linh thạch phụ trợ, pháp lực tổn thấy của hắn đã bù lại được hơn phân nửa. Bất quá việc gia trì Phạm Thánh Chân Ma pháp tướng thì kết quả lại cực kỳ bé nhỏ. Mặc dù vậy, Hàn Lập cũng thở dài nhẹ nhõm một hơi, nếu có gặp phải ma thú nào cường đại mà nói thì cuối cùng cũng có chút vốn liếng.\n\nNhưng khi thần niệm của hắn ngẫu nhiên đảo qua tay áo bào thì trong lòng lại có vài phần buồn bực. Đề Hồn thú này sau khi đột nhiên đại triển thần uy thì đến hiện tại vẫn đang hôn mê bất tỉnh.\n\nHắn phát hiện pháp lực, thể lực của nó đã khôi phục được hơn phân nửa,"
+     },
+     {
+      "seq": 1581,
+      "text": "uồn cuộn bay ra đem ma thú này cuốn vào trong đó.\n\nThân hình hoàng bào nhân đang rơi xuống trong nháy mắt dừng lại. Mà trong phút chốc dừng lại này, bàn tay năm ngón biến thành ánh vàng rực rỡ trong thời gian điện quang hoả thạch kẽ cắm vào trước ngực ma ưng.\n\nHoàng bào nhân sắc mặt vô huyết, tuy thần thức hắn vẫn đau nhức khó nhịn nhưng dù sao bản thân khôngp hải là tồn tại bình thường. Tại khoảng khắc sống chết trước mắt miễn cưỡng đè nén tạp niệm mà điều động một tia thần niệm. Kim sắc viên thuẫn phiên phù ở trướ người nhất thời loé lên, thể tích cuồng trướng, trong kim quang chớp động mặt ngoài hiện ra mười mấy cái ký hiện cổ quái lớn nhỏ không đồng nhất.\n\nUy năng của cái thuẫn này đã được kích phát đem thân hình triệt để chắn ở phía sau. Đối với ma thú này mà nói, cảm giác đau đầu giảm đi rất nhanh, chỉ cần có thể ngăn cản được một kích này thì sau đó tự nhiên có thể giữ được tính mệnh và phản kích lại.\n\nTuy nhiên ý niệm này mới vừa léo lên trong đầu ma ưng này thì kim quang chợt loé, bàn tay màu vàng đã chạm tới cái thuẫn. Tiếng nổ chói tai phát ra, trong kim mang chớp động, bàn tay màu vàng xuyên qua cái thuẫn sau đó lại loé lên cái nữa xuyên thủng ngực hoàng bào nhân, đem ma hạch từ trong cơ thể moi ra.\n\nSau đó trên cánh tay ngân quang chợt loé rồi một tầng ngân diễm đột nhiên cuồn cuộn toát ra. Trong nháy mắt đã đem thi thể ma ưng bao vào trong đó. Nguyên thần bên trong chỉ kịp rên lên một tiếng rồi hoá thành một làn khói xanh tiêu tán vô ảnh vô tung trong thiên địa. Lúc này thanh bạch điện quang vụt tắt, một gã thanh niên mặc thanh bào, phía sau lưng có một đôi cánh mặt ngoài không biểu tình hiện lên và chậm rãi thu tay lại. Trên bàn tay có cầm một khoả ma hạch mơ hồ phát ra ánh sáng màu đen.\n\nThanh niên này chính là Hàn Lập. Nguyên thần thanh phong đang nhằm hướng bên này chạy tới, trông thấy cảnh này thì nhất thời bị hù doạ tới hồn phi phách lạc, bên ngoài thân lục quang chợt loé muốn lập tứ cải biến phương hướng lần nữa đào tẩu nhưng tất cả cũng đã muộn!\n\nKhoé miệng Hàn Lập khẽ nhếch lên hiện ra vẻ châm chọc rồi một cánh tay khác run lên. Một cỗ quang hà màu xám từ cửa tay áo bay cuộn ra, chỉ chợt loé lên đã đem nguyên thần thanh phong không kịp chạy quấn vào trong đó. Sau đó Nguyên từ thân quang phát ra vạn đạo sáng mờ! Nguyên thần thanh phong kêu lên một tiếng rồi bị hôi sắc quang hà cứng rắn đè ép vỡ nát"
+     }
+    ]
+   },
+   {
+    "ro": 1615,
+    "seq_db": 1615,
+    "tim_trong_seq": [
+     1615,
+     1620
+    ],
+    "mo_ta": "mặc thanh bào",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "mặc thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1616,
+      "text": "n không trung.\n\nMột trận âm thanh bạo liệt kinh người phát ra, trảo mang và thanh ảnh cùng biến mất, bộ dáng ngang tài ngang sức. Ngay sau đó, một đoàn thanh quang hiện lên ở phía trên đỉnh đầu của hôi sắc quái thú, một cái đầu rắn thật lớn hiện ra giữa không trung dùng tốc độ như chớp giật nuốt lấy thân hình hôi sắc quái thú vào trong cổ họng, sau đó lại phóng tới hôi sắc quá thú còn lại, bộ dáng cũng muốn nuốt nốt vào bụng.\n\nĐúng lúc này, ám thú quỷ dị phóng tới, há miệng để lộ ra hàm răng sắc bén như lợi nhận cắn về phía cự mãng. Nếu thật sự bị cắn thì tin rằng cho dù là thân hình của Thanh Dạ mãng có to thì cũng bị cắn đứt làm hai nửa.\n\nNhưng sau khi Thanh Dạ mãng biến thân, động tác của nó cũng tuyệt không dưới ám thú, đầu đột nhiên co lại, tiếp theo không chút yếu thế mở to miệng trực tiếp nghênh đón đòn này của ám thú. Mà lúc này, nguyên bổn hôi sắc quái thú còn lại thân mình vừa chuyển, thân thể kéo dài ra bắn thẳng về phía cự mãng.\n\nTiếng nổ ầm ầm phát ra, trong lúc nhất thời bất phân thắng bại.\n\nNhưng chúng không biết, cách chúng hơn mười dặm, trong một thân cây lớn nhìn như bình thường lại có một cái huyệt động lớn, đường kính hai trượng. Trong không gian thần bí này có ba người đang khoanh chân ngồi nhìn chằm chằm vào một tấm gương. Gương này phát ra ngân quang chói mắt, mặt kính trong suốt, hiển thị ra hình ảnh vô cùng chân thật. Rõ ràng là cảnh đánh nhau giữa ám thú và Thanh Dạ mãng!\n\nTất cả cảnh tượng đều giống như thật, chỉ là bị thu nhỏ lại vô số lần mà thôi. Ba người này, một người mặc thanh bào, một người mặc áo choàng trắng, một người thì da thịt màu vàng. Đúng là ba người Hàn Lập, Liễu Thuý Nhi và Thạch Côn đã mất hơn nửa tháng mới tới đây được.\n\nSắc mặt ba người ngưng trọng nhìn vào gương không chớp mắt.\n\nGần nửa canh giờ sau, ám thú trong gương hoá thành hàng trăm hư ảnh, rốt cục cũng cắn chết Thanh Dạ mãng, nuốt nội đan của nó vào bụng, sau đó hết sức phấn khởi rời đi.\n\n“Thế nào? Hai vị đã tận mắt thấy ám thú, có cảm giác như thế nào?”\n\nMột tiếng than nhẹ từ miệng Liễu Thuý Nhi phát ra, nàng giơ tay đánh ra một đạo pháp quyết lên trên kính, nhất thời hình ảnh trong kính chợt loé liền biến mất.\n"
+     }
+    ]
+   },
+   {
+    "ro": 1628,
+    "seq_db": 1628,
+    "tim_trong_seq": [
+     1628,
+     1633
+    ],
+    "mo_ta": "tuổi còn rất trẻ, thanh bào, khuôn mặt bình thường",
+    "menh_de": [
+     {
+      "ord": 0,
+      "text": "tuổi còn rất trẻ",
+      "aspect": "dang",
+      "kind": "base"
+     },
+     {
+      "ord": 1,
+      "text": "thanh bào",
+      "aspect": "y",
+      "kind": "base"
+     },
+     {
+      "ord": 2,
+      "text": "khuôn mặt bình thường",
+      "aspect": "mat",
+      "kind": "base"
+     }
+    ],
+    "doan_nguon": [
+     {
+      "seq": 1627,
+      "text": "Chương 1633: Hung hiểm\n\nNghe Hàn Lập nói như vậy, Liễu Thuý Nhi nhíu mày một hồi lâu sau mới than nhẹ một tiếng đồng ý. Bất quá, hiện tại cách hai người Hải Vương Tộc cũng không quá xa, đương nhiên không thể ở lại chỗ này mà điều tức khôi phục lại lượng pháp lực tiêu hao lúc trước, nếu không vạn nhất hai người kia quay lại hoặc đưa tới mãnh thú và dị tộc gì khác thì ba người Hàn Lập sẽ gặp nguy hiểm. Vì thế, ba người lại phi hành về phía trước nửa ngày rốt cục thấy một ngọn núi xanh phía xa xa, linh khí bên trong cũng có chút nồng đậm. Vì cẩn thận, ba người hiển nhiên dùng thần niệm dò xét ngọn núi này một hồi.\n\nKết quả khiến ba người không khỏi vui mừng!\n\nNúi này mặc dù không cao nhưng bên trong núi lại có một đám tiểu thú tu vi tất cả đều rất thấp, cơ hồ không quá Trúc Cơ Kỳ. Kể từ đó, ba người hạ xuống thấp, tuỳ tiện giết sạch sẽ đám yêu thú yếu nhược, mà đám thú này căn bản ở trong các động quật trông có vẻ không tệ mấy, linh khí phi thường tốt liền sản sinh ra một ít dị vật nhưng đều bị Liễu Thuý Nhi dùng pháp thuật thuỷ thuộc tính tẩy rửa một phen liền trở nên vô cùng thanh linh."
+     },
+     {
+      "seq": 1629,
+      "text": ".\n\nThần sắc Hàn Lập lúc này mới buông lỏng vung tay lên. Ngũ sắc quang ti chợt loé, tiếp theo hắn lại lao xuống chỗ đàn Phệ Kim Trùng. Nhất thời Phệ Kim Trùng hoá thành hơn trăm đoá kim hoa hướng về phía này bắn đi. Sau mấy cái chớp động thì chúng nó đều chui vào tay áo không thấy bóng dáng.\n\nHàn Lập một tay chộp xuống, hắc sắc tiểu sơn cũng chợt thu nhỏ lại rồi bay vào trong tay áo, lúc này hắn mới thở ra một hơi. Thời gian từ lúc thả ra Phệ Kim Trùng đến lúc chúng nó một hơi cắn nuốt tất cả hung trùng và lập tức thu hồi bất quá chỉ là một khắc công phu. Cho nên ngay cả lần này thả ra một lượng không ít Phệ Kim Trùng nhưng hao tổn thần niệm cực nhỏ, chưa tạo thành nhiều ảnh hưởng đối với hắn.\n\nĐương nhiên trong lúc thả ra Phệ Kim Trùng trong lòng hắn cũng đã sớm có quyết định. Nếu không thể trong thời gian ngắn diệt sát được đám phi trùng kia thì tự nhiên không chút do dự đem chúng nó thu lại, tuyệt không để cho thần niệm hao tổn quá nhiều. Nếu không liền mất nhiều hơn được. Bất quá, tựa như đoán trước, Phệ Kim Trùng quả nhiên là lợi khí tốt nhất để đối phó với đám hung trùng này, trong nháy mắt liền diệt sát không còn một mảnh. Vận dụng bảo vật khác mà nói cũng không có nắm chắc có thể làm sạch sẽ lưu loát như thế.\n\nHàn Lập ngẩng đầu nhìn về phương hướng lưỡng chủng hung trùng đại chiến, sau khi liếc mắt một cái thì bên ngoài thân thanh quang chợt loé rồi hoá thành một đạo thanh hồng phá không mà đi. Sau mấy cái chớp động liền biến mất phía chân trời không thấy bóng dáng.\n\nCơ hồ đồng thời trong lúc đó, cách nơi xảy ra ngân triều hơn mười vạn dặm, một con cự trùng màu bạc hình thể to lớn hơn xa ngân trùng bình thường đột nhiên ngẩn đầu nhìn về hướng Hàn Lập liếc mắt một cái. Ở trên đầu ngân trùng rõ ràng có một khuôn mặt nam tử già nua. Hắn chau mày, trên mặt hiện ra một tia kinh nghi.\n\nGương mặt nam tử ngóng nhìn về hướng Hàn Lập trong chốc lát sau đó xoay chuyển ánh mắt hướng về ngân vân phía trước. Ở vài dặm phía trước, ngân sắc phi trùng rậm rạp tạo thành thuỷ triều đang cùng lục vân cuồn cuộn đan vào nhau, bộ dáng nhất thời vẫn không thể phân ra thắng bại.\n\nNhận diện trùng do dự trong chốc lát rồi cuối cùng vẫn phát ra một tiếng thét dài chói tai. Nhất thời ngân trùng phụ cận như nổi điên nhằm hướng phát ra thanh âm sắc bén nọ cuồn cuộn kéo tới. Trong nháy mắt lấy con trùng to lớn làm trung tâm mà ngưng tụ ra hình thể của một con ngân sắc cự trùng nhưng k"
+     },
+     {
+      "seq": 1630,
+      "text": "phương tám hướng kích bắn đi.\n\nSáu gã Hắc Nho Tộc sinh lòng liều mạng nên trong lúc nhất thời cùng hơn mười gã Giác Xi Tộc kia tranh đấu bất phân thắng bại. Bất quá, vô luận là Giác Xi Tộc hay là dị tộc nhân thấp bé trong lòng đều rất rõ ràng, loại tình hình này bất quá chỉ là phù dung sớm nở tối tàn mà thôi. Một khi pháp lực của mấy tên Hắc Nho Tộc kia tiêu hao hết thì đây chính là lúc mấy người bọn họ lập tức táng thân.\n\nNhưng đám dị tộc này, thậm chí là thanh niên một sừng đang bao vây bọn họ kia cũng không biết nơi đây ngoại trừ hai tộc bọn họ ra thì còn một bên thứ ba đang ẩn nấp cách đó mấy trăm dặm, trong một lầu các bị tàn phá và dùng một kiện bảo vật cổ quái mà quan sát chăm chú.\n\nBảo vật này là một kiện bạch sắc thuỷ tinh trong suốt nhưng mặt ngoài có hình ảnh chớp động không thôi, đúng là hình ảnh sinh tử đại chiến giữa hơn mười gã Giác Xi Tộc cùng sáu gã Hắc Nho Tộc kia. Chỉ là hình ảnh có chút xa xôi, giống như đang đứng ở cách đó hơn mười dặm mà quan vọng lại. Mà ở trước mặt thuỷ tinh đang có hai người khoanh chân mà ngồi, một người thần sắc lạnh nhạt, một người trên mặt hiện lên vẻ kinh nghi bất định.\n\n“Sao lại thế này, Giác Xi Tộc sao cũng tới đây. Chẳng lẽ cũng là vì di chỉ cấm chế ở nơi này mà đến sao?”\n\nBiểu tình của người này đầy vẻ kinh nghi, dáng người thon dài thướt tha, trên đầu trùm một cái áo choàng màu trắng, đúng là Liễu Thuý Nhi. Giọng của nàng vừa rồi rất bé, cơ hồ thấp không thể nghe thấy được nhưng rõ ràng là hướng sang người bên cạnh mà hỏi.\n\nMà người còn lại tuổi còn rất trẻ, một thân thanh bào nhưng khuôn mặt bình thường, đây rõ ràng là Hàn Lập. Hàn Lập tuy rằng vẻ mặt vẫn bình tĩnh, ánh mắt thản nhiên nhìn vào hình ảnh trong thuỷ tinh, sau khi nghe lời ấy thì khoé miệng hơi nhếch lên một chút, từ từ trả lời:\n\n“Liễu tiên tử không cần quá lo lắng. Chỗ di chỉ phế tích to lớn như thế, sao lại có thể đúng dịp trùng mục tiêu với chúng ta như thế. Hơn nữa vị trí hiện tại của chúng ta còn cách cấm chế chi địa không biết bao nhiêu vạn dặm. Những người này nếu thật sự có chung một mục tiêu với chúng ta thì cần gì phải cùng đám Hắc Nho Tộc tranh đấu. Bất quá về sau hành động gì thì chúng ta phải cẩn thận hơn, đừng làm cho đám Giác Xi Tộc này phát hiện ra sự tồn tại của chúng ta.”\n\n“Hàn huynh nói như vậy cũng có lý, như vậy thì tiểu muội yên"
+     }
+    ]
+   }
+  ]
+ }
+]

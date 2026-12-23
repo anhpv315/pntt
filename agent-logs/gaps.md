@@ -169,7 +169,12 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
+### G-119 🟠 🔓 Tên gọi khác gộp nhầm vào nhân vật chính (phát hiện khi rà G-118)
+- c00003 Nam Cung Uyển đang có alias Nam Cung Bình (đường muội, ch. 357), "Nguyệt tiên tử" (nữ tu Nghiễm Hàn Giới, khác Nguyệt tiên tử ch. 2387), "Đại trưởng lão Yểm Nguyệt Tông" (sư tỷ). Hệ quả: mô tả, quan hệ và sự kiện của các người này có thể bị gán cho Nam Cung Uyển.
+- Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
+
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
+- **2026-12-24:** đổi cách làm sang AI rà toàn bộ, máy chỉ định vị (máy xác định chủ thể chỉ đạt recall 44%). Chạy theo lượt 8 worker, tiến độ xem `python tools/looks_review.py status`. Changelog: 2026-12-24-g118-ra-ngoai-hinh.md.
 - Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
 - Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.
 - Vì sao các lần kiểm trước lọt: chỉ kiểm câu trích có tồn tại, không kiểm câu tả ai; người rà xem DB trước (thiên lệch xác nhận); không kiểm chéo giữa các nhân vật; không có bộ lỗi chuẩn để đo recall.

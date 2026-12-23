@@ -16,6 +16,8 @@ Mệnh đề không phải ngoại hình thì bỏ.
 Chạy:
   python tools/pha2_b12_looks.py tasks [số_lô]   -> data/audit/b12/task_NN.json (chỉ mô tả chưa có kết quả)
   python tools/pha2_b12_looks.py load            -> kiểm tra data/audit/b12/result_*.json, nạp bảng appearance_parts
+                                                    (rồi tự áp bản sửa G-118)
+  python tools/pha2_b12_looks.py fixes           -> áp data/audit/looks/look_fixes.json (G-118) lên appearance_parts
 Kết quả khoá theo fold(mô tả) nên chạy lại B3/B10 không mất nhãn.
 """
 import glob
@@ -109,6 +111,58 @@ def load():
     print('loại:', Counter(r[6] for r in rows).most_common())
     for k, p in bad[:10]:
         print('  lỗi:', k[:60], p)
+    apply_fixes(con)
+
+
+FIXES = os.path.join(ROOT, 'data/audit/looks/look_fixes.json')
+
+
+def apply_fixes(con):
+    """G-118: áp bản sửa sau rà chương gốc. Khoá (char, ro, fold(src), ord); char có thể đã gộp (char_redirect).
+    sua_ro: đổi ro | sua: đổi lời (+ro) | xoa: bỏ | chuyen: sang target_id (không rõ người thì bỏ).
+    Mô tả gốc mà mọi mệnh đề đã bị chuyển/xoá ghi vào look_src_hidden (web không hiện ở 'mô tả gốc')."""
+    if not os.path.exists(FIXES):
+        return
+    fx = json.load(open(FIXES, encoding='utf-8'))['fixes']
+    red = {}
+    if con.execute("SELECT 1 FROM sqlite_master WHERE name='char_redirect'").fetchone():
+        red = dict(con.execute('SELECT old_id, new_id FROM char_redirect'))
+    alias = {}
+    for o, n in red.items():
+        alias.setdefault(n, set()).add(o)
+    rows = {}
+    for rid, ref, ro, src, o in con.execute('SELECT rowid, ref_id, ro, src, ord FROM appearance_parts'):
+        rows.setdefault((red.get(ref, ref), ro, fold(src), o), []).append(rid)
+    res = results()
+    before = {(red.get(r, r), fold(t)) for r, _, t in sources(con) if res.get(fold(t))}
+    from collections import Counter
+    cnt, miss = Counter(), 0
+    for f in fx:
+        ids = rows.get((f['char'], f['ro'], fold(f['src']), f['ord']))
+        if not ids:
+            miss += 1
+            continue
+        a = f['action']
+        q = ','.join('?' * len(ids))
+        if a == 'sua_ro':
+            con.execute(f'UPDATE appearance_parts SET ro=? WHERE rowid IN ({q})', (f['new_ro'], *ids))
+        elif a == 'sua':
+            con.execute(f'UPDATE appearance_parts SET text=?, ro=coalesce(?, ro) WHERE rowid IN ({q})',
+                        (f['new_text'], f.get('new_ro'), *ids))
+        elif a == 'chuyen' and f.get('target_id'):
+            con.execute(f'UPDATE appearance_parts SET ref_id=?, ro=coalesce(?, ro) WHERE rowid IN ({q})',
+                        (f['target_id'], f.get('new_ro'), *ids))
+        elif a in ('xoa', 'chuyen'):
+            con.execute(f'DELETE FROM appearance_parts WHERE rowid IN ({q})', ids)
+        else:
+            continue
+        cnt[a if a != 'chuyen' or f.get('target_id') else 'chuyen_bo'] += 1
+    after = {(red.get(r, r), fold(s)) for r, s in con.execute('SELECT DISTINCT ref_id, src FROM appearance_parts')}
+    con.executescript('DROP TABLE IF EXISTS look_src_hidden; CREATE TABLE look_src_hidden(ref_id TEXT, fsrc TEXT);')
+    hid = sorted(before - after)
+    con.executemany('INSERT INTO look_src_hidden VALUES(?,?)', hid)
+    con.commit()
+    print(f'G-118 look_fixes: {dict(cnt)}; không khớp {miss}; mô tả gốc ẩn {len(hid)}')
 
 
 if __name__ == '__main__':
@@ -117,5 +171,7 @@ if __name__ == '__main__':
         tasks(int(sys.argv[2]) if len(sys.argv) > 2 else 6)
     elif cmd == 'load':
         load()
+    elif cmd == 'fixes':
+        apply_fixes(sqlite3.connect(DB))
     else:
         print(__doc__)

@@ -2,15 +2,20 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-23
+updated: 2026-12-24
 branch: web-wiki
-task: Audit hình vẽ xong đợt 1; kế tiếp G-118 kiểm ngoại hình gán nhầm trong DB
-state: PAUSED
-stopped_at: Audit hình vẽ đợt 1 + can-chot đã chốt hết; kế hoạch G-118 đã lập (docs/ke-hoach-kiem-ngoai-hinh.md), chưa chạy
-next: Phiên mới: G-118 P0a lập data/audit/looks/loi-chuan.json rồi P0 viết tools/audit_looks.py (đo recall >= 90% trước khi chạy cả bộ)
+task: G-118 rà toàn bộ ngoại hình DB bằng worker (76 task), rồi vẽ lại người bị ảnh hưởng, rồi gắn hình lên web
+state: IN_PROGRESS
+stopped_at: Xong lượt 1 (t001-t008); lượt 2 t009-t015 đang chạy
+next: Chạy tiếp đến t076: mỗi lượt check -> fixes -> log -> commit -> push; sau đó P3 áp DB, P4 vẽ lại, P5 gắn hình web
 blocker: -
-changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
+changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — G-118 rà ngoại hình toàn bộ
+- Công cụ: tools/audit_looks.py (định vị), tools/looks_review.py (pack/check/status/fixes), B12 apply_fixes + look_src_hidden, web looks() đã sửa
+- Lượt 1 xong 460 mệnh đề: giữ 443 (265 lệch chương), sửa 2, chuyển 10, xoá 3, không rõ 2
+- Audit hình vẽ 12-23 sai: Bích Ảnh (lão già áo xanh lục là đúng), Húc Thiên (hắc bào là đúng), cần vẽ lại ở P4
 
 ### 🚧 2026-12-23 — Audit hình vẽ nhân vật
 - Skill .claude/skills/pntt-ve-audit/ (quy trình + quy-tac.md 20 mục); kế hoạch design/k6-nhan-vat/ke-hoach-audit.md (P0–P5).
