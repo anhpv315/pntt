@@ -5,11 +5,11 @@ project: pntt
 updated: 2026-12-23
 branch: web-wiki
 task: Vẽ bộ nhân vật chibi khung A
-state: IN_PROGRESS
-stopped_at: Lượt 4/5 xong: 77 người (bảng 25-28), bỏ 3; tổng 541
-next: Chạy lượt 5 (hàng đợi 320-367, 48 người) -> gop_luot.py 5 -> soi -> commit -> báo cáo tổng
-blocker: -
-changelog: agent-logs/changelogs/2026-12-23-khung-nhan-vat.md
+state: DONE
+stopped_at: Xong 368 người có tả: vẽ 350, bỏ 18; tổng 585 (bảng 2-31). Chữ ký phiến lá trên đai cả bộ
+next: -
+blocker: user rà bảng 13-31; 3 câu hỏi trùng người ở ke-hoach.md
+changelog: agent-logs/changelogs/2026-12-23-ve-hang-loat.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-23 — Lượt lớn 368 người có tả

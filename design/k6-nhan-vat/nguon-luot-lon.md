@@ -613,3 +613,59 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Danh nhi | thanh niên áo bào trắng, sắc mặt xanh xao vàng vọt, thông minh, thở dài bất đắc dĩ; con độc nhất của vợ chồng họ Lý (mẹ là nữ nhân Lũng gia), mắc ác tật, có chút huyết mạch Chân Long (1738–1741) | công tử bệnh, áo trắng, mặt vàng xanh, dáng gầy |
 | Công Tôn | lão giả yêu tu, râu dê dài, một đôi sừng ngắn trên đầu, mắt tam giác nhỏ hay chớp; lười quản chuyện, ở cùng nhóm canh cấm chế Nghênh Tiên cung (1740) | lão yêu râu dê, sừng ngắn, mắt tam giác láo liên |
 | Huyền Minh | tiên nhân giám sát ở Tiên giới, tự xưng bần đạo, nhân ảnh mơ hồ có thất sắc linh quang vờn quanh, cười khổ (1692) | đạo nhân tiên giới áo nhạt, quanh người ánh bảy sắc mờ |
+
+## Bảng 29: Nhân giới, Linh giới (lượt 5)
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Huy khách khanh | Khách khanh trưởng lão Lũng gia, Hợp Thể trung kỳ, hắc bào, mặt ửng đỏ, sẹo tím sâu trên trán, hung ác, tu ma đạo Thanh Mang Quyết (1761, 1762) | Hắc bào mặt đỏ, sẹo trên mặt, dữ nhưng không nanh |
+| Lao Ai | Tu sĩ Hợp Thể sơ kỳ của Lao gia, nho sinh trung niên mặc bạch y, ngưng trọng, ra tay bất phàm (1765, 1766) | Nho sinh trung niên áo trắng, râu ba chòm, chắp tay lễ độ |
+| Lạc | c.2067: đại hán mày rậm, tóc bện nhiều bím nhỏ, hai tai đeo vòng vàng lớn (DB khớp truyện); nóng nảy, hiếu chiến, hay cược | Đại hán da ngăm, mày rậm, tóc bím nhỏ, áo nâu đỏ trầm, vẻ hung hăng |
+| Lãnh | c.2067: đạo sĩ trung niên mặc đạo bào, mặt nho nhã; cẩn trọng, hay đặt cược trêu Lạc (DB khớp) | Đạo sĩ trung niên nho nhã, đạo bào xám lam, mũ đạo, cười nhàn |
+| Dì Chu | c.2240: bà lão trong lầu, hốt hoảng khi cấm chế bị phá; hầu cận của thiếu nữ áo gai (DB chỉ có "bà lão") | Bà lão nhà thường, tóc bạc búi thấp, khăn đầu, áo vải nâu, dáng lo lắng |
+| Phương Tiến | người phụ trách Hách Liên Thương Minh ở Huyết Thiên, mặt tròn béo núc ních, thân thiện (2329) | chú béo phúc hậu, áo gấm xanh chàm viền vàng, cười toe |
+| Lôi Nguyên | người phụ trách Hách Liên Thương Minh ở đại lục Lôi Minh, cao gầy giáp bạc, mặt lạnh lùng, không biểu tình (2366, 2368) | tướng cao gầy giáp bạc, mặt lạnh, tóc đen buộc đuôi thấp |
+| Tần Mị Nhi | Nữ đồng Yêu tộc Thiên Hồ, Hóa Thần kỳ, khuôn mặt trẻ con, hai bím tóc dựng cao, lanh lợi, muội song sinh của Tố Nhi (1744) | Bé hồ ly áo hồng đào, hai búi tóc cao, tai cáo |
+| số Chín | Hắc sa thị nữ ở Hắc Vực, dáng hơi thấp, thướt tha dẫn đường (1748) | Thị nữ sa đen thấp nhỏ, búi tròn, nghiêm cẩn |
+| số mười một | Hắc sa thị nữ Hắc Vực, nhỏ xinh, mặt thiên kiều bá mị, ánh mắt như có nước, thức thời (1748, 1749) | Thị nữ sa tím mận, tóc xoã gợn sóng, mị hoặc |
+| Minh Chấn | Nam tử Thiên Bằng tộc, chấp pháp đội, mặt mày xấu xí khó coi, canh giữ cửa khoáng mạch, gọi Kim trưởng lão là đại trưởng lão (1781) | Thiên Bằng mặt xấu, cánh xám bạc, áo chấp pháp |
+| Tiểu Ngạc | Đại hán xấu xí hung ác mặc hắc giáp, hậu duệ Tà Long tộc, được gọi là "Cá Sấu", kính cẩn trước bạch y nữ Thánh chủ (1804, 1805) | Đại hán da lục sẫm, giáp đen, vảy, mặt dữ |
+| Thạch tôn giả | Ma tộc tôn giả, đại hán vận tử giáp, cùng Mạc Lục lão chủ sự đánh thành nhân yêu (1876, 1879) | Ma tướng vai rộng, giáp tím, tóc ngắn, mặt dữ |
+| Huyễn tôn giả | Ma tộc tôn giả, gương mặt trong suốt, hay cãi với Ban huynh (1879) | Ma nhân da nhạt trong như thủy tinh, tóc xanh xám xõa vai, áo xanh thẫm |
+| Mễ (Ma tộc đầu trọc) | Ma tộc cao giai đầu trọc, tướng mạo dữ tợn, khóe miệng có xúc tu dài hơn thước, thủ Huyết Nhận (1882-1888) | Ma tộc trọc đầu, mặt dữ, áo đen đỏ như máu |
+| Yên ma tôn | Ma tôn, cự nhân cao bốn trượng, chiến giáp màu lửa hồng, chỉ lộ đôi mắt có hỏa diễm (1898-1899) | Cự nhân giáp đỏ lửa, mũ giáp kín chỉ lộ mắt |
+| Vũ nha đầu | Nữ tử Ma tộc nhỏ xinh, luôn tươi cười, đi sau Lãnh Nhận; gọi "Vũ tiên tử", toát hương lạ và vụ khí hồng nhạt (1903, 1906) | Ma nữ nhỏ nhắn, cười tươi, áo đỏ mận, búi lệch |
+| Sa lão | Lão giả mặt hiền lành, tóc xám tro, áo xanh, như ông lão bình thường; được Hắc giáp đại hán báo tin Huyết Quang giáng Linh giới (1918) | Ông lão hiền, râu bạc tro, áo xanh lục nhạt |
+| Tiểu Thanh | Cô gái mặt tròn, cháu gái trưởng bối Hứa gia (không thuộc Hứa gia), thẳng tính, ngạc nhiên khi gặp Hàn Lập (1930) | Thiếu nữ mặt tròn, áo đào nhạt, đuôi thấp, tính thẳng |
+| Giản Phi Thiên | lão giả râu bạc trắng, đệ tử Thiên Mã môn, quỳ tạ ơn (1932) | lão tu sĩ chính đạo hiền lành, râu bạc gọn, áo lam nhạt, dáng sợ hãi rồi mừng |
+
+## Bảng 30: Linh giới (lượt 5)
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Thôi Ông | lão ông tóc xanh, hai mắt dài nhỏ, sứ giả Thánh Đảo (1998) | lão già tóc xanh mắt híp, áo tím than, vẻ kín đáo của sứ giả |
+| Hoàng (lão ông trúc xanh Thánh Linh) | lão ông Thánh Linh áo choàng, tóc xõa, cầm trượng trúc xanh biếc; bản thể trúc (2001) | lão ông áo choàng xanh trúc, tóc xõa, dáng linh vật hoá người |
+| Việt Liên Thiên | ma nhân già nua mặt ngăm đen, trán nhăn sâu, trưởng lão Huyết Nha thành, chủ trì đấu giá (2024) | lão ma lạnh lùng, da ngăm, áo đỏ sẫm, uy thế chủ trì |
+| Bỉnh Thiên Nhận | lão giả mắt bạc, áo bào xám, thành chủ, Ma tôn trung giai, huyết khí quanh người (2025) | lão thành chủ mặt lạnh không biểu cảm, áo bào xám, mắt bạc |
+| Bạch Giao | đại hán tóc vàng nhạt, cao hơn một trượng, Ma tộc Bạch gia (2048) | đại hán Ma tộc to lớn tóc vàng nhạt, áo trắng ngà viền vàng, dáng hào sảng |
+| Thạch Định | c.2208: nam nhân lực lưỡng da ngăm đen, chiến giáp xám bạc, xăm linh văn đỏ thẫm, mắt bạc không đồng tử, tóc bù xù, vòng vàng nặng ở hai cánh tay; điềm nhiên ít nói (DB chỉ có tóc và vòng vàng; da, giáp, mắt lấy từ chương gốc) | Hán tử Bạch Quang giới da ngăm, tóc bù xù, giáp xám bạc, linh văn đỏ, mắt bạc trống |
+| Lý Miểu | c.2212: thiếu niên được bao phủ trong quầng sáng vàng, giọng trong trẻo; tu sĩ Đại Thừa Hàn Nguyệt giới (DB khớp) | Thiếu niên Đại Thừa mặt trẻ, áo trắng ngà, quầng sáng vàng, vẻ điềm tĩnh |
+| Linh Chích | tóc lửa đỏ, mặt gồ ghề (2257); gã trọc đầu bên cạnh là Linh Dẫn, không phải người này | Linh tộc đầu bốc lửa đỏ, mặt thô, dạng trọng thương suy yếu nhưng vẫn cung kính |
+| La tiên tử | mỹ phụ áo xanh, cao lớn, âm trầm, là tộc mẫu Tu La nhện (2268, 2269) | Phụ nhân cao lớn lạnh mặt, áo xanh thẫm, uy nghi tộc mẫu |
+| Bích Châu | nữ tử trẻ trung, sợ hãi, bị gieo thần niệm ở Càn Hỏa Trì (2268, 2269) | Thiếu nữ Tu La nhện nhỏ nhắn, rụt rè |
+| Vô Ảnh | áo giáp bạc, tóc bạc trắng, mặt anh tuấn; giỏi thuật ẩn nặc (2270) | Tu La nhện giáp bạc tóc trắng, tuấn tú lạnh lùng |
+| Vạn Phong | hoàng bào, thấp bé khô gầy, tai nhọn hàm khỉ (2270); DB ghi "thanh niên áo vàng" là phân thân | Tu La nhện nhỏ khô, mặt khỉ tai nhọn, hoàng bào |
+| Lưu Thước | lão giả tóc muối tiêu, mặt gầy nhom, nửa thân dưới như người, tộc trưởng Không Ngư tộc (2291) | Lão tộc trưởng Không Ngư gầy, tóc muối tiêu, cung kính |
+| Lam Dược | thiếu nữ diện mục thanh tú, đệ tử mới của Hàn Lập, có thiên phú luyện đan (2296) | Thiếu nữ Không Ngư thanh tú, váy xanh lam nhạt, nhã nhặn |
+| Thiên Khuyết | Đại Thừa Huyết Cốt Môn, lão già mắt thâm (2363, 2364) | lão tà tu áo huyết sắc trầm, mắt thâm, tóc bạc xoã vai |
+| Địa Mộng | Đại Thừa Huyết Cốt Môn, phụ nhân béo lùn xấu xí, cười khúc khích, dùng linh thú hoàn thả chim gáy huyết sắc (2363) | mụ béo lùn xảo quyệt, áo đỏ nâu, nốt ruồi, cười the thé |
+| Xa Kỵ (lông đỏ) | Đại Thừa phe vây diệt Hung Ma, đại hán bộ lông dài màu đỏ (2378) | đại hán lông đỏ rậm râu quai nón, áo da nâu |
+| Đề Long | Chân Linh Thượng cổ do Giác Xi tộc cung phụng, thân phủ Long Lân, hai đầu trâu, một đầu cắn xiềng xích (2391, 2393) | quái thú hai đầu trâu thân vảy rồng, da lục xám, sừng ngắn |
+| Phí thống lĩnh | thống lĩnh vệ sĩ Giáp Đồn tộc (đầu heo, thân cường tráng), vác cự kiếm sau lưng (2398) | vệ sĩ đầu heo mũi bè, giáp xám, cự kiếm trên lưng |
+| Hóa Ảnh | Đại Thừa tộc Cự Thủ, cao to, giáp đen, đầu trọc, thần thông ẩn nấp (2403) | đại hán đầu trọc giáp đen, nét mặt lì |
+
+## Bảng 31: Ma giới, Tiên giới (lượt 5)
+| Nhân vật | Truyện tả | Cách vẽ |
+|---|---|---|
+| Mạc Lục lão | Lão giả Ma tộc khô gầy, tóc vàng, mặc lục bào, mắt thi triển thần nhãn lóe xích quang (1876, 1877) | Lão ma gầy, tóc vàng, lục bào, mắt đỏ |
+| Hồ Nham | c.2206: ông lão gầy còm mặc áo đen, lo sợ khom người chào Thánh Tổ; thành Hắc Hồ (DB khớp) | Ông lão Ma tộc gầy, lưng khom, áo đen, râu thưa, dáng sợ sệt |
+| Hoàng Sa lão quái | c.2211: lão già tóc vàng đầy đầu, mặt bình thường, áo dài xám, vòng sáng vàng bay quanh người (đã tu thổ thuộc tính tới mức cao nhất); Thánh Tổ Ma tộc, chủ thành đất vàng (DB khớp) | Lão Thánh Tổ tóc vàng xoã, áo xám, quầng sáng vàng nhạt, ngồi vững như đất |
+| Cách Minh | đạo sĩ cao gầy, mặt hơi đen, áo bào bát quái, phất trần sợi bạc (2262) | Giao long lam hoá đạo sĩ, thanh quý lạnh, phất trần bạc |
