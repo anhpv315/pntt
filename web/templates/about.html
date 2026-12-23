@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block title %}Giới thiệu{% endblock %}
+{% block main %}
+<header class="ph"><h1>Giới thiệu: đôi lời cùng đạo hữu</h1></header>
+<div class="legal">
+<section class="block">
+  <p>Chư vị đạo hữu, hạnh ngộ! Đường tu của Hàn lão ma dài hơn hai ngàn chương, người mới nhập môn dễ lạc lối, người cũ lâu ngày cũng quên trước quên sau. Tại hạ cùng đồng môn lập nên PNTTWIKI làm một góc Tàng Kinh Các nhỏ: ghi lại ai là ai, vật nào về tay ai, cảnh giới nào đột phá lúc nào, để đạo hữu tiện bề tra cứu.</p>
+
+  <h2>Trang này là gì</h2>
+  <ul>
+    <li>Trang <b>do người hâm mộ làm</b>, không phải trang chính thức của tác giả hay bất kỳ đơn vị phát hành nào.</li>
+    <li><b>Phi thương mại</b>: không quảng cáo, không thu phí, không nhận quyên góp.</li>
+    <li>Chỉ <b>tổng hợp, chắt lọc, giải thích và liên kết</b> các chi tiết. Không đăng toàn văn truyện, không phát phim. Muốn thưởng thức trọn vẹn, mời đạo hữu tìm đến <a href="/dmca#nguon">nguồn có bản quyền</a>.</li>
+    <li>Dữ kiện được trích tự động từ truyện, chưa duyệt tay hết. Đạo hữu thấy chỗ sai, xin chỉ giáo.</li>
+    <li>Trang chỉ hiện những gì xảy ra tới chương đạo hữu đã đọc, để khỏi lộ thiên cơ.</li>
+  </ul>
+
+  <h2>Trong các có gì</h2>
+  <ul>
+    <li><a href="/">Hành trình</a>: con đường của Hàn Lập qua vùng đất, cảnh giới, thế lực, bảo vật.</li>
+    <li><a href="/quan-he">Quan hệ</a>: mạng lưới ân oán quanh Hàn Lập, đổi theo từng giai đoạn.</li>
+    <li><a href="/arc">Các arc</a>, <a href="/dong-thoi-gian">Dòng thời gian</a>, <a href="/canh-gioi">Cảnh giới</a>, <a href="/truyen-thua">Truyền thừa</a>: nhìn toàn cảnh thế giới.</li>
+    <li><a href="/nhan-vat">Nhân vật</a> và <a href="/thuc-the">địa danh, thế lực, vật phẩm, công pháp, linh thú</a>: tra cứu từng mục.</li>
+  </ul>
+
+  <h2>Kính người khai sơn</h2>
+  <p><i>Phàm Nhân Tu Tiên</i> là tâm huyết của tác giả Vong Ngữ (忘语). Bản quyền nguyên tác và các bản chuyển thể thuộc về tác giả cùng những đơn vị nắm quyền ở từng mảng, tại Trung Quốc cũng như tại Việt Nam. Tại hạ chỉ là người đọc ghi chép lại, ủng hộ chính chủ mới là giữ được đạo thống.</p>
+
+  <h2 id="lien-he">Truyền âm cho tại hạ</h2>
+  <p>PNTTWIKI là sản phẩm của <b>MunBox team</b>. Góp ý, báo sai, muốn chung tay, hay chủ sở hữu quyền có điều cần trao đổi, xin gửi về {% if contact_email %}<a href="mailto:{{ contact_email }}">{{ contact_email }}</a>{% else %}<b>[email đang cập nhật]</b>{% endif %}.</p>
+  <p>Rất hoan nghênh các đồng đạo!</p>
+</section>
+</div>
+{% endblock %}

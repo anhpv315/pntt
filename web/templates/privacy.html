@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}Quyền riêng tư{% endblock %}
+{% block main %}
+<header class="ph"><h1>Quyền riêng tư</h1></header>
+<div class="legal">
+<section class="block">
+  <p>Đạo hữu ghé qua, tại hạ không hỏi tên họ. PNTTWIKI không có tài khoản, không quảng cáo, không dùng công cụ phân tích hay pixel theo dõi. Chỉ ghi những gì cần để trang chạy ổn và biết phần nào được đọc nhiều.</p>
+
+  <h2>Cookie</h2>
+  <ul>
+    <li><code>doc_den</code>: nhớ chương đã đọc đến, để ẩn nội dung phía sau. Giữ 400 ngày.</li>
+    <li><code>theme</code>: nhớ giao diện Thanh Trúc hoặc Huyết Ma (trình duyệt cũng lưu một bản cục bộ). Giữ 400 ngày.</li>
+    <li><code>vid</code>: mã ngẫu nhiên, không gắn danh tính, để chia hạn mức công bằng giữa những người chung một mạng và đếm số người đọc. Giữ 400 ngày.</li>
+  </ul>
+
+  <h2>Nhật ký truy cập</h2>
+  <p>Mỗi yêu cầu, máy chủ ghi: thời điểm, đường dẫn và tham số (gồm cả từ khoá tìm kiếm), mã kết quả, thời gian xử lý, chương đã đọc, mã <code>vid</code>, họ trình duyệt, có phải điện thoại không, và tên miền trang dẫn tới.</p>
+  <p><b>Không lưu địa chỉ IP thô</b>: IP được băm một chiều kèm khoá bí mật, mỗi ngày ra một mã khác.</p>
+  <p>Nhật ký chi tiết giữ 30 ngày rồi xoá. Sau đó chỉ còn số liệu tổng hợp theo ngày (lượt xem từng trang, số người đọc, từ khoá được ít nhất 2 người tìm trong ngày), không còn mã <code>vid</code> hay mã IP.</p>
+  <p>Số liệu dùng để phát hiện lỗi, chống cào dữ liệu và chọn phần cần bổ sung. Không bán, không trao đổi, không dùng để quảng cáo.</p>
+
+  <h2>Bên thứ ba</h2>
+  <p>Phông chữ của trang được tải từ Google Fonts, nên Google nhận được địa chỉ IP và thông tin trình duyệt khi đạo hữu mở trang. Khi bấm liên kết sang trang khác, chính sách của trang đó được áp dụng.</p>
+
+  <h2>Lựa chọn của đạo hữu</h2>
+  <p>Xoá cookie trong trình duyệt bất cứ lúc nào; trang vẫn dùng được, chỉ cần chọn lại chương. Muốn hỏi thêm, xin xem <a href="/gioi-thieu#lien-he">cách liên hệ</a>.</p>
+</section>
+</div>
+{% endblock %}

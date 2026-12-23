@@ -78,13 +78,16 @@ def no_progress(request):
     return err_json('chua_chon_moc')
 
 
+INFO_PAGES = ('/gioi-thieu', '/dieu-khoan', '/quyen-rieng-tu', '/dmca')   # không bắt chọn chương
+
+
 def page(request, name, code=200, **ctx):
     n, L = progress(request)
     m = db.meta()
     ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path, nonce=getattr(request.state, 'nonce', ''),
                theme='ma' if request.cookies.get('theme') == 'ma' else 'ngoc',
                full_path=request.url.path + (('?' + request.url.query) if request.url.query else ''),
-               arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies,
+               arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies and request.url.path not in INFO_PAGES,
                arcs_all=[{'id': a['id'], 'ord': a['ord'], 'name': a['name'], 'world': a['world'],
                           'a': a['goc_start'], 'b': a['goc_end']} for a in m.arcs])
     return tpl.TemplateResponse(request, name, ctx, status_code=code)
@@ -273,6 +276,26 @@ def chains(request: Request, q: str = '', loai: str = '', trang: str = '1', vat:
 def ladder(request: Request, bac: str = ''):
     n, _ = progress(request)
     return page(request, 'ladder.html', **db.ladder_page(n, bac))
+
+
+@app.get('/gioi-thieu', response_class=HTMLResponse)
+def about(request: Request):
+    return page(request, 'about.html')
+
+
+@app.get('/about')
+def about_alias():
+    return RedirectResponse('/gioi-thieu', status_code=301)
+
+
+@app.get('/dieu-khoan', response_class=HTMLResponse)
+def terms(request: Request):
+    return page(request, 'terms.html')
+
+
+@app.get('/quyen-rieng-tu', response_class=HTMLResponse)
+def privacy(request: Request):
+    return page(request, 'privacy.html')
 
 
 @app.get('/dmca', response_class=HTMLResponse)

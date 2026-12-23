@@ -98,7 +98,8 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 </main>
 <footer class="foot">
   Dữ liệu trích tự động từ truyện, chưa duyệt tay hết. Mọi trang chỉ hiện những gì xảy ra tới chương {{ N|so }}.
-  <nav class="foot-links" aria-label="Thông tin"><a href="/dmca">Bản quyền &amp; DMCA</a></nav>
+  <p class="foot-about">Trang do người hâm mộ làm, phi thương mại. Sản phẩm của MunBox team. Rất hoan nghênh các đồng đạo!</p>
+  <nav class="foot-links" aria-label="Thông tin"><a href="/gioi-thieu">Giới thiệu</a><a href="/dieu-khoan">Điều khoản</a><a href="/quyen-rieng-tu">Quyền riêng tư</a><a href="/dmca">Bản quyền &amp; DMCA</a>{% if contact_email %}<a href="mailto:{{ contact_email }}">Liên hệ</a>{% endif %}</nav>
 </footer>
 </div>
 <script nonce="{{ nonce }}">
