@@ -194,11 +194,15 @@ def load():
     # load dựng lại life_events từ file kết quả (id cũ) -> áp lại gộp/tách đã duyệt (G-112)
     for step in ('split', 'merge', 'cross', 'hidden'):
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/pha2_b16_curate.py'), step, '--write'],
-                           check=True, capture_output=True, text=True, env=dict(os.environ, PYTHONUTF8='1'))
+                           capture_output=True, text=True, env=dict(os.environ, PYTHONUTF8='1'))
+        if r.returncode:
+            sys.exit(f'áp lại {step} LỖI (DB đang dở, sửa rồi chạy lại load):\n{r.stderr}')
         print(f'áp lại {step}:', r.stdout.strip().splitlines()[-1])
         for line in r.stdout.splitlines():
             if 'KHÔNG CHUYỂN' in line or (step == 'hidden' and line.startswith('MỒ CÔI')):   # mồ côi giữa chừng là bình thường
                 print('  ', line)
+    con = connect()
+    print(f"TỔNG sau gộp/tách: {con.execute('SELECT count(*) FROM life_events').fetchone()[0]} mốc | lỗi nạp: {len(bad)}")
 
 
 if __name__ == '__main__':

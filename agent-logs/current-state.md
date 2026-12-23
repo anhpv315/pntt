@@ -4,13 +4,20 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: Deploy prod K3 đợt 2 + K4 + G-059
+task: K2 trang thông tin + G-112 + soát Opus
 state: DONE
-stopped_at: Đã deploy https://pnttwiki.io.vn, kiểm sau deploy đạt
-next: Sau 1–2 ngày xem số 429; gộp uptime.yml vào main khi user đồng ý
+stopped_at: Đã commit, chưa deploy; prod còn mốc dòng đời sai chỗ ở phần gộp/tách
+next: Deploy lại khi user bảo; push nhánh uptime-main lên main
 blocker: -
 changelog: -
 <!-- STATUS:END -->
+
+### 🚧 2026-12-23 — K2 + G-112 + soát Opus (chưa deploy)
+- K2: /gioi-thieu (/about), /dieu-khoan, /quyen-rieng-tu, /dmca sửa, footer
+- G-112: load B14 tự áp gộp/tách; DB local 10224 mốc, khớp bản đã duyệt + D4. **Prod đang có mốc sai chỗ, cần deploy lại**
+- uptime.yml: commit ở nhánh uptime-main, user push `git push origin uptime-main:main`
+- Còn: mốc pre không được split chuyển (i00509 → i03915); ngưỡng 150/3 trong resplit_life là heuristic; kiểm log lỗi Caddy có ghi IP
+- Chờ: G-055/G-076/G-067 (lập kế hoạch), G-001/002/015/016 (cần văn bản), số 429, Telegram, chỗ đặt dashboard
 
 ### ✅ 2026-12-23 — Deploy prod: K3 đợt 2 + K4 + G-059 + dữ liệu D4/G-036
 - Kiểm sau deploy: các trang 200, trang chủ 0,4–0,8 s (gồm mạng), RAM container 63/320 MB, cron giám sát ghi metrics, 0 lỗi 5xx

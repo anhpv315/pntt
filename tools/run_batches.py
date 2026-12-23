@@ -90,7 +90,9 @@ def b14_post(a, ran):
     if a.load and bad and bad.group(1) == '0' and ran:
         r = subprocess.run([sys.executable, 'tools/pha2_b14_life.py', 'load'], env=ENV, capture_output=True, text=True,
                            encoding='utf-8')
-        out = re.sub(r"\{[^{}]*\}", "", ' | '.join((r.stdout + r.stderr).strip().splitlines()[-4:]))
+        keep = [l for l in (r.stdout + r.stderr).strip().splitlines()
+                if re.search(r'^(mốc:|TỔNG)|lỗi|LỖI|KHÔNG|MỒ CÔI|Error', l)]
+        out = re.sub(r"\{[^{}]*\}", "", ' | '.join(keep[-6:]))
         msgs.append('load: ' + re.sub(r'\s+', ' ', out)[:400])
     elif a.load and ran:
         msgs.append('load: BỎ QUA vì còn quote sai — sửa rồi chạy `python tools/pha2_b14_life.py load`')

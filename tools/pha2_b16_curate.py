@@ -133,6 +133,7 @@ def split(con, s, ro):
 
 def merge(con, m, ro, red):
     keep, olds = m['keep'], m['from']
+    okeep = keep   # dòng đời gộp theo keep GỐC rồi để bước cross chuyển tiếp: chạy lại sau load cho đúng thứ tự đã duyệt
     while True:  # keep đã gộp tiếp sang id khác (cross) -> theo redirect
         n = con.execute('SELECT new_id FROM ent_redirect WHERE old_id=? UNION SELECT new_id FROM char_redirect WHERE old_id=?',
                         (keep, keep)).fetchone()
@@ -140,7 +141,7 @@ def merge(con, m, ro, red):
             break
         keep = n[0]
     olds = [o for o in olds if o != keep]
-    ids = [keep] + olds
+    ids = [okeep] + [o for o in olds if o != okeep]
     # dòng đời
     by = {i: con.execute('SELECT rowid, at_seq FROM life_events WHERE subj_id=?', (i,)).fetchall() for i in ids}
     order = sorted(ids, key=lambda i: -len(by[i]))
@@ -158,7 +159,7 @@ def merge(con, m, ro, red):
     if not con.execute(f'SELECT 1 FROM {kt} WHERE id=?', (keep,)).fetchone():
         raise SystemExit(f'không có {keep}')
     for o in olds:
-        con.execute('UPDATE life_events SET subj_id=? WHERE subj_id=?', (keep, o))
+        con.execute('UPDATE life_events SET subj_id=? WHERE subj_id=?', (okeep, o))
         for t, c in REFS:
             con.execute(f'UPDATE {t} SET {c}=? WHERE {c}=?', (keep, o))
         con.execute('UPDATE OR IGNORE transform_start SET subj_id=? WHERE subj_id=?', (keep, o))
