@@ -169,6 +169,10 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
+### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
+- Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
+- Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0 `tools/audit_looks.py` → rà cờ → bảng `look_fixes` cho B12). Chưa chạy.
+
 ## Đã đóng
 - **G-111** 🟠 ✅ (2026-12-23) K4 thu thập log truy cập (cookie `vid` 400 ngày, từ khoá tìm kiếm, mốc `doc_den`, referer) nhưng web CHƯA có trang Quyền riêng tư: phải gắn `docs/k2-quyen-rieng-tu.md` vào trang K2 trước hoặc cùng lần deploy K3 đợt 2 + K4. Lưu ý: log 30 ngày có `vid` nên nối được các lượt của cùng 1 trình duyệt trong 30 ngày (đã nêu trong bản nháp). **2026-12-23:** đã có /quyen-rieng-tu (+ /gioi-thieu, /dieu-khoan, footer); chờ deploy. **Đóng 2026-12-23:** đã deploy, /quyen-rieng-tu trả 200.
 - **G-112** 🟠 ✅ (2026-12-23) `pha2_b14_life.py load` nạp lại mọi file kết quả nên làm mất gộp/tách của B16 trên `life_events` (10197 → 10811 mốc). Phải chạy lại `pha2_b16_curate.py split|merge|cross|hidden --write` sau mỗi lần load; `run_batches.py b14 --post` chưa tự làm việc này. **Sửa 2026-12-23:** `load` tự chạy split/merge/cross/hidden; split chạy lại nay chuyển cả mốc dòng đời (trước đó bỏ qua, nên DB deploy ngày 12-23 có mốc phần tách nằm ở đối tượng gốc). Soát Opus thấy thêm lỗi thứ tự gộp (c00025, c00079 thiếu 22 mốc), đã sửa: so từng dòng với bản 12-22 thiếu 0, thêm 27 mốc D4 (10224). Cần deploy lại. **Đóng 2026-12-23:** đã deploy, DB prod khớp DB local (sha256).

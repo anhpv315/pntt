@@ -5619,9 +5619,9 @@
    "khai": {
     "da": "#B9A98A",
     "toc": "#C9CBC4",
-    "ao": "#4E7A4C",
-    "vien": "#A9C49A",
-    "mai": "nguoc",
+    "ao": "#8E8B86",
+    "vien": "#D8D6D0",
+    "mai": "troc",
     "nhin": "sac",
     "mieng": "mim",
     "rau": true,
@@ -5634,7 +5634,7 @@
     "phu": [],
     "quang": "#FFFFFF"
    },
-   "ta_ve": "lão già khô héo, mắt đục, áo lục",
+   "ta_ve": "bản thể lão tăng áo bào tro, mắt đục ngầu",
    "nguon": "lão tăng áo bào tro; bản thể lão già nhăn nheo mắt đục áo xanh lục (2330); lão giả mặt khô héo, áo xanh (2366)",
    "chuong": [
     2330,
@@ -5671,7 +5671,13 @@
      "da_ve": "Huyết Sát"
     }
    ],
-   "co": []
+   "co": [
+    [
+     "⚪",
+     "QT9",
+     "giống Hứa lão (7.7)"
+    ]
+   ]
   },
   {
    "ten": "Tiêu Minh",
@@ -5900,7 +5906,7 @@
     "ao": "#32343C",
     "vien": "#7C8494",
     "mai": "ngan",
-    "nhin": "sac",
+    "nhin": "trang",
     "mieng": "mim",
     "rau": false,
     "gia": 0,
@@ -6332,7 +6338,7 @@
     "mai": "toi",
     "nhin": "sac",
     "mieng": null,
-    "rau": true,
+    "rau": false,
     "gia": 0,
     "co": 1,
     "vai": [
@@ -10255,15 +10261,15 @@
    "gioi": "nữ",
    "khai": {
     "da": "#FDE6D6",
-    "toc": "#2F2624",
-    "ao": "#F29A6A",
-    "vien": "#FFF1DE",
-    "mai": "bang",
-    "nhin": "nu_to",
-    "mieng": "toe",
+    "toc": "#332A45",
+    "ao": "#E6F5F0",
+    "vien": "#A9D6C8",
+    "mai": "bay",
+    "nhin": "nu",
+    "mieng": "son",
     "rau": false,
     "gia": 0,
-    "co": 0.92,
+    "co": 1,
     "vai": [
      1,
      1
@@ -10271,7 +10277,7 @@
     "phu": [],
     "quang": "#FFFFFF"
    },
-   "ta_ve": "con gái Mặc đại phu, tinh nghịch",
+   "ta_ve": "thiếu phụ tú lệ kiều diễm, liên hệ Tử Linh",
    "nguon": "giống mẹ Nghiêm thị bảy tám phần (103); đáng yêu (109); tú lệ, kiều diễm (247)",
    "chuong": [
     103,
@@ -10306,7 +10312,7 @@
     [
      "⚪",
      "QT18.2b",
-     "họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #2F2624 / #DAD8D0"
+     "họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #332A45 / #DAD8D0"
     ]
    ]
   },
@@ -18285,8 +18291,8 @@
    "khai": {
     "da": "#D2A685",
     "toc": "#D2A685",
-    "ao": "#34343C",
-    "vien": "#7A2A2E",
+    "ao": "#4A3A32",
+    "vien": "#9A6A4A",
     "mai": "troc",
     "nhin": "sac",
     "mieng": "meo",
@@ -18318,9 +18324,9 @@
    ],
    "co": [
     [
-     "🔴",
+     "⚪",
      "QT9",
-     "giống Tiểu Ngạc (6.0)"
+     "giống Tiểu Ngạc (7.6)"
     ]
    ]
   },
@@ -20155,8 +20161,10 @@
      1.2,
      1.15
     ],
-    "phu": [],
-    "quang": "#FFFFFF"
+    "phu": [
+     "quang"
+    ],
+    "quang": "#F8E6A0"
    },
    "ta_ve": "đại hán đầu bóng lưỡng, mặt dữ tợn, trường bào vàng ròng",
    "nguon": "đại hán đầu bóng lưỡng, mặt dữ tợn, toàn thân kim quang, trường bào như vàng ròng (1117)",
@@ -21627,6 +21635,11 @@
    "tu_them": "đầu hói ít tóc bạc, râu chòm, áo vàng thổ là suy đoán; không bịa hồng quang phát sáng, chỉ da hồng",
    "quan_he": [],
    "co": [
+    [
+     "⚪",
+     "QT9",
+     "giống Bích Ảnh (7.7)"
+    ],
     [
      "⚪",
      "QT9",
@@ -30871,9 +30884,9 @@
    ],
    "co": [
     [
-     "🔴",
+     "⚪",
      "QT9",
-     "giống Thiết La (6.0)"
+     "giống Thiết La (7.6)"
     ]
    ]
   },
@@ -32226,16 +32239,6 @@
  ],
  "giong": [
   {
-   "d": 6.0,
-   "a": "Tiểu Ngạc",
-   "b": "Thiết La",
-   "quan_he": null,
-   "nhac": [
-    1,
-    2
-   ]
-  },
-  {
    "d": 6.1,
    "a": "Ngô Phong",
    "b": "Lữ Lạc",
@@ -32836,6 +32839,16 @@
    ]
   },
   {
+   "d": 7.6,
+   "a": "Tiểu Ngạc",
+   "b": "Thiết La",
+   "quan_he": null,
+   "nhac": [
+    1,
+    2
+   ]
+  },
+  {
    "d": 7.7,
    "a": "Nghê Thường tiên tử",
    "b": "Diệp Sở",
@@ -32863,6 +32876,16 @@
    "nhac": [
     1,
     3
+   ]
+  },
+  {
+   "d": 7.7,
+   "a": "Hứa lão",
+   "b": "Bích Ảnh",
+   "quan_he": null,
+   "nhac": [
+    1,
+    8
    ]
   },
   {

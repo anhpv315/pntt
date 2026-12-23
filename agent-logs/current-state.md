@@ -6,9 +6,9 @@ updated: 2026-12-23
 branch: web-wiki
 task: Audit hình vẽ 585 nhân vật chibi (skill pntt-ve-audit)
 state: IN_PROGRESS
-stopped_at: Đợt 1 xong: 0 cờ đỏ/cam, sửa 44 người, không cặp giống <6; can-chot.md 11 dòng chờ user
-next: User chốt hang-doi/can-chot.md -> áp dụng; soi mắt 86 cặp giống 6-8 (kiem_ve.py --giong)
-blocker: User chốt can-chot.md (11 dòng)
+stopped_at: Đợt 1 + user chốt can-chot xong (0 cờ đỏ/cam); còn Hợp Hoan lão ma chờ user; lập kế hoạch G-118 kiểm ngoại hình DB
+next: User trả lời Hợp Hoan lão ma; chạy docs/ke-hoach-kiem-ngoai-hinh.md P0 (phiên mới); soi 86 cặp giống 6-8
+blocker: User: Hợp Hoan lão ma (can-chot.md)
 changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
 <!-- STATUS:END -->
 
@@ -16,7 +16,8 @@ changelog: agent-logs/changelogs/2026-12-23-audit-hinh-ve.md
 - Skill .claude/skills/pntt-ve-audit/ (quy trình + quy-tac.md 20 mục); kế hoạch design/k6-nhan-vat/ke-hoach-audit.md (P0–P5).
 - User chốt chạy tự động cả bộ (bỏ P1 chạy thử L5). Đợt 1 xong: `hang-doi/kiem_ve.py --giong` gom cờ; 8 worker Sonnet rà chương gốc 40 người; sửa 44 người (cuối bang_them.py, mục `# ---- audit 2026-12-23`).
 - Kết quả: 0 cờ 🔴/🟠, không cặp giống < 6; báo nhầm đã rà ghi `hang-doi/audit/da-ra.json` (kiem_ve bỏ qua). Báo cáo `hang-doi/audit/bao-cao.md`.
-- Chờ user: `hang-doi/can-chot.md` 11 dòng (Huyền Cốt lửa lam, Kim Hoa kim quang, Mặc Thải Hoàn giai đoạn, Hoa tiên tử = Hoa Tây?...). Thuyên nhi đã tạm đổi mặt thiếu nữ.
+- User đã chốt 11 dòng can-chot (đã áp dụng, chuyển xuống mục "Đã chốt"); còn 1 dòng: Hợp Hoan lão ma (user nhớ là cha Đổng Huyên Nhi, ái nam ái nữ; truyện tả hắc bào đại hán, người âm nhu là Vân Lộ lão ma). Quy tắc mới QT21–24.
+- Lỗi DB gán nhầm ngoại hình: G-118, kế hoạch docs/ke-hoach-kiem-ngoai-hinh.md (chưa chạy).
 - Còn: 86 cặp giống 6–8 chưa soi hết bằng mắt. Chạy kiem_ve cần numpy/pillow (venv scratchpad) và Chrome.app trực tiếp (G-117).
 - Quan hệ lấy từ DB relations: vừa xét cặp giống (QT9b), vừa làm cơ sở suy đoán (QT18.2b).
 - Việc vẽ còn dở: mẫu bóng thu-bong.png chờ user duyệt; user rà bảng 13-31.

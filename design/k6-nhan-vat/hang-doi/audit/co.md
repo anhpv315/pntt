@@ -1,22 +1,20 @@
 # Cờ audit hình vẽ
 
-585 người · bị cờ 119 · cặp giống < 8: 88
+585 người · bị cờ 120 · cặp giống < 8: 89
 
 | Mức | Quy tắc | Số |
 |---|---|---|
 | ⚪ | QT18.2b | 5 |
-| ⚪ | QT9 | 174 |
-| 🔴 | QT9 | 2 |
+| ⚪ | QT9 | 178 |
 
 ## Theo người
 | Nhân vật | Bảng | Cờ |
 |---|---|---|
-| Thiết La | 15 | 🔴 QT9 giống Tiểu Ngạc (6.0) |
-| Tiểu Ngạc | 29 | 🔴 QT9 giống Thiết La (6.0) |
 | Mặc đại phu | 0 | ⚪ QT9 giống Trình Thiên Khôn (7.6) |
 | Mộ Phái Linh | 0 | ⚪ QT9 giống cung chủ Tiểu Cực Cung (7.7) |
 | Vương Thiền | 0 | ⚪ QT9 giống Vân Đạm Nguyệt (7.6); ⚪ QT9 giống Thục Thử (7.3) |
 | Nguyên Yểm | 0 | ⚪ QT9 giống Vương Thiên Cổ (7.6) |
+| Bích Ảnh | 3 | ⚪ QT9 giống Hứa lão (7.7) |
 | Tiêu Minh | 3 | ⚪ QT9 giống Vân Đạm Nguyệt (8.0) |
 | Xa Kỵ Cung | 3 | ⚪ QT9 giống Tất Tốn (6.4) |
 | Vương Thiên Cổ | 4 | ⚪ QT9 giống Nguyên Yểm (7.6) |
@@ -28,7 +26,7 @@
 | Lăng Khiếu Phong | 5 | ⚪ QT9 giống Minh nhi (tiểu vương gia) (7.4); ⚪ QT9 giống Hứa Giao (6.3) |
 | Chung Linh Đạo | 5 | ⚪ QT9 giống Khuê Hoán (7.8) |
 | Ngân Quang tiên tử | 6 | ⚪ QT9 giống cung chủ Tiểu Cực Cung (6.5) |
-| Mặc Thải Hoàn | 6 | ⚪ QT18.2b họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #2F2624 / #DAD8D0 |
+| Mặc Thải Hoàn | 6 | ⚪ QT18.2b họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #332A45 / #DAD8D0 |
 | Trần Xảo Thiến | 6 | ⚪ QT9 giống Lý Miểu (6.5) |
 | Mặc Ngọc Châu | 6 | ⚪ QT18.2b họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #1F1E26 / #DAD8D0 |
 | Mặc Phượng Vũ | 7 | ⚪ QT18.2b họ hàng Mặc đại phu (cha mẹ) tóc lệch hẳn #322A28 / #DAD8D0 |
@@ -58,6 +56,7 @@
 | Đinh lão | 14 | ⚪ QT9 giống Phong lão quái (7.0); ⚪ QT9 giống Thạch Tuyên (7.6) |
 | Huyền Dạ | 14 | ⚪ QT9 giống Bạch Nga (8.0) |
 | Ngô tiên sư | 14 | ⚪ QT9 giống Bão Hoàn Tử (6.7) |
+| Thiết La | 15 | ⚪ QT9 giống Tiểu Ngạc (7.6) |
 | Phùng Tam Nương | 15 | ⚪ QT9 giống Trần Xảo Thiên (7.9) |
 | Thanh Toán Tử | 15 | ⚪ QT9 giống Tử Quân (6.3); ⚪ QT9 giống Bão Hoàn Tử (6.6); ⚪ QT9 giống Hoàng (lão ông trúc xanh Thánh Linh) (6.9) |
 | Vân Thiên Khiếu | 15 | ⚪ QT9 giống Mã Ngọc Lâm (6.5) |
@@ -76,7 +75,7 @@
 | Đỗ Vũ | 18 | ⚪ QT9 giống Kim Dung (7.7) |
 | Phạm Tự | 18 | ⚪ QT9 giống Huyết Sát (7.4); ⚪ QT9 giống Mã đạo sĩ (7.3); ⚪ QT9 giống Chu sư gia (6.7); ⚪ QT9 giống Bạch Nga (7.6) |
 | Tịch Thiết Ngưu | 18 | ⚪ QT9 giống Trầm Trọng Sơn (7.7) |
-| Hứa lão | 18 | ⚪ QT9 giống Từ chủ tiệm (7.8) |
+| Hứa lão | 18 | ⚪ QT9 giống Bích Ảnh (7.7); ⚪ QT9 giống Từ chủ tiệm (7.8) |
 | Bạch Ảnh | 19 | ⚪ QT9 giống cung chủ Tiểu Cực Cung (7.8); ⚪ QT9 giống Cốc Vân (6.9) |
 | Linh Dẫn | 20 | ⚪ QT9 giống Diễm Trúc (7.9) |
 | Vân Đạm Nguyệt | 20 | ⚪ QT9 giống Vương Thiền (7.6); ⚪ QT9 giống Tiêu Minh (8.0); ⚪ QT9 giống Hàn Kỳ Tử (7.3); ⚪ QT9 giống Thục Thử (6.4) |
@@ -125,6 +124,7 @@
 | Thạch Luân | 28 | ⚪ QT9 giống Địa Tuân (6.9) |
 | Công Tôn | 28 | ⚪ QT9 giống Tư lão (8.0) |
 | Lao Ai | 29 | ⚪ QT9 giống Phù (bạch y nam tử) (7.4) |
+| Tiểu Ngạc | 29 | ⚪ QT9 giống Thiết La (7.6) |
 | Giản Phi Thiên | 29 | ⚪ QT9 giống Huyền Thanh Tử (6.5); ⚪ QT9 giống Bão Hoàn Tử (7.1) |
 | Hoàng (lão ông trúc xanh Thánh Linh) | 30 | ⚪ QT9 giống Thanh Toán Tử (6.9); ⚪ QT9 giống Tử Quân (7.4); ⚪ QT9 giống Phụng Chí (7.5) |
 | Bỉnh Thiên Nhận | 30 | ⚪ QT9 giống Tử Quân (7.5) |

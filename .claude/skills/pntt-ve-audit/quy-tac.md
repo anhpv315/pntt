@@ -64,6 +64,12 @@ Mỗi mục: quy tắc → cách kiểm (máy hoặc mắt) → ví dụ đã g�
 
    Mức tin: `truyện` / `chỉ DB` / `mơ hồ` / `mâu thuẫn` / `không có`. User điền cột cuối; lượt sau áp dụng rồi chuyển dòng xuống mục "Đã chốt" của file (không xoá).
 
+## I. Góp ý user khi chốt bảng (2026-12-23)
+21. **Ngoại lệ user chủ động đưa ra** được giữ dù không có nguồn (vd lửa lam Huyền Cốt); ghi vào `hang-doi/audit/da-ra.json` để máy không báo lại.
+22. **Yêu tộc**: màu tóc lạ (xanh...) và ánh mắt yêu tộc (`nhin='trang'`) là hợp lệ khi người đó thuộc yêu tộc, kể cả khi truyện không tả cụ thể (Hoa Thạch lão tổ, Hắc Lân). Nhân tộc, ma tu nhân tộc thì vẫn theo QT5.
+23. **Nhiều giai đoạn hoặc nhiều thân**: vẽ giai đoạn/thân user chốt; mặc định ưu tiên bản thể và giai đoạn trưởng thành có mô tả rõ nhất, không vẽ hoá thân tạm (Bích Ảnh vẽ lão tăng áo bào tro; Mặc Thải Hoàn vẽ thiếu phụ, không vẽ bé gái).
+24. **Danh hiệu dùng chung**: một danh hiệu có thể chỉ nhiều người (vd "Hợp Hoan lão ma" là danh hiệu đại trưởng lão Hợp Hoan Tông). Phải xác định đúng người trong cảnh trước khi lấy câu tả.
+
 ## H. Công cụ
 - `render.sh` cần Chrome (`google-chrome` không có trên máy: dùng `/Applications/Google Chrome.app/...`); `giong.py` cần numpy, pillow.
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp chụp nửa cỡ.

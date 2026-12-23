@@ -495,3 +495,13 @@ _sua('Khôn Vô Cực', nhin='sac')  # ma đạo nhân tộc (ch. 921), không t
 _sua('Lãnh Hàn', nhin='sac', mieng='meo')  # Giác Xi tộc, chỉ tả vảy + sừng, bưu hãn (ch. 1659)
 _sua('Lãnh Hàn', phu=['giac_ngan', 'vay'])  # QT0.1 truyện tả ĐÔI sừng lam cong (ch. 1659); sung_cong chỉ có 1 sừng
 _sua('Thiết La', nhin='sac', mieng='meo')  # tà tu nhân tộc cuồng bạo (ch. 307, 314), không tả nanh/mắt trắng (lọt lần 1 vì nguồn nhắc tên Băng Yêu)
+# ---- user chốt can-chot.md (2026-12-23)
+_sua('Bích Ảnh', ta='bản thể lão tăng áo bào tro, mắt đục ngầu', tran=True, sau='khong', mai='troc', dinh='khong', cai='khong', ao='#8E8B86', vien='#D8D6D0', dai='#55534F')  # user: vẽ bản thể = lão tăng áo bào tro (ch. 2330), không vẽ hoá thân áo lục
+_sua('Hắc Lân', nhin='trang')  # user: giữ ánh mắt yêu tộc
+_sua('Mặc Thải Hoàn', ta='thiếu phụ tú lệ kiều diễm, liên hệ Tử Linh', co=1, dinh='cao', cai='tram_cao', tram='#E8C8DC', toc='#332A45', mai='bay', nhin='nu', mieng='son', moi='#B5545A', ma=False, co_ao='v', tay=None, ao='#C48BB4', vien='#F7E6F0', dai='#7E4A72')  # user: vẽ thiếu phụ (ch. 247); tóc, tông tím theo Tử Linh (QT18.2b), khác Tử Linh ở sắc hồng và búi cao
+_sua('Kim Hoa lão tổ', phu=['quang'], quang='#F8E6A0')  # user: thêm kim quang nhạt (ch. 1117)
+# QT6 râu: Hợp Hoan lão ma là "hắc bào đại hán" (ch. 730, 839), truyện không tả râu
+_sua('Hợp Hoan lão ma', rau=None)
+_sua('Mặc Thải Hoàn', dinh='vong2', cai='tram', tram='#C9A24A', sau='song', ao='#B58FC0', vien='#F1E6F6', dai='#6E4E8A')  # tách Vân Lộ lão ma (áo hồng, búi trâm hồng)
+_sua('Thiết La', ao='#4A3A32', vien='#9A6A4A', ao2='#6E5646')  # QT9 tách Tiểu Ngạc (6.0): áo/giáp nâu sẫm (màu là suy đoán, tà tu), vẫn khác Huyết Thị đỏ
+_sua('Mặc Thải Hoàn', ao='#E6F5F0', ao_d='#B9D9CF', giay='#4E8276', vien='#A9D6C8', dai='#5E9C8E', tram='#7FBFAE')  # user: áo xanh ngọc rất nhạt, gần như trắng

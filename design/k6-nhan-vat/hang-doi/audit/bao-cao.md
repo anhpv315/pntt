@@ -31,3 +31,10 @@ Mọi sửa nằm ở cuối `bang_them.py` (mục `# ---- audit 2026-12-23`). C
 - 86 cặp giống 6–8 chưa xem hết bằng mắt. Mới soi 10 cặp thấp nhất và chỉ tách cặp Vương Tuyệt Sở.
 - Phép kiểm màu áo/tóc (QT0.1) dùng regex trên `nguon-luot-lon.md`, chỉ bắt được câu có dạng "áo/bào + màu" hoặc "tóc + màu". Màu tả theo kiểu khác có thể bị lọt.
 - Khung A (36 người) không có dòng nguồn trong `nguon-luot-lon.md`, nên phép kiểm màu không chạy được cho nhóm này.
+
+## User chốt (2026-12-23, cùng ngày)
+- Áp dụng: Bích Ảnh vẽ bản thể là lão tăng áo bào tro; Hắc Lân trả lại ánh mắt yêu tộc; Mặc Thải Hoàn vẽ thiếu phụ tú lệ, áo xanh ngọc rất nhạt gần trắng, tóc theo Tử Linh, tách khỏi Vân Lộ lão ma; Kim Hoa lão tổ thêm kim quang nhạt.
+- Giữ nguyên: lửa lam của Huyền Cốt (ngoại lệ user), tóc xanh của Hoa Thạch, áo Việt hoàng, áo Húc Thiên, tóc Linh Long, Hoa tiên tử là 2 người khác nhau, Thuyên nhi là thiếu nữ.
+- Hợp Hoan lão ma: bỏ râu tự thêm. Chuyện ngoại hình "ái nam ái nữ" mâu thuẫn với truyện (truyện tả hắc bào đại hán; người âm nhu là Vân Lộ lão ma), nên đã đưa vào can-chot.md.
+- Thiết La: áo/giáp đổi sang nâu sẫm để tách khỏi Tiểu Ngạc (cặp này xuống 6.0 sau khi bỏ nanh).
+- Quy tắc mới: QT21–24 trong quy-tac.md. Kế hoạch kiểm ngoại hình DB: docs/ke-hoach-kiem-ngoai-hinh.md (G-118).
