@@ -171,6 +171,7 @@
 
 ### G-119 🟠 🔓 Tên gọi khác gộp nhầm vào nhân vật chính (phát hiện khi rà G-118)
 - c00003 Nam Cung Uyển đang có alias Nam Cung Bình (đường muội, ch. 357), "Nguyệt tiên tử" (nữ tu Nghiễm Hàn Giới, khác Nguyệt tiên tử ch. 2387), "Đại trưởng lão Yểm Nguyệt Tông" (sư tỷ). Hệ quả: mô tả, quan hệ và sự kiện của các người này có thể bị gán cho Nam Cung Uyển.
+- Thêm: c00026 Hướng Chi Lễ có alias "Lý sư điệt", "lão giả (ở tàng kinh các)" — thật ra là người phụ trách tàng kinh các Thiên Phù Môn (ch. 926).
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương

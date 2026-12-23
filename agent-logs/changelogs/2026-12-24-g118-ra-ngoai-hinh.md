@@ -24,3 +24,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 
 ## Tiến độ
 - Lượt 1 (t001–t008: Hàn Lập, Ngân Nguyệt, Nam Cung Uyển, Tử Linh, Đại Diễn Thần Quân): 460 mệnh đề, giữ 443 (265 trong đó lệch chương), sửa 2, chuyển 10, xoá 3, không rõ 2.
+- Đợt t009-t016 xong. task 17/76 có kq; còn 59: t018 t019 t020 t021 t022 t023 t024 t025 t026 t027 t028 t029 .... Tổng look_fixes: {'giu': 605, 'sua_ro': 440, 'xoa': 6, 'khong_ro': 2, 'sua': 5, 'chuyen': 22} ; chuyển chưa có id 15 (chuyen-chua-ro.md)  — phần lớn giữ; chuyển: Lý Hóa Nguyên (nho sinh áo trắng 1215), Hướng Chi Lễ (Lý sư điệt 926), Nguyên Yểm (thanh niên = Hàn Lập 2239)

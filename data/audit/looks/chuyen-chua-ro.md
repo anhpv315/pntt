@@ -10,3 +10,8 @@
 - c00003|1608|0 «khuôn mặt tái nhợt» -> Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới) | seq 1608 | Thiên cơ Tử chỉ vào một nữ tử khuôn mặt tái nhợt, mặc cung trang, giới thiệu.
 - c00003|1608|1 «mặc cung trang» -> Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới) | seq 1608 | Thiên cơ Tử chỉ vào một nữ tử khuôn mặt tái nhợt, mặc cung trang, giới thiệu.
 - c00003|1666|0 «khuôn mặt tĩnh như mặt nước hồ thu» -> Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới) | seq 1667 | Nữ tử này khuôn mặt trước giờ luôn tĩnh như mặt nước hồ thu
+- c00022|1215|0 «áo bào trắng» -> nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành) | seq 1216 | đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.
+- c00022|1215|1 «dáng nho sinh» -> nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành) | seq 1216 | đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.
+- c00026|926|0 «lão giả» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
+- c00026|926|1 «mặt đầy nếp nhăn» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
+- c00026|926|2 «mắt nhỏ» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
