@@ -95,11 +95,27 @@ try { const t = localStorage.getItem('theme'); if (t === 'ma' || t === 'ngoc') d
 <div class="fx" aria-hidden="true"><i class="ngoc bb-r"></i><i class="ngoc bb-l"></i>{% for k in range(1, 8) %}<i class="ngoc st st{{ k }}"></i>{% endfor %}<i class="ma sl-r"></i><i class="ma sl-l"></i></div>
 <main class="page">
 {% block main %}{% endblock %}
+{#- Chú thích: luôn ở cuối main, mỗi ý 1 dòng <li> (CSS tự thêm "** "). Trang thêm ý riêng ở block notes; trang thông tin/lỗi bỏ block notes_common #}
+{% set page_notes %}{% block notes %}{% endblock %}{% block notes_common %}
+  <li>Mọi trang chỉ hiện những gì xảy ra tới chương {{ N|so }}.</li>
+  <li>Dữ liệu trích tự động từ truyện, chưa duyệt tay hết.</li>
+{% endblock %}{% endset %}
+{% if page_notes|trim %}<ul class="page-notes" aria-label="Chú thích">{{ page_notes }}</ul>{% endif %}
 </main>
 <footer class="foot">
-  Dữ liệu trích tự động từ truyện, chưa duyệt tay hết. Mọi trang chỉ hiện những gì xảy ra tới chương {{ N|so }}.
-  <p class="foot-about">Trang do người hâm mộ làm, phi thương mại. Sản phẩm của MunBox team. Rất hoan nghênh các đồng đạo!</p>
-  <nav class="foot-links" aria-label="Thông tin"><a href="/gioi-thieu">Giới thiệu</a><a href="/dieu-khoan">Điều khoản</a><a href="/quyen-rieng-tu">Quyền riêng tư</a><a href="/dmca">Bản quyền &amp; DMCA</a>{% if contact_email %}<a href="mailto:{{ contact_email }}">Liên hệ</a>{% endif %}</nav>
+  <div class="foot-main">
+    <div class="foot-brand">
+      <a class="wm" href="/" aria-label="PNTTWIKI, về trang chính">{% include "_wordmark.html" %}</a>
+      <p class="foot-name">Bách Khoa Toàn Thư Phàm Nhân Tu Tiên</p>
+      <p>Ai từng thức khuya theo chân Hàn Lập, hẳn đều giữ cho riêng mình một đoạn đường trong đó. Tại hạ cũng vậy, nên góp nhặt từng chương mà dựng nên nơi này, vì yêu truyện chứ không vì lợi nhuận.</p>
+      <p>Đường tu dài, có người đồng hành vẫn hơn. Mừng đạo hữu ghé qua!</p>
+    </div>
+    <nav class="foot-links" aria-label="Thông tin">
+      <div><b>Về trang</b><a href="/gioi-thieu">Giới thiệu</a><a href="{{ 'mailto:' ~ contact_email if contact_email else '/gioi-thieu#lien-he' }}">Liên hệ</a></div>
+      <div><b>Quy định</b><a href="/dieu-khoan">Điều khoản</a><a href="/quyen-rieng-tu">Quyền riêng tư</a><a href="/dmca">Bản quyền &amp; DMCA</a></div>
+    </nav>
+  </div>
+  <p class="foot-end">Sản phẩm của MunBox team</p>
 </footer>
 </div>
 <script nonce="{{ nonce }}">

@@ -42,5 +42,8 @@
 </header>
 {% set lurl = ent_url(base) %}
 {{ grp_boxes(groups, 'e', lurl ~ ('&' if '?' in lurl else '?') ~ 'g=') }}
-{% if loai in ('item', 'technique', 'creature') %}<p class="page-note muted">Phẩm cấp, hệ, giới và nhóm là phân loại suy luận từ nội dung truyện, có thể chưa chính xác. Nhãn chỉ hiện khi truyện đã nhắc tới tính đến chương bạn đang đọc.</p>{% endif %}
 {% endblock %}
+{% block notes %}{% if loai in ('item', 'technique', 'creature') %}
+  <li>Phẩm cấp, hệ, giới và nhóm là phân loại suy luận từ nội dung truyện, có thể chưa chính xác.</li>
+  <li>Nhãn chỉ hiện khi truyện đã nhắc tới, tính đến chương bạn đang đọc.</li>
+{% endif %}{% endblock %}

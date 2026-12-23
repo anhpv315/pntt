@@ -156,7 +156,7 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 
 /* Khung trang */
 .page{padding:32px var(--gut) 48px}
-.foot{position:relative;padding:20px var(--gut) 40px;border-top:1px solid var(--line);font-size:13px;color:var(--faint)}
+.foot{position:relative;padding:28px var(--gut) 24px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--faint)}
 .ph{margin-bottom:28px}
 .titlerow{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:6px 0 8px}
 .titlerow .back{order:2}
@@ -556,9 +556,20 @@ kbd{display:inline-block;min-width:1.6em;padding:1px 6px;border:1px solid var(--
 .places small{font-size:12px;color:var(--faint)}
 .places small a{color:var(--dim)}
 /* Chân trang + trang pháp lý */
-.foot-about{margin:8px 0 0}
-.foot-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+.foot p{margin:0}
+.foot-main{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 64px}
+.foot-brand .wm{display:inline-flex;margin-bottom:4px;color:var(--hi)}
+.foot-brand .wm:hover{text-decoration:none}
+.foot-brand .wm-wiki{color:var(--gold)}
+.foot-brand{flex:1 1 320px;max-width:560px}
+.foot-brand p+p{margin-top:6px}
+.foot .foot-name{font-weight:600;color:var(--head)}
+.foot .foot-name+p{margin-top:12px}
+.foot-links{display:flex;flex-wrap:wrap;gap:24px 64px}
+.foot-links div{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.foot-links b{margin-bottom:2px;color:var(--head)}
 .foot-links a{color:var(--link)}
+.foot .foot-end{margin-top:24px;padding-top:14px;border-top:1px solid var(--line);font-size:13px}
 .legal{max-width:860px}
 .legal .block{scroll-margin-top:20px}
 .legal h2{margin:4px 0 12px}
@@ -822,5 +833,8 @@ html[data-theme=ngoc]{--r0:#dde1dc}
 .grp-label{background:var(--gch);border-color:var(--gch);color:#fff}
 .grp-label i{color:#fff;opacity:.8}
 
-.page-note{margin:28px 0 0;font-size:12px;line-height:1.5;font-style:italic}
-.page-note::before{content:"** "}
+/* Chú thích cuối main (base.html): mỗi ý 1 dòng, "** " ở đầu, dòng xuống hàng thụt thẳng chữ */
+.page-notes{margin:32px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.6;font-style:italic;color:var(--dim)}
+.page-notes li{position:relative;padding-left:20px}
+.page-notes li::before{content:"**";position:absolute;left:0}
+.gpage .page-notes{margin:0;padding:24px var(--gut)}

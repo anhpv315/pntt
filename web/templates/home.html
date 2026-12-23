@@ -49,8 +49,10 @@
     </li>
   {% endfor %}
   </ol>
-  {% if arcs|length < 10 %}<p class="muted">Các arc sau chương {{ N|so }} được ẩn.</p>{% endif %}
 </section>
 <script type="application/json" id="jdata">{{ journey|tojson }}</script>
 {% endblock %}
+{% block notes %}{% if arcs|length < 10 %}
+  <li>Các arc sau chương {{ N|so }} được ẩn.</li>
+{% endif %}{% endblock %}
 {% block scripts %}<script src="{{ asset('journey.js') }}"></script>{% endblock %}

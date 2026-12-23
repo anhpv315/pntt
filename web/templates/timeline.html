@@ -84,7 +84,12 @@
 <p class="muted">Không có nhân vật nào.</p>
 {% endif %}
 {{ pager(trang, pages, url() ~ '&') }}
-<p class="page-note muted">Nền chia theo arc; rê chuột để làm nổi cột arc và xem chương · arc · vùng đất Hàn Lập đang ở. Rê lên thanh để xem chi tiết nhân vật tại chương đó (cảnh giới, thế lực, nơi ở, sự kiện gần đó); bấm thanh hoặc tên để mở trang nhân vật.</p>
+{% endblock %}
+{% block notes %}
+  <li>Nền chia theo arc.</li>
+  <li>Rê chuột trên nền để làm nổi cột arc và xem chương, arc, vùng đất Hàn Lập đang ở.</li>
+  <li>Rê lên thanh để xem chi tiết nhân vật tại chương đó: cảnh giới, thế lực, nơi ở, sự kiện gần đó.</li>
+  <li>Bấm thanh hoặc tên để mở trang nhân vật.</li>
 {% endblock %}
 {% block scripts %}
 <script nonce="{{ nonce }}">
