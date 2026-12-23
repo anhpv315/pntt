@@ -4,13 +4,17 @@
 project: pntt
 updated: 2026-12-23
 branch: web-wiki
-task: K4: theo dõi dịch vụ + thống kê (không deploy), theo changelog ke-hoach-k4
+task: B14 D4 nốt 4 đối tượng còn lại
 state: DONE
-stopped_at: K4 xong ở local (chặng 0–4, 6–8; beacon để sau): healthz sâu, uptime Actions, cron giám sát + thống kê, dashboard; chưa deploy (user dặn)
+stopped_at: B14 D1–D4 xong hết (D4 938/938); DB local 10225 mốc / 1195 đối tượng; chưa deploy
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-23-ke-hoach-k4.md
+changelog: -
 <!-- STATUS:END -->
+
+### ✅ 2026-12-23 — B14 D4 nốt 4 đối tượng (938/938)
+- i03896, x01253, x01254, x01255: check_b14 bad=0; đã nạp DB local và áp lại B16 → 10225 mốc / 1195 đối tượng; bản sao trước khi áp lại: data/pntt.db.bak-d4
+- Lỗi load đè gộp/tách: G-112. Chưa deploy.
 
 ### ✅ 2026-12-23 — K4 theo dõi dịch vụ + thống kê (không deploy)
 - Chặng 0 dd log · 1 /healthz sâu · 2 .github/workflows/uptime.yml · 3 deploy/monitor/collect.py+sh (cron 5 phút, 10 luật cảnh báo) · 4 stats_build.py → stats.db · 6 stats_html.py + tools/stats_pull.sh · 7 docs/k2-quyen-rieng-tu.md · 8 SERVER.md
