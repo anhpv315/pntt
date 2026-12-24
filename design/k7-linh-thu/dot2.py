@@ -298,7 +298,75 @@ def thiem_co():
     return khung('13', {'#F6A53C': '#7A8F5A', '#D23A28': '#4F6A3A', '#A32619': '#2E4224', '#F0805A': '#C9D29A', '#54C779': '#E8D24A'}, da)()
 
 
-LO = {'3': [('hỏa mãng', hoa_mang), ('Ngân giáp giác mãng', ngan_giap), ('Huyết Tuyến Giao', huyet_tuyen), ('Hàn Giao', han_giao), ('Địa Giao', dia_giao), ('phi xà lam sắc', phi_xa), ('Giao Long trắng', giao_long_trang),
+# ---------- lô 4: giáp xác, nhện, côn trùng, hoa, cá ----------
+def hat():
+    """1062: bọ cạp hai đuôi, bốn cánh, hoa văn lưng như mặt người."""
+    mt = e(0, -92, 24, 22, '#F0D3BE', 3) + ''.join(e(q, -96, 3.6, 4.4, '#17191F', 0) for q in (-8, 8)) + n_('M-8-84Q0-78 8-84', 2.8)
+    c = canh(-10, -190, '#E8F4F8', '#B8D4E0', .5) + canh(10, -190, '#E8F4F8', '#B8D4E0', .5, True)
+    return khung('17', {'#D9B563': '#D98A3A', '#94702F': '#7A4418', '#F6E7B8': '#FFE0A8'}, mt, c)()
+
+
+def tich_dich():
+    """1297: thằn lằn bích lục, đốm đen như đồng tiền, hai sừng đỏ như san hô."""
+    dom = ''.join(e(x, y, 7, 7, '#1F2A18', 0) + e(x, y, 3, 3, '#66864A', 0) for x, y in ((-30, -50), (0, -56), (30, -52), (60, -44), (90, -46)))
+    return khung('14', {'#3F5732': '#2FA060', '#66864A': '#5FCB8A', '#DCE3B0': '#E8F6C8'}, dom + sung(-100, -62, 30, 7, '#E8503E', -14) + sung(-78, -66, 30, 7, '#E8503E', 8))()
+
+
+def cu_giai():
+    """1472: cua cao hơn mười trượng, giáp xanh có gai, phun bọt tinh khí."""
+    bot = ''.join(e(x, y, r, r, '#E6FAF6', 2.6) for x, y, r in ((-60, -190, 10), (-76, -214, 7), (-44, -222, 6), (66, -186, 9), (80, -210, 6)))
+    return khung('16', {'#D9B563': '#3E9A8A', '#94702F': '#1F5E56', '#F6E7B8': '#BFEDE0'}, bot)()
+
+
+def bo_ngua_():
+    """336: bọ ngựa xám đen cao một trượng, mắt lục quang, có cánh."""
+    return khung('22', {'#466F2A': '#3A3C44', '#7FAA45': '#6A6C76', '#DAE6A6': '#A8AAB4'}, '', canh(-10, -120, '#C6C8D0', '#8A8C98', .5) + canh(10, -120, '#C6C8D0', '#8A8C98', .5, True))()
+
+
+def thiet_hoa():
+    """448: kiến bay thứ 37, nơi nóng có quặng đồng sắt."""
+    return khung('19', {'#C65D33': '#8A5A3A', '#7D321B': '#4A2A18', '#F3CB97': '#D88A4A'}, lua(-60, -300, .6) + lua(60, -300, .6), canh(-20, -170, '#F2B56A', '#C7752E', .5) + canh(20, -170, '#F2B56A', '#C7752E', .5, True))()
+
+
+def tam_sac():
+    """671: đàn trùng, hóa trùng vân, giáp trùng hoặc trùng tráo; ba sắc."""
+    van = ''.join(n_(f'M{x} -190V-120', 9, c) for x, c in ((-34, '#D8352E'), (0, '#3E7ED0'), (34, '#F2C14A')))
+    return khung('18', {'#B9822A': '#E8B83A'}, van)()
+
+
+def hac_nghi():
+    """1328: kiến máu đen dài một thước, cánh xanh, bát cấp."""
+    c = canh(-20, -170, '#7FC8E8', '#3E88B8', .5) + canh(20, -170, '#7FC8E8', '#3E88B8', .5, True)
+    return khung('19', {'#C65D33': '#1E1A22', '#7D321B': '#0E0C12', '#F3CB97': '#6A1E2A'}, '', c)()
+
+
+def ma_phong():
+    """1554: đàn ong ma, đen tím."""
+    return khung('20', {'#EDB52F': '#4A2E6A', '#3D3430': '#17101F', '#EAF4F8': '#B8A8D8', '#C9503A': '#B66CFF'})()
+
+
+def ong_do():
+    """2095: ong đỏ to bằng ngón tay, tanh nồng, bắn tia máu."""
+    tia = ''.join(n_(f'M{x} {y}l{dx} {dy}', 4, '#D8352E') for x, y, dx, dy in ((-60, -150, -30, -10), (60, -150, 30, -10), (0, -230, 0, -30)))
+    return khung('20', {'#EDB52F': '#D8352E', '#3D3430': '#5A1010', '#EAF4F8': '#F4C8C8'}, tia)()
+
+
+def linh_hoa():
+    """1377: đóa hoa khổng lồ cánh xám bạc, tâm đỏ máu, hai chân dài."""
+    pet = ''.join(dat(0, -170, 1, p('M0 0C-34-30-30-84 0-110C30-84 34-30 0 0Z', '#C9CFD8', 3.4), a) for a in (-100, -60, -20, 20, 60, 100))
+    tam_ = e(0, -170, 36, 34, '#C02838', 3.4) + e(-10, -178, 6, 6, '#F2A0A8', 0) + ''.join(e(q, -168, 5, 7, '#17191F', 0) for q in (-12, 12)) + n_('M-12-152Q0-144 12-152', 3)
+    chan = ''.join(n_(f'M{x} -140C{x * 1.4:.0f} -90 {x * 1.2:.0f} -50 {x * 1.5:.0f} -6', 9, '#7A7F8A') + n_(f'M{x * 1.5:.0f} -6l{x * .3:.0f} 0', 12, '#4A4F5A') for x in (-24, 24))
+    return bong(100) + chan + pet + tam_
+
+
+def phi_hong():
+    """1664: quái ngư đầu như độc xà, lưng hai cánh, bụng có móng trong suốt; Thất Thải đan."""
+    cb = canh(-5, -240, '#F2A0C8', '#C0508A', .55) + canh(10, -240, '#F2A0C8', '#C0508A', .55, True)
+    return K.ca(K.M('#E8689A', '#FDE6F0', '#A02E66', mat='#7FE8C8')) + cb
+
+
+LO = {'4': [('Song vĩ nhân diện hạt', hat), ('Cự Tích Dịch', tich_dich), ('cự giải', cu_giai), ('Bọ ngựa', bo_ngua_), ('Thiết Hỏa Kiến', thiet_hoa), ('Tam Sắc Phệ Kim Trùng', tam_sac), ('Hắc Huyết Nghĩ', hac_nghi), ('ma phong', ma_phong), ('đàn ong đỏ', ong_do), ('cự linh hoa', linh_hoa), ('Phi Hồng Ngư', phi_hong)],
+      '3': [('hỏa mãng', hoa_mang), ('Ngân giáp giác mãng', ngan_giap), ('Huyết Tuyến Giao', huyet_tuyen), ('Hàn Giao', han_giao), ('Địa Giao', dia_giao), ('phi xà lam sắc', phi_xa), ('Giao Long trắng', giao_long_trang),
             ('Ly Quy', ly_quy), ('Tham Linh', tham_linh), ('Thạch Nguyên Quy', thach_nguyen), ('Huyền Vũ', huyen_vu), ('cự quy Linh giới', cu_quy), ('cự quy khôi lỗi', quy_khoi_loi), ('Hỏa Thiềm cổ thú', thiem_co)],
       '2': [('Song thủ vụ', song_thu_vu), ('Thanh Cức Điểu', thanh_cuc), ('Lôi Bằng điểu', loi_bang), ('thiên lý ly', ly), ('Hạo Dương Điểu', hao_duong), ('viên thứu', vien_thuu), ('Ô phượng', o_phung), ('Báo Cầm Thú', bao_cam), ('quái điểu hai đầu', hai_dau), ('Cửu Đầu Điểu', cuu_dau), ('Song đầu ưng', song_ung), ('Nhân diện thứu', nhan_dien), ('Ma Yên Điểu', ma_yen), ('Bạch hạc', bach_hac)],
       '1': [('Hỏa Lân thú', hoa_lan), ('Thiên Hổ Thú', thien_ho), ('Tuyết Hống thú', tuyet_hong), ('cự lang', cu_lang), ('Chân linh Kỳ lân', ky_lan), ('ám thú', am_thu), ('Điệp Vĩ Thú', diep_vi),
