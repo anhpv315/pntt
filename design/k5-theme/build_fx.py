@@ -90,9 +90,62 @@ def tips(content, t):
     return content + ''.join(out)
 
 
+def goc(content, t, lat=1):
+    """Gốc trúc cắm đất: mô đất nhỏ ôm chỗ thân bị cắt (tâm x=108, y=445). Không viền; chất đất = khối sáng tối + hạt vụn
+    (ngẫu nhiên có seed nên sinh lại không đổi) + bóng dưới thân + rêu trên mặt. lat=-1: lật ngang, hạt khác đi."""
+    import math
+    import random
+    r = random.Random(7 if lat > 0 else 23)
+    e, a, b = t['bbEdge'], t['bbLeafA'], t['bbLeafB']
+    X0, X1, Y = 60, 157, 456
+    dinh = lambda x: Y - 21 * max(0, math.sin(math.pi * (x - X0) / (X1 - X0))) ** .7      # mặt mô đất
+    day = lambda x: Y + 4 * max(0, math.sin(math.pi * (x - X0) / (X1 - X0))) ** .5
+    xs = [X0 + (X1 - X0) * k / 32 for k in range(33)]
+    vien = [(x, dinh(x) + r.uniform(-1, .9)) for x in xs] + [(x, day(x) + r.uniform(-.7, .9)) for x in reversed(xs[1:-1])]
+    P = ' '.join(f'{x:.1f} {y:.1f}' for x, y in vien)
+    cuc = lambda x, y, w, c, o=1: (f'<path d="M{x - w:.1f} {y + w * .3:.1f} L{x - w * .4:.1f} {y - w * .6:.1f} L{x + w * .6:.1f} {y - w * .5:.1f} '
+                                   f'L{x + w:.1f} {y + w * .3:.1f} L{x:.1f} {y + w * .65:.1f}Z" fill="{c}"' + (f' opacity="{o}"' if o < 1 else '') + '></path>')
+    dat = ('<defs><linearGradient id="datG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d5142"></stop>'
+           '<stop offset=".45" stop-color="#41372c"></stop><stop offset="1" stop-color="#241e18"></stop></linearGradient>'
+           '<radialGradient id="datB"><stop offset="0" stop-color="#0d1512" stop-opacity=".85"></stop><stop offset="1" stop-color="#0d1512" stop-opacity="0"></stop></radialGradient></defs>')
+    g = f'<path d="M{P}Z" fill="url(#datG)"></path>'
+    # hạt đất: gần mặt thì sáng, xuống dưới tối dần
+    for _ in range(110):
+        x = r.uniform(X0 + 4, X1 - 4); u = r.random(); y = dinh(x) + 1 + (day(x) - dinh(x) - 2) * u
+        g += cuc(x, y, r.uniform(.5, 1.7), r.choice(('#7d6d58', '#6b5d4b', '#8a7a63') if r.random() > u else ('#1c1713', '#2d261f', '#4d4235')), .8)
+    # vụn đất rơi quanh chân mô: mép không thành đường cong trơn
+    for _ in range(20):
+        x = r.choice((r.uniform(X0 - 9, X0 + 9), r.uniform(X1 - 9, X1 + 9), r.uniform(X0, X1)))
+        g += cuc(x, day(x) + r.uniform(-.8, 1.6), r.uniform(.6, 1.6), r.choice(('#3a3128', '#4d4235', '#2d261f')))
+    g += '<ellipse cx="108" cy="439" rx="21" ry="5" fill="url(#datB)"></ellipse>'
+    # đất vun che chân thân (vẽ sau bóng) + rêu
+    for _ in range(26):
+        x = r.uniform(92, 125); g += cuc(x, dinh(x) + r.uniform(1.5, 6), r.uniform(1, 2.2), r.choice(('#5d5142', '#6b5d4b', '#4d4235')))
+    for _ in range(34):
+        x = X0 + 12 + (X1 - X0 - 24) * r.random(); w = r.uniform(1.2, 3)
+        if 96 < x < 121:
+            continue
+        g += f'<ellipse cx="{x:.1f}" cy="{dinh(x) + r.uniform(0, 1.8):.1f}" rx="{w:.1f}" ry="{w * .45:.1f}" fill="{r.choice(("#2c5a48", "#23493c", "#3a6b52"))}" opacity=".85"></ellipse>'
+    # đá: mặt trên sáng, sườn tối
+    for x, y, w in ((139, 454, 6.5), (71, 456, 4)):
+        q = lambda *pt: ' '.join(f'{x + u * w:.1f} {y + v * w:.1f}' for u, v in pt)
+        g += (f'<path d="M{q((-1, .5), (-.75, -.35), (-.1, -.8), (.65, -.55), (1, .1), (.85, .6))}Z" fill="#4c4f49"></path>'
+              f'<path d="M{q((-.75, -.35), (-.1, -.8), (.65, -.55), (.25, -.1), (-.45, .02))}Z" fill="#7f857c"></path>'
+              f'<path d="M{q((.25, -.1), (.65, -.55), (1, .1), (.85, .6), (.3, .55))}Z" fill="#33362f"></path>')
+    # cỏ mảnh + búp măng
+    for x, la in ((86, ((-6, 9), (-2, 13), (3, 10))), (130, ((-4, 9), (1, 13), (6, 8))), (77, ((-3, 6), (2, 8)))):
+        y = dinh(x) + 2
+        for dx, h in la:
+            g += (f'<path d="M{x - .9} {y:.1f} Q{x + dx * .2:.1f} {y - h * .7:.1f} {x + dx} {y - h:.1f} Q{x + dx * .2 + 1.3:.1f} {y - h * .55:.1f} {x + .9} {y:.1f}Z" '
+                  f'fill="{r.choice((a, b))}" stroke="{e}" stroke-width=".35"></path>')
+    mang = f'<path d="M76.500 446 Q75 433 80.500 424 Q86 434 86 444Z" fill="{b}" stroke="{e}" stroke-width=".6"></path><path d="M76.500 440 Q81 438 84 431" fill="none" stroke="{t["bbVein"]}" stroke-width=".5" opacity=".7"></path>'.replace('.500', '.5')
+    lat_tf = ' transform="translate(217 0) scale(-1 1)"' if lat < 0 else ''
+    return content + dat + f'<g{lat_tf}>{mang}{g}</g>'
+
+
 # Ngọc giản: 2 khóm trúc (Thanh Trúc Phong Vân Kiếm) + sét vàng bám thân; khung nới lên trên 160 cho phần ngọn
-save('bamboo-r.svg', (0, -160, 360, 620), 40, tips(fill(inner(block(r'width="330" height="422"')), LIGHT), LIGHT), CRACK)
-save('bamboo-l.svg', (0, -160, 360, 620), 40, tips(fill(inner(block(r'width="240" height="307"')), LIGHT), LIGHT), CRACK)
+save('bamboo-r.svg', (0, -160, 360, 620), 40, goc(tips(fill(inner(block(r'width="330" height="422"')), LIGHT), LIGHT), LIGHT), CRACK)
+save('bamboo-l.svg', (0, -160, 360, 620), 40, goc(tips(fill(inner(block(r'width="240" height="307"')), LIGHT), LIGHT), LIGHT, -1), CRACK)
 # Ngọc giản: 7 tia sét nhỏ (mỗi file một hình; nhịp chớp đặt ở CSS)
 for k in range(7):
     save(f'strike-{k + 1}.svg', (0, 0, 120, 170), 30, inner(block(r'<svg class="strike"', k)))

@@ -16,6 +16,7 @@ changelog: agent-logs/changelogs/2026-12-24-trang-loi.md
 - Nguồn chung: web/errors.py (section, medal, _trang); CSS .err trong site.css; msg.html, trang khoá mốc và trang nhẹ của guard cùng bố cục
 - Trang lúc app sập: tools/xuat_trang_loi.py sinh ngoc.html, ma.html tự chứa; deploy.sh tự sinh và chép vào caddy-sites/pntt-loi/; theme chọn theo cookie
 - Trang bế quan tự tải lại mỗi 30 giây; trang hết lượt trong ngày và máy cào không có nút vì bấm gì cũng bị chặn
+- Gốc trúc có mô đất nhỏ, đá, rêu, cỏ, búp măng (user duyệt): hàm goc() trong design/k5-theme/build_fx.py; hiện trên mọi trang theme Thanh Trúc; deploy cùng trang lỗi
 
 ### ✅ 2026-12-24 — Đệ nhị Nguyên Anh Hàn Lập (c00225, trước gọi Ma Anh), đã deploy
 - User chốt: bản sao Hàn Lập, áo giản dị hơn, không hắc hoá. Khai báo: design/k6-nhan-vat/de_nhi_nguyen_anh.py; mốc hiện hình read_order 1199 (ch. 1253)
