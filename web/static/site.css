@@ -163,8 +163,8 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .ph .titlerow h1{margin:0}
 .ph.co-hinh{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;grid-auto-rows:min-content}
 .ph.co-hinh>*{grid-column:2}
-.ph.co-hinh>.hinh{grid-column:1;grid-row:1/span 6;width:200px;height:272px;box-shadow:inset 0 0 0 1px rgba(140,140,140,.22)}
-@media (max-width:640px){.ph.co-hinh{grid-template-columns:112px minmax(0,1fr);column-gap:14px}.ph.co-hinh>.hinh{width:112px;height:152px;grid-row:1/span 3}.ph.co-hinh>.tags{grid-column:1/-1}}
+.ph.co-hinh>.khung{grid-column:1;grid-row:1/span 6;width:200px;height:272px}
+@media (max-width:640px){.ph.co-hinh{grid-template-columns:112px minmax(0,1fr);column-gap:14px}.ph.co-hinh>.khung{width:112px;height:152px;grid-row:1/span 3}.ph.co-hinh>.tags{grid-column:1/-1}}
 .back{flex:none;display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 12px 6px 10px;border-radius:8px;border:1px solid var(--line2);background:var(--card-c);color:var(--soft);font-size:14px;text-decoration:none;box-shadow:0 2px 8px rgba(60,45,30,.18)}
 .back:hover{border-color:var(--glow);color:var(--hi);text-decoration:none}
 .ph h1{font-size:clamp(32px,4.5vw,46px);font-weight:700;margin:6px 0 8px;width:fit-content;max-width:100%;color:var(--hi)}
@@ -193,7 +193,8 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .dl dt{font-size:12px;font-weight:600;letter-spacing:.03em;color:var(--faint)}
 .dl dd{margin:0;color:var(--soft);max-width:90ch}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
-.chips span{padding:3px 10px;border-radius:999px;background:var(--chip);font-size:13px;color:var(--soft)}
+.dl dd.chips{margin:4px 0 0;max-width:none}
+.chips span{padding:4px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);font-size:14px;line-height:20px;color:var(--ink)}
 .dead-box{padding:12px 16px;border-radius:10px;border:1px solid var(--dead-line);background:var(--dead-bg);color:var(--dead-ink);margin:0 0 28px}
 .chip-dead{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--dead-bg);color:var(--dead-ink);font-size:11px;font-weight:600;font-style:normal;line-height:18px;vertical-align:2px;white-space:nowrap}
 
@@ -219,6 +220,28 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .cards a{display:grid;align-content:start;gap:2px;height:100%;padding:12px 14px;border-radius:10px;background:var(--card);box-shadow:var(--card-sh);color:var(--ink);transition:box-shadow .25s}
 .cards a:hover{box-shadow:var(--card-hov);text-decoration:none}
 .cards span{font-size:13px;color:var(--faint)}
+/* Khung hình nhân vật: nền động riêng từng theme. Thanh Trúc = quầng ngọc, sương, lá trúc rơi; Huyết Ma = lửa huyết, tàn lửa bay lên.
+   Chỉ chạy transform/opacity; thẻ danh sách không có nền động vì mỗi trang có nhiều thẻ. */
+.khung{position:relative;overflow:hidden;border-radius:12px;isolation:isolate;background:var(--k-bg);box-shadow:0 0 0 1px var(--k-bd)}
+.khung>.hinh{position:relative;width:100%;height:100%;background:none;border-radius:0}
+.k-nen,.k-nen i{position:absolute;pointer-events:none}
+.k-nen{inset:0;z-index:-1}
+.k-sang{inset:4% -12%;background:radial-gradient(closest-side,var(--k-sang),transparent);animation:k-tho var(--k-nhip) ease-in-out infinite}
+.k-vong{left:50%;top:46%;width:92%;aspect-ratio:1;translate:-50% -50%;background:var(--k-vong);opacity:var(--k-vong-o);-webkit-mask:var(--k-tran) center/contain no-repeat;mask:var(--k-tran) center/contain no-repeat;animation:tran 80s linear infinite}
+.k-suong{left:-50%;right:-50%;bottom:-14%;height:46%;background:radial-gradient(closest-side at 30% 60%,var(--k-suong),transparent),radial-gradient(closest-side at 70% 50%,var(--k-suong),transparent);animation:k-troi 14s ease-in-out infinite alternate}
+.k-hat{width:var(--s);height:var(--s);opacity:0;animation:var(--k-bay) var(--t) linear var(--d) infinite}
+:root,[data-theme=ngoc]{--k-bg:rgba(140,140,140,.07);--k-bd:rgba(44,138,104,.28);--k-sang:rgba(127,211,173,.22);--k-nhip:7s;--k-vong:#2c8a68;--k-vong-o:.24;--k-suong:rgba(127,211,173,.16);--k-bay:k-la}
+[data-theme=ma]{--k-bg:linear-gradient(180deg,#120b0d,#2a0d0c);--k-bd:#5a241c;--k-sang:rgba(214,48,24,.45);--k-nhip:3.6s;--k-vong:#ff6a3c;--k-vong-o:.3;--k-suong:rgba(255,72,28,.24);--k-bay:k-tan}
+.khung{--k-tran:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-100 -100 200 200' fill='none' stroke='%23000'%3E%3Ccircle r='97' stroke-width='1.6'/%3E%3Ccircle r='90' stroke-width='5' stroke-dasharray='2 7.42'/%3E%3Ccircle r='82' stroke-width='1'/%3E%3Cpath stroke-width='1.2' d='M0-82 71 41H-71ZM0 82-71-41H71Z'/%3E%3Ccircle r='41' stroke-width='1'/%3E%3C/svg%3E")}
+.k-hat{top:-6%;height:calc(var(--s)*2);border-radius:0 100% 0 100%;background:#4f9a6c}
+[data-theme=ma] .k-hat{top:auto;bottom:-4%;width:calc(var(--s)*.45);height:calc(var(--s)*.45);border-radius:50%;background:#ffb070;box-shadow:0 0 6px 2px rgba(255,90,30,.85)}
+[data-theme=ma] .k-vong{animation-direction:reverse}
+@keyframes k-tho{0%,100%{opacity:.6;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes k-troi{from{transform:translateX(-14%)}to{transform:translateX(14%)}}
+@keyframes k-la{0%{transform:translate(0,0) rotate(20deg);opacity:0}10%{opacity:.75}35%{transform:translate(16px,100px) rotate(110deg)}65%{transform:translate(-10px,190px) rotate(200deg)}85%{opacity:.7}100%{transform:translate(10px,290px) rotate(320deg);opacity:0}}
+@keyframes k-tan{0%{transform:translate(0,0);opacity:0}10%{opacity:.95}45%{transform:translate(8px,-110px)}100%{transform:translate(-8px,-270px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.k-nen i{animation:none}}
+@media print{.k-nen{display:none}}
 /* Hình vẽ nhân vật (tools/xuat_hinh.py): SVG nền trong suốt, có sẵn viền sáng nên đặt được trên nền đen lẫn trắng */
 .hinh,.hinh-nho{display:block;object-fit:contain;background:rgba(140,140,140,.09);border-radius:12px}
 .cards li a.co-hinh{position:relative;padding-left:80px;min-height:76px;box-sizing:border-box}

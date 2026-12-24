@@ -9,6 +9,7 @@ Không dùng bóng người cho thú, nhóm người, đồ vật (KHONG_BONG) v
 Mốc hiện hình (tránh lộ trước nội dung):
   - câu tả trải <= 10 chương: chương của câu tả cuối cùng; trải dài hơn: câu tả đầu tiên
   - MOC ghi đè khi hình vẽ dùng chi tiết chỉ lộ về sau (chân thân, hoá hình, đổi dạng). Đơn vị: read_order.
+Căn giữa theo chiều dọc: đọc design/k6-nhan-vat/can-giua.json (đo bằng tools/do_hinh.py; thêm hình mới thì đo rồi xuất lại).
 Chạy lại sau khi sửa hình hoặc gộp/tách nhân vật. Dừng lỗi nếu id không có trong DB, hai hình trùng id,
 hoặc một hình đã xuất nay tra ra người khác (so design/k6-nhan-vat/hinh-id.json, G-125). Hình đổi người có chủ ý: thêm --doi-id.
 """
@@ -76,6 +77,11 @@ HAO = ('<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-204" y="-514" wi
        '<feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>')
 
 
+def khung_nhin(i, nang):
+    """viewBox chung 408x554, dời xuống để hình nâng lên giữa khung."""
+    return f'viewBox="-204 {-514 + nang.get(i, 0)} 408 554"'
+
+
 def khoa(s, ngoac=True):
     s = unicodedata.normalize('NFD', s.lower())
     s = ''.join(c for c in s if unicodedata.category(c) != 'Mn').replace('đ', 'd')
@@ -129,6 +135,8 @@ def main():
     nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds] + [(de_nhi_nguyen_anh.DNNA, 0)]
     hinh, svg, loi, id_ten, hinh_id = {}, {}, [], {}, {}
     dung = set()
+    can = K6 / 'can-giua.json'
+    nang = json.loads(can.read_text(encoding='utf8')) if can.exists() else {}
     for c, bang in nguoi:
         cid = ID.get((c.ten, bang)) or hang.get(khoa(c.ten, False)) or ten.get(khoa(c.ten, False)) or ten.get(khoa(c.ten))
         cid = red.get(cid, cid)
@@ -150,7 +158,7 @@ def main():
         id_ten[cid] = c.ten
         hinh_id[f'{c.ten}|{bang}'] = cid
         hinh[cid] = max(moc, first[cid] or 0)
-        svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}<ellipse rx="{112 * c.vai[0]:g}" ry="14" '
+        svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" {khung_nhin(cid, nang)}>{HAO}<ellipse rx="{112 * c.vai[0]:g}" ry="14" '
                                   f'fill="#808080" opacity=".28"/><g filter="url(#hao)"><g transform="scale({c.co})">{v.A(THAY.get(c.ten, c))}</g></g></svg>')
     khoa_id = K6 / 'hinh-id.json'                      # {tên|bảng: id} của lần xuất trước
     cu = json.loads(khoa_id.read_text(encoding='utf8')) if khoa_id.exists() else {}
@@ -178,7 +186,7 @@ def main():
             continue
         bongs[i] = {'nam': 'nam', 'nữ': 'nu'}.get((gt or '').strip().lower(), 'trum')
     for d in bong.DANG:
-        s = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}{bong.DEFS}<g filter="url(#hao)">{bong.bong(d)}</g></svg>')
+        s = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" {khung_nhin(f'bong-{d}', nang)}>{HAO}{bong.DEFS}<g filter="url(#hao)">{bong.bong(d)}</g></svg>')
         f = OUT / f'bong-{d}.svg'
         if not f.exists() or f.read_text(encoding='utf8') != s:
             f.write_text(s, encoding='utf8')

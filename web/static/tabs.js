@@ -33,7 +33,8 @@
       });
       ro.observe(panels[i]);
       fit();
-      tabs[i].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: first || reduce.matches ? 'auto' : 'smooth' });
+      // lần đầu mở trang ở tab mặc định: không cuộn, kẻo trang nhảy xuống thanh tab
+      if (!first || opts.cuon) tabs[i].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: first || reduce.matches ? 'auto' : 'smooth' });
       if (opts.focus) tabs[i].focus();
       if (!first) history.replaceState(null, '', '#t-' + tabs[i].dataset.key);
       if (first) requestAnimationFrame(() => requestAnimationFrame(() => box.classList.remove('no-anim')));
@@ -62,7 +63,7 @@
 
     const fromHash = tabs.findIndex(t => location.hash === '#t-' + t.dataset.key);
     const fromServer = tabs.findIndex(t => t.dataset.key === box.dataset.active);
-    go(fromHash >= 0 ? fromHash : Math.max(0, fromServer));
+    go(fromHash >= 0 ? fromHash : Math.max(0, fromServer), { cuon: fromHash >= 0 || fromServer > 0 });
     addEventListener('resize', fit);
   }
 })();

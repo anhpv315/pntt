@@ -2050,9 +2050,11 @@
   {
    "code": "A184",
    "keep": "c00154",
-   "from": [],
+   "from": [
+    "c00872"
+   ],
    "named": true,
-   "name": "Lục sư huynh (phong linh căn, Hoàng Phong cốc)",
+   "name": "Lục sư huynh",
    "death_seq": 167,
    "death_note": "Bị Hàn Lập giết sau trận ác chiến"
   },
