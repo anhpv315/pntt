@@ -19,7 +19,7 @@ changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 - Các chốt về màu, dáng, hướng nhìn: mục "Phong cách" trong ke-hoach.md, đọc trước khi vẽ
 - B3: khung.py -> khung.png, 25 dáng (17 mới); màu trên khung mới chỉ là màu thử
 - Luật bỏ user chốt: hình thái phép; nhân vật đã có hình; không tả hình và tên không gợi dáng. Đã áp trong lap_ds.py (BO)
-- Đã sửa theo góp ý: khổng tước đuôi dài vắt một bên; kiến nhìn thẳng, chân đối xứng; ong và cá thân một khối liền, không ghép mảng
+- Đã sửa theo góp ý: khổng tước đuôi dài vắt một bên; kiến nhìn thẳng, chân đối xứng; ong và cá thân một khối liền, không ghép mảng; ong bụng bầu; cua thêm 3 gai mỗi bên mai (linh thú nên có nét dữ hơn con vật thường)
 - Chờ user: duyệt khung.png
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
