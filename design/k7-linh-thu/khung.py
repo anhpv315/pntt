@@ -122,9 +122,9 @@ def rong_bay():
         d = 'M-4-24C-28-20-46-6-56 12C-80 6-98 26-90 45C-81 65-50 62-42 42C-24 38-2 28 14 12'
         return b.p(d + 'C24-2 12-26-4-24Z', f, 0) + b.n_(d, 3.6)
     sau = lambda f: f'<g transform="scale(-1,1)">{chan(f)}</g>'
-    s = dat(128, -12, 1, may) + dat(18, -64, .88, chan(t.MUC2)) + dat(104, -134, .82, sau(t.MUC2))
+    s = dat(128, -8, 1, may) + dat(-122, -4, .95, may) + dat(22, -58, .88, chan(t.MUC2), -20) + dat(104, -112, .84, sau(t.MUC2), 12)
     s += t.gai(b, C, 1, .55) + t.than_giao(b, C) + dat(-12, 0, 1, b.p('M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-274 178-282Z', t.BOM))
-    s += dat(-44, -100, 1, chan(t.MUC)) + dat(58, -98, .92, sau(t.MUC), 6) + dat(-118, -6, .95, may)
+    s += dat(-46, -86, 1, chan(t.MUC), -14) + dat(52, -84, .94, sau(t.MUC), 16)
     return dat(8, 0, 1, s + dat(-66, -236, 1, t.dau_giao(b, True)))
 
 
