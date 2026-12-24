@@ -2,7 +2,7 @@
 
 date: 2026-12-24
 state: IN_PROGRESS
-commit: -
+commit: 6b255ce
 
 ## Mục tiêu
 Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề / 1.780 nhân vật) có tả đúng người, đúng chương; áp bản sửa vào DB và web; vẽ lại người đã vẽ bị ảnh hưởng.
@@ -44,3 +44,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - **G-119 tách/gộp:** `pha2_b16_curate.py` thêm tách theo tên (`names`), chuyển tên gọi khác (`aliases`), lệnh `strip`; `pha2_b14_life.py load` tự chạy thêm `strip`. Áp T43–T53, A53–A115, S1–S5 (chạy lại không đổi gì). Kết luận "Nam Cung Bình là người khác" bị lật nhờ s693. Sửa kèm: c00295 Triệu lão bị ghi chết nhầm (của c03641).
 - **Áp lại ngoại hình** bằng `pha2_b12_looks.py load` sau khi tách/gộp: 1287 sửa chương, 26 sửa lời, 37 chuyển, 17 xoá, 0 không khớp, 0 mục chưa có người nhận; vài ca tách cũ (Âu Dương, Tiểu Hắc, Kim sắc đồng tử...) nay ngoại hình mới về đúng id.
 - Chưa thử trang web thật (máy thiếu `fastapi`), mới thử hàm `web/db.py looks()`.
+- Tách/gộp làm 10 nhân vật thiếu dòng đời B14: ghi G-120.

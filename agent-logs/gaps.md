@@ -169,6 +169,10 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
+### G-120 ⚪ 🔓 10 nhân vật chưa có dòng đời sau tách/gộp G-119
+- **2026-12-24:** B14 trước đó đủ 100%, sau G-119 còn thiếu D2 1, D3 1, D4 8: c01273 Trình Thiên Khôn, c00437 Hỏa Long Đồng Tử, c03646 Nguyệt tiên tử, c03647 Tiêu tiên tử, c03651 Phan Thanh, c01067 Cát Lạp, c02240 Mộng Tường, c02586 Thục Thử, c03581 Ô Linh, c03639 Kim sắc đồng tử.
+- Cách làm: `python3 tools/run_batches.py b14 D2` (rồi D3, D4). Không chặn việc vẽ lại.
+
 ### G-119 🟠 🟡 Tên gọi khác gộp nhầm / một người bị tách nhiều mục (phát hiện khi rà G-118)
 - **2026-12-24:** đã duyệt và áp vào DB ở máy (sao lưu `data/pntt.db.bak-g119`), chưa deploy: 11 lượt tách (T43–T53), 63 nhóm gộp (A53–A115), 5 lượt gỡ tên (S1–S5) trong `data/audit/curate.json`; nhân vật 3620 còn 3538. Danh sách nghi ban đầu xem lịch sử git của file này.
 - ĐÍNH CHÍNH: Nam Cung Bình CHÍNH LÀ Nam Cung Uyển dịch dung (s693), không tách; 3 mô tả ch. 357 trả về c00003, nhãn tạm thời. Bài học: thân phận có thể chỉ lộ sau hàng trăm chương, trước khi tách phải xem `life_events` (reveal_ro > at_ro) của nhân vật.

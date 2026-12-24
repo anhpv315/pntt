@@ -12,10 +12,12 @@ blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — G-118 rà ngoại hình toàn bộ
-- Công cụ: tools/audit_looks.py (định vị), tools/looks_review.py (pack/check/status/fixes), B12 apply_fixes + look_src_hidden, web looks() đã sửa
-- Lượt 1 xong 460 mệnh đề: giữ 443 (265 lệch chương), sửa 2, chuyển 10, xoá 3, không rõ 2
-- Audit hình vẽ 12-23 sai: Bích Ảnh (lão già áo xanh lục là đúng), Húc Thiên (hắc bào là đúng), cần vẽ lại ở P4
+### 🚧 2026-12-24 — G-118 rà ngoại hình, G-119 tách/gộp nhân vật
+- G-118 xong 76/76 task, 5.373 mệnh đề, đã áp DB: 1.287 sửa chương, 26 sửa lời, 37 chuyển người, 17 xoá, 2 không rõ.
+- G-119 áp DB: tách 11, gộp 63 nhóm (nhân vật 3.620 còn 3.538). Nam Cung Bình chính là Nam Cung Uyển cải trang (s693), không tách.
+- Nạp lại khi đổi curate/luot2: `pha2_b16_curate.py split|merge|cross|strip|hidden --write` → `looks_review.py fixes` → `pha2_b12_looks.py load`.
+- Vẽ lại chắc chắn cần: Bích Ảnh (lão già áo xanh lục), Húc Thiên (hắc bào). Người khác: lập danh sách bằng cách so ngoại hình với `data/pntt.db.bak-g118`.
+- Trước khi deploy: xem trang web thật (máy này thiếu `fastapi`). Thiếu dòng đời 10 người: G-120. Push cần user đăng nhập GitHub.
 
 ### 🚧 2026-12-23 — Audit hình vẽ nhân vật
 - Skill .claude/skills/pntt-ve-audit/ (quy trình + quy-tac.md 20 mục); kế hoạch design/k6-nhan-vat/ke-hoach-audit.md (P0–P5).
