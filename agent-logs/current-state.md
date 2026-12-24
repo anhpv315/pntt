@@ -2,15 +2,20 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-24
+updated: 2026-12-25
 branch: web-wiki
 task: Vẽ linh thú, linh trùng theo kế hoạch B1–B9
 state: IN_PROGRESS
-stopped_at: B5: vẽ đủ 46 con đợt 1, đã lên web tại máy, chưa deploy
-next: User duyệt dot1-1/2/3.png, sửa góp ý, deploy; rồi B6 đợt 2 (52 mục)
-blocker: chờ user duyệt hình đợt 1
+stopped_at: B3b: user chốt 25 khung mới (2026-12-25); đợt 1 chưa vẽ lại trên khung mới, web chưa xuất lại
+next: Chọn: vẽ lại đợt 1 trên khung mới, hoặc duyệt đợt 1 cũ rồi deploy; sau đó B6 đợt 2
+blocker: chờ user chọn hướng với đợt 1, và quyết G-129
 changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-25 — 2026-12-25 — Dựng lại bộ khung linh thú (user chốt)
+- 25 khung: 21 đọc từ mau-user/khung-roi (19 user gửi + thú đứng, rồng bay vẽ theo mẫu); rắn, giao cuộn, tằm, cá còn vẽ bằng mã
+- Nguyên tắc: khung chỉ là dáng và tỉ lệ; màu, mặt, chi tiết thêm, aura theo mô tả từng con (ke-hoach.md, memory khung-linh-thu-nguyen-tac)
+- Mặc Giao web chưa xuất lại: sẽ thành một sừng giữa trán, liên quan G-129
 
 ### 🚧 2026-12-24 — Linh thú, linh trùng — B1–B4 xong, B5 chờ duyệt
 - design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)

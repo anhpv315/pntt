@@ -139,8 +139,11 @@ def ran(m):
     khoang = lambda y, X: ''.join(b.p(f'M{x} {y - 9}L{x + 13} {y}L{x} {y + 9}L{x - 13} {y}Z', m['v'], 0) for x in X)
     s += b.p('M-84-122C-40-104 50-104 92-122C124-122 130-72 100-62C50-44-50-44-98-62C-124-74-116-122-84-122Z', m['f']) + khoang(-84, (-76, -38, 0, 38, 76))
     s += b.p('M-120-74C-60-52 60-52 120-74C158-72 162-16 124-6C60 8-60 8-124-6C-162-16-158-72-120-74Z', m['f']) + khoang(-32, (-114, -76, -38, 0, 38, 76, 114))
-    d = b.n_('M0 60V80M0 78L-9 92M0 78L9 92', 4.5, '#C8414B') + b.p(kin(-52, [(44, -52, 76, -36, 84, 0), (88, 34, 48, 62, 0, 62)]), m['f']) + mat(b, m['mat'], 1.05, 0, 0) + doi(b.e(9, 24, 2.8, 3.4, CON, 0)) + b.n_('M-44 34Q0 58 44 34', 3.4)
-    return bong(150) + s + dat(0, -250, 1, d)
+    # đầu cao hơn và giãn nhẹ các chi tiết (user 2026-12-25): sọ cao thêm ~16, cằm thấp thêm 8
+    d = b.p(kin(-68, [(46, -68, 78, -50, 84, -6), (89, 36, 48, 70, 0, 70)]), m['f']) + b.p('M0-62L9-46L0-30L-9-46Z', m['v'], 0)
+    d += mat(b, m['mat'], 1.05, 0, -4) + doi(b.e(9, 30, 2.8, 3.4, CON, 0)) + b.n_('M-46 44Q0 68 46 44', 3.4)
+    d += b.n_('M0 56V82M0 80L-9 94M0 80L9 94', 4.5, '#C8414B')      # lưỡi thè từ giữa miệng, phủ lên cằm
+    return bong(150) + s + dat(0, -252, 1, d)
 
 
 def rua(m):
@@ -277,12 +280,26 @@ def ca(m):
     return bong(110) + dat(0, 0, 1, s + mat(b, m['mat'], 1.05, -80, -152, False) + dat(-80, 0, 1, cuoi(b, -112, 16)))
 
 
+R = t.D / 'mau-user' / 'khung-roi'
+CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+
+
+def tinh(ma):
+    """Khung user chốt (2026-12-25): lấy phần vẽ trong file mau-user/khung-roi/<ma>-*.svg, đặt đúng cỡ như các khung vẽ bằng mã."""
+    f = next(R.glob(f'{ma}-*.svg'))
+    x = f.read_text(encoding='utf8')
+    i = x.index('>', x.index('<g id="khung-')) + 1
+    return lambda: f'<g transform="scale(.96)">{x[i:x.rindex("</g></g></svg>")]}</g>'
+
+
+# 25 khung chốt. Số 09, 10, 24, 25 vẫn vẽ bằng mã (09 rắn có hình thoi trán, 10 giao cuộn một sừng giữa; 24, 25 giữ bản cũ).
+# Các hàm vẽ cũ (thu_ngoi, vuon_dung, rong_bay...) giữ lại vì dot1.py còn dựng đợt 1 trên chúng.
 KHUNG = [
-    ('Thú đứng', lt.bao_lan), ('Thú ngồi *', lambda: thu_ngoi(M('#F3F5F7', '#FFFFFF', '#B9C6D6', mat='#7FB4DE'))), ('Vượn ngồi', lt.de_hon), ('Vượn đứng *', lambda: vuon_dung(M('#E3AE3C', '#F6DFA6', '#A8742A', mat='#6FA8DC'))), ('Chim lửa', lt.hoa_dieu),
-    ('Chim xòe cánh *', lambda: chim_xoe(M('#7FB3D9', '#E6F1F8', '#4C7FAE', mat='#F2C14A'))), ('Chim đậu *', lambda: chim_dau(M('#F7F7F4', '#E4E8EA', '#4A5260', mat='#D8584A'))), ('Khổng tước *', lambda: cong_(M('#3F8FA8', '#F0C95C', '#2C5F86', '#5BAF86', mat='#F2C14A'))), ('Rắn *', lambda: ran(M('#7DAA5B', '#E3E8BE', '#4E7A3C', mat='#F0B73C'))), ('Giao cuộn', t.giao_cuon),
-    ('Rồng bay *', rong_bay), ('Rùa *', lambda: rua(M('#9DB87A', '#E2D7A4', '#5F7D52', '#3F5A3C', mat='#F0C95C'))), ('Cóc', lt.hoa_thiem), ('Thằn lằn, cá sấu *', lambda: than_lan(M('#5FA58C', '#DCE8C8', '#35705E', mat='#F0B73C'))), ('Nhện', lt.huyet_ngoc),
-    ('Cua *', lambda: cua(M('#5C93B8', '#DCE8EE', '#35617F', mat='#F2C14A'))), ('Bọ cạp *', lambda: bo_cap(M('#8C6FA8', '#D9CCE6', '#54407A', mat='#F2C14A'))), ('Bọ cánh cứng', lt.phe_kim_trung), ('Kiến *', lambda: kien(M('#A8483C', '#E3B09A', '#5E2622', mat='#F2C14A'))), ('Ong *', lambda: ong_mat(M('#F2BE45', '#FBE7B2', '#4A3728', mat='#D8584A'))),
-    ('Ngài, bướm *', lambda: ngai(M('#C98A5C', '#F5E3C4', '#8E5A3A', '#5A3626', mat='#8FC0A0'))), ('Bọ ngựa *', lambda: bo_ngua(M('#8DB65A', '#DDE8B4', '#557F3A', mat='#F0B73C'))), ('Rết', lt.suong_cong), ('Tằm, sâu *', lambda: tam(M('#D9E3A0', '#F3F1D0', '#8FA557', mat='#7FB4DE'))), ('Cá *', lambda: ca(M('#6FB0C4', '#E6F1EE', '#3C7A96', mat='#F2C14A'))),
+    ('Thú đứng', tinh('01')), ('Thú ngồi', tinh('02')), ('Vượn ngồi', tinh('03')), ('Vượn đứng', tinh('04')), ('Chim lửa', tinh('05')),
+    ('Chim xòe cánh', tinh('06')), ('Chim đậu', tinh('07')), ('Khổng tước', tinh('08')), ('Rắn', lambda: ran(M('#7DAA5B', '#E3E8BE', '#4E7A3C', mat='#F0B73C'))), ('Giao cuộn', t.giao_cuon),
+    ('Rồng bay', tinh('11')), ('Rùa', tinh('12')), ('Cóc', tinh('13')), ('Thằn lằn, cá sấu', tinh('14')), ('Nhện', tinh('15')),
+    ('Cua', tinh('16')), ('Bọ cạp', tinh('17')), ('Bọ cánh cứng', tinh('18')), ('Kiến', tinh('19')), ('Ong', tinh('20')),
+    ('Ngài, bướm', tinh('21')), ('Bọ ngựa', tinh('22')), ('Rết', tinh('23')), ('Tằm, sâu', lambda: tam(M('#D9E3A0', '#F3F1D0', '#8FA557', mat='#7FB4DE'))), ('Cá', lambda: ca(M('#6FB0C4', '#E6F1EE', '#3C7A96', mat='#F2C14A'))),
 ]
 
 
@@ -292,7 +309,7 @@ def main():
     TW, TH = W * N, H * -(-len(KHUNG) // N)
     svg = t.D / 'khung.svg'
     svg.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {TW} {TH}" width="{TW}" height="{TH}" font-family="sans-serif" text-anchor="middle"><rect width="100%" height="100%" fill="#F4F1EA"/>{o}</svg>', encoding='utf8')
-    subprocess.run(['google-chrome', '--headless', '--disable-gpu', '--hide-scrollbars', '--timeout=5000', f'--window-size={TW},{TH}', f'--screenshot={t.D / "khung.png"}', f'file://{svg.resolve()}'], capture_output=True, timeout=60, check=True)
+    subprocess.run([CHROME, '--headless', '--disable-gpu', '--hide-scrollbars', '--timeout=5000', f'--window-size={TW},{TH}', f'--screenshot={t.D / "khung.png"}', f'file://{svg.resolve()}'], capture_output=True, timeout=60, check=True)
 
 
 if __name__ == '__main__':

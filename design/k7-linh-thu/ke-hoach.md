@@ -6,6 +6,7 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - [x] B2. Vẽ thử 8 con: `bang-mau.png`, sinh từ `linh_thu.py` (Báo Lân Thú ở `bao_lan_b.py`, Mặc Giao ở `ve_lua_chon.py`). User cho sang B3 ngày 2026-12-24
 - [x] B3. Khung thân theo dáng: `khung.png`, sinh từ `khung.py`, 25 dáng (17 dáng mới có dấu *), mỗi khung mới nhận bảng màu. User chốt 2026-12-24 (nét 4, thêm viền trắng khi xuất)
 - [x] B4. Hình lên trang linh thú và thẻ danh sách, có mốc chống lộ truyện: thêm con vào `HINH` trong `tools/xuat_linh_thu.py` rồi chạy (`.venv/bin/python -B`). Chưa deploy
+- [x] B3b. Dựng lại bộ khung (user chốt 2026-12-25): 21 khung do user vẽ/duyệt ở `mau-user/khung-roi/` (01 thú đứng và 11 rồng bay sinh từ `khung_moi.py`), 09 rắn, 10 giao cuộn, 24 tằm, 25 cá vẫn vẽ bằng mã; danh sách `KHUNG` trong `khung.py` đã dùng bản mới. dot1.py vẫn dựng đợt 1 trên hàm khung cũ, chưa vẽ lại
 - [ ] B5. Đợt 1 (từ 3 lô): đã vẽ và soi đủ 46 con (`dot1.py`, `dot1-1/2/3.png`), ⏸ chờ user duyệt rồi deploy
 - [ ] B6. Đợt 2 (2 lô): như B5
 - [ ] B7. Đợt 3 (khôi lỗi, quỷ/thi từ 2 lô): như B5
@@ -33,3 +34,9 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - Báo Lân Thú (2026-12-24): má xù hai túm, ria hai sợi mỗi bên, bờm yếm kem nhiều túm, chân có vằn nâu nhạt; theo mặt báo ở bản 3 user gửi lại.
 - Nét viền chung 4, bằng hình nhân vật (`NET` trong `net.py`; user bảo thử 2026-12-24).
 - Mắt trên khung chỉ là mắt tạm: khi vẽ từng con thì theo mô tả của con đó (hình, màu, số mắt) (user chốt 2026-12-24).
+
+## Nguyên tắc dùng khung (user chốt 2026-12-25, đọc trước khi vẽ từng con)
+- Khung chỉ là khung CƠ BẢN: các con cùng loại lấy từ khung dáng, tỉ lệ cơ thể và chi tiết cơ bản (đầu, thân, chân, đuôi, số chi).
+- Phần PHẢI vẽ chi tiết theo mô tả riêng từng con (đọc DB và chương gốc, không dùng chung): màu sắc; chi tiết mặt (mắt, lông mày, răng nanh); chi tiết bổ sung (sừng, vằn, đốm, vảy, giáp, cánh thêm, mắt thêm); hiệu ứng xung quanh (lửa, băng, sấm, hào quang, aura).
+- Khung có sẵn mắt, lông mày, nanh, màu: đó chỉ là chỗ giữ chỗ, đừng giữ lại nếu mô tả khác.
+- Giữ nguyên bộ nét đã chốt (viền NET, mảng phẳng, không đánh sáng đổ bóng); chi tiết thêm vào chỉ làm kỹ hơn, không đổi phong cách.
