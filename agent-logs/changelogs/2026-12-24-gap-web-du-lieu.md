@@ -22,3 +22,7 @@ Làm lần lượt các gap G-059, G-108, G-054, G-080 và G-055, G-067/076/077,
 - `pha2_b16_curate.py hidden` áp thêm `relations_fix.json` và `looks_add`. Dựng lại từ `data/pntt.db.bak-g055` ra đúng DB hiện tại.
 - Tạo `.venv` cố định để chạy web ở máy.
 - Đã deploy 2026-12-24, kiểm web thật đạt; DB ở máy và trên web trùng hash.
+
+## Bổ sung: Đệ nhị Nguyên Anh Hàn Lập (commit e241331, đã deploy)
+- User đổi quyết định "không vẽ Ma Anh": đổi tên c00225 và dùng hình bản sao Hàn Lập, áo giản dị.
+- Hình hiện từ ch. 1253, lúc nó điều khiển khôi lỗi mang dung mạo Hàn Lập; cơ sở: "giống Hàn Lập như đúc" (seq 1890).

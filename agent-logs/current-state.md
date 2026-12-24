@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Xử lý gap nhóm Web, vận hành và Dữ liệu hiển thị
+task: Đổi tên Ma Anh thành Đệ nhị Nguyên Anh Hàn Lập và thêm hình
 state: DONE
-stopped_at: Đã deploy: sửa 341 quan hệ, thêm 83 cạnh, 23 ngoại hình, gộp 5 id, đếm lượt xem từ cache; web thật kiểm đạt
+stopped_at: Đã deploy: tên mới, hình bản sao Hàn Lập áo giản dị hiện từ ch. 1253; web thật kiểm đạt
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-gap-web-du-lieu.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-24 — Đệ nhị Nguyên Anh Hàn Lập (c00225, trước gọi Ma Anh), đã deploy
+- User chốt: bản sao Hàn Lập, áo giản dị hơn, không hắc hoá. Khai báo: design/k6-nhan-vat/de_nhi_nguyen_anh.py; mốc hiện hình read_order 1199 (ch. 1253)
+- Đổi tên qua mục U1 trong merge của curate.json; khoá mới `tim` thêm tên do user đặt vào tên gọi để tìm kiếm ra
+- Ngoại hình trên trang giữ lời truyện (đen như mực, cao một tấc), khác hình vẽ theo ý user
+- Bản lưu DB trước khi sửa: data/pntt.db.bak-u1. Vật phẩm trùng tên i03290 chưa gộp: G-127
 
 ### ✅ 2026-12-24 — Gap nhóm Web và Dữ liệu hiển thị (đã deploy)
 - Kiểm ở máy: 1.096 trang không lỗi, không cạnh quan hệ nào lộ sau mốc, 14 kịch bản hạn mức đạt
