@@ -193,6 +193,10 @@
   - KHÔNG gộp: c01891 và c01893 (hai người đi cùng Thần Kinh).
   - Nên TÁCH: c01757 gộp hai hắc sam lão giả (s975).
   - Khác: c02119 là hư ảnh từ phù triện, không phải người; c01960 nguồn gọi lẫn Lâm sư đệ / Ngô sư điệt; c01815 tên "Cốc đạo hữu" có thể do lỗi dịch (s1035, Cốc Thiên Khải là người trung niên); c02272/c02273 vẻ "hiền hòa"/"uy nghiêm" gán theo thứ tự câu (s1352).
+- Đợt t068–t076 (worker nêu, chưa kiểm trừ mục ✓; phải mở chương xác nhận trước khi gộp):
+  - Nên GỘP: c03274 = c03278 đại hán tóc vàng mắt xanh ✓ (s2187–2189); c03275 = c03279 Sửu phu nhân ✓ (s2187–2189); c02479 Phỉ tiền bối = c02546 thanh niên họ Phí/Ông (s1540, s1602); c02938 = c02943 bạch phát lão giả Thánh đảo (s1961–1965); c02749 = c02757 = c02762 Diệp gia (thiếu nữ võ y); c02620 = c02623 Hỏa huynh; c02639 = c02635 (họ Cốc); c03572 Ô phu nhân = c03581 Ô Linh; c03567 = c03568 Linh Vương (tiểu nhân / thân người, s2400); c03605 = Hàn Lập giấu mặt (s2431).
+  - Nghi: c02591 kim giác thanh niên (s1664) có thể đã có mục riêng ở s1659–1663.
+  - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn ✓ (s1714–1716).
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương

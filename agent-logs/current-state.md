@@ -6,7 +6,7 @@ updated: 2026-12-24
 branch: web-wiki
 task: G-118 rà toàn bộ ngoại hình DB bằng worker (76 task), rồi vẽ lại người bị ảnh hưởng, rồi gắn hình lên web
 state: IN_PROGRESS
-stopped_at: Xong đợt t060-t067; task 67/76 có kq; còn 9: t068 t069 t070 t071 t072 t073 t074 t075 t076
+stopped_at: Xong đợt t068-t076; task 76/76 có kq; còn 0:
 next: Giao worker Sonnet theo prompt.md (bản mới) cho task còn thiếu kq, 8 task/đợt; sau mỗi đợt chạy nghi + rà tay, ghi luot2.json, looks_checkpoint.sh; xong thì P3 áp DB
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
