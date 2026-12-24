@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Vẽ linh thú, linh trùng theo kế hoạch B1–B9
+task: Vẽ linh thú, linh trùng: đợt 2, 3 xong trên khung mới (dot2.py), còn đợt 1 vẽ lại, web, B8, B9
 state: IN_PROGRESS
-stopped_at: B3b: user chốt 25 khung mới (2026-12-25); đợt 1 chưa vẽ lại trên khung mới, web chưa xuất lại
-next: Chọn: vẽ lại đợt 1 trên khung mới, hoặc duyệt đợt 1 cũ rồi deploy; sau đó B6 đợt 2
-blocker: chờ user chọn hướng với đợt 1, và quyết G-129
-changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
+stopped_at: B6, B7 vẽ xong 64 con (dot2-1..5.png), chờ user duyệt; chưa xuất web, chưa vẽ lại đợt 1 trên khung mới
+next: User duyệt dot2-1..5.png; rồi vẽ lại đợt 1 trên khung mới, xuất web (đặt mốc), B8 tiến hóa, B9 đợt 4
+blocker: chờ user duyệt đợt 2, 3 và quyết G-132
+changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-25 — 2026-12-25 — Linh thú đợt 2, 3 trên khung mới
+- - dot2.py: khung user chốt đổi màu (map hex) + lớp chi tiết riêng từng con theo DB; 5 lô, mỗi lô 1 commit + push
+- - Lô 1 thú/vượn 11, lô 2 chim 14, lô 3 rắn/giao/rùa/cóc 14, lô 4 giáp xác/trùng/hoa/cá 11, lô 5 khôi lỗi/quỷ thi/dáng người 14
+- - Chưa xuất web (cần đặt mốc hiện hình theo chương gốc), chưa B8, B9
 
 ### ✅ 2026-12-25 — 2026-12-25 — Dựng lại bộ khung linh thú (user chốt)
 - 25 khung: 21 đọc từ mau-user/khung-roi (19 user gửi + thú đứng, rồng bay vẽ theo mẫu); rắn, giao cuộn, tằm, cá còn vẽ bằng mã
