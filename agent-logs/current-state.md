@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: G-120/G-121: vẽ bổ sung, sửa lỗi DB nhỏ, dòng đời 10 người
-state: BLOCKED
-stopped_at: Xong ở máy: B14 100%, 626 hình, 4 sửa DB; kiểm đạt; chưa deploy
-next: deploy/deploy.sh (code + DB), kiểm web thật
-blocker: user xác nhận deploy
+state: DONE
+stopped_at: Đã deploy 626 hình, hình bóng chung, DB G-118 đến G-121 lên prod 2026-12-24; kiểm web thật đạt
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
@@ -18,12 +18,12 @@ changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 - Đã kiểm ở máy: 584 trang mở được, không hình nào hiện trước khi nhân vật xuất hiện, không hình nào tràn khung; xem 2 theme, desktop và 500px
 - Script đổi nét non-scaling-stroke sang nét theo tỉ lệ, nếu không ảnh nhỏ bị đen kịt
 
-### 🚧 2026-12-24 — Vẽ lại theo G-118/G-119
+### ✅ 2026-12-24 — Vẽ lại theo G-118/G-119
 - Bảng xem: design/k6-nhan-vat/ve-lai-g118.png (21 hình); khai báo ở cuối bang_them.py
 - User chốt 2026-12-24: Bích Ảnh, Húc Thiên, Linh Long theo truyện; Triệu Vô Quy giáp vàng (can-chot.md, mục Lật lại)
 - Lỗi DB nhỏ và người chưa có hình: G-121
 
-### 🚧 2026-12-24 — G-118 rà ngoại hình, G-119 tách/gộp nhân vật
+### ✅ 2026-12-24 — G-118 rà ngoại hình, G-119 tách/gộp nhân vật
 - G-118 xong 76/76 task, 5.373 mệnh đề, đã áp DB: 1.287 sửa chương, 26 sửa lời, 37 chuyển người, 17 xoá, 2 không rõ.
 - G-119 áp DB: tách 11, gộp 63 nhóm (nhân vật 3.620 còn 3.538). Nam Cung Bình chính là Nam Cung Uyển cải trang (s693), không tách.
 - Nạp lại khi đổi curate/luot2: `pha2_b16_curate.py split|merge|cross|strip|hidden --write` → `looks_review.py fixes` → `pha2_b12_looks.py load`.

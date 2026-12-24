@@ -169,22 +169,11 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
-### G-121 ⚪ 🟡 G-118 xoá nhầm "mặt đỏ" của Diệp Tính (c00752)
-- **2026-12-24, đã làm ở máy, chờ deploy DB:** trả "mặt đỏ" cho Diệp Tính (ch. 144); Phúc Thiên Cư Sĩ thành nữ và gộp c03102 (A116); gỡ Samus khỏi web (`not_char` trong curate.json); vẽ thêm 42 người (bảng 32–34). Còn 54 người có câu tả nhưng quá ít hoặc không có dáng người, dùng bóng hoặc để trống.
-- **2026-12-24:** worker xoá vì ch. 143 là "mặt đỏ tới mang tai" (tức giận), nhưng ch. 144 tả "một vị lão giả mặt đỏ" chính là họ Diệp. Hình vẽ giữ mặt đỏ; DB cần trả lại mệnh đề (qua `luot2.json`, ch. 144).
-- ĐÍNH CHÍNH 2026-12-24: người trong danh sách web có câu tả mà chưa vẽ là 97, không phải 11 như dòng dưới; đang dùng hình bóng chung. Lấy danh sách: `web_char` có trong `appearance_parts` mà không có trong `web/hinh.json`. Một số là thú, nhóm hoặc câu tả quá ít.
-- c02923 Samus là người dịch (ghi chú ngoài truyện), không phải nhân vật: nên gỡ khỏi danh sách web.
-- c00593 Phúc Thiên Cư Sĩ: DB ghi giới tính nam, ch. 2046 tả "nữ tử tóc tím"; hình vẽ nữ là đúng, cần sửa DB.
-- Chưa có hình vì không còn câu tả riêng: Thiên Sát Chân Quân, Bạch Ảnh, Tiểu Hắc (đệ nhị Nguyên Anh). Có câu tả mà chưa vẽ: Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, Lý tiên sinh, Phan Thanh, Triệu lão (Hóa Thần canh núi), Âu Dương (Ngọc Hoàn Cư), Âu Dương (Linh giới), Kim sắc đồng tử, bạch y trưởng lão Tinh Cung, Phù lão (Vân thành).
+### G-122 ⚪ 🔓 Thiếu quan hệ Đổng Huyên Nhi – Vân Lộ lão ma (tách từ G-118)
+- User xác nhận: Đổng Huyên Nhi là con của Vân Lộ lão ma (lão tổ Hợp Hoan Tông) và Hồng Phất; DB chỉ có Hồng Phất là sư phụ. Cần tìm chương nguồn rồi thêm vào `relations`.
 
-### G-120 ⚪ 🟡 10 nhân vật chưa có dòng đời sau tách/gộp G-119
-- **2026-12-24, đã làm ở máy, chờ deploy DB:** dòng đời đủ 10 người (B14 100%).
-- **2026-12-24:** B14 trước đó đủ 100%, sau G-119 còn thiếu D2 1, D3 1, D4 8: c01273 Trình Thiên Khôn, c00437 Hỏa Long Đồng Tử, c03646 Nguyệt tiên tử, c03647 Tiêu tiên tử, c03651 Phan Thanh, c01067 Cát Lạp, c02240 Mộng Tường, c02586 Thục Thử, c03581 Ô Linh, c03639 Kim sắc đồng tử.
-- Cách làm: `python3 tools/run_batches.py b14 D2` (rồi D3, D4). Không chặn việc vẽ lại.
-
-### G-119 🟠 🟡 Tên gọi khác gộp nhầm / một người bị tách nhiều mục (phát hiện khi rà G-118)
-- **2026-12-24:** đã duyệt và áp vào DB ở máy (sao lưu `data/pntt.db.bak-g119`), chưa deploy: 11 lượt tách (T43–T53), 63 nhóm gộp (A53–A115), 5 lượt gỡ tên (S1–S5) trong `data/audit/curate.json`; nhân vật 3620 còn 3538. Danh sách nghi ban đầu xem lịch sử git của file này.
-- **2026-12-24:** đã deploy DB lên prod.
+### G-119 ⚪ 🔓 Tên gọi khác gộp nhầm / một người bị tách nhiều mục (phát hiện khi rà G-118)
+- **2026-12-24:** đã duyệt và áp vào DB (sao lưu `data/pntt.db.bak-g119`), đã lên prod: 11 lượt tách (T43–T53), 63 nhóm gộp (A53–A115), 5 lượt gỡ tên (S1–S5) trong `data/audit/curate.json`; nhân vật 3620 còn 3538. Danh sách nghi ban đầu xem lịch sử git của file này.
 - ĐÍNH CHÍNH: Nam Cung Bình CHÍNH LÀ Nam Cung Uyển dịch dung (s693), không tách; 3 mô tả ch. 357 trả về c00003, nhãn tạm thời. Bài học: thân phận có thể chỉ lộ sau hàng trăm chương, trước khi tách phải xem `life_events` (reveal_ro > at_ro) của nhân vật.
 - ĐÍNH CHÍNH: c00026 Hướng Chi Lễ có alias "Lý sư điệt" là đúng (giấu thân phận, s926–927), không tách.
 - Còn nghi, CHƯA làm:
@@ -195,15 +184,10 @@
   - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 
-### G-118 🟠 🟡 Ngoại hình trong DB gán nhầm người / lệch chương
-- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. 15 mô tả gỡ tạm đã có chủ sau G-119. Đã vẽ lại người bị ảnh hưởng (`design/k6-nhan-vat/ve-lai-g118.png`). Còn: deploy.
-- **2026-12-24:** đổi cách làm sang AI rà toàn bộ, máy chỉ định vị (máy xác định chủ thể chỉ đạt recall 44%). Chạy theo lượt 8 worker, tiến độ xem `python tools/looks_review.py status`. Changelog: 2026-12-24-g118-ra-ngoai-hinh.md.
-- Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
-- Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.
-- Vì sao các lần kiểm trước lọt: chỉ kiểm câu trích có tồn tại, không kiểm câu tả ai; người rà xem DB trước (thiên lệch xác nhận); không kiểm chéo giữa các nhân vật; không có bộ lỗi chuẩn để đo recall.
-- Quan hệ user xác nhận chưa có trong DB: Đổng Huyên Nhi là con của Vân Lộ lão ma (lão tổ Hợp Hoan Tông, nửa nam nửa nữ) và Hồng Phất (DB chỉ có Hồng Phất là sư phụ).
-
 ## Đã đóng
+- **G-121** ⚪ ✅ (2026-12-24) G-118 xoá nhầm "mặt đỏ" của Diệp Tính; Phúc Thiên Cư Sĩ sai giới tính và trùng c03102; Samus là người dịch; 97 người có câu tả mà chưa vẽ. **Đóng 2026-12-24:** đã sửa DB, vẽ thêm 42 người (bảng 32–34), deploy. Còn 54 người có câu tả nhưng quá ít hoặc không có dáng người: dùng bóng hoặc để trống.
+- **G-120** ⚪ ✅ (2026-12-24) 10 nhân vật thiếu dòng đời sau tách/gộp G-119. **Đóng 2026-12-24:** B14 đủ 100%, đã deploy.
+- **G-118** 🟠 ✅ (2026-12-23) Ngoại hình trong DB gán nhầm người hoặc lệch chương (khoảng 1/3 cờ audit hình báo nhầm vì lý do này). **Đóng 2026-12-24:** rà đủ 76/76 task bằng AI đọc chương gốc, áp DB, vẽ lại người bị ảnh hưởng, đã deploy. Bài học: kiểm câu trích có thật là chưa đủ, phải kiểm câu đó tả ai. Quan hệ còn thiếu chuyển sang G-122.
 - **G-111** 🟠 ✅ (2026-12-23) K4 thu thập log truy cập (cookie `vid` 400 ngày, từ khoá tìm kiếm, mốc `doc_den`, referer) nhưng web CHƯA có trang Quyền riêng tư: phải gắn `docs/k2-quyen-rieng-tu.md` vào trang K2 trước hoặc cùng lần deploy K3 đợt 2 + K4. Lưu ý: log 30 ngày có `vid` nên nối được các lượt của cùng 1 trình duyệt trong 30 ngày (đã nêu trong bản nháp). **2026-12-23:** đã có /quyen-rieng-tu (+ /gioi-thieu, /dieu-khoan, footer); chờ deploy. **Đóng 2026-12-23:** đã deploy, /quyen-rieng-tu trả 200.
 - **G-112** 🟠 ✅ (2026-12-23) `pha2_b14_life.py load` nạp lại mọi file kết quả nên làm mất gộp/tách của B16 trên `life_events` (10197 → 10811 mốc). Phải chạy lại `pha2_b16_curate.py split|merge|cross|hidden --write` sau mỗi lần load; `run_batches.py b14 --post` chưa tự làm việc này. **Sửa 2026-12-23:** `load` tự chạy split/merge/cross/hidden; split chạy lại nay chuyển cả mốc dòng đời (trước đó bỏ qua, nên DB deploy ngày 12-23 có mốc phần tách nằm ở đối tượng gốc). Soát Opus thấy thêm lỗi thứ tự gộp (c00025, c00079 thiếu 22 mốc), đã sửa: so từng dòng với bản 12-22 thiếu 0, thêm 27 mốc D4 (10224). Cần deploy lại. **Đóng 2026-12-23:** đã deploy, DB prod khớp DB local (sha256).
 - **G-036** 🔴 ✅ Khối chương lặp seq 1808-1870 (63 file, số in 1814-1875) = bản sao của seq 1871-1951 (số in 1876-1957), phát hiện 2026-12-17 bằng `tools/find_dup_chapters.py`. Đã đưa 1808-1870 vào `overrides.skip_seq` (giữ 1871-1951: chia chương đủ, số in nối khớp seq 1952 và chương cuối in 2446; cuối 1807 nối liền "Ma Dơi" nên không mất nội dung; seq 1823 là bản dịch khác của 1894). Còn mở: Pha 2 phải lọc mọi mục có chương trong `skip_seq` (14 lô 1807-1812…1870-1875 bị ảnh hưởng; vd Lực tôn giả chết ở 1815 và 1886 là cùng một cảnh). Giải thích luôn phần G-027 về 1833/1834 và G-028/G-030 (ghép chéo Thiết Long, Lực tôn giả… do cùng nội dung ở hai khối). **2026-12-23 kiểm DB**: Pha 2 B0–B6 đã lọc `skip_seq`; 15 cột seq / 11 bảng = 0 dòng trong khối, trừ 2 event #2246, #2247 (`end_seq` 1808 → cần sửa 1807). Còn: quét cột văn bản/JSON, rà G-027/028/030, deploy DB rồi đóng (~1 giờ, changelog 2026-12-23-ke-hoach-g036-k3.md). **2026-12-23 làm xong phần dữ liệu (chờ deploy DB)**: event #2246, #2247 `end_seq` 1808→1807 (DB local); `pha2_b5_facts.py` thêm `clamp()` (chương kết thúc rơi vào skip lùi về seq hợp lệ gần nhất, cho cả relations) và bỏ cả lô nằm trọn trong skip — phát hiện plot_thread #1627 (lô 1864-1869, `opened_chapter` null) lọt lọc, đã xoá. Quét mọi cột số/văn bản/JSON: chỉ còn nhãn lô 1807-1812/1870-1875 (hợp lệ) và số in tiêu đề chương; B6 không lỗi. Tự quyết: lùi về 1807 thay vì quy đổi sang chương tương ứng ở khối 1871+ (2 event đều diễn ra trong 1807). Đóng 2026-12-23: user bỏ qua deploy riêng; DB local đã sửa sẽ lên prod cùng lần deploy kế tiếp.

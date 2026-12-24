@@ -1,7 +1,7 @@
 # G-118: rà toàn bộ ngoại hình trong DB bằng worker
 
 date: 2026-12-24
-state: IN_PROGRESS
+state: DONE
 commit: 6b255ce
 
 ## Mục tiêu
@@ -64,3 +64,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - Dòng đời 10 người (5 worker Sonnet): B14 đủ 100%.
 - `curate.json` thêm hai mục: `gender` (sửa giới tính) và `not_char` (gỡ khỏi web), áp bằng `pha2_b16_curate.py hidden --write`.
 - Vẽ thêm 42 người có câu tả (bảng 32–34), bộ hình 626 người. Tên trùng hoặc chỉ khác dấu phải gán tay trong `ID` của `tools/xuat_hinh.py` (đã gặp: Bạch Anh bị gán sang Bạch Ảnh).
+- G-118, G-120, G-121 đóng; DB và 42 hình mới đã deploy prod 2026-12-24.
