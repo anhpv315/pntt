@@ -20,7 +20,8 @@ changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 - B3: khung.py -> khung.png, 25 dáng (17 mới); màu trên khung mới chỉ là màu thử
 - Luật bỏ user chốt: hình thái phép; nhân vật đã có hình; không tả hình và tên không gợi dáng. Đã áp trong lap_ds.py (BO)
 - Đã sửa theo góp ý: khổng tước đuôi dài vắt một bên; kiến nhìn thẳng, chân đối xứng; ong và cá thân một khối liền, không ghép mảng; ong bụng bầu; cua thêm 3 gai mỗi bên mai (linh thú nên có nét dữ hơn con vật thường); răng bọ cạp và rết là lưỡi liềm cong ít, khép gần miệng; sừng rết cong quặp (đã đổi kiểu răng và sừng cho nhau); thằn lằn, cá sấu mặt thuôn, mõm dài (cute vẫn phải giữ đặc trưng loài); đầu cá sấu hạ thấp, thân chếch ra sau cho gọn khung; kiến bỏ eo, bụng nối thẳng vào ngực; khổng tước chỉ thân lượn về phía đuôi, đầu và cánh thẳng, chân gắn dưới hông; rồng bay hai chân trước vươn về phía đầu, hai chân sau duỗi về phía đuôi
-- Chờ user: duyệt khung.png
+- So với hình nhân vật: so_nhan_vat.py -> so-nhan-vat.png; khác ở viền trắng (hao), nét 3.6 so với 4, kiểu mắt. Đề nghị bản 2 (thêm viền trắng, nét 4, giữ mắt thú)
+- Chờ user: chọn bản 1/2/3 trong so-nhan-vat.png, duyệt khung.png
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184
