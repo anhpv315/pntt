@@ -175,6 +175,8 @@
 - Thêm: c00065 Hắc Phượng Yêu Vương (Tiêu Quán) có alias Tiêu tiên tử / nữ tu họ Tiêu (nữ tu nhóm họ Chúc ch. 1328–1331, người khác; gộp do trùng họ). c00041 Diệp Dĩnh nhận mô tả "thiếu nữ vũ y" của lão tổ Diệp gia (ch. 2002, 2066).
 - Thêm: c00102 Lôi Lan có alias "Lan nhi", "thiếu nữ thanh tú" (thị nữ của Đại nhi, ch. 1224).
 - Thêm: c00202 Kim lão quái (Cổ Kiếm Môn) lẫn với tổ phụ Kim Bàn Tử ở Linh giới (ch. 1282, kim sắc tiểu đồng tử); c00194 Âu Dương gộp 3 người (đại hán Khôi Tinh Đảo s371, sư đệ Tiểu Cực Cung s1049, nho sinh Thiên Trắc thành s1327); c00215 Hoàng Lương Linh Quân lẫn Hoàn thiếu niên (s1245).
+- Nghi: c00295 Triệu lão gộp Triệu trưởng lão Tinh Cung (ro 1112) với lão giả canh gác đoàn Chúc tiền bối (ro 1330); c00302 Diệp Sở lẫn thiếu chủ áo bào trắng.
+- Thêm: c00558 Bạch Quả (bé gái con Bạch Hóa Cập) nhận mô tả của nữ Giác Xi tộc cùng tên (ch. 1659); c00392 Huyết Thị nhận 4 mệnh đề của Thiết La c00398 (đại hán đầu bóng áo đỏ máu, ch. 302); c00524 Xích Ảnh gộp Tử Vân thượng nhân (ch. 1303).
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương

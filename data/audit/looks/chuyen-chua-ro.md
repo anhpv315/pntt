@@ -22,3 +22,8 @@
 - c00065|1330|1 «thanh tú» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1329 | hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.
 - c00102|1224|0 «vóc dáng thon thả» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
 - c00102|1224|1 «gương mặt thanh tú» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
+- c00558|1659|0 «ngân y» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
+- c00558|1659|1 «nhỏ nhắn» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
+- c00558|1659|2 «xinh đẹp» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
+- c00558|1659|3 «ngân giác vài tấc giữa trán» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
+- c01720|957|0 «tóc bạc» -> bạch phát lão giả (đại sư pháp trận) | seq 957 | Bạch phát lão giả này là một gã đại sư pháp trận phụ trách việc giải trừ phong ấn
