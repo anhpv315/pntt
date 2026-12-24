@@ -5,12 +5,17 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
-state: PAUSED
-stopped_at: Đã gộp 59 id, mở 26 trang (chưa deploy); vừa vẽ/sửa 8 hình theo ảnh phim, đã xuất ra web ở máy, chờ user duyệt
-next: User duyệt theo-phim.png; rồi G-123: gộp c00485 vào c00162, rà 28 + 175 id, trình danh sách; deploy; vẽ hình 26 trang mới
-blocker: user duyệt 8 hình
+state: IN_PROGRESS
+stopped_at: Lượt 1: 8 subagent đang rà 227 nhân vật generic (kq_g123_1..8.json); bản lưu DB data/pntt.db.bak-g123b
+next: Lượt 2: 4 subagent rà vat_1..4.json (156 mục gaps); áp phần chắc vào curate/DB; dòng đời + hình trang mới; Báo Lân thú; kiểm web; hỏi deploy
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Kế hoạch dọn phần còn dở (user duyệt chạy bằng subagent)
+- Hướng dẫn + dữ liệu: data/audit/ra-soat/ (huong-dan.md, g123_1..8, vat_1..4); kết quả kq_*.json cùng thư mục
+- Chỉ áp conf high/med đã kiểm quote; ca mơ hồ gom lại cho user chốt; deploy hỏi user trước
+- User duyệt 8 hình theo phim; râu Lý Hóa Nguyên vẽ lại (rau_kieu quai_ngan)
 
 ### 🚧 2026-12-24 — Vẽ 8 hình theo ảnh phim và lời user (chờ duyệt)
 - Bảng xem: design/k6-nhan-vat/theo-phim.png; khai báo ở cuối bang_them.py; đã chạy xuat_hinh.py (627 hình), chưa deploy
