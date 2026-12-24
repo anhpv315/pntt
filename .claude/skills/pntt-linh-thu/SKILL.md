@@ -15,6 +15,9 @@ Mọi file ở `design/k7-linh-thu/`:
 
 ## Bài học (2026-12-25, user chê "làm rất ẩu")
 Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai đặt rời sau lưng, lửa/bọt/cánh/mắt bay lơ lửng, vũ khí đứng cạnh tay, đầu hổ mình ưng vẽ thành mèo dán cánh, mô tả chương gốc không đọc (mộc viên thú lông trắng cầm gậy vàng mà vẽ nâu cắm lá). Mọi bước dưới đây để tránh lặp lại.
+- `cat()` kẻ lại viền của CẢ đường bao (thân khung 01 gồm cả đuôi mảnh): bộ phận phủ lên (đuôi xù, cánh) phải chèn SAU lớp cat, nếu không viền cũ hiện đè lên.
+- Mắt/chi tiết thêm vào đầu: chèn ở cuối nhóm đầu, không chèn trước mõm (mắt khung vẽ sau mõm sẽ đè mất).
+- Số chương ở phiếu là read_order, file `data/chapters/NNNN.txt` là seq: tìm file bằng `grep -l "<tên>" data/chapters/*.txt`.
 
 ## Quy trình
 

@@ -9,7 +9,9 @@ Phiếu dưới đây lấy từ chương gốc (số = read_order). Luật vẽ
 - Vật cầm đặt sau bàn tay để tay che như đang nắm.
 - Màu khung đổi cả `fill` lẫn `stroke` (bản đầu chỉ đổi fill nên tay, bụng vượn còn xám).
 
-## Lô 1 — thú, vượn
+## Lô 1 — thú, vượn (vẽ lại xong 2026-12-25, `dot2-1.png`)
+
+Lưu ý: số chương trong phiếu là read_order; file chương là seq (lệch ~60 ở đoạn sau, vd ro 2060 = seq 2123).
 
 | Con | Chương gốc | Bản đầu sai | Vẽ lại |
 |---|---|---|---|
@@ -18,10 +20,10 @@ Phiếu dưới đây lấy từ chương gốc (số = read_order). Luật vẽ
 | Tuyết Hống thú | 1043: rất giống sư tử; sống ở hố huyền băng | tinh thể băng lơ lửng trên lưng | thân trắng lam + bờm sư tử ôm đầu |
 | cự lang | 1227: tọa kỵ của thành chủ, giương nanh múa vuốt | mặt mèo | đầu sói (tai nhọn, mõm dài), lông xám, yên cưỡi trên lưng |
 | Chân linh Kỳ lân | 1573: chỉ nhắc bản nguyên; tả theo dáng kỳ lân | lửa bay ở chân và cạnh đuôi | một sừng, vảy cắt theo thân, bờm lửa ôm đầu, chóp đuôi là ngọn lửa |
-| ám thú | 1614: dị thú rừng Ám Thú, đêm mạnh lên; điển tịch tả rất ít | – | giữ dáng thú tối màu, mắt tím sáng |
+| ám thú | 1616 (seq): giống cự lang phóng to ba bốn lần, lông đen thui, đuôi dài, răng sắc; loại cao giai có mắt thứ ba | – | đầu sói lông đen, đuôi xù dài; mắt tím tự chọn ✅ |
 | Điệp Vĩ Thú | 1955: độc thú thành thú triều; tên = đuôi bướm | cánh tím bay rời sau đuôi | chóp đuôi mọc đôi cánh bướm, màu độc |
-| Hàn Thủy Tê | 2013: da dày thịt béo, phun hàn khí, kéo thuyền, mặc thú giáp | mèo ngồi, lửa lam trên đầu | "tê" = tê giác: thân lam xám, sừng trên mõm, nếp da dày; không lửa |
-| Từ Quang Thú | 2060: cự thú vàng sẫm, hơn mười con mắt, sỏi đá trên thân, mắt phun quang năm màu | mắt rải trên lưng | hơn mười mắt dồn trên mặt, khối đá cắt theo thân |
+| Hàn Thủy Tê | 2013 (seq 2076): da dày thịt béo, phun hàn khí, dài năm sáu trượng, lam quang toàn thân, dáng như bò biển, kéo thuyền, mặc thú giáp | mèo ngồi, lửa lam trên đầu | "tê" = tê giác: thân lam xám, sừng trên mõm, nếp da dày; không lửa |
+| Từ Quang Thú | 2060 (seq 2123-2124): vàng sẫm, hơn mười mắt lồi trên đỉnh đầu, sỏi đá trên thân, mắt phun quang năm màu | mắt rải trên lưng | 11 mắt (2 chính + 9 trên đỉnh đầu, tròng năm màu), bỏ tai, đá cắt theo thân ✅ |
 | mộc viên thú | 1312: lông trắng bạch, cao bảy tám trượng, cầm đại côn màu vàng | nâu, cắm lá | vượn đứng lông trắng, tay nắm gậy vàng |
 | Oán viên thú | 1377: yêu hầu, đầu bốn tai, cầm thạch mâu thô tỏa bạch quang nhạt, lông vàng thẫm | tai là hai quả bóng, mâu đứng rời | vượn đứng lông vàng thẫm, bốn tai mọc từ đầu, tay nắm mâu đá |
 
