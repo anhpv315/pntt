@@ -169,6 +169,10 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
+### G-121 ⚪ 🔓 G-118 xoá nhầm "mặt đỏ" của Diệp Tính (c00752)
+- **2026-12-24:** worker xoá vì ch. 143 là "mặt đỏ tới mang tai" (tức giận), nhưng ch. 144 tả "một vị lão giả mặt đỏ" chính là họ Diệp. Hình vẽ giữ mặt đỏ; DB cần trả lại mệnh đề (qua `luot2.json`, ch. 144).
+- Chưa có hình vì không còn câu tả riêng: Thiên Sát Chân Quân, Bạch Ảnh, Tiểu Hắc (đệ nhị Nguyên Anh). Có câu tả mà chưa vẽ: Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, Lý tiên sinh, Phan Thanh, Triệu lão (Hóa Thần canh núi), Âu Dương (Ngọc Hoàn Cư), Âu Dương (Linh giới), Kim sắc đồng tử, bạch y trưởng lão Tinh Cung, Phù lão (Vân thành).
+
 ### G-120 ⚪ 🔓 10 nhân vật chưa có dòng đời sau tách/gộp G-119
 - **2026-12-24:** B14 trước đó đủ 100%, sau G-119 còn thiếu D2 1, D3 1, D4 8: c01273 Trình Thiên Khôn, c00437 Hỏa Long Đồng Tử, c03646 Nguyệt tiên tử, c03647 Tiêu tiên tử, c03651 Phan Thanh, c01067 Cát Lạp, c02240 Mộng Tường, c02586 Thục Thử, c03581 Ô Linh, c03639 Kim sắc đồng tử.
 - Cách làm: `python3 tools/run_batches.py b14 D2` (rồi D3, D4). Không chặn việc vẽ lại.
@@ -186,7 +190,7 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 
 ### G-118 🟠 🟡 Ngoại hình trong DB gán nhầm người / lệch chương
-- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. 15 mô tả gỡ tạm đã có chủ sau G-119. Còn: vẽ lại người bị ảnh hưởng, deploy.
+- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. 15 mô tả gỡ tạm đã có chủ sau G-119. Đã vẽ lại người bị ảnh hưởng (`design/k6-nhan-vat/ve-lai-g118.png`). Còn: deploy.
 - **2026-12-24:** đổi cách làm sang AI rà toàn bộ, máy chỉ định vị (máy xác định chủ thể chỉ đạt recall 44%). Chạy theo lượt 8 worker, tiến độ xem `python tools/looks_review.py status`. Changelog: 2026-12-24-g118-ra-ngoai-hinh.md.
 - Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
 - Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.

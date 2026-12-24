@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-118/G-119 đã áp vào DB; tiếp theo rà hình vẽ của người bị ảnh hưởng, gắn hình lên web
+task: G-118/G-119: vẽ lại người có ngoại hình đổi; tiếp theo gắn hình lên web
 state: IN_PROGRESS
-stopped_at: Áp xong tách/gộp G-119 và ngoại hình G-118 vào data/pntt.db (sao lưu .bak-g118, .bak-g119), chưa deploy
-next: Lập danh sách nhân vật đã vẽ có ngoại hình đổi sau G-118/G-119, đối chiếu và vẽ lại; rồi gắn hình lên web, deploy
+stopped_at: Vẽ lại xong, user đã chốt các ca mâu thuẫn; bộ 584 người; chưa commit, chưa deploy
+next: Gắn hình nhân vật lên web, rồi deploy cả DB G-118/G-119
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Vẽ lại theo G-118/G-119
+- Bảng xem: design/k6-nhan-vat/ve-lai-g118.png (21 hình); khai báo ở cuối bang_them.py
+- User chốt 2026-12-24: Bích Ảnh, Húc Thiên, Linh Long theo truyện; Triệu Vô Quy giáp vàng (can-chot.md, mục Lật lại)
+- Lỗi DB nhỏ và người chưa có hình: G-121
 
 ### 🚧 2026-12-24 — G-118 rà ngoại hình, G-119 tách/gộp nhân vật
 - G-118 xong 76/76 task, 5.373 mệnh đề, đã áp DB: 1.287 sửa chương, 26 sửa lời, 37 chuyển người, 17 xoá, 2 không rõ.
@@ -49,7 +54,7 @@ changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 - User chọn khác truyện: Nguyên Dao áo đỏ cổ V (truyện: lục, ch. 1789), Cực Âm lửa xanh lá (truyện: đen, ch. 400)
 - User chốt: Tử Linh chưa cần bản áo trắng; Ngụy Vô Nhai tóc hoa râm, kèm độc xà. User sẽ tự rà và góp ý dần những người còn lại
 - Lượt 50 (bang-7 Nhân giới, bang-8 Linh giới, bang-9 Ma giới) chờ user góp ý; nguồn ở nguon-luot-lon.md
-- Chờ user chọn: Ô Sửu hàm xương (đang dùng) hay chuỗi xương (o-suu-thu.png, `chuoi_xuong`); Báo Lân thú giữ dạng nữ đồng (đang dùng) hay dạng báo
+- User chốt 2026-12-24: Ô Sửu giữ cả hàm xương và chuỗi xương. Chờ user chọn: Báo Lân thú giữ dạng nữ đồng (đang dùng) hay dạng báo
 - Còn 782/969 người chưa vẽ, khoảng 366 có câu tả; nhóm từ 3 lô còn 120, trong đó 81 có tả. Đã đề xuất vẽ thêm khoảng 50 người nhóm này rồi dừng, user chưa trả lời
 
 ### ✅ 2026-12-23 — Footer + chú thích (đã deploy)

@@ -57,7 +57,7 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Hợp Hoan lão ma | hắc bào đại hán (834); đại hán mặc hắc bào (840) | đại hán hắc bào |
 | Lục Đạo Cực Thánh | khi lộ diện thì mặt và dáng người khác hẳn Vạn Thiên Minh; sau lưng hiện sáu hư ảnh yêu ma (1160) | sáu hư ảnh yêu ma sau lưng |
 | Vương Thiên Cổ | hắc bào, mặt nho nhã (665) | môn chủ Quỷ Linh Môn, nho nhã |
-| Ô Sửu | thân hình khô gầy, vẻ mặt âm hiểm (376); thấp lùn, mặt xấu xí (399); thanh niên thấp bé vô cùng xấu xí (441) | man rợ hơn theo ý user: hàm xương che cằm, tóc xù, mắt đỏ (tự thêm) |
+| Ô Sửu | thân hình khô gầy, vẻ mặt âm hiểm (376); thấp lùn, mặt xấu xí (399); thanh niên thấp bé vô cùng xấu xí (441) | man rợ hơn theo ý user: hàm xương che cằm, chuỗi xương ở cổ, tóc xù, mắt đỏ (tự thêm) |
 | Thanh Dịch cư sĩ | áo vàng, lông mi trắng, nho sinh gầy gò cầm thẻ tre (424); nho sinh lão giả (442); áo nho sam, cánh tay khô gầy (452); mặc nho sam, vuốt râu (473); nho sinh lão giả (485) | nho sinh già, thẻ tre |
 | Vạn Thiên Minh | trung niên áo tím đai ngọc, mặt chữ điền, mày rậm (426); mặc tử bào, mặt chữ điền, lông mày rậm (1160); không tả râu | môn chủ Vạn Pháp, tử bào đai ngọc, không râu |
 | Ngụy Vô Nhai | thanh sam lão giả (771); thanh sam lão giả (790); ẩn trong lục vụ (khói xanh) (804); mặt trắng bệch, hai mắt ảm đạm khi bị thương (811); da tay trong suốt, sắc mặt hồng nhuận (834); chủ tu độc công, Phúc Thi chi độc (độc rắn) (782); độc vụ ngưng thành Độc Giao bích lục (813) | lão giả thanh sam, độc vụ, độc xà đen xanh rêu; tóc hoa râm theo user |
@@ -669,3 +669,29 @@ Trích từ `character_profiles` trong DB (số trong ngoặc là số file chư
 | Hồ Nham | c.2206: ông lão gầy còm mặc áo đen, lo sợ khom người chào Thánh Tổ; thành Hắc Hồ (DB khớp) | Ông lão Ma tộc gầy, lưng khom, áo đen, râu thưa, dáng sợ sệt |
 | Hoàng Sa lão quái | c.2211: lão già tóc vàng đầy đầu, mặt bình thường, áo dài xám, vòng sáng vàng bay quanh người (đã tu thổ thuộc tính tới mức cao nhất); Thánh Tổ Ma tộc, chủ thành đất vàng (DB khớp) | Lão Thánh Tổ tóc vàng xoã, áo xám, quầng sáng vàng nhạt, ngồi vững như đất |
 | Cách Minh | đạo sĩ cao gầy, mặt hơi đen, áo bào bát quái, phất trần sợi bạc (2262) | Giao long lam hoá đạo sĩ, thanh quý lạnh, phất trần bạc |
+
+## Vẽ lại 2026-12-24 (theo G-118, G-119; dòng dưới thay dòng cùng tên ở trên)
+
+| Nhân vật | Truyện tả (chương) | Vẽ |
+|---|---|---|
+| Bích Ảnh | bản thể lão già nhăn nheo khô héo, hai mắt đục ngầu, áo xanh lục (2332); lão tăng áo bào tro là hoá thân (2330) | lão già tóc bạc râu ngắn, áo xanh lục |
+| Húc Thiên | tiểu ảnh hắc bào cưỡi huyết vân, mắt lanh lợi, chính là "Húc Thiên đại nhân" (1240); trường bào, song mục sắc bén (1242) | hắc bào; viền và lớp trong đỏ suy theo huyết vân |
+| Linh Long | bạch phát lão giả Diệp gia, trận pháp sư (957) | lão giả tóc bạc; áo tím nhạt là suy đoán |
+| Kim lão quái | tóc bạc, mặt hồng hào, tay rất to (831); "cầu phát lão giả" = tóc xoăn (835); to béo (1131) | lão to béo tóc bạc xoăn |
+| Liễu nhi | Lam Sam thiếu nữ (1211, 1215); thủ trạc bích lục khảm linh thạch (1212) | áo lam, vòng tay xanh lục |
+| Diệp gia lão tổ | thiếu nữ 17–18, võ y ngũ sắc (1762); áo lông chim năm màu, cười hì hì (ro 1939); vũ y (2003) | thiếu nữ áo lông chim năm màu |
+| Triệu Vô Quy | khoảng ba mươi, mặt trắng không râu, chiến giáp vàng (1252); hôm sau thay đồ nho sinh (1255) | kim giáp |
+| Lý Hóa Nguyên | mặt lạnh như băng (234); dáng nho sinh áo trắng là của Lý tiên sinh (1216) | màu áo, ria, quan là suy đoán |
+| Bạch Châu nhi | nữ xà 16–17 tuổi xinh đẹp, tóc đen dài, lúm đồng tiền (1477); mắt đen dị thường (1480); "đen thui" là túi da | da sáng, đuôi rắn |
+| Diêu Phong | đeo hai thanh trường đoản kiếm sau lưng (610); áo xanh là của Hàn Lập | hai kiếm đỏ lam; áo vàng nâu suy theo đồng môn Kim lão quái |
+| Kim Cổ | hán tử cao gầy mặc vải thô (2004) | trung niên không râu, vải thô |
+| Khôn Vô Cực | dáng cao lớn, giọng băng hàn (921); quầng đen là quang hà giấu mặt | bỏ quầng đen |
+| Quang Ương | da ngăm đen (2109), không có căn cứ "thấp" | bỏ dáng lùn |
+| Ma viên (Ma tôn) | đầu trọc ba sừng vàng, răng nanh (1561); tử sắc chiến giáp (1566); không có lông tím | da đen xám, giáp tím |
+| Thiết La | một trong tứ đại Huyết Thị: đại hán cường tráng, đầu bóng lưỡng, không lông mày, đồ đỏ máu (302, 307, 314) | gộp hình Huyết Thị |
+| Mộng Tường | cánh lớn gấp đôi, con ngươi đạm kim, da đỏ đậm (1332); tức Bất Tử Vương, Bất Diệt (1334, 1337) | gộp hình Bất Diệt (Dạ Xoa Vương) |
+| Tư lão | lão giả họ Tư, đi cùng Nguyệt tiên tử (1669); vuốt râu (1670) | lão giả râu dài; màu áo là suy đoán |
+| Tư chưởng quỹ (Khung Vũ Cát) | lão giả sắc mặt khô vàng, mũi ưng, ngồi ngủ gật (1233) | hình Tư lão cũ |
+| Tiểu Hắc (tiệm luyện khí) | tráng hán da ngăm đen (219) | hình Tiểu Hắc cũ |
+| Vệ sư huynh | tóc trắng xám bù xù rối tung che mặt, Lạc Vân Tông (613) | hình Thiên Sát Chân Quân cũ, áo xanh nhạt (suy đoán) |
+| Bạch quỷ | nữ tử bạch bào, tóc dài đen, nửa mặt xinh đẹp nửa mặt xanh khô, mắt lam (1419) | hình Bạch Ảnh cũ; nửa mặt khô chưa có bộ phận |

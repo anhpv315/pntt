@@ -11,7 +11,7 @@ Mỗi mục: quy tắc → cách kiểm (máy hoặc mắt) → ví dụ đã g�
 
 ## A. Nguồn
 1. **Mọi chi tiết phải có nguồn**: chương gốc xác nhận, hoặc ghi "chỉ DB có", hoặc "suy đoán". DB hay gán nhầm câu tả của người khác cùng cảnh, số chương lệch 1–7.
-   Kiểm: `nguon-luot-lon.md` mỗi người có số chương; dòng `tu_them` trong `hang-doi/phieu-*.md`. Ví dụ: áo trắng của Triệu lão, thủ trạc của Liễu nhi, tóc xoăn của Kim lão quái là của người khác.
+   Kiểm: `nguon-luot-lon.md` mỗi người có số chương; dòng `tu_them` trong `hang-doi/phieu-*.md`. Ví dụ: da ngăm của Tiểu Hắc, mũi ưng của Tư lão là của người khác trùng họ, trùng tên. Trước khi kết luận gán nhầm, tìm thêm vài chương lân cận: tóc xoăn Kim lão quái, thủ trạc Liễu nhi từng bị bỏ nhầm chỉ vì lệch chương.
 2. **Trùng người khác tên**: so với danh sách đã vẽ (`hang-doi/da-ve.txt`), cả biệt danh, đạo hiệu, tên trước/sau đổi.
    Ví dụ: Băng Phách tiên tử = Băng Phách; Thanh Văn = Tùng Văn; Tiêu Sá = Huyền Cốt; Từ chủ cửa hàng = Từ chủ tiệm; Phúc Thiên Cư Sĩ = lão tổ Bạch gia. Ngược lại có cặp cùng tên mà khác người (Bất Diệt Dạ Xoa Vương ≠ Bất Diệt Thiên Tôn; Xa Kỵ ≠ Xa Kỵ Cung; Kim lão ma ≠ Kim lão quái): user là người chốt.
 3. **Màu bộ phận theo đúng chữ truyện**: "rắn phỉ thúy" phải xanh ngọc, "lẵng hoa xanh biếc" phải xanh; không dùng lại bộ phận có sẵn với màu của người khác.
@@ -67,7 +67,7 @@ Mỗi mục: quy tắc → cách kiểm (máy hoặc mắt) → ví dụ đã g�
 ## I. Góp ý user khi chốt bảng (2026-12-23)
 21. **Ngoại lệ user chủ động đưa ra** được giữ dù không có nguồn (vd lửa lam Huyền Cốt); ghi vào `hang-doi/audit/da-ra.json` để máy không báo lại.
 22. **Yêu tộc**: màu tóc lạ (xanh...) và ánh mắt yêu tộc (`nhin='trang'`) là hợp lệ khi người đó thuộc yêu tộc, kể cả khi truyện không tả cụ thể (Hoa Thạch lão tổ, Hắc Lân). Nhân tộc, ma tu nhân tộc thì vẫn theo QT5.
-23. **Nhiều giai đoạn hoặc nhiều thân**: vẽ giai đoạn/thân user chốt; mặc định ưu tiên bản thể và giai đoạn trưởng thành có mô tả rõ nhất, không vẽ hoá thân tạm (Bích Ảnh vẽ lão tăng áo bào tro; Mặc Thải Hoàn vẽ thiếu phụ, không vẽ bé gái).
+23. **Nhiều giai đoạn hoặc nhiều thân**: vẽ giai đoạn/thân user chốt; mặc định ưu tiên bản thể và giai đoạn trưởng thành có mô tả rõ nhất, không vẽ hoá thân tạm (Bích Ảnh vẽ lão già áo xanh lục (ch. 2332), không vẽ lão tăng áo tro; Mặc Thải Hoàn vẽ thiếu phụ, không vẽ bé gái).
 24. **Danh hiệu dùng chung**: một danh hiệu có thể chỉ nhiều người (vd "Hợp Hoan lão ma" là danh hiệu đại trưởng lão Hợp Hoan Tông). Phải xác định đúng người trong cảnh trước khi lấy câu tả.
 
 ## H. Công cụ

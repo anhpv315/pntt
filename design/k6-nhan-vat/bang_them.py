@@ -505,3 +505,49 @@ _sua('Hợp Hoan lão ma', rau=None)
 _sua('Mặc Thải Hoàn', dinh='vong2', cai='tram', tram='#C9A24A', sau='song', ao='#B58FC0', vien='#F1E6F6', dai='#6E4E8A')  # tách Vân Lộ lão ma (áo hồng, búi trâm hồng)
 _sua('Thiết La', ao='#4A3A32', vien='#9A6A4A', ao2='#6E5646')  # QT9 tách Tiểu Ngạc (6.0): áo/giáp nâu sẫm (màu là suy đoán, tà tu), vẫn khác Huyết Thị đỏ
 _sua('Mặc Thải Hoàn', ao='#E6F5F0', ao_d='#B9D9CF', giay='#4E8276', vien='#A9D6C8', dai='#5E9C8E', tram='#7FBFAE')  # user: áo xanh ngọc rất nhạt, gần như trắng
+# ---- 2026-12-24: vẽ lại theo mô tả đã sửa ở G-118/G-119 (nguồn: nguon-luot-lon.md, mục cùng ngày)
+def _doi_ten(cu, moi): next(c for _t, ds in BANG.values() for c in ds if c.ten == cu).ten = moi
+def _bo(ten):
+    for _t, ds in BANG.values(): ds[:] = [c for c in ds if c.ten != ten]
+def _long_vu(x, y, g, m, s=1): return f'<g transform="translate({x},{y}) rotate({g}) scale({s})">' + p('M-13,0 C-18,18 -11,36 0,46 C11,36 18,18 13,0Z', m) + net('M0,6 L0,34', LINE, 2) + '</g>'
+_NS = ('#D2503E', '#F0C64E', '#FFF7E6', '#4FA86E', '#4F8FCB')
+v.AO_LOT['vu_y'] = lambda c: ''.join(_long_vu(x, -46 - abs(x)*.06, -x*.12, _NS[i % 5]) for i, x in enumerate((-80, -54, -27, 0, 27, 54, 80))) + ''.join(_long_vu(x, -72, -x*.12, _NS[(i+2) % 5]) for i, x in enumerate((-66, -40, -13, 13, 40, 66)))  # vạt áo lông chim năm màu
+v.AO_NGOAI['vu_y'] = lambda c: both(''.join(_long_vu(x, y, g, m, .95) for x, y, g, m in ((88, -178, -42, _NS[4]), (72, -190, -26, _NS[3]), (54, -198, -10, _NS[0]))))  # vai áo lông chim
+v.SAU['song_kiem_do_lam'] = lambda c: v.kiem_lung(-56, '#C8432F', '#7A2A20', GOLD) + v.kiem_lung(56, '#3F78B8', '#28486A', GOLD)
+v.TRUOC['thu_trac'] = lambda c: net('M25,-120 Q32,-107 26,-94', LINE, 13) + net('M25,-120 Q32,-107 26,-94', '#3FAE7A', 7) + el(30, -107, 4, 4, '#EAF8F0', '')
+_XOAN = ((-98, 26, 17), (-108, 0, 18), (-108, -30, 20), (-94, -60, 21), (-72, -88, 21), (-42, -108, 21), (-8, -116, 21), (28, -112, 21), (60, -96, 21), (86, -70, 21), (104, -40, 20), (109, -8, 18), (100, 20, 17))
+_XT = 'M-90,34 C-86,16 -84,-4 -78,-22 C-58,-66 -24,-74 0,-72 C24,-74 58,-66 78,-22 C84,-4 86,16 90,34'
+v.MAI['xoan'] = lambda c: ''.join(el(x, y, r, r, c.toc) for x, y, r in _XOAN) + p(_XT + ' L100,24 C112,-40 84,-114 0,-116 C-84,-114 -112,-40 -100,24Z', c.toc, '') + net(_XT, LINE, 4) + ''.join(net(f'M{x*.88-7:.0f},{y*.88:.0f} q7,-11 13,-2 q1,8 -6,7', b.BONG, 3) for x, y, r in _XOAN[2:-2])  # tóc xoăn
+# mô tả bị gán nhầm: giữ hình cho đúng chủ, đổi tên
+_doi_ten('Tư lão', 'Tư chưởng quỹ (Khung Vũ Cát)')  # mũi ưng, da khô vàng (ch. 1233)
+_doi_ten('Tiểu Hắc', 'Tiểu Hắc (tiệm luyện khí)')  # tráng hán da ngăm (ch. 219)
+_doi_ten('Bạch Ảnh', 'Bạch quỷ')  # bạch bào, nửa mặt khô (ch. 1419); Bạch Ảnh thật chỉ tả 'bạch ảnh mờ ảo' (ch. 1452)
+_doi_ten('Thiên Sát Chân Quân', 'Vệ sư huynh')
+_sua('Vệ sư huynh', ta='trưởng lão Lạc Vân Tông canh cửa đá, tóc trắng xám rối bù', ao='#6E7F8C', vien='#D5DDE2', dai='#44525C', giay='#353F47', mieng='mim', may='xuoi', co_ao='tron')  # ch. 613; áo là suy đoán
+# hai hình là một người: giữ một
+_bo('Huyết Thị')
+_sua('Thiết La', ta='một trong tứ đại Huyết Thị, đầu bóng, không lông mày, đồ đỏ máu', ngoai=None, may='khong', ao='#9A1A22', vien='#4A0D13', dai='#3A1014', giay='#2E0C10', da='#C98E6E', toc='#C98E6E', nhin='sac', mong='#E0353A')  # ch. 302
+_bo('Bất Diệt (Dạ Xoa Vương)')
+_sua('Mộng Tường', ta='Bất Tử Vương (Bất Diệt), Dạ Xoa da đỏ đậm, mắt vàng nhạt, cánh to')  # ch. 1332, 1334, 1337
+# vẽ lại
+_sua('Bích Ảnh', ta='bản thể lão già nhăn nheo khô héo, mắt đục, áo xanh lục', tran=False, sau='dai', mai='nguoc', dinh='nho', cai='tram', tram='#6E4A35', ao='#4E7A4C', vien='#A9C49A', dai='#33502F')  # ch. 2332; áo bào tro là hoá thân
+_sua('Húc Thiên', ta='Huyền Linh Khí Linh tộc, hắc bào, mắt sắc', ao='#25242C', vien='#A8323C', dai='#5A1A22', giay='#451419')  # hắc bào, cưỡi huyết vân (ch. 1240); viền đỏ suy theo huyết vân, Huyết Liên
+_sua('Linh Long', ta='Diệp gia, lão giả tóc bạc, trận pháp sư', toc=BAC, gia=1, mai='nguoc', dinh='nho', cai='tram', tram='#6A5A48', may='xuoi')  # ch. 957
+_sua('Kim lão quái', ta='Cổ Kiếm Môn, lão giả to béo tóc bạc xoăn, mặt hồng, tay to', mai='xoan')  # 'cầu phát lão giả' (ch. 835)
+_sua('Liễu nhi', phu=['thu_trac'])  # ch. 1212
+_sua('Diệp gia lão tổ', ta='dáng thiếu nữ, áo lông chim năm màu, giống Diệp Dĩnh', lot='vu_y', ngoai='vu_y')  # ch. 1762, 2002
+_sua('Triệu Vô Quy', ta='Thiên Vệ Thiên Uyên Thành, chiến giáp vàng, mặt trắng không râu', ao='#C9962E', ao2='#F2CC58', vien='#FFF3C8', dai='#7A5420', giay='#5E401A', lot=None, ngoai='giap', cai='quan', tram='#F2CC58', co_ao='dung')  # ch. 1252
+_sua('Lý Hóa Nguyên', ta='sư phụ Hàn Lập, mặt lạnh như băng', cai='quan', tram='#B8C4CC', mieng='mim')  # bỏ dáng nho sinh (của Lý tiên sinh, ch. 1216)
+_sua('Bạch Châu nhi', ta='xà nhân thiếu nữ xinh đẹp, tóc đen dài, đuôi rắn trơn, lúm đồng tiền', da='#FBE8DC', moi='#C4605E', ma=True)  # 'da đen' là túi da đen (ch. 1477)
+_sua('Diêu Phong', ta='đệ tử Cổ Kiếm Môn, hai kiếm đỏ lam sau lưng', ao='#C9A766', vien='#F3E7C6', dai='#6A4E28', giay='#553E20', phu=['song_kiem_do_lam'])  # áo xanh là của Hàn Lập (ch. 610); áo vàng nâu suy theo đồng môn Kim lão quái
+_sua('Kim Cổ', nhin='thuong', ta='trưởng lão Linh tộc, hán tử cao gầy, áo vải thô', toc='#3A322C', rau=None, gia=0, da='#E3C5A2', ao='#A79673', vien='#D2C4A2', dai='#6A5A40', giay='#55482F', tram='#7A5A36', co_ao='tron')  # ch. 2004
+_sua('Khôn Vô Cực', phu=[])  # quầng đen chỉ để giấu mặt ở buổi trao đổi (ch. 921)
+_sua('Quang Ương', ta='lái thuyền Ma tộc, da ngăm, nhanh nhảu, khăn quấn đầu', co=1)  # không có căn cứ 'thấp' (ch. 2109)
+_sua('Ma viên (Ma tôn)', da='#4A464E')  # cự viên màu đen, không phải lông tím (ch. 1566)
+BANG[27][1].append(M('Tư lão', 'lão giả họ Tư đi cùng Nguyệt tiên tử, vuốt râu, thận trọng', '#EBCFAE', HOARAM, '#6F8FA0', '#DDE7EA', '#42596A', sau='vai', dinh='bui', cai='tram', tram='#5A4A3A', mai='nguoc', rau=True, rau_kieu='dai', nhin='hien', may='xuoi', mieng='cuoi', gia=1, co_ao='cheo'))  # ch. 1669, 1670; màu áo là suy đoán
+# QT9: tách cặp giống 6-7 bằng chi tiết suy đoán
+_sua('Vệ sư huynh', ao='#8DAFC6', vien='#EEF4F8', dai='#4F7390', giay='#3F5C73')  # Giáp Thiên Mộc
+_sua('Húc Thiên', lot='khoac', ao2='#8A2630', mieng='nhech')  # Cát Thiên Hào, Vương Thiên Thắng
+_sua('Linh Long', sau='khong', dinh='cao', cai='tram_cao', tram='#6A5A48', ao='#8C82AE', vien='#EDE8F5', dai='#574E78', giay='#463E60')  # Từ Trường Cảnh
+_sua('Bạch quỷ', sau='song')  # Cốc Vân
+_sua('Ô Sửu', ta='thấp lùn, xấu xí, hung ác, hàm xương che cằm, đeo chuỗi xương', phu=[x for x in next(c for _t, ds in BANG.values() for c in ds if c.ten == 'Ô Sửu').phu if x not in ('ham_xuong', 'chuoi_xuong')] + ['chuoi_xuong', 'ham_xuong'])  # user 2026-12-24: giữ cả hai chi tiết

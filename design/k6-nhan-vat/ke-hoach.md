@@ -83,7 +83,7 @@ Khai báo ở `luot_lon.py`, bộ phận ghép ở `bo_phan.py`, truyện tả g
 Người có từ 3 lô trở lên và có câu tả ngoại hình. Bảng 7 Nhân giới, 8 Linh giới, 9 Ma giới và giới ngoại; nguồn từng người ở `nguon-luot-lon.md`.
 - Tự thêm đáng chú ý: tai và đuôi khỉ của Đề Hồn, râu và cánh trùng của Kim Đồng, chồi lá của Chi tiên, đốm báo của Báo Lân thú (đều theo bản thể); Dương Lộc mặc áo, đứng như người.
 - Bỏ vì chương gốc không đủ tả: Tôn Hỏa (áo đen là của Mạnh Địch), Minh lão quái, Thanh nhi, Vũ Huyễn, Đỗ Đông, Anh Trữ, Tần Ngôn.
-- Góp ý của user cùng lượt: Diệu Hạc vẽ lại dạng trung niên; Ô Sửu thêm xương (`o-suu-thu.png` có 2 bản, đang dùng bản 2).
+- Góp ý của user cùng lượt: Diệu Hạc vẽ lại dạng trung niên; Ô Sửu thêm xương (user chốt 2026-12-24: giữ cả hàm xương và chuỗi xương).
 
 ## Lượt 49 người (bảng 10–12, đã vẽ, chờ user góp ý)
 Người từ 3 lô trở lên có tả ngoại hình, chọn người có dấu nhận diện rõ. Bảng 10 Nhân giới, 11 Nhân giới và Linh giới, 12 Linh giới yêu tộc và Ma giới; nguồn ở `nguon-luot-lon.md`.

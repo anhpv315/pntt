@@ -23,3 +23,12 @@ Mức tin: truyện / chỉ DB / mơ hồ / mâu thuẫn / không có.
 | Thuyên nhi | ĐÃ ÁP DỤNG TẠM: mặt thiếu nữ (mai=giua, nhin=nu) thay mặt trẻ con | "thiếu nữ nhỏ tuổi nhất", "tuổi nhỏ thích đùa giỡn" (1210, 1212, 1215) | mơ hồ | giữ thiếu nữ; nếu truyện có tuổi < 15 thì trả lại mặt trẻ con | QT7: thiếu nữ không phải trẻ con | giữ thiếu nữ (2026-12-23) |
 
 | Hợp Hoan lão ma | Ngoại hình: user nhớ là cha Đổng Huyên Nhi, ái nam ái nữ, trẻ | Truyện tả Hợp Hoan lão ma (danh hiệu Đại trưởng lão Hợp Hoan Tông, họ Dịch) là "hắc bào đại hán" (730, 839, 747). Người trẻ âm nhu, "âm dương đồng thể" đi cùng Đổng Huyên Nhi là Cổ lão ma = Vân Lộ lão ma (728), đã vẽ ở bảng 4 | mâu thuẫn | giữ Hợp Hoan lão ma = đại hán hắc bào (đã bỏ râu tự thêm); Vân Lộ lão ma giữ dáng tuấn mỹ âm nhu | QT0: chi tiết truyện đã tả; truyện không nói ai là cha Đổng Huyên Nhi | giữ Hợp Hoan lão ma = hắc bào đại hán (đại trưởng lão); người trẻ ái nam ái nữ là Vân Lộ lão ma = lão tổ Hợp Hoan Tông, cha Đổng Huyên Nhi, đã vẽ đúng (2026-12-23) |
+
+## Lật lại 2026-12-24 (G-118: thông tin đưa user chốt hôm 23/12 bị sai)
+
+| Nhân vật | Đã chốt 23/12 | Chương gốc | Đã vẽ lại | User chốt |
+|---|---|---|---|---|
+| Bích Ảnh | lão tăng áo bào tro | ch. 2332: bản thể là lão già nhăn nheo, mắt đục, áo xanh lục | lão già áo xanh lục | đồng ý theo truyện (2026-12-24) |
+| Húc Thiên | tím than (tưởng truyện không tả màu) | ch. 1240: hắc bào, cưỡi huyết vân | hắc bào, viền và lớp trong đỏ | đồng ý theo truyện (2026-12-24) |
+| Linh Long | thanh niên tóc đen (tưởng truyện không tả) | ch. 957: bạch phát lão giả | lão giả tóc bạc | đồng ý theo truyện (2026-12-24) |
+| Triệu Vô Quy | (chưa chốt; đã vẽ đồ nho sinh) | ch. 1252: chiến giáp vàng; ch. 1255: đồ nho sinh | giáp vàng | giáp vàng (2026-12-24) |

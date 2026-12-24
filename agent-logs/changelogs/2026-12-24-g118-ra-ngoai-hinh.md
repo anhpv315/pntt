@@ -45,3 +45,5 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - **Áp lại ngoại hình** bằng `pha2_b12_looks.py load` sau khi tách/gộp: 1287 sửa chương, 26 sửa lời, 37 chuyển, 17 xoá, 0 không khớp, 0 mục chưa có người nhận; vài ca tách cũ (Âu Dương, Tiểu Hắc, Kim sắc đồng tử...) nay ngoại hình mới về đúng id.
 - Chưa thử trang web thật (máy thiếu `fastapi`), mới thử hàm `web/db.py looks()`.
 - Tách/gộp làm 10 nhân vật thiếu dòng đời B14: ghi G-120.
+- **Vẽ lại (P4):** so ngoại hình với `.bak-g118` cho cả bộ đã vẽ: 46 người có câu tả đổi, phần lớn không ảnh hưởng hình; thêm các ca audit 12-23 bỏ nhầm vì lệch chương (Bích Ảnh, Húc Thiên, Linh Long, Kim lão quái, Liễu nhi). Vẽ lại hoặc vẽ mới 17, đổi tên theo đúng chủ 4, gộp 2 hình trùng (Huyết Thị vào Thiết La, Bất Diệt vào Mộng Tường). Bộ còn 584 người. Khai báo: cuối `bang_them.py`; nguồn: cuối `nguon-luot-lon.md`.
+- Ba người vẽ khác điều user chốt 12-23 vì thông tin lúc đó sai (Bích Ảnh, Húc Thiên, Linh Long): `can-chot.md`, mục "Lật lại".
