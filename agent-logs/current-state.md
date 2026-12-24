@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Vẽ linh thú, linh trùng: đợt 2, 3 xong trên khung mới (dot2.py), còn đợt 1 vẽ lại, web, B8, B9
+task: Vẽ lại đợt 2, 3 linh thú theo skill pntt-linh-thu (bản đầu bị chê ẩu: bộ phận rời, không đọc mô tả)
 state: IN_PROGRESS
-stopped_at: B6, B7 vẽ xong 64 con (dot2-1..5.png), chờ user duyệt; chưa xuất web, chưa vẽ lại đợt 1 trên khung mới
-next: User duyệt dot2-1..5.png; rồi vẽ lại đợt 1 trên khung mới, xuất web (đặt mốc), B8 tiến hóa, B9 đợt 4
-blocker: chờ user duyệt đợt 2, 3 và quyết G-132
+stopped_at: Đã có skill pntt-linh-thu + ghep.py + phiếu 64 con (ra-soat-dot2.md); chưa vẽ lại lô nào
+next: Phiên mới: gọi skill pntt-linh-thu, vẽ lại lô 1 theo phiếu trong ra-soat-dot2.md, soi từng con, commit+push từng lô
+blocker: G-132 (khung dáng người) chờ user
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 

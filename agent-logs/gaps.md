@@ -231,3 +231,4 @@
 - **G-079** ⚪ 🔓 Dòng đời của đối tượng khái niệm chung (Huyền Thiên chi bảo, Thông Thiên Linh Bảo, Túi linh thú) là gộp nhiều vật; cân nhắc tách hoặc đánh dấu. Hint tự động lẫn tên người/vật cùng tên nên mỗi lô cần agent đối chiếu; còn D2 47, D3 232, D4 934 chưa làm.
 
 - **G-132** 🟠 🔓 Dáng người (đồng giáp luyện thi, huyết khôi lỗi, Yêu thi, Quỷ Dạ Xoa, Xương Nô, Âm giáp huyền quỷ, Thanh Đồng khôi lỗi, Thiên Quỷ, Cự thử, Thượng Cổ Cự Nhân, Tử Mẫu Chân Ma) đang dùng khung vượn đứng làm tạm (mặt vượn); cần khung dáng người riêng hoặc user chốt giữ. Mô tả DB đợt 2/3 rất ngắn, nhiều con vẽ theo tên + 1 câu, chưa đọc chương gốc (nên soi khi duyệt).
+- **G-133** ⚪ 🔓 Máy không có Pillow (cả .venv): `tools/xuat_linh_thu.py` không chạy được; cần `pip install pillow` vào .venv trước khi xuất web.
