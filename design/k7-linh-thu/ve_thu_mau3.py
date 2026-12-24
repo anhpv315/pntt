@@ -227,4 +227,5 @@ def main():
                         f'--screenshot={D / "thu-mau3.png"}', f'file://{svg.resolve()}'], capture_output=True, timeout=40, check=True)
 
 
-main()
+if __name__ == "__main__":
+    main()

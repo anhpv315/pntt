@@ -3,7 +3,7 @@
 User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `danh-sach.md` (sinh bằng `lap_ds.py`).
 
 - [x] B1. Lập danh sách từ 2 lô, phân đợt và dáng khung
-- [ ] B2. Vẽ thử 8 con (`thu-mau5.png`, `ve_thu_mau5.py`, bộ hình `bo_thu.py`): chibi đứng thẳng theo mẫu user gửi, ⏸ chờ user duyệt cả bảng. Bản cũ `thu-mau.*` tới `thu-mau4.*` chỉ để tham khảo
+- [ ] B2. Vẽ thử 8 con: user ưng nhất bản 3 (`thu-mau3.png`, `ve_thu_mau3.py`), dáng tự nhiên của loài. Mặc Giao chốt phương án A cuộn tròn (`ve_lua_chon.py`, hàm `giao_cuon`). Báo Lân Thú chốt dáng B đứng bốn chân, bản cuối `bao-lan-b.png` (`bao_lan_b.py`, hàm `bao_b`), user chốt. Còn: ghép bảng, chỉnh nét 6 con còn lại
 - [ ] B3. Dựng khung thân cho từng dáng, bảng mẫu khung (⏸ user duyệt) — Opus
 - [ ] B4. Nối hình lên trang linh thú trên web, có mốc hiện hình chống lộ truyện
 - [ ] B5. Đợt 1 (từ 3 lô): vẽ, soi, user duyệt, deploy
@@ -21,8 +21,13 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - Lục Dực Sương Công: 6 cánh mũi nhọn (không bầu như lá) trên lưng, 3 cánh trái trước thân, 3 cánh phải sau thân, không lẫn với chân; không gai lưng (user chốt 2026-12-24).
 - Phệ Linh Hỏa Điểu: bản thể là ngọn lửa bạc có linh tính; cánh, mào, đuôi vẽ bằng lửa, lõi trắng.
 - Mặc Giao (vẽ lại 2026-12-24, chờ user duyệt): đầu nhìn thẳng, thân cuộn chữ S, vảy đen bóng, bờm tím, sừng đen, mắt lục. Cả bộ linh thú đều nhìn thẳng ra trước, kể cả giao/rồng (user nhắc 2026-12-24).
-- **Phong cách hiện hành (user bảo vẽ lại cả 8 con theo hướng này, 2026-12-24)**: theo 3 hình mẫu `mau-user/`, chibi đứng thẳng cùng kiểu bộ nhân vật; thay cho phong cách lần 3. Chốt cũ nào trái với các dòng dưới đây thì theo dòng dưới.
+- **Phong cách hiện hành (user chốt lại 2026-12-24): bản 3, dáng tự nhiên của loài.** Hướng chibi đứng thẳng (`mau-user/`, `bo_thu.py`, `thu-mau4.png`, `thu-mau5.png`) đã thử và không dùng; các góp ý dưới đây là cho hướng chibi đó, chỉ để tham khảo.
 - User góp ý cho hướng mới (2026-12-24), áp dụng cho mọi con: tay chân tối giản như nhân vật, không chia ngón, không móng, không gai thừa; không đánh sáng, không đổ bóng, mỗi mảng một màu; đường mặt và bụng tròn trịa; thân nhiều đốt giữ bề ngang đều, không phình thắt.
 - Góp ý vòng 2 (2026-12-24): bàn tay là một hình tròn chắp trước bụng như nhân vật; chân ngắn, chỉ ló bàn chân. Gai đầu tròn, thưa, chung viền ngoài với đuôi, không có đường ngăn (gai nhọn dày thành đuôi sói); đuôi Mặc Giao theo đúng ảnh mẫu, gai cùng màu thân (user chốt). Tai, mang có nét trong. Thân dài (rết, giao) uốn cong nhẹ. Cánh trùng có mạng gân, không chỉ một đường.
 - Mặc Giao (2026-12-24): giữa đuôi và gai có một nét mờ; vai xuôi, khuỷu phồng, thắt nhẹ trước hông, nếp gập khuỷu theo ảnh mẫu.
 - Phệ Kim Trùng (2026-12-24): hai mai đậm màu giơ ngang, mép dưới phía ngoài nhọn, hai đôi cánh mỏng chéo xuống phía dưới mai. Lục Dực Sương Công: chia đốt liên tục lên tới sát cổ.
+- Chuẩn nét (user chọn Mặc Giao A vì nét hài hòa, không phải vì dáng, 2026-12-24), áp dụng cho mọi con: đầu tròn, đường cong liền, đầu nét bo tròn, ít góc gãy; chân thuôn liền với bàn, bàn tròn không vạch ngón; thân và chân gần vẽ một nét. Báo Lân Thú bản cũ bị chê ở nét, chân và đầu.
+- "Đẹp hơn" nghĩa là hình khối, vị trí, tỉ lệ, đường nét đẹp hơn, KHÔNG phải thêm chi tiết (user nhắc 2026-12-24). Mắt một màu tròng, đốm chấm đơn, không đánh sáng, không chia sáng tối. Mức chi tiết ngang các con khác trong bộ.
+- Thú bốn chân (user nhắc 2026-12-24, sau khi thân quá mỏng và chân sai phối cảnh): dựng khối trước rồi mới vẽ nét. Thân bầu dày gấp ~3,5 lần bề rộng chân, bụng hơi thon về sau; hai chân bên kia cùng lệch một hướng (về phía đầu) và cao hơn chân gần; chân đi thành cặp trước, cặp sau, chừa khoảng bụng ở giữa.
+- Báo Lân Thú: đốm chấm đơn rải khắp thân, chân, đuôi, màu nâu nhạt, dẹt và nghiêng theo chiều lông; vàng cam tròn đều bị chê như thủy đậu (user chốt 2026-12-24).
+- Báo Lân Thú (2026-12-24): má xù hai túm, ria hai sợi mỗi bên, bờm yếm kem nhiều túm, chân có vằn nâu nhạt; theo mặt báo ở bản 3 user gửi lại.
