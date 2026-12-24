@@ -6,18 +6,18 @@ updated: 2026-12-24
 branch: web-wiki
 task: Vẽ linh thú, linh trùng theo kế hoạch design/k7-linh-thu/ke-hoach.md
 state: BLOCKED
-stopped_at: B2: Mặc Giao chốt A; Báo Lân Thú chốt dáng B, bản trau chuốt ở design/k7-linh-thu/bao-lan-b.png, chờ duyệt
-next: Ghép 2 con vào bảng bản 3, chỉnh 6 con còn lại theo cùng chuẩn nét, rồi B3 khung thân (Opus)
-blocker: Chờ user duyệt Báo Lân Thú bản trau chuốt
+stopped_at: B2: đã ghép bảng 8 con (design/k7-linh-thu/bang-mau.png); Mặc Giao, Báo Lân Thú đã chốt, chờ duyệt cả bảng
+next: User duyệt thì sang B3: dựng khung thân theo dáng từ linh_thu.py (Opus)
+blocker: Chờ user duyệt bang-mau.png
 changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-24 — Linh thú, linh trùng — B1 xong, B2 chờ duyệt
 - design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)
 - User chốt làm hết, lần lượt từng bước
-- B2: user chốt phong cách bản 3 (thu-mau3.png, dáng tự nhiên), bỏ hướng chibi đứng thẳng; còn chọn Báo Lân Thú và Mặc Giao trong lua-chon.png
+- B2: phong cách bản 3 (dáng tự nhiên, mảng phẳng); bảng 8 con là bang-mau.png từ linh_thu.py; Mặc Giao, Báo Lân Thú đã chốt, chờ duyệt cả bảng
 - Các chốt về màu, dáng, hướng nhìn: mục "Phong cách" trong ke-hoach.md, đọc trước khi vẽ
-- Chờ user: chọn phương án 2 con trên; đồng ý bỏ 14 mục cuối danh-sach.md
+- Chờ user: duyệt bảng 8 con; đồng ý bỏ 14 mục cuối danh-sach.md
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184

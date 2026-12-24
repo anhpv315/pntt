@@ -3,7 +3,7 @@
 User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `danh-sach.md` (sinh bằng `lap_ds.py`).
 
 - [x] B1. Lập danh sách từ 2 lô, phân đợt và dáng khung
-- [ ] B2. Vẽ thử 8 con: user ưng nhất bản 3 (`thu-mau3.png`, `ve_thu_mau3.py`), dáng tự nhiên của loài. Mặc Giao chốt phương án A cuộn tròn (`ve_lua_chon.py`, hàm `giao_cuon`). Báo Lân Thú chốt dáng B đứng bốn chân, bản cuối `bao-lan-b.png` (`bao_lan_b.py`, hàm `bao_b`), user chốt. Còn: ghép bảng, chỉnh nét 6 con còn lại
+- [ ] B2. Vẽ thử 8 con: bảng ghép `bang-mau.png`, sinh từ `linh_thu.py` (bộ hiện hành; Báo Lân Thú ở `bao_lan_b.py`, Mặc Giao ở `ve_lua_chon.py`). Mặc Giao và Báo Lân Thú user đã chốt; 6 con còn lại chỉnh nét theo chuẩn, ⏸ chờ user duyệt cả bảng
 - [ ] B3. Dựng khung thân cho từng dáng, bảng mẫu khung (⏸ user duyệt) — Opus
 - [ ] B4. Nối hình lên trang linh thú trên web, có mốc hiện hình chống lộ truyện
 - [ ] B5. Đợt 1 (từ 3 lô): vẽ, soi, user duyệt, deploy
