@@ -113,7 +113,7 @@ def cong_(m):
 
 # ---------- rắn, rùa, thằn lằn ----------
 def rong_bay():
-    """Dáng bay của Mặc Giao; bốn chân liền vai, vươn chéo về phía đầu, bàn tròn không vuốt."""
+    """Dáng bay của Mặc Giao; hai chân trước vươn chéo về phía đầu, hai chân sau duỗi về phía đuôi, bàn tròn không vuốt."""
     b = But('k17', '#17191F', 3.6)
     C = cong([(-62, -214, 30), (-86, -150, 35), (-46, -88, 38), (24, -76, 38), (84, -116, 35), (112, -178, 29), (152, -214, 21), (174, -262, 10), (166, -296, 3)])
     may = b.p('M-60 14C-80 12-80-14-58-14C-56-36-24-40-14-24C0-44 34-34 32-14C56-18 66 12 44 14Z', '#D5DAE3', 3.2) + b.n_('M-34 0C-30-14-12-12-14 0M8 2C10-10 26-10 26 0', 3, '#A3ACBC')
@@ -121,9 +121,10 @@ def rong_bay():
     def chan(f):
         d = 'M-4-24C-28-20-46-6-56 12C-80 6-98 26-90 45C-81 65-50 62-42 42C-24 38-2 28 14 12'
         return b.p(d + 'C24-2 12-26-4-24Z', f, 0) + b.n_(d, 3.6)
-    s = dat(128, -12, 1, may) + dat(18, -64, .88, chan(t.MUC2)) + dat(104, -102, .82, chan(t.MUC2), -36)
+    sau = lambda f: f'<g transform="scale(-1,1)">{chan(f)}</g>'
+    s = dat(128, -12, 1, may) + dat(18, -64, .88, chan(t.MUC2)) + dat(104, -134, .82, sau(t.MUC2))
     s += t.gai(b, C, 1, .55) + t.than_giao(b, C) + dat(-12, 0, 1, b.p('M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-274 178-282Z', t.BOM))
-    s += dat(-44, -100, 1, chan(t.MUC)) + dat(70, -102, .92, chan(t.MUC), -12) + dat(-118, -6, .95, may)
+    s += dat(-44, -100, 1, chan(t.MUC)) + dat(58, -98, .92, sau(t.MUC), 6) + dat(-118, -6, .95, may)
     return dat(8, 0, 1, s + dat(-66, -236, 1, t.dau_giao(b, True)))
 
 
