@@ -3,8 +3,8 @@
 User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `danh-sach.md` (sinh bằng `lap_ds.py`).
 
 - [x] B1. Lập danh sách từ 2 lô, phân đợt và dáng khung
-- [ ] B2. Vẽ thử 8 con: bảng ghép `bang-mau.png`, sinh từ `linh_thu.py` (bộ hiện hành; Báo Lân Thú ở `bao_lan_b.py`, Mặc Giao ở `ve_lua_chon.py`). Mặc Giao và Báo Lân Thú user đã chốt; 6 con còn lại chỉnh nét theo chuẩn, ⏸ chờ user duyệt cả bảng
-- [ ] B3. Dựng khung thân cho từng dáng, bảng mẫu khung (⏸ user duyệt) — Opus
+- [x] B2. Vẽ thử 8 con: `bang-mau.png`, sinh từ `linh_thu.py` (Báo Lân Thú ở `bao_lan_b.py`, Mặc Giao ở `ve_lua_chon.py`). User cho sang B3 ngày 2026-12-24
+- [ ] B3. Khung thân theo dáng: `khung.png`, sinh từ `khung.py`, 25 dáng (17 dáng mới có dấu *), mỗi khung mới nhận bảng màu. ⏸ chờ user duyệt
 - [ ] B4. Nối hình lên trang linh thú trên web, có mốc hiện hình chống lộ truyện
 - [ ] B5. Đợt 1 (từ 3 lô): vẽ, soi, user duyệt, deploy
 - [ ] B6. Đợt 2 (2 lô): như B5

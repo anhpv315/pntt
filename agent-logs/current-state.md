@@ -4,20 +4,22 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Vẽ linh thú, linh trùng theo kế hoạch design/k7-linh-thu/ke-hoach.md
+task: Vẽ linh thú, linh trùng theo kế hoạch B1–B9
 state: BLOCKED
-stopped_at: B2: đã ghép bảng 8 con (design/k7-linh-thu/bang-mau.png); Mặc Giao, Báo Lân Thú đã chốt, chờ duyệt cả bảng
-next: User duyệt thì sang B3: dựng khung thân theo dáng từ linh_thu.py (Opus)
-blocker: Chờ user duyệt bang-mau.png
+stopped_at: B3: đã dựng 25 khung dáng, chờ user duyệt khung.png
+next: User duyệt khung thì làm B4: nối hình lên trang linh thú trên web
+blocker: user duyệt design/k7-linh-thu/khung.png
 changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — Linh thú, linh trùng — B1 xong, B2 chờ duyệt
+### 🚧 2026-12-24 — Linh thú, linh trùng — B1, B2 xong, B3 chờ duyệt
 - design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)
 - User chốt làm hết, lần lượt từng bước
-- B2: phong cách bản 3 (dáng tự nhiên, mảng phẳng); bảng 8 con là bang-mau.png từ linh_thu.py; Mặc Giao, Báo Lân Thú đã chốt, chờ duyệt cả bảng
+- B2: phong cách bản 3 (dáng tự nhiên, mảng phẳng); bảng 8 con là bang-mau.png từ linh_thu.py; user đã cho sang B3
 - Các chốt về màu, dáng, hướng nhìn: mục "Phong cách" trong ke-hoach.md, đọc trước khi vẽ
-- Chờ user: duyệt bảng 8 con; đồng ý bỏ 14 mục cuối danh-sach.md
+- B3: khung.py -> khung.png, 25 dáng (17 mới); màu trên khung mới chỉ là màu thử
+- Luật bỏ user chốt: hình thái phép; nhân vật đã có hình; không tả hình và tên không gợi dáng. Đã áp trong lap_ds.py (BO)
+- Chờ user: duyệt khung.png
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184

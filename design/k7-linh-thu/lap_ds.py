@@ -25,10 +25,13 @@ CHON = {
     'nguoi': '5 9 45 54 67 82 90 116 118 126 132 169 176 185 193 207 209 156',
     'rieng': '32 52 65 88 107 174 198 12',
 }
+# Luật bỏ (user chốt 2026-12-24): hình thái phép; nhân vật đã có hình; không tả hình và tên không gợi dáng.
+# BO thắng CHON. Đề Hồn, Báo Lân, Lục Dực có hình nhân vật nhưng user đã duyệt hình thú nên vẫn giữ.
 BO = {
-    'hình thái phép, hư ảnh (không phải một con vật)': '211 203 233 234 1254',
+    'hình thái phép, hư ảnh (không phải một con vật)': '211 203 233 234 1254 46 117 9 212 229 45 143 140 39 226',
     'nhóm người, chủng tộc': '94 95 157 158',
-    'không tả hình, tên không gợi dáng': '124 139 175 197 1255',
+    'không tả hình, tên không gợi dáng': '124 139 175 197 1255 74 167 132 177 223',
+    'nhân vật đã có hình': '5 218 54 90 13 22 24 47 36 225 83 88 108 192 126 162 185 52',
 }
 
 
@@ -42,18 +45,18 @@ def main():
     ra, loi = [], []
     for i, ten, lo, nhom, co in rows:
         n = int(i[1:])
-        if (n in tra) == (n in bo):
-            loi.append(f'{i} {ten}: chưa xếp hoặc xếp hai nơi')
+        if n not in tra and n not in bo:
+            loi.append(f'{i} {ten}: chưa xếp dáng')
             continue
         dot = None if n in bo else 3 if nhom in ('khôi lỗi', 'quỷ/thi') else 1 if lo >= 3 else 2
-        ra.append({'id': i, 'ten': ten, 'lo': lo, 'nhom': nhom, 'dot': dot, 'dang': tra.get(n), 'bo': bo.get(n),
+        ra.append({'id': i, 'ten': ten, 'lo': lo, 'nhom': nhom, 'dot': dot, 'dang': None if n in bo else tra.get(n), 'bo': bo.get(n),
                    'cung_la_nhan_vat': 'also_character' in co})
     assert not loi, '\n'.join(loi)
     (D / 'danh-sach.json').write_text(json.dumps(ra, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     md = ['# Danh sách linh thú, linh trùng (từ 2 lô)', '']
     for dot in (1, 2, 3, None):
         ds = [x for x in ra if x['dot'] == dot]
-        md += [f'## {"Đợt " + str(dot) if dot else "Đề nghị bỏ"} ({len(ds)})', '']
+        md += [f'## {"Đợt " + str(dot) if dot else "Bỏ qua"} ({len(ds)})', '']
         for d in (DANG if dot else BO):
             t = [x['ten'] + (' *' if x['cung_la_nhan_vat'] else '') for x in ds if (x['dang'] if dot else x['bo']) == d]
             if t:
