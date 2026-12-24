@@ -9,21 +9,15 @@ pnttwiki.io.vn {
 		-Server
 	}
 	reverse_proxy pntt-wiki:8000
-	# App sập / đang build lại (502, 504): trang tự chứa CSS vì lúc này không lấy được /static (K3 đợt 2, mục 3).
-	# Chữ giữ khớp errors.MSG['maintenance'] trong web/errors.py.
-	handle_errors {
-		@down expression `{err.status_code} in [502, 503, 504]`
-		header @down Content-Type "text/html; charset=utf-8"
-		header @down Cache-Control no-store
-		header @down Retry-After 60
-		respond @down <<HTML
-			<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-			<meta name="robots" content="noindex"><title>Đang bế quan tu sửa · PNTTWIKI</title>
-			<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f1ea;color:#23302b;font:17px/1.6 system-ui,sans-serif}
-			@media (prefers-color-scheme:dark){body{background:#0b0c11;color:#ece6e2}h1{color:#e8b04a!important}}
-			main{max-width:560px;padding:24px}h1{font:700 30px/1.25 Georgia,serif;color:#17372f;margin:0 0 12px}b{letter-spacing:.06em}</style></head>
-			<body><main><p><b>PNTTWIKI</b></p><h1>Đang bế quan tu sửa</h1>
-			<p>Tàng Kinh Các đang bế quan tu sửa, đạo hữu quay lại sau ít phút.</p></main></body></html>
-			HTML {err.status_code}
+	# App sập / đang build lại (502, 503, 504): trang tự chứa CSS + hình vì lúc này không lấy được /static.
+	# File sinh bằng tools/xuat_trang_loi.py (nguồn web/errors.py), deploy.sh chép vào caddy-sites/pntt-loi/.
+	handle_errors 502 503 504 {
+		header Cache-Control no-store
+		header Retry-After 60
+		root * /etc/caddy/sites/pntt-loi
+		@ma header_regexp Cookie (^|;\s*)theme=ma(;|$)
+		rewrite * /ngoc.html
+		rewrite @ma /ma.html
+		file_server
 	}
 }

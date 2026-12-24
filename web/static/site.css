@@ -452,8 +452,34 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 2p
 .arc-card .realm{font-size:14px;color:var(--gold)}
 .arc-card .sum{font-size:14px;color:var(--dim)}
 .arcs li.now .arc-card{box-shadow:0 0 0 2px var(--glow),var(--card-sh)}
-.msg{max-width:640px;margin:40px auto;display:grid;gap:14px}
-.msg h1{font-size:36px}
+/* Trang lỗi: lệnh bài lớn giữa trận pháp + lời nhắn (khối dựng ở web/errors.py, dùng chung cho trang Caddy lúc app sập) */
+.err{display:grid;grid-template-columns:minmax(0,440px) minmax(0,560px);justify-content:center;align-items:center;gap:32px 72px;min-height:min(600px,calc(100vh - 170px))}
+.err-page{display:flex;flex-direction:column;min-height:100vh}
+.err-page .stage{flex:1}
+.stage:has(.err) .fx{opacity:.5}
+.err-an{position:relative;display:grid;place-items:center;aspect-ratio:1;width:100%}
+.err-an>*{grid-area:1/1}
+.err-an::before{content:"";grid-area:1/1;width:74%;height:74%;border-radius:50%;background:radial-gradient(closest-side,var(--glow-a),transparent)}
+.tran{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.2;color:var(--link);opacity:.6}
+.tran .dam{stroke-width:2.4}
+.tran .que{stroke-width:4}
+.tran-ngoai{animation:tran 120s linear infinite}
+.tran-trong{animation:tran 80s linear infinite reverse}
+.err[data-code=server_error] .tran-ngoai>circle{stroke-dasharray:150 26 60 14}
+.err[data-code=server_error] .tran-trong{stroke-dasharray:70 18}
+.err-logo{position:relative;width:52%;height:auto}
+.err-logo.ma,[data-theme=ma] .err-logo.ngoc{display:none}
+[data-theme=ma] .err-logo.ma{display:block}
+.err-chu{display:grid;gap:16px;justify-items:start}
+.err-chu h1{font-size:clamp(32px,4.5vw,46px);font-weight:700;color:var(--hi);text-wrap:balance}
+.err-chu h1::after{content:"";display:block;height:2px;margin-top:12px;background:linear-gradient(90deg,var(--glow) 55%,transparent);box-shadow:0 0 8px var(--glow-a)}
+.err-chu p{margin:0;text-wrap:pretty;font-size:18px;color:var(--soft)}
+.err-nut{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.err-nut .btn{display:inline-flex;align-items:center;height:44px;padding:0 20px;font-size:15px}
+.err-chu .err-ma{font-size:14px;color:var(--faint)}
+@keyframes tran{to{transform:rotate(360deg)}}
+@media (max-width:800px){.err{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;gap:20px}.err-an{width:min(300px,78vw)}.err-chu{justify-items:center;text-align:center}.err-chu h1::after{background:linear-gradient(90deg,transparent,var(--glow),transparent)}.err-nut{justify-content:center}}
+@media (prefers-reduced-motion:reduce){.tran g{animation:none}}
 
 @media (max-width:900px){
   .cols,.hero{grid-template-columns:minmax(0,1fr)}

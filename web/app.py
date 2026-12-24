@@ -105,9 +105,9 @@ def err_page(request, code, headers=None):
     """Lỗi cho người dùng: JSON ở /api, trang msg.html ở chỗ khác; trang lỗi hỏng (vd DB) thì dùng bản nhẹ."""
     if errors.wants_json(request.url.path):
         return err_json(code, headers)
-    status, title, text = errors.MSG[code]
+    status, title, _ = errors.MSG[code]
     try:
-        r = page(request, 'msg.html', status, title=title, text=text, locked=None)
+        r = page(request, 'msg.html', status, title=title, err=errors.section(code), locked=None)
     except Exception:
         log.exception('trang lỗi %s hỏng, dùng bản nhẹ', code)
         r = HTMLResponse(errors.lite_html(code, request.cookies.get('theme', 'ngoc')), status_code=status)
@@ -120,7 +120,7 @@ def err_page(request, code, headers=None):
 def gone(request, what, title):
     if what is None:
         return err_page(request, 'not_found')
-    return page(request, 'msg.html', 200, title=title, locked=what)
+    return page(request, 'msg.html', 200, title=title, locked=what, medal=errors.medal())
 
 
 def int_arg(v, default=1):

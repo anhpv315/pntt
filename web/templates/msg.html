@@ -1,20 +1,19 @@
 {% extends 'base.html' %}
-{% block title %}{{ title or 'Không tìm thấy' }}{% endblock %}
+{% block title %}{{ title }}{% endblock %}
 {% block notes_common %}{% endblock %}
+{#- Khối lỗi dựng ở web/errors.py (section/medal) để trang nhẹ và trang Caddy dùng chung #}
 {% block main %}
-<section class="msg">
 {% if locked %}
+<section class="err" data-code="locked">{{ medal|safe }}<div class="err-chu">
   <h1>{{ title }}</h1>
   <p>Mục này xuất hiện từ <b>chương {{ locked.goc|so }}</b>, sau chỗ bạn đang đọc (chương {{ N|so }}). Ẩn đi để tránh tiết lộ nội dung.</p>
-  <form action="/doc-den">
+  <form class="err-nut" action="/doc-den">
     <input type="hidden" name="ch" value="{{ locked.goc }}">
     <input type="hidden" name="next" value="{{ full_path }}">
     <button class="btn">Tôi đã đọc tới chương {{ locked.goc|so }}, hiện ra</button>
   </form>
+</div></section>
 {% else %}
-  <h1>{{ title or 'Không thấy ngọc giản' }}</h1>
-  <p>{{ text or 'Đạo hữu, tại hạ lục khắp Tàng Kinh Các mà không thấy ngọc giản này. Có lẽ đường dẫn có chỗ sai.' }}</p>
-  <p>Thử <a href="/tim">tìm kiếm</a> hoặc về <a href="/">trang Hành trình</a>.</p>
+{{ err|safe }}
 {% endif %}
-</section>
 {% endblock %}

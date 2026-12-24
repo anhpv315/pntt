@@ -27,7 +27,8 @@ cp deploy/Dockerfile "$tmp/app/"
 tar --exclude='__pycache__' -cf - web | tar -xf - -C "$tmp/app"
 cp deploy/compose.yml deploy/compose.rieng.yml deploy/pntt.caddy "$tmp/"
 mkdir -p "$tmp/monitor" && cp deploy/monitor/*.py deploy/monitor/*.sh "$tmp/monitor/"   # K4: dữ liệu ở monitor/data, không bị ghi đè
-tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml compose.rieng.yml pntt.caddy monitor
+python3 tools/xuat_trang_loi.py "$tmp/pntt-loi"   # trang bế quan tự chứa cho Caddy
+tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml compose.rieng.yml pntt.caddy pntt-loi monitor
 
 echo "== chép code"
 $SSH "mkdir -p $DIR/data"
@@ -58,6 +59,8 @@ echo "== Caddy"
 # (để file hỏng không làm lần reload sau của họ thất bại). reload không làm ngắt dịch vụ của họ.
 $SSH 'set -e
 SITES=/opt/thuyengiay/caddy-sites; NEW='"$DIR"'/pntt.caddy
+# trang bế quan: Caddy đọc thẳng từ đĩa, không cần reload
+mkdir -p "$SITES/pntt-loi" && cp '"$DIR"'/pntt-loi/*.html "$SITES/pntt-loi/"
 if cmp -s "$NEW" "$SITES/pntt.caddy"; then echo "Caddy không đổi"; exit 0; fi
 [ -f "$SITES/pntt.caddy" ] && cp "$SITES/pntt.caddy" "$SITES/.pntt.caddy.bak" || rm -f "$SITES/.pntt.caddy.bak"
 cp "$NEW" "$SITES/pntt.caddy"
