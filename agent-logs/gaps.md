@@ -197,9 +197,11 @@
   - Nên GỘP: c03274 = c03278 đại hán tóc vàng mắt xanh ✓ (s2187–2189); c03275 = c03279 Sửu phu nhân ✓ (s2187–2189); c02479 Phỉ tiền bối = c02546 thanh niên họ Phí/Ông (s1540, s1602); c02938 = c02943 bạch phát lão giả Thánh đảo (s1961–1965); c02749 = c02757 = c02762 Diệp gia (thiếu nữ võ y); c02620 = c02623 Hỏa huynh; c02639 = c02635 (họ Cốc); c03572 Ô phu nhân = c03581 Ô Linh; c03567 = c03568 Linh Vương (tiểu nhân / thân người, s2400); c03605 = Hàn Lập giấu mặt (s2431).
   - Nghi: c02591 kim giác thanh niên (s1664) có thể đã có mục riêng ở s1659–1663.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn ✓ (s1714–1716).
+- Tách TRƯỚC (đang giữ 15 mô tả của G-118): Nam Cung Bình (s357–358, đang ở c00003), Nguyệt tiên tử Linh giới (s1608–1669, c00003), Tiêu tiên tử (s1328–1331, c00065), Lan nhi (s1224, c00102), nho sinh áo bào trắng (s1216, c00022). Tách xong thêm id vào `chuyen-chot.json`, chạy `looks_review.py fixes` rồi `pha2_b12_looks.py load`.
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
-### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
+### G-118 🟠 🟡 Ngoại hình trong DB gán nhầm người / lệch chương
+- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. Còn: tách 5 người ở G-119 để gắn lại 15 mô tả đang gỡ tạm (`data/audit/looks/chuyen-chua-ro.md`); vẽ lại người bị ảnh hưởng.
 - **2026-12-24:** đổi cách làm sang AI rà toàn bộ, máy chỉ định vị (máy xác định chủ thể chỉ đạt recall 44%). Chạy theo lượt 8 worker, tiến độ xem `python tools/looks_review.py status`. Changelog: 2026-12-24-g118-ra-ngoai-hinh.md.
 - Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
 - Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.

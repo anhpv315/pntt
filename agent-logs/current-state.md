@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-118 rà toàn bộ ngoại hình DB bằng worker (76 task), rồi vẽ lại người bị ảnh hưởng, rồi gắn hình lên web
+task: G-118 đã rà và áp DB; tiếp theo tách/gộp nhân vật G-119, vẽ lại người bị ảnh hưởng, gắn hình lên web
 state: IN_PROGRESS
-stopped_at: Xong đợt t068-t076; task 76/76 có kq; còn 0:
-next: Giao worker Sonnet theo prompt.md (bản mới) cho task còn thiếu kq, 8 task/đợt; sau mỗi đợt chạy nghi + rà tay, ghi luot2.json, looks_checkpoint.sh; xong thì P3 áp DB
+stopped_at: Rà đủ 76/76 task, đã áp bản sửa ngoại hình vào data/pntt.db (sao lưu .bak-g118), chưa deploy
+next: G-119: tách 5 người (Nam Cung Bình, Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, nho sinh s1216) bằng pha2_b16_curate.py, rồi kiểm và gộp các nhóm trùng
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->

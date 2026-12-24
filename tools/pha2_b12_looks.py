@@ -138,7 +138,7 @@ def apply_fixes(con):
     from collections import Counter
     cnt, miss = Counter(), 0
     for f in fx:
-        ids = rows.get((f['char'], f['ro'], fold(f['src']), f['ord']))
+        ids = rows.get((red.get(f['char'], f['char']), f['ro'], fold(f['src']), f['ord']))
         if not ids:
             miss += 1
             continue
@@ -151,7 +151,7 @@ def apply_fixes(con):
                         (f['new_text'], f.get('new_ro'), *ids))
         elif a == 'chuyen' and f.get('target_id'):
             con.execute(f'UPDATE appearance_parts SET ref_id=?, ro=coalesce(?, ro) WHERE rowid IN ({q})',
-                        (f['target_id'], f.get('new_ro'), *ids))
+                        (red.get(f['target_id'], f['target_id']), f.get('new_ro'), *ids))
         elif a in ('xoa', 'chuyen'):
             con.execute(f'DELETE FROM appearance_parts WHERE rowid IN ({q})', ids)
         else:
