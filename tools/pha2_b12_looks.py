@@ -28,7 +28,7 @@ import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, 'data/pntt.db')
+DB = os.environ.get('PNTT_DB') or os.path.join(ROOT, 'data/pntt.db')
 OUT = os.path.join(ROOT, 'data/audit/b12')
 ASPECTS = ('dang', 'mat', 'da', 'mat2', 'toc', 'y', 'khi', 'than', 'khac')
 KINDS = ('base', 'change', 'temp')
@@ -139,6 +139,9 @@ def apply_fixes(con):
     cnt, miss = Counter(), 0
     for f in fx:
         ids = rows.get((red.get(f['char'], f['char']), f['ro'], fold(f['src']), f['ord']))
+        if not ids:         # nhân vật đã tách (B16): mô tả nằm dưới id mới, nhận nếu chỉ 1 người có đúng câu tả này
+            own = {k[0] for k in rows if k[1:] == (f['ro'], fold(f['src']), f['ord'])}
+            ids = rows[(own.pop(), f['ro'], fold(f['src']), f['ord'])] if len(own) == 1 else None
         if not ids:
             miss += 1
             continue
@@ -156,6 +159,8 @@ def apply_fixes(con):
             con.execute(f'DELETE FROM appearance_parts WHERE rowid IN ({q})', ids)
         else:
             continue
+        if f.get('new_kind'):
+            con.execute(f'UPDATE appearance_parts SET kind=? WHERE rowid IN ({q})', (f['new_kind'], *ids))
         cnt[a if a != 'chuyen' or f.get('target_id') else 'chuyen_bo'] += 1
     after = {(red.get(r, r), fold(s)) for r, s in con.execute('SELECT DISTINCT ref_id, src FROM appearance_parts')}
     con.executescript('DROP TABLE IF EXISTS look_src_hidden; CREATE TABLE look_src_hidden(ref_id TEXT, fsrc TEXT);')

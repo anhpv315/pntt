@@ -169,39 +169,20 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
-### G-119 🟠 🔓 Tên gọi khác gộp nhầm vào nhân vật chính (phát hiện khi rà G-118)
-- c00003 Nam Cung Uyển đang có alias Nam Cung Bình (đường muội, ch. 357), "Nguyệt tiên tử" (nữ tu Nghiễm Hàn Giới, khác Nguyệt tiên tử ch. 2387), "Đại trưởng lão Yểm Nguyệt Tông" (sư tỷ). Hệ quả: mô tả, quan hệ và sự kiện của các người này có thể bị gán cho Nam Cung Uyển.
-- ĐÍNH CHÍNH (lượt hai 2026-12-24): c00026 Hướng Chi Lễ có alias "Lý sư điệt" là ĐÚNG (giấu thân phận ở Thiên Phù Môn, s926–927), không tách.
-- Thêm: c00065 Hắc Phượng Yêu Vương (Tiêu Quán) có alias Tiêu tiên tử / nữ tu họ Tiêu (nữ tu nhóm họ Chúc ch. 1328–1331, người khác; gộp do trùng họ). c00041 Diệp Dĩnh nhận mô tả "thiếu nữ vũ y" của lão tổ Diệp gia (ch. 2002, 2066).
-- Thêm: c00102 Lôi Lan có alias "Lan nhi", "thiếu nữ thanh tú" (thị nữ của Đại nhi, ch. 1224).
-- Thêm: c00202 Kim lão quái (Cổ Kiếm Môn) lẫn với tổ phụ Kim Bàn Tử ở Linh giới (ch. 1282, kim sắc tiểu đồng tử); c00194 Âu Dương gộp 3 người (đại hán Khôi Tinh Đảo s371, sư đệ Tiểu Cực Cung s1049, nho sinh Thiên Trắc thành s1327); c00215 "Hoàn Lương Linh Quân" chỉ là viết lệch của Hoàng Lương, không lẫn với Hoàn thiếu niên (đính chính lượt hai).
-- Nghi: c00295 Triệu lão gộp Triệu trưởng lão Tinh Cung (ro 1112) với lão giả canh gác đoàn Chúc tiền bối (ro 1330); c00302 Diệp Sở lẫn thiếu chủ áo bào trắng.
-- Thêm: c00558 Bạch Quả (bé gái con Bạch Hóa Cập) nhận mô tả của nữ Giác Xi tộc cùng tên (ch. 1659); c00392 Huyết Thị nhận 4 mệnh đề của Thiết La c00398 (đại hán đầu bóng áo đỏ máu, ch. 302); c00524 Xích Ảnh gộp Tử Vân thượng nhân (ch. 1303).
-- Thêm (lượt hai): c02245 Bất Diệt và c02240 Mộng Tường (Bất Tử Vương) nhiều khả năng là một Dạ Xoa Vương (s1334, s1337), cần gộp. Nghi c00507 Phù lão gộp 2 người: thầy kim châm Nhân tộc s1210 và Phù lão ở Vân thành s1537. c00558 Bạch Quả trùng cả c03645 (Giác Xi Tộc) lẫn c00043 Bạch Quả Nhi.
-- Đợt t040, t045–t051 (worker nêu, phiên chính mới kiểm mục có dấu ✓; còn lại phải mở chương trước khi gộp/tách):
-  - Nên TÁCH: c00135 Thanh nhi (sủng cơ Hinh Vương s283) / Phan Thanh (thiếu chủ lam bào s1220–1223); c01262 Thiên Sát Chân Quân / Vệ sư huynh (bị mượn thân s616); c00431 bỏ alias Đỗ Hối (s612 "Đỗ Hối, Vũ Sơn" là 2 người).
-  - Nên GỘP: c00586 nam tử họ Tư = c02941 Tuần đạo hữu ✓ (s1962–1965, cùng "nam tử trắng trẻo" đi với bạch phát lão giả); c00187 Trần sư muội = c00112 Trần Xảo Thiến; c00437 = c00442 Hỏa Long Đồng Tử; c00460 = c00482 cổ ma hai đầu bốn tay (s998); c00701 = c00703; c00748 = c00780; c00739 = c00786 (có thể cả c00811); c00754 = c00761.
-- Đợt t052–t059 (worker nêu, chưa kiểm trừ mục ✓):
-  - Alias "Đại trưởng lão Yểm Nguyệt Tông" chuyển từ c00003 sang c01355 sư tỷ của Nam Cung Uyển ✓ (s694, s806).
-  - Nên GỘP: c01065 = c01067 Cát Lạp; c01062 = c01073 Lý huynh; c01106 = c01107 Triệu hộ pháp; c01066 = c01068; c01127 = c01131 (họ Tuyên); c01171 = c01176, c01172 = c01175 (huynh muội họ Mai); c01253 = c01260 Việt huynh; c01248 = c01258 Bạch nho sinh; c01278 = c01318 (cặp trưởng lão Lạc Vân Tông: Trình tóc bạc + Lữ); c01302 = c01312 (họ Khuyết); c01462 = c01463; c01486 = c01487; c01456 = c01472 Trình sư huynh; c01556 = c01559 Từ đạo hữu; c01642 = c01644; c01656 = c01665; c01653 = c01672 (có thể cả c01673); c01581 = c01578 Vương nhi.
-  - Nghi: c01504/c01507 cổ ma; c01623, c01624 có thể là Hàn Lập cải dạng (s895–896).
-  - Nên TÁCH: c01083 gộp 2 trưởng lão Tinh Cung (lãnh diện / từ thiện, s455).
-- Đợt t060–t067 (worker nêu, chưa kiểm; phải mở chương xác nhận trước khi gộp):
-  - Nên GỘP: c01868 = c01870; c01974 = c01975 (họ Yến); c02175 = c02178; c02198 = c02200 Kim Việt đại sư; c02229 = c02232 (họ Chúc); c02230 = c02233; c02212 = Lũng Đông; c02161 = c02164 Xích lão; c02122 = c02121 Lý huynh; c02120 = Triệu Vô Quy; c01766 = c01767 = c01795 (có thể cả c01761; sư muội Mộc phu nhân); c01776 = c01774 Vũ đạo hữu; c01715 = c01716 = c01729 (họ Thường); c01709 = c01731 (họ Tông); c02056 = c02074; c02054 = c02069 = c02087 (họ Tần); c02058 = c02077 (Triệu, thành chủ An Viễn).
-  - Nên GỘP, Diệp gia: "Nhị ca" mặt chữ điền c01702 = c01719 = c01723 = c01746 = c01758 = c01785 (có thể c01679); đại trưởng lão nho sinh c01739 = c01745 = c01770 = c01778 = c01781 = c01784.
-  - Suy đoán: c01930 = c01933 (họ Mạnh); c01995 = c01982 Mã trưởng lão; c01677 nghi là Thiên Lan Thánh nữ.
-  - KHÔNG gộp: c01891 và c01893 (hai người đi cùng Thần Kinh).
-  - Nên TÁCH: c01757 gộp hai hắc sam lão giả (s975).
-  - Khác: c02119 là hư ảnh từ phù triện, không phải người; c01960 nguồn gọi lẫn Lâm sư đệ / Ngô sư điệt; c01815 tên "Cốc đạo hữu" có thể do lỗi dịch (s1035, Cốc Thiên Khải là người trung niên); c02272/c02273 vẻ "hiền hòa"/"uy nghiêm" gán theo thứ tự câu (s1352).
-- Đợt t068–t076 (worker nêu, chưa kiểm trừ mục ✓; phải mở chương xác nhận trước khi gộp):
-  - Nên GỘP: c03274 = c03278 đại hán tóc vàng mắt xanh ✓ (s2187–2189); c03275 = c03279 Sửu phu nhân ✓ (s2187–2189); c02479 Phỉ tiền bối = c02546 thanh niên họ Phí/Ông (s1540, s1602); c02938 = c02943 bạch phát lão giả Thánh đảo (s1961–1965); c02749 = c02757 = c02762 Diệp gia (thiếu nữ võ y); c02620 = c02623 Hỏa huynh; c02639 = c02635 (họ Cốc); c03572 Ô phu nhân = c03581 Ô Linh; c03567 = c03568 Linh Vương (tiểu nhân / thân người, s2400); c03605 = Hàn Lập giấu mặt (s2431).
-  - Nghi: c02591 kim giác thanh niên (s1664) có thể đã có mục riêng ở s1659–1663.
-  - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn ✓ (s1714–1716).
-- Tách TRƯỚC (đang giữ 15 mô tả của G-118): Nam Cung Bình (s357–358, đang ở c00003), Nguyệt tiên tử Linh giới (s1608–1669, c00003), Tiêu tiên tử (s1328–1331, c00065), Lan nhi (s1224, c00102), nho sinh áo bào trắng (s1216, c00022). Tách xong thêm id vào `chuyen-chot.json`, chạy `looks_review.py fixes` rồi `pha2_b12_looks.py load`.
-- Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
+### G-119 🟠 🟡 Tên gọi khác gộp nhầm / một người bị tách nhiều mục (phát hiện khi rà G-118)
+- **2026-12-24:** đã duyệt và áp vào DB ở máy (sao lưu `data/pntt.db.bak-g119`), chưa deploy: 11 lượt tách (T43–T53), 63 nhóm gộp (A53–A115), 5 lượt gỡ tên (S1–S5) trong `data/audit/curate.json`; nhân vật 3620 còn 3538. Danh sách nghi ban đầu xem lịch sử git của file này.
+- ĐÍNH CHÍNH: Nam Cung Bình CHÍNH LÀ Nam Cung Uyển dịch dung (s693), không tách; 3 mô tả ch. 357 trả về c00003, nhãn tạm thời. Bài học: thân phận có thể chỉ lộ sau hàng trăm chương, trước khi tách phải xem `life_events` (reveal_ro > at_ro) của nhân vật.
+- ĐÍNH CHÍNH: c00026 Hướng Chi Lễ có alias "Lý sư điệt" là đúng (giấu thân phận, s926–927), không tách.
+- Còn nghi, CHƯA làm:
+  - c01679 mặt chữ điền (s922) có thể là "Nhị ca" Diệp gia c01702; c01677 (s921) nghi Thiên Lan Thánh nữ; c01623, c01624 có thể là Hàn Lập cải dạng (s895–896); c01504/c01507 cổ ma.
+  - c01653 "Hàn trưởng lão" Diệp gia thực là cổ ma (c01739 cũ ghi vậy), có thể trùng c00460 cổ ma hai đầu bốn tay.
+  - c03567/c03568 Linh Vương và tiểu nhân giống hệt (s2400): để riêng, truyện cho hai người nói chuyện với nhau.
+  - c00302 Diệp Sở lẫn thiếu chủ áo bào trắng; c00041 "Diệp Tiên tử" s2340 (áo xanh biếc) chưa chắc là Diệp Dĩnh.
+  - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
+  - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 
 ### G-118 🟠 🟡 Ngoại hình trong DB gán nhầm người / lệch chương
-- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. Còn: tách 5 người ở G-119 để gắn lại 15 mô tả đang gỡ tạm (`data/audit/looks/chuyen-chua-ro.md`); vẽ lại người bị ảnh hưởng.
+- **2026-12-24:** rà đủ 76/76 task, đã áp vào `data/pntt.db` ở máy (sao lưu `data/pntt.db.bak-g118`), chưa deploy. 15 mô tả gỡ tạm đã có chủ sau G-119. Còn: vẽ lại người bị ảnh hưởng, deploy.
 - **2026-12-24:** đổi cách làm sang AI rà toàn bộ, máy chỉ định vị (máy xác định chủ thể chỉ đạt recall 44%). Chạy theo lượt 8 worker, tiến độ xem `python tools/looks_review.py status`. Changelog: 2026-12-24-g118-ra-ngoai-hinh.md.
 - Audit hình vẽ 2026-12-23: khoảng 1/3 cờ báo nhầm là do DB gán câu tả của người khác cùng cảnh (Linh Long tóc bạc, Bích Ảnh áo lục, Huyền Cốt lửa lam, Hắc Phượng Yêu Vương áo trắng...) hoặc lệch số chương (Huyết Nhiên/Hắc Lân 2257→2259). 414/2545 câu tả (16%) nằm ở chương không có tên nhân vật. Ảnh hưởng cả web (mục ngoại hình) lẫn hình vẽ.
 - Kế hoạch: `docs/ke-hoach-kiem-ngoai-hinh.md` (P0a bộ lỗi chuẩn → P0 `tools/audit_looks.py` đạt ≥ 90% recall → rà mù cờ + mẫu 50 câu không cờ → bảng `look_fixes` cho B12). Chưa chạy.

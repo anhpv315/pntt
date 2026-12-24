@@ -286,8 +286,10 @@ def fixes():
             fx = {'char': r['char'], 'ro': r['ro'], 'src': d['mo_ta'], 'ord': r['ord'], 'clause': m['text'],
                   'action': v, 'quote': r.get('quote', ''), 'note': r.get('note', '')}
             if v == 'giu':
-                if new_ro and new_ro != r['ro']:
-                    fx['action'] = 'sua_ro'; fx['new_ro'] = new_ro
+                if r.get('new_kind'):       # lượt hai: ngoại hình tạm thời (cải trang, che thân)
+                    fx['new_kind'] = r['new_kind']
+                if r.get('new_kind') or new_ro and new_ro != r['ro']:
+                    fx['action'] = 'sua_ro'; fx['new_ro'] = new_ro or r['ro']
                 else:
                     cnt['giu'] += 1; continue
             elif v == 'sua':

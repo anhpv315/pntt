@@ -1,10 +1,10 @@
 {
  "counts": {
-  "giu": 4005,
-  "sua_ro": 1283,
+  "giu": 4004,
+  "sua_ro": 1287,
   "xoa": 17,
   "sua": 26,
-  "chuyen": 40,
+  "chuyen": 37,
   "khong_ro": 2
  },
  "fixes": [
@@ -2817,11 +2817,10 @@
    "src": "dung mạo giống Nam Cung Uyển bảy tám phần, mặt tú lệ, giọng hơi khàn",
    "ord": 0,
    "clause": "dung mạo giống Nam Cung Uyển bảy tám phần",
-   "action": "chuyen",
+   "action": "sua_ro",
    "quote": "Xem dung mạo của nữ tử này lại giống bảy tám phần dung mạo của Nam Cung Uyển.",
-   "note": "đường muội của Nam Cung Uyển",
-   "target": "Nam Cung Bình",
-   "target_id": null,
+   "note": "s693 Nam Cung Uyển thú nhận \"không có người nào tên là Nam Cung Bình\", là nàng dịch dung cải trang",
+   "new_kind": "temp",
    "new_ro": 357
   },
   {
@@ -2830,11 +2829,10 @@
    "src": "dung mạo giống Nam Cung Uyển bảy tám phần, mặt tú lệ, giọng hơi khàn",
    "ord": 1,
    "clause": "mặt tú lệ",
-   "action": "chuyen",
+   "action": "sua_ro",
    "quote": "khăn che mặt cũng đã sớm hạ xuống, khuôn mặt tú lệ cực kỳ hiện lên rõ ràng dưới mắt Hàn Lập.",
-   "note": "đường muội của Nam Cung Uyển",
-   "target": "Nam Cung Bình",
-   "target_id": null,
+   "note": "s693 Nam Cung Uyển thú nhận \"không có người nào tên là Nam Cung Bình\", là nàng dịch dung cải trang",
+   "new_kind": "temp",
    "new_ro": 357
   },
   {
@@ -2843,11 +2841,10 @@
    "src": "dung mạo giống Nam Cung Uyển bảy tám phần, mặt tú lệ, giọng hơi khàn",
    "ord": 2,
    "clause": "giọng hơi khàn",
-   "action": "chuyen",
+   "action": "sua_ro",
    "quote": "sự khác biệt trong thanh âm của nữ tử này với Nam Cung Uyển, tiếng nói có chút khàn khàn",
-   "note": "đường muội của Nam Cung Uyển",
-   "target": "Nam Cung Bình",
-   "target_id": null,
+   "note": "s693 Nam Cung Uyển thú nhận \"không có người nào tên là Nam Cung Bình\", là nàng dịch dung cải trang",
+   "new_kind": "temp",
    "new_ro": 357
   },
   {
@@ -2978,7 +2975,7 @@
    "quote": "Thiên cơ Tử chỉ vào một nữ tử khuôn mặt tái nhợt, mặc cung trang, giới thiệu.",
    "note": "người khác, Hàn Lập chưa gặp lại Nam Cung Uyển",
    "target": "Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới)",
-   "target_id": null,
+   "target_id": "c03646",
    "new_ro": 1608
   },
   {
@@ -2991,7 +2988,7 @@
    "quote": "Thiên cơ Tử chỉ vào một nữ tử khuôn mặt tái nhợt, mặc cung trang, giới thiệu.",
    "note": "người khác, Hàn Lập chưa gặp lại Nam Cung Uyển",
    "target": "Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới)",
-   "target_id": null,
+   "target_id": "c03646",
    "new_ro": 1608
   },
   {
@@ -3004,7 +3001,7 @@
    "quote": "Nữ tử này khuôn mặt trước giờ luôn tĩnh như mặt nước hồ thu",
    "note": "người khác",
    "target": "Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới)",
-   "target_id": null,
+   "target_id": "c03646",
    "new_ro": 1667
   },
   {
@@ -4226,7 +4223,7 @@
    "quote": "đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.",
    "note": "Không có Lý Hóa Nguyên trong đoạn này; là nho sinh khác, hơn bốn mươi tuổi",
    "target": "nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành)",
-   "target_id": null,
+   "target_id": "c03649",
    "new_ro": 1216
   },
   {
@@ -4239,7 +4236,7 @@
    "quote": "đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.",
    "note": "Không có Lý Hóa Nguyên trong đoạn này; là nho sinh khác, hơn bốn mươi tuổi",
    "target": "nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành)",
-   "target_id": null,
+   "target_id": "c03649",
    "new_ro": 1216
   },
   {
@@ -5915,7 +5912,7 @@
    "quote": "Tiêu nữ tu vóc người nhỏ nhắn xinh xắn",
    "note": "Khác Hắc Phượng Yêu Vương Tiêu Quán (hắc y phụ nhân cao gầy, ch.1733); alias Tiêu tiên tử bị gộp nhầm",
    "target": "Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú)",
-   "target_id": null,
+   "target_id": "c03647",
    "new_ro": 1331
   },
   {
@@ -5928,7 +5925,7 @@
    "quote": "hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.",
    "note": "Khác Hắc Phượng Yêu Vương; alias gộp nhầm",
    "target": "Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú)",
-   "target_id": null,
+   "target_id": "c03647",
    "new_ro": 1329
   },
   {
@@ -5941,7 +5938,7 @@
    "quote": "Nàng mặc một bộ bạch ngân trắng muốt, tướng mạo thanh tú dị thường.",
    "note": "Khác Hắc Phượng Yêu Vương; alias gộp nhầm",
    "target": "Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú)",
-   "target_id": null,
+   "target_id": "c03647",
    "new_ro": 1328
   },
   {
@@ -5954,7 +5951,7 @@
    "quote": "Tiêu nữ tu vóc người nhỏ nhắn xinh xắn",
    "note": "Khác Hắc Phượng Yêu Vương; alias gộp nhầm",
    "target": "Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú)",
-   "target_id": null,
+   "target_id": "c03647",
    "new_ro": 1331
   },
   {
@@ -5967,7 +5964,7 @@
    "quote": "hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.",
    "note": "Khác Hắc Phượng Yêu Vương; alias gộp nhầm",
    "target": "Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú)",
-   "target_id": null,
+   "target_id": "c03647",
    "new_ro": 1329
   },
   {
@@ -7200,7 +7197,7 @@
    "quote": "một thiếu nữ vóc dáng thon thả gương mặt thanh tú",
    "note": "Lan nhi ở Phàm giới bị gộp nhầm vào Lôi Lan (Thánh chủ Thiên Bằng tộc)",
    "target": "Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan)",
-   "target_id": null,
+   "target_id": "c03648",
    "new_ro": 1224
   },
   {
@@ -7213,7 +7210,7 @@
    "quote": "một thiếu nữ vóc dáng thon thả gương mặt thanh tú",
    "note": "Lan nhi ở Phàm giới bị gộp nhầm vào Lôi Lan (Thánh chủ Thiên Bằng tộc)",
    "target": "Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan)",
-   "target_id": null,
+   "target_id": "c03648",
    "new_ro": 1224
   },
   {
@@ -15126,6 +15123,18 @@
    "action": "sua_ro",
    "quote": "Lão giả mặc trường bào màu vàng, trên đầu có sừng tím tương tự Phàn Bào Tử, khuôn mặt vuông vức, hai hàng lông mày giống như kiếm",
    "note": "ngay sau đó xác nhận là Kim Đại Trưởng lão",
+   "new_ro": 2369
+  },
+  {
+   "char": "c03605",
+   "ro": 2369,
+   "src": "bao trong ánh sáng xanh nhạt",
+   "ord": 0,
+   "clause": "bao trong ánh sáng xanh nhạt",
+   "action": "sua_ro",
+   "quote": "Người đứng trước mặt trưởng quầy, giọng nói trầm thấp, toàn thân được bao phủ trong một tầng ánh sáng màu xanh nhạt",
+   "note": "Hàn Lập che thân khi mua Phong Tinh Kim (s2431)",
+   "new_kind": "temp",
    "new_ro": 2369
   }
  ]

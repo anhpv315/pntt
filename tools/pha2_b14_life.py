@@ -192,7 +192,7 @@ def load():
         print('  lỗi:', b)
     con.close()
     # load dựng lại life_events từ file kết quả (id cũ) -> áp lại gộp/tách đã duyệt (G-112)
-    for step in ('split', 'merge', 'cross', 'hidden'):
+    for step in ('split', 'merge', 'cross', 'strip', 'hidden'):
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools/pha2_b16_curate.py'), step, '--write'],
                            capture_output=True, text=True, env=dict(os.environ, PYTHONUTF8='1'))
         if r.returncode:

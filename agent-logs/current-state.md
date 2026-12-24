@@ -4,10 +4,10 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-118 đã rà và áp DB; tiếp theo tách/gộp nhân vật G-119, vẽ lại người bị ảnh hưởng, gắn hình lên web
+task: G-118/G-119 đã áp vào DB; tiếp theo rà hình vẽ của người bị ảnh hưởng, gắn hình lên web
 state: IN_PROGRESS
-stopped_at: Rà đủ 76/76 task, đã áp bản sửa ngoại hình vào data/pntt.db (sao lưu .bak-g118), chưa deploy
-next: G-119: tách 5 người (Nam Cung Bình, Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, nho sinh s1216) bằng pha2_b16_curate.py, rồi kiểm và gộp các nhóm trùng
+stopped_at: Áp xong tách/gộp G-119 và ngoại hình G-118 vào data/pntt.db (sao lưu .bak-g118, .bak-g119), chưa deploy
+next: Lập danh sách nhân vật đã vẽ có ngoại hình đổi sau G-118/G-119, đối chiếu và vẽ lại; rồi gắn hình lên web, deploy
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->

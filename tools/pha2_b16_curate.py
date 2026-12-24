@@ -1,6 +1,6 @@
 """Pha 2 - B16: tách / gộp thực thể đã duyệt (data/audit/curate.json), chạy SAU B14.
 
-  python3 tools/pha2_b16_curate.py split|merge|cross|hidden [--db PATH] [--write]
+  python3 tools/pha2_b16_curate.py split|merge|cross|strip|hidden [--db PATH] [--write]
 
 Không có --write: chạy trong transaction rồi rollback, chỉ in số liệu. Có --write: commit và (chỉ với DB chính)
 cập nhật data/pha2/{char,ent}_redirects.json. Chạy lại được: id đã gộp thì chỉ đổi các dòng còn sót (vd sau B14 load).
@@ -77,7 +77,78 @@ def resplit_life(con, s):
     return f'chuyển {n} mốc {src} -> {new}'
 
 
+def move_alias(con, src, new, items):
+    """Chuyển (new) hoặc bỏ (new=None) tên gọi khác không có lần nhắc riêng: items = [tên | [tên, first_ro]]."""
+    n = 0
+    for x in items:
+        nm, fro = (x, None) if isinstance(x, str) else x
+        w, a = 'char_id=? AND name=?' + (' AND first_ro=?' if fro else ''), (src, nm) + ((fro,) if fro else ())
+        if new:
+            n += con.execute(f'UPDATE character_names SET char_id=? WHERE {w}', (new, *a)).rowcount
+        else:
+            n += con.execute(f'DELETE FROM character_names WHERE {w}', a).rowcount
+    return n
+
+
+def fix_name_ro(con, i, names, ro):
+    """first_ro của tên (loại 'name') = lần nhắc sớm nhất còn lại của chính id này."""
+    for nm in names:
+        rs = [ro[r[0]] for r in con.execute('SELECT first_chapter FROM character_mentions WHERE char_id=? AND name=?', (i, nm)) if r[0] in ro]
+        if rs:
+            con.execute('UPDATE character_names SET first_ro=? WHERE char_id=? AND name=?', (min(rs), i, nm))
+
+
+def split_names(con, s, ro):
+    """Hai người chung chương/lô: tách theo tên lần nhắc (s['names']), bản ghi đi theo tên nguồn."""
+    src, names = s['from'], s['names']
+    q = ','.join('?' * len(names))
+    if not con.execute(f'SELECT 1 FROM character_mentions WHERE char_id=? AND name IN ({q})', (src, *names)).fetchone():
+        return 'đã tách'
+    new = clone_char(con, src, s['name'])
+    for t in ('character_mentions', 'character_profiles'):
+        con.execute(f'UPDATE {t} SET char_id=? WHERE char_id=? AND name IN ({q})', (new, src, *names))
+    move_alias(con, src, new, names + s.get('aliases', []))
+    n = 0
+    for t, c, k in (('state_changes', 'entity_id', 'entity'), ('state_changes', 'value_id', 'new_value'),
+                    ('relations', 'source_id', 'source'), ('relations', 'target_id', 'target'), ('event_participants', 'ref_id', 'name')):
+        n += con.execute(f'UPDATE {t} SET {c}=? WHERE {c}=? AND {k} IN ({q})', (new, src, *names)).rowcount
+    finish(con, s, src, new, ro)
+    return f'-> {new} (theo tên), {n} bản ghi chuyển theo'
+
+
+def clone_char(con, src, name):
+    n = con.execute("SELECT max(CAST(substr(id,2) AS INTEGER)) FROM characters WHERE id GLOB 'c[0-9]*'").fetchone()[0]
+    new = f'c{n + 1:05d}'
+    for t in ('characters', 'web_char'):
+        cols = [r[1] for r in con.execute(f'PRAGMA table_info({t})')]
+        con.execute(f"INSERT INTO {t} SELECT {','.join('?' if c == 'id' else c for c in cols)} FROM {t} WHERE id=?", (new, src))
+        con.execute(f'UPDATE {t} SET name=? WHERE id=?', (name, new))
+    con.execute('UPDATE web_char SET death_ro=NULL, death_note=NULL, death_low=0 WHERE id=?', (new,))
+    return new
+
+
+def finish(con, s, src, new, ro):
+    for k, v in s.get('set', {}).items():       # thuộc tính của người tách ra (chủng tộc, giới...)
+        for t in ('characters', 'web_char'):
+            con.execute(f'UPDATE {t} SET {k}=? WHERE id=?', (v, new))
+    if s.get('rename'):
+        for t in ('characters', 'web_char'):
+            con.execute(f'UPDATE {t} SET name=? WHERE id=?', (s['rename'], src))
+    for i in (src, new):
+        refresh(con, i, ro)
+
+
+def strip(con, s, ro):
+    """Gỡ/chuyển tên gọi khác gán nhầm; 'death': null = xoá thông tin tử vong gán nhầm."""
+    n = move_alias(con, s['from'], s.get('to'), s.get('aliases', []))
+    if 'death' in s:
+        con.execute('UPDATE web_char SET death_ro=NULL, death_note=NULL, death_low=0 WHERE id=?', (s['from'],))
+    return f"{s['from']}: {n} tên"
+
+
 def split(con, s, ro):
+    if s.get('names'):
+        return split_names(con, s, ro)
     src, seqs = s['from'], s['seqs']
     main, nam, men, col = tabs(src)
     q = ','.join('?' * len(seqs))
@@ -104,11 +175,20 @@ def split(con, s, ro):
         con.execute(f"UPDATE character_profiles SET char_id=? WHERE char_id=? AND batch IN ({','.join('?' * len(batches))})",
                     (new, src, *batches))
     ncols = [r[1] for r in con.execute(f'PRAGMA table_info({nam})')]
+    cut = min((ro[x] for x in seqs if x in ro), default=0)
     for (nm,) in moved:
         con.execute(f"INSERT INTO {nam} SELECT {','.join('?' if c == col else c for c in ncols)} FROM {nam} WHERE {col}=? AND name=?",
                     (new, src, nm))
         if not con.execute(f'SELECT 1 FROM {men} WHERE {col}=? AND name=?', (src, nm)).fetchone():
-            con.execute(f'DELETE FROM {nam} WHERE {col}=? AND name=?', (src, nm))
+            # s['v'] >= 2: giữ tên gọi khác mà gốc đã có từ trước phần tách
+            keep = " AND NOT (kind='alias' AND first_ro<?)" if s.get('v') else ''
+            con.execute(f'DELETE FROM {nam} WHERE {col}=? AND name=?{keep}', (src, nm, cut) if keep else (src, nm))
+    if s.get('v'):
+        move_alias(con, src, new, s.get('aliases', []))
+        for i in (src, new):
+            fix_name_ro(con, i, [r[0] for r in moved], ro)
+        if not s.get('to'):
+            con.execute('UPDATE web_char SET death_ro=NULL, death_note=NULL, death_low=0 WHERE id=?', (new,))
     # bản ghi của cùng lô trích xuất đi theo lần nhắc
     left = {r[0] for r in con.execute(f'SELECT batch FROM {men} WHERE {col}=?', (src,))}
     n = 0
@@ -126,6 +206,8 @@ def split(con, s, ro):
         con.execute('UPDATE entities SET description=? WHERE id=?', (mention_desc(con, new), new))
     if s.get('rename'):
         con.execute(f'UPDATE {main} SET name=? WHERE id=?', (s['rename'], src))
+    if s.get('v'):
+        finish(con, s, src, new, ro)
     for i in (src, new):
         refresh(con, i, ro)
     return f'-> {new}, {n} bản ghi chuyển theo'
@@ -230,7 +312,7 @@ def main():
             con.execute('UPDATE entities SET type=? WHERE id=?', (t, i))
         print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
     for x in spec[cmd] if cmd != 'hidden' else []:
-        print(x['code'], split(con, x, ro) if cmd == 'split' else merge(con, x, ro, None))
+        print(x['code'], split(con, x, ro) if cmd == 'split' else strip(con, x, ro) if cmd == 'strip' else merge(con, x, ro, None))
     # không để id mồ côi
     ok = {r[0] for r in con.execute('SELECT id FROM entities UNION ALL SELECT id FROM characters')}
     for t, c in REFS + [('life_events', 'subj_id'), ('entity_names', 'entity_id'), ('character_names', 'char_id')]:

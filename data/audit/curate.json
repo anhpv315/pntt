@@ -429,6 +429,175 @@
     2399
    ],
    "name": "rắn lửa (Giáp Đồn tộc)"
+  },
+  {
+   "code": "T43",
+   "from": "c00003",
+   "seqs": [
+    1608,
+    1666,
+    1670,
+    1676
+   ],
+   "v": 2,
+   "name": "Nguyệt tiên tử",
+   "aliases": [
+    "Nguyệt đạo hữu"
+   ],
+   "set": {
+    "race": "Thiên Vân tộc"
+   }
+  },
+  {
+   "code": "T44",
+   "from": "c00003",
+   "seqs": [
+    806,
+    810
+   ],
+   "v": 2,
+   "to": "c01355",
+   "aliases": [
+    "Đại trưởng lão Yểm Nguyệt Tông"
+   ]
+  },
+  {
+   "code": "T45",
+   "from": "c00065",
+   "seqs": [
+    1328,
+    1330
+   ],
+   "v": 2,
+   "name": "Tiêu tiên tử",
+   "aliases": [
+    "Tiếu tiên tử",
+    "nữ tu sĩ họ Tiêu",
+    "nữ tử họ Tiêu",
+    "nữ tu họ Tiêu",
+    "Tiêu nữ tu",
+    "Tiếu đạo hữu",
+    "nữ tử họ Tiếu"
+   ],
+   "set": {
+    "race": "Nhân tộc"
+   }
+  },
+  {
+   "code": "T46",
+   "from": "c00102",
+   "seqs": [
+    1224
+   ],
+   "v": 2,
+   "name": "Lan nhi",
+   "aliases": [
+    "thiếu nữ thanh tú"
+   ],
+   "set": {
+    "race": "Nhân tộc"
+   }
+  },
+  {
+   "code": "T47",
+   "from": "c00022",
+   "seqs": [
+    1215
+   ],
+   "v": 2,
+   "name": "Lý tiên sinh (An Viễn Thành)",
+   "aliases": [
+    "áo bào trắng nho sinh"
+   ]
+  },
+  {
+   "code": "T48",
+   "from": "c00041",
+   "seqs": [
+    2002,
+    2012,
+    2066
+   ],
+   "v": 2,
+   "to": "c03108",
+   "aliases": [
+    "thiếu nữ vũ y",
+    "vũ y thiếu nữ"
+   ]
+  },
+  {
+   "code": "T49",
+   "from": "c00507",
+   "seqs": [
+    1537
+   ],
+   "v": 2,
+   "name": "Phù lão (Vân thành)",
+   "aliases": [
+    "hoàng lão giả"
+   ],
+   "set": {
+    "race": ""
+   }
+  },
+  {
+   "code": "T50",
+   "from": "c00135",
+   "seqs": [
+    1215,
+    1221,
+    1223
+   ],
+   "v": 2,
+   "name": "Phan Thanh",
+   "aliases": [
+    "lam bào thanh niên",
+    "Thiếu Đông Chủ",
+    "Phan sư đệ",
+    "Phan hiền đệ"
+   ],
+   "set": {
+    "gender": "nam"
+   }
+  },
+  {
+   "code": "T51",
+   "from": "c00135",
+   "seqs": [
+    631
+   ],
+   "v": 2,
+   "name": "Thanh nhi (Phó gia)",
+   "aliases": [
+    "bạch diện trung niên"
+   ],
+   "set": {
+    "gender": "nam"
+   }
+  },
+  {
+   "code": "T52",
+   "from": "c01262",
+   "names": [
+    "Vệ sư huynh"
+   ],
+   "aliases": [
+    "lão giả tóc rối",
+    "Vệ lão giả",
+    "Vệ huynh"
+   ],
+   "name": "Vệ sư huynh"
+  },
+  {
+   "code": "T53",
+   "from": "c01083",
+   "names": [
+    "bạch y trưởng lão Tinh Cung (thiện mục)"
+   ],
+   "aliases": [
+    "lão già bạch y từ thiện mục"
+   ],
+   "name": "bạch y trưởng lão Tinh Cung (thiện mục)"
   }
  ],
  "merge": [
@@ -858,6 +1027,478 @@
     "c00604"
    ],
    "named": true
+  },
+  {
+   "code": "A53",
+   "keep": "c01273",
+   "from": [
+    "c00118",
+    "c00447",
+    "c01440",
+    "c01444",
+    "c01450",
+    "c01456",
+    "c01472"
+   ]
+  },
+  {
+   "code": "A54",
+   "keep": "c00437",
+   "from": [
+    "c00442",
+    "c01257",
+    "c01443",
+    "c01521",
+    "c01942"
+   ],
+   "name": "Hỏa Long Đồng Tử",
+   "named": true
+  },
+  {
+   "code": "A55",
+   "keep": "c00559",
+   "from": [
+    "c00557",
+    "c02546",
+    "c02479"
+   ],
+   "name": "thanh niên họ Ông"
+  },
+  {
+   "code": "A56",
+   "keep": "c00112",
+   "from": [
+    "c00187"
+   ]
+  },
+  {
+   "code": "A57",
+   "keep": "c00460",
+   "from": [
+    "c00482"
+   ]
+  },
+  {
+   "code": "A58",
+   "keep": "c00586",
+   "from": [
+    "c02941"
+   ]
+  },
+  {
+   "code": "A59",
+   "keep": "c00701",
+   "from": [
+    "c00703"
+   ]
+  },
+  {
+   "code": "A60",
+   "keep": "c00748",
+   "from": [
+    "c00780"
+   ]
+  },
+  {
+   "code": "A61",
+   "keep": "c00786",
+   "from": [
+    "c00739",
+    "c00811"
+   ]
+  },
+  {
+   "code": "A62",
+   "keep": "c00754",
+   "from": [
+    "c00761"
+   ]
+  },
+  {
+   "code": "A63",
+   "keep": "c01067",
+   "from": [
+    "c01065"
+   ]
+  },
+  {
+   "code": "A64",
+   "keep": "c01073",
+   "from": [
+    "c01062"
+   ]
+  },
+  {
+   "code": "A65",
+   "keep": "c01107",
+   "from": [
+    "c01106"
+   ]
+  },
+  {
+   "code": "A66",
+   "keep": "c01068",
+   "from": [
+    "c01066"
+   ]
+  },
+  {
+   "code": "A67",
+   "keep": "c01127",
+   "from": [
+    "c01131"
+   ]
+  },
+  {
+   "code": "A68",
+   "keep": "c01176",
+   "from": [
+    "c01171"
+   ]
+  },
+  {
+   "code": "A69",
+   "keep": "c01175",
+   "from": [
+    "c01172"
+   ]
+  },
+  {
+   "code": "A70",
+   "keep": "c01253",
+   "from": [
+    "c01260"
+   ]
+  },
+  {
+   "code": "A71",
+   "keep": "c01258",
+   "from": [
+    "c01248"
+   ]
+  },
+  {
+   "code": "A72",
+   "keep": "c01278",
+   "from": [
+    "c01318"
+   ]
+  },
+  {
+   "code": "A73",
+   "keep": "c01302",
+   "from": [
+    "c01312"
+   ]
+  },
+  {
+   "code": "A74",
+   "keep": "c01462",
+   "from": [
+    "c01463"
+   ]
+  },
+  {
+   "code": "A75",
+   "keep": "c01487",
+   "from": [
+    "c01486"
+   ]
+  },
+  {
+   "code": "A76",
+   "keep": "c01556",
+   "from": [
+    "c01559"
+   ]
+  },
+  {
+   "code": "A77",
+   "keep": "c01642",
+   "from": [
+    "c01644"
+   ]
+  },
+  {
+   "code": "A78",
+   "keep": "c01656",
+   "from": [
+    "c01665"
+   ]
+  },
+  {
+   "code": "A79",
+   "keep": "c01653",
+   "from": [
+    "c01672",
+    "c01673"
+   ]
+  },
+  {
+   "code": "A80",
+   "keep": "c01578",
+   "from": [
+    "c01581"
+   ]
+  },
+  {
+   "code": "A81",
+   "keep": "c02240",
+   "from": [
+    "c02245"
+   ]
+  },
+  {
+   "code": "A82",
+   "keep": "c00398",
+   "from": [
+    "c00392"
+   ]
+  },
+  {
+   "code": "A83",
+   "keep": "c00043",
+   "from": [
+    "c00558"
+   ]
+  },
+  {
+   "code": "A84",
+   "keep": "c01868",
+   "from": [
+    "c01870"
+   ]
+  },
+  {
+   "code": "A85",
+   "keep": "c01975",
+   "from": [
+    "c01974"
+   ]
+  },
+  {
+   "code": "A86",
+   "keep": "c02178",
+   "from": [
+    "c02175"
+   ]
+  },
+  {
+   "code": "A87",
+   "keep": "c02200",
+   "from": [
+    "c02198"
+   ]
+  },
+  {
+   "code": "A88",
+   "keep": "c02229",
+   "from": [
+    "c02232"
+   ]
+  },
+  {
+   "code": "A89",
+   "keep": "c02230",
+   "from": [
+    "c02233"
+   ]
+  },
+  {
+   "code": "A90",
+   "keep": "c00103",
+   "from": [
+    "c02212"
+   ]
+  },
+  {
+   "code": "A91",
+   "keep": "c02161",
+   "from": [
+    "c02164"
+   ]
+  },
+  {
+   "code": "A92",
+   "keep": "c02122",
+   "from": [
+    "c02121"
+   ]
+  },
+  {
+   "code": "A93",
+   "keep": "c00216",
+   "from": [
+    "c02120"
+   ]
+  },
+  {
+   "code": "A94",
+   "keep": "c01766",
+   "from": [
+    "c01767",
+    "c01795",
+    "c01761"
+   ]
+  },
+  {
+   "code": "A95",
+   "keep": "c01774",
+   "from": [
+    "c01776"
+   ]
+  },
+  {
+   "code": "A96",
+   "keep": "c01715",
+   "from": [
+    "c01716",
+    "c01729"
+   ]
+  },
+  {
+   "code": "A97",
+   "keep": "c01709",
+   "from": [
+    "c01731"
+   ]
+  },
+  {
+   "code": "A98",
+   "keep": "c02056",
+   "from": [
+    "c02074"
+   ]
+  },
+  {
+   "code": "A99",
+   "keep": "c00508",
+   "from": [
+    "c02054",
+    "c02069",
+    "c02087"
+   ]
+  },
+  {
+   "code": "A100",
+   "keep": "c02077",
+   "from": [
+    "c02058"
+   ]
+  },
+  {
+   "code": "A101",
+   "keep": "c01702",
+   "from": [
+    "c01719",
+    "c01723",
+    "c01746",
+    "c01758",
+    "c01785"
+   ]
+  },
+  {
+   "code": "A102",
+   "keep": "c00474",
+   "from": [
+    "c01739",
+    "c01745",
+    "c01770",
+    "c01778",
+    "c01781",
+    "c01784"
+   ]
+  },
+  {
+   "code": "A103",
+   "keep": "c01930",
+   "from": [
+    "c01933"
+   ]
+  },
+  {
+   "code": "A104",
+   "keep": "c01982",
+   "from": [
+    "c01995"
+   ]
+  },
+  {
+   "code": "A105",
+   "keep": "c03278",
+   "from": [
+    "c03274"
+   ]
+  },
+  {
+   "code": "A106",
+   "keep": "c03279",
+   "from": [
+    "c03275"
+   ]
+  },
+  {
+   "code": "A107",
+   "keep": "c02938",
+   "from": [
+    "c02943"
+   ]
+  },
+  {
+   "code": "A108",
+   "keep": "c03108",
+   "from": [
+    "c02749"
+   ]
+  },
+  {
+   "code": "A109",
+   "keep": "c02620",
+   "from": [
+    "c02623"
+   ]
+  },
+  {
+   "code": "A110",
+   "keep": "c02639",
+   "from": [
+    "c02635"
+   ]
+  },
+  {
+   "code": "A111",
+   "keep": "c03581",
+   "from": [
+    "c03572"
+   ]
+  },
+  {
+   "code": "A112",
+   "keep": "c00001",
+   "from": [
+    "c03605"
+   ]
+  },
+  {
+   "code": "A113",
+   "keep": "c02586",
+   "from": [
+    "c02591"
+   ]
+  },
+  {
+   "code": "A114",
+   "keep": "c03647",
+   "from": [
+    "c02243"
+   ]
+  },
+  {
+   "code": "A115",
+   "keep": "c03639",
+   "from": [
+    "c02137"
+   ]
   }
  ],
  "cross": [
@@ -1063,5 +1704,71 @@
  ],
  "retype": {
   "i00447": "thần thông"
- }
+ },
+ "strip": [
+  {
+   "code": "S1",
+   "from": "c00194",
+   "aliases": [
+    [
+     "Âu Dương",
+     371
+    ],
+    [
+     "Âu Dương đạo hữu",
+     371
+    ],
+    [
+     "Âu Dương huynh",
+     1327
+    ],
+    [
+     "nho sinh",
+     1327
+    ]
+   ]
+  },
+  {
+   "code": "S2",
+   "from": "c00202",
+   "to": "c03639",
+   "aliases": [
+    "Kim đồng tử",
+    "Tiểu đồng tử",
+    "Tổ phụ"
+   ]
+  },
+  {
+   "code": "S3",
+   "from": "c00295",
+   "aliases": [
+    [
+     "Triệu đạo hữu",
+     1330
+    ],
+    [
+     "lão giả áo bào trắng",
+     1330
+    ]
+   ],
+   "death": null
+  },
+  {
+   "code": "S4",
+   "from": "c00431",
+   "aliases": [
+    "Đỗ Hối"
+   ]
+  },
+  {
+   "code": "S5",
+   "from": "c00043",
+   "aliases": [
+    [
+     "Bạch Quả",
+     1659
+    ]
+   ]
+  }
+ ]
 }
