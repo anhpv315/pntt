@@ -180,6 +180,7 @@
 
 ### G-119 🟠 🟡 Tên gọi khác gộp nhầm / một người bị tách nhiều mục (phát hiện khi rà G-118)
 - **2026-12-24:** đã duyệt và áp vào DB ở máy (sao lưu `data/pntt.db.bak-g119`), chưa deploy: 11 lượt tách (T43–T53), 63 nhóm gộp (A53–A115), 5 lượt gỡ tên (S1–S5) trong `data/audit/curate.json`; nhân vật 3620 còn 3538. Danh sách nghi ban đầu xem lịch sử git của file này.
+- **2026-12-24:** đã deploy DB lên prod.
 - ĐÍNH CHÍNH: Nam Cung Bình CHÍNH LÀ Nam Cung Uyển dịch dung (s693), không tách; 3 mô tả ch. 357 trả về c00003, nhãn tạm thời. Bài học: thân phận có thể chỉ lộ sau hàng trăm chương, trước khi tách phải xem `life_events` (reveal_ro > at_ro) của nhân vật.
 - ĐÍNH CHÍNH: c00026 Hướng Chi Lễ có alias "Lý sư điệt" là đúng (giấu thân phận, s926–927), không tách.
 - Còn nghi, CHƯA làm:

@@ -52,3 +52,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - Mỗi người 1 file SVG riêng, tải lười ở danh sách, thay vì nhúng vào trang.
 - Mốc hiện hình tính theo câu tả: trải ≤ 10 chương lấy chương cuối, dài hơn lấy chương đầu; hình dùng chi tiết lộ muộn (chân thân, hoá hình) thì đặt tay trong `MOC` của `tools/xuat_hinh.py`.
 - Hình luôn đặt trên nền giấy sáng ở cả hai theme vì viền vẽ màu sẫm.
+- Đã deploy prod 2026-12-24 (code + DB); trả lại bản trước: `deploy/deploy.sh --rollback`.

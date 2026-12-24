@@ -4,15 +4,15 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Gắn hình nhân vật lên web, deploy cả DB G-118/G-119
-state: BLOCKED
-stopped_at: Đã gắn 584 hình vào trang nhân vật và danh sách, kiểm ở máy đạt; chưa deploy
-next: deploy/deploy.sh (code + DB), rồi kiểm web thật; sau đó G-120, G-121
-blocker: user xác nhận deploy
+task: G-120/G-121: bổ sung dòng đời 10 người, sửa 2 lỗi DB nhỏ
+state: IN_PROGRESS
+stopped_at: Đã deploy hình nhân vật + DB G-118/G-119 lên prod 2026-12-24, kiểm web thật đạt
+next: G-121 (Diệp Tính, Phúc Thiên Cư Sĩ), rồi G-120: run_batches.py b14 D2, D3, D4; deploy lại DB
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — Gắn hình nhân vật lên web
+### ✅ 2026-12-24 — Gắn hình nhân vật lên web (đã deploy)
 - tools/xuat_hinh.py xuất web/static/nhanvat/<id>.svg + web/hinh.json (id -> read_order bắt đầu hiện); chạy lại sau mỗi lần sửa hình hoặc gộp/tách nhân vật
 - Hình hiện ở đầu trang nhân vật và thẻ /nhan-vat, chỉ khi mốc đọc đã tới (db.hinh); người chưa có hình giữ nguyên giao diện cũ
 - Đã kiểm ở máy: 584 trang mở được, không hình nào hiện trước khi nhân vật xuất hiện, không hình nào tràn khung; xem 2 theme, desktop và 500px
