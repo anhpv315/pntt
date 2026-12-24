@@ -65,7 +65,7 @@ Lưu ý: số chương trong phiếu là read_order; file chương là seq (lệ
 | cự quy khôi lỗi | 814: rùa khôi lỗi, phun băng trùy, quang trụ lam | – | thân kim loại lam, khớp nối |
 | Hỏa Thiềm cổ thú | 706: cổ thú dạng cóc lửa, một thân Thiên Lân Yêu Hỏa | xanh rêu, đá trên đầu | cóc đỏ lửa, lửa bám lưng |
 
-## Lô 4 — giáp xác, trùng, hoa, cá
+## Lô 4 — giáp xác, trùng, hoa, cá (vẽ lại xong 2026-12-25, `dot2-4.png`)
 
 | Con | Chương gốc | Bản đầu sai | Vẽ lại |
 |---|---|---|---|
