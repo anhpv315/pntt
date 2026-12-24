@@ -89,7 +89,8 @@ def page(request, name, code=200, **ctx):
     ctx.update(N=n, L=L, max_goc=m.max_goc, path=request.url.path, nonce=getattr(request.state, 'nonce', ''),
                theme='ma' if request.cookies.get('theme') == 'ma' else 'ngoc',
                full_path=request.url.path + (('?' + request.url.query) if request.url.query else ''),
-               arc_now=m.arc_of_goc(n), ask_progress=COOKIE not in request.cookies and request.url.path not in INFO_PAGES,
+               arc_now=m.arc_of_goc(n), ask_progress=(COOKIE not in request.cookies and request.url.path not in INFO_PAGES
+                             and 'err' not in ctx),   # trang lỗi: hộp hỏi chương che mất thông báo
                arcs_all=[{'id': a['id'], 'ord': a['ord'], 'name': a['name'], 'world': a['world'],
                           'a': a['goc_start'], 'b': a['goc_end']} for a in m.arcs])
     return tpl.TemplateResponse(request, name, ctx, status_code=code)
