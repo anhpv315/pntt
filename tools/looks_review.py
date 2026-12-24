@@ -4,6 +4,8 @@
   python tools/looks_review.py pack [--per 75]    co.json -> data/audit/looks/tasks/tNNN.json (người đã vẽ trước)
   python tools/looks_review.py check [tNNN ...]   kiểm kq/tNNN.json: đủ mệnh đề, verdict hợp lệ, câu trích có thật
   python tools/looks_review.py status             số task đã xong / còn lại, thống kê verdict
+  python tools/looks_review.py luot2              kiểm luot2.json (kết luận lượt hai, ghi đè kq của lượt một)
+  python tools/looks_review.py nghi [tNNN ...]    in mọi mục xoa/chuyen/khong_ro/sua chưa có kết luận lượt hai
   python tools/looks_review.py fixes              gộp kq hợp lệ -> data/audit/looks/look_fixes.json (B12 đọc)
 
 Gói việc KHÔNG chứa kết luận của máy (rà mù): chỉ tên, tên gọi khác, mệnh đề, đoạn nguồn quanh câu khớp nhất.
@@ -18,6 +20,8 @@ L = ROOT / 'data' / 'audit' / 'looks'
 TASKS, KQ = L / 'tasks', L / 'kq'
 VERDICTS = {'giu', 'sua', 'chuyen', 'xoa', 'khong_ro'}
 BEFORE, AFTER = 1500, 700
+# task giao sau khi siết prompt (2026-12-24): bắt buộc khai các chương đã đọc khi không giữ
+DA_TRA = {'t040'} | {f't{i:03d}' for i in range(45, 77)}
 
 
 def nfc(s):
@@ -186,6 +190,9 @@ def check(tids=None):
                     bad.append(f'{k} {v}: trích không thấy ở seq {r.get("seq")}: {r.get("quote", "")[:70]}')
                     continue
                 r['seq'] = s
+            if tid in DA_TRA and v in ('xoa', 'chuyen', 'khong_ro') and (
+                    not isinstance(r.get('da_tra'), list) or len(r['da_tra']) < 3 or not (r.get('note') or '').strip()):
+                bad.append(f'{k} {v}: thiếu note hoặc da_tra (>= 3 chương đã đọc)'); continue
             if v == 'sua' and not (r.get('new_text') or '').strip():
                 bad.append(f'{k} sua thiếu new_text'); continue
             if v == 'chuyen' and not (r.get('target') or '').strip():
@@ -202,6 +209,43 @@ def check(tids=None):
         if ok:
             json.dump([got[k] for k in exp], open(f, 'w'), ensure_ascii=False, indent=1)
     return allbad
+
+
+def luot2():
+    """{(char, ro, ord): r}: kết luận lượt hai của phiên chính, ghi đè kết quả worker."""
+    f = L / 'luot2.json'
+    return {(r['char'], r['ro'], r['ord']): r for r in json.load(open(f))} if f.exists() else {}
+
+
+def check_luot2():
+    db, bad = sqlite3.connect(DB), 0
+    known = {k[:3] for f in TASKS.glob('t*.json') for k in expected(f.stem)}
+    l2 = luot2()
+    for k, r in l2.items():
+        e = []
+        if k not in known:
+            e.append('khoá không có trong task')
+        if r['verdict'] not in VERDICTS:
+            e.append('verdict lạ')
+        if r['verdict'] in ('giu', 'sua', 'chuyen') and quote_ok(db, r.get('seq') or 0, r.get('quote', '')) != r.get('seq'):
+            e.append('trích không khớp')
+        if r['verdict'] in ('xoa', 'khong_ro') and not r.get('note'):
+            e.append('thiếu note')
+        if e:
+            bad += 1; print(k, e)
+    print(f'luot2: {len(l2)} mục, lỗi {bad}')
+    return bad
+
+
+def nghi(tids=None):
+    l2 = luot2()
+    for tid in tids or sorted(p.stem for p in KQ.glob('t*.json')):
+        exp = expected(tid)
+        for k, r in keyed(json.load(open(KQ / f'{tid}.json'))):
+            if r['verdict'] != 'giu' and k in exp and k[:3] not in l2:
+                c, d, m = exp[k]
+                print(f"{tid} {k[0]}|{k[1]}|{k[2]} {c['ten']} «{m['text']}» {r['verdict']} -> {r.get('target') or r.get('new_text') or ''}"
+                      f" | s{r.get('seq')} {r.get('quote', '')[:160]} | {r.get('note', '')} | tra {r.get('da_tra')}")
 
 
 def status():
@@ -229,11 +273,13 @@ def fixes():
     # chuyen-chot.json: {"<char>|<ro>|<ord>": "<target_id hoặc null>"} phiên chính chốt tay
     manual_key = lambda r: ({r['char']: man[f"{r['char']}|{r['ro']}|{r['ord']}"]}
                             if f"{r['char']}|{r['ro']}|{r['ord']}" in man else {})
+    l2 = luot2()
     for f in sorted(KQ.glob('t*.json')):
         exp = expected(f.stem)
         for k, r in keyed(json.load(open(f))):
             if k not in exp:
                 continue
+            r = l2.get(k[:3], r)
             c, d, m = exp[k]
             v = r['verdict']
             new_ro = ro_of.get(r.get('seq')) if r.get('seq') else None
@@ -281,6 +327,10 @@ if __name__ == '__main__':
         pack(int(a[a.index('--per') + 1]) if '--per' in a else 75)
     elif cmd == 'check':
         sys.exit(1 if check(a[1:]) else 0)
+    elif cmd == 'luot2':
+        sys.exit(1 if check_luot2() else 0)
+    elif cmd == 'nghi':
+        nghi(a[1:])
     elif cmd == 'status':
         status()
     elif cmd == 'fixes':

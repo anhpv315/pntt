@@ -1,125 +1,125 @@
 {
-  "_note": "Bộ lỗi chuẩn G-118 (lập 2026-12-24, đã đối chiếu chương gốc). ro = read_order. expect: NGUOI_KHAC | KHONG_THAY | LECH_CHUONG | OK (đối chứng). audit_looks.py --gold phải bắt >= 90% mục lỗi và không báo NGUOI_KHAC/KHONG_THAY cho mục OK.",
-  "items": [
-    {
-      "id": "G01",
-      "char": "c01720",
-      "name": "Linh Long",
-      "ro": 957,
-      "clause": "tóc bạc",
-      "expect": "NGUOI_KHAC",
-      "true_ro": 957,
-      "note": "'Bạch phát lão giả' là đại sư pháp trận, Linh Long là hiền chất (s957)"
-    },
-    {
-      "id": "G02",
-      "char": "c00202",
-      "name": "Kim lão quái",
-      "ro": 834,
-      "clause": "tóc xoăn",
-      "expect": "KHONG_THAY",
-      "true_ro": null,
-      "note": "Không có 'xoăn/quăn' ở ro 820-845; 'tóc quăn' ở ro 1172 là hư ảnh khác"
-    },
-    {
-      "id": "G03",
-      "char": "c00065",
-      "name": "Hắc Phượng Yêu Vương",
-      "ro": 1328,
-      "clause": "nhỏ nhắn, thanh tú, áo trắng",
-      "expect": "NGUOI_KHAC",
-      "true_ro": null,
-      "note": "Tiêu tiên tử (nữ tu họ Tiêu, nhóm họ Chúc, ro 1328-1331) KHÔNG phải Hắc Phượng Vương (Tiêu Quán, hắc y phụ nhân ch.1733); alias gộp nhầm (G-119). Worker t020 chuyển."
-    },
-    {
-      "id": "G04",
-      "char": "c00126",
-      "name": "Huyết Nhiên",
-      "ro": 2195,
-      "clause": "da xù xì đen xạm như vảy sừng",
-      "expect": "LECH_CHUONG",
-      "true_ro": 2197,
-      "note": "s2259"
-    },
-    {
-      "id": "G05",
-      "char": "c00127",
-      "name": "Hắc Lân",
-      "ro": 2195,
-      "clause": "da đen xạm như vảy sừng",
-      "expect": "LECH_CHUONG",
-      "true_ro": 2197,
-      "note": "s2259"
-    },
-    {
-      "id": "G06",
-      "char": "c00465",
-      "name": "Thiên Phong chân quân",
-      "ro": 881,
-      "clause": "mặt ngựa ngăm đen",
-      "expect": "LECH_CHUONG",
-      "true_ro": 884,
-      "note": "'Thiên Phong đạo quân, một lão giả mặt ngựa màu ngăm đen'"
-    },
-    {
-      "id": "G07",
-      "char": "c00107",
-      "name": "Bích Ảnh",
-      "ro": 2268,
-      "clause": "bản thể lão già nhăn nheo mắt đục áo xanh lục",
-      "expect": "LECH_CHUONG",
-      "true_ro": 2270,
-      "note": "DB đúng người (thanh niên mặt tròn = bản thể Bích Ảnh, s2332); audit hình vẽ 12-23 kết luận sai"
-    },
-    {
-      "id": "G08",
-      "char": "c00295",
-      "name": "Triệu lão",
-      "ro": 1330,
-      "clause": "áo bào trắng",
-      "expect": "LECH_CHUONG",
-      "true_ro": 1331,
-      "note": "lão giả áo bào trắng nói với Tuần đạo hữu = Triệu lão; DB đúng người"
-    },
-    {
-      "id": "G09",
-      "char": "c00296",
-      "name": "Liễu nhi",
-      "ro": 1210,
-      "clause": "đeo thủ trạc bích lục khảm linh thạch",
-      "expect": "LECH_CHUONG",
-      "true_ro": 1212,
-      "note": "Liễu nhi = Lam Sam thiếu nữ; DB đúng người"
-    },
-    {
-      "id": "K01",
-      "char": "c00379",
-      "name": "Tiểu Hắc",
-      "ro": 219,
-      "clause": "tráng hán da ngăm đen",
-      "expect": "OK",
-      "true_ro": 219,
-      "note": "đối chứng; tóc bạc là của lão chủ tiệm"
-    },
-    {
-      "id": "K02",
-      "char": "c00391",
-      "name": "Đồng Cảnh",
-      "ro": 285,
-      "clause": "bụ bẫm",
-      "expect": "OK",
-      "true_ro": 285,
-      "note": "đối chứng; áo tím là của cha"
-    },
-    {
-      "id": "K03",
-      "char": "c00298",
-      "name": "Húc Thiên",
-      "ro": 1238,
-      "clause": "tiểu ảnh hắc bào",
-      "expect": "LECH_CHUONG",
-      "true_ro": 1240,
-      "note": "đối chứng đúng người: tiểu ảnh hắc bào cưỡi huyết vân = Húc Thiên (s1240); audit hình vẽ kết luận sai"
-    }
-  ]
+ "_note": "Bộ lỗi chuẩn G-118 (lập 2026-12-24, đã đối chiếu chương gốc). ro = read_order. expect: NGUOI_KHAC | KHONG_THAY | LECH_CHUONG | OK (đối chứng). audit_looks.py --gold phải bắt >= 90% mục lỗi và không báo NGUOI_KHAC/KHONG_THAY cho mục OK.",
+ "items": [
+  {
+   "id": "G01",
+   "char": "c01720",
+   "name": "Linh Long",
+   "ro": 957,
+   "clause": "tóc bạc",
+   "expect": "OK",
+   "true_ro": 957,
+   "note": "ĐÍNH CHÍNH 2026-12-24: Linh Long chính là bạch phát lão giả (s957: \"thả Linh Long hiền chất ra\" -> buông tay thả bạch phát lão giả)"
+  },
+  {
+   "id": "G02",
+   "char": "c00202",
+   "name": "Kim lão quái",
+   "ro": 834,
+   "clause": "tóc xoăn",
+   "expect": "LECH_CHUONG",
+   "true_ro": 835,
+   "note": "ĐÍNH CHÍNH 2026-12-24: s835 gọi Kim lão quái là \"Cầu phát lão giả\" (tóc xoăn)"
+  },
+  {
+   "id": "G03",
+   "char": "c00065",
+   "name": "Hắc Phượng Yêu Vương",
+   "ro": 1328,
+   "clause": "nhỏ nhắn, thanh tú, áo trắng",
+   "expect": "NGUOI_KHAC",
+   "true_ro": null,
+   "note": "Tiêu tiên tử (nữ tu họ Tiêu, nhóm họ Chúc, ro 1328-1331) KHÔNG phải Hắc Phượng Vương (Tiêu Quán, hắc y phụ nhân ch.1733); alias gộp nhầm (G-119). Worker t020 chuyển."
+  },
+  {
+   "id": "G04",
+   "char": "c00126",
+   "name": "Huyết Nhiên",
+   "ro": 2195,
+   "clause": "da xù xì đen xạm như vảy sừng",
+   "expect": "LECH_CHUONG",
+   "true_ro": 2197,
+   "note": "s2259"
+  },
+  {
+   "id": "G05",
+   "char": "c00127",
+   "name": "Hắc Lân",
+   "ro": 2195,
+   "clause": "da đen xạm như vảy sừng",
+   "expect": "LECH_CHUONG",
+   "true_ro": 2197,
+   "note": "s2259"
+  },
+  {
+   "id": "G06",
+   "char": "c00465",
+   "name": "Thiên Phong chân quân",
+   "ro": 881,
+   "clause": "mặt ngựa ngăm đen",
+   "expect": "LECH_CHUONG",
+   "true_ro": 884,
+   "note": "'Thiên Phong đạo quân, một lão giả mặt ngựa màu ngăm đen'"
+  },
+  {
+   "id": "G07",
+   "char": "c00107",
+   "name": "Bích Ảnh",
+   "ro": 2268,
+   "clause": "bản thể lão già nhăn nheo mắt đục áo xanh lục",
+   "expect": "LECH_CHUONG",
+   "true_ro": 2270,
+   "note": "DB đúng người (thanh niên mặt tròn = bản thể Bích Ảnh, s2332); audit hình vẽ 12-23 kết luận sai"
+  },
+  {
+   "id": "G08",
+   "char": "c00295",
+   "name": "Triệu lão",
+   "ro": 1330,
+   "clause": "áo bào trắng",
+   "expect": "LECH_CHUONG",
+   "true_ro": 1331,
+   "note": "lão giả áo bào trắng nói với Tuần đạo hữu = Triệu lão; DB đúng người"
+  },
+  {
+   "id": "G09",
+   "char": "c00296",
+   "name": "Liễu nhi",
+   "ro": 1210,
+   "clause": "đeo thủ trạc bích lục khảm linh thạch",
+   "expect": "LECH_CHUONG",
+   "true_ro": 1212,
+   "note": "Liễu nhi = Lam Sam thiếu nữ; DB đúng người"
+  },
+  {
+   "id": "K01",
+   "char": "c00379",
+   "name": "Tiểu Hắc",
+   "ro": 219,
+   "clause": "tráng hán da ngăm đen",
+   "expect": "OK",
+   "true_ro": 219,
+   "note": "đối chứng; tóc bạc là của lão chủ tiệm"
+  },
+  {
+   "id": "K02",
+   "char": "c00391",
+   "name": "Đồng Cảnh",
+   "ro": 285,
+   "clause": "bụ bẫm",
+   "expect": "OK",
+   "true_ro": 285,
+   "note": "đối chứng; áo tím là của cha"
+  },
+  {
+   "id": "K03",
+   "char": "c00298",
+   "name": "Húc Thiên",
+   "ro": 1238,
+   "clause": "tiểu ảnh hắc bào",
+   "expect": "LECH_CHUONG",
+   "true_ro": 1240,
+   "note": "đối chứng đúng người: tiểu ảnh hắc bào cưỡi huyết vân = Húc Thiên (s1240); audit hình vẽ kết luận sai"
+  }
+ ]
 }

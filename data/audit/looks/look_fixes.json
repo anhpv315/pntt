@@ -1,11 +1,11 @@
 {
  "counts": {
-  "giu": 1932,
-  "sua_ro": 938,
-  "xoa": 18,
-  "khong_ro": 6,
-  "sua": 11,
-  "chuyen": 40
+  "giu": 1938,
+  "sua_ro": 944,
+  "xoa": 14,
+  "sua": 12,
+  "chuyen": 36,
+  "khong_ro": 1
  },
  "fixes": [
   {
@@ -255,9 +255,9 @@
    "src": "đại hán đen thui (đang cải trang)",
    "ord": 0,
    "clause": "khi cải trang: đại hán đen thui",
-   "action": "khong_ro",
+   "action": "xoa",
    "quote": "",
-   "note": "Ch224 'gã đại hán đen thui đó' mơ hồ: có thể là Tiểu Hắc (tráng hán da ngăm đen của tiệm, ch219) hoặc Khúc Hồn, không chắc là Hàn Lập cải trang"
+   "note": "\"gã đại hán đen thui\" ở s224 là Tiểu Hắc, tráng hán da ngăm đen của tiệm luyện khí (s219); Hàn Lập không cải trang ở s219–224"
   },
   {
    "char": "c00001",
@@ -507,9 +507,11 @@
    "src": "dùng Hoán hình quyết đổi mặt (trung niên đen đúa, hoặc dung mạo Lệ tiền bối)",
    "ord": 1,
    "clause": "dùng Hoán hình quyết đổi mặt: dung mạo Lệ tiền bối",
-   "action": "khong_ro",
-   "quote": "",
-   "note": "Lệ tiền bối là danh xưng giả của Hàn Lập; không thấy câu tả dung mạo riêng, có thể chính là dạng trung niên đen đúa"
+   "action": "sua",
+   "quote": "hé lộ một khuôn mặt màu vàng lạ lẫm",
+   "note": "s540 ghi \"biến khuôn mặt trở về hình dạng lần trước\" = mặt ở s520",
+   "new_text": "dùng Hoán hình quyết giả làm Lệ tiền bối: khuôn mặt vàng lạ lẫm, thân hình thấp đi một thốn",
+   "new_ro": 520
   },
   {
    "char": "c00001",
@@ -3297,9 +3299,10 @@
    "src": "lão giả",
    "ord": 0,
    "clause": "lão giả",
-   "action": "xoa",
-   "quote": "",
-   "note": "Tìm 2284-2289: 'lão giả' ở đó là lão giả họ Dịch (Tu La Thù), không phải Mạc Giản Ly; tả Mạc ở 2285-2289 không có chi tiết lão giả."
+   "action": "sua_ro",
+   "quote": "Ở bên cạnh nàng có một ông lão với một thanh niên vai khoác áo choàng",
+   "note": "",
+   "new_ro": 2177
   },
   {
    "char": "c00009",
@@ -3640,16 +3643,6 @@
    "quote": "khuôn mặt vô cùng tuấn mỹ",
    "note": "",
    "new_ro": 1772
-  },
-  {
-   "char": "c00011",
-   "ro": 1800,
-   "src": "nam tử tuấn mỹ mặc lam bào",
-   "ord": 1,
-   "clause": "tuấn mỹ",
-   "action": "xoa",
-   "quote": "",
-   "note": "chương 1800 không tả Hải Đại Thiếu tuấn mỹ (tuấn mỹ có ở 1731/1772)"
   },
   {
    "char": "c00012",
@@ -4435,45 +4428,6 @@
    "quote": "Ánh bạc bên ngoài thân hình Hoàng Kim Cự Giải lóe lên, lập tức hóa thành một vị đạo sĩ trẻ tuổi.",
    "note": "",
    "new_ro": 2300
-  },
-  {
-   "char": "c00026",
-   "ro": 926,
-   "src": "lão giả mặt đầy nếp nhăn, mắt nhỏ",
-   "ord": 0,
-   "clause": "lão giả",
-   "action": "chuyen",
-   "quote": "Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy",
-   "note": "Hướng Chi Lễ không có mặt; người được tả là Lý sư điệt",
-   "target": "Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn)",
-   "target_id": null,
-   "new_ro": 926
-  },
-  {
-   "char": "c00026",
-   "ro": 926,
-   "src": "lão giả mặt đầy nếp nhăn, mắt nhỏ",
-   "ord": 1,
-   "clause": "mặt đầy nếp nhăn",
-   "action": "chuyen",
-   "quote": "Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy",
-   "note": "Hướng Chi Lễ không có mặt; người được tả là Lý sư điệt",
-   "target": "Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn)",
-   "target_id": null,
-   "new_ro": 926
-  },
-  {
-   "char": "c00026",
-   "ro": 926,
-   "src": "lão giả mặt đầy nếp nhăn, mắt nhỏ",
-   "ord": 2,
-   "clause": "mắt nhỏ",
-   "action": "chuyen",
-   "quote": "Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy",
-   "note": "Hướng Chi Lễ không có mặt; người được tả là Lý sư điệt",
-   "target": "Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn)",
-   "target_id": null,
-   "new_ro": 926
   },
   {
    "char": "c00026",
@@ -7466,9 +7420,10 @@
    "src": "mũ quan bạc, mắt nhỏ xanh biếc, mũi nhọn dài, đầu bạc, như người thường",
    "ord": 3,
    "clause": "đầu bạc",
-   "action": "xoa",
-   "quote": "",
-   "note": "đã tìm ch.526-532: không có tả đầu bạc (chỉ có mũ quan màu bạc)"
+   "action": "sua_ro",
+   "quote": "Phong Hi sờ sờ cái đầu màu bạc rồi tươi cười nói",
+   "note": "",
+   "new_ro": 529
   },
   {
    "char": "c00115",
@@ -8105,9 +8060,10 @@
    "src": "lão giả đội mộc quan, thần sắc xanh xao ốm yếu; khi giận mặt hiện hắc khí, mắt đỏ; đeo nhẫn đỏ đậm",
    "ord": 1,
    "clause": "đội mộc quan",
-   "action": "xoa",
-   "quote": "",
-   "note": "Không có câu nào tả đội mũ/quan gỗ; Mộc Quan chỉ là biệt hiệu của lão giả"
+   "action": "sua_ro",
+   "quote": "một vị thần sắc xanh xao ốm yếu chính là Mộc Quan lão giả",
+   "note": "Mộc Quan lão giả = lão giả đội mũ gỗ",
+   "new_ro": 1181
   },
   {
    "char": "c00164",
@@ -8159,9 +8115,10 @@
    "src": "đội mộc quan",
    "ord": 0,
    "clause": "đội mộc quan",
-   "action": "xoa",
-   "quote": "",
-   "note": "Không có căn cứ tả đội mộc quan trong 1185-1190; Mộc Quan chỉ là biệt hiệu"
+   "action": "sua_ro",
+   "quote": "một vị thần sắc xanh xao ốm yếu chính là Mộc Quan lão giả",
+   "note": "Mộc Quan lão giả = lão giả đội mũ gỗ",
+   "new_ro": 1181
   },
   {
    "char": "c00166",
@@ -8565,9 +8522,10 @@
    "src": "tóc xoăn",
    "ord": 0,
    "clause": "tóc xoăn",
-   "action": "xoa",
-   "quote": "",
-   "note": "không có tóc xoăn trong chương 834-839; chỉ tả tóc bạc"
+   "action": "sua_ro",
+   "quote": "Kết quả một lát sau, Cầu phát lão giả sắc mặt khó coi dị thường",
+   "note": "cầu phát = tóc xoăn, chỉ Kim lão quái",
+   "new_ro": 835
   },
   {
    "char": "c00204",
@@ -8641,11 +8599,9 @@
    "src": "bạch bào, có râu",
    "ord": 0,
    "clause": "bạch bào",
-   "action": "chuyen",
-   "quote": "hiện ra một tên nam tử mặc bạch bào chắp hai tay sau lưng, chính là Hoàn Lương Linh Quân.",
-   "note": "bạch bào là Hoàn thiếu niên (Hoàn Thương Kì); Hoàng Lương Linh Quân là người khác trong cùng cảnh",
-   "target": "Hoàn Thương Kì (thiếu niên họ Hoàn, Yêu tộc)",
-   "target_id": "c00517",
+   "action": "sua_ro",
+   "quote": "hiện ra một tên nam tử mặc bạch bào chắp hai tay sau lưng, chính là Hoàn Lương Linh Quân",
+   "note": "Hoàn Lương = Hoàng Lương viết lệch (s1242 cũng viết vậy), không phải Hoàn Thương Kì",
    "new_ro": 1245
   },
   {
@@ -9259,9 +9215,12 @@
    "src": "cầm quang phiến huyết sắc chém trận",
    "ord": 0,
    "clause": "cầm quang phiến huyết sắc",
-   "action": "khong_ro",
-   "quote": "",
-   "note": "Quang phiến huyết quang do một Dạ Xoa Vương chém, nhưng truyện không nói rõ Dạ Xoa nào là Chuyển Luân Vương (1334 gán huyết quang trong tay cho tên Dạ Xoa thứ nhất, người còn lại mới là Chuyển Luân Vương)"
+   "action": "chuyen",
+   "quote": "trong tay một Dạ Xoa Vương khác lại chợt lóe lên huyết quang, một quang phiến to lớn chém tới một cái",
+   "note": "s1334: huyết quang trong tay Bất Tử Vương (Mộng Tường); s1337: Bất Diệt nói \"một kích cuối cùng của ta cũng rung động pháp trận\", đòn chém trúng quang trận là huyết quang, còn quyền ảnh bị lôi quang chặn",
+   "target": "Bất Diệt",
+   "target_id": "c02245",
+   "new_ro": 1336
   },
   {
    "char": "c00304",
@@ -10124,7 +10083,7 @@
    "clause": "áo vàng",
    "action": "khong_ro",
    "quote": "",
-   "note": "Chương 1537 chỉ ghi 'hoàng lão giả' (không rõ họ Hoàng hay áo vàng), xung đột với áo bào trắng ở ch.1210"
+   "note": "Phù lão s1537 (Vân thành) nhiều khả năng khác Phù lão s1210 (thầy kim châm áo trắng, Nhân tộc); \"hoàng lão giả\" có thể là áo vàng nhưng nguồn thiếu chữ. Xem G-119"
   },
   {
    "char": "c00516",
@@ -10253,10 +10212,10 @@
    "ord": 0,
    "clause": "ngân y",
    "action": "chuyen",
-   "quote": "Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài khoảng vài tấc.",
-   "note": "Bạch Quả trong chương 1659 là nữ Giác Xi Tộc thuộc hạ Thục Thử; Bạch Quả nhi của DB là bé gái con Bạch Hóa Cập (ch.1714-1720), trùng tên",
-   "target": "Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử)",
-   "target_id": null,
+   "quote": "Nữ tử thì mặc một bộ ngân y",
+   "note": "",
+   "target": "Bạch Quả (Giác Xi Tộc)",
+   "target_id": "c03645",
    "new_ro": 1659
   },
   {
@@ -10266,10 +10225,10 @@
    "ord": 1,
    "clause": "nhỏ nhắn",
    "action": "chuyen",
-   "quote": "Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài khoảng vài tấc.",
-   "note": "Bạch Quả trong chương 1659 là nữ Giác Xi Tộc thuộc hạ Thục Thử; Bạch Quả nhi của DB là bé gái con Bạch Hóa Cập (ch.1714-1720), trùng tên",
-   "target": "Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử)",
-   "target_id": null,
+   "quote": "vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần",
+   "note": "",
+   "target": "Bạch Quả (Giác Xi Tộc)",
+   "target_id": "c03645",
    "new_ro": 1659
   },
   {
@@ -10279,10 +10238,10 @@
    "ord": 2,
    "clause": "xinh đẹp",
    "action": "chuyen",
-   "quote": "Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài khoảng vài tấc.",
-   "note": "Bạch Quả trong chương 1659 là nữ Giác Xi Tộc thuộc hạ Thục Thử; Bạch Quả nhi của DB là bé gái con Bạch Hóa Cập (ch.1714-1720), trùng tên",
-   "target": "Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử)",
-   "target_id": null,
+   "quote": "vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần",
+   "note": "",
+   "target": "Bạch Quả (Giác Xi Tộc)",
+   "target_id": "c03645",
    "new_ro": 1659
   },
   {
@@ -10292,10 +10251,10 @@
    "ord": 3,
    "clause": "ngân giác vài tấc giữa trán",
    "action": "chuyen",
-   "quote": "Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài khoảng vài tấc.",
-   "note": "Bạch Quả trong chương 1659 là nữ Giác Xi Tộc thuộc hạ Thục Thử; Bạch Quả nhi của DB là bé gái con Bạch Hóa Cập (ch.1714-1720), trùng tên",
-   "target": "Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử)",
-   "target_id": null,
+   "quote": "giữa trán có mọc một cây ngân giác dài khoảng vài tấc",
+   "note": "",
+   "target": "Bạch Quả (Giác Xi Tộc)",
+   "target_id": "c03645",
    "new_ro": 1659
   },
   {
@@ -10480,9 +10439,9 @@
    "src": "da ngăm đen, vóc người thấp",
    "ord": 1,
    "clause": "vóc người thấp",
-   "action": "khong_ro",
-   "quote": "một gã da ngăm đen, vóc người ở phụ cận lập tức chạy tới",
-   "note": "nguồn dịch khuyết chữ sau 'vóc người', không rõ thấp; chỉ biết giống thấp giai Ma tộc"
+   "action": "xoa",
+   "quote": "",
+   "note": "Nguồn s2109 mất chữ sau \"vóc người\", không có căn cứ cho \"thấp\"; Quang Ương chỉ xuất hiện s2109–2110"
   },
   {
    "char": "c00605",
@@ -10826,19 +10785,6 @@
    "new_ro": 867
   },
   {
-   "char": "c01603",
-   "ro": 888,
-   "src": "uy nghiêm",
-   "ord": 0,
-   "clause": "uy nghiêm",
-   "action": "chuyen",
-   "quote": "nhưng lại có một loại cảm giác uy nghiêm nói không nên lời.",
-   "note": "uy nghiêm tả Lỗ Đại tiên sinh, Nghiêm chỉ có khí chất hơi giống",
-   "target": "Lỗ Đại tiên sinh (nam hơn bốn mươi tuổi, mặt gầy, ba chòm râu dài)",
-   "target_id": "c00466",
-   "new_ro": 889
-  },
-  {
    "char": "c01676",
    "ro": 921,
    "src": "dáng cao lớn, thanh âm băng hàn, quầng sáng đen",
@@ -10858,19 +10804,6 @@
    "quote": "Tiếng nói của nàng có chút khàn khàn, nhưng tràn ngập một loại nói không nên lời từ tính",
    "note": "",
    "new_ro": 941
-  },
-  {
-   "char": "c01720",
-   "ro": 957,
-   "src": "tóc bạc",
-   "ord": 0,
-   "clause": "tóc bạc",
-   "action": "chuyen",
-   "quote": "Bạch phát lão giả này là một gã đại sư pháp trận phụ trách việc giải trừ phong ấn",
-   "note": "Linh Long là người được nhắc tới, không phải lão giả tóc bạc",
-   "target": "bạch phát lão giả (đại sư pháp trận)",
-   "target_id": null,
-   "new_ro": 957
   },
   {
    "char": "c01816",
@@ -10987,9 +10920,12 @@
    "src": "thân hình to lớn có cự sí, đánh ra quyền ảnh màu lục",
    "ord": 1,
    "clause": "đánh ra quyền ảnh màu lục",
-   "action": "khong_ro",
+   "action": "chuyen",
    "quote": "hóa thành một cái lục sắc cự đại quyền ảnh đánh thẳng tới quang trận",
-   "note": "Có hai Dạ Xoa Vương, một đánh quyền, một chém huyết quang; truyện không nói rõ ai là Bất Diệt. Bất Diệt nói \"một kích cuối cùng của ta\" (có vẻ là đòn huyết quang) nên nghiêng về người kia."
+   "note": "s1334: huyết quang trong tay Bất Tử Vương (Mộng Tường); s1337: Bất Diệt nói \"một kích cuối cùng của ta cũng rung động pháp trận\", đòn chém trúng quang trận là huyết quang, còn quyền ảnh bị lôi quang chặn",
+   "target": "Chuyển Luân Vương",
+   "target_id": "c00303",
+   "new_ro": 1337
   },
   {
    "char": "c02319",

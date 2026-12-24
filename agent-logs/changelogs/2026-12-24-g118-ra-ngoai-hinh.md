@@ -29,3 +29,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - Đợt t025-t032 xong. task 32/76 có kq; còn 44: t033 t034 t035 t036 t037 t038 t039 t040 t041 t042 t043 t044 .... Tổng look_fixes: {'giu': 1308, 'sua_ro': 773, 'xoa': 12, 'khong_ro': 2, 'sua': 9, 'chuyen': 30} ; chuyển chưa có id 22 (chuyen-chua-ro.md)  — chuyển: Lôi Lan (Lan nhi), Hoàng Lương Linh Quân; xoá: Kim lão quái tóc xoăn (khớp bộ chuẩn G02); thêm 3 ca gộp tên vào G-119
 - Dừng 2026-12-24 vì hết hạn mức 5 giờ: 43/76 task (2.945 mệnh đề). Giữ nguyên 1.932; sửa chương 938 (32%); sửa lời 11; chuyển 40 (27 chưa có id người nhận); xoá 18; không rõ 6. Lỗi nội dung (chuyển + xoá + sửa) khoảng 2,3%, chủ yếu ở nhân vật phụ và do tên gọi khác bị gộp nhầm (G-119). Nhân vật chính hầu như đúng.
 - Task bị cắt chưa ghi kết quả (không có dữ liệu dở): t040, t045–t049. Các task t001–t044 đã có trong `kq/`, trừ t040.
+
+## Lượt hai (2026-12-24)
+- User yêu cầu rà kĩ các ca khó. Đọc lại toàn bộ mục không giữ của 43 task (6 không rõ, 40 chuyển, 18 xoá, 11 sửa) theo mạch cảnh; ghi `luot2.json` (22 mục, ghi đè lượt một).
+- Lật: 6 chuyển thành giữ (Hướng Chi Lễ ×3, Linh Long, Nghiêm tiên sinh, Hoàng Lương Linh Quân), 6 xoá thành giữ (Hải Đại Thiếu, Phong Hi, Kim lão quái, Hô lão ma ×2, Mạc Giản Ly). Không rõ: 6 còn 1 (Phù lão áo vàng).
+- Nguyên nhân: prompt chỉ cho tìm trong khoảng 7 chương; ví dụ "chuyển" trong prompt và 2 mục bộ chuẩn (G01, G02) tự nó sai. Đã sửa prompt (mục "Lần tuyến nhân vật"), bộ chuẩn, và `check` bắt khai `da_tra` với t040, t045–t076. Thêm lệnh `luot2`, `nghi`.

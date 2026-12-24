@@ -12,9 +12,6 @@
 - c00003|1666|0 «khuôn mặt tĩnh như mặt nước hồ thu» -> Nguyệt tiên tử (nữ tu Nghiễm Hàn Giới, Linh giới) | seq 1667 | Nữ tử này khuôn mặt trước giờ luôn tĩnh như mặt nước hồ thu
 - c00022|1215|0 «áo bào trắng» -> nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành) | seq 1216 | đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.
 - c00022|1215|1 «dáng nho sinh» -> nho sinh áo bào trắng (hiệp trợ Triệu Thống lĩnh ở cửa thành) | seq 1216 | đi ra một tên áo bào trắng nho sinh cùng một tăng nhân mang áo cà sa màu xanh.
-- c00026|926|0 «lão giả» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
-- c00026|926|1 «mặt đầy nếp nhăn» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
-- c00026|926|2 «mắt nhỏ» -> Lý sư điệt (lão giả phụ trách tàng kinh các, Thiên Phù Môn) | seq 926 | Lão giả thần tình đầy nếp nhăn, hai mắt thật nhỏ, trong mắt lộ ra vẻ áy náy
 - c00065|1328|0 «nhỏ nhắn» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1331 | Tiêu nữ tu vóc người nhỏ nhắn xinh xắn
 - c00065|1328|1 «xinh xắn thanh tú» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1329 | hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.
 - c00065|1328|2 «áo trắng» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1328 | Nàng mặc một bộ bạch ngân trắng muốt, tướng mạo thanh tú dị thường.
@@ -22,8 +19,3 @@
 - c00065|1330|1 «thanh tú» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1329 | hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.
 - c00102|1224|0 «vóc dáng thon thả» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
 - c00102|1224|1 «gương mặt thanh tú» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
-- c00558|1659|0 «ngân y» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
-- c00558|1659|1 «nhỏ nhắn» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
-- c00558|1659|2 «xinh đẹp» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
-- c00558|1659|3 «ngân giác vài tấc giữa trán» -> Bạch Quả (nữ Giác Xi Tộc, thuộc hạ Thục Thử) | seq 1659 | Nữ tử thì mặc một bộ ngân y, vóc người nhỏ nhắn, khuôn mặt xinh đẹp tuyệt trần, giữa trán có mọc một cây ngân giác dài k
-- c01720|957|0 «tóc bạc» -> bạch phát lão giả (đại sư pháp trận) | seq 957 | Bạch phát lão giả này là một gã đại sư pháp trận phụ trách việc giải trừ phong ấn
