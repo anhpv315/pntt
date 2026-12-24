@@ -121,3 +121,6 @@ Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyệ
 ## Các đợt sau
 - Huyền Cốt (đợt 2, vẽ sớm): thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
 - Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: đã vẽ 50 người ở bảng 7–9, số còn lại chưa lên kế hoạch.
+
+## Phiên bản khác của một nhân vật
+- [x] Hàn Lập, "Hàn trưởng lão Lạc Vân Tông" (`han_lap_lvt.py`, user chốt 2026-12-24 theo hai ảnh phim): hình hiển thị của Hàn Lập trên web, thay bản khung A. Bản gốc vẫn giữ trong `khung-a.svg`.

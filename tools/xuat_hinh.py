@@ -23,6 +23,7 @@ K6 = ROOT / 'design/k6-nhan-vat'
 OUT = ROOT / 'web/static/nhanvat'
 sys.path.insert(0, str(K6))
 import bong  # noqa: E402
+import han_lap_lvt  # noqa: E402
 import luot_lon  # noqa: E402
 import ve_nhan_vat as v  # noqa: E402
 
@@ -53,6 +54,7 @@ KHONG_BONG = {f'c{i:05d}' for i in (
     3062, 3465, 3466, 3469, 3558, 92, 182, 221, 225, 379, 2342, 2901, 3249, 3344, 3596, 621, 626, 1763, 3516, 2923)}
 
 # viền sáng mảnh ôm quanh người: hình đặt được trên cả nền đen lẫn nền trắng
+THAY = {'Hàn Lập': han_lap_lvt.LVT}  # hình hiển thị khác bản trong bảng (user chốt)
 HAO = ('<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-204" y="-514" width="408" height="554" color-interpolation-filters="sRGB">'
        '<feMorphology in="SourceAlpha" operator="dilate" radius="7"/><feGaussianBlur stdDeviation="1" result="b"/>'
        '<feFlood flood-color="#F1ECE0" flood-opacity=".95"/><feComposite in2="b" operator="in" result="h"/>'
@@ -133,7 +135,7 @@ def main():
         id_ten[cid] = c.ten
         hinh[cid] = max(moc, first[cid] or 0)
         svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}<ellipse rx="{112 * c.vai[0]:g}" ry="14" '
-                                  f'fill="#808080" opacity=".28"/><g filter="url(#hao)"><g transform="scale({c.co})">{v.A(c)}</g></g></svg>')
+                                  f'fill="#808080" opacity=".28"/><g filter="url(#hao)"><g transform="scale({c.co})">{v.A(THAY.get(c.ten, c))}</g></g></svg>')
     loi += [f'MOC thừa: {t}' for t in MOC if t not in dung]
     if loi:
         sys.exit('\n'.join(loi))

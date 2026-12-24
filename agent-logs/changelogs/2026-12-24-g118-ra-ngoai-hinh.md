@@ -70,3 +70,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - A117: gộp 9 mục rời (c00460, c01526, c01633, c01653, c01680, c01696, c01722, c00209, c01780) vào c01763 Huyết Diễm. Căn cứ: s943 và s958 nói thẳng thanh niên giống Hàn Lập ở Diệp gia là cổ ma hoá thân; s976–977 cổ ma đi cùng quái nhân Diệp gia được thánh tổ gọi là Huyết Diễm; s998 Hàn Lập nhận ra đó là cổ ma trốn từ Trụy Ma Cốc; s1003 bị diệt.
 - Theo user, Hàn trưởng lão chỉ là hình dáng nhất thời: để ở tên gọi khác, mục biến hình / cải trang và một mốc dòng đời; ngoại hình chính là hai đầu bốn tay. c01525 (chủ hồn) là kẻ khác, không gộp.
 - `pha2_b16_curate.py`: thêm `relations_add`, `looks`, `profiles`, `states`, `states_add`; `strip` có `to_alias` và ghi chương chết; `merge` giữ mốc lộ sớm nhất khi trùng tên. Sao lưu: `data/pntt.db.bak-g122`.
+
+## Hàn Lập bản Lạc Vân Tông
+- `design/k6-nhan-vat/han_lap_lvt.py`: vẽ theo hai ảnh phim, user duyệt từng chi tiết. Áo choàng không tay xanh cổ vịt viền vàng, vai nhọn vát xuống nách, tay áo xanh lam tối, áo trong xanh da trời nhạt, dây lưng vàng nằm trong áo choàng, tóc rẽ ngôi lệch phải với hai lọn mái.
+- User chốt làm hình hiển thị của Hàn Lập: `THAY` trong `tools/xuat_hinh.py` thay hình khi xuất web, mốc hiện vẫn từ chương 1.
+- Bài học: để hở da ở thái dương thì đầu chibi trông như hói; tóc phải phủ kín thái dương.
