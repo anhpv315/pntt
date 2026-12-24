@@ -58,3 +58,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - User chốt dùng hình bóng cho người chưa có hình. Ba dáng: nam, nữ, trùm áo (chưa rõ giới tính).
 - 332 người dùng bóng; 59 mục để trống vì không có dáng người (thú, nhóm người, pháp tướng...): danh sách `KHONG_BONG` trong `tools/xuat_hinh.py`.
 - Người có hình nhưng chưa tới mốc cũng dùng bóng, trừ khi gốc không phải người (bóng người sẽ lộ trước chuyện hoá hình).
+- Hình bóng và nền mới đã deploy prod 2026-12-24 (`--no-db`).

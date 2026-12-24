@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Hình bóng chung cho nhân vật chưa có hình trên web
-state: BLOCKED
-stopped_at: Đã gắn bóng cho 332 người, đổi nền hình gần trong suốt + viền sáng; kiểm ở máy đạt; chưa deploy
-next: deploy/deploy.sh --no-db; rồi G-121 (sửa DB, vẽ người có câu tả), G-120
-blocker: user xác nhận deploy
+task: G-121/G-120: vẽ người có câu tả, sửa lỗi DB nhỏ, bổ sung dòng đời 10 người
+state: IN_PROGRESS
+stopped_at: Đã deploy hình bóng + nền gần trong suốt lên prod 2026-12-24, kiểm web thật đạt
+next: G-121 (sửa DB, vẽ người có câu tả trong nhóm 97), rồi G-120: run_batches.py b14 D2, D3, D4; deploy lại DB
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
