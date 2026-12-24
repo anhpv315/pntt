@@ -1,9 +1,9 @@
 {
  "counts": {
-  "giu": 1938,
+  "giu": 1935,
   "sua_ro": 944,
   "xoa": 14,
-  "sua": 12,
+  "sua": 15,
   "chuyen": 36,
   "khong_ro": 1
  },
@@ -4850,6 +4850,17 @@
    "new_ro": 2176
   },
   {
+   "char": "c00037",
+   "ro": 2176,
+   "src": "thanh niên áo bào đen, đồng tử tím nhạt",
+   "ord": 2,
+   "clause": "đồng tử tím nhạt",
+   "action": "sua",
+   "quote": "từ hai con ngươi của hắn còn tỏa ra những tia sáng màu tím nhạt",
+   "note": "ánh sáng, không phải màu đồng tử; phát hiện khi kiểm mẫu",
+   "new_text": "hai con ngươi tỏa tia sáng tím nhạt khi mở mắt"
+  },
+  {
    "char": "c00038",
    "ro": 1043,
    "src": "giai nhân, mặc bạch sam",
@@ -5772,6 +5783,28 @@
    "quote": "một gã thân cao ba thước từ phía sau cánh cửa đi ra. Trên mặt đầy nếp nhăn, râu dài trắng như tuyết, một thân lam bào",
    "note": "",
    "new_ro": 1040
+  },
+  {
+   "char": "c00063",
+   "ro": 1054,
+   "src": "sau khi đột phá: tráng hán tu sĩ khoảng ba mươi tuổi, diện mạo hao hao như trước, như trẻ lại hơn mười tuổi",
+   "ord": 0,
+   "clause": "sau khi đột phá: tráng hán tu sĩ khoảng ba mươi tuổi",
+   "action": "sua",
+   "quote": "lại là một gã tráng hán tu sĩ tuổi khoảng ba mươi",
+   "note": "s1054: \"hiện giờ chỉ còn kém một bước đột phá cuối cùng\"; phát hiện khi kiểm mẫu",
+   "new_text": "khi tẩy tuỷ trước lúc đột phá: tráng hán khoảng ba mươi tuổi"
+  },
+  {
+   "char": "c00063",
+   "ro": 1054,
+   "src": "thân cao hơn trượng, cực kỳ cường tráng; sau đột phá giữa mi có ấn ký hoa sen",
+   "ord": 0,
+   "clause": "thân cao hơn trượng, cực kỳ cường tráng",
+   "action": "sua",
+   "quote": "lại là một gã tráng hán tu sĩ tuổi khoảng ba mươi",
+   "note": "s1054: \"hiện giờ chỉ còn kém một bước đột phá cuối cùng\"; phát hiện khi kiểm mẫu",
+   "new_text": "khi tẩy tuỷ trước lúc đột phá: tráng hán khoảng ba mươi tuổi"
   },
   {
    "char": "c00063",

@@ -12,7 +12,7 @@ python3 tools/set_status.py "stopped_at=Xong đợt $LBL; ${ST:0:120}" > /dev/nu
 git add data/audit/looks agent-logs tools/looks_checkpoint.sh
 git commit -q -m "G-118 rà ngoại hình: đợt $LBL
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git push -q origin web-wiki
 git log --oneline -1
 echo "$ST"; echo "$FX"

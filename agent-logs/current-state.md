@@ -6,7 +6,7 @@ updated: 2026-12-24
 branch: web-wiki
 task: G-118 rà toàn bộ ngoại hình DB bằng worker (76 task), rồi vẽ lại người bị ảnh hưởng, rồi gắn hình lên web
 state: PAUSED
-stopped_at: Hết hạn mức 5h: 43/76 task có kq (t001-t044 trừ t040); t040, t045-t049 bị cắt chưa ghi gì; t050-t076 chưa giao
+stopped_at: Xong đợt lượt hai + kiểm mẫu; task 43/76 có kq; còn 33: t040 t045 t046 t047 t048 t049 t050 t051 t052 t053 t054 t055 ...
 next: Tiếp tục: giao worker Sonnet theo data/audit/looks/prompt.md cho t040, t045-t076 (≤8 song song), mỗi 8 task chạy bash tools/looks_checkpoint.sh; xong thì P3 áp DB
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
