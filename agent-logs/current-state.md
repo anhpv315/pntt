@@ -6,11 +6,17 @@ updated: 2026-12-24
 branch: web-wiki
 task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
 state: PAUSED
-stopped_at: Đã gộp 59 id, mở 26 trang mới, nạp 179 mốc đời cho 28 người, đã thử web ở máy; chưa deploy, chưa có hình
-next: Gộp c00485 vào c00162, rà 28 + 175 id còn lại của G-123 rồi trình user duyệt; deploy; vẽ hình 26 trang mới
-blocker: user chốt có rà tiếp phần còn lại và deploy không
+stopped_at: Đã gộp 59 id, mở 26 trang (chưa deploy); vừa vẽ/sửa 8 hình theo ảnh phim, đã xuất ra web ở máy, chờ user duyệt
+next: User duyệt theo-phim.png; rồi G-123: gộp c00485 vào c00162, rà 28 + 175 id, trình danh sách; deploy; vẽ hình 26 trang mới
+blocker: user duyệt 8 hình
 changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Vẽ 8 hình theo ảnh phim và lời user (chờ duyệt)
+- Bảng xem: design/k6-nhan-vat/theo-phim.png; khai báo ở cuối bang_them.py; đã chạy xuat_hinh.py (627 hình), chưa deploy
+- Thiên Hận theo phim (truyện ch. 738: đầu trọc); Mai Ngưng áo lục theo phim (truyện: áo vàng); Vân Lộ thêm dấu đỏ dọc giữa trán, đổi sang rẽ ngôi giữa
+- Thiên Khuê Lang Vương tự thiết kế, hiện từ mốc 1026 (MOC trong xuat_hinh.py); truyện không tả hình dạng
+- User chốt: 5 người còn lại của nhóm 7 giữ nguyên hoặc để bóng
 
 ### 🚧 2026-12-24 — G-123: nhân vật bị ẩn nhầm vì cờ generic
 - Trọng thần sư: 6 id (thêm c01419, seq 739), đã đối chiếu chương gốc, cùng một người. Còn được nhắc ở seq 827 (chém một đầu Cổ ma) và 862
@@ -51,7 +57,7 @@ changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 - Lỗi DB gán nhầm ngoại hình: G-118, kế hoạch docs/ke-hoach-kiem-ngoai-hinh.md (chưa chạy).
 - Còn: 86 cặp giống 6–8 chưa soi hết bằng mắt. Chạy kiem_ve cần numpy/pillow (venv scratchpad) và Chrome.app trực tiếp (G-117).
 - Quan hệ lấy từ DB relations: vừa xét cặp giống (QT9b), vừa làm cơ sở suy đoán (QT18.2b).
-- Việc vẽ còn dở: mẫu bóng thu-bong.png chờ user duyệt; user rà bảng 13-31.
+- User đã duyệt 2026-12-24: mẫu bóng thu-bong.png và các bảng 13–31.
 
 ### ✅ 2026-12-23 — Hình bóng cho người không có câu tả (gắn web 2026-12-24)
 - Mẫu: design/k6-nhan-vat/bong.py -> thu-bong.png (bóng mực khói, nam đội quan, nữ búi đuôi, giữ dải đai + lá chữ ký)
@@ -73,7 +79,7 @@ changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 - User chọn khác truyện: Nguyên Dao áo đỏ cổ V (truyện: lục, ch. 1789), Cực Âm lửa xanh lá (truyện: đen, ch. 400)
 - User chốt: Tử Linh chưa cần bản áo trắng; Ngụy Vô Nhai tóc hoa râm, kèm độc xà. User sẽ tự rà và góp ý dần những người còn lại
 - Lượt 50 (bang-7 Nhân giới, bang-8 Linh giới, bang-9 Ma giới) chờ user góp ý; nguồn ở nguon-luot-lon.md
-- User chốt 2026-12-24: Ô Sửu giữ cả hàm xương và chuỗi xương. Chờ user chọn: Báo Lân thú giữ dạng nữ đồng (đang dùng) hay dạng báo
+- User chốt 2026-12-24: Ô Sửu giữ cả hàm xương và chuỗi xương. Báo Lân thú vẽ lại theo dạng thú, làm ở giai đoạn sau (web tạm giữ hình nữ đồng)
 - Còn 782/969 người chưa vẽ, khoảng 366 có câu tả; nhóm từ 3 lô còn 120, trong đó 81 có tả. Đã đề xuất vẽ thêm khoảng 50 người nhóm này rồi dừng, user chưa trả lời
 
 ### ✅ 2026-12-23 — Footer + chú thích (đã deploy)

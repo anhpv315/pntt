@@ -110,8 +110,9 @@ Vẽ 350 người, bỏ 18 (trùng người đã vẽ, nhóm không tách đư�
 - Người không có câu tả: dùng hình bóng chung (user chốt 2026-12-24; ba dáng nam, nữ, trùm áo trong `bong.py`), xuất ra web bằng `tools/xuat_hinh.py`.
 
 ## Cần ảnh phim
-- [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
-- [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mai Ngưng, Trần Xảo Thiến, Yến Như Yên, Văn Tư Nguyệt, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma, Lý Hóa Nguyên (chương gốc không tả áo, tóc); lượt 50: Nghiêm thị, Trương Tụ Nhi, Hoa Tây tiên tử, Triệu Vô Quy, Vô Cấu lão tổ, Đồng Nha.
+- [x] **Không vẽ, giữ nguyên hoặc để bóng (user chốt 2026-12-24):** Dư Tử Đồng, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
+- [x] **Vẽ 2026-12-24 (theo-phim.png):** theo ảnh phim: Thiên Hận lão quái (truyện ch. 738 tả đầu trọc, user chốt theo phim), Mai Ngưng (áo lục thay áo vàng của truyện), Yến Như Yên, Văn Tư Nguyệt (áo tím), Lý Hóa Nguyên; theo lời user: Trần Xảo Thiến (đồng phục trắng vàng Hoàng Phong cốc); tự thiết kế: Thiên Khuê Lang Vương.
+- [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma; lượt 50: Nghiêm thị, Trương Tụ Nhi, Hoa Tây tiên tử, Triệu Vô Quy, Vô Cấu lão tổ, Đồng Nha.
 Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyện; hỏi user có ảnh chụp từ hoạt hình không.
 - [x] **Mộ Phái Linh:** user đã đưa ảnh; dặn màu áo theo truyện.
 - [x] **Tân Như Âm:** user duyệt bản hiện tại, không cần ảnh.
@@ -121,6 +122,8 @@ Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyệ
 ## Các đợt sau
 - Huyền Cốt (đợt 2, vẽ sớm): thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
 - Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: đã vẽ 50 người ở bảng 7–9, số còn lại chưa lên kế hoạch.
+
+- [ ] Báo Lân thú: vẽ lại theo dạng thú (user chốt 2026-12-24); bản thể thú vàng, hai sừng xanh biếc. Hiện đang là nữ đồng.
 
 ## Phiên bản khác của một nhân vật
 - [x] Hàn Lập, "Hàn trưởng lão Lạc Vân Tông" (`han_lap_lvt.py`, user chốt 2026-12-24 theo hai ảnh phim): hình hiển thị của Hàn Lập trên web, thay bản khung A. Bản gốc vẫn giữ trong `khung-a.svg`.

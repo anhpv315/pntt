@@ -45,7 +45,7 @@ MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, '
        'Niết Bàn': 2176, 'Lục Dực': 2316, 'Nguyên Yểm': 2023, 'Bích Ảnh': 2270, 'Điền Phi Nhi': 2270,
        'Hoa Thiên Kỳ': 977, 'Ngân Sí Dạ Xoa': 979, 'Lệnh Hồ lão tổ': 703, 'Liệt hỏa lão quái': 1131,
        'Tống sư điệt': 1130, 'Hợp Hoan lão ma': 839, 'Phong Tà': 2043, 'Minh Tôn': 2335, 'Mai Ngưng': 723,
-       'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144}
+       'Thiên Khuê Lang Vương': 1026, 'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144}
 
 # không phải một người có dáng người: nhóm, gia tộc / thú, yêu vương, chân linh / pháp tướng, khí linh, Nguyên Anh / dáng nửa thú / ghi chú người dịch
 KHONG_BONG = {f'c{i:05d}' for i in (
