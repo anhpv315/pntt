@@ -1,0 +1,387 @@
+[
+ {
+  "id": "c00579",
+  "name": "Vũ tiên tử",
+  "action": "giu",
+  "seq": 1906,
+  "quote": "\"Vũ tiên tử\" của Ma tộc đương nhiên không lộ ra vẻ sợ hãi",
+  "ly_do": "Hồ sơ khớp chương (1899, 1906, 1918); truyện không nói kết cục sau cuộc truy đuổi.",
+  "conf": "med"
+ },
+ {
+  "id": "c00591",
+  "name": "Dương lão nhị",
+  "action": "sua",
+  "sua": "Đổi ket_cuc seq 2032 thành \"bị Phệ Kim trùng của Hàn Lập diệt sát\" (conf med).",
+  "seq": 2032,
+  "quote": "Thần niệm Hàn Lập quét qua trùng vân, trên mặt lộ ra nụ cười, tay áo giương lên.",
+  "ly_do": "Phệ Kim trùng đuổi theo Dương lão rồi quay về, Hàn Lập mỉm cười thu trùng, sau đó không xuất hiện lại: mốc 2032 nên ghi bị diệt sát; không có dấu hiệu giả dạng.",
+  "conf": "med"
+ },
+ {
+  "id": "c00594",
+  "name": "Lăng Phi Tiên",
+  "action": "sua",
+  "sua": "Gộp c03541 (Thạch Tiêm Vân) vào c00594, thêm tên gọi khác \"Thạch Tiêm Vân\".",
+  "seq": 2385,
+  "quote": "Vãn bối Thạch Tiêm Vân bái kiến tiền bối!",
+  "ly_do": "Mẹ Chu Quả Nhi tự xưng Thạch Tiêm Vân ở 2385, nhưng 2044 và 2387 gọi là Lăng Phi Tiên; DB đang có thẻ riêng c03541 cho cùng người.",
+  "conf": "high"
+ },
+ {
+  "id": "c00613",
+  "name": "Thạch Tâm",
+  "action": "sua",
+  "sua": "Bỏ at_seq 2236 của ket_cuc (chết trong Ma giới, không rõ thời điểm), reveal_seq 2247.",
+  "seq": 2247,
+  "quote": "cuối cùng không phải hắn đã chết bên trong phong ấn thượng cổ à?",
+  "ly_do": "Không có cảnh chết; 2236 chỉ là ước đoán, tin chết lộ lần đầu ở 2247 qua lời kể.",
+  "conf": "high"
+ },
+ {
+  "id": "c00633",
+  "name": "Vân Đạm Nguyệt",
+  "action": "tach",
+  "tach": [
+   {
+    "seqs": [
+     2403,
+     2404,
+     2405,
+     2417
+    ],
+    "la": "Vân Đạm (anh)"
+   },
+   {
+    "seqs": [
+     2403,
+     2404,
+     2405,
+     2417
+    ],
+    "la": "Nguyệt Sơ (em gái)"
+   }
+  ],
+  "seq": 2417,
+  "quote": "Hai người vốn là huynh muội, từ trước tới nay tất nhiên là Nguyệt Sơ đều tin lời của Vân Đạm",
+  "ly_do": "Thẻ gộp hai anh em: Vân Đạm (anh) và Nguyệt Sơ (em) nói, hành động riêng.",
+  "conf": "med"
+ },
+ {
+  "id": "c03108",
+  "name": "Diệp gia lão tổ",
+  "action": "sua",
+  "sua": "Nâng conf ket_cuc 2088 lên high; không cần gộp thêm.",
+  "seq": 2088,
+  "quote": "nhưng kết cục ngã xuống là không thể tránh khỏi.",
+  "ly_do": "Văn bản tại chỗ đã xác nhận cái chết (Hàn Lập nhắc lại ở 2145); Điệp tiên tử (c00604) đã gộp xong.",
+  "conf": "high"
+ },
+ {
+  "id": "c03557",
+  "name": "Đề Long",
+  "action": "giu",
+  "seq": 2393,
+  "quote": "ngay sau khi huyết quang chớp động vài cái cũng từng khúc vỡ vụn mà tán loạn",
+  "ly_do": "Chết rõ ở 2393; ghi chú trùng x00231 đã xử lý (x00231 không còn thẻ).",
+  "conf": "high"
+ },
+ {
+  "id": "i00001",
+  "name": "Thanh Trúc Phong Vân Kiếm",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Các thẻ trùng nêu trong ghi chú đã chuyển hướng về i00001.",
+  "conf": "high"
+ },
+ {
+  "id": "i00002",
+  "name": "Hư Thiên Đỉnh",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00153 đã gộp vào.",
+  "conf": "high"
+ },
+ {
+  "id": "i00004",
+  "name": "Nguyên Từ Thần Sơn",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00386, i00063 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00006",
+  "name": "Tam Diễm Phiến",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00458 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00007",
+  "name": "Linh Thú Hoàn",
+  "action": "an",
+  "seq": 1677,
+  "quote": "đem yêu đan trong tay bỏ vào trong linh thú hoàn",
+  "ly_do": "Linh Thú Hoàn là tên loại pháp khí chứa linh thú, nhiều người dùng (đã cờ generic).",
+  "conf": "high"
+ },
+ {
+  "id": "i00014",
+  "name": "Thái Nhất Hóa Thanh Phù",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00208 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00017",
+  "name": "Huyền Thiên Trảm Linh Kiếm",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00163, i00211 đã gộp; nhận thêm i00126 (xem mục i00126).",
+  "conf": "high"
+ },
+ {
+  "id": "i00023",
+  "name": "Thiên ngoại ma giáp",
+  "action": "giu",
+  "seq": 2088,
+  "quote": "rồi tấc tấc vỡ vụn ra, cuối cùng hóa thành một cỗ ma khí tiêu thất",
+  "ly_do": "i00221, i00598 đã gộp; mốc vỡ vụn 2088 đúng văn bản.",
+  "conf": "high"
+ },
+ {
+  "id": "i00039",
+  "name": "Phệ Linh Thiên Hỏa",
+  "action": "gop",
+  "keep": "x00006",
+  "seq": 1405,
+  "quote": "Ngẫn sắc hỏa diễm phát ra một tiếng chim kêu, lập tức hóa thành một đại hỏa điểu",
+  "ly_do": "Thiên hỏa thông linh hóa hỏa điểu chính là Phệ Linh Hỏa Điểu (x00006); nếu muốn tách lửa/linh thú thì giữ.",
+  "conf": "med"
+ },
+ {
+  "id": "i00049",
+  "name": "Minh Hà thần nhũ",
+  "action": "sua",
+  "sua": "Gộp i00593 vào i00049.",
+  "seq": 1871,
+  "quote": "Lũng gia lão tổ cũng đã kiểm tra xong và thu lấy linh nhũ cùng vòng tay trữ vật",
+  "ly_do": "i00593 \"Linh nhũ\" chỉ có một mốc 1871 trùng với mốc giao linh nhũ đã ghi ở thẻ này; chương không nêu chữ Minh Hà.",
+  "conf": "low"
+ },
+ {
+  "id": "i00056",
+  "name": "Vạn Niên Linh Dịch",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00438, i00185, i00398 đã gộp; mốc khớp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00060",
+  "name": "nhân hình Khôi Lỗi",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00261 đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00097",
+  "name": "Chưởng Thiên Bình",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Các thẻ tiểu bình đã chuyển hướng về i00097.",
+  "conf": "high"
+ },
+ {
+  "id": "i00117",
+  "name": "Ma Tủy Phi Đao",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i01603, i01609, i01639 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00126",
+  "name": "Huyền Thiên quả thực",
+  "action": "gop",
+  "keep": "i00017",
+  "seq": 1471,
+  "quote": "bàn tay cầm Huyền Thiên Quả Thật cảm thấy đau như bị vật nhọn đâm vào",
+  "ly_do": "Cùng một vật: Quả Thực đâm vào tay Hàn Lập rồi hóa Huyền Thiên kiếm; thêm biến thể tên \"Huyền Thiên Quả Thật\".",
+  "conf": "med"
+ },
+ {
+  "id": "i00138",
+  "name": "ngân câu",
+  "action": "an",
+  "seq": 1884,
+  "quote": "hai ngân câu trước người vừa động",
+  "ly_do": "\"Ngân câu\" là tên loại binh khí: pháp khí Hàn Lập nhặt ở 168 và đôi câu của Ngân Quang tiên tử 1884 là vật khác nhau.",
+  "conf": "high"
+ },
+ {
+  "id": "i00162",
+  "name": "Huyền Thiên tàn bảo",
+  "action": "an",
+  "seq": 1588,
+  "quote": "đầu ma viên kia dám trộm Huyền Thiên tàn bảo mà Thánh tổ giao cho chúng ta",
+  "ly_do": "Tên loại (mảnh Huyền Thiên chi bảo), gồm nhiều vật khác nhau.",
+  "conf": "high"
+ },
+ {
+  "id": "i00167",
+  "name": "Ngụy Tiên Bảo",
+  "action": "an",
+  "seq": 2103,
+  "quote": "hắn hiểu được sự đáng sợ của cỗ Ngụy Tiên Bảo này",
+  "ly_do": "Ngụy Tiên Bảo là phẩm cấp bảo vật, không phải tên một vật (ở 2101 chỉ Hoàng Kim Giải).",
+  "conf": "med"
+ },
+ {
+  "id": "i00173",
+  "name": "Thanh Ngưng Kính",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00358 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00174",
+  "name": "Linh nhãn chi tuyền",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Các mốc cùng một linh tuyền ở Việt Quốc, thu đi ở 637.",
+  "conf": "med"
+ },
+ {
+  "id": "i00195",
+  "name": "Hóa Long Tỳ",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00457, i00455 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00209",
+  "name": "Linh Tuyền Tà Quang",
+  "action": "sua",
+  "sua": "Đổi loại thực thể từ item sang thần thông/concept.",
+  "seq": 1482,
+  "quote": "cũng quyết không thể ngăn cản được một kích của Tuyền linh tà quang này.",
+  "ly_do": "Đây là thần thông của Ô La vương tộc, không phải vật phẩm; concept trùng đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00238",
+  "name": "Quy Xác pháp khí",
+  "action": "giu",
+  "seq": 265,
+  "quote": "muốn đem quy xác ra",
+  "ly_do": "Mốc 265 là xác rùa của Lữ Thiên Mông, đúng cảnh.",
+  "conf": "med"
+ },
+ {
+  "id": "i00242",
+  "name": "Hàng Trần Đan",
+  "action": "sua",
+  "sua": "Thêm tên gọi khác \"Hàn Trần Đan\".",
+  "seq": 378,
+  "quote": "“Hàn Trần Đan”.",
+  "ly_do": "Chương 378-379 viết \"Hàn Trần Đan\" cho cùng loại đan, DB thiếu biến thể.",
+  "conf": "high"
+ },
+ {
+  "id": "i00252",
+  "name": "Linh nhãn chi ngọc",
+  "action": "giu",
+  "seq": 637,
+  "quote": "trong tay Hàn Lập đã có Linh Nhãn Chi Thạch biến thành linh ngọc",
+  "ly_do": "Mốc 637 khớp văn bản.",
+  "conf": "med"
+ },
+ {
+  "id": "i00256",
+  "name": "Lam Quang Thuẫn",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "i00257 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00265",
+  "name": "Ma Long Nhận",
+  "action": "sua",
+  "sua": "Đổi tên \"Ma Long Nhận (phỏng chế)\", thêm tên gọi \"Ma Long Huyết Nhận\"; mốc 923/932 về bản gốc không tính vào đời bản phỏng chế.",
+  "seq": 1006,
+  "quote": "Thanh nhận này của ngươi hẳn là Ma Long Nhận phỏng chế?",
+  "ly_do": "Mọi mốc đời 988-1033 là huyết đao phỏng chế; Ma Long Nhận gốc chỉ là truyền thuyết/kế hoạch luyện chế.",
+  "conf": "high"
+ },
+ {
+  "id": "i00270",
+  "name": "Di Thiên trạc",
+  "action": "sua",
+  "sua": "Gộp i00453 vào i00270.",
+  "seq": 976,
+  "quote": "bảo vật này chính là phỏng chế theo thượng cổ linh bảo “Ánh Nguyệt hoàn”",
+  "ly_do": "i00453 (Ánh Nguyệt Hoàn phỏng chế) chính là Di Thiên trạc: lời đồn 976 và tiếng kêu của hắc bào nữ tử 1004 đều chỉ chiếc trạc.",
+  "conf": "high"
+ },
+ {
+  "id": "i00275",
+  "name": "Huyền Băng Hoa",
+  "action": "sua",
+  "sua": "Thêm tên gọi khác \"Băng Linh Hoa\".",
+  "seq": 1044,
+  "quote": "quét một vòng quanh ba đóa Băng Linh Hoa",
+  "ly_do": "Cùng ba đóa hoa được gọi cả Huyền Băng Hoa và Băng Linh Hoa; DB thiếu tên gọi khác.",
+  "conf": "high"
+ },
+ {
+  "id": "i00276",
+  "name": "Càn Lam Đỉnh",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Một thẻ cho đôi đỉnh cùng bộ, mốc 1065-1066 đã ghi đủ.",
+  "conf": "med"
+ },
+ {
+  "id": "i00293",
+  "name": "linh thú trạc",
+  "action": "gop",
+  "keep": "i00007",
+  "seq": 1677,
+  "quote": "Báo lân thú ở bên trong linh thú hoàn liên tục phát ra những tiếng gầm nhẹ",
+  "ly_do": "\"linh thú trạc\" và \"linh thú hoàn\" được dùng lẫn cho cùng chiếc vòng chứa Báo Lân thú (1676-1677).",
+  "conf": "high"
+ },
+ {
+  "id": "i00309",
+  "name": "Chi tiên",
+  "action": "sua",
+  "sua": "Thêm mốc: 1784 Linh khu đạt Hợp Thể sơ kỳ; 2027 dự tính luyện hóa linh cốt; 2298 Linh khu được tính giao cho Ngân Nguyệt làm hóa thân.",
+  "seq": 1784,
+  "quote": "Dĩ nhiên lại là Linh khu Chi Tiên do Hàn Lập tu luyện.",
+  "ly_do": "Thân xác Chi tiên tiếp tục xuất hiện dưới tên Linh khu (1784-2298), DB dừng ở 1656.",
+  "conf": "high"
+ }
+]

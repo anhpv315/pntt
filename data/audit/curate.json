@@ -598,6 +598,22 @@
     "lão già bạch y từ thiện mục"
    ],
    "name": "bạch y trưởng lão Tinh Cung (thiện mục)"
+  },
+  {
+   "code": "T54",
+   "from": "i00377",
+   "seqs": [
+    1080
+   ],
+   "name": "Cổ Truyền Tống Trận (Tiểu Cực Cung)"
+  },
+  {
+   "code": "T55",
+   "from": "x00113",
+   "seqs": [
+    646
+   ],
+   "name": "Lục Dực Sương Công (nữ tu Ngự Linh Tông)"
   }
  ],
  "merge": [
@@ -1831,6 +1847,1065 @@
     "c00484",
     "c01804"
    ]
+  },
+  {
+   "code": "A157",
+   "keep": "i00270",
+   "from": [
+    "i00453"
+   ]
+  },
+  {
+   "code": "A158",
+   "keep": "i00317",
+   "from": [
+    "i02588"
+   ]
+  },
+  {
+   "code": "A159",
+   "keep": "i00392",
+   "from": [
+    "i01061"
+   ]
+  },
+  {
+   "code": "A160",
+   "keep": "i00408",
+   "from": [
+    "i01657"
+   ]
+  },
+  {
+   "code": "A161",
+   "keep": "i00440",
+   "from": [
+    "i01463"
+   ]
+  },
+  {
+   "code": "A162",
+   "keep": "i00284",
+   "from": [
+    "i00481"
+   ]
+  },
+  {
+   "code": "A163",
+   "keep": "i00024",
+   "from": [
+    "i00587"
+   ]
+  },
+  {
+   "code": "A164",
+   "keep": "i00205",
+   "from": [
+    "i00606"
+   ]
+  },
+  {
+   "code": "A165",
+   "keep": "i00627",
+   "from": [
+    "i03279"
+   ]
+  },
+  {
+   "code": "A166",
+   "keep": "i00456",
+   "from": [
+    "i01056",
+    "i01095"
+   ]
+  },
+  {
+   "code": "A167",
+   "keep": "i00064",
+   "from": [
+    "i02868",
+    "i02879",
+    "i02939",
+    "i02973",
+    "i03909"
+   ]
+  },
+  {
+   "code": "A168",
+   "keep": "x00006",
+   "from": [
+    "x00147"
+   ]
+  },
+  {
+   "code": "A169",
+   "keep": "x00044",
+   "from": [
+    "x00172"
+   ]
+  },
+  {
+   "code": "A170",
+   "keep": "x00192",
+   "from": [
+    "x01046"
+   ]
+  },
+  {
+   "code": "A171",
+   "keep": "c00594",
+   "from": [
+    "c03541"
+   ]
+  },
+  {
+   "code": "A172",
+   "keep": "c00225",
+   "from": [
+    "c01561",
+    "c03039"
+   ]
+  },
+  {
+   "code": "A173",
+   "keep": "c00006",
+   "from": [
+    "c01068"
+   ]
+  },
+  {
+   "code": "A174",
+   "keep": "c00013",
+   "from": [
+    "c00554"
+   ]
+  },
+  {
+   "code": "A175",
+   "keep": "c00015",
+   "from": [
+    "c02746",
+    "c03106",
+    "c03139"
+   ]
+  },
+  {
+   "code": "A176",
+   "keep": "c00018",
+   "from": [
+    "c00462"
+   ]
+  },
+  {
+   "code": "A177",
+   "keep": "c00022",
+   "from": [
+    "c00375",
+    "c00377"
+   ]
+  },
+  {
+   "code": "A178",
+   "keep": "c00025",
+   "from": [
+    "c03537"
+   ]
+  },
+  {
+   "code": "A179",
+   "keep": "c00031",
+   "from": [
+    "c01709"
+   ]
+  },
+  {
+   "code": "A180",
+   "keep": "c00051",
+   "from": [
+    "c00624"
+   ]
+  },
+  {
+   "code": "A181",
+   "keep": "c00082",
+   "from": [
+    "c00786"
+   ]
+  },
+  {
+   "code": "A182",
+   "keep": "c00095",
+   "from": [
+    "c01175"
+   ]
+  },
+  {
+   "code": "A183",
+   "keep": "c00140",
+   "from": [
+    "c00210",
+    "c01556"
+   ]
+  },
+  {
+   "code": "A184",
+   "keep": "c00154",
+   "from": [],
+   "named": true,
+   "name": "Lục sư huynh (phong linh căn, Hoàng Phong cốc)",
+   "death_seq": 167,
+   "death_note": "Bị Hàn Lập giết sau trận ác chiến"
+  },
+  {
+   "code": "A185",
+   "keep": "c00162",
+   "from": [
+    "c00485",
+    "c01750"
+   ]
+  },
+  {
+   "code": "A186",
+   "keep": "c00169",
+   "from": [
+    "c02498"
+   ],
+   "named": true
+  },
+  {
+   "code": "A187",
+   "keep": "c00183",
+   "from": [],
+   "named": true,
+   "name": "Lý trưởng lão (Thất Huyền môn)"
+  },
+  {
+   "code": "A188",
+   "keep": "c00185",
+   "from": [
+    "c00777"
+   ]
+  },
+  {
+   "code": "A189",
+   "keep": "c00199",
+   "from": [
+    "c01398"
+   ]
+  },
+  {
+   "code": "A190",
+   "keep": "c00219",
+   "from": [
+    "c00541"
+   ]
+  },
+  {
+   "code": "A191",
+   "keep": "c00222",
+   "from": [],
+   "named": true,
+   "death_seq": 1585,
+   "death_note": "Bị Hàn Lập vỗ nát đầu, chém nốt phần độn thoát"
+  },
+  {
+   "code": "A192",
+   "keep": "c00224",
+   "from": [
+    "c00548"
+   ],
+   "named": true,
+   "name": "Lão giả họ Ngạn (Lôi Vân Trấn)",
+   "death_seq": 1592,
+   "death_note": "Bị Hắc Uyên ngạc đuổi theo đánh chết (kể lại)"
+  },
+  {
+   "code": "A193",
+   "keep": "c00232",
+   "from": [
+    "c00333",
+    "c02984"
+   ],
+   "named": true,
+   "name": "Cốc trưởng lão (Thiên Uyên thành)"
+  },
+  {
+   "code": "A194",
+   "keep": "c00257",
+   "from": [],
+   "named": true,
+   "name": "Phong sư huynh (Hoàng Phong cốc)"
+  },
+  {
+   "code": "A195",
+   "keep": "c00258",
+   "from": [
+    "c00403"
+   ]
+  },
+  {
+   "code": "A196",
+   "keep": "c00265",
+   "from": [],
+   "named": true,
+   "name": "Miêu trưởng lão (Lục Liên Điện)"
+  },
+  {
+   "code": "A197",
+   "keep": "c00266",
+   "from": [],
+   "named": true,
+   "name": "Triệu trưởng lão (Diệu Âm Môn)"
+  },
+  {
+   "code": "A198",
+   "keep": "c00267",
+   "from": [
+    "c00420",
+    "c00423"
+   ]
+  },
+  {
+   "code": "A199",
+   "keep": "c00273",
+   "from": [],
+   "named": true,
+   "name": "Vương sư huynh (Lạc Vân Tông, nhóm bắt Tuyết Vân Hồ)"
+  },
+  {
+   "code": "A200",
+   "keep": "c00286",
+   "from": [
+    "c01495",
+    "c01502",
+    "c01514"
+   ],
+   "named": true,
+   "name": "Vương môn chủ (Quỷ Linh Môn)",
+   "death_seq": 812,
+   "death_note": "theo lời Ngụy Vô Nhai, chết trong vụ nổ khe hở không gian khi Cổ ma thoát phong ấn"
+  },
+  {
+   "code": "A201",
+   "keep": "c00292",
+   "from": [],
+   "named": true,
+   "name": "Đại hán họ Nguyên (Độc Thánh môn)",
+   "death_seq": 951,
+   "death_note": "chết trong Âm Dương quật"
+  },
+  {
+   "code": "A202",
+   "keep": "c00325",
+   "from": [],
+   "named": true,
+   "name": "Tiêu trưởng lão (Cốc gia)"
+  },
+  {
+   "code": "A203",
+   "keep": "c00332",
+   "from": [],
+   "named": true,
+   "name": "Cố các chủ (Đâu Nguyên các)"
+  },
+  {
+   "code": "A204",
+   "keep": "c00350",
+   "from": [],
+   "named": true,
+   "name": "Tam thúc của Hàn Lập"
+  },
+  {
+   "code": "A205",
+   "keep": "c00351",
+   "from": [],
+   "named": true,
+   "name": "Vương hộ pháp (Thất Huyền môn)"
+  },
+  {
+   "code": "A206",
+   "keep": "c00355",
+   "from": [
+    "c00352"
+   ],
+   "named": true,
+   "name": "Mã phó môn chủ (Thất Huyền môn)"
+  },
+  {
+   "code": "A207",
+   "keep": "c00357",
+   "from": [],
+   "named": true,
+   "name": "Tiễn trưởng lão (Thất Huyền môn)"
+  },
+  {
+   "code": "A208",
+   "keep": "c00358",
+   "from": [],
+   "named": true,
+   "name": "Triệu trưởng lão (Thất Huyền môn)"
+  },
+  {
+   "code": "A209",
+   "keep": "c00359",
+   "from": [
+    "c00356",
+    "c00648",
+    "c00668",
+    "c00675"
+   ]
+  },
+  {
+   "code": "A210",
+   "keep": "c00361",
+   "from": [
+    "c00726"
+   ]
+  },
+  {
+   "code": "A211",
+   "keep": "c00372",
+   "from": [],
+   "named": true,
+   "name": "Mã sư bá (Bách dược viên)"
+  },
+  {
+   "code": "A212",
+   "keep": "c00380",
+   "from": [],
+   "named": true,
+   "name": "Lâm sư huynh (thiếu giáo chủ Thiên Trúc giáo)",
+   "death_seq": 230,
+   "death_note": "Thân xác trúng độc chết (ch228), nguyên thần bị Hàn Lập tiêu diệt"
+  },
+  {
+   "code": "A213",
+   "keep": "c00381",
+   "from": [
+    "c01347"
+   ],
+   "named": true,
+   "name": "Phu nhân của Lý Hóa Nguyên (sư nương Hàn Lập)"
+  },
+  {
+   "code": "A214",
+   "keep": "c00383",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A215",
+   "keep": "c00387",
+   "from": [
+    "c00956"
+   ],
+   "named": true,
+   "name": "Tam phu nhân (Tần phủ)"
+  },
+  {
+   "code": "A216",
+   "keep": "c00393",
+   "from": [],
+   "named": true,
+   "name": "Ngũ muội (Mông Sơn)",
+   "death_seq": 301,
+   "death_note": "Độc và cấm chế phát tác, chết trên đường đến cứ điểm Hắc Sát giáo"
+  },
+  {
+   "code": "A217",
+   "keep": "c00394",
+   "from": [],
+   "named": true,
+   "name": "Lão Đại Mông Sơn"
+  },
+  {
+   "code": "A218",
+   "keep": "c00396",
+   "from": [],
+   "named": true,
+   "death_seq": 306,
+   "death_note": "Bị Hàn Lập thẩm vấn rồi cho uống thuốc diệt"
+  },
+  {
+   "code": "A219",
+   "keep": "c00409",
+   "from": [],
+   "named": true,
+   "name": "Cổ trưởng lão (Lục Liên Điện)",
+   "death_seq": 378,
+   "death_note": "Bị Hàn Lập chém đầu trong trận pháp"
+  },
+  {
+   "code": "A220",
+   "keep": "c00414",
+   "from": [],
+   "named": true,
+   "name": "Tu sĩ họ Giản",
+   "death_seq": 416,
+   "death_note": "Ngã xuống ao khi hái Thất Hà Liên, chết"
+  },
+  {
+   "code": "A221",
+   "keep": "c00431",
+   "from": [
+    "c01230"
+   ],
+   "named": true,
+   "name": "Vũ sư đệ (Phong chủ Thiên Tuyền Phong)"
+  },
+  {
+   "code": "A222",
+   "keep": "c00432",
+   "from": [],
+   "named": true,
+   "name": "Bạch y thiếu phụ (đạo lữ Bạch nho sinh)"
+  },
+  {
+   "code": "A223",
+   "keep": "c00438",
+   "from": [
+    "c00440"
+   ],
+   "named": true,
+   "name": "Vưu đạo hữu (tu sĩ mặt lạnh)",
+   "death_seq": 684,
+   "death_note": "Thân thể bị lam băng phá hủy, Nguyên Anh bị luyện hóa, hình thần câu diệt"
+  },
+  {
+   "code": "A224",
+   "keep": "c00439",
+   "from": [],
+   "named": true,
+   "name": "Vân lão giả (trưởng lão Quỷ Linh Môn)"
+  },
+  {
+   "code": "A225",
+   "keep": "c00444",
+   "from": [],
+   "named": true,
+   "name": "Thích phu nhân (Hóa Ý Môn)"
+  },
+  {
+   "code": "A226",
+   "keep": "c00446",
+   "from": [],
+   "named": true,
+   "name": "Lão giả họ Mã (trưởng lão Hạo Nhiên Tông)"
+  },
+  {
+   "code": "A227",
+   "keep": "c00451",
+   "from": [
+    "c00453",
+    "c01431",
+    "c01647"
+   ],
+   "named": true,
+   "name": "Phòng tông chủ (Âm La Tông)"
+  },
+  {
+   "code": "A228",
+   "keep": "c00452",
+   "from": [
+    "c01408"
+   ],
+   "named": true,
+   "name": "Chúc thần sư (Mộ Lan)"
+  },
+  {
+   "code": "A229",
+   "keep": "c00457",
+   "from": [
+    "c01480"
+   ],
+   "named": true,
+   "name": "Chung trưởng lão (Quỷ Linh Môn)",
+   "death_seq": 827,
+   "death_note": "bị Cổ ma thôn phệ Nguyên Anh"
+  },
+  {
+   "code": "A230",
+   "keep": "c00458",
+   "from": [
+    "c01490"
+   ],
+   "named": true,
+   "name": "nho sinh trong họa trục"
+  },
+  {
+   "code": "A231",
+   "keep": "c00469",
+   "from": [
+    "c00208",
+    "c00477",
+    "c01666",
+    "c01693",
+    "c01738",
+    "c01771",
+    "c01812"
+   ]
+  },
+  {
+   "code": "A232",
+   "keep": "c00474",
+   "from": [
+    "c01792",
+    "c01805"
+   ],
+   "named": true,
+   "name": "Đại trưởng lão Diệp gia (bạch bào nho sinh)"
+  },
+  {
+   "code": "A233",
+   "keep": "c00478",
+   "from": [],
+   "named": true,
+   "name": "Trưởng lão Diệp gia (ngọc xích trắng)",
+   "death_seq": 976,
+   "death_note": "bị cổ ma giết, Nguyên Anh bị ma diễm thiêu"
+  },
+  {
+   "code": "A234",
+   "keep": "c00487",
+   "from": [
+    "c00490"
+   ]
+  },
+  {
+   "code": "A235",
+   "keep": "c00488",
+   "from": [
+    "c01833"
+   ],
+   "named": true,
+   "name": "Diệp trưởng lão (Tiểu Cực Cung)"
+  },
+  {
+   "code": "A236",
+   "keep": "c00494",
+   "from": [],
+   "named": true,
+   "name": "Long lão giả (Kim Liên Môn)"
+  },
+  {
+   "code": "A237",
+   "keep": "c00495",
+   "from": [],
+   "named": true,
+   "name": "Triệu trưởng lão (Tinh Cung)"
+  },
+  {
+   "code": "A238",
+   "keep": "c00513",
+   "from": [
+    "c02080"
+   ],
+   "named": true
+  },
+  {
+   "code": "A239",
+   "keep": "c00514",
+   "from": [],
+   "named": true,
+   "name": "Lam thành chủ (Lạc Nhật Thành)"
+  },
+  {
+   "code": "A240",
+   "keep": "c00515",
+   "from": [],
+   "named": true,
+   "name": "Đầu đà (Lạc Nhật Thành)"
+  },
+  {
+   "code": "A241",
+   "keep": "c00519",
+   "from": [
+    "c02178"
+   ],
+   "named": true
+  },
+  {
+   "code": "A242",
+   "keep": "c00523",
+   "from": [],
+   "named": true,
+   "name": "Bạch mi thanh niên họ Lý (Huyền Ưng tộc)",
+   "death_seq": 1304,
+   "death_note": "tự bạo yêu đan khi bị Xích Ảnh ám toán rồi biến mất"
+  },
+  {
+   "code": "A243",
+   "keep": "c00525",
+   "from": [
+    "c00526"
+   ]
+  },
+  {
+   "code": "A244",
+   "keep": "c00532",
+   "from": [],
+   "named": true,
+   "name": "Tư trưởng lão (Thiên Bằng tộc)"
+  },
+  {
+   "code": "A245",
+   "keep": "c00533",
+   "from": [],
+   "named": true,
+   "name": "Thạch trưởng lão (Thiên Bằng tộc)"
+  },
+  {
+   "code": "A246",
+   "keep": "c00544",
+   "from": [],
+   "named": true,
+   "name": "Lục Dư Nhân (Mặc Lục tộc)",
+   "death_seq": 1502,
+   "death_note": "bị Giác Xi tộc đánh lén giết dưới hồng quang"
+  },
+  {
+   "code": "A247",
+   "keep": "c00545",
+   "from": [],
+   "named": true,
+   "name": "Nanh huynh (Giác Xi tộc)"
+  },
+  {
+   "code": "A248",
+   "keep": "c00559",
+   "from": [
+    "c00561"
+   ],
+   "named": true
+  },
+  {
+   "code": "A249",
+   "keep": "c00560",
+   "from": [],
+   "named": true,
+   "name": "Nho sinh cụt tay (Huyền Vũ cảnh)"
+  },
+  {
+   "code": "A250",
+   "keep": "c00572",
+   "from": [],
+   "named": true,
+   "name": "Lệ Nương (Lũng gia)"
+  },
+  {
+   "code": "A251",
+   "keep": "c00586",
+   "from": [],
+   "named": true,
+   "name": "Nam tử họ Tư (Thánh đảo)"
+  },
+  {
+   "code": "A252",
+   "keep": "c00611",
+   "from": [],
+   "named": true,
+   "death_seq": 2229,
+   "death_note": "Bị bộ hài cốt khổng lồ nuốt; seq 2230 chỉ còn đoản thương vỡ."
+  },
+  {
+   "code": "A253",
+   "keep": "c00615",
+   "from": [
+    "c00614",
+    "c03390",
+    "c03401",
+    "c03410",
+    "c03437"
+   ],
+   "named": true,
+   "death_seq": 2284,
+   "death_note": "Nguyên Anh bị Anh Nhi bắt để hóa hồn, luyện hóa."
+  },
+  {
+   "code": "A254",
+   "keep": "c00620",
+   "from": [
+    "c03501"
+   ],
+   "named": true,
+   "name": "Phụng tông chủ",
+   "death_seq": 2364,
+   "death_note": "Chết trong trận chiến với Huyết Hợp Ngũ Tử."
+  },
+  {
+   "code": "A255",
+   "keep": "c00622",
+   "from": [],
+   "named": true,
+   "name": "Lão giả họ Ngô (Vu Linh tam thánh)"
+  },
+  {
+   "code": "A256",
+   "keep": "c00754",
+   "from": [],
+   "named": true,
+   "name": "Ngô lão giả (mũi ưng, Hoàng Phong cốc)"
+  },
+  {
+   "code": "A257",
+   "keep": "c01176",
+   "from": [
+    "c00427",
+    "c01188"
+   ],
+   "named": true,
+   "name": "Huynh trưởng của Mai Ngưng",
+   "death_seq": 577,
+   "death_note": "Đã chết ở Âm Minh; Mai Ngưng nhận ra di vật"
+  },
+  {
+   "code": "A258",
+   "keep": "c01253",
+   "from": [],
+   "named": true,
+   "name": "Việt sư huynh (canh giữ cấm địa)"
+  },
+  {
+   "code": "A259",
+   "keep": "c01258",
+   "from": [],
+   "named": true,
+   "name": "Bạch nho sinh (Cổ Kiếm Môn)",
+   "death_seq": 618,
+   "death_note": "Bị đám người lão giả họ Phó giết tại chỗ"
+  },
+  {
+   "code": "A260",
+   "keep": "c01302",
+   "from": [],
+   "named": true,
+   "name": "Khuyết sư đệ (cẩm y thư sinh, đệ tử Toái Hồn)",
+   "death_seq": 645,
+   "death_note": "Bị Phệ Kim Trùng của Hàn Lập cắn nuốt"
+  },
+  {
+   "code": "A261",
+   "keep": "c01355",
+   "from": [
+    "c01357",
+    "c01464",
+    "c01515"
+   ],
+   "named": true,
+   "name": "Đại trưởng lão Yểm Nguyệt Tông (sư tỷ Nam Cung Uyển)",
+   "death_seq": 827,
+   "death_note": "Trúng ma diễm của Cổ ma, Nguyên Anh hóa tro"
+  },
+  {
+   "code": "A262",
+   "keep": "c01373",
+   "from": [
+    "c00445"
+   ]
+  },
+  {
+   "code": "A263",
+   "keep": "c01399",
+   "from": [
+    "c00448",
+    "c01239"
+   ]
+  },
+  {
+   "code": "A264",
+   "keep": "c01404",
+   "from": [],
+   "named": true,
+   "name": "Bạch phu nhân (Vân Tuyết quyết)"
+  },
+  {
+   "code": "A265",
+   "keep": "c01420",
+   "from": [],
+   "named": true,
+   "name": "Lục phu nhân (Âm La Tông)",
+   "death_seq": 744,
+   "death_note": "bị Hàn Lập diệt cả nhục thân lẫn Nguyên Anh"
+  },
+  {
+   "code": "A266",
+   "keep": "c01578",
+   "from": [],
+   "named": true,
+   "name": "Vương nhi (con thi vương)"
+  },
+  {
+   "code": "A267",
+   "keep": "c01580",
+   "from": [
+    "c01598"
+   ]
+  },
+  {
+   "code": "A268",
+   "keep": "c01590",
+   "from": [
+    "c01592"
+   ]
+  },
+  {
+   "code": "A269",
+   "keep": "c01697",
+   "from": [
+    "c01715"
+   ]
+  },
+  {
+   "code": "A270",
+   "keep": "c01702",
+   "from": [],
+   "named": true,
+   "name": "Diệp Nhị ca (tu sĩ mặt chữ điền, Diệp gia)",
+   "death_seq": 1005,
+   "death_note": "bị loạn nhận phân thây"
+  },
+  {
+   "code": "A271",
+   "keep": "c01766",
+   "from": [
+    "c00480",
+    "c01796"
+   ],
+   "named": true,
+   "name": "Sư muội của Mộc phu nhân (Hóa Tiên tông)"
+  },
+  {
+   "code": "A272",
+   "keep": "c01909",
+   "from": [
+    "c00422"
+   ]
+  },
+  {
+   "code": "A273",
+   "keep": "c01930",
+   "from": [],
+   "named": true,
+   "name": "Mạnh sư đệ (Quỷ Linh Môn)"
+  },
+  {
+   "code": "A274",
+   "keep": "c01975",
+   "from": [],
+   "named": true,
+   "name": "Đường thúc họ Yến của Yến Như Yên (Quỷ Linh Môn)"
+  },
+  {
+   "code": "A275",
+   "keep": "c01982",
+   "from": [],
+   "named": true,
+   "name": "Mã trưởng lão (Tinh Cung)"
+  },
+  {
+   "code": "A276",
+   "keep": "c01994",
+   "from": [
+    "c01061",
+    "c01074"
+   ],
+   "named": true,
+   "death_seq": 1162,
+   "death_note": "tự tán Nguyên Anh"
+  },
+  {
+   "code": "A277",
+   "keep": "c02045",
+   "from": [
+    "c02076"
+   ],
+   "named": true,
+   "name": "Phương phu nhân (Thiên Đông Thương Hành)"
+  },
+  {
+   "code": "A278",
+   "keep": "c02077",
+   "from": [],
+   "named": true,
+   "name": "Triệu thành chủ (An Viễn Thành)",
+   "death_seq": 1225,
+   "death_note": "bị thiếu phụ Hắc Phượng Tộc sưu hồn chết, thi thể bị biến thành phân thân"
+  },
+  {
+   "code": "A279",
+   "keep": "c02161",
+   "from": [],
+   "named": true,
+   "name": "Xích đại sư (Thiên Uyên Thành)"
+  },
+  {
+   "code": "A280",
+   "keep": "c02229",
+   "from": [],
+   "named": true,
+   "name": "Chúc tiền bối (Kim vệ)"
+  },
+  {
+   "code": "A281",
+   "keep": "c02230",
+   "from": [],
+   "named": true,
+   "name": "Thanh tiền bối (Kim vệ)"
+  },
+  {
+   "code": "A282",
+   "keep": "c02620",
+   "from": [],
+   "named": true,
+   "name": "Hỏa huynh (đại hán giáp đỏ)"
+  },
+  {
+   "code": "A283",
+   "keep": "c02938",
+   "from": [],
+   "named": true,
+   "name": "Lạc trưởng lão (Thánh đảo)"
+  },
+  {
+   "code": "A284",
+   "keep": "c03014",
+   "from": [
+    "c00574",
+    "c00590",
+    "c00598",
+    "c00600",
+    "c02747",
+    "c03063",
+    "c03107"
+   ]
+  },
+  {
+   "code": "A285",
+   "keep": "c03049",
+   "from": [
+    "c00592"
+   ]
+  },
+  {
+   "code": "A286",
+   "keep": "c03108",
+   "from": [
+    "c00334"
+   ]
+  },
+  {
+   "code": "A287",
+   "keep": "c03489",
+   "from": [
+    "c00623"
+   ]
+  },
+  {
+   "code": "A288",
+   "keep": "c03581",
+   "from": [
+    "c03584"
+   ]
   }
  ],
  "cross": [
@@ -1932,6 +3007,44 @@
     "t00758",
     "t00947"
    ]
+  },
+  {
+   "code": "C14",
+   "keep": "c00025",
+   "from": [
+    "x01039",
+    "x01029"
+   ]
+  },
+  {
+   "code": "C15",
+   "keep": "c00079",
+   "from": [
+    "x00450"
+   ]
+  },
+  {
+   "code": "C16",
+   "keep": "c00158",
+   "from": [
+    "x00035",
+    "x00351",
+    "x00424"
+   ]
+  },
+  {
+   "code": "C17",
+   "keep": "c00274",
+   "from": [
+    "x00040"
+   ]
+  },
+  {
+   "code": "C18",
+   "keep": "t00097",
+   "from": [
+    "i00447"
+   ]
   }
  ],
  "hidden": [
@@ -2032,7 +3145,13 @@
   "x00208",
   "x00210",
   "x00213",
-  "x00215"
+  "x00215",
+  "i00138",
+  "i00162",
+  "i00167",
+  "i00648",
+  "x00031",
+  "x00038"
  ],
  "retype": {
   "i00447": "thần thông"
@@ -2237,10 +3356,59 @@
     "seq": 666,
     "note": "tọa hóa từ trước truyện"
    }
+  },
+  {
+   "code": "S-R1",
+   "from": "c00207",
+   "aliases": [
+    "Cự Thử"
+   ]
+  },
+  {
+   "code": "S-R2",
+   "from": "c00247",
+   "aliases": [
+    "Mộc Ma hóa thân"
+   ]
+  },
+  {
+   "code": "S-R3",
+   "from": "c00398",
+   "aliases": [
+    "Huyết Thị",
+    "tứ đại Huyết thị",
+    "Huyết thị"
+   ]
+  },
+  {
+   "code": "S-R4",
+   "from": "c00491",
+   "aliases": [
+    "Thiên Tinh Song Thánh"
+   ]
+  },
+  {
+   "code": "D-R1",
+   "from": "c00469",
+   "aliases": [],
+   "death": {
+    "seq": 989,
+    "note": "chỉ còn bộ xương trên Côn Ngô sơn"
+   }
+  },
+  {
+   "code": "D-R2",
+   "from": "c03014",
+   "aliases": [],
+   "death": {
+    "seq": 2082,
+    "note": "bị bổ thành hai nửa"
+   }
   }
  ],
  "gender": {
-  "c00593": "nữ"
+  "c00593": "nữ",
+  "c00620": "nam"
  },
  "not_char": {
   "c02923": "người dịch, ghi chú ngoài truyện"
@@ -2392,6 +3560,12 @@
    "0664-0669",
    666,
    "Tu sĩ Nguyên Anh Kỳ, từng đấu với pháp sĩ Mộ Lan hơn trăm năm trước."
+  ],
+  [
+   "c00451",
+   "0739-0739",
+   739,
+   "Tông chủ Âm La Tông, tu Thiên Sát Chân Ma Công, bày Huyết la quang tráo, bay lên trời đấu tam đại tu sĩ"
   ]
  ],
  "states": [
@@ -2412,5 +3586,219 @@
    "quote": "Tham kiến đại nhân. Thuộc hạ năm đó chạy tới thì đã muộn một bước",
    "value_id": "f00016"
   }
- ]
+ ],
+ "va": {
+  "bo_nhac": [
+   [
+    "i00606",
+    [
+     2316
+    ]
+   ],
+   [
+    "i00322",
+    [
+     2424
+    ]
+   ],
+   [
+    "i00434",
+    [
+     2119
+    ]
+   ],
+   [
+    "i00440",
+    [
+     1782
+    ]
+   ],
+   [
+    "i00459",
+    [
+     1773
+    ]
+   ],
+   [
+    "i00513",
+    [
+     2182
+    ]
+   ],
+   [
+    "i00561",
+    [
+     1989
+    ]
+   ],
+   [
+    "i00562",
+    [
+     1645
+    ]
+   ],
+   [
+    "x00112",
+    [
+     1077
+    ]
+   ],
+   [
+    "i00392",
+    [
+     528
+    ]
+   ],
+   [
+    "c00205",
+    [
+     870,
+     878
+    ]
+   ],
+   [
+    "x00034",
+    [
+     1014,
+     1015,
+     1222,
+     1539
+    ]
+   ],
+   [
+    "x00035",
+    [
+     732,
+     741,
+     813
+    ]
+   ]
+  ],
+  "ten": [
+   [
+    "i00459",
+    "Thông Linh Hỏa Đỉnh"
+   ],
+   [
+    "i00265",
+    "Ma Long Nhận (phỏng chế)"
+   ],
+   [
+    "i00637",
+    "đội con rối Ma Tinh"
+   ],
+   [
+    "x00116",
+    "Yêu thi (Cực Âm)"
+   ],
+   [
+    "c01580",
+    "Ngọc Hoa phu nhân"
+   ]
+  ],
+  "them_ten": [
+   [
+    "i00242",
+    "Hàn Trần Đan",
+    "hàn trần đan"
+   ],
+   [
+    "i00275",
+    "Băng Linh Hoa",
+    "băng linh hoa"
+   ],
+   [
+    "i00265",
+    "Ma Long Huyết Nhận",
+    "ma long huyết nhận"
+   ],
+   [
+    "i00459",
+    "Thông Linh Hỏa Đỉnh",
+    "thông linh hỏa đỉnh"
+   ]
+  ],
+  "bo_chu": [
+   [
+    "i00377",
+    "Tiểu Cực Cung"
+   ],
+   [
+    "i00513",
+    "Hàn Lập"
+   ],
+   [
+    "i00562",
+    "Liễu Thuý Nhi"
+   ],
+   [
+    "x00042",
+    "Hàn Lập"
+   ],
+   [
+    "x00044",
+    "lão già họ Dịch"
+   ],
+   [
+    "x00044",
+    "Dịch đạo hữu"
+   ],
+   [
+    "x00112",
+    "Hàn Lập"
+   ],
+   [
+    "x00113",
+    "Liễu Ngọc"
+   ],
+   [
+    "x00116",
+    "Cực Âm tổ sư"
+   ]
+  ],
+  "bo_moc": [
+   [
+    "c00324",
+    1699,
+    "su_kien"
+   ],
+   [
+    "i00322",
+    2424,
+    "su_kien"
+   ]
+  ],
+  "loai_moc": [
+   [
+    "c00511",
+    1246,
+    "ket_cuc",
+    "su_kien"
+   ]
+  ],
+  "mo_ta": [
+   [
+    "i00562",
+    "Gương bạc của Bảo Hoa, ngưng từ chất lỏng"
+   ],
+   [
+    "i00391",
+    "Đóa sen giả làm từ mào Yêu Quan Xà, dùng làm mồi bẫy"
+   ],
+   [
+    "x00090",
+    "Thông linh khôi lỗi do Giáp Thiên Mộc luyện, tặng Hàn Lập; hiện dạng bạch xà hoặc bạch y nữ tử"
+   ],
+   [
+    "x00018",
+    "Đàn khôi lỗi hình cự viên, từ hàng chục đến hơn trăm con"
+   ]
+  ],
+  "bo_transform": [
+   [
+    "c00240",
+    2363
+   ]
+  ]
+ }
 }

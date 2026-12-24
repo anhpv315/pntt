@@ -1,0 +1,369 @@
+[
+ {
+  "id": "c00025",
+  "name": "Hoàng Kim Cự Giải",
+  "action": "sua",
+  "sua": "Gộp entity x01039 và x01029 vào c00025.",
+  "seq": 2101,
+  "quote": "chính là con Hoàng Kim Bàng Giải khi trước",
+  "ly_do": "Trùng đã ghi trong note đa số đã gộp, nhưng còn entity sinh vật x01039 (Hoàng Kim Bàng Giải) và x01029 (kim sắc cự giải, ch.2077) là cùng một Giải Đạo Nhân.",
+  "conf": "high"
+ },
+ {
+  "id": "c00026",
+  "name": "Hướng Chi Lễ",
+  "action": "giu",
+  "seq": 1684,
+  "quote": "thân thể đó chính là Hướng Chi Lễ",
+  "ly_do": "c00479 đã gộp; các mốc khớp, huyết ảnh chiếm thân được văn bản xác nhận.",
+  "conf": "high"
+ },
+ {
+  "id": "c00079",
+  "name": "Thiên Lan thánh thú",
+  "action": "sua",
+  "sua": "Gộp entity x00450 vào c00079; gộp nhân vật c02126 (Thiên Lan Thú bản thể, ch.1254) vào c00227.",
+  "seq": 943,
+  "quote": "Thiên Lan Thánh Nữ nhớ đến chuyện thánh thú bị bắt không khỏi oán hận",
+  "ly_do": "Entity x00450 là phân thân bị bắt của cùng thánh thú; bản ghi c02126 (bản thể) nên gộp vào Động Thiên Thử Vương c00227, không phải trang này.",
+  "conf": "med"
+ },
+ {
+  "id": "c00089",
+  "name": "Vạn Niên Thi Hùng",
+  "action": "giu",
+  "seq": 1008,
+  "quote": "Vạn Năm Thi Hùng cả người thi khí trùng thiên",
+  "ly_do": "Hồ sơ và mốc ổn; hoá thân Trịnh Vệ xử lý ở c00475.",
+  "conf": "high"
+ },
+ {
+  "id": "c00101",
+  "name": "Thiên Diệu Linh Hoàng",
+  "action": "sua",
+  "sua": "Gộp hai mốc kết cục thành một (mất trước seq 1687), ghi chú hai thuyết: hết thọ nguyên (1687) / ngã xuống khi độ kiếp (1730).",
+  "seq": 1730,
+  "quote": "Thiên Diệu Linh Hoàng đại nhân ngã xuống khi đang độ kiếp",
+  "ly_do": "c03635 đã gộp; còn hai mốc ket_cuc mâu thuẫn (hết thọ nguyên ch.1687 và ngã xuống khi độ kiếp ch.1730).",
+  "conf": "med"
+ },
+ {
+  "id": "c00115",
+  "name": "Phong Hi",
+  "action": "giu",
+  "seq": 524,
+  "quote": "phát hiện một con Liệt Phong Thú còn nhỏ",
+  "ly_do": "x00036 là mục về loài Liệt Phong Thú (có con nhỏ, con cấp tám), không chỉ riêng Phong Hi nên không gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00128",
+  "name": "Tiêu Minh",
+  "action": "giu",
+  "seq": 2336,
+  "quote": "ngươi đã thực sự luyện hóa chân huyết của Thượng Cổ Chân Linh này",
+  "ly_do": "x00059 là Chân Linh mà Tiêu Minh luyện hóa chân huyết (cũng là hình biến thân), không phải bản sao nhân vật.",
+  "conf": "med"
+ },
+ {
+  "id": "c00158",
+  "name": "Độc Giao",
+  "action": "sua",
+  "sua": "Gộp/liên kết entity x00035, x00351, x00424 với c00158.",
+  "seq": 818,
+  "quote": "chính là bộ dáng bản thể của Độc Giao cấp tám nọ",
+  "ly_do": "Các entity sinh vật x00035, x00351, x00424 cùng là Độc Giao cấp tám này (yêu đan, giao ảnh).",
+  "conf": "med"
+ },
+ {
+  "id": "c00174",
+  "name": "Thanh Long thượng nhân",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "c00331, c03272 đã gộp; x00962 là hư ảnh thần thông, x01249 (ch.2419) là rồng từ kiếm trận khác, không phải ông ta.",
+  "conf": "med"
+ },
+ {
+  "id": "c00186",
+  "name": "Ngô Cửu Chỉ",
+  "action": "giu",
+  "seq": 315,
+  "quote": "tên tu sĩ thiếu niên Ngô Cửu Chỉ năm xưa",
+  "ly_do": "c00401 đã gộp; Diệp Xà/Ngô Cửu Chỉ khớp bối cảnh Tứ đại huyết thị.",
+  "conf": "med"
+ },
+ {
+  "id": "c00204",
+  "name": "Phong Nhạc",
+  "action": "giu",
+  "seq": 878,
+  "quote": "theo như Phùng Chẩm nói",
+  "ly_do": "Kết cục khớp: nguồn gọi nhầm Phong Nhạc là Phùng Chẩm ở 878/879 nên quote là lời trăn trối của Phong Nhạc (suy luận).",
+  "conf": "low"
+ },
+ {
+  "id": "c00205",
+  "name": "Phùng Chẩm",
+  "action": "sua",
+  "sua": "Chuyển mention seq 870, 878 (và alias \"gia chủ Phùng gia\" nếu lấy từ đó) sang c00204 hoặc bỏ khỏi c00205; ghi chú lỗi nguồn.",
+  "seq": 878,
+  "quote": "Viên gạch này, theo như Phùng Chẩm nói",
+  "ly_do": "Phùng Chẩm đã chết ở ch.853-856; các lần nhắc ở 870/878/879 thực ra chỉ Phong Nhạc (nguồn viết lẫn tên).",
+  "conf": "med"
+ },
+ {
+  "id": "c00207",
+  "name": "Thiết sí ma",
+  "action": "sua",
+  "sua": "Bỏ tên gọi \"Cự Thử\" khỏi c00207; rà mốc 1558 \"Sai thủ hạ săn Chi tiên\" (là việc của Cự Thử).",
+  "seq": 1558,
+  "quote": "cuối cùng là dâng lên cho Thiết Ma đại nhân",
+  "ly_do": "Cự Thử là ma vật thủ hạ dâng Chi tiên cho Thiết Ma, chỉ bị Thiết sí ma phụ thể về sau, không phải tên của hắn.",
+  "conf": "med"
+ },
+ {
+  "id": "c00225",
+  "name": "Ma Anh",
+  "action": "sua",
+  "sua": "Gộp c01561 (ch.865) và c03039 (ch.2023) vào c00225; sửa mốc \"Tự bạo Nguyên Anh\" sang reveal seq 2006; entity i03290 không phải vật riêng.",
+  "seq": 2006,
+  "quote": "thi triển bí thuật tự bạo Nguyên Anh, để một tia ma hồn may mắn chạy thoát",
+  "ly_do": "c00539 đã gộp; còn bản generic trùng, và mốc tự bạo ghi at_seq 1948 trong khi quote nằm ở ch.2006 (kể lại).",
+  "conf": "high"
+ },
+ {
+  "id": "c00240",
+  "name": "Huyết Hợp Ngũ Tử",
+  "action": "sua",
+  "sua": "Bỏ mốc transforms ord 1 (dung_hop, seq 2363) trong data/audit/b13 rồi nạp lại.",
+  "seq": 2345,
+  "quote": "Huyết Hợp ngũ tử, các ngươi động thủ với bổn tọa sao?",
+  "ly_do": "Đúng như G-095: Huyết Ảnh là kẻ khác tấn công rồi khống chế năm người, không phải năm phân thân hợp nhất.",
+  "conf": "high"
+ },
+ {
+  "id": "c00247",
+  "name": "Tùng Văn đạo sĩ",
+  "action": "sua",
+  "sua": "Bỏ tên gọi khác \"Mộc Ma hóa thân\".",
+  "seq": 308,
+  "quote": "Nếu là Mộc Ma hóa thân của Thanh Văn thì còn điểm nắm chắc",
+  "ly_do": "c00400 đã gộp; \"Mộc Ma hóa thân\" là tên hóa thân công pháp, không phải tên gọi của người.",
+  "conf": "med"
+ },
+ {
+  "id": "c00249",
+  "name": "Vu chấp sự",
+  "action": "giu",
+  "seq": 149,
+  "quote": "Vu sư huynh có thể giao cho ta không",
+  "ly_do": "\"Vu sư huynh\" là cách Hàn Lập gọi chính Vu chấp sự ở ch.149; Vu sư huynh ở 177/234 không nằm trong mentions.",
+  "conf": "high"
+ },
+ {
+  "id": "c00258",
+  "name": "Điền Bất Khuyết",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Chỉ có ghi chú alias \"Điền công tử\", không có lỗi.",
+  "conf": "med"
+ },
+ {
+  "id": "c00264",
+  "name": "Văn Tường",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Alias \"Vân Tường\" chỉ là biến thể nguồn, hồ sơ ổn.",
+  "conf": "med"
+ },
+ {
+  "id": "c00274",
+  "name": "Thi Tiêu",
+  "action": "sua",
+  "sua": "Gộp/liên kết entity x00040 (Thiên Tuyệt ma thi) với c00274.",
+  "seq": 760,
+  "quote": "nếu dùng toàn bộ thân thể của Thi Tiêu để luyện chế",
+  "ly_do": "Entity x00040 Thiên Tuyệt ma thi chính là thân xác Thi Tiêu được luyện lại; x00352/x00145 đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00319",
+  "name": "Minh La Thánh tổ",
+  "action": "giu",
+  "seq": 1588,
+  "quote": "Nó chính là toạ kỵ năm đó của Minh La Thánh tổ",
+  "ly_do": "c00555 đã gộp; hồ sơ khớp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00324",
+  "name": "Tần Tố Nhi",
+  "action": "sua",
+  "sua": "Xóa mốc seq 1699 \"Gặp lại Hàn Lập ở Thiên Uyên thành\".",
+  "seq": 1699,
+  "quote": "nữ tử yêu tộc năm đó từng cùng hắn làm một phen giao dịch",
+  "ly_do": "Nữ tử yêu tộc không tên ở ch.1699 là bạn giao dịch cũ, còn Tần Tố Nhi ở ch.1745 là lần đầu gặp qua hẹn của đồ đệ.",
+  "conf": "high"
+ },
+ {
+  "id": "c00366",
+  "name": "Âu Dương Phi Thiên",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Tên gọi hiện chỉ có Âu Dương Phi Thiên và Nộ sư, không lẫn tên sơn trang.",
+  "conf": "med"
+ },
+ {
+  "id": "c00374",
+  "name": "Đinh lão",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "Mentions chỉ ở 162-163, người ở ch.353/548 không bị gộp vào.",
+  "conf": "med"
+ },
+ {
+  "id": "c00398",
+  "name": "Thiết La",
+  "action": "sua",
+  "sua": "Bỏ tên gọi \"Huyết Thị\", \"tứ đại Huyết thị\", \"Huyết thị\" khỏi c00398.",
+  "seq": 314,
+  "quote": "mỗi lần thay nhau tuần tra đều phải có hai Huyết Thị mới đúng",
+  "ly_do": "\"Huyết Thị\"/\"tứ đại Huyết thị\" là tên nhóm bốn người, không phải tên riêng của Thiết La.",
+  "conf": "high"
+ },
+ {
+  "id": "c00408",
+  "name": "Thanh Toán Tử",
+  "action": "giu",
+  "seq": 373,
+  "quote": "“Thanh đạo hữu, Nghiêm đạo hữu”",
+  "ly_do": "\"Thanh đạo hữu\" ở ch.373 đúng là Thanh Toán Tử, không lẫn Thanh Dịch cư sĩ.",
+  "conf": "high"
+ },
+ {
+  "id": "c00411",
+  "name": "Trác Như Đình",
+  "action": "giu",
+  "seq": null,
+  "quote": null,
+  "ly_do": "c00270 đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00464",
+  "name": "Khổng lão quái",
+  "action": "giu",
+  "seq": 903,
+  "quote": "trực tiếp đem lão đánh gục, nguyên thần cũng không có chạy mất",
+  "ly_do": "Mốc 870 khớp cảnh Khổng lão quái bị thi vương đoạt xác (874, 903); độ chắc thấp đã ghi sẵn.",
+  "conf": "low"
+ },
+ {
+  "id": "c00475",
+  "name": "Trịnh Vệ",
+  "action": "gop",
+  "keep": "c00089",
+  "seq": 1008,
+  "quote": "vị này thân là phó cốc chủ lại hóa thân làm một vị nhân loại tán tu",
+  "ly_do": "Tứ Tán chân nhân Trịnh Vệ là hoá thân của Vạn Năm Thi Hùng và c00089 đã nhận mentions \"Tứ Tán chân nhân\" (khả năng Trịnh Vệ thật bị sát hại, văn bản để ngỏ).",
+  "conf": "med"
+ },
+ {
+  "id": "c00487",
+  "name": "cung chủ Tiểu Cực Cung",
+  "action": "giu",
+  "seq": 1057,
+  "quote": "Quan phụ cười lạnh một tiếng",
+  "ly_do": "Mốc và tên gọi khớp cung chủ Tiểu Cực Cung.",
+  "conf": "med"
+ },
+ {
+  "id": "c00489",
+  "name": "Hoàng Tuyền quỷ mẫu",
+  "action": "giu",
+  "seq": 1079,
+  "quote": "Hoàng Tuyền Quỷ Mẫu, là ngươi!",
+  "ly_do": "Hồ sơ ổn; \"Huyền Tuyền\" chỉ là biến thể nguồn.",
+  "conf": "med"
+ },
+ {
+  "id": "c00491",
+  "name": "Ôn Thanh",
+  "action": "sua",
+  "sua": "Bỏ tên gọi khác \"Thiên Tinh Song Thánh\" (và cân nhắc \"Thánh Tôn\", \"cung chủ\").",
+  "seq": 1114,
+  "quote": "Thiên danh Thiên Tinh Song Thánh đã sớm như sấm bên tai Hàn mỗ",
+  "ly_do": "\"Thiên Tinh Song Thánh\" là danh xưng chung của hai người, không phải tên riêng của Ôn Thanh.",
+  "conf": "high"
+ },
+ {
+  "id": "c00493",
+  "name": "Kim Hoa lão tổ",
+  "action": "giu",
+  "seq": 1123,
+  "quote": "hơn phân nửa là trong lúc vô ý lấy được ngọc thư",
+  "ly_do": "Mốc ngọc thư có căn cứ ở ch.1123.",
+  "conf": "med"
+ },
+ {
+  "id": "c00509",
+  "name": "Tam Hoàng",
+  "action": "an",
+  "seq": 1231,
+  "quote": "Tam Hoàng cùng Thất Yêu Vương",
+  "ly_do": "Danh xưng tập thể cho ba vị Hoàng, không phải một nhân vật.",
+  "conf": "high"
+ },
+ {
+  "id": "c00510",
+  "name": "Thất Yêu Vương",
+  "action": "an",
+  "seq": 1231,
+  "quote": "Tam Hoàng cùng Thất Yêu Vương",
+  "ly_do": "Danh xưng tập thể cho bảy Yêu Vương; mốc Động Thiên Thử Vương thuộc về c00227.",
+  "conf": "high"
+ },
+ {
+  "id": "c00511",
+  "name": "Thiên Anh",
+  "action": "sua",
+  "sua": "Đổi mốc seq 1246 từ ket_cuc thành su_kien.",
+  "seq": 1246,
+  "quote": "quyết đoán mang người của Linh Tộc rút lui",
+  "ly_do": "Mốc ket_cuc 1246 chỉ là Linh tộc rút quân, không phải kết cục của Thiên Anh.",
+  "conf": "high"
+ },
+ {
+  "id": "c00536",
+  "name": "Bạch quỷ",
+  "action": "giu",
+  "seq": 1429,
+  "quote": "nàng đã bị tổn thương một cánh tay",
+  "ly_do": "Mốc 1419-1431 khớp Bạch Quỷ; c00534 nay chỉ còn mention 1452 (Bạch Ảnh) nên không còn lẫn.",
+  "conf": "med"
+ },
+ {
+  "id": "c00538",
+  "name": "La Hầu",
+  "action": "sua",
+  "sua": "Tách/bỏ mốc \"thân thể thành Minh Hà chi địa\" khỏi cá thể ở 2387, hoặc chuyển sang ghi chú loài (x00177).",
+  "seq": 1456,
+  "quote": "Minh Hà chi địa có đến chín phần mười là do thân thể La Hầu biến thành",
+  "ly_do": "La Hầu mà thân thể hóa Minh Hà chi địa (suy đoán của Hàn Lập) khó là cá thể vừa đấu Bách Đầu Trùng ở ch.2387.",
+  "conf": "low"
+ },
+ {
+  "id": "c00562",
+  "name": "Cốc Vân",
+  "action": "giu",
+  "seq": 1692,
+  "quote": "mơ hồ có thần niệm của tu sĩ cấp Luyện Hư đang dao động",
+  "ly_do": "Văn bản tả động phủ của khách có thần niệm Luyện Hư, chưa thấy căn cứ hint cảnh giới sai.",
+  "conf": "low"
+ }
+]

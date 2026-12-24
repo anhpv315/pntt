@@ -1,0 +1,283 @@
+[
+ {
+  "id": "c00476",
+  "name": "Đại hán Nguyên Anh kỳ",
+  "action": "giu",
+  "ly_do": "Một đại hán vô danh trong nhóm năm tán tu Nguyên Anh, vai trò phụ, không lộ tên.",
+  "conf": "med"
+ },
+ {
+  "id": "c01742",
+  "name": "Liễu phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được Kiền lão ma nhắc một lần; có thể là cung chủ họ Liễu (c00487) nhưng văn bản không nói rõ.",
+  "conf": "med"
+ },
+ {
+  "id": "c00477",
+  "name": "lão giả họ Phú",
+  "action": "gop",
+  "keep": "c00469",
+  "seq": 968,
+  "quote": "Phú huynh là Cửu U tông chấp pháp trưởng lão",
+  "ly_do": "Cùng một Phú lão của Cửu U tông đã giao dịch và hẹn Hàn Lập (905-940), chết ở seq 989; các id c00208, c01666, c01693, c01738, c01771, c01812 cũng nên soát gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00210",
+  "name": "thanh niên họ Từ",
+  "action": "gop",
+  "keep": "c00140",
+  "seq": 972,
+  "quote": "chính là vị đại tiên sư họ Từ của Thiên Lan thảo nguyên",
+  "ly_do": "Đại tiên sư họ Từ của Thiên Lan, trùng trang Từ tiên sư.",
+  "conf": "high"
+ },
+ {
+  "id": "c01750",
+  "name": "Mộc phu nhân",
+  "action": "gop",
+  "keep": "c00162",
+  "seq": 972,
+  "quote": "Vị “Mộc phu nhân” của Hóa Tiên tông này có một truyền thuyết hãi nhân",
+  "ly_do": "Cùng Mộc phu nhân của Hóa Tiên tông đã có trang.",
+  "conf": "high"
+ },
+ {
+  "id": "c00478",
+  "name": "Diệp gia lão giả",
+  "action": "mo_trang",
+  "ten": "Trưởng lão Diệp gia (ngọc xích trắng)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 976,
+   "ghi_chu": "bị cổ ma giết, Nguyên Anh bị ma diễm thiêu"
+  },
+  "seq": 976,
+  "quote": "đại đầu quái nhân mặt không chút thay đổi nhìn Nguyên Anh của Diệp gia lão giả đang đau khổ giãy dụa trong ma diễm",
+  "ly_do": "Tu sĩ Diệp gia xác định, gọi Thất thúc, chiến đấu và bị cổ ma giết ở hai chương liền.",
+  "conf": "med"
+ },
+ {
+  "id": "c01766",
+  "name": "nữ tử tú lệ Hóa Tiên tông",
+  "action": "mo_trang",
+  "ten": "Sư muội của Mộc phu nhân (Hóa Tiên tông)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 972,
+  "quote": "“Sư muội, phóng xuất linh toa đi!”",
+  "ly_do": "Nữ tu Nguyên Anh sơ kỳ, sư muội Mộc phu nhân, hành động nhiều cảnh; c01796 (nếu ai soát) cũng là người này.",
+  "conf": "high"
+ },
+ {
+  "id": "c00480",
+  "name": "nữ tử tú lệ (sư muội Mộc phu nhân)",
+  "action": "gop",
+  "keep": "c01766",
+  "seq": 993,
+  "quote": "“Sư muội yên tâm, nơi này cũng không phải là địa phương phong ấn Ma vật kia",
+  "ly_do": "Cùng người sư muội đi với Mộc phu nhân.",
+  "conf": "high"
+ },
+ {
+  "id": "c00483",
+  "name": "lão giả họ La",
+  "action": "giu",
+  "ly_do": "Chỉ xuất hiện một cảnh ở khe nứt (993-994), không có tên riêng.",
+  "conf": "high"
+ },
+ {
+  "id": "c01774",
+  "name": "Vũ đạo hữu",
+  "action": "giu",
+  "ly_do": "Chỉ một cảnh ở khe nứt (993-994), nói vài câu rồi bỏ đi.",
+  "conf": "med"
+ },
+ {
+  "id": "c00485",
+  "name": "Mộc phu nhân",
+  "action": "gop",
+  "keep": "c00162",
+  "seq": 1015,
+  "quote": "vị Mộc phu nhân kia bởi vì việc khu xử Kim Toa nên cùng sư muội dây dưa không dứt",
+  "ly_do": "Cùng Mộc phu nhân Hóa Tiên tông; lưu ý mốc seq 1015 thân thể bị chém, Nguyên Anh bị ma khí bắt.",
+  "conf": "high"
+ },
+ {
+  "id": "c00488",
+  "name": "Hôi Phát lão giả",
+  "action": "mo_trang",
+  "ten": "Diệp trưởng lão (giám sát Tiểu Cực Cung)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1073,
+  "quote": "Nam đó là tên giám sát trưởng lão mà ngày đó đã gặp qua một lần ở Tiểu Cực Cung",
+  "ly_do": "Giám sát trưởng lão họ Diệp, xuất hiện nhiều cảnh (1047-1073); c01833 cũng là người này.",
+  "conf": "high"
+ },
+ {
+  "id": "c00490",
+  "name": "cung chủ Tiểu Cực Cung",
+  "action": "gop",
+  "keep": "c00487",
+  "seq": 1071,
+  "quote": "cung chủ của quý cung không phải cũng là một hậu kỳ đại tu sĩ sao, ngay cả nàng cũng vô pháp ứng phó",
+  "ly_do": "Cùng cung chủ Tiểu Cực Cung đã có trang.",
+  "conf": "high"
+ },
+ {
+  "id": "c01868",
+  "name": "hai lão giả tóc trắng",
+  "action": "giu",
+  "ly_do": "Gộp hai người vô danh.",
+  "conf": "high"
+ },
+ {
+  "id": "c01930",
+  "name": "Mạnh sư đệ",
+  "action": "mo_trang",
+  "ten": "Mạnh sư đệ (Quỷ Linh Môn, phản sang Ma Diễm Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1125,
+  "quote": "Đại hán họ Mạnh vừa thấy rõ ràng khuôn mặt của thanh niên kia",
+  "ly_do": "Giết đồng môn, cấu kết Ma Diễm Môn, bị Hàn Lập sưu hồn; vai trò rõ qua 1124-1126.",
+  "conf": "high"
+ },
+ {
+  "id": "c01939",
+  "name": "Hoàng Dược Chân Nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được đệ tử nhắc tên một lần, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c01975",
+  "name": "hoàng bào đại hán họ Yến",
+  "action": "mo_trang",
+  "ten": "Đường thúc họ Yến của Yến Như Yên (Quỷ Linh Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1153,
+  "quote": "Tại hạ cũng ho Yến, là một vị đường thúc của Yên nhi.",
+  "ly_do": "Trưởng lão Nguyên Anh Quỷ Linh Môn, thương lượng với Hàn Lập và bàn diệt Vương gia (1153-1154).",
+  "conf": "high"
+ },
+ {
+  "id": "c00494",
+  "name": "Long lão giả",
+  "action": "mo_trang",
+  "ten": "Long lão giả (Kim Liên Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1160,
+  "quote": "Long lão giả dù hơi do dự nhưng vẫn chưa dừng xe lại",
+  "ly_do": "Tu sĩ Nguyên Anh giữ mắt trận, đấu Hàn Lập rồi tháo chạy (1160-1163).",
+  "conf": "high"
+ },
+ {
+  "id": "c00495",
+  "name": "Triệu lão giả",
+  "action": "mo_trang",
+  "ten": "Triệu trưởng lão (Tinh Cung)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1160,
+  "quote": "vị Triệu Lão giả. Sau hơn trăm năm không gặp",
+  "ly_do": "Trưởng lão Tinh Cung quen cũ Hàn Lập, có nhiều cảnh (1160-1163).",
+  "conf": "high"
+ },
+ {
+  "id": "c01982",
+  "name": "Mã trưởng lão",
+  "action": "mo_trang",
+  "ten": "Mã trưởng lão (Tinh Cung)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1160,
+  "quote": "Rõ ràng vị Mã trưởng lão đối với vị tân nhậm Tinh Cung chi chủ",
+  "ly_do": "Trưởng lão Tinh Cung (tử bào đại hán), nói và chiến đấu ở nhiều cảnh.",
+  "conf": "high"
+ },
+ {
+  "id": "c01994",
+  "name": "Ôn phu nhân",
+  "action": "mo_trang",
+  "ten": "Ôn phu nhân (đạo lữ Lục Đạo Cực Thánh)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": {
+   "seq": 1162,
+   "ghi_chu": "tự tán Nguyên Anh"
+  },
+  "seq": 1162,
+  "quote": "Không cùng hắn nói thêm cái gì, liền tự hành tán Nguyên Anh.",
+  "ly_do": "Nữ tu từng gặp Hàn Lập ở Hư Thiên Điện, có cảnh riêng; nên gộp thêm c01061, c01074.",
+  "conf": "high"
+ },
+ {
+  "id": "c00500",
+  "name": "lam bào nho sinh",
+  "action": "giu",
+  "ly_do": "Khách dự tiệc Ma cung, chỉ một chuỗi cảnh, không lộ tên.",
+  "conf": "med"
+ },
+ {
+  "id": "c02040",
+  "name": "Hà phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được nhắc đến, không xuất hiện.",
+  "conf": "med"
+ },
+ {
+  "id": "c02045",
+  "name": "Phương phu nhân",
+  "action": "mo_trang",
+  "ten": "Phương phu nhân (Thiên Đông Thương Hành)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 1215,
+  "quote": "hiện tại tất cả do Phương phu nhân này chủ trì",
+  "ly_do": "Chủ thương hành, mẹ Phan Thanh, hành động ở nhiều chương (1215-1228).",
+  "conf": "high"
+ },
+ {
+  "id": "c02047",
+  "name": "Hoàng đại sư",
+  "action": "giu",
+  "ly_do": "Người kiểm xa đội một cảnh ở cổng thành.",
+  "conf": "high"
+ },
+ {
+  "id": "c02056",
+  "name": "Nữ tử xinh đẹp Kim Ngọc Tông",
+  "action": "giu",
+  "ly_do": "Nữ tu phụ vô danh.",
+  "conf": "med"
+ },
+ {
+  "id": "c02077",
+  "name": "Triệu thành chủ",
+  "action": "mo_trang",
+  "ten": "Triệu thành chủ (An Viễn Thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1225,
+   "ghi_chu": "bị thiếu phụ Hắc Phượng Tộc sưu hồn chết, thi thể bị biến thành phân thân"
+  },
+  "seq": 1224,
+  "quote": "Triệu thành chủ một thân tu luyện thể thuật cơ hồ không thua gì một tu sĩ Trúc Cơ hậu kỳ",
+  "ly_do": "Thành chủ, ông của Đại Nhi, nhiều cảnh và có kết cục.",
+  "conf": "high"
+ },
+ {
+  "id": "c02076",
+  "name": "Phương phu nhân",
+  "action": "gop",
+  "keep": "c02045",
+  "seq": 1224,
+  "quote": "Vị Phương phu nhân mỹ lệ kia đang ngồi ở ghế chủ tọa",
+  "ly_do": "Cùng Phương phu nhân chủ Thiên Đông Thương Hành.",
+  "conf": "high"
+ }
+]

@@ -1,0 +1,856 @@
+[
+ {
+  "id": "c00387",
+  "name": "Tam phu nhân",
+  "names": [
+   "Tam phu nhân",
+   "Tam di nương"
+  ],
+  "mentions": [
+   [
+    275,
+    "Tam phu nhân"
+   ],
+   [
+    279,
+    "Tam phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    275,
+    "vợ thứ ba của Tần Ngôn, quản việc nhà khi ông đi vắng",
+    "[\"phụ nhân ở phòng khách\"]"
+   ],
+   [
+    279,
+    "Phu nhân của Tần Ngôn (chỉ được nhắc đến)",
+    "[\"vợ Tần Ngôn\"]"
+   ]
+  ],
+  "relations": [
+   "Tam phu nhân | khác | Tần Ngôn | 276"
+  ]
+ },
+ {
+  "id": "c00956",
+  "name": "Tam phu nhân",
+  "names": [
+   "Tam phu nhân"
+  ],
+  "mentions": [
+   [
+    298,
+    "Tam phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    298,
+    "Vợ được Tần Ngôn sủng ái nhất, ghen với Hàn Lập.",
+    "[\"thiếp được sủng ái của Tần Ngôn\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00393",
+  "name": "Ngũ muội",
+  "names": [
+   "Ngũ muội",
+   "Ngũ nha đầu",
+   "nữ tử trẻ tuổi"
+  ],
+  "mentions": [
+   [
+    300,
+    "Ngũ muội"
+   ],
+   [
+    307,
+    "Ngũ muội"
+   ]
+  ],
+  "profiles": [
+   [
+    300,
+    "Em kết nghĩa út của Mông Sơn ngũ hữu, tu sĩ Luyện khí kỳ, nội ứng Hắc Sát giáo từ hai năm trước; chết vì cấm chế của Hàn Lập.",
+    "[\"nghĩa muội Mông Sơn ngũ hữu\", \"ngoại vi đệ tử Hắc Sát giáo\", \"được Tứ đệ yêu mến\"]"
+   ],
+   [
+    307,
+    "Em thứ năm của Mông Sơn tứ hữu, được ngầm hiểu đã lún sâu vào Hắc Sát giáo.",
+    "[\"liên quan Hắc Sát giáo\"]"
+   ]
+  ],
+  "relations": [
+   "Ngũ muội | đồng minh | Hắc Sát giáo | 300",
+   "Ngũ muội | huynh đệ | Mông Sơn ngũ hữu | 300"
+  ]
+ },
+ {
+  "id": "c00394",
+  "name": "lão giả mặt đen",
+  "names": [
+   "Lão giả mặt đen",
+   "lão giả mặt đen",
+   "Đại ca",
+   "đại ca của cả hội",
+   "Lão Đại Mông Sơn tứ hữu"
+  ],
+  "mentions": [
+   [
+    300,
+    "lão giả mặt đen"
+   ],
+   [
+    307,
+    "Lão giả mặt đen"
+   ]
+  ],
+  "profiles": [
+   [
+    300,
+    "Đại ca của Mông Sơn ngũ hữu, tu sĩ Luyện khí kỳ, đi theo Hàn Lập.",
+    "[\"đại ca Mông Sơn ngũ hữu\", \"mặt đen\"]"
+   ],
+   [
+    307,
+    "Tán tu Luyện Khí kỳ, thủ lĩnh Mông Sơn tứ hữu, kính trọng Hàn Lập.",
+    "[\"Mông Sơn tứ hữu\", \"tán tu Luyện Khí\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00396",
+  "name": "Tiểu vương gia",
+  "names": [
+   "Tiểu Vương gia",
+   "Tiểu vương gia",
+   "tiểu vương tử",
+   "thanh niên áo xanh nhạt",
+   "Thiếu chủ"
+  ],
+  "mentions": [
+   [
+    301,
+    "Tiểu vương gia"
+   ],
+   [
+    308,
+    "Tiểu Vương gia"
+   ]
+  ],
+  "profiles": [
+   [
+    301,
+    "Tiểu vương gia Hinh Vương phủ, hạch tâm đệ tử Hắc Sát giáo, Luyện khí tầng 11, ký danh đệ tử duy nhất của Hắc Sát giáo chủ; bị Hàn Lập bắt và giết.",
+    "[\"Hinh Vương phủ\", \"bộ đồ đỏ máu bịt mặt\", \"ký danh đệ tử của giáo chủ\"]"
+   ],
+   [
+    308,
+    "Ký danh đệ tử giáo chủ, bị Hàn Lập bắt, là nguồn tin của Hàn Lập.",
+    "[\"tù binh của Hàn Lập\"]"
+   ]
+  ],
+  "relations": [
+   "Tiểu vương gia | thành viên | Hắc Sát giáo | 301",
+   "Tiểu vương gia | đệ tử | Hắc Sát giáo chủ | 306",
+   "Giáo chủ Hắc Sát giáo | sư phụ | Tiểu Vương gia | 308"
+  ]
+ },
+ {
+  "id": "c00397",
+  "name": "hoàng đế Việt quốc",
+  "names": [
+   "Hoàng đế Việt Quốc",
+   "hoàng đế Việt quốc",
+   "đương kim hoàng đế"
+  ],
+  "mentions": [
+   [
+    306,
+    "hoàng đế Việt quốc"
+   ],
+   [
+    313,
+    "Hoàng đế Việt Quốc"
+   ]
+  ],
+  "profiles": [
+   [
+    306,
+    "Hoàng đế phàm nhân, bị Hắc Sát giáo chủ thao túng (chỉ được nhắc đến).",
+    "[\"hoàng đế phàm nhân\"]"
+   ],
+   [
+    313,
+    "Bị Hắc Sát giáo khống chế (chỉ được nhắc đến).",
+    "[\"bị giam trong tẩm cung\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00994",
+  "name": "Lam phu nhân",
+  "names": [
+   "Lam phu nhân",
+   "phụ nhân trung niên",
+   "phu nhân"
+  ],
+  "mentions": [
+   [
+    349,
+    "Lam phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    349,
+    "Chưởng quầy tầng năm Tinh Trần các, Trúc Cơ hậu kỳ, thần thức mạnh, thân thiết với Tú nhi.",
+    "[\"Trúc Cơ hậu kỳ\", \"tầng năm Tinh Trần các\", \"khoảng bốn mươi tuổi\"]"
+   ]
+  ],
+  "relations": [
+   "Lam phu nhân | khác | Tú nhi | 351"
+  ]
+ },
+ {
+  "id": "c00403",
+  "name": "Điền công tử",
+  "names": [
+   "Điền công tử",
+   "nam tử diễm lệ",
+   "nam tử yêu dị",
+   "nam tử họ Điền"
+  ],
+  "mentions": [
+   [
+    355,
+    "Điền công tử"
+   ],
+   [
+    356,
+    "Điền công tử"
+   ]
+  ],
+  "profiles": [
+   [
+    355,
+    "Nam tử diễm lệ như con gái của Hợp Hoan tông, từng thấy ở Yến Linh bảo, muốn hút nguyên âm để đột phá Trúc Cơ hậu kỳ.",
+    "[\"nam diễm lệ Hợp Hoan tông\", \"từng gặp ở Yến Linh bảo\", \"hào quang phấn hồng\"]"
+   ],
+   [
+    356,
+    "Thiếu chủ ma đạo của Hợp Hoan tông, dùng sáo ngọc phóng khổng tước hồng, sư huynh của Đổng Huyên Nhi.",
+    "[\"họ Điền\", \"sáo ngọc\", \"gọi Đổng Huyên Nhi là sư muội\"]"
+   ]
+  ],
+  "relations": [
+   "Điền công tử | thành viên | Hợp Hoan phái | 355",
+   "Điền công tử | thành viên | Hợp Hoan tông | 356",
+   "Vương Thiền | đồng minh | Điền công tử | 355"
+  ]
+ },
+ {
+  "id": "c01011",
+  "name": "Mộc Long chân nhân",
+  "names": [
+   "Mộc Long chân nhân",
+   "Mộc đảo chủ"
+  ],
+  "mentions": [
+   [
+    366,
+    "Mộc Long chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    366,
+    "Đảo chủ Khôi Tinh Đảo, Kết Đan trung kỳ, tu luyện ở Thiên Trụ Phong (chỉ được nhắc đến)",
+    "[\"đảo chủ\", \"Thiên Trụ Phong\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01012",
+  "name": "Viên Quân chân nhân",
+  "names": [
+   "Viên Quân chân nhân"
+  ],
+  "mentions": [
+   [
+    366,
+    "Viên Quân chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    366,
+    "Phó đảo chủ Kết Đan sơ kỳ, đạo lữ với Khản Cầm chân nhân (chỉ được nhắc đến)",
+    "[\"phó đảo chủ\", \"ở Thiên Môn Phong hoặc Thiên Tiêu Phong\"]"
+   ]
+  ],
+  "relations": [
+   "Viên Quân chân nhân | đạo lữ | Khản Cầm chân nhân | 366"
+  ]
+ },
+ {
+  "id": "c01013",
+  "name": "Khản Cầm chân nhân",
+  "names": [
+   "Khản Cầm chân nhân"
+  ],
+  "mentions": [
+   [
+    366,
+    "Khản Cầm chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    366,
+    "Phó đảo chủ Kết Đan sơ kỳ, đạo lữ với Viên Quân chân nhân (chỉ được nhắc đến)",
+    "[\"phó đảo chủ\"]"
+   ]
+  ],
+  "relations": [
+   "Viên Quân chân nhân | đạo lữ | Khản Cầm chân nhân | 366"
+  ]
+ },
+ {
+  "id": "c00265",
+  "name": "Miêu trưởng lão",
+  "names": [
+   "Miêu trưởng lão"
+  ],
+  "mentions": [
+   [
+    373,
+    "Miêu trưởng lão"
+   ],
+   [
+    375,
+    "Miêu trưởng lão"
+   ],
+   [
+    382,
+    "Miêu trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    373,
+    "Trưởng lão Kết đan kỳ của Lục Liên Điện",
+    "[\"Lục Liên Điện\", \"độn quang vàng\"]"
+   ],
+   [
+    375,
+    "Trưởng lão Kết Đan kỳ Lục Liên Điện, dùng Kiền Thiên Qua",
+    "[\"đi cặp với Cổ trưởng lão\", \"gọi chung là Miêu Cổ\"]"
+   ],
+   [
+    382,
+    "(chỉ được nhắc đến) Làm chứng Hàn Lập giết người.",
+    "[\"trưởng lão Lục Liên Điện\"]"
+   ]
+  ],
+  "relations": [
+   "Miêu trưởng lão | thành viên | Lục Liên Điện | 375"
+  ]
+ },
+ {
+  "id": "c00409",
+  "name": "Cổ trưởng lão",
+  "names": [
+   "Cổ trưởng lão",
+   "Cổ huynh",
+   "Cố trưởng lão"
+  ],
+  "mentions": [
+   [
+    373,
+    "Cổ trưởng lão"
+   ],
+   [
+    375,
+    "Cổ trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    373,
+    "Trưởng lão Kết đan kỳ dẫn dụ yêu thú, dùng Hỗn Nguyên Bát",
+    "[\"hoàng quang\"]"
+   ],
+   [
+    375,
+    "Trưởng lão Kết Đan sơ kỳ Lục Liên Điện, bị Hàn Lập giết",
+    "[\"dùng Hỗn Nguyên Bát\", \"có lệnh bài đầu quỷ\"]"
+   ]
+  ],
+  "relations": [
+   "Cổ trưởng lão | thành viên | Lục Liên Điện | 375"
+  ]
+ },
+ {
+  "id": "c00266",
+  "name": "Triệu trưởng lão",
+  "names": [
+   "Triệu trưởng lão",
+   "lão giả áo xám"
+  ],
+  "mentions": [
+   [
+    393,
+    "Triệu trưởng lão"
+   ],
+   [
+    396,
+    "Triệu trưởng lão"
+   ],
+   [
+    402,
+    "Triệu trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    393,
+    "Tu sĩ Kết đan sơ kỳ của Diệu Âm môn, từng bị trọng thương khi che chở Phạm phu nhân.",
+    "[\"pha Băng vân linh trà\", \"tình nhân của Phạm phu nhân\"]"
+   ],
+   [
+    396,
+    "Trưởng lão Kết đan kỳ đi theo Phạm phu nhân, thực ra bị Cực Âm đảo khống chế và phản bội",
+    "[\"trưởng lão thân cận Phạm phu nhân\", \"ra tay trước gây hỗn loạn\"]"
+   ],
+   [
+    402,
+    "Trưởng lão Diệu Âm Môn đã phản bội, theo Cực Âm tổ sư.",
+    "[\"phản bội Diệu Âm Môn cùng Mạnh trưởng lão\"]"
+   ]
+  ],
+  "relations": [
+   "Triệu trưởng lão | thành viên | Diệu Âm môn | 394",
+   "Triệu trưởng lão | khác | Phạm Tĩnh Mai | 394",
+   "Triệu trưởng lão | đồng minh | Cực Âm tổ sư | 402"
+  ]
+ },
+ {
+  "id": "c00414",
+  "name": "tu sĩ họ Giản",
+  "names": [
+   "tu sĩ họ Giản",
+   "Giản đạo hữu",
+   "Giản huynh"
+  ],
+  "mentions": [
+   [
+    409,
+    "tu sĩ họ Giản"
+   ],
+   [
+    416,
+    "tu sĩ họ Giản"
+   ]
+  ],
+  "profiles": [
+   [
+    409,
+    "Tu sĩ Kết Đan trung kỳ, dùng phi xoa và ba Hắc Kỳ (cổ bảo); có thần thông đối phó quỷ ma.",
+    "[\"Kết Đan trung kỳ\", \"ba cờ đen\"]"
+   ],
+   [
+    416,
+    "Tu sĩ trong nhóm, hái Thất Hà Liên rồi chết; thi thể sau bị lợi dụng đánh lén.",
+    "[\"dùng Cự Lực thuật phù\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01049",
+  "name": "Thạch chân nhân",
+  "names": [
+   "Thạch chân nhân",
+   "gia phụ"
+  ],
+  "mentions": [
+   [
+    409,
+    "Thạch chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    409,
+    "Cha Thạch Điệp, từng có ân với Kim Thanh (chỉ được nhắc đến).",
+    "[\"Hồng Nguyệt đảo\"]"
+   ]
+  ],
+  "relations": [
+   "Thạch chân nhân | cha mẹ | Thạch Điệp | 409"
+  ]
+ },
+ {
+  "id": "c01061",
+  "name": "Ôn phu nhân",
+  "names": [
+   "Ôn phu nhân",
+   "mỹ phụ họ Ôn",
+   "Bạch Bích sơn Ôn phu nhân"
+  ],
+  "mentions": [
+   [
+    424,
+    "Ôn phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    424,
+    "Tu sĩ Nguyên Anh sơ kỳ, vợ Lục Đạo cực thánh, dùng Loan Phượng kiếm quyết, không vào nội điện",
+    "[\"phu quân Lục Đạo cực thánh\"]"
+   ]
+  ],
+  "relations": [
+   "Ôn phu nhân | đạo lữ | Lục Đạo cực thánh | 427"
+  ]
+ },
+ {
+  "id": "c01073",
+  "name": "Lý huynh",
+  "names": [
+   "nam tử áo xanh bên Tử Linh",
+   "Lý huynh",
+   "tu sĩ trẻ cùng Tử Linh"
+  ],
+  "mentions": [
+   [
+    424,
+    "nam tử áo xanh bên Tử Linh"
+   ],
+   [
+    433,
+    "Lý huynh"
+   ]
+  ],
+  "profiles": [
+   [
+    424,
+    "Đứng cùng Tử Linh Tiên Tử trên một cột ngọc, nhìn Hàn Lập với ánh lạnh",
+    ""
+   ],
+   [
+    433,
+    "Tu sĩ trẻ đi cùng Tử Linh tiên tử lúc đầu, lo lắng tìm nàng.",
+    "[\"theo đuổi Tử Linh\"]"
+   ]
+  ],
+  "relations": [
+   "Lý huynh | khác | Tử Linh tiên tử | 433"
+  ]
+ },
+ {
+  "id": "c01068",
+  "name": "người áo đen",
+  "names": [
+   "hắc bào nhân",
+   "người áo đen",
+   "hắc y nhân",
+   "tu sĩ ma đạo"
+  ],
+  "mentions": [
+   [
+    428,
+    "hắc bào nhân"
+   ],
+   [
+    429,
+    "người áo đen"
+   ]
+  ],
+  "profiles": [
+   [
+    428,
+    "Có vẻ tu ma công, cùng đợt truyền tống với Hàn Lập",
+    ""
+   ],
+   [
+    429,
+    "Tu sĩ ma đạo sở hữu Đề Hồn thú, phi chuỳ đỏ, gương đồng cổ",
+    "[\"có Đề Hồn thú\", \"phi chuỳ đỏ ma hoả chùy\"]"
+   ]
+  ],
+  "relations": [
+   "người áo đen | chủ sở hữu | Đề Hồn | 429"
+  ]
+ },
+ {
+  "id": "c01069",
+  "name": "Ngọc chân nhân",
+  "names": [
+   "Ngọc chân nhân"
+  ],
+  "mentions": [
+   [
+    429,
+    "Ngọc chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    429,
+    "Tu sĩ Kết đan sơ kỳ sắp trung kỳ, dị linh căn băng, đã chết ở Hư Thiên Điện lần trước, hài cốt được Hàn Lập chôn",
+    "[\"mặc Ích Hỏa Bảo Y\", \"tu băng hệ\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00415",
+  "name": "hai bạch y trưởng lão Tinh Cung",
+  "names": [
+   "hai bạch y trưởng lão Tinh Cung",
+   "hai lão gia hỏa của Tinh Cung",
+   "hai Trưởng lão của Tinh Cung"
+  ],
+  "mentions": [
+   [
+    432,
+    "hai bạch y trưởng lão Tinh Cung"
+   ],
+   [
+    442,
+    "hai bạch y trưởng lão Tinh Cung"
+   ]
+  ],
+  "profiles": [
+   [
+    432,
+    "Giải thích luật cửa ải của Hư Thiên điện.",
+    "[\"Tinh Cung\"]"
+   ],
+   [
+    442,
+    "Hai tu sĩ Nguyên Anh Tinh Cung, bảo đảm cho Hàn Lập theo lời Ô Sửu.",
+    "[\"bạch y\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01074",
+  "name": "Ôn phu nhân",
+  "names": [
+   "Ôn phu nhân",
+   "mỹ phụ"
+  ],
+  "mentions": [
+   [
+    435,
+    "Ôn phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    435,
+    "Tu sĩ Nguyên Anh, đi riêng hái linh dược bằng ngân quang.",
+    "[\"không tham gia tranh chấp chính tà\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01107",
+  "name": "Triệu hộ pháp",
+  "names": [
+   "tu sĩ mặt vàng",
+   "sư huynh của Lăng",
+   "Triệu hộ pháp"
+  ],
+  "mentions": [
+   [
+    492,
+    "tu sĩ mặt vàng"
+   ],
+   [
+    493,
+    "Triệu hộ pháp"
+   ]
+  ],
+  "profiles": [
+   [
+    492,
+    "Kết Đan sơ kỳ, sư huynh Lăng Ngọc Linh, si mê Lăng, dẫn đội Trúc Cơ.",
+    ""
+   ],
+   [
+    493,
+    "Tu sĩ Tinh Cung dẫn đội tuần tra ngoài Thiên Tinh thành, kiểm tra thân phận Hàn Lập.",
+    "[\"dẫn đội bốn người\", \"gọi Lăng là sư đệ\"]"
+   ]
+  ],
+  "relations": [
+   "tu sĩ mặt vàng | khác | Lăng Ngọc Linh | 492"
+  ]
+ },
+ {
+  "id": "c00417",
+  "name": "trung niên mặt đen",
+  "names": [
+   "trung niên mặt đen"
+  ],
+  "mentions": [
+   [
+    494,
+    "trung niên mặt đen"
+   ],
+   [
+    499,
+    "trung niên mặt đen"
+   ]
+  ],
+  "profiles": [
+   [
+    494,
+    "Tán tu Trúc Cơ trung kỳ trong nhóm bảy người.",
+    "[\"nhóm Dịch Kính\"]"
+   ],
+   [
+    499,
+    "Tu sĩ trong nhóm đại hán cẩm y",
+    "[\"nhóm đại hán cẩm y\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00418",
+  "name": "Lưu phu nhân",
+  "names": [
+   "Lưu phu nhân",
+   "trung niên phụ nhân",
+   "phụ nhân họ Lưu"
+  ],
+  "mentions": [
+   [
+    495,
+    "Lưu phu nhân"
+   ],
+   [
+    499,
+    "Lưu phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    495,
+    "Nữ tu trong nhóm bảy người, nguyện ý trả linh thạch.",
+    "[\"nhóm Dịch Kính\"]"
+   ],
+   [
+    499,
+    "Nữ tu trong nhóm đại hán cẩm y, giữ ngọc giản tư liệu Kỳ Uyên Đảo",
+    "[\"nhóm đại hán cẩm y\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01118",
+  "name": "Minh phu nhân",
+  "names": [
+   "Minh phu nhân",
+   "Minh phụ nhân"
+  ],
+  "mentions": [
+   [
+    499,
+    "Minh phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    499,
+    "Nữ tu Trúc Cơ trung kỳ tu mị thuật, phụ trách đón khách ở Minh Châu hiên",
+    "[\"Minh Châu hiên\", \"mị thuật\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01127",
+  "name": "Tuyên đạo hữu",
+  "names": [
+   "Tuyên đạo hữu",
+   "hán tử hung ác",
+   "đại hán họ Tuyên"
+  ],
+  "mentions": [
+   [
+    510,
+    "Tuyên đạo hữu"
+   ],
+   [
+    512,
+    "đại hán họ Tuyên"
+   ]
+  ],
+  "profiles": [
+   [
+    510,
+    "Tu sĩ Kết Đan sơ kỳ đi cùng Thu lão giả.",
+    "[\"Kết Đan sơ kỳ\", \"biết chuyện Truyền tống phù\"]"
+   ],
+   [
+    512,
+    "Một trong ba tu sĩ gặp Hàn Lập",
+    "[\"đồng bạn của lão giả mặt khô gầy\"]"
+   ]
+  ],
+  "relations": [
+   "Thu lão giả | đồng minh | Tuyên đạo hữu | 510"
+  ]
+ },
+ {
+  "id": "c00420",
+  "name": "Phạm phu nhân",
+  "names": [
+   "Phạm phu nhân",
+   "Phạm tả sứ",
+   "Phạm sư bá",
+   "Phạm môn chủ"
+  ],
+  "mentions": [
+   [
+    522,
+    "Phạm phu nhân"
+   ],
+   [
+    526,
+    "Phạm phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    522,
+    "Tu sĩ Trúc Cơ hậu kỳ, tả sứ Diệu Âm Môn, thân cận Vân Thiên Khiếu.",
+    "[\"tả sứ Diệu Âm Môn\", \"Hàn Lập từng gặp\"]"
+   ],
+   [
+    526,
+    "Chiếm quyền chưởng môn Diệu Âm môn, câu kết ma đạo, dẫn đệ tử đến Ngoại Tinh Hải.",
+    "[\"tả sứ cũ của Diệu Âm môn\", \"từng mời Hàn Lập ở bí thị\"]"
+   ]
+  ],
+  "relations": [
+   "Phạm phu nhân | thành viên | Diệu Âm Môn | 522"
+  ]
+ }
+]

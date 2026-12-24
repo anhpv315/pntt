@@ -1,0 +1,295 @@
+[
+ {
+  "id": "c00451",
+  "name": "Phòng tông chủ",
+  "action": "mo_trang",
+  "ten": "Phòng tông chủ (Âm La Tông)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 737,
+  "quote": "Tốt xấu gì Âm La Tông các ngươi cũng là một trong mười đại Ma Tông của Đại Tấn",
+  "ly_do": "Tông chủ Âm La Tông, hành động ở nhiều cảnh (737, 739, 747); mô tả \"tông chủ Thiên Sát Tông\" ở 739 cần sửa.",
+  "conf": "high"
+ },
+ {
+  "id": "c01408",
+  "name": "Chúc thần sư",
+  "action": "gop",
+  "keep": "c00452",
+  "seq": 737,
+  "quote": "Chúc thần sư xin cứ yên tâm",
+  "ly_do": "Lão giả khô gầy được gọi Chúc thần sư, tự xưng Chúc mỗ.",
+  "conf": "high"
+ },
+ {
+  "id": "c01409",
+  "name": "Tất thần sư",
+  "action": "giu",
+  "ly_do": "Pháp sĩ phụ \"gã lùn họ Tất\", chỉ góp mặt thoáng ở 737 và 739.",
+  "conf": "med"
+ },
+ {
+  "id": "c01413",
+  "name": "Phượng phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ xuất hiện một cảnh (738) với một câu đối đáp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00452",
+  "name": "khô gầy lão giả",
+  "action": "mo_trang",
+  "ten": "Chúc thần sư (Mộ Lan)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 739,
+  "quote": "Chúc mỗ đã sớm nghe nói Thiên Sát Chân Ma Công của tông chủ",
+  "ly_do": "Một trong ba thần sư Mộ Lan, chỉ huy phe pháp sĩ ở nhiều cảnh.",
+  "conf": "high"
+ },
+ {
+  "id": "c01420",
+  "name": "Lục phu nhân",
+  "action": "mo_trang",
+  "ten": "Lục phu nhân (Âm La Tông)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": {
+   "seq": 744,
+   "ghi_chu": "bị Hàn Lập diệt cả nhục thân lẫn Nguyên Anh"
+  },
+  "seq": 744,
+  "quote": "Ta là bạn lữ của Tấn quốc ma đạo Âm La Tông tông chủ",
+  "ly_do": "Nữ tu hắc bào dùng cự thú, giao đấu với Hàn Lập và bị diệt, gây thù cho Âm La Tông (739-747).",
+  "conf": "high"
+ },
+ {
+  "id": "c00453",
+  "name": "Âm La Tông tông chủ",
+  "action": "gop",
+  "keep": "c00451",
+  "seq": 737,
+  "quote": "Phòng tông chủ tốt hơn là không nên coi thường",
+  "ly_do": "Cùng là tông chủ Âm La Tông đi theo Mộ Lan; 747 xưng \"Bổn tông chủ\" và đòi trả thù cho phu nhân.",
+  "conf": "high"
+ },
+ {
+  "id": "c00454",
+  "name": "nam tu áo lam",
+  "action": "giu",
+  "ly_do": "Nhị đệ vô danh trong nhóm ba tán tu, chỉ là người qua đường.",
+  "conf": "med"
+ },
+ {
+  "id": "c00455",
+  "name": "Mộ Lan pháp sĩ",
+  "action": "giu",
+  "ly_do": "Gọi chung pháp sĩ/thần sư Mộ Lan, gom nhiều người.",
+  "conf": "high"
+ },
+ {
+  "id": "c01487",
+  "name": "cổ tu sĩ hạ huyết chú",
+  "action": "giu",
+  "ly_do": "Chỉ là di hài cổ tu sĩ vô danh.",
+  "conf": "med"
+ },
+ {
+  "id": "c00286",
+  "name": "Quỷ Linh Môn môn chủ",
+  "action": "mo_trang",
+  "ten": "Vương môn chủ (Quỷ Linh Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 812,
+   "ghi_chu": "theo lời Ngụy Vô Nhai, chết trong vụ nổ khe hở không gian khi Cổ ma thoát phong ấn"
+  },
+  "seq": 801,
+  "quote": "Môn chủ Quỷ Linh Môn mỉm cười nói rồi lấy từ trong cổ tay áo ra một bức tranh màu",
+  "ly_do": "Môn chủ Quỷ Linh Môn, khác Vương Thiên Cổ (hai người cùng cảnh), dẫn dắt tình tiết 790-804.",
+  "conf": "high"
+ },
+ {
+  "id": "c00457",
+  "name": "Chung trưởng lão",
+  "action": "mo_trang",
+  "ten": "Chung trưởng lão (Quỷ Linh Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 827,
+   "ghi_chu": "bị Cổ ma thôn phệ Nguyên Anh"
+  },
+  "seq": 827,
+  "quote": "Vị trưởng lão họ Chung kia thì trực tiếp bị Cổ ma nọ thôn phệ Nguyên Anh",
+  "ly_do": "Trưởng lão Nguyên Anh Quỷ Linh Môn xuất hiện nhiều cảnh (774-827).",
+  "conf": "high"
+ },
+ {
+  "id": "c00458",
+  "name": "nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân)",
+  "action": "mo_trang",
+  "ten": "Cổ ma trong họa trục (giả hóa thân Thương Khôn)",
+  "gioi_tinh": "không rõ",
+  "ket_cuc": null,
+  "seq": 806,
+  "quote": "Cổ ma do tàn hồn của Thương Khôn thượng nhân nhập vào mà ba người Ngụy Vô Nhai gặp",
+  "ly_do": "Tàn hồn trong họa trục tự xưng hóa thân Thương Khôn nhưng thực là Cổ ma, khác Thương Khôn Thượng Nhân (c00097).",
+  "conf": "med"
+ },
+ {
+  "id": "c01513",
+  "name": "Mộ Lan thần sư",
+  "action": "giu",
+  "ly_do": "Gom nhiều người (các Mộ Lan thần sư và thượng sư họ Nhạc).",
+  "conf": "med"
+ },
+ {
+  "id": "c00462",
+  "name": "thánh nữ",
+  "action": "gop",
+  "keep": "c00018",
+  "seq": 909,
+  "quote": "là thánh nữ của Đột Ngột nhân ở thảo nguyên?",
+  "ly_do": "Thánh nữ Thiên Lan/Đột Ngột chính là Lâm Ngân Bình.",
+  "conf": "high"
+ },
+ {
+  "id": "c01556",
+  "name": "Từ đạo hữu",
+  "action": "gop",
+  "keep": "c00140",
+  "seq": 862,
+  "quote": "Ngay lập tức thanh niên họ Từ cùng hai người này chia tay",
+  "ly_do": "Đại tiên sư họ Từ, hậu kỳ, hộ pháp thánh nữ, khớp Từ tiên sư.",
+  "conf": "med"
+ },
+ {
+  "id": "c01578",
+  "name": "Vương nhi",
+  "action": "mo_trang",
+  "ten": "Vương Nhi (thi vương, con Huyễn Diệp vương)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 879,
+  "quote": "cùng với độc tử (con trai duy nhất) vừa mới tiến giai thành thi vương",
+  "ly_do": "Con trai duy nhất của Huyễn Diệp vương, nói và hành động ở 873-874; khác c01580 (mẹ).",
+  "conf": "med"
+ },
+ {
+  "id": "c01592",
+  "name": "Cuồng Sa thượng nhân",
+  "action": "gop",
+  "keep": "c01590",
+  "seq": 879,
+  "quote": "Cuồng Sa huynh theo đuôi lão ma chắc không thành vấn đề",
+  "ly_do": "Cùng người cầm đầu vụ phục kích Huyễn Diệp vương ở 881.",
+  "conf": "high"
+ },
+ {
+  "id": "c01598",
+  "name": "Ngọc Hoa phu nhân",
+  "action": "gop",
+  "keep": "c01580",
+  "seq": 879,
+  "quote": "hẳn vị “Ngọc Hoa phu nhân” kia cùng với độc tử",
+  "ly_do": "Ngọc Hoa phu nhân là vợ thi vương (ái phi), tức trang c01580 đang đặt tên sai \"Vương Nhi\"; nên đổi tên trang.",
+  "conf": "med"
+ },
+ {
+  "id": "c01614",
+  "name": "Ngọc phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được nhắc đến là người dẫn đoàn quận chúa; chưa đủ căn cứ nối với mỹ phụ họ Diệp.",
+  "conf": "med"
+ },
+ {
+  "id": "c01642",
+  "name": "hòa thượng xấu xí",
+  "action": "giu",
+  "ly_do": "Tăng nhân vô danh đi cùng Ô Ích, vai phụ thoáng qua 909-910.",
+  "conf": "med"
+ },
+ {
+  "id": "c01656",
+  "name": "lão nhân mắt tam giác",
+  "action": "giu",
+  "ly_do": "Trưởng lão Âm La vô danh, vai canh cửa phụ.",
+  "conf": "med"
+ },
+ {
+  "id": "c00208",
+  "name": "lão giả họ Phú",
+  "action": "mo_trang",
+  "ten": "Phú trưởng lão (Cửu U Tông)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 989,
+   "ghi_chu": "chỉ còn bộ xương trên Côn Ngô sơn"
+  },
+  "seq": 989,
+  "quote": "Rõ ràng là vị lão giả họ Phú của Cửu U Tông",
+  "ly_do": "Trưởng lão Cửu U Tông tổ chức chuyến lấy Âm Chi mã, vai quan trọng 940-961.",
+  "conf": "high"
+ },
+ {
+  "id": "c00292",
+  "name": "đại hán họ Nguyên",
+  "action": "mo_trang",
+  "ten": "Đại hán họ Nguyên (Độc Thánh môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 951,
+   "ghi_chu": "chết trong Âm Dương quật"
+  },
+  "seq": 940,
+  "quote": "Còn Nguyên huynh là bá chủ một phương, xuất thân thừ Nam Cương Độc Thánh môn",
+  "ly_do": "Tu sĩ Độc Thánh môn đi cùng nhóm, hành động 940-950 rồi chết.",
+  "conf": "high"
+ },
+ {
+  "id": "c01702",
+  "name": "tu sĩ mặt chữ điền",
+  "action": "mo_trang",
+  "ten": "Diệp Nhị ca (tu sĩ mặt chữ điền, Diệp gia)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1005,
+   "ghi_chu": "bị loạn nhận phân thây"
+  },
+  "seq": 1005,
+  "quote": "tu sĩ mặt chữ điền lập tức bị loạn nhận phân thây",
+  "ly_do": "Trưởng lão Diệp gia, anh của Đại trưởng lão, vai rõ 942-1005.",
+  "conf": "high"
+ },
+ {
+  "id": "c01709",
+  "name": "Tông mỗ",
+  "action": "gop",
+  "keep": "c00031",
+  "seq": 964,
+  "quote": "Trái lại Kiền huynh thân là Âm La tông đại trưởng lão",
+  "ly_do": "Đại trưởng lão Âm La Tông điều khiển Ngũ tử đồng tâm ma (năm bóng trắng) chính là Càn (Kiền) lão ma; \"Tông mỗ\" ở 947 có vẻ là cách dịch khác.",
+  "conf": "med"
+ },
+ {
+  "id": "c01715",
+  "name": "hắc y mỹ phụ họ Thường",
+  "action": "gop",
+  "keep": "c01697",
+  "seq": 940,
+  "quote": "vị này là sư muội tại hạ - Thường Chỉ Phương, Cửu U tông nội đường trưởng lão",
+  "ly_do": "Hắc y mỹ phụ sư muội lão giả họ Phú chính là Thường Chỉ Phương.",
+  "conf": "high"
+ },
+ {
+  "id": "c00474",
+  "name": "đại trưởng lão Diệp gia",
+  "action": "mo_trang",
+  "ten": "Đại trưởng lão Diệp gia (bạch bào nho sinh)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 958,
+  "quote": "mặt chữ điền tu sĩ vội đến trước mặt bạch bào nho sinh",
+  "ly_do": "Đại trưởng lão Diệp gia, nhân vật chủ chốt đoạn Côn Ngô sơn (957-1013).",
+  "conf": "high"
+ }
+]

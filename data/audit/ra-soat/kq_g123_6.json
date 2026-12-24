@@ -1,0 +1,320 @@
+[
+ {
+  "id": "c00513",
+  "name": "cung trang thiếu phụ",
+  "action": "mo_trang",
+  "ten": "Thiếu phụ cung trang (Hắc Phượng Tộc)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 1236,
+  "quote": "Vị này rõ ràng chính là Hắc Phượng Tộc yêu nữ mà trước đây Hàn Lập đã gặp qua.",
+  "ly_do": "Một cá nhân Hóa Thần của Hắc Phượng Tộc, hành động ở 1236 và 1241-1245; nhiều khả năng cũng là thiếu phụ ở 1225 (c02080, nên rà gộp).",
+  "conf": "high"
+ },
+ {
+  "id": "c00514",
+  "name": "Lam thành chủ",
+  "action": "mo_trang",
+  "ten": "Lam thành chủ (Lạc Nhật Thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1236,
+  "quote": "Mà “Lam thành chủ”này tự nhiên là vị thành chủ của Lạc Nhật Thành.",
+  "ly_do": "Thành chủ Lạc Nhật Thành, vai trò xuyên suốt sự kiện Hỗn Độn Cốc.",
+  "conf": "high"
+ },
+ {
+  "id": "c00515",
+  "name": "đầu đà",
+  "action": "mo_trang",
+  "ten": "Đầu đà (Lạc Nhật Thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1244,
+   "ghi_chu": "bị hút vào thủy đàm, mất tích, không xác nhận chết"
+  },
+  "seq": 1244,
+  "quote": "sắc phù quỷ dị thì thân hình tên này đã bị hấp lực hút vào trong thủy đàm, không thấy bóng dáng.",
+  "ly_do": "Tu sĩ Hóa Thần hành động ở 1236 và 1243-1244; bị hút vào thủy đàm, văn bản không xác nhận chết.",
+  "conf": "med"
+ },
+ {
+  "id": "c00518",
+  "name": "hoàng bào thanh niên",
+  "action": "giu",
+  "seq": 1251,
+  "quote": "Một tên hoàng bào thanh niên có khuôn mặt anh tuấn, dáng vẻ như là thủ lãnh của đám người này, lập",
+  "ly_do": "Người qua đường dẫn nhóm Kết Đan đứng xem độ kiếp, không tên, không ảnh hưởng tình tiết.",
+  "conf": "high"
+ },
+ {
+  "id": "c02122",
+  "name": "Lý huynh",
+  "action": "giu",
+  "seq": 1255,
+  "quote": "do Lý huynh có chuyện cần xử lý, vì vậy hiện giờ cũng chỉ có một mình ta tới gặp đạo hữu.",
+  "ly_do": "Kim Giáp vệ phụ, chỉ đón Hàn Lập một lần rồi vắng.",
+  "conf": "med"
+ },
+ {
+  "id": "c00519",
+  "name": "Hán tử họ Ông",
+  "action": "mo_trang",
+  "ten": "Ông đạo hữu (đệ tử Phỉ Thúy Giao Long)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1259,
+  "quote": "Hán tử họ Ông vui mừng, thân hình nhoáng lên, liền hóa thành một đoàn lam quang chói mắt, bay vào trong",
+  "ly_do": "Đối thủ tranh linh địa với Hàn Lập, xuất hiện nhiều cảnh 1257-1284.",
+  "conf": "high"
+ },
+ {
+  "id": "c02161",
+  "name": "Xích đại sư",
+  "action": "mo_trang",
+  "ten": "Xích đại sư (Thiên Uyên Thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1273,
+  "quote": "Thân phận Luyện Khí Tông Sư tự mình chủ trì đấu giá hội, bọn ta cầu còn không được nữa là”.",
+  "ly_do": "Luyện Khí Tông Sư chủ trì đấu giá, có họ riêng, hành động 1273-1277.",
+  "conf": "high"
+ },
+ {
+  "id": "c02178",
+  "name": "hán tử mày xếch",
+  "action": "gop",
+  "keep": "c00519",
+  "seq": 1278,
+  "quote": "Tên đang nói rõ ràng là tên hán tử mày xếch đã từng cùng Hàn Lập tranh giành linh địa. Mà cái",
+  "ly_do": "Chính là hán tử họ Ông đã tranh linh địa với Hàn Lập.",
+  "conf": "high"
+ },
+ {
+  "id": "c00522",
+  "name": "Bích Nhãn đại hán",
+  "action": "giu",
+  "seq": 1287,
+  "quote": "Hơn mười năm trôi qua, đám Bích Nhãn đại hán đều bình yên sống sót, nên lúc này khi bọn họ đối",
+  "ly_do": "Đội viên phụ trong tiểu đội Hắc Thiết Vệ, không có tên.",
+  "conf": "high"
+ },
+ {
+  "id": "c00523",
+  "name": "Bạch mi thanh niên",
+  "action": "mo_trang",
+  "ten": "Bạch mi thanh niên họ Lý (Huyền Ưng tộc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1304,
+   "ghi_chu": "tự bạo yêu đan khi bị Xích Ảnh ám toán rồi biến mất"
+  },
+  "seq": 1304,
+  "quote": "Ngọc châu này chính là yêu đan mà Bạch Mi thanh niên khổ tu nhiều năm.",
+  "ly_do": "Yêu tu Huyền Ưng tộc họ Lý, đồng đội nhiệm vụ 1292-1304.",
+  "conf": "high"
+ },
+ {
+  "id": "c00526",
+  "name": "ngân giai Mộc Linh",
+  "action": "gop",
+  "keep": "c00525",
+  "seq": 1324,
+  "quote": "cái tên Mộc Thụy tự xưng là Ngân Giai Mộc Linh này, lại phát ra một hồi cười lạnh:",
+  "ly_do": "Ngân giai Mộc Linh ở 1310 và 1324 chính là Mộc Thụy.",
+  "conf": "high"
+ },
+ {
+  "id": "c00527",
+  "name": "gia chủ Diệp gia",
+  "action": "giu",
+  "seq": 1314,
+  "quote": "gia chủ cũng tính toán tới việc triệu hồi tỷ tỷ. Với tu vi hiện giờ của tỷ tỷ mà tiếp tục",
+  "ly_do": "Chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c00528",
+  "name": "đại hán áo bào tro",
+  "action": "giu",
+  "seq": 1332,
+  "quote": "một gã đại hán áo bào tro bị chia ra thành hai mảnh ngã trong vũng máu. Bên cạnh còn có một",
+  "ly_do": "Danh xưng mô tả ngoại hình, hai cảnh 1327 và 1332 không chắc cùng người.",
+  "conf": "med"
+ },
+ {
+  "id": "c02228",
+  "name": "Tĩnh Viễn đại sư",
+  "action": "giu",
+  "seq": 1327,
+  "quote": "Viên đạo hữu và Tĩnh Viễn đại sư, hay là cũng vào ốc tĩnh dưỡng một chút đi?” Oánh tiên tử lại",
+  "ly_do": "Chỉ được gọi tên một lần.",
+  "conf": "high"
+ },
+ {
+  "id": "c02229",
+  "name": "Chúc tiền bối",
+  "action": "mo_trang",
+  "ten": "Chúc tiền bối (Kim vệ)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1328,
+  "quote": "Hai người này dĩ nhiên đều có tu vi luyện hư kỳ, nam tử tóc bạc thậm chí còn là trung kỳ",
+  "ly_do": "Kim vệ cầm đầu chuyến bắt Chân Thiềm Thú 1328-1333.",
+  "conf": "high"
+ },
+ {
+  "id": "c02230",
+  "name": "Thanh tiền bối",
+  "action": "mo_trang",
+  "ten": "Thanh tiền bối (Kim vệ)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 1328,
+  "quote": "Ra mắt Chúc tiền bối, Thanh tiền bối!”",
+  "ly_do": "Vợ của Chúc tiền bối, cùng chủ trì chuyến đi 1328-1333.",
+  "conf": "high"
+ },
+ {
+  "id": "c00531",
+  "name": "hai Thánh tử Thiên Bằng tộc",
+  "action": "giu",
+  "seq": 1354,
+  "quote": "Hai gã Thánh tử chỉ có thực lực sơ cấp Phi Linh Tương, chưa chuẩn bị đầy đủ. Nếu tham gia thú",
+  "ly_do": "Gộp hai người, chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c00532",
+  "name": "Tư trưởng lão",
+  "action": "mo_trang",
+  "ten": "Tư trưởng lão (Thiên Bằng tộc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1354,
+  "quote": "Tư trưởng lão chẳng lẽ đã hồ đồ. Lần này bổn tộc nếu không có Thánh tử nào thông qua thí luyện",
+  "ly_do": "Trưởng lão Thiên Bằng tộc có họ riêng, hành động 1354-1367.",
+  "conf": "high"
+ },
+ {
+  "id": "c00533",
+  "name": "Thạch trưởng lão",
+  "action": "mo_trang",
+  "ten": "Thạch trưởng lão (Thiên Bằng tộc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1372,
+  "quote": "Thạch trưởng lão ngồi ngay ngắn một bên, nhưng ánh mắt chớp động, đồng dạng có tia bất mãn.",
+  "ly_do": "Trưởng lão có họ riêng, truyền thuật cho Hàn Lập, hành động 1366-1374.",
+  "conf": "high"
+ },
+ {
+  "id": "c02307",
+  "name": "Thu phu nhân",
+  "action": "giu",
+  "seq": 1368,
+  "quote": "Thu phu nhân, ngươi không nên ăn nói hàm hồ thế, bản trưởng lão đã nói những lời bất kính với Cửu",
+  "ly_do": "Chỉ một cảnh đối đáp.",
+  "conf": "med"
+ },
+ {
+  "id": "c00535",
+  "name": "Chu đạo hữu",
+  "action": "giu",
+  "seq": 1434,
+  "quote": "khiến Chu đạo hữu lần trước vừa tiến vào đã lập tức vẫn lạc.”",
+  "ly_do": "Đã chết trước đó, chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c00537",
+  "name": "kim giáp khôi lỗi",
+  "action": "mo_trang",
+  "ten": "Kim giáp khôi lỗi (cầm Ngũ Long Trát)",
+  "gioi_tinh": "không rõ",
+  "ket_cuc": null,
+  "seq": 1436,
+  "quote": "Bóng người đạm kim sắc này tất nhiên là một con kim giáp khôi lỗi.",
+  "ly_do": "Kẻ đánh lén cầm Ngũ Long Trát, hành động 1436-1439; không có tên riêng.",
+  "conf": "med"
+ },
+ {
+  "id": "c02388",
+  "name": "Bộ phu nhân",
+  "action": "giu",
+  "seq": 1472,
+  "quote": "Bộ phu nhân! Mới vừa rồi ta và Giản huynh cùng nhau chủ trì pháp trận, thông qua huyết tế chi lực",
+  "ly_do": "Chỉ một cảnh trên tế đàn.",
+  "conf": "med"
+ },
+ {
+  "id": "c00541",
+  "name": "sư phụ của Châu nhi",
+  "action": "gop",
+  "keep": "c00219",
+  "seq": 1485,
+  "quote": "Vãn bối sư phó của Hỏa Dương Tộc Châu nhi, nguyên bản nghe nói Hỏa Dương Tộc gặp đại địch cho nên",
+  "ly_do": "Thanh Tiểu tự xưng là sư phó của Châu nhi.",
+  "conf": "high"
+ },
+ {
+  "id": "c00542",
+  "name": "thiếu phụ váy đen",
+  "action": "mo_trang",
+  "ten": "Thiếu phụ váy đen (bạn của Thanh Tiểu)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 1487,
+  "quote": "Trong hai độn quang này có mọt cung trang nữ tử, đúng là Thanh Tiểu mà một người khác còn lại là",
+  "ly_do": "Cá nhân xác định, nói và hành động ở 1487-1491, không có tên.",
+  "conf": "med"
+ },
+ {
+  "id": "c00544",
+  "name": "Lục phu nhân",
+  "action": "mo_trang",
+  "ten": "Lục Dư Nhân (Mặc Lục tộc)",
+  "gioi_tinh": "không rõ",
+  "ket_cuc": {
+   "seq": 1502,
+   "ghi_chu": "bị Giác Xi tộc đánh lén giết dưới hồng quang"
+  },
+  "seq": 1502,
+  "quote": "Hộ thể linh quang của vị Mặc Lục tộc nhân này chỉ chớp động vài cái rồi tắt hẳn.",
+  "ly_do": "Lục Dư Nhân (Mặc Lục tộc), có tên riêng, hành động 1497-1502 rồi bị giết.",
+  "conf": "high"
+ },
+ {
+  "id": "c00545",
+  "name": "trung niên nhân Giác Xi tộc (Nanh huynh)",
+  "action": "mo_trang",
+  "ten": "Nanh huynh (Giác Xi tộc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1507,
+  "quote": "Người khác thì đúng là một vị Hợp thể kỳ khác, là ngân bào trung niên nhân.",
+  "ly_do": "Đồng bọn Giác Xi tộc của lão họ Đồ, hành động 1499-1507.",
+  "conf": "med"
+ },
+ {
+  "id": "c00559",
+  "name": "thanh niên họ Ông",
+  "action": "mo_trang",
+  "ten": "Thanh niên họ Ông (Đại Thừa, Vân thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1602,
+  "quote": "Bởi vì thanh niên mặc áo bào trắng, trong đấu giá hội lần trước từng xuất hiện, là thanh niên họ Phí",
+  "ly_do": "Tồn tại Đại Thừa ở Vân thành (họ bị ghi lẫn Phỉ/Phí/Ông), vai trò ở nhiều cảnh 1540-1678.",
+  "conf": "high"
+ },
+ {
+  "id": "c00314",
+  "name": "bạch diện thanh niên",
+  "action": "giu",
+  "seq": 1549,
+  "quote": "Vừa nghe Hàn Lập nói, đám người cung trang nữ tử cùng bạch diện thanh niên không khỏi hai mắt nhìn nhau",
+  "ly_do": "Người đi theo phụ, không tên.",
+  "conf": "med"
+ }
+]

@@ -1,0 +1,959 @@
+[
+ {
+  "id": "c00350",
+  "name": "tam thúc",
+  "names": [
+   "Tam thúc",
+   "tam thúc",
+   "Hàn béo mập",
+   "lão Hàn béo",
+   "lão Hàn mập"
+  ],
+  "mentions": [
+   [
+    1,
+    "tam thúc"
+   ],
+   [
+    12,
+    "Tam thúc"
+   ]
+  ],
+  "profiles": [
+   [
+    1,
+    "Tam thúc ruột của Hàn Lập, chưởng quỹ Xuân Hương tửu lâu, ngoại đệ tử Thất Huyền môn.",
+    "[\"chưởng quỹ Xuân Hương tửu lâu\", \"tam thúc của Hàn Lập\"]"
+   ],
+   [
+    12,
+    "Người đưa hối lộ cho Vương hộ pháp (chỉ được nhắc đến).",
+    "[\"hối lộ Vương hộ pháp\"]"
+   ]
+  ],
+  "relations": [
+   "tam thúc | khác | Hàn Lập | 1"
+  ]
+ },
+ {
+  "id": "c00351",
+  "name": "Vương hộ pháp",
+  "names": [
+   "Vương hộ pháp"
+  ],
+  "mentions": [
+   [
+    2,
+    "Vương hộ pháp"
+   ],
+   [
+    12,
+    "Vương hộ pháp"
+   ]
+  ],
+  "profiles": [
+   [
+    2,
+    "Hộ pháp Thất Huyền môn, dẫn nhóm trẻ về núi, nhận tiền của tam thúc.",
+    "[\"hộ pháp Thất Huyền môn\", \"đi xe ngựa cờ Huyền\"]"
+   ],
+   [
+    12,
+    "Nhân vật nhận tiền hối lộ của Tam thúc (chỉ được nhắc đến).",
+    "[\"hộ pháp Thất Huyền môn\", \"nhận hối lộ\"]"
+   ]
+  ],
+  "relations": [
+   "Vương hộ pháp | thành viên | Thất Huyền môn | 2"
+  ]
+ },
+ {
+  "id": "c00640",
+  "name": "Thất Tuyệt thượng nhân",
+  "names": [
+   "Thất Tuyệt thượng nhân",
+   "Thất Tuyệt chân nhân"
+  ],
+  "mentions": [
+   [
+    2,
+    "Thất Tuyệt thượng nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    2,
+    "Người sáng lập Thất Huyền môn, đã bệnh chết (chỉ được nhắc đến).",
+    "[\"sáng lập Thất Huyền môn\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00352",
+  "name": "Mã phó môn chủ",
+  "names": [
+   "Mã phó môn chủ",
+   "Mã phó bang chủ"
+  ],
+  "mentions": [
+   [
+    5,
+    "Mã phó môn chủ"
+   ],
+   [
+    12,
+    "Mã phó môn chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    5,
+    "Phó môn chủ Thất Huyền môn, chồng biểu tỷ Vũ Nham (chỉ được nhắc đến).",
+    "[\"phó môn chủ\", \"vợ là Huyền phu nhân\"]"
+   ],
+   [
+    12,
+    "Phó môn chủ Thất Huyền môn (chỉ được nhắc đến).",
+    "[\"phó môn chủ\"]"
+   ]
+  ],
+  "relations": [
+   "Vũ Nham | khác | Mã phó môn chủ | 5"
+  ]
+ },
+ {
+  "id": "c00355",
+  "name": "Mã phó môn chủ",
+  "names": [
+   "Mã phó môn chủ"
+  ],
+  "mentions": [
+   [
+    64,
+    "Mã phó môn chủ"
+   ],
+   [
+    69,
+    "Mã phó môn chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    64,
+    "Phó môn chủ Thất huyền môn, đồng ý cho Hàn Lập kế nhiệm Mặc đại phu",
+    "[\"gặp Hàn Lập ở luyện cốt nhai\"]"
+   ],
+   [
+    69,
+    "Phó môn chủ, luyện Huyền âm chỉ, lôi kéo Hàn Lập",
+    "[\"phó môn chủ Thất huyền môn\"]"
+   ]
+  ],
+  "relations": [
+   "Mã phó môn chủ | kẻ thù | Triệu trưởng lão | 69"
+  ]
+ },
+ {
+  "id": "c00356",
+  "name": "Vương môn chủ",
+  "names": [
+   "Vương môn chủ"
+  ],
+  "mentions": [
+   [
+    64,
+    "Vương môn chủ"
+   ],
+   [
+    74,
+    "Vương môn chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    64,
+    "Môn chủ Thất huyền môn, được Mặc đại phu cứu mạng (chỉ được nhắc đến)",
+    ""
+   ],
+   [
+    74,
+    "Môn chủ Thất huyền môn, quyết định hòa đàm",
+    "[\"môn chủ\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00183",
+  "name": "Lý trưởng lão",
+  "names": [
+   "Lý trưởng lão",
+   "di phụ"
+  ],
+  "mentions": [
+   [
+    67,
+    "Lý trưởng lão"
+   ],
+   [
+    69,
+    "Lý trưởng lão"
+   ],
+   [
+    79,
+    "Lý trưởng lão"
+   ],
+   [
+    91,
+    "Lý trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    67,
+    "Trưởng lão Thất huyền môn, trúng kịch độc khi đánh với cao thủ Dã Lang bang",
+    "[\"sư phụ Mã Vinh\"]"
+   ],
+   [
+    69,
+    "Trưởng lão trúng độc hỗn hợp, được Hàn Lập cứu",
+    "[\"thầy của Mã Vinh\", \"dượng Trương Tụ Nhi\"]"
+   ],
+   [
+    79,
+    "Trưởng lão Thất huyền môn, sư phụ của Mã Vinh, từng được Hàn Lập cứu, lên Lạc Nhật Phong cùng Trương Tụ Nhi và tham gia tử đấu",
+    "[\"sư phụ Mã Vinh\", \"có nhà Lý trạch\"]"
+   ],
+   [
+    91,
+    "Trưởng lão chứng kiến Hàn Lập thu kiếm phù.",
+    "[\"trưởng lão\"]"
+   ]
+  ],
+  "relations": [
+   "Lý trưởng lão | sư phụ | Mã Vinh | 67",
+   "Lý trưởng lão | khác | Trương Tụ Nhi | 69",
+   "Lý trưởng lão | sư phụ | Mã Vinh | 78",
+   "Lý trưởng lão | sư phụ | Mã Vinh | 85",
+   "Lý thị | khác | Lý trưởng lão | 69",
+   "Triệu trưởng lão | khác | Lý trưởng lão | 69"
+  ]
+ },
+ {
+  "id": "c00357",
+  "name": "Tiễn trưởng lão",
+  "names": [
+   "Tiễn trưởng lão",
+   "Tiền trưởng lão"
+  ],
+  "mentions": [
+   [
+    68,
+    "Tiễn trưởng lão"
+   ],
+   [
+    71,
+    "Tiễn trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    68,
+    "Trưởng lão có mặt ở phòng khách Lý trưởng lão",
+    "[\"mặt trắng\"]"
+   ],
+   [
+    71,
+    "Cùng Mã phó môn chủ ép độc cho Lý trưởng lão",
+    "[\"trưởng lão nội lực tinh thuần\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00358",
+  "name": "Triệu trưởng lão",
+  "names": [
+   "Triệu trưởng lão"
+  ],
+  "mentions": [
+   [
+    68,
+    "Triệu trưởng lão"
+   ],
+   [
+    69,
+    "Triệu trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    68,
+    "Bạn chí giao của Lý trưởng lão, từng đốc thúc Tụ bảo đường, nghi ngờ y thuật Hàn Lập",
+    ""
+   ],
+   [
+    69,
+    "Bạn chí cốt của Lý trưởng lão, luyện Hỗn viên thủ, khác phe Mã phó môn chủ",
+    "[\"trưởng lão ngoại công\"]"
+   ]
+  ],
+  "relations": [
+   "Triệu trưởng lão | khác | Lý trưởng lão | 69",
+   "Mã phó môn chủ | kẻ thù | Triệu trưởng lão | 69"
+  ]
+ },
+ {
+  "id": "c00701",
+  "name": "sư thúc râu rậm",
+  "names": [
+   "sư thúc râu rậm",
+   "hán tử râu ria",
+   "hán tử khôi ngô",
+   "hán tử"
+  ],
+  "mentions": [
+   [
+    85,
+    "sư thúc râu rậm"
+   ],
+   [
+    89,
+    "hán tử khôi ngô"
+   ]
+  ],
+  "profiles": [
+   [
+    85,
+    "Một trong ba sư thúc, mãnh tướng Thất huyền môn, có công phu ngoại gia làm thân hình phình to",
+    "[\"râu rậm\", \"tiếng gầm như long ngâm\"]"
+   ],
+   [
+    89,
+    "Một trong ba sư thúc Thất huyền môn, bị luồng sáng giết chết.",
+    "[\"sư huynh của nho sinh và người áo xám\"]"
+   ]
+  ],
+  "relations": [
+   "Vương Tuyệt Sở | khác | hán tử khôi ngô | 89"
+  ]
+ },
+ {
+  "id": "c00726",
+  "name": "Tam phu nhân",
+  "names": [
+   "Tam phu nhân"
+  ],
+  "mentions": [
+   [
+    121,
+    "Tam phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    121,
+    "Phu nhân Mặc phủ hay trêu ghẹo Hàn Lập",
+    "[\"Mặc phủ\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00786",
+  "name": "cô gái Linh thú sơn",
+  "names": [
+   "cô gái chủ quầy Trường Xuân công",
+   "cô gái Linh thú sơn",
+   "nữ tử áo lục Linh Thú sơn",
+   "cô gái bán Kim Trúc bút"
+  ],
+  "mentions": [
+   [
+    136,
+    "cô gái chủ quầy Trường Xuân công"
+   ],
+   [
+    176,
+    "cô gái Linh thú sơn"
+   ],
+   [
+    188,
+    "nữ tử áo lục Linh Thú sơn"
+   ]
+  ],
+  "profiles": [
+   [
+    136,
+    "Cô gái bán Trường Xuân công, có quầy ở Thái Nam hội, muốn đan dược cho huynh trưởng",
+    "[\"em gái của cự hán\", \"tộc có di vật Kim trúc bút\"]"
+   ],
+   [
+    176,
+    "Người từng bán Kim trúc bút cho Hàn Lập ở Tháo Nam hội, nay là đệ tử Linh thú sơn",
+    "[\"bán Kim trúc bút ở Tháo Nam hội\", \"bị râu quai nón quát mắng\"]"
+   ],
+   [
+    188,
+    "Từng bán Kim Trúc bút cho Hàn Lập, bị thương vai, tự băng bó rồi đi về khu trung tâm",
+    "[\"Linh Thú sơn\", \"khăn lụa vàng\", \"bán Kim Trúc bút\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00745",
+  "name": "Thanh Khê chân nhân",
+  "names": [
+   "Thanh Khê chân nhân",
+   "Thanh Khê thượng nhân"
+  ],
+  "mentions": [
+   [
+    140,
+    "Thanh Khê chân nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    140,
+    "Tiền bối tu tiên Việt quốc, tác giả Thanh Khê bút lục, thích rong chơi (chỉ được nhắc đến)",
+    "[\"tác giả Thanh Khê bút lục\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00748",
+  "name": "tên áo vàng",
+  "names": [
+   "tên áo vàng",
+   "hán tử áo vàng",
+   "hoàng y nhân"
+  ],
+  "mentions": [
+   [
+    141,
+    "tên áo vàng"
+   ],
+   [
+    166,
+    "hoàng y nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    141,
+    "Tu sĩ dùng băng trùy, hồ lô xanh đen phun mười tám quả cầu đen, có phù cánh; bị Hàn Lập giết",
+    "[\"đồng bọn của đại hán\", \"mới tu tiên chưa lâu\"]"
+   ],
+   [
+    166,
+    "Kẻ từng bị Hàn Lập dùng phù bảo đánh chết trước đó (chỉ được nhắc đến).",
+    "[\"bị Hàn Lập giết bằng phù bảo kiếm xám\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00754",
+  "name": "Ngô lão giả",
+  "names": [
+   "Ngô lão giả",
+   "Ngô sư huynh",
+   "Ngô Tính lão giả"
+  ],
+  "mentions": [
+   [
+    143,
+    "Ngô lão giả"
+   ],
+   [
+    149,
+    "Ngô sư huynh"
+   ]
+  ],
+  "profiles": [
+   [
+    143,
+    "Quản sự nghĩ ra cách mua Trúc Cơ Đan của Hàn Lập",
+    "[\"quản sự trong đại điện\"]"
+   ],
+   [
+    149,
+    "Đồng bọn của Diệp, chia nửa Hợp khí đan, muốn khống chế Diệp trong nghị sự; tiếc Hàn Lập ngụy linh căn.",
+    "[\"xuất hiện sau lưng Diệp đường chủ ở Bách ky đường\"]"
+   ]
+  ],
+  "relations": [
+   "Diệp đường chủ | đồng minh | Ngô sư huynh | 149"
+  ]
+ },
+ {
+  "id": "c00372",
+  "name": "Mã sư bá",
+  "names": [
+   "Mã sư bá",
+   "Mã sư huynh",
+   "lão đầu gầy gò",
+   "lão đầu tinh thông dược lý",
+   "Mã mỗ"
+  ],
+  "mentions": [
+   [
+    149,
+    "Mã sư bá"
+   ],
+   [
+    158,
+    "Mã sư bá"
+   ]
+  ],
+  "profiles": [
+   [
+    149,
+    "Chủ Bách dược viên, đại sư luyện đan, giao vườn cho Hàn Lập.",
+    "[\"chủ Bách dược viên\", \"mê luyện đan\"]"
+   ],
+   [
+    158,
+    "Lấy thuốc ở Bách dược viên mỗi hai tháng.",
+    "[\"sư bá của Hàn Lập\", \"lấy thuốc\"]"
+   ]
+  ],
+  "relations": [
+   "Mã sư bá | khác | Hàn Lập | 150",
+   "Mã sư bá | khác | Hàn Lập | 158"
+  ]
+ },
+ {
+  "id": "c00154",
+  "name": "Lục sư huynh",
+  "names": [
+   "Lục sư huynh",
+   "Lục Tính thanh niên",
+   "Lục mỗ"
+  ],
+  "mentions": [
+   [
+    156,
+    "Lục sư huynh"
+   ],
+   [
+    164,
+    "Lục sư huynh"
+   ],
+   [
+    168,
+    "Lục sư huynh"
+   ],
+   [
+    176,
+    "Lục sư huynh"
+   ],
+   [
+    185,
+    "Lục sư huynh"
+   ]
+  ],
+  "profiles": [
+   [
+    156,
+    "Đệ tử có phong linh căn, dùng Thanh Hồ trảm, tu luyện lâu hơn.",
+    "[\"phong linh căn\", \"đi cùng Trần sư muội\"]"
+   ],
+   [
+    164,
+    "Đệ tử cùng cốc với Hàn Lập, pháp lực trung giai tầng mười hai, phong linh căn/Phong thuộc tính, từng đánh nhau với huynh đệ Mộ Dung. Phản bội người yêu để lấy lòng cô gái họ Đổng. Bị Hàn Lập giết.",
+    "[\"tình nhân của Trần sư muội\", \"từng đánh nhau với Mộ Dung huynh đệ trên đồi\", \"dùng Thanh giao kỳ\", \"tên đầy đủ không rõ\"]"
+   ],
+   [
+    168,
+    "Đệ tử dị linh căn của Hoàng Phong cốc, chưa Trúc Cơ, bị Hàn Lập giết ở chương trước, thi thể bị hủy",
+    "[\"bị Hàn Lập giết\", \"chủ cũ hai Trúc Cơ Đan\"]"
+   ],
+   [
+    176,
+    "Đối thủ cũ của Hàn Lập, tầng mười hai (chỉ được nhắc đến)",
+    "[\"đại chiến với Hàn Lập\"]"
+   ],
+   [
+    185,
+    "(chỉ được nhắc đến) Từng đối đầu với Hàn Lập, dùng phù bảo phi kiếm",
+    "[\"phù bảo phi kiếm\", \"thượng phẩm pháp khí Thanh giao kỳ\"]"
+   ]
+  ],
+  "relations": [
+   "Lục sư huynh | khác | Trần sư muội | 156",
+   "Lục sư huynh | kẻ thù | thanh niên thấp lùn | 157",
+   "Lục sư huynh | khác | Trần sư muội | 164",
+   "Lục sư huynh | kẻ thù | Hàn Lập | 166"
+  ]
+ },
+ {
+  "id": "c00373",
+  "name": "Mộ Dung huynh đệ",
+  "names": [
+   "Mộ Dung huynh đệ",
+   "hai huynh đệ họ Mộ Dung",
+   "Mộ Dung sư đệ"
+  ],
+  "mentions": [
+   [
+    156,
+    "Mộ Dung huynh đệ"
+   ],
+   [
+    164,
+    "Mộ Dung huynh đệ"
+   ]
+  ],
+  "profiles": [
+   [
+    156,
+    "Hai đệ tử mới nhập môn có lôi linh căn, thiên tài; chưa có tên riêng từng người.",
+    "[\"song sinh/đồng bào\", \"lôi linh căn\", \"đệ tử mới\"]"
+   ],
+   [
+    164,
+    "Hai huynh đệ từng đánh nhau với Lục sư huynh trên đồi (chỉ được nhắc đến).",
+    "[\"đánh nhau với Lục sư huynh\"]"
+   ]
+  ],
+  "relations": [
+   "Mộ Dung huynh đệ | huynh đệ | Mộ Dung huynh đệ | 156"
+  ]
+ },
+ {
+  "id": "c00777",
+  "name": "Kim quang thượng nhân",
+  "names": [
+   "Kim quang thượng nhân"
+  ],
+  "mentions": [
+   [
+    163,
+    "Kim quang thượng nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    163,
+    "Người tu tiên ba bốn tầng công pháp đã bị Hàn Lập giết; từng dùng phù bảo tiểu kiếm xám (chỉ được nhắc đến).",
+    "[\"đã bị Hàn Lập giết\", \"từng sở hữu phù bảo kiếm xám\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00375",
+  "name": "Lý sư tổ",
+  "names": [
+   "Lý sư tổ",
+   "Lý sư thúc",
+   "Lý thí chủ",
+   "Lý tiên sư",
+   "Lý mỗ"
+  ],
+  "mentions": [
+   [
+    171,
+    "Lý sư tổ"
+   ],
+   [
+    176,
+    "Lý sư tổ"
+   ]
+  ],
+  "profiles": [
+   [
+    171,
+    "Sư tổ Kết đan kỳ của Hoàng Phong cốc, dẫn đoàn đi cấm địa, có Ngân giáp giác mãng",
+    "[\"Kết đan kỳ\", \"chân hỏa tinh thuần\", \"luyện thiết tinh\"]"
+   ],
+   [
+    176,
+    "Tu sĩ Kết đan kỳ, dùng pháp bảo Giới thước",
+    "[\"một trong bảy cao nhân Kết đan\"]"
+   ]
+  ],
+  "relations": [
+   "Lý sư tổ | chủ sở hữu | Ngân giáp giác mãng | 171",
+   "Lý sư tổ | thành viên | Hoàng Phong cốc | 171",
+   "Lý sư tổ | kẻ thù | Phù Vân Tử | 172"
+  ]
+ },
+ {
+  "id": "c00377",
+  "name": "Lý sư tổ",
+  "names": [
+   "Lý sư tổ",
+   "Lý mỗ"
+  ],
+  "mentions": [
+   [
+    193,
+    "Lý sư tổ"
+   ],
+   [
+    202,
+    "Lý sư tổ"
+   ]
+  ],
+  "profiles": [
+   [
+    193,
+    "Tu sĩ Kết đan kỳ của Hoàng phong cốc, đánh cược với Phù Vân Tử; sư tổ của Hàn Lập.",
+    "[\"Kết đan kỳ\", \"đánh cược nội đan Huyết tuyến giao\"]"
+   ],
+   [
+    202,
+    "Cao thủ Kết đan của Hoàng phong cốc (chỉ được nhắc đến)",
+    "[\"sư tổ Hoàng phong cốc\"]"
+   ]
+  ],
+  "relations": [
+   "Lý sư tổ | đồng minh | Hàn Lập | 193",
+   "Lý sư tổ | kẻ thù | Phù Vân Tử | 193"
+  ]
+ },
+ {
+  "id": "c00378",
+  "name": "đại hán chân trần",
+  "names": [
+   "đại hán chân trần",
+   "hán tử chân trần",
+   "vũ si"
+  ],
+  "mentions": [
+   [
+    198,
+    "đại hán chân trần"
+   ],
+   [
+    204,
+    "đại hán chân trần"
+   ]
+  ],
+  "profiles": [
+   [
+    198,
+    "Vũ si dùng ngân kiếm, bị Hàn Lập giết",
+    "[\"đệ tử Cự kiếm môn\", \"dùng cự kiếm màu bạc\"]"
+   ],
+   [
+    204,
+    "Đệ tử Cự kiếm môn, chủ cũ của ngân kiếm, không ra khỏi cấm địa",
+    "[\"Cự kiếm môn\", \"ngân kiếm\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00846",
+  "name": "Trương phu nhân",
+  "names": [
+   "Trương phu nhân",
+   "phụ nhân"
+  ],
+  "mentions": [
+   [
+    220,
+    "Trương phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    220,
+    "Phụ nhân Luyện khí tầng sáu bảy, gác lối vào bí ****",
+    "[\"gian hàng nhỏ dẫn vào bí ****\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00380",
+  "name": "Lâm sư huynh",
+  "names": [
+   "Lâm sư huynh",
+   "quái nhân đầu trùm túi vải bố màu xám",
+   "Lâm sư thúc",
+   "lão già họ Lâm yêu điêu khắc",
+   "thiếu giáo chủ Thiên Trúc giáo cũ"
+  ],
+  "mentions": [
+   [
+    223,
+    "Lâm sư huynh"
+   ],
+   [
+    229,
+    "Lâm sư huynh"
+   ]
+  ],
+  "profiles": [
+   [
+    223,
+    "Con của Giáo chủ Thiên Trúc Giáo đời trước, sư huynh Hoàng Long, trá tử, luyện Đại Diễn Quyết tầng ba, cuối cùng bị độc Hắc Ti Cổ chết, hồn định đoạt xá Hàn Lập.",
+    "[\"trùm túi vải bố ở đấu giá\", \"lão già điêu khắc tiểu hầu tử trong thạch ốc Hoàng Phong Cốc\"]"
+   ],
+   [
+    229,
+    "Tu sĩ Trúc Cơ trung kỳ, con trai độc nhất của giáo chủ Thiên Trúc giáo cũ, chạy trốn sang Việt quốc và được thu vào Hoàng Phong cốc; trúng cổ độc chết, nguyên thần bị Hàn Lập bóp nát",
+    "[\"sư huynh Hoàng Phong cốc\", \"gốc Thiên Trúc giáo\", \"tu Đại Diễn quyết tầng ba\", \"trúng cổ độc Cổ Độc tông\"]"
+   ]
+  ],
+  "relations": [
+   "Lâm sư huynh | huynh đệ | Hoàng Long | 227",
+   "Lâm sư huynh | kẻ thù | Hoàng Long | 227",
+   "Lâm sư huynh | con | giáo chủ Thiên Trúc giáo đời trước | 229",
+   "Kim Nam Thiên | kẻ thù | Lâm sư huynh | 229"
+  ]
+ },
+ {
+  "id": "c00381",
+  "name": "thiếu phụ (phu nhân của Lý Hóa Nguyên)",
+  "names": [
+   "thiếu phụ (phu nhân của Lý Hóa Nguyên)",
+   "thiếu phụ (sư nương của Hàn Lập)",
+   "sư nương",
+   "phu nhân"
+  ],
+  "mentions": [
+   [
+    235,
+    "thiếu phụ (phu nhân của Lý Hóa Nguyên)"
+   ],
+   [
+    241,
+    "thiếu phụ (sư nương của Hàn Lập)"
+   ]
+  ],
+  "profiles": [
+   [
+    235,
+    "Vợ Lý Hóa Nguyên, tu Băng Tâm quyết, từng suýt chết do tu luyện sai",
+    "[\"sư nương của Hàn Lập\"]"
+   ],
+   [
+    241,
+    "Vợ Lý Hóa Nguyên, hiền hậu, tài giỏi",
+    "[\"vợ Lý Hóa Nguyên\"]"
+   ]
+  ],
+  "relations": [
+   "thiếu phụ (sư nương của Hàn Lập) | đạo lữ | Lý Hóa Nguyên | 241",
+   "Lý Hóa Nguyên | đạo lữ | thiếu phụ (phu nhân của Lý Hóa Nguyên) | 235"
+  ]
+ },
+ {
+  "id": "c00257",
+  "name": "Phong sư huynh",
+  "names": [
+   "Phong sư huynh",
+   "Phong mỗ"
+  ],
+  "mentions": [
+   [
+    245,
+    "Phong sư huynh"
+   ],
+   [
+    247,
+    "Phong sư huynh"
+   ],
+   [
+    254,
+    "Phong sư huynh"
+   ]
+  ],
+  "profiles": [
+   [
+    245,
+    "Nam tu sĩ tuấn tú, đồng môn với Đổng Huyên Nhi, được Đỗ sư thúc cử đi, ghen với Yến Vũ, dùng pháp khí Tử quang bạt; có thể là người Phong gia",
+    "[\"họ Phong\", \"gọi Huyên Nhi thân mật\"]"
+   ],
+   [
+    247,
+    "Sư huynh đi cùng Hàn Lập và Đổng Huyên Nhi (chỉ được nhắc đến)",
+    "[\"đi cùng Đổng Huyên Nhi\"]"
+   ],
+   [
+    254,
+    "Tu sĩ Trúc Cơ, dùng pháp khí tử quang hình chiếc bạt, theo đuổi Đổng Huyên Nhi",
+    "[\"sư huynh của Đổng Huyên Nhi\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00383",
+  "name": "Yến gia lão tổ",
+  "names": [
+   "Yến gia lão tổ",
+   "hồng phát lão giả",
+   "lão tổ tông"
+  ],
+  "mentions": [
+   [
+    251,
+    "Yến gia lão tổ"
+   ],
+   [
+    254,
+    "Yến gia lão tổ"
+   ]
+  ],
+  "profiles": [
+   [
+    251,
+    "Lão tổ Yến gia, tu sĩ Kết đan, tiếp Thiếu chủ Quỷ linh môn và chủ trì đại hội tông tộc",
+    "[\"tóc đỏ\", \"Kết đan kỳ\", \"sư thúc của tông chủ Quỷ linh môn\"]"
+   ],
+   [
+    254,
+    "Lão tổ của Yến gia, đồng ý quy phục Quỷ Linh môn",
+    "[\"lão tổ Yến gia\"]"
+   ]
+  ],
+  "relations": [
+   "Yến gia lão tổ | khác | Yến Như Yên | 252",
+   "Huyền Dạ | khác | Yến gia lão tổ | 252"
+  ]
+ },
+ {
+  "id": "c00384",
+  "name": "Lý thị huynh đệ",
+  "names": [
+   "Lý thị huynh đệ",
+   "hai lão ma đầu",
+   "hai trưởng lão Quỷ Linh môn"
+  ],
+  "mentions": [
+   [
+    251,
+    "Lý thị huynh đệ"
+   ],
+   [
+    256,
+    "Lý thị huynh đệ"
+   ]
+  ],
+  "profiles": [
+   [
+    251,
+    "Hai tu sĩ Kết đan hung danh, hộ vệ Thiếu chủ Quỷ linh môn, mặc lục bào",
+    "[\"Kết đan kỳ\", \"áo lục bào\", \"hộ vệ Thiếu chủ\"]"
+   ],
+   [
+    256,
+    "Hai tu sĩ Kết Đan của Quỷ Linh môn, chủ trì Âm Hỏa đại trận",
+    "[\"hai Kết Đan huynh đệ họ Lý\"]"
+   ]
+  ],
+  "relations": [
+   "Lý thị huynh đệ | thành viên | Quỷ linh môn | 251"
+  ]
+ }
+]

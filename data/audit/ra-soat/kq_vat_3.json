@@ -1,0 +1,362 @@
+[
+ {
+  "id": "i00317",
+  "name": "ngân sắc đài sen",
+  "action": "sua",
+  "sua": "gộp i02588 (đài sen bạc, 1693) vào i00317",
+  "seq": 1693,
+  "quote": "một vài gốc cây lấy được cuối cùng như đài sen màu bạc.",
+  "ly_do": "Đài sen dược viên trùng thực thể i02588 (ch.1693); hình đài sen trên thuỷ tinh cầu ch.1699 chưa chắc cùng vật.",
+  "conf": "med"
+ },
+ {
+  "id": "i00322",
+  "name": "phi xa màu xanh",
+  "action": "sua",
+  "sua": "bỏ mention và mốc ch.2424",
+  "seq": 2424,
+  "quote": "thả ra một chiếc phi xa màu xanh nhìn trông rất bình thường",
+  "ly_do": "Xe ch.2424 được tả là phi xa rất bình thường, không có khôi lỗi kéo, không đủ căn cứ là cùng chiếc.",
+  "conf": "med"
+ },
+ {
+  "id": "i00339",
+  "name": "Trường sinh kinh",
+  "action": "giu",
+  "ly_do": "Là một cuốn sách cụ thể chép khẩu quyết Trường Xuân công, khác thực thể công pháp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00351",
+  "name": "Thiên linh quả",
+  "action": "giu",
+  "ly_do": "Chủ dược Trúc Cơ đan, hồ sơ khớp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00357",
+  "name": "Thiên Nguyệt thần chu",
+  "action": "giu",
+  "ly_do": "Một phi thuyền của Yểm Nguyệt tông; i00873 trong ghi chú không còn trong DB.",
+  "conf": "high"
+ },
+ {
+  "id": "i00362",
+  "name": "thiết tinh",
+  "action": "giu",
+  "ly_do": "Trang vật liệu (nhiều khối khác nhau), vẫn có ích khi giữ.",
+  "conf": "med"
+ },
+ {
+  "id": "i00377",
+  "name": "Cổ Truyền Tống Trận",
+  "action": "tach",
+  "tach": "mention ch.1080 (trận của Tiểu Cực Cung) thành thực thể riêng; bỏ owner Tiểu Cực Cung khỏi i00377",
+  "seq": 1080,
+  "quote": "Truyền tống trận này là Cổ Truyền tống trận mà Tiểu Cực Cung lâu nay vẫn để đó không dùng",
+  "ly_do": "Trận ch.1080 là của Tiểu Cực Cung, khác trận Hàn Lập sửa trong hang.",
+  "conf": "high"
+ },
+ {
+  "id": "i00391",
+  "name": "Thất Hà Liên",
+  "action": "sua",
+  "sua": "sửa loại/mô tả: đóa sen giả làm từ mào Yêu Quan Xà",
+  "seq": 417,
+  "quote": "cái mào của nó được người khác đặc biệt luyện chế thành bộ dáng Thất Hà Liên",
+  "ly_do": "Đây là mồi bẫy, không phải linh dược thật.",
+  "conf": "high"
+ },
+ {
+  "id": "i00392",
+  "name": "Kim Ti cầu (Kim Ti võng)",
+  "action": "sua",
+  "sua": "gộp i01061 vào i00392; bỏ link ch.528",
+  "seq": 438,
+  "quote": "Kim quang lập tức bay trở lại tay hắn, đúng là Kim Ti võng mà Huyền Cốt đã đưa cho.",
+  "ly_do": "i01061 Kim Ti võng (ch.438) là cùng vật; quả cầu ch.528 xuất hiện sau khi lưới đã hoá Âm Hồn ti, chưa rõ có cùng vật.",
+  "conf": "med"
+ },
+ {
+  "id": "i00408",
+  "name": "Trầm Thủy",
+  "action": "sua",
+  "sua": "gộp i01657 (Âm Linh Thủy) vào i00408, thêm tên gọi khác",
+  "seq": 1069,
+  "quote": "Đáng tiếc là số lượng Âm Linh Thủy mang theo đã xài không còn một giọt",
+  "ly_do": "Văn bản dùng Âm Linh Thủy và Trầm Thủy (tên Hàn Lập tự đặt) cho cùng số chất lỏng mang theo.",
+  "conf": "med"
+ },
+ {
+  "id": "i00434",
+  "name": "Phá Giới Châu",
+  "action": "sua",
+  "sua": "bỏ mention ch.2119",
+  "seq": 2119,
+  "quote": "các ngươi có Tinh Giới Bàn hay Phá Giới Châu sao?",
+  "ly_do": "Viên châu của nho sinh đã mất ở ch.802; ch.2119 chỉ hỏi chung về loại Phá Giới Châu.",
+  "conf": "med"
+ },
+ {
+  "id": "i00440",
+  "name": "ngọc giản vàng (Phật môn công pháp)",
+  "action": "tach",
+  "tach": "bỏ mention ch.1782 khỏi i00440; đồng thời gộp i01463 (Minh Vương quyết ngọc giản, ch.880) vào i00440",
+  "seq": 1782,
+  "quote": "Đây là phần sau nửa bộ pháp quyết, đạo hữu hãy nhận lấy!",
+  "ly_do": "Ngọc giản ch.1782 là nửa sau pháp quyết giao cho Kim Duyệt, không phải ngọc giản Phùng gia; phần ch.879 trùng i01463.",
+  "conf": "high"
+ },
+ {
+  "id": "i00447",
+  "name": "Sát Hồn Ti",
+  "action": "gop",
+  "keep": "t00097",
+  "seq": 950,
+  "quote": "Sát hồn ti! Mấy thứ này đều không phải thi khí, là thi sát khí.",
+  "ly_do": "Là thần thông, đã có thực thể thần thông t00097 cùng tên.",
+  "conf": "high"
+ },
+ {
+  "id": "i00453",
+  "name": "Ánh Nguyệt Hoàn (phỏng chế)",
+  "action": "gop",
+  "keep": "i00270",
+  "seq": 976,
+  "quote": "bảo vật này chính là phỏng chế theo thượng cổ linh bảo “Ánh Nguyệt hoàn”",
+  "ly_do": "Cốt hoàn phỏng chế Ánh Nguyệt hoàn chính là Di Thiên trạc (i00270).",
+  "conf": "high"
+ },
+ {
+  "id": "i00456",
+  "name": "kim lôi trúc tiểu tiễn",
+  "action": "giu",
+  "ly_do": "Giữ làm trang chính cho tiểu tiễn Kim Lôi trúc (nhận i01056, i01095).",
+  "conf": "med"
+ },
+ {
+  "id": "i00459",
+  "name": "hỏa đỉnh",
+  "action": "sua",
+  "sua": "đổi tên thành Thông Linh Hỏa Đỉnh; bỏ mention ch.1773",
+  "seq": 1044,
+  "quote": "tiểu đỉnh đỏ đậm này chính là Thông Linh Hỏa Đỉnh thu được ở Côn Ngô Sơn.",
+  "ly_do": "Đỉnh ch.1044 được gọi rõ là Thông Linh Hỏa Đỉnh; đỉnh đun nọc độc ch.1773 không đủ căn cứ là cùng vật.",
+  "conf": "med"
+ },
+ {
+  "id": "i00481",
+  "name": "Thuyền Kim Đình",
+  "action": "gop",
+  "keep": "i00284",
+  "seq": 1267,
+  "quote": "Ở đây cũng có một chiếc Kim Đình Chu nhưng bởi vì khoảng cách truyền tống gần",
+  "ly_do": "Thuyền Kim Đình và Kim Đình Chu là cùng loại linh khí truyền tống của Thiên Uyên vệ (khác cách dịch).",
+  "conf": "med"
+ },
+ {
+  "id": "i00513",
+  "name": "kim hoa",
+  "action": "tach",
+  "tach": "bỏ mention ch.2182 (thuộc Phệ Kim Trùng) và owner Hàn Lập",
+  "seq": 2182,
+  "quote": "ba đoàn Kim Hoa này lập tức lớn lên, trở thành ba con quái vật to mấy trượng.",
+  "ly_do": "Ba đoàn Kim Hoa ch.2182 là ba con Phệ Kim Trùng, không phải đóa hoa của Mộc Thanh.",
+  "conf": "high"
+ },
+ {
+  "id": "i00514",
+  "name": "vạn linh bảng",
+  "action": "sua",
+  "sua": "thêm mốc ch.2202, ch.2322",
+  "seq": 2322,
+  "quote": "được xếp hàng thứ chín trên Hỗn Độn Vạn Linh Bảng đó là Phiên Thiên kỳ.",
+  "ly_do": "Thiếu mốc về sau: Hàn Lập hỏi về bảng (2202), đấu giá Phiên Thiên kỳ (2322).",
+  "conf": "high"
+ },
+ {
+  "id": "i00519",
+  "name": "Thiên Bằng xá lợi",
+  "action": "giu",
+  "ly_do": "Một vật duy nhất (xá lợi Hồng Vân, chứa Côn Bằng chi lực), tên Thiên Bằng dùng ở ch.1458-1462.",
+  "conf": "med"
+ },
+ {
+  "id": "i00544",
+  "name": "Chân lân bản nguyên",
+  "action": "sua",
+  "sua": "sửa mô tả: còn sót tinh lạp (ch.1595), Hàn Lập cho Đề Hồn hấp thu (ch.1597)",
+  "seq": 1595,
+  "quote": "tại sâu bên trong đan điền Đề Hồn thú có một cái tinh lạp gần như trong suốt không thấy.",
+  "ly_do": "Mô tả nói đã phá hủy nhưng ch.1595 còn tinh lạp trong Đề Hồn thú.",
+  "conf": "med"
+ },
+ {
+  "id": "i00558",
+  "name": "lư hương thanh đồng",
+  "action": "giu",
+  "ly_do": "Lư hương thanh đồng thường, khác hẳn i00561 (vòng đen), không gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "i00561",
+  "name": "hắc sắc viên hoàn",
+  "action": "tach",
+  "tach": "bỏ mention ch.1989 khỏi i00561",
+  "seq": 1989,
+  "quote": "phóng xuất ra từng khoả hắc sắc viên hoàn lớn.",
+  "ly_do": "Ch.1989 là các viên tròn đen do tu sĩ khác phóng ra khôi lỗi, không phải vòng trữ vật của Hàn Lập.",
+  "conf": "high"
+ },
+ {
+  "id": "i00562",
+  "name": "gương bạc (Bảo Hoa)",
+  "action": "tach",
+  "tach": "bỏ mention ch.1645 và owner Liễu Thuý Nhi; không thêm ch.2215-2216 (đó là Tiểu Huyễn Thiên Kính i03440)",
+  "seq": 1645,
+  "quote": "Nàng phất tay một cái, một cái gương bạc rời tay bắn ra",
+  "ly_do": "Gương bạc ch.1645 là pháp bảo của Liễu Thuý Nhi, khác gương ngưng từ chất lỏng của Bảo Hoa.",
+  "conf": "high"
+ },
+ {
+  "id": "i00566",
+  "name": "Kim Ô chân hỏa",
+  "action": "giu",
+  "ly_do": "Một loại chân hỏa; tên Lâm Hiên ở ch.1753 là lỗi nguồn, không làm sai hồ sơ.",
+  "conf": "med"
+ },
+ {
+  "id": "i00567",
+  "name": "Hỗn Nguyên Xích",
+  "action": "giu",
+  "ly_do": "i00568/i00590/i00324 không còn trong DB, các cách gọi ngân xích đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "i00578",
+  "name": "Bắc Cực Nguyên Quang",
+  "action": "sua",
+  "sua": "thêm mốc ch.705 (và rà tiếp đến ch.988; liên quan l00190, t00518)",
+  "seq": 705,
+  "quote": "khi đụng tới Bắc Cực nguyên quang thì có thể thao túng nguyên quang, giết người vô hình.",
+  "ly_do": "Thiếu mốc Bắc Cực nguyên quang ở Trụy Ma Cốc giai đoạn Nhân giới.",
+  "conf": "med"
+ },
+ {
+  "id": "i00587",
+  "name": "lục dịch thần bí",
+  "action": "gop",
+  "keep": "i00024",
+  "seq": 1773,
+  "quote": "phát hiện lực lượng lục dịch thần bí vẫn còn hữu dụng đối với Thực Độc Thảo.",
+  "ly_do": "Lục dịch thần bí chính là lục dịch từ bình nhỏ (i00024).",
+  "conf": "high"
+ },
+ {
+  "id": "i00606",
+  "name": "ngọc bàn",
+  "action": "gop",
+  "keep": "i00205",
+  "tach": "mention ch.2316 (ngọc bàn của Hách Liên Thương Minh) không gộp theo",
+  "seq": 1953,
+  "quote": "Càn Khôn Bàn, Thạch Ma Điện!",
+  "ly_do": "Cự đại ngọc bàn của Huyết Quang là Càn Khôn Bàn (i00205); ch.2316 là ngọc bàn truyền tống khác.",
+  "conf": "med"
+ },
+ {
+  "id": "i00624",
+  "name": "Tham Thiên Tạo Hóa Lộ",
+  "action": "sua",
+  "sua": "chuyển mốc dâng lục dịch/giao ước (ch.2103-2104) sang i00024",
+  "seq": 2104,
+  "quote": "Tạo Hóa Lộ ngươi cho ta mặc dù không phải chính phẩm",
+  "ly_do": "Mốc ch.2103-2104 là lục dịch của Hàn Lập dùng thay tiên lộ, không phải Tham Thiên Tạo Hóa Lộ chính phẩm.",
+  "conf": "med"
+ },
+ {
+  "id": "i00627",
+  "name": "Huyền Thiên Hoa Thụ",
+  "action": "sua",
+  "sua": "gộp i03279 vào i00627, thêm tên gọi khác Huyền Thiên Thánh Thụ",
+  "seq": 2107,
+  "quote": "“Huyền Thiên Thánh Thụ, ngươi đã đem bảo vật này du hợp làm một thể.",
+  "ly_do": "Huyền Thiên Thánh Thụ (i03279) là cùng cây.",
+  "conf": "high"
+ },
+ {
+  "id": "i00636",
+  "name": "hồ lô vàng nhạt (Liệt Sát Kim Cương Sa)",
+  "action": "giu",
+  "ly_do": "Các mốc cùng một hồ lô chứa Liệt Sát Kim Cương Sa; i00222/i03633 không còn trong DB.",
+  "conf": "med"
+ },
+ {
+  "id": "i00637",
+  "name": "con rối Ma Tinh",
+  "action": "sua",
+  "sua": "đổi tên thành đội con rối Ma Tinh",
+  "seq": 2252,
+  "quote": "trên boong thuyền lại có rất nhiều các con rối vệ sỹ mặc giáp cực kỳ oai nghiêm",
+  "ly_do": "Là cả đội con rối chứ không phải một con.",
+  "conf": "med"
+ },
+ {
+  "id": "i00648",
+  "name": "chìa khóa Thiên Đỉnh cung",
+  "action": "an",
+  "seq": 2338,
+  "quote": "chìa khóa tiến vào Thiên Đỉnh Tiên Cung không chỉ một cái.",
+  "ly_do": "Gồm nhiều chìa (nguyên bản lẫn phỏng chế), không phải một vật.",
+  "conf": "med"
+ },
+ {
+  "id": "i01056",
+  "name": "Diệt Ma tiễn",
+  "action": "gop",
+  "keep": "i00456",
+  "seq": 433,
+  "quote": "Diệt Ma tiễn chế bằng Kim Lôi trúc của ta",
+  "ly_do": "Diệt Ma tiễn bằng Kim Lôi trúc của Huyền Cốt là tiểu tiễn Hàn Lập đoạt rồi cải biến.",
+  "conf": "med"
+ },
+ {
+  "id": "i01095",
+  "name": "tiểu tiễn Kim Lôi trúc (Huyền Cốt)",
+  "action": "gop",
+  "keep": "i00456",
+  "seq": 936,
+  "quote": "một cái là do ngươi dùng miếng kim lôi tú tiểu tiễn cải biến mà thành.",
+  "ly_do": "Tiểu tiễn Kim Lôi trúc của Huyền Cốt, sau được cải biến cho khôi lỗi dùng.",
+  "conf": "med"
+ },
+ {
+  "id": "i02868",
+  "name": "hộp gỗ nhũ bạch sắc",
+  "action": "gop",
+  "keep": "i00064",
+  "seq": 1902,
+  "quote": "\"Trấn Ma Tỏa, hỗn độn nhị khí! Không ngờ chiến lợi phẩm tiện tay có được",
+  "ly_do": "Hộp chiến lợi phẩm từ Trọc đầu ma tộc chính là Trấn Ma Tỏa (i00064).",
+  "conf": "high"
+ },
+ {
+  "id": "i02879",
+  "name": "hộp gỗ nhũ bạch",
+  "action": "gop",
+  "keep": "i00064",
+  "seq": 1900,
+  "quote": "bỏ qua mười ba tầng thượng cổ cấm chế đưa vào bên trong hộp gỗ.",
+  "ly_do": "Cùng hộp đó, có mười ba tầng cấm chế, tức Trấn Ma Tỏa (gộp cả i03909).",
+  "conf": "high"
+ },
+ {
+  "id": "i02939",
+  "name": "hộp gỗ trắng sữa",
+  "action": "gop",
+  "keep": "i00064",
+  "seq": 1938,
+  "quote": "để lộ ra hộp gỗ mà trắng sữa bị phong ấn bên trong.",
+  "ly_do": "Hộp trắng sữa Nguyên Anh lấy ra để gặp Xa Kỵ Cung là Trấn Ma Tỏa (i02973 ch.1960 cũng vậy).",
+  "conf": "med"
+ }
+]

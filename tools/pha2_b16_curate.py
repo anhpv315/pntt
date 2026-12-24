@@ -1,6 +1,6 @@
 """Pha 2 - B16: tách / gộp thực thể đã duyệt (data/audit/curate.json), chạy SAU B14.
 
-  python3 tools/pha2_b16_curate.py split|merge|cross|strip|hidden [--db PATH] [--write]
+  python3 tools/pha2_b16_curate.py split|merge|cross|strip|va|hidden [--db PATH] [--write]
 
 Không có --write: chạy trong transaction rồi rollback, chỉ in số liệu. Có --write: commit và (chỉ với DB chính)
 cập nhật data/pha2/{char,ent}_redirects.json. Chạy lại được: id đã gộp thì chỉ đổi các dòng còn sót (vd sau B14 load).
@@ -171,6 +171,47 @@ def fix_looks(con, rows):
         n += (con.execute(f'UPDATE appearance_parts SET text=?, kind=? {w}', (new, kind, i, r, old)) if new else
               con.execute(f'DELETE FROM appearance_parts {w}', (i, r, old))).rowcount
     return n
+
+
+def va(con, s, ro):
+    """Sửa lẻ, chạy lại được: bo_nhac [id, [seq]] (lần nhắc của vật khác) · ten [id, tên] · them_ten [id, tên]
+    · bo_chu [id, chủ] · bo_moc [id, at_seq, type] · loai_moc [id, at_seq, type cũ, type mới] · mo_ta [id, lời] · bo_transform [id, seq]."""
+    out = {}
+    for k, rows in s.items():
+        n = 0
+        for i, *a in rows:
+            main, nam, men, col = tabs(i)
+            if k == 'bo_nhac':
+                q = ','.join('?' * len(a[0]))
+                n += con.execute(f'DELETE FROM {men} WHERE {col}=? AND first_chapter IN ({q})', (i, *a[0])).rowcount
+                if con.execute(f'SELECT 1 FROM {men} WHERE {col}=?', (i,)).fetchone():
+                    refresh(con, i, ro)
+            elif k == 'ten':
+                for t in [main] + (['web_char'] if is_char(i) else []):
+                    n += con.execute(f'UPDATE {t} SET name=? WHERE id=? AND name<>?', (a[0], i, a[0])).rowcount
+            elif k == 'them_ten':  # thực thể: khoá tìm kiếm lấy như tên sẵn có
+                if not con.execute(f'SELECT 1 FROM {nam} WHERE {col}=? AND name=?', (i, a[0])).fetchone():
+                    n += con.execute(f'INSERT INTO {nam}({col}, etype, name, key) SELECT id, etype, ?, ? FROM entities WHERE id=?',
+                                     (a[0], a[1], i)).rowcount
+            elif k == 'bo_chu':
+                r = con.execute('SELECT extra, extra_ro FROM entities WHERE id=?', (i,)).fetchone()
+                if r and f'owner:{a[0]}' in (r[0] or '').split('|'):
+                    d = json.loads(r[1] or '{}')
+                    d.pop(f'owner:{a[0]}', None)
+                    n += con.execute('UPDATE entities SET extra=?, extra_ro=? WHERE id=?',
+                                     ('|'.join(x for x in r[0].split('|') if x != f'owner:{a[0]}'), json.dumps(d, ensure_ascii=False), i)).rowcount
+            elif k == 'bo_moc':
+                n += con.execute('DELETE FROM life_events WHERE subj_id=? AND at_seq=? AND type=?', (i, *a)).rowcount
+            elif k == 'loai_moc':
+                n += con.execute('UPDATE life_events SET type=? WHERE subj_id=? AND at_seq=? AND type=?', (a[2], i, a[0], a[1])).rowcount
+            elif k == 'mo_ta':
+                n += con.execute('UPDATE entities SET description=? WHERE id=? AND description<>?', (a[0], i, a[0])).rowcount
+            elif k == 'bo_transform':
+                n += con.execute('DELETE FROM transforms WHERE subj_id=? AND seq=?', (i, a[0])).rowcount
+            else:
+                raise SystemExit(f'va: không hiểu {k}')
+        out[k] = n
+    return out
 
 
 def split(con, s, ro):
@@ -359,7 +400,9 @@ def main():
         print('quan hệ thêm tay:', add_relations(con, spec.get('relations_add', []), ro),
               '| ngoại hình chốt tay:', fix_looks(con, spec.get('looks', [])))
         print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
-    for x in spec[cmd] if cmd != 'hidden' else []:
+    if cmd == 'va':
+        print('sửa lẻ:', va(con, spec.get('va', {}), ro))
+    for x in spec[cmd] if cmd not in ('hidden', 'va') else []:
         print(x['code'], split(con, x, ro) if cmd == 'split' else strip(con, x, ro) if cmd == 'strip' else merge(con, x, ro, None))
     # không để id mồ côi
     ok = {r[0] for r in con.execute('SELECT id FROM entities UNION ALL SELECT id FROM characters')}

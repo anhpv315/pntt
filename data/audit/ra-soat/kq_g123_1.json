@@ -1,0 +1,308 @@
+[
+ {
+  "id": "c00350",
+  "name": "tam thúc",
+  "action": "mo_trang",
+  "ten": "Tam thúc của Hàn Lập (Hàn béo)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 1,
+  "quote": "ông ta chính là tam thúc ruột của hắn",
+  "ly_do": "Cá nhân xác định, đưa Hàn Lập vào Thất Huyền môn và còn được nhắc ở các chương sau.",
+  "conf": "high"
+ },
+ {
+  "id": "c00351",
+  "name": "Vương hộ pháp",
+  "action": "mo_trang",
+  "ten": "Vương hộ pháp (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 2,
+  "quote": "“Vương hộ pháp, lão nhân gia ngài thế nào lại tự thân dẫn người tới vậy?”",
+  "ly_do": "Nói và hành động ở ch2, 3, 5; khác Vương hộ pháp ở ch308.",
+  "conf": "high"
+ },
+ {
+  "id": "c00640",
+  "name": "Thất Tuyệt thượng nhân",
+  "action": "giu",
+  "seq": 2,
+  "quote": "được “Thất Tuyệt thượng nhân” danh tiếng lẫy lừng sáng lập ra cách đây hơn hai trăm năm",
+  "ly_do": "Tổ sư đã chết từ lâu, chỉ được nhắc đến, không có cảnh hành động.",
+  "conf": "high"
+ },
+ {
+  "id": "c00352",
+  "name": "Mã phó môn chủ",
+  "action": "gop",
+  "keep": "c00355",
+  "seq": 64,
+  "quote": "là người mà Hàn Lập đã từng có duyên gặp mặt tại luyện cốt nhai",
+  "ly_do": "Cùng một phó môn chủ họ Mã của Thất Huyền môn với c00355.",
+  "conf": "high"
+ },
+ {
+  "id": "c00355",
+  "name": "Mã phó môn chủ",
+  "action": "mo_trang",
+  "ten": "Mã phó môn chủ (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 69,
+  "quote": "Mã phó môn chủ từ lần đầu tiếp xúc với Hàn Lập đã không ngừng lôi kéo",
+  "ly_do": "Nói, hành động và ảnh hưởng tình tiết qua nhiều chương.",
+  "conf": "high"
+ },
+ {
+  "id": "c00356",
+  "name": "Vương môn chủ",
+  "action": "mo_trang",
+  "ten": "Vương môn chủ (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 86,
+  "quote": "Vương môn chủ tự nhiên cũng nhận ra hai người",
+  "ly_do": "Môn chủ chỉ huy đàm phán và tử đấu ở ch81-94.",
+  "conf": "high"
+ },
+ {
+  "id": "c00183",
+  "name": "Lý trưởng lão",
+  "action": "mo_trang",
+  "ten": "Lý trưởng lão (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 85,
+  "quote": "sự phụ Mã Vinh - Lý trưởng lão",
+  "ly_do": "Cá nhân rõ, được Hàn Lập giải độc và tham gia tử đấu.",
+  "conf": "high"
+ },
+ {
+  "id": "c00357",
+  "name": "Tiễn trưởng lão",
+  "action": "mo_trang",
+  "ten": "Tiễn trưởng lão (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 71,
+  "quote": "Tiễn trưởng lão thì chỉ lạnh lùng gật đầu, đáp ứng một cách dứt khoát.",
+  "ly_do": "Trưởng lão riêng biệt, tham gia ép độc ở ch68-72.",
+  "conf": "med"
+ },
+ {
+  "id": "c00358",
+  "name": "Triệu trưởng lão",
+  "action": "mo_trang",
+  "ten": "Triệu trưởng lão (Thất Huyền môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 68,
+  "quote": "Vị này là Triệu trưởng lão, là bạn chí giao của gia sư.",
+  "ly_do": "Cá nhân rõ, đối đáp nhiều ở ch68-71; khác Triệu trưởng lão c00266.",
+  "conf": "high"
+ },
+ {
+  "id": "c00701",
+  "name": "sư thúc râu rậm",
+  "action": "giu",
+  "seq": 88,
+  "quote": "Người hán tử hung hãn này là một trong ba vị sư thúc của Vương Tuyệt Sở",
+  "ly_do": "Không có tên riêng, chỉ xuất hiện trong một trận (ch88-90) rồi chết.",
+  "conf": "med"
+ },
+ {
+  "id": "c00726",
+  "name": "Tam phu nhân",
+  "action": "gop",
+  "keep": "c00361",
+  "seq": 115,
+  "quote": "Tam phu nhân Lưu thị lại càng cười nghiêng cười ngả",
+  "ly_do": "Tam phu nhân ở Mặc phủ chính là Lưu thị đã có trang.",
+  "conf": "high"
+ },
+ {
+  "id": "c00786",
+  "name": "cô gái Linh thú sơn",
+  "action": "gop",
+  "keep": "c00082",
+  "seq": 239,
+  "quote": "tiểu nha đầu ôn hòa thẹn thùng Hạm Vân Chi kia",
+  "ly_do": "Cô gái bán Kim trúc bút được nêu tên là Hạm Vân Chi.",
+  "conf": "high"
+ },
+ {
+  "id": "c00745",
+  "name": "Thanh Khê chân nhân",
+  "action": "giu",
+  "seq": 140,
+  "quote": "tiền bối tu tiên “Thanh khê chân nhân” của Việt quốc",
+  "ly_do": "Chỉ là tác giả cuốn Thanh Khê bút lục, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c00748",
+  "name": "tên áo vàng",
+  "action": "giu",
+  "seq": 141,
+  "quote": "một hạn tử gầy gò vẻ mặt giảo trá khoảng hơn ba mươi tuổi",
+  "ly_do": "Kẻ đánh lén vô danh, chỉ xuất hiện trong một trận (ch141-142).",
+  "conf": "med"
+ },
+ {
+  "id": "c00754",
+  "name": "Ngô lão giả",
+  "action": "mo_trang",
+  "ten": "Ngô lão giả (mũi ưng, Hoàng Phong cốc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 149,
+  "quote": "Ngô sư huynh đột nhiên chuyển sang đề tài khác.",
+  "ly_do": "Bày mưu đoạt Trúc Cơ Đan và chia lợi với Diệp ở ch143 và ch149.",
+  "conf": "high"
+ },
+ {
+  "id": "c00372",
+  "name": "Mã sư bá",
+  "action": "mo_trang",
+  "ten": "Mã sư bá (Bách dược viên)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 209,
+  "quote": "về sau cứ gọi ta một tiếng Mã sư huynh là được rồi",
+  "ly_do": "Chủ Bách dược viên, nhân vật có nhiều cảnh từ ch150 đến ch209.",
+  "conf": "high"
+ },
+ {
+  "id": "c00154",
+  "name": "Lục sư huynh",
+  "action": "mo_trang",
+  "ten": "Lục sư huynh (phong linh căn, Hoàng Phong cốc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 167,
+   "ghi_chu": "Bị Hàn Lập giết sau trận ác chiến"
+  },
+  "seq": 166,
+  "quote": "vị “Lục sư huynh” trước mắt này",
+  "ly_do": "Đối thủ quan trọng, bị Hàn Lập giết.",
+  "conf": "high"
+ },
+ {
+  "id": "c00373",
+  "name": "Mộ Dung huynh đệ",
+  "action": "giu",
+  "seq": 156,
+  "quote": "đệ tử mới nhập môn hai huynh đệ thiên tài",
+  "ly_do": "Gộp hai người, chưa có tên riêng từng người.",
+  "conf": "high"
+ },
+ {
+  "id": "c00777",
+  "name": "Kim quang thượng nhân",
+  "action": "gop",
+  "keep": "c00185",
+  "seq": 81,
+  "quote": "người này tự xưng Kim Quang thượng nhân",
+  "ly_do": "Kim Quang thượng nhân chính là Chu Nho đã có trang.",
+  "conf": "high"
+ },
+ {
+  "id": "c00375",
+  "name": "Lý sư tổ",
+  "action": "gop",
+  "keep": "c00022",
+  "seq": 209,
+  "quote": "Lý sư tổ Lý Hóa Nguyên liền dẫn theo hai gã quản sự",
+  "ly_do": "Văn bản nói rõ Lý sư tổ là Lý Hóa Nguyên.",
+  "conf": "high"
+ },
+ {
+  "id": "c00377",
+  "name": "Lý sư tổ",
+  "action": "gop",
+  "keep": "c00022",
+  "seq": 209,
+  "quote": "Lý sư tổ Lý Hóa Nguyên liền dẫn theo hai gã quản sự",
+  "ly_do": "Văn bản nói rõ Lý sư tổ là Lý Hóa Nguyên.",
+  "conf": "high"
+ },
+ {
+  "id": "c00378",
+  "name": "đại hán chân trần",
+  "action": "giu",
+  "seq": 198,
+  "quote": "Đại hán chân trần nghe vậy, trong lòng thốt nhiên giận dữ!",
+  "ly_do": "Đệ tử Cự kiếm môn vô danh, chỉ có một trận đấu (ch197-199).",
+  "conf": "med"
+ },
+ {
+  "id": "c00846",
+  "name": "Trương phu nhân",
+  "action": "giu",
+  "seq": 220,
+  "quote": "“Trương phu nhân, tại hạ dẫn một khách mới đến",
+  "ly_do": "Người gác lối vào, chỉ xuất hiện một cảnh.",
+  "conf": "high"
+ },
+ {
+  "id": "c00380",
+  "name": "Lâm sư huynh",
+  "action": "mo_trang",
+  "ten": "Lâm sư huynh (thiếu giáo chủ Thiên Trúc giáo)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 230,
+   "ghi_chu": "Thân xác trúng độc chết (ch228), nguyên thần bị Hàn Lập tiêu diệt"
+  },
+  "seq": 227,
+  "quote": "“Đúng là Lâm sư huynh, sư huynh sao lại già",
+  "ly_do": "Nhân vật quan trọng của tuyến Thiên Trúc giáo và Đại Diễn quyết.",
+  "conf": "high"
+ },
+ {
+  "id": "c00381",
+  "name": "thiếu phụ (phu nhân của Lý Hóa Nguyên)",
+  "action": "mo_trang",
+  "ten": "Phu nhân của Lý Hóa Nguyên (sư nương Hàn Lập)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 235,
+  "quote": "vị hảo đồ đệ này là ân nhân cứu mạng của phu nhân, ta làm sư phó",
+  "ly_do": "Vợ Lý Hóa Nguyên, sư nương của Hàn Lập, có nhiều cảnh từ ch235.",
+  "conf": "high"
+ },
+ {
+  "id": "c00257",
+  "name": "Phong sư huynh",
+  "action": "mo_trang",
+  "ten": "Phong sư huynh (Tử quang bạt, Hoàng Phong cốc)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 246,
+  "quote": "ngay cả pháp khí Tử quang bạt trên tay ta",
+  "ly_do": "Cá nhân rõ, đi cùng Đổng Huyên Nhi qua ch245-257.",
+  "conf": "high"
+ },
+ {
+  "id": "c00383",
+  "name": "Yến gia lão tổ",
+  "action": "mo_trang",
+  "ten": "Yến gia lão tổ",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 254,
+  "quote": "Yến gia lão tổ cùng nho sinh đợi trong chốc lát",
+  "ly_do": "Lão tổ Kết đan quyết định việc Yến gia quy phục Quỷ Linh môn.",
+  "conf": "high"
+ },
+ {
+  "id": "c00384",
+  "name": "Lý thị huynh đệ",
+  "action": "giu",
+  "seq": 251,
+  "quote": "thanh danh của hai huynh đệ ta lớn đến như vậy",
+  "ly_do": "Hai người gộp chung, không có tên riêng từng người.",
+  "conf": "high"
+ }
+]

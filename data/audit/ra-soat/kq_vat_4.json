@@ -1,0 +1,382 @@
+[
+ {
+  "id": "i02973",
+  "name": "hộp gỗ trắng như ngọc",
+  "action": "gop",
+  "keep": "i02868",
+  "seq": 1960,
+  "quote": "trong Trấn Ma Tỏa còn có hai lão ma, sớm ném xuống nó đi",
+  "ly_do": "Là hộp chứa Trấn Ma Tỏa và hai lão ma, cùng một hộp chiến lợi phẩm i02868 (= i02879, i02939) ở seq 1892-1940.",
+  "conf": "med"
+ },
+ {
+  "id": "x00002",
+  "name": "Đề Hồn Thú",
+  "action": "giu",
+  "ly_do": "x00066 không còn trong DB (đã gộp); các mốc nhất quán, không thấy lỗi mới.",
+  "conf": "med"
+ },
+ {
+  "id": "x00006",
+  "name": "Phệ Linh Hỏa Điểu",
+  "action": "giu",
+  "ly_do": "Các id tiền thân/trùng trong ghi chú đã không còn (trừ x00147, i00039 là linh hỏa khác loại).",
+  "conf": "med"
+ },
+ {
+  "id": "x00009",
+  "name": "Ngũ Tử Đồng Tâm Ma",
+  "action": "giu",
+  "ly_do": "x00146/x00144 không còn trong DB; một thực thể thống nhất.",
+  "conf": "high"
+ },
+ {
+  "id": "x00016",
+  "name": "Huyết Ngọc Tri Chu",
+  "action": "giu",
+  "ly_do": "Một cặp nhện cùng nguồn của Hàn Lập; x00017 đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "x00018",
+  "name": "khôi lỗi cự viên",
+  "action": "sua",
+  "sua": "Đổi mô tả thành: đàn khôi lỗi hình cự viên, số lượng hàng chục đến hơn trăm con.",
+  "seq": 430,
+  "quote": "hơn một trăm con cự viên khôi lỗi xuất hiện ở bốn phía",
+  "ly_do": "Mô tả \"Mười con khỉ lớn khôi lỗi\" sai số lượng (có lúc thả hơn trăm); x00033 đã gộp.",
+  "conf": "med"
+ },
+ {
+  "id": "x00031",
+  "name": "Hỏa Điểu",
+  "action": "an",
+  "seq": 2274,
+  "quote": "con Hỏa Điểu màu đỏ thẫm bay lượn trên đỉnh đầu",
+  "ly_do": "Tên chung gộp nhiều chim lửa khác chủ (phù bảo, thanh vũ, Hồng Sa, Mạc Giản Ly...).",
+  "conf": "high"
+ },
+ {
+  "id": "x00032",
+  "name": "Anh Lý Thú",
+  "action": "giu",
+  "ly_do": "Tên loài yêu thú riêng; gồm hai cá thể (seq 374-424 và 1097) nhưng trang loài vẫn ổn.",
+  "conf": "med"
+ },
+ {
+  "id": "x00034",
+  "name": "Ngân Lang",
+  "action": "tach",
+  "tach": [
+   {
+    "seqs": [
+     486
+    ],
+    "la": "Ngân Lang (khí linh Ngọc Như Ý, giữ x00034)"
+   },
+   {
+    "seqs": [
+     1014,
+     1015
+    ],
+    "la": "thân thể ngân lang của Ngân Nguyệt (không phải vật riêng)"
+   },
+   {
+    "seqs": [
+     1222,
+     1539
+    ],
+    "la": "tên gọi lang tộc, bỏ"
+   }
+  ],
+  "seq": 486,
+  "quote": "nó mới là khí linh chân chính của miếng Ngọc Như ý",
+  "ly_do": "Trộn khí linh Ngọc Như Ý, thân sói của Ngân Nguyệt và tên gọi lang tộc/thú triều.",
+  "conf": "high"
+ },
+ {
+  "id": "x00035",
+  "name": "Độc Giao",
+  "action": "sua",
+  "sua": "Chuyển mốc đời 507-535 về c00158; bỏ mention 813 và chủ sở hữu Ngụy Vô Nhai, Hàn Lập.",
+  "seq": 813,
+  "quote": "hơn mười con bích lục Độc Giao do độc vụ ngưng tụ thành",
+  "ly_do": "Trộn cá thể Độc Giao hóa hình (c00158) với vảy/giao ảnh (732, 741) và độc vụ của Ngụy Vô Nhai (813).",
+  "conf": "high"
+ },
+ {
+  "id": "x00036",
+  "name": "Liệt Phong Thú",
+  "action": "sua",
+  "sua": "Giữ trang loài (ấu thú 524-526); chuyển mốc đời của Phong Hi (528 trở đi) về c00115.",
+  "seq": 528,
+  "quote": "Họ Phong? Nói như vậy thì hắn chính là Liệt Phong Thú đã trưởng thành",
+  "ly_do": "Mốc từ 528 là của cá thể Phong Hi (c00115), trang này là loài.",
+  "conf": "high"
+ },
+ {
+  "id": "x00038",
+  "name": "hỏa giao",
+  "action": "an",
+  "seq": 1602,
+  "quote": "làm nó hóa thành hỏa giao hùng hổ bổ nhào vào trong không trung",
+  "ly_do": "Tên chung cho hỏa giao do nhiều bảo vật/pháp thuật khác chủ biến ra.",
+  "conf": "high"
+ },
+ {
+  "id": "x00040",
+  "name": "Thiên Tuyệt ma thi",
+  "action": "giu",
+  "ly_do": "Thiên Sát ma thi (1133) là cách gọi khác của cùng cái xác; x00145 đã gộp.",
+  "conf": "high"
+ },
+ {
+  "id": "x00042",
+  "name": "Côn Bằng",
+  "action": "sua",
+  "sua": "Bỏ owner Hàn Lập; bỏ tên gọi \"Côn Bằng (đại bàng của Hàn Lập)\"; giữ tách với x00073, x00632.",
+  "seq": 1511,
+  "quote": "đánh giá thấp Côn Bằng Biến trong kinh trập quyết của Hàn Lập",
+  "ly_do": "Chủ sở hữu Hàn Lập sai: đây là chân linh, Hàn Lập chỉ biến thân theo.",
+  "conf": "med"
+ },
+ {
+  "id": "x00044",
+  "name": "Ngũ Sắc Khổng Tước",
+  "action": "sua",
+  "sua": "Bỏ owner lão già họ Dịch, Dịch đạo hữu (đây là chân linh/biến thân).",
+  "seq": 2302,
+  "quote": "trông thấy một chút biến thân Ngũ Sắc Khổng Tước",
+  "ly_do": "Chủ sở hữu \"lão già họ Dịch/Dịch đạo hữu\" sai: ông ta biến thân, không sở hữu.",
+  "conf": "high"
+ },
+ {
+  "id": "x00046",
+  "name": "Thải Phượng",
+  "action": "giu",
+  "ly_do": "Tên chân linh riêng (kể cả biến thân của Hàn Lập); không đủ căn cứ sửa.",
+  "conf": "med"
+ },
+ {
+  "id": "x00048",
+  "name": "Minh Trùng",
+  "action": "giu",
+  "ly_do": "Tên loài cụ thể (con cháu Minh Trùng Mẫu), khác x00013.",
+  "conf": "med"
+ },
+ {
+  "id": "x00052",
+  "name": "Cửu Khúc Linh Sâm",
+  "action": "giu",
+  "ly_do": "i00280 và các x trùng trong ghi chú không còn trong DB.",
+  "conf": "high"
+ },
+ {
+  "id": "x00054",
+  "name": "Ngân sí dạ xoa",
+  "action": "giu",
+  "ly_do": "x00474 đã gộp; một cá thể thống nhất.",
+  "conf": "med"
+ },
+ {
+  "id": "x00059",
+  "name": "Cửu Mục Huyết Thiềm",
+  "action": "giu",
+  "ly_do": "Đúng là hình chân linh Tiêu Minh hóa ra (seq 2359); con bị thiêu ở 2379 văn bản không nêu tên nên chỉ nên coi là chưa chắc.",
+  "conf": "low"
+ },
+ {
+  "id": "x00073",
+  "name": "Du Thiên Côn Bằng",
+  "action": "giu",
+  "ly_do": "Thiên địa yêu linh riêng tên, không đủ căn cứ gộp với x00042/x00632.",
+  "conf": "med"
+ },
+ {
+  "id": "x00090",
+  "name": "Oa oa",
+  "action": "sua",
+  "sua": "Mô tả: thông linh khôi lỗi do Giáp Thiên Mộc luyện, tặng Hàn Lập, hiện dạng bạch xà hoặc bạch y nữ tử.",
+  "seq": 1523,
+  "quote": "sau này sẽ gọi ngươi là Oa Oa",
+  "ly_do": "Mô tả ghi \"không rõ loại\" là sai; i00210/x00182 không còn trong DB.",
+  "conf": "high"
+ },
+ {
+  "id": "x00093",
+  "name": "Tử Văn Phệ Kim Trùng",
+  "action": "giu",
+  "ly_do": "Mười ba con Tử Văn riêng biệt, không phải Trùng Vương (x00005).",
+  "conf": "med"
+ },
+ {
+  "id": "x00099",
+  "name": "Hoàng Lương thạch linh",
+  "action": "giu",
+  "ly_do": "c02914 không còn trong DB; thực thể nhất quán.",
+  "conf": "high"
+ },
+ {
+  "id": "x00112",
+  "name": "Hỏa Nha",
+  "action": "sua",
+  "sua": "Bỏ owner Hàn Lập; bỏ mention seq 1077 khỏi thực thể.",
+  "seq": 219,
+  "quote": "Gia tộc chúng ta nếu không phải ngẫu nhiên mà được một con hỏa nha",
+  "ly_do": "Con hỏa nha thuộc gia tộc Từ, không phải Hàn Lập; mention 1077 (hơn ngàn con) là thứ khác.",
+  "conf": "high"
+ },
+ {
+  "id": "x00113",
+  "name": "Phi thiên ngô công",
+  "action": "tach",
+  "tach": [
+   {
+    "seqs": [
+     262
+    ],
+    "la": "giữ x00113 (hai con của tu sĩ Linh Thú Sơn, bỏ owner Liễu Ngọc, Lữ Thiên Mông)"
+   },
+   {
+    "seqs": [
+     646
+    ],
+    "la": "Lục Dực Sương Công (của nữ tu Ngự Linh Tông; xét gộp x01219)"
+   }
+  ],
+  "seq": 646,
+  "quote": "chính là kỳ trùng Lục Dực Sương Công",
+  "ly_do": "Hai loại rết khác nhau; owner Liễu Ngọc sai.",
+  "conf": "high"
+ },
+ {
+  "id": "x00116",
+  "name": "Yêu thi",
+  "action": "sua",
+  "sua": "Đổi tên \"Yêu thi (Cực Âm)\"; gộp owner Cực Âm lão tổ/Cực Âm tổ sư.",
+  "seq": 401,
+  "quote": "Yêu Thi",
+  "ly_do": "Owner lặp cùng một người dưới hai danh xưng; tên chung cần ghi rõ của ai.",
+  "conf": "med"
+ },
+ {
+  "id": "x00124",
+  "name": "Âm thú",
+  "action": "giu",
+  "ly_do": "Tên loài yêu thú nơi âm minh, thẻ loài hợp lệ.",
+  "conf": "med"
+ },
+ {
+  "id": "x00126",
+  "name": "Mộc Linh Anh",
+  "action": "sua",
+  "sua": "Thêm mốc seq 1133: đệ nhị Nguyên Anh tái xuất (đoạt xá Thiên Sát ma thi).",
+  "seq": 1133,
+  "quote": "đệ nhị Nguyên Anh của Hàn Lập sử dụng cô mộc linh anh hóa thành",
+  "ly_do": "Thiếu mốc đời sau arc: đệ nhị Nguyên Anh tái xuất ở 1133-1139.",
+  "conf": "high"
+ },
+ {
+  "id": "x00147",
+  "name": "Thái Âm Hỏa Điểu",
+  "action": "gop",
+  "keep": "x00006",
+  "seq": 1243,
+  "quote": "lúc trước đã dung hợp Thái Dương Tinh Hỏa, hiện tại lại hấp thu thêm Phệ Viêm",
+  "ly_do": "Thái Âm Hỏa Điểu là tiền thân của Phệ Linh Hỏa Điểu, x00006 đã có mốc 1191-1193 của nó.",
+  "conf": "high"
+ },
+ {
+  "id": "x00148",
+  "name": "Toan Lang Thú",
+  "action": "giu",
+  "ly_do": "Độc Giác Cự Lang và Toan Lang Thú cùng là tọa kỵ của Thiên Đông; văn bản không nói rõ, giữ nguyên.",
+  "conf": "low"
+ },
+ {
+  "id": "x00162",
+  "name": "Hắc phượng",
+  "action": "sua",
+  "sua": "Liên kết trang với c00080; không thêm mốc 1733 (Hắc Phượng Vương) vào x00162; 1970 là sự kiện của Tiểu Hồng.",
+  "seq": 1970,
+  "quote": "Đúng là nữ tử Tiểu Hồng của",
+  "ly_do": "Là chân thân của Tiểu Hồng (c00080); mốc 1733 trong ghi chú là Hắc Phượng Vương, người khác.",
+  "conf": "med"
+ },
+ {
+  "id": "x00172",
+  "name": "ngũ sắc không tước",
+  "action": "gop",
+  "keep": "x00044",
+  "seq": 1359,
+  "quote": "mặc dù thiếu chân huyết của ngũ sắc không tước",
+  "ly_do": "\"không tước\" là lỗi chính tả của Khổng Tước, cùng chân linh.",
+  "conf": "high"
+ },
+ {
+  "id": "x00177",
+  "name": "La Hầu Thú",
+  "action": "tach",
+  "tach": [
+   {
+    "seqs": [
+     1448,
+     1449,
+     1456
+    ],
+    "la": "La Hầu Thú (Minh Hà chi địa)"
+   },
+   {
+    "seqs": [
+     1448
+    ],
+    "la": "La Hầu ở Nhân giới (chỉ được nhắc lại)"
+   }
+  ],
+  "seq": 1448,
+  "quote": "La Hầu nơi này cùng La Hầu ở Nhân giới là hai con khác nhau",
+  "ly_do": "Trộn hai cá thể La Hầu.",
+  "conf": "high"
+ },
+ {
+  "id": "x00191",
+  "name": "Chân linh Kỳ lân",
+  "action": "sua",
+  "sua": "Chuyển mốc 1546, 1571 sang thực thể Kỳ ảnh (x00077, cùng x00188, x00742); giữ x00191 cho bản thể Chân linh.",
+  "seq": 1546,
+  "quote": "ngươi dù sao cũng chỉ là phân thần của Chân linh Kỳ lân năm đó",
+  "ly_do": "Mốc 1546, 1571 là của phân thần (Kỳ ảnh) cộng sinh với Tiêm Tiêm, không phải bản thể.",
+  "conf": "high"
+ },
+ {
+  "id": "x00192",
+  "name": "Ma ngạc",
+  "action": "sua",
+  "sua": "Gộp x01046 (Hắc Ngạc) vào x00192, liên kết c00057; thêm mốc seq 2105: lưu huyết mạch ấn ký lên Tam Thủ Ma Giao.",
+  "seq": 1592,
+  "quote": "Đại hán này đúng là đầu Hắc Uyên ngạc mới tiến giai thành công",
+  "ly_do": "Ma ngạc chính là Hắc Ngạc theo Bảo Hoa (c00057, x01046); thiếu mốc sau arc.",
+  "conf": "high"
+ },
+ {
+  "id": "x00217",
+  "name": "Tam Thủ Ma Giao",
+  "action": "giu",
+  "ly_do": "x00219 đã gộp; Hắc giao ba đầu là cùng con ma giao của Nguyên Yểm.",
+  "conf": "high"
+ },
+ {
+  "id": "x00225",
+  "name": "Tu La Thù",
+  "action": "giu",
+  "ly_do": "x00227 không còn trong DB; thẻ loài hợp lệ.",
+  "conf": "med"
+ },
+ {
+  "id": "x00632",
+  "name": "Côn Bằng Thánh linh",
+  "action": "giu",
+  "ly_do": "Nửa thánh hồn bị phong ấn là vật cụ thể, khác chân linh nói chung (x00042).",
+  "conf": "med"
+ }
+]

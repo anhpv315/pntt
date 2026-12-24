@@ -1,0 +1,301 @@
+[
+ {
+  "id": "c00548",
+  "name": "lão giả họ Ngạn",
+  "action": "gop",
+  "seq": 1548,
+  "quote": "ta và phụ thân ngươi năm đó cũng có vài phần giao tình.”",
+  "ly_do": "Cùng lão già tóc xám họ Ngạn quen Việt Tông ở Lôi Vân Các, sau gặp lại trong Ma Kim Sơn Mạch.",
+  "conf": "high",
+  "keep": "c00224"
+ },
+ {
+  "id": "c00222",
+  "name": "dị tộc nhân tóc xanh",
+  "action": "mo_trang",
+  "seq": 1585,
+  "quote": "đầu của dị tộc nhân giống như quả dưa hấu bị đại thủ vỗ nát vụn",
+  "ly_do": "Cá nhân đối đầu Hàn Lập ở nhiều cảnh (1549, 1577-1578, 1584-1585); nguyên anh bị phi kiếm chém ngay sau đó.",
+  "conf": "high",
+  "ten": "Lục Phát (dị tộc tóc xanh)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1585,
+   "ghi_chu": "Bị Hàn Lập vỗ nát đầu, chém nốt phần độn thoát"
+  }
+ },
+ {
+  "id": "c00551",
+  "name": "Cự thủ",
+  "action": "mo_trang",
+  "seq": 1553,
+  "quote": "“Được rồi, Cự thủ, nhong dùng Hấp hồn thuật của ngươi thôn phệ và tiêu hóa tinh hồn của ngươi kia",
+  "ly_do": "Ma thú có tên gọi riêng, nói và hành động ở 1553-1554.",
+  "conf": "med",
+  "ten": "Cự thủ (ma thú Ma Kim Sơn Mạch)",
+  "gioi_tinh": "không rõ",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00169",
+  "name": "nam tử họ Khuê",
+  "action": "mo_trang",
+  "seq": 1554,
+  "quote": "Đúng là tên nam tử họ Khuê lúc ở Lôi Vân Các thiếu chút nữa đã động thủ với Hàn Lập.",
+  "ly_do": "Phản diện xác định, xuất hiện nhiều cảnh (1554-1579); c02498 ở 1549 có vẻ là cùng người.",
+  "conf": "high",
+  "ten": "Nam tử họ Khuê (Ngân giao)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00224",
+  "name": "lão giả họ Ngạn",
+  "action": "mo_trang",
+  "seq": 1592,
+  "quote": "đuổi theo được lão giả họ Ngạn và cũng đánh chết lão nhưng không lấy được Chi tiên",
+  "ly_do": "Nhân vật xác định qua nhiều cảnh 1547-1585; c00548 gộp vào.",
+  "conf": "high",
+  "ten": "Lão giả họ Ngạn (Lôi Vân Trấn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 1592,
+   "ghi_chu": "Bị Hắc Uyên ngạc đuổi theo đánh chết (kể lại)"
+  }
+ },
+ {
+  "id": "c00553",
+  "name": "hán tử khô gầy",
+  "action": "giu",
+  "seq": 1578,
+  "quote": "tên hán tử khô gầy kia đột nhiên chạy đến bên gã dị tộc nhân tóc xanh",
+  "ly_do": "Tùy tùng vô danh, chỉ truyền âm một lần rồi rời đi.",
+  "conf": "high"
+ },
+ {
+  "id": "c00554",
+  "name": "Thánh tổ",
+  "action": "gop",
+  "seq": 1953,
+  "quote": "Năm đó, một cái Huyền Thiên Như Ý tàn phiến của ta bị đầu ma viên nọ lấy cắp ra ngoài",
+  "ly_do": "Bảo Hoa: Hắc Ngạc gọi \"Bảo Hoa đại nhân\", khớp Hoa đại nhân (1592), chủ tam ma và Như Ý tàn phiến bị ma viên trộm.",
+  "conf": "high",
+  "keep": "c00013"
+ },
+ {
+  "id": "c02547",
+  "name": "Sa lão phu nhân",
+  "action": "giu",
+  "seq": 1602,
+  "quote": "nữ là một lão bà tóc vàng, trên mặt đầy những nếp nhăn sâu dày",
+  "ly_do": "Chỉ xuất hiện trong một chương, không thấy trở lại trong dữ liệu.",
+  "conf": "med"
+ },
+ {
+  "id": "c00560",
+  "name": "Nho sinh",
+  "action": "mo_trang",
+  "seq": 1687,
+  "quote": "Nho sinh hẳn nhiên là thủ lĩnh của nhóm bốn người này",
+  "ly_do": "Thủ lĩnh nhóm bốn người được Hàn Lập cứu, xuất hiện ở 1685, 1687, 1697.",
+  "conf": "high",
+  "ten": "Nho sinh cụt tay (Huyền Vũ cảnh)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c02620",
+  "name": "Hỏa huynh",
+  "action": "mo_trang",
+  "seq": 1685,
+  "quote": "“Hỏa huynh, ngươi mau chóng phóng ra Cực Lôi Châu đi, bọn ta sẽ liều mạng một phen”",
+  "ly_do": "Thành viên có danh xưng của nhóm Nho sinh, nói và hành động ở 1685, 1687, 1697.",
+  "conf": "med",
+  "ten": "Hỏa huynh (đại hán giáp đỏ)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00561",
+  "name": "thanh niên họ Ông",
+  "action": "gop",
+  "seq": 1679,
+  "quote": "Thanh niên họ Ông buông tiểu đỉnh ra, nở nụ cười mà nói.",
+  "ly_do": "Chính là thanh niên họ Ông Đại Thừa đã nhờ Hàn Lập tìm Băng Phách tiên tử (lời nhờ được nhắc lại ở 1688, 1694).",
+  "conf": "high",
+  "keep": "c00559"
+ },
+ {
+  "id": "c02639",
+  "name": "lão giả tóc trắng của phân chi Cốc gia",
+  "action": "giu",
+  "seq": 1691,
+  "quote": "hắn là tộc trưởng của Cốc gia nhất mạch, nhưng chẳng qua chỉ là một gã tu sĩ Nguyên Anh hậu kỳ mà thôi.",
+  "ly_do": "Vai phụ một cảnh, chỉ được nhắc thêm một lần.",
+  "conf": "med"
+ },
+ {
+  "id": "c02662",
+  "name": "Huyết Tinh Thượng Nhân",
+  "action": "giu",
+  "seq": 1707,
+  "quote": "vị Huyết Tinh Thượng Nhân này cũng có thể xem như là một kỳ tài vạn năm khó tìm của Nhân tộc",
+  "ly_do": "Người đã ngã xuống, chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c00572",
+  "name": "lão phụ nhân",
+  "action": "mo_trang",
+  "seq": 1743,
+  "quote": "“Lệ Nương! Là nha đầu đã gả cho ngoại tộc?",
+  "ly_do": "Con gái Lũng gia lão tổ, em gái gia chủ, hành động ở 1738-1744.",
+  "conf": "high",
+  "ten": "Lệ Nương (Lũng gia)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00325",
+  "name": "Tiêu trưởng lão",
+  "action": "mo_trang",
+  "seq": 1758,
+  "quote": "“Tiêu trưởng lão yên tâm.",
+  "ly_do": "Trưởng lão Cốc gia đi cùng Hiểu Phong ở 1758, 1764, 1770; khác Tiêu trưởng lão ở 960.",
+  "conf": "med",
+  "ten": "Tiêu trưởng lão (Cốc gia)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c02738",
+  "name": "Bạch Cốt chân nhân",
+  "action": "giu",
+  "seq": 1758,
+  "quote": "Bạch Cốt chân nhân thần bí đột nhiên tới chơi.",
+  "ly_do": "Chỉ một câu nhắc đến, không đủ thông tin.",
+  "conf": "high"
+ },
+ {
+  "id": "c02746",
+  "name": "Lũng gia lão tổ",
+  "action": "gop",
+  "seq": 1761,
+  "quote": "Còn Lũng gia lão tổ mang theo đám Lũng gia tu sĩ ngồi ở hàng sau",
+  "ly_do": "Chính là Lũng gia lão tổ đã có trang.",
+  "conf": "high",
+  "keep": "c00015"
+ },
+ {
+  "id": "c00574",
+  "name": "Huy trưởng lão",
+  "action": "gop",
+  "seq": 1761,
+  "quote": "nghe nói họ Huy này tu luyện ma đạo đỉnh giai công pháp Thanh Mang Quyết.",
+  "ly_do": "Cùng khách khanh trưởng lão họ Huy của Lũng gia đã có trang.",
+  "conf": "high",
+  "keep": "c02747"
+ },
+ {
+  "id": "c02764",
+  "name": "Tham Thiên Chân Nhân",
+  "action": "giu",
+  "seq": 1767,
+  "quote": "bản thể của ta chính là bảo vật tùy thân của Tham Thiên Chân Nhân quý tộc năm xưa biến thành.",
+  "ly_do": "Nhân vật thượng cổ đã vẫn lạc, chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c00576",
+  "name": "thị nữ Thiên Bằng tộc",
+  "action": "giu",
+  "seq": 1779,
+  "quote": "Một lát sau một thị nữ vội vàng đi đến",
+  "ly_do": "Thị nữ vô danh, hai thị nữ ở hai cảnh khác nhau.",
+  "conf": "high"
+ },
+ {
+  "id": "c00585",
+  "name": "nữ tử Mộc tộc",
+  "action": "giu",
+  "seq": 1958,
+  "quote": "Nữ tử Mộc tộc bên cạnh, da thịt tái nhợt, trên mặt không có một chút huyết sắc",
+  "ly_do": "Vai phụ vô danh trong một trận đánh.",
+  "conf": "med"
+ },
+ {
+  "id": "c02938",
+  "name": "bạch phát lão giả Thánh đảo",
+  "action": "mo_trang",
+  "seq": 1962,
+  "quote": "\"Ha ha, Tuần đạo hữu nói không sai! Lúc trước Mạc tiền bối rời đi đích xác có nói qua với hai người chúng ta.\"",
+  "ly_do": "Được gọi Lạc huynh/Lạc đạo hữu, chủ sự Thánh đảo thay Mạc Giản Ly, hành động ở 1961-1965.",
+  "conf": "high",
+  "ten": "Lạc trưởng lão (Thánh đảo)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00586",
+  "name": "nam tử họ Tư",
+  "action": "mo_trang",
+  "seq": 1965,
+  "quote": "\"Tư hiền chất, ta muốn ngươi đi Man Hoang thế giới gặp mấy vị đại năng chi sĩ dị tộc một chuyến.",
+  "ly_do": "Trưởng lão Thánh đảo được Ngao Khiếu giao nhiệm vụ riêng, xuất hiện 1962-1965; còn được gọi \"Tuần đạo hữu\".",
+  "conf": "high",
+  "ten": "Nam tử họ Tư (Thánh đảo)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00330",
+  "name": "Thánh tổ Ma tộc",
+  "action": "giu",
+  "seq": 1967,
+  "quote": "Dù sao hóa thân Thánh tổ phủ xuống giới này chỉ là để thống lĩnh đại quân Ma tộc",
+  "ly_do": "Chỉ nhắc chung đến hóa thân/đẳng cấp Thánh tổ, không nêu danh tính.",
+  "conf": "med"
+ },
+ {
+  "id": "c00332",
+  "name": "lão giả họ Cố",
+  "action": "mo_trang",
+  "seq": 1972,
+  "quote": "Đúng là một lão giả mặt đen khoác áo bào xám!",
+  "ly_do": "Các chủ Đâu Nguyên các, trưởng lão Thiên Uyên thành, hành động ở 1972, 1978, 1987.",
+  "conf": "high",
+  "ten": "Cố các chủ (Đâu Nguyên các)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00333",
+  "name": "ngân phát lão giả",
+  "action": "mo_trang",
+  "seq": 1990,
+  "quote": "\"Cốc huynh, đây là chuyện gì vậy?",
+  "ly_do": "Lão giả tóc bạc chủ trì Trưởng lão hội, nhiều cảnh 1978-1998; c02984 (Cốc mỗ) nhiều khả năng cùng người.",
+  "conf": "high",
+  "ten": "Cốc trưởng lão (Thiên Uyên thành)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00588",
+  "name": "trưởng lão Thiên Uyên thành",
+  "action": "giu",
+  "seq": 1998,
+  "quote": "hai gã trưởng lão Thiên Uyên Thành và hai gã Ma Tộc tôn giả đánh nhau khó phân thắng bại",
+  "ly_do": "Gom nhiều trưởng lão vô danh.",
+  "conf": "high"
+ },
+ {
+  "id": "c02988",
+  "name": "Thủy phu nhân",
+  "action": "giu",
+  "seq": 1998,
+  "quote": "Không sai, lời của Thủy phu nhân cũng giống với ý lão phu.",
+  "ly_do": "Chỉ một cảnh họp, nói một lượt.",
+  "conf": "med"
+ }
+]

@@ -1,0 +1,1081 @@
+[
+ {
+  "id": "c00451",
+  "name": "Phòng tông chủ",
+  "names": [
+   "Phòng tông chủ",
+   "Phòng huynh",
+   "nam tử áo đen",
+   "nam tử hắc bào",
+   "hắc bào nam tử",
+   "Bổn tông chủ"
+  ],
+  "mentions": [
+   [
+    737,
+    "Phòng tông chủ"
+   ],
+   [
+    739,
+    "Phòng tông chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    737,
+    "Nam tử áo đen (hắc bào), tông chủ Âm La Tông, mang cự thú và đồng giáp luyện thi tới giúp Mộ Lan để thu sinh hồn; mắt hóa xanh biếc khi nổi giận.",
+    "[\"tông chủ Âm La Tông\", \"nam tử hắc bào\", \"Phòng huynh\"]"
+   ],
+   [
+    739,
+    "Tông chủ Thiên Sát Tông, tu Thiên Sát Chân Ma Công, bày Huyết la quang tráo, bay lên trời đấu tam đại tu sĩ",
+    "[\"Thiên Nam đệ nhất ma tu\", \"hợp tác với Mộ Lan\"]"
+   ]
+  ],
+  "relations": [
+   "Phòng tông chủ | thành viên | Âm La Tông | 737",
+   "Phòng tông chủ | đồng minh | khô gầy lão giả | 739"
+  ]
+ },
+ {
+  "id": "c01408",
+  "name": "Chúc thần sư",
+  "names": [
+   "Chúc thần sư",
+   "Chúc đạo hữu",
+   "lão giả khô gầy"
+  ],
+  "mentions": [
+   [
+    737,
+    "Chúc thần sư"
+   ]
+  ],
+  "profiles": [
+   [
+    737,
+    "Lão giả khô gầy đen thui, pháp sĩ Mộ Lan, dẫn đầu cuộc họp, từng biết về Ích Tà Thần Lôi và tam đại thần mộc.",
+    "[\"lão giả khô gầy\", \"mời Phòng tông chủ tới\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01409",
+  "name": "Tất thần sư",
+  "names": [
+   "Tất thần sư",
+   "Tất huynh",
+   "gã lùn họ Tất"
+  ],
+  "mentions": [
+   [
+    737,
+    "Tất thần sư"
+   ]
+  ],
+  "profiles": [
+   [
+    737,
+    "Gã lùn cao chưa tới bốn thước, pháp sĩ Mộ Lan, được dặn cho pháp sĩ cao cấp gọi Hư linh thú tấn công.",
+    "[\"gã lùn họ Tất\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01413",
+  "name": "Phượng phu nhân",
+  "names": [
+   "Phượng phu nhân",
+   "hồng sam mỹ phụ",
+   "hồng y mỹ phụ"
+  ],
+  "mentions": [
+   [
+    738,
+    "Phượng phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    738,
+    "Hồng sam mỹ phụ phe tu sĩ, giọng trong trẻo lạnh lùng, cho rằng hắc bào nhân chỉ là một phần nhỏ Ma Tông.",
+    "[\"hồng y mỹ phụ\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00452",
+  "name": "khô gầy lão giả",
+  "names": [
+   "khô gầy lão giả",
+   "Khô sấu lão giả",
+   "Chúc mỗ",
+   "lão giả khô gầy",
+   "Chúc thần sư",
+   "Chúc huynh"
+  ],
+  "mentions": [
+   [
+    739,
+    "khô gầy lão giả"
+   ],
+   [
+    740,
+    "khô gầy lão giả"
+   ]
+  ],
+  "profiles": [
+   [
+    739,
+    "Một trong Mộ Lan tam đại thần sư, chỉ huy phe pháp sĩ; tự xưng Chúc mỗ",
+    "[\"thần sư Mộ Lan\", \"chủ trì đại chiến phe pháp sĩ\"]"
+   ],
+   [
+    740,
+    "Thần sư Mộ Lan Nguyên Anh hậu kỳ, phối hợp với Âm La tông.",
+    "[\"thần sư Mộ Lan\", \"gọi hắc bào nữ tử là Lục phu nhân\"]"
+   ]
+  ],
+  "relations": [
+   "Phòng tông chủ | đồng minh | khô gầy lão giả | 739"
+  ]
+ },
+ {
+  "id": "c01420",
+  "name": "Lục phu nhân",
+  "names": [
+   "Lục phu nhân",
+   "hắc bào nữ tử"
+  ],
+  "mentions": [
+   [
+    739,
+    "Lục phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    739,
+    "Nữ tử hắc bào cho Mộ Lan dùng cự thú của họ",
+    "[\"đứng cạnh khô gầy lão giả\", \"chủ cự thú hoang dã\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00453",
+  "name": "Âm La Tông tông chủ",
+  "names": [
+   "Âm La Tông tông chủ",
+   "Hắc bào nam tử",
+   "Tấn quốc ma tu",
+   "Hắc bào nam tử đã giao đấu với Hợp Hoan lão ma"
+  ],
+  "mentions": [
+   [
+    747,
+    "Âm La Tông tông chủ"
+   ],
+   [
+    751,
+    "Âm La Tông tông chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    747,
+    "Nguyên Anh Hậu Kỳ, tông chủ Âm La Tông, có chí bảo Quỷ la phiên; bạn lữ bị Hàn Lập giết; sau rút về Tấn quốc.",
+    "[\"Âm La Tông\", \"Tấn quốc\", \"phu nhân bị giết\"]"
+   ],
+   [
+    751,
+    "Tông chủ Âm La Tông; Hàn Lập từng diệt song tu bạn lữ của hắn (chỉ được nhắc đến). Từng nói sẽ dùng Quỷ la phiên đối phó Hợp Hoan lão ma.",
+    "[\"đối thủ của Hợp Hoan lão ma trong biên giới chi chiến\"]"
+   ]
+  ],
+  "relations": [
+   "Âm La Tông tông chủ | đạo lữ | phu nhân Âm La Tông | 747",
+   "Hàn Lập | kẻ thù | Âm La Tông tông chủ | 747",
+   "Hợp Hoan lão ma | kẻ thù | Âm La Tông tông chủ | 747"
+  ]
+ },
+ {
+  "id": "c00454",
+  "name": "nam tu áo lam",
+  "names": [
+   "nam tu áo lam",
+   "nhị đệ"
+  ],
+  "mentions": [
+   [
+    761,
+    "nam tu áo lam"
+   ],
+   [
+    767,
+    "nam tu áo lam"
+   ]
+  ],
+  "profiles": [
+   [
+    761,
+    "Nhị đệ trong nhóm ba người",
+    "[\"Xương Châu\"]"
+   ],
+   [
+    767,
+    "Em kết nghĩa của Trần Xảo Thiên, Kết Đan kỳ.",
+    "[\"đệ tử Hóa Đao Ổ\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00455",
+  "name": "Mộ Lan pháp sĩ",
+  "names": [
+   "Mộ Lan pháp sĩ",
+   "Mộ Lan thần sư",
+   "Mộ Lan nhân"
+  ],
+  "mentions": [
+   [
+    761,
+    "Mộ Lan pháp sĩ"
+   ],
+   [
+    763,
+    "Mộ Lan pháp sĩ"
+   ]
+  ],
+  "profiles": [
+   [
+    761,
+    "Nghe nói tham gia vào việc nhập cốc (chỉ được nhắc đến)",
+    "[\"Mộ Lan\"]"
+   ],
+   [
+    763,
+    "Nghe nói sẽ tham gia vào Trụy Ma cốc; từng dùng cổ đăng gọi yêu cầm; Hàn Lập từng thoát khỏi tay và đại phá Mộ Lan thánh cầm (chỉ được nhắc đến).",
+    "[\"tu sĩ Mộ Lan\", \"có cổ đăng truyền thừa\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01487",
+  "name": "cổ tu sĩ hạ huyết chú",
+  "names": [
+   "Tu sĩ thượng cổ trên thạch thai",
+   "cổ tu sĩ",
+   "cổ tu sĩ hạ huyết chú",
+   "di hài",
+   "bộ hài cốt cổ tu sĩ"
+  ],
+  "mentions": [
+   [
+    783,
+    "Tu sĩ thượng cổ trên thạch thai"
+   ],
+   [
+    786,
+    "cổ tu sĩ hạ huyết chú"
+   ]
+  ],
+  "profiles": [
+   [
+    783,
+    "Di hài nằm trên thạch thai trong sào huyệt Hỏa Thiềm thú, trường bào vẫn còn linh quang.",
+    "[\"di hài trên thạch thai cạnh hồ dung nham\"]"
+   ],
+   [
+    786,
+    "Cổ tu sĩ thi triển Huyết chú chi môn rồi tọa hóa ở sào huyệt Hỏa Thiềm thú; di hài là chìa khóa mở cửa; để lại túi trữ vật.",
+    "[\"hài cốt trên thạch thai\", \"mang túi da đen ở hông\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00286",
+  "name": "Quỷ Linh Môn môn chủ",
+  "names": [
+   "Quỷ Linh Môn môn chủ",
+   "Vương môn chủ",
+   "Vương mỗ",
+   "Vương đạo hữu",
+   "hắc bào trung niên nhân",
+   "Quỷ Linh Môn thủ lĩnh",
+   "Môn chủ Quỷ Linh Môn",
+   "Vương sư huynh"
+  ],
+  "mentions": [
+   [
+    790,
+    "Quỷ Linh Môn môn chủ"
+   ],
+   [
+    794,
+    "Quỷ Linh Môn môn chủ"
+   ],
+   [
+    798,
+    "Quỷ Linh Môn môn chủ"
+   ]
+  ],
+  "profiles": [
+   [
+    790,
+    "Nguyên Anh Sơ Kỳ, lãnh đạo Quỷ Linh Môn vào nội cốc tìm Linh Miểu Viên; có bảy tám phần chắc nó tồn tại.",
+    "[\"bị gọi là Vương môn chủ\", \"đi cùng Ngụy Vô Nhai và Vương Thiên Cổ\"]"
+   ],
+   [
+    794,
+    "Môn chủ Quỷ Linh Môn dẫn đoàn tới tế đàn, nắm họa trục chứa tàn hồn Thương Khôn Thượng Nhân và dùng lửa ma. Truyện có chỗ gọi lẫn với Vương Thiên Cổ, chưa rõ có phải một người.",
+    "[\"môn chủ Quỷ Linh Môn\", \"giữ họa trục\", \"biết về Linh Miểu Viên\"]"
+   ],
+   [
+    798,
+    "Môn chủ Quỷ Linh Môn, tu sĩ Nguyên Anh luyện ma công, dẫn nhóm đến tế đàn Trụy Ma Cốc, hạ Kinh Hồn chú lên tinh hồn nho sinh. Truyện gọi 'Vương môn chủ' và 'Vương mỗ'; Vương Thiên Cổ gọi là sư huynh",
+    "[\"môn chủ Quỷ Linh Môn\", \"sư huynh của Vương Thiên Cổ\", \"giữ họa trục tinh hồn Thương Khôn\"]"
+   ]
+  ],
+  "relations": [
+   "Quỷ Linh Môn môn chủ | thành viên | Quỷ Linh Môn | 790",
+   "Quỷ Linh Môn môn chủ | chủ sở hữu | họa trục (tranh chứa tinh hồn) | 801",
+   "Quỷ Linh Môn môn chủ | kẻ thù | nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân) | 802",
+   "Ngụy Vô Nhai | đồng minh | Quỷ Linh Môn môn chủ | 794",
+   "Vương Thiên Cổ | huynh đệ | Quỷ Linh Môn môn chủ | 798",
+   "Ngụy Vô Nhai | đồng minh | Quỷ Linh Môn môn chủ | 798"
+  ]
+ },
+ {
+  "id": "c00457",
+  "name": "Chung trưởng lão",
+  "names": [
+   "Chung trưởng lão",
+   "Chung đạo hữu",
+   "Quỷ Linh Môn trưởng lão họ Chung",
+   "lão già họ Chung"
+  ],
+  "mentions": [
+   [
+    790,
+    "Chung trưởng lão"
+   ],
+   [
+    794,
+    "Chung trưởng lão"
+   ]
+  ],
+  "profiles": [
+   [
+    790,
+    "Trưởng lão Nguyên Anh của Quỷ Linh Môn, dẫn đệ tử tìm một bảo vật bí mật trong bãi loạn thạch.",
+    "[\"Nguyên Anh trưởng lão\", \"tách khỏi nhóm sau khi vào cốc\"]"
+   ],
+   [
+    794,
+    "Trưởng lão Nguyên Anh Trung Kỳ trong nhóm Quỷ Linh Môn, bị cấm chế thượng cổ nhỏ cuốn lấy.",
+    "[\"Nguyên Anh Trung Kỳ\", \"cùng nhóm đệ tử Quỷ Linh Môn\"]"
+   ]
+  ],
+  "relations": [
+   "Chung trưởng lão | thành viên | Quỷ Linh Môn | 790"
+  ]
+ },
+ {
+  "id": "c00458",
+  "name": "nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân)",
+  "names": [
+   "nho sinh",
+   "nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân)",
+   "tinh hồn",
+   "tinh hồn trong họa trục",
+   "phân thần Thương Khôn Thượng Nhân",
+   "hóa thân Thương Khôn Thượng Nhân",
+   "quỷ đầu độc giác"
+  ],
+  "mentions": [
+   [
+    801,
+    "nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân)"
+   ],
+   [
+    804,
+    "nho sinh"
+   ]
+  ],
+  "profiles": [
+   [
+    801,
+    "Tinh hồn ở trong họa trục, hóa thân của Thương Khôn Thượng Nhân, hiểu cách mở lối vào, dẫn nhóm vào không gian xám; Kinh Hồn chú không còn tác dụng với hắn ở đó",
+    "[\"nho sinh trong tranh\", \"bị hạ Kinh Hồn chú\", \"giao dịch với môn chủ Quỷ Linh Môn\"]"
+   ],
+   [
+    804,
+    "Quỷ mị có hồn thạch, xưng thuộc Thánh giới, muốn dụ ba người giải phong ấn cổ ma; bị Phá Hồn xà phá hồn thạch rồi hồi sinh dưới dạng quỷ đầu độc giác.",
+    "[\"có hồn thạch xanh biếc\", \"nói về thánh tổ đại nhân\", \"xưng bổn tôn khi hồi sinh\"]"
+   ]
+  ],
+  "relations": [
+   "Quỷ Linh Môn môn chủ | kẻ thù | nho sinh (tinh hồn hóa thân Thương Khôn Thượng Nhân) | 802"
+  ]
+ },
+ {
+  "id": "c01513",
+  "name": "Mộ Lan thần sư",
+  "names": [
+   "Mộ Lan thần sư",
+   "Mộ Lan thượng sư họ Nhạc",
+   "Mộ Lan Trọng thần sư"
+  ],
+  "mentions": [
+   [
+    824,
+    "Mộ Lan thần sư"
+   ]
+  ],
+  "profiles": [
+   [
+    824,
+    "Các pháp sư Mộ Lan tham gia diệt Cổ ma; thượng sư họ Nhạc triệu Mộ Lan thánh cầm; truyện dùng nhiều cách gọi chưa rõ có phải cùng một người",
+    "[\"Mộ Lan nhân\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00462",
+  "name": "thánh nữ",
+  "names": [
+   "Thánh nữ",
+   "thánh nữ"
+  ],
+  "mentions": [
+   [
+    847,
+    "thánh nữ"
+   ],
+   [
+    856,
+    "Thánh nữ"
+   ]
+  ],
+  "profiles": [
+   [
+    847,
+    "(chỉ được nhắc đến) Cùng khách nhân từ Đại Tấn đến gần Thiên Lan thánh điện để chủ trì nghi lễ khai linh",
+    "[\"chủ trì khai linh\", \"Thiên Lan thánh điện\"]"
+   ],
+   [
+    856,
+    "(chỉ được nhắc đến) Sẽ cùng hai đại tiên sư dùng thánh khí gọi phân thân Thánh thú tìm Hàn Lập.",
+    "[\"thuộc thánh điện\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01556",
+  "name": "Từ đạo hữu",
+  "names": [
+   "Từ đạo hữu",
+   "thanh tú thanh niên",
+   "đại tiên sư họ Từ",
+   "thanh niên Đột Ngột tộc"
+  ],
+  "mentions": [
+   [
+    860,
+    "Từ đạo hữu"
+   ],
+   [
+    865,
+    "thanh tú thanh niên"
+   ]
+  ],
+  "profiles": [
+   [
+    860,
+    "Đại tiên sư nguyên anh hậu kỳ; đuổi theo đệ nhị nguyên anh của Hàn Lập.",
+    "[\"hộ pháp thánh nữ\", \"đi cùng tử y mỹ phụ\"]"
+   ],
+   [
+    865,
+    "Tu sĩ Đột Ngột tộc truy đuổi nguyên anh thứ hai của Hàn Lập trên thảo nguyên",
+    "[\"chín xa luân bích lục\", \"nhắc tới Cổ Ma\"]"
+   ]
+  ],
+  "relations": [
+   "Từ đạo hữu | đồng minh | Thiên Lan thánh nữ | 860"
+  ]
+ },
+ {
+  "id": "c01578",
+  "name": "Vương nhi",
+  "names": [
+   "Vương nhi",
+   "bóng người cao lớn trong hắc khí",
+   "độc tử",
+   "con trai thi vương"
+  ],
+  "mentions": [
+   [
+    873,
+    "Vương nhi"
+   ],
+   [
+    874,
+    "bóng người cao lớn trong hắc khí"
+   ]
+  ],
+  "profiles": [
+   [
+    873,
+    "Thi trong quan tài bên trái, mới mất phân thần và kim cương tráo, tu Minh hà thiên thi quyết.",
+    "[\"con của đại vương\", \"quan tài đá bên trái\"]"
+   ],
+   [
+    874,
+    "Con trai duy nhất của đại vương, mới tiến giai thi vương, bị quở và bắt trở vào quan tài.",
+    "[\"gọi đại vương là phụ vương\"]"
+   ]
+  ],
+  "relations": [
+   "trung niên nam tử trong quan tài giữa | cha mẹ | Vương nhi | 873",
+   "đại vương (thi vương nam) | cha mẹ | bóng người cao lớn trong hắc khí | 878"
+  ]
+ },
+ {
+  "id": "c01592",
+  "name": "Cuồng Sa thượng nhân",
+  "names": [
+   "Cuồng Sa thượng nhân",
+   "hoàng bào đại hán",
+   "Hoàng mỗ",
+   "Cuồng Sa lão quỷ"
+  ],
+  "mentions": [
+   [
+    881,
+    "Cuồng Sa thượng nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    881,
+    "Tu sĩ bàng môn tả đạo nổi tiếng, chủ lạc hồn sa, cầm đầu vụ vây Huyễn vương",
+    "[\"hồ lô vàng\", \"lạc hồn sa\", \"mượn Lam Tinh thần sa từ Thiên Thạch mỗ mỗ\"]"
+   ]
+  ],
+  "relations": [
+   "Cuồng Sa thượng nhân | kẻ thù | Huyễn Diệp vương | 881",
+   "Cuồng Sa thượng nhân | đồng minh | Thiên Phong chân nhân | 881",
+   "Hàn Lập | kẻ thù | Cuồng Sa thượng nhân | 881"
+  ]
+ },
+ {
+  "id": "c01598",
+  "name": "Ngọc Hoa phu nhân",
+  "names": [
+   "Ngọc Hoa phu nhân"
+  ],
+  "mentions": [
+   [
+    884,
+    "Ngọc Hoa phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    884,
+    "(chỉ được nhắc đến) Dùng thi binh phá vây của Thất tử Tam sát",
+    "[\"có thi binh, linh thi cao giai\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01614",
+  "name": "Ngọc phu nhân",
+  "names": [
+   "Ngọc phu nhân",
+   "Ngọc di",
+   "mỹ phụ"
+  ],
+  "mentions": [
+   [
+    892,
+    "Ngọc phu nhân"
+   ]
+  ],
+  "profiles": [
+   [
+    892,
+    "Người dẫn đoàn quận chúa đến Hoàng Thanh quan; quận chúa gọi là Ngọc di. Truyện gọi lão đạo cô bàn bạc là cô mẫu của mỹ phụ họ Ngọc nên có thể là cùng một người (suy ra)",
+    "[\"người nuôi dạy quận chúa\", \"mỹ phụ trung niên họ Diệp/họ Ngọc bàn kế với lão đạo cô\"]"
+   ]
+  ],
+  "relations": [
+   "Lục Tú quận chúa | khác | Ngọc phu nhân | 892"
+  ]
+ },
+ {
+  "id": "c01642",
+  "name": "hòa thượng xấu xí",
+  "names": [
+   "hòa thượng xấu xí",
+   "tăng nhân",
+   "Sửu lậu hoà thượng"
+  ],
+  "mentions": [
+   [
+    909,
+    "hòa thượng xấu xí"
+   ],
+   [
+    910,
+    "Sửu lậu hoà thượng"
+   ]
+  ],
+  "profiles": [
+   [
+    909,
+    "Tăng nhân đi cùng Ô Ích, ngầm cảnh báo Hàn Lập có thể bị chặn ngoài phường thị.",
+    "[\"đi cùng Ô Ích\", \"bên phật tông giữ phường thị\"]"
+   ],
+   [
+    910,
+    "Có mặt trong vụ đối chất ở khu chợ, đứng ngoài cuộc.",
+    "[\"Hoà thượng xấu xí đi cùng Ô Ích lão đạo\"]"
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c01656",
+  "name": "lão nhân mắt tam giác",
+  "names": [
+   "lão nhân mắt tam giác",
+   "lão giả mắt tam giác"
+  ],
+  "mentions": [
+   [
+    915,
+    "lão nhân mắt tam giác"
+   ],
+   [
+    917,
+    "lão giả mắt tam giác"
+   ]
+  ],
+  "profiles": [
+   [
+    915,
+    "Trưởng lão Âm La Tông cùng Cát Thiên Hào canh cửa khu chợ.",
+    "[\"Âm La Tông, gọi Cát Thiên Hào là Cát trưởng lão\"]"
+   ],
+   [
+    917,
+    "Trưởng lão Âm La tông canh lối ra phường thị, sau cáo từ rời đi.",
+    ""
+   ]
+  ],
+  "relations": []
+ },
+ {
+  "id": "c00208",
+  "name": "lão giả họ Phú",
+  "names": [
+   "lão giả họ Phú",
+   "Phú huynh",
+   "Phú mỗ",
+   "Phú sư huynh",
+   "lão già họ Phú",
+   "Phú đạo hữu",
+   "Phú lão giả"
+  ],
+  "mentions": [
+   [
+    940,
+    "lão giả họ Phú"
+   ],
+   [
+    948,
+    "lão giả họ Phú"
+   ],
+   [
+    952,
+    "lão giả họ Phú"
+   ],
+   [
+    959,
+    "lão giả họ Phú"
+   ]
+  ],
+  "profiles": [
+   [
+    940,
+    "Trưởng lão Cửu U tông, tinh thông đan đạo, có phối phương Bồi Anh đan hơn trăm năm. Mưu tính bắt Âm Chi Mã ba mươi năm. Trở mặt với đa số đồng giai trong tông vì ân oán. Mang Tử U Châu vào Âm Dương Quật.",
+    "[\"sư huynh của Thường Chỉ Phương\", \"sở hữu Minh hà chi trang mua ở phường thị ngầm\", \"Lâm Ngân Bình nhắc tên 'Phú Thành' ngay sau khi Cát Thiên Hào nói Cửu U tông xuất hiện ở Nam Cương, có thể là cùng"
+   ],
+   [
+    948,
+    "Tu sĩ Nguyên Anh, dẫn đầu nhóm tìm Âm chi mã, biết phương pháp luyện bồi anh đan; dùng Tử U châu, tỏa liên phun hắc hỏa. Cuối lô bị nhốt trong kén Sát hồn ti.",
+    "[\"sư huynh của hắc y mỹ phụ họ Thường (Cửu U Tông)\", \"cho Hàn Lập thêm một Tử u thần quang\", \"nắm phương pháp luyện bồi anh đan\"]"
+   ],
+   [
+    952,
+    "Đồng bạn bị nhốt trong kén xám, trở nên suy yếu; nhắc Hàn Lập cẩn thận ảo thuật.",
+    "[\"Hàn Lập có hẹn với nhóm lão giả họ Phú\", \"bị Sát Hồn Ti nhốt trong kén\"]"
+   ],
+   [
+    959,
+    "Trưởng lão Cửu U tông, người tổ chức chuyến lấy Âm Chi mã; được Hàn Lập cứu khỏi cự kiển, luyện thành năm viên Bồi Nguyên đan và đưa Hàn Lập ba viên. Bị Độc Thánh môn truy tìm.",
+    "[\"Cửu U tông\", \"luyện đan bằng anh hỏa\", \"sư huynh của Thường sư muội (hắc y mỹ phụ)\"]"
+   ]
+  ],
+  "relations": [
+   "lão giả họ Phú | huynh đệ | Thường Chỉ Phương | 940",
+   "lão giả họ Phú | thành viên | Cửu U tông | 940",
+   "lão giả họ Phú | chủ sở hữu | Tử U Châu | 941",
+   "lão giả họ Phú | chủ sở hữu | Minh hà chi trang | 941",
+   "lão giả họ Phú | huynh đệ | hắc y mỹ phụ họ Thường | 948",
+   "lão giả họ Phú | thành viên | Cửu U tông | 960",
+   "Hàn Lập | đồng minh | lão giả họ Phú | 940",
+   "Bạch Dao Di | khác | lão giả họ Phú | 940"
+  ]
+ },
+ {
+  "id": "c00292",
+  "name": "đại hán họ Nguyên",
+  "names": [
+   "đại hán họ Nguyên",
+   "Nguyên đạo hữu",
+   "Nguyên huynh",
+   "Nguyên mỗ",
+   "lão giả họ Nguyên"
+  ],
+  "mentions": [
+   [
+    940,
+    "đại hán họ Nguyên"
+   ],
+   [
+    948,
+    "đại hán họ Nguyên"
+   ],
+   [
+    952,
+    "đại hán họ Nguyên"
+   ]
+  ],
+  "profiles": [
+   [
+    940,
+    "Nguyên Anh trung kỳ, bá chủ một phương ở Nam Cương, đang ở thời kỳ mấu chốt đột phá bình cảnh. Lập huyết thệ trên Minh hà chi trang. Dùng Ngọc Như Ý khắc độc dẫn đường qua Vạn Độc cốc.",
+    "[\"cưỡi một con cự đại linh miết\", \"dùng lục sắc ngọc bài hộ thân\", \"hiểu rõ Âm Dương Quật, từng tới đây\"]"
+   ],
+   [
+    948,
+    "Tu sĩ Nguyên Anh trong nhóm, phát hiện tung tích Âm chi mã; dùng ngọc bài thả bò cạp có cánh và hồ lô lam phun tử vụ. Bị giết và bị Ngân sí dạ xoa ăn thịt.",
+    "[\"người đầu tiên phát hiện Âm chi mã trong Âm Dương Quật\", \"chết ở quảng trường có cự trúc lục\"]"
+   ],
+   [
+    952,
+    "Đồng bạn đã chết trước lô này, chỉ còn tàn thi trên quảng trường.",
+    "[\"thành viên nhóm cùng lão giả họ Phú\"]"
+   ]
+  ],
+  "relations": [
+   "đại hán họ Nguyên | thành viên | Độc Thánh môn | 940",
+   "đại hán họ Nguyên | chủ sở hữu | Ngọc Như Ý | 943"
+  ]
+ },
+ {
+  "id": "c01702",
+  "name": "tu sĩ mặt chữ điền",
+  "names": [
+   "tu sĩ mặt chữ điền",
+   "Nhị ca",
+   "Nhị tiểu tử",
+   "Đại ca",
+   "trung niên mặt chữ điền",
+   "mặt chữ điền tu sĩ",
+   "nhị ca",
+   "Diệp gia trưởng lão mặt chữ điền",
+   "Diệp mỗ",
+   "Diệp đạo hữu",
+   "Diệp huynh",
+   "trung niên tu sĩ mặt chữ điền"
+  ],
+  "mentions": [
+   [
+    942,
+    "tu sĩ mặt chữ điền"
+   ],
+   [
+    957,
+    "tu sĩ mặt chữ điền"
+   ],
+   [
+    958,
+    "mặt chữ điền tu sĩ"
+   ],
+   [
+    969,
+    "tu sĩ mặt chữ điền"
+   ],
+   [
+    976,
+    "Diệp gia trưởng lão mặt chữ điền"
+   ],
+   [
+    1004,
+    "trung niên mặt chữ điền"
+   ]
+  ],
+  "profiles": [
+   [
+    942,
+    "Trưởng lão Nguyên Anh trung kỳ của Diệp gia, chủ trì cuộc họp, dẫn mọi người tới tiểu hồ Nam Cương và hứa giao hai kiện ma khí cho cổ ma.",
+    "[\"được gọi là Nhị ca ở ch.942 nhưng Đại ca ở ch.944\", \"cháu của Thất thúc\"]"
+   ],
+   [
+    957,
+    "Cao giai tu sĩ Diệp gia, tức giận chất vấn bạch phát lão giả khi thiên tượng lộ ra.",
+    "[\"được đại trưởng lão gọi là Nhị ca\"]"
+   ],
+   [
+    958,
+    "Trưởng lão Diệp gia, anh của Đại trưởng lão; xuống đáy hồ kiểm tra, phát hiện thiếu hai trận sư.",
+    "[\"Nhị ca của Đại trưởng lão Diệp gia\"]"
+   ],
+   [
+    969,
+    "Tu sĩ Diệp gia tu vi cao nhất sau nho sinh và quái nhân, một mình đi dò Côn Ngô điện, mang Di Thiên trạc.",
+    "[\"nho sinh gọi là nhị ca\"]"
+   ],
+   [
+    976,
+    "Tu sĩ Nguyên Anh trung kỳ của Diệp gia, dùng Di Thiên trạc hộ thân và song phi kiếm; gọi Hàn Lập là Hàn trưởng lão rồi phủ nhận quen biết.",
+    "[\"Diệp gia\", \"chủ Di Thiên trạc\", \"Nguyên Anh trung kỳ\", \"đã vào cấm chế Côn Ngô Sơn trước Kiền lão ma\"]"
+   ],
+   [
+    1004,
+    "Tu sĩ Diệp gia Nguyên Anh trung kỳ, dùng cốt hoàn phỏng chế Ánh Nguyệt Hoàn (Di Thiên Trạc); bị phong trụ của Hắc Phong kỳ phân thây, Nguyên Anh bị Nguyên Sát nuốt.",
+    "[\"thu giữ Nguyên Anh của hai đồng tộc đã chết\", \"dùng thanh sắc phi kiếm, nhân kiếm hợp nhất\"]"
+   ]
+  ],
+  "relations": [
+   "tu sĩ mặt chữ điền | thành viên | Diệp gia | 942",
+   "tu sĩ mặt chữ điền | thành viên | Diệp gia | 957",
+   "mặt chữ điền tu sĩ | huynh đệ | Đại trưởng lão Diệp gia | 958",
+   "tu sĩ mặt chữ điền | huynh đệ | nho sinh | 969",
+   "Diệp gia trưởng lão mặt chữ điền | thành viên | Diệp gia | 976",
+   "Diệp gia trưởng lão mặt chữ điền | chủ sở hữu | Di Thiên trạc | 976",
+   "Thất thúc | khác | tu sĩ mặt chữ điền | 942",
+   "Kiền lão ma | đồng minh | Diệp gia trưởng lão mặt chữ điền | 976"
+  ]
+ },
+ {
+  "id": "c01709",
+  "name": "Tông mỗ",
+  "names": [
+   "Tông mỗ",
+   "Tông huynh",
+   "Đại trưởng lão",
+   "thần bí tu sĩ",
+   "đại trưởng lão áo trắng",
+   "đại trưởng lão"
+  ],
+  "mentions": [
+   [
+    947,
+    "Tông mỗ"
+   ],
+   [
+    960,
+    "đại trưởng lão áo trắng"
+   ]
+  ],
+  "profiles": [
+   [
+    947,
+    "Đại trưởng lão Âm La tông, họ Tông, điều khiển Ngũ tử đồng tâm ma diệt Hà gia ở Nam Cương; sẽ ở lại Nam Cương một năm để truy tìm kẻ đoạt Âm La phiên.",
+    "[\"sư huynh của Tứ trưởng lão Âm La tông\", \"chưa lộ diện\"]"
+   ],
+   [
+    960,
+    "Người được hai hắc sam tu sĩ gọi là đại trưởng lão, đang truy tìm lão giả họ Phú và kẻ họ Hàn quanh Vạn Độc cốc; quyết định tới Phổ Vân phủ và gọi Ngô, Tiêu hai trưởng lão đi cùng. Truyện không nói rõ thuộc tông môn nào.",
+    "[\"năm bóng người áo trắng\", \"canh giữ gần Âm Dương quật, Vạn Độc cốc\", \"thuộc hạ là hắc sam tu sĩ\"]"
+   ]
+  ],
+  "relations": [
+   "Tông mỗ | thành viên | Âm La tông | 947",
+   "Tông mỗ | huynh đệ | Tứ trưởng lão | 947",
+   "đại trưởng lão áo trắng | kẻ thù | Hàn Lập | 960",
+   "hắc bào lão giả | khác | Tông mỗ | 947"
+  ]
+ },
+ {
+  "id": "c01715",
+  "name": "hắc y mỹ phụ họ Thường",
+  "names": [
+   "hắc y mỹ phụ họ Thường",
+   "Thường sư muội",
+   "Thường đạo hữu",
+   "nữ tử họ Thường",
+   "hắc y mỹ phụ",
+   "mỹ phụ"
+  ],
+  "mentions": [
+   [
+    948,
+    "hắc y mỹ phụ họ Thường"
+   ],
+   [
+    952,
+    "hắc y mỹ phụ"
+   ],
+   [
+    959,
+    "Thường sư muội"
+   ]
+  ],
+  "profiles": [
+   [
+    948,
+    "Trưởng lão Cửu U Tông, sư muội lão giả họ Phú; dùng ba phi kiếm đỏ hợp thành cự kiếm, tiểu thuẫn xanh và pháp luân Phật môn phát thất sắc linh quang.",
+    "[\"trưởng lão ma môn nhưng có pháp bảo Phật môn\", \"nhận ra Sát hồn ti và Ngân sí dạ xoa\"]"
+   ],
+   [
+    952,
+    "Tu sĩ Nguyên Anh trung kỳ, đồng hành với Hàn Lập; dùng Phật Môn Pháp Luân, đàn phi xà, bạch ngọc hồ điệp, Kim Tiễn đao. Bị Ngân Sí Dạ Xoa giết thân thể, Nguyên Anh bị bắt nhốt trong kén.",
+    "[\"đồng bạn của lão giả họ Phú\", \"gọi Hàn Lập là Hàn huynh/Hàn đạo hữu\"]"
+   ],
+   [
+    959,
+    "Đồng bạn trong chuyến đi Âm Dương quật, đã chết; nguyên anh bị sát hồn ti chế trụ rồi bị ngân sí dạ xoa nuốt (chỉ được nhắc đến).",
+    "[\"sư muội của lão giả họ Phú\", \"chết ở Âm Dương quật\"]"
+   ]
+  ],
+  "relations": [
+   "hắc y mỹ phụ họ Thường | thành viên | Cửu U Tông | 950",
+   "hắc y mỹ phụ | đồng minh | lão giả họ Phú | 952",
+   "Thường sư muội | khác | lão giả họ Phú | 961",
+   "lão giả họ Phú | huynh đệ | hắc y mỹ phụ họ Thường | 948",
+   "Hàn Lập | đồng minh | hắc y mỹ phụ | 952"
+  ]
+ },
+ {
+  "id": "c00474",
+  "name": "đại trưởng lão Diệp gia",
+  "names": [
+   "Đại trưởng lão Diệp gia",
+   "đại trưởng lão Diệp gia",
+   "nho sinh",
+   "bạch bào nho sinh",
+   "Tam đệ",
+   "Tam tiểu tử",
+   "Tiểu tam",
+   "Diệp gia đại trưởng lão",
+   "Bạch bào nho sinh",
+   "Diệp mỗ",
+   "nho sinh áo bào trắng",
+   "Diệp đạo hữu",
+   "nho sinh áo trắng",
+   "nho sĩ áo trắng"
+  ],
+  "mentions": [
+   [
+    957,
+    "đại trưởng lão Diệp gia"
+   ],
+   [
+    958,
+    "Đại trưởng lão Diệp gia"
+   ],
+   [
+    963,
+    "Diệp gia đại trưởng lão"
+   ],
+   [
+    969,
+    "nho sinh"
+   ],
+   [
+    988,
+    "Diệp gia đại trưởng lão"
+   ],
+   [
+    996,
+    "Bạch bào nho sinh"
+   ],
+   [
+    999,
+    "Diệp gia đại trưởng lão"
+   ],
+   [
+    1004,
+    "bạch bào nho sinh"
+   ]
+  ],
+  "profiles": [
+   [
+    957,
+    "Đại trưởng lão của Diệp gia, đệ nhất thế gia Đại Tấn, chỉ huy việc giải phong ấn Côn Ngô Sơn và ra lệnh rút lui ẩn trốn.",
+    "[\"gọi tu sĩ mặt chữ điền là Nhị ca\", \"gọi Linh Long là hiền chất\"]"
+   ],
+   [
+    958,
+    "Người lãnh đạo Diệp gia trong việc khai quật Côn Ngô sơn, muốn đoạt hai kiện thông thiên linh bảo; dùng phi đao hắc hồng truyền thừa của Diệp gia và tinh huyết đánh lui sư cầm thú.",
+    "[\"Đại trưởng lão Diệp gia\", \"thứ ba trong anh em, gọi mặt chữ điền tu sĩ là Nhị ca\", \"dùng cờ xanh phun lục vụ và phi đao hắc hồng\"]"
+   ],
+   [
+    963,
+    "Nguyên Anh hậu kỳ, chỉ huy Diệp gia phá cấm Côn Ngô Sơn nhằm lấy Thông Thiên Linh bảo; mang Cổ ma ('Hàn trưởng lão') theo; cài hậu thủ cho ảo trận tự bạo.",
+    "[\"Thất thúc gọi là Tam tiểu tử\", \"Diệp gia chuẩn bị nhiều năm, có bí bảo phá cấm\"]"
+   ],
+   [
+    969,
+    "Đại trưởng lão Diệp gia; chọn đi Linh Bảo các, cho bày Tử Vi Thất Tinh đại trận cản người theo sau; từng chém sư cầm thú gần nửa thân.",
+    "[\"gọi Đại đầu quái nhân là Thất thúc\", \"gọi tu sĩ mặt chữ điền là nhị ca\"]"
+   ],
+   [
+    988,
+    "Nguyên Anh hậu kỳ, chấp chưởng nhất mạch hoàng tộc Đại Tấn; tấn công nhóm Âm La Tông; bí mật đề nghị Hàn Lập liên thủ để Diệp gia lấy Bát Linh Thước.",
+    "[\"Diệp gia là đệ nhất thế gia Đại Tấn\", \"có một trưởng bối cùng vào núi\", \"lo âu vì không thấy quái nhân đầu to\"]"
+   ],
+   [
+    996,
+    "Đại trưởng lão Diệp gia, nhận ra Cửu Chân Phục Ma Trận; lôi kéo Lung Mộng để lấy Bát Linh Xích, cho hai người Diệp gia ẩn thân tiếp cận bảo vật.",
+    "[\"Diệp gia đại trưởng lão\", \"xuất hiện tại cung điện Côn Ngô Sơn\"]"
+   ],
+   [
+    999,
+    "Được mấy tu sĩ Diệp gia vây quanh nhưng Hàn Lập phát hiện chỉ là linh khí ảo ảnh; chân thân không rõ ở đâu.",
+    "[\"đại trưởng lão Diệp gia\"]"
+   ],
+   [
+    1004,
+    "Đại trưởng lão Diệp gia, ẩn thân rồi dùng Hắc Huyết Nhận chém quái nhân phản bội; bị Nguyên Sát đánh xuyên tim nhưng như không hề hấn; liên thủ tạm với Lung Mộng.",
+    "[\"sử dụng Hắc Huyết Nhận\", \"có huyễn ảnh phân thân\", \"gọi đại đầu quái nhân là Thất thúc\"]"
+   ]
+  ],
+  "relations": [
+   "đại trưởng lão Diệp gia | thành viên | Diệp gia | 957",
+   "Đại trưởng lão Diệp gia | thành viên | Diệp gia | 958",
+   "Đại trưởng lão Diệp gia | kẻ thù | sư cầm thú | 960",
+   "Diệp gia đại trưởng lão | thành viên | Diệp gia | 963",
+   "nho sinh | thành viên | Diệp gia | 969",
+   "Diệp gia đại trưởng lão | thành viên | Diệp gia | 992",
+   "Bạch bào nho sinh | thành viên | Diệp gia | 997",
+   "Diệp gia đại trưởng lão | thành viên | Diệp gia | 999"
+  ]
+ }
+]

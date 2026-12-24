@@ -1,0 +1,316 @@
+[
+ {
+  "id": "c01147",
+  "name": "Thanh phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ xuất hiện một cảnh mua yêu đan, người qua đường.",
+  "conf": "high"
+ },
+ {
+  "id": "c00422",
+  "name": "Quy yêu",
+  "action": "gop",
+  "seq": 1108,
+  "quote": "đây không phải là Quy Yêu năm đó cùng Độc Giao",
+  "ly_do": "Chương 1108 nhận ra đúng Quy yêu năm xưa đi cùng Độc Giao; c01909 đã có trang.",
+  "conf": "high",
+  "keep": "c01909"
+ },
+ {
+  "id": "c00423",
+  "name": "Phạm phu nhân",
+  "action": "gop",
+  "seq": 522,
+  "quote": "Vị Phạm tả sứ của Diệu Âm môn không ngờ cũng xuất hiện",
+  "ly_do": "Phạm phu nhân, Phạm tả sứ rồi môn chủ Diệu Âm Môn là Phạm Tĩnh Mai (xưng tên ở seq 393); c00420 cũng nên gộp vào đây.",
+  "conf": "med",
+  "keep": "c00267"
+ },
+ {
+  "id": "c01155",
+  "name": "Lưu phu nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được nhắc một lần là không thấy đâu.",
+  "conf": "high"
+ },
+ {
+  "id": "c01175",
+  "name": "Mai nữ tử",
+  "action": "gop",
+  "seq": 554,
+  "quote": "Khuôn mặt xinh đẹp của nữ tử họ Mai",
+  "ly_do": "Nữ tử họ Mai đi cùng huynh trưởng trên đảo chính là Mai Ngưng (cùng bị hút vào Âm Minh).",
+  "conf": "med",
+  "keep": "c00095"
+ },
+ {
+  "id": "c01176",
+  "name": "Mai nam tử",
+  "action": "mo_trang",
+  "seq": 554,
+  "quote": "Nam tử họ Mai kia nhìn một màn trên đảo",
+  "ly_do": "Có vai ở nhiều cảnh (554, 555) và cái chết ảnh hưởng tới Mai Ngưng.",
+  "conf": "med",
+  "ten": "Huynh trưởng họ Mai (anh Mai Ngưng)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 577,
+   "ghi_chu": "Đã chết ở Âm Minh; Mai Ngưng nhận ra di vật"
+  }
+ },
+ {
+  "id": "c00425",
+  "name": "Đại trưởng lão",
+  "action": "mo_trang",
+  "seq": 575,
+  "quote": "Liền hướng đại trưởng lão trong thôn nói rõ chuyện chuẩn bị rời đi",
+  "ly_do": "Trưởng lão đứng đầu thôn, xuất hiện nhiều cảnh 568-575 và cung cấp tin Bạo Phong Sơn.",
+  "conf": "low",
+  "ten": "Đại trưởng lão (thôn ở Âm Minh)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00427",
+  "name": "huynh trưởng của Mai Ngưng",
+  "action": "gop",
+  "seq": 577,
+  "quote": "trang phục này chính là đồ mà ta may cho gia huynh",
+  "ly_do": "Cùng là anh của Mai Ngưng; c01188 cũng nên gộp vào đây.",
+  "conf": "med",
+  "keep": "c01176"
+ },
+ {
+  "id": "c00428",
+  "name": "Thu sư huynh",
+  "action": "giu",
+  "ly_do": "Đệ tử phụ trách tuyển đồ, chỉ có vai phụ ở 584-585, không ảnh hưởng tình tiết sau.",
+  "conf": "med"
+ },
+ {
+  "id": "c00429",
+  "name": "Miêu sư huynh",
+  "action": "giu",
+  "ly_do": "Vai kiểm tra đệ tử ở 584 rồi chỉ được nhắc ở 586.",
+  "conf": "med"
+ },
+ {
+  "id": "c00273",
+  "name": "Vương sư huynh",
+  "action": "mo_trang",
+  "seq": 590,
+  "quote": "Lớn nhất trong đám này là Vương sư huynh",
+  "ly_do": "Thủ lĩnh nhóm bắt hồ, nói và hành động qua các chương 590-602.",
+  "conf": "high",
+  "ten": "Vương sư huynh (Lạc Vân Tông, nhóm bắt Tuyết Vân Hồ)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00431",
+  "name": "Vũ sư đệ",
+  "action": "mo_trang",
+  "seq": 607,
+  "quote": "Vũ sư đệ. Ta biết ngươi không quản việc ở Thiên Tuyền Phong",
+  "ly_do": "Tu sĩ Kết Đan dẫn đội Thí kiếm, vào cấm địa 604-613; c01230 (Vũ sư tổ) nên gộp vào đây.",
+  "conf": "high",
+  "ten": "Vũ sư đệ (Phong chủ Thiên Tuyền Phong)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00432",
+  "name": "bạch y thiếu phụ",
+  "action": "mo_trang",
+  "seq": 616,
+  "quote": "Bạch y thiếu phụ nhìn song tu bạn lữ của mình",
+  "ly_do": "Cá nhân xác định, xuất hiện ở 610, 615-617, là đạo lữ của gian tế.",
+  "conf": "med",
+  "ten": "Bạch y thiếu phụ (đạo lữ Bạch nho sinh)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null
+ },
+ {
+  "id": "c01253",
+  "name": "Việt huynh",
+  "action": "mo_trang",
+  "seq": 611,
+  "quote": "Quỷ Sát Quyết của Việt sư huynh tựa hồ tiến triển không ít",
+  "ly_do": "Tu sĩ Kết Đan canh cấm địa, dẫn đoàn đệ tử qua 610-614.",
+  "conf": "med",
+  "ten": "Việt sư huynh (canh giữ cấm địa)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c01258",
+  "name": "Bạch nho sinh",
+  "action": "mo_trang",
+  "seq": 618,
+  "quote": "nho sinh họ Bạch thì nhất thời thất thủ",
+  "ly_do": "Gian tế chánh đạo, nhân vật quan trọng của đoạn cấm địa 610-618.",
+  "conf": "high",
+  "ten": "Bạch nho sinh (Cổ Kiếm Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 618,
+   "ghi_chu": "Bị đám người lão giả họ Phó giết tại chỗ"
+  }
+ },
+ {
+  "id": "c01278",
+  "name": "hai lão già tóc bạc",
+  "action": "giu",
+  "ly_do": "Gom hai người (hai trưởng lão tóc bạc).",
+  "conf": "high"
+ },
+ {
+  "id": "c00435",
+  "name": "Trữ sư thúc",
+  "action": "giu",
+  "ly_do": "Chỉ được kể lại là đã chết, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c01302",
+  "name": "Khuyết sư đệ",
+  "action": "mo_trang",
+  "seq": 645,
+  "quote": "ngay cả người lẫn pháp bảo đều bị kim vân cắn nuốt",
+  "ly_do": "Cá nhân rõ, hành động ở 638, 644, 645.",
+  "conf": "high",
+  "ten": "Khuyết sư đệ (cẩm y thư sinh, đệ tử Toái Hồn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 645,
+   "ghi_chu": "Bị Phệ Kim Trùng của Hàn Lập cắn nuốt"
+  }
+ },
+ {
+  "id": "c01321",
+  "name": "Mộc Ly Thượng nhân",
+  "action": "giu",
+  "ly_do": "Chỉ được nhắc là sư phụ đã qua đời của Lữ Lạc.",
+  "conf": "high"
+ },
+ {
+  "id": "c00438",
+  "name": "Vưu đạo hữu",
+  "action": "mo_trang",
+  "seq": 684,
+  "quote": "tu sĩ họ Vưu từ nay về sau tại thế gian bị hình thần câu diệt",
+  "ly_do": "Tu sĩ Nguyên Anh trong nhóm phá cấm của Nam Lũng Hầu, giao đấu với Hàn Lập.",
+  "conf": "high",
+  "ten": "Vưu đạo hữu (tu sĩ mặt lạnh)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 684,
+   "ghi_chu": "Thân thể bị lam băng phá hủy, Nguyên Anh bị luyện hóa, hình thần câu diệt"
+  }
+ },
+ {
+  "id": "c00439",
+  "name": "Vân lão giả",
+  "action": "mo_trang",
+  "seq": 684,
+  "quote": "Nếu trở thành Trưởng lão Quỷ Linh Môn",
+  "ly_do": "Nhân vật chính của biến cố động phủ 670-684, phản bội Nam Lũng Hầu.",
+  "conf": "high",
+  "ten": "Vân lão giả (trưởng lão Quỷ Linh Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00440",
+  "name": "tu sĩ họ Vưu",
+  "action": "gop",
+  "seq": 670,
+  "quote": "Tên tu sĩ mặt lạnh họ Vưu",
+  "ly_do": "Cùng là tu sĩ họ Vưu mặt lạnh trong cùng nhóm.",
+  "conf": "high",
+  "keep": "c00438"
+ },
+ {
+  "id": "c01355",
+  "name": "sư tỷ của Nam Cung Uyển",
+  "action": "mo_trang",
+  "seq": 806,
+  "quote": "bạch y nữ tử Đại trưởng lão của Yểm Nguyệt Tông - sư tỷ của Nam Cung Uyển",
+  "ly_do": "Phản diện quan trọng 693-827; c01357, c01464, c01515 nên gộp vào đây.",
+  "conf": "high",
+  "ten": "Đại trưởng lão Yểm Nguyệt Tông (sư tỷ Nam Cung Uyển)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": {
+   "seq": 827,
+   "ghi_chu": "Trúng ma diễm của Cổ ma, Nguyên Anh hóa tro"
+  }
+ },
+ {
+  "id": "c00444",
+  "name": "Thích phu nhân",
+  "action": "mo_trang",
+  "seq": 702,
+  "quote": "Vị này chính là Hóa Ý Môn Thích phu nhân",
+  "ly_do": "Phụ trách sự vụ Cửu Quốc Minh, chủ trì nghị sự ở 702-707.",
+  "conf": "med",
+  "ten": "Thích phu nhân (Hóa Ý Môn)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00445",
+  "name": "Bặc đạo hữu",
+  "action": "gop",
+  "seq": 710,
+  "quote": "chủ trì Thiên Thai Cốc Bặc Vân Hạc đạo hữu",
+  "ly_do": "Bặc đạo hữu giữ Thiên Thai Cốc được giới thiệu tên Bặc Vân Hạc.",
+  "conf": "high",
+  "keep": "c01373"
+ },
+ {
+  "id": "c00446",
+  "name": "lão giả họ Mã",
+  "action": "mo_trang",
+  "seq": 720,
+  "quote": "vị trưởng lão Hạo Nhiên tông đó khi đối mặt với phong độn thuật",
+  "ly_do": "Tu sĩ Nguyên Anh đồng hành Hàn Lập ở 707-720; mất nhục thân, Nguyên Anh trốn thoát.",
+  "conf": "high",
+  "ten": "Lão giả họ Mã (trưởng lão Hạo Nhiên Tông)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c00448",
+  "name": "hồng sam lão giả",
+  "action": "mo_trang",
+  "seq": 727,
+  "quote": "“Đoạn sư điệt, Hàn sư thúc của các ngươi đã bế quan mấy ngày rồi?”",
+  "ly_do": "Hồng sam lão giả Phong chủ Hỏa Vân Phong chính là người họ Đoạn (Đoàn huynh, seq 610); c01239 (Đoạn sư đệ) nên gộp vào đây.",
+  "conf": "med",
+  "ten": "Đoạn sư điệt (Phong chủ Hỏa Vân Phong)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null
+ },
+ {
+  "id": "c01398",
+  "name": "Mộ Lan Thần sư",
+  "action": "gop",
+  "seq": 725,
+  "quote": "Hàn Lập làm thế nào mà thoát được khỏi tay của Mộ Lan thần sư",
+  "ly_do": "Thần sư mà Hàn Lập thoát khỏi tay là Trọng thần sư, người đã truy đuổi hắn.",
+  "conf": "med",
+  "keep": "c00199"
+ },
+ {
+  "id": "c01404",
+  "name": "Bạch phu nhân",
+  "action": "mo_trang",
+  "seq": 732,
+  "quote": "với thần thông Vân Tuyết quyết của Bạch đạo hữu",
+  "ly_do": "Tu sĩ Nguyên Anh được mời tham chiến (732), xuất thủ đánh Điền Chung (742); c01416, c01428 có thể là cùng người.",
+  "conf": "med",
+  "ten": "Bạch phu nhân (Vân Tuyết quyết)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null
+ }
+]

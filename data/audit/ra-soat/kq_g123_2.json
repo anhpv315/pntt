@@ -1,0 +1,301 @@
+[
+ {
+  "id": "c00387",
+  "name": "Tam phu nhân",
+  "action": "mo_trang",
+  "ten": "Tam phu nhân (Tần phủ)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": null,
+  "seq": 276,
+  "quote": "Vị Tam phu nhân này ở với mình đã nhiều năm như vậy như tay chân bên mình",
+  "ly_do": "Vợ Tần Ngôn, nói và hành động ở nhiều cảnh (276-279, 298).",
+  "conf": "med"
+ },
+ {
+  "id": "c00956",
+  "name": "Tam phu nhân",
+  "action": "gop",
+  "keep": "c00387",
+  "seq": 298,
+  "quote": "Tần Ngôn đương nhiên nghe ra được ý tứ trong lời nói của Tam phu nhân.",
+  "ly_do": "Cùng là Tam phu nhân của Tần Ngôn trong Tần trạch.",
+  "conf": "high"
+ },
+ {
+  "id": "c00393",
+  "name": "Ngũ muội",
+  "action": "mo_trang",
+  "ten": "Ngũ muội (Mông Sơn)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": {
+   "seq": 301,
+   "ghi_chu": "Độc và cấm chế phát tác, chết trên đường đến cứ điểm Hắc Sát giáo"
+  },
+  "seq": 301,
+  "quote": "Không lâu sau liền vĩnh viễn chìm vào bên trong hắc ám.",
+  "ly_do": "Nội ứng Hắc Sát giáo, vai trò rõ ở nhiều cảnh.",
+  "conf": "high"
+ },
+ {
+  "id": "c00394",
+  "name": "lão giả mặt đen",
+  "action": "mo_trang",
+  "ten": "Lão Đại Mông Sơn (lão giả mặt đen)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 306,
+  "quote": "đại ca của cả hội là lão giả mặt đen đứng lên trả lời",
+  "ly_do": "Thủ lĩnh Mông Sơn ngũ hữu, hành động xuyên suốt 299-312.",
+  "conf": "high"
+ },
+ {
+  "id": "c00396",
+  "name": "Tiểu vương gia",
+  "action": "mo_trang",
+  "ten": "Tiểu vương gia (Hắc Sát giáo)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 306,
+   "ghi_chu": "Bị Hàn Lập thẩm vấn rồi cho uống thuốc diệt"
+  },
+  "seq": 306,
+  "quote": "thì hắn chết cũng không tính là oan uổng.",
+  "ly_do": "Đệ tử Hắc Sát giáo chủ, vai trò rõ, bị thẩm vấn rồi giết.",
+  "conf": "med"
+ },
+ {
+  "id": "c00397",
+  "name": "hoàng đế Việt quốc",
+  "action": "giu",
+  "seq": 306,
+  "quote": "đương kim hoàng đế phàm nhân của Việt quốc sớm đã bị thao túng",
+  "ly_do": "Chỉ được nhắc đến, không xuất hiện trực tiếp.",
+  "conf": "high"
+ },
+ {
+  "id": "c00994",
+  "name": "Lam phu nhân",
+  "action": "giu",
+  "seq": 350,
+  "quote": "Thiếp họ Lam, hai vị có thể gọi là Lam phu nhân.",
+  "ly_do": "Chủ quầy chỉ có một cảnh mua bán kéo dài.",
+  "conf": "med"
+ },
+ {
+  "id": "c00403",
+  "name": "Điền công tử",
+  "action": "gop",
+  "keep": "c00258",
+  "seq": 355,
+  "quote": "Nam chính là tên nam tử diễm lệ như con gái mà hắn gặp qua ở Yến Linh bảo",
+  "ly_do": "Nam tử diễm lệ Hợp Hoan tông từ Yến Gia Bảo, hồ sơ c00258 ghi chính Điền Bất Khuyết bắt Đổng Huyên Nhi.",
+  "conf": "high"
+ },
+ {
+  "id": "c01011",
+  "name": "Mộc Long chân nhân",
+  "action": "giu",
+  "seq": 366,
+  "quote": "nghe nói Mộc đảo chủ có tu vi Kết Đan trung kỳ",
+  "ly_do": "Chỉ được nhắc đến, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c01012",
+  "name": "Viên Quân chân nhân",
+  "action": "giu",
+  "seq": 366,
+  "quote": "hai vị phó đảo chủ Viên Quân chân nhân cùng Khản Cầm chân nhân",
+  "ly_do": "Chỉ được nhắc đến, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c01013",
+  "name": "Khản Cầm chân nhân",
+  "action": "giu",
+  "seq": 366,
+  "quote": "hai vị phó đảo chủ Viên Quân chân nhân cùng Khản Cầm chân nhân",
+  "ly_do": "Chỉ được nhắc đến, không xuất hiện.",
+  "conf": "high"
+ },
+ {
+  "id": "c00265",
+  "name": "Miêu trưởng lão",
+  "action": "mo_trang",
+  "ten": "Miêu trưởng lão (Lục Liên Điện)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 375,
+  "quote": "liền hiện ra Miêu trưởng lão và một vị đại hán thân báo tóc rối bời.",
+  "ly_do": "Trưởng lão Kết Đan hành động ở nhiều chương săn yêu thú.",
+  "conf": "high"
+ },
+ {
+  "id": "c00409",
+  "name": "Cổ trưởng lão",
+  "action": "mo_trang",
+  "ten": "Cổ trưởng lão (Lục Liên Điện)",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 378,
+   "ghi_chu": "Bị Hàn Lập chém đầu trong trận pháp"
+  },
+  "seq": 378,
+  "quote": "liền đem đầu lâu của hắn chém bay ra hơn trượng.",
+  "ly_do": "Trưởng lão Kết Đan truy sát Hàn Lập rồi bị giết.",
+  "conf": "high"
+ },
+ {
+  "id": "c00266",
+  "name": "Triệu trưởng lão",
+  "action": "mo_trang",
+  "ten": "Triệu trưởng lão (Diệu Âm Môn)",
+  "gioi_tinh": "nam",
+  "ket_cuc": null,
+  "seq": 399,
+  "quote": "Triệu trưởng lão cùng nho sinh và một số tu sĩ vừa mới xuất thủ, bỗng nhiên bay tới bên cạnh Ô Sửu",
+  "ly_do": "Trưởng lão phản bội Diệu Âm Môn, hành động ở 394-402.",
+  "conf": "high"
+ },
+ {
+  "id": "c00414",
+  "name": "tu sĩ họ Giản",
+  "action": "mo_trang",
+  "ten": "Tu sĩ họ Giản",
+  "gioi_tinh": "nam",
+  "ket_cuc": {
+   "seq": 416,
+   "ghi_chu": "Ngã xuống ao khi hái Thất Hà Liên, chết"
+  },
+  "seq": 416,
+  "quote": "Theo quần áo còn sót lại của thi hài này thì đó chính là thi thể của tu sĩ họ Giản kia",
+  "ly_do": "Tu sĩ Kết Đan trong nhóm phá trận, vai trò rõ nhiều chương.",
+  "conf": "high"
+ },
+ {
+  "id": "c01049",
+  "name": "Thạch chân nhân",
+  "action": "giu",
+  "seq": 409,
+  "quote": "Hồng Nguyệt đảo? Không biết Thạch đạo hữu cùng Hồng Nguyệt đảo Thạch chân nhân xưng hô",
+  "ly_do": "Cha Thạch Điệp, chỉ được nhắc đến.",
+  "conf": "high"
+ },
+ {
+  "id": "c01061",
+  "name": "Ôn phu nhân",
+  "action": "mo_trang",
+  "ten": "Ôn phu nhân (Bạch Bích sơn)",
+  "gioi_tinh": "nữ",
+  "ket_cuc": {
+   "seq": 1162,
+   "ghi_chu": "Tự tán Nguyên Anh (nên gộp cả c01994)"
+  },
+  "seq": 1162,
+  "quote": "liền tự hành tán Nguyên Anh.",
+  "ly_do": "Nữ tu Nguyên Anh, xuất hiện ở Hư Thiên Điện và tái xuất 1162.",
+  "conf": "high"
+ },
+ {
+  "id": "c01073",
+  "name": "Lý huynh",
+  "action": "giu",
+  "seq": 433,
+  "quote": "“Lý huynh, ta không sao cả. “",
+  "ly_do": "Tu sĩ đi cùng Tử Linh, vai trò mờ nhạt.",
+  "conf": "med"
+ },
+ {
+  "id": "c01068",
+  "name": "người áo đen",
+  "action": "gop",
+  "keep": "c00006",
+  "seq": 450,
+  "quote": "Nguyên Dao trước đó đã bỏ hắc bào, thay bằng bộ quần áo bạc bạc bó sát người",
+  "ly_do": "Người áo đen giữ Đề Hồn là Nguyên Dao cải trang; 451 nàng giao Đề Hồn cho Hàn Lập.",
+  "conf": "high"
+ },
+ {
+  "id": "c01069",
+  "name": "Ngọc chân nhân",
+  "action": "giu",
+  "seq": 429,
+  "quote": "“Người này đã từng cùng với tại hạ có duyên gặp mặt là Ngọc chân nhân.",
+  "ly_do": "Đã chết từ trước, chỉ còn hài cốt và lời kể.",
+  "conf": "high"
+ },
+ {
+  "id": "c00415",
+  "name": "hai bạch y trưởng lão Tinh Cung",
+  "action": "giu",
+  "seq": 432,
+  "quote": "Còn hai vị bạch y trưởng lão của Tinh Cung không biết là vô tình hay cố ý mà khoanh chân ngồi trên khoảng đất",
+  "ly_do": "Gom hai người không tên.",
+  "conf": "high"
+ },
+ {
+  "id": "c01074",
+  "name": "Ôn phu nhân",
+  "action": "gop",
+  "keep": "c01061",
+  "seq": 435,
+  "quote": "Ta muốn đi hái linh dược, sau đó sẽ trở về đình ngọc",
+  "ly_do": "Cùng Ôn phu nhân trong Hư Thiên Điện, cùng ý định chỉ hái linh dược (427).",
+  "conf": "high"
+ },
+ {
+  "id": "c01107",
+  "name": "Triệu hộ pháp",
+  "action": "giu",
+  "seq": 493,
+  "quote": "“Triệu hộ pháp. Diệu Âm Môn có một vị trưởng lão họ Hàn",
+  "ly_do": "Người qua đường, chỉ một đoạn kiểm tra thân phận.",
+  "conf": "med"
+ },
+ {
+  "id": "c00417",
+  "name": "trung niên mặt đen",
+  "action": "giu",
+  "seq": 499,
+  "quote": "Người trung niên mặt đen tựa hồ đối Hàn Lập vẫn còn bảo tồn một tia địch ý",
+  "ly_do": "Người qua đường không tên.",
+  "conf": "high"
+ },
+ {
+  "id": "c00418",
+  "name": "Lưu phu nhân",
+  "action": "giu",
+  "seq": 495,
+  "quote": "“Lưu phu nhân, nghe khẩu khí của người tựa hồ rất nguyện ý đưa linh thạch",
+  "ly_do": "Thành viên phụ trong nhóm qua đường.",
+  "conf": "high"
+ },
+ {
+  "id": "c01118",
+  "name": "Minh phu nhân",
+  "action": "giu",
+  "seq": 499,
+  "quote": "Minh phu nhân che miệng, đôi mắt thu ba lưu động",
+  "ly_do": "Chủ tiệm chỉ một cảnh.",
+  "conf": "high"
+ },
+ {
+  "id": "c01127",
+  "name": "Tuyên đạo hữu",
+  "action": "giu",
+  "seq": 510,
+  "quote": "“Tuyên đạo hữu nói có lý",
+  "ly_do": "Tu sĩ phụ đi theo Thu lão giả, ảnh hưởng không đáng kể.",
+  "conf": "med"
+ },
+ {
+  "id": "c00420",
+  "name": "Phạm phu nhân",
+  "action": "gop",
+  "keep": "c00267",
+  "seq": 522,
+  "quote": "“Vị Phạm tả sứ của Diệu Âm môn không ngờ cũng xuất hiện tại đây",
+  "ly_do": "Phạm tả sứ chính là Phạm Tĩnh Mai (395 cũng gọi vậy); c00423 (540-547) cũng nên gộp.",
+  "conf": "high"
+ }
+]
