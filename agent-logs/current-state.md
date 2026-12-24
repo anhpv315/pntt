@@ -6,7 +6,7 @@ updated: 2026-12-24
 branch: web-wiki
 task: Thiết kế lại các trang lỗi và gốc trúc cắm đất
 state: DONE
-stopped_at: Đã deploy, web thật kiểm đạt; trang bế quan mới chỉ thử ở máy bằng Caddy cùng phiên bản
+stopped_at: Đã deploy; trang 404 và trang bế quan đều kiểm đạt trên web thật
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-trang-loi.md
