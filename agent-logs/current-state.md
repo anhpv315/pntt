@@ -4,13 +4,17 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Gộp cổ ma Huyết Diễm, G-122, hình mới của Hàn Lập
+task: Kéo dài gạch chân tiêu đề trang web
 state: DONE
-stopped_at: Đã deploy prod 2026-12-24: hình Hàn Lập mới, cổ ma Huyết Diễm đã gộp, G-122; kiểm web thật đạt
+stopped_at: Đã sửa site.css: gạch chân dài bằng tiêu đề; chưa deploy, chưa xem trên web thật và theme tối
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
+changelog: -
 <!-- STATUS:END -->
+
+### ✅ 2026-12-24 — Gạch chân tiêu đề dài bằng chữ (chưa deploy)
+- web/static/site.css .ph h1: width fit-content, gạch 100% bề rộng chữ, nét đậm tới 55% rồi mờ dần (trước: 60%, tối đa 260px)
+- Đã xem bằng trang mẫu theme sáng (tiêu đề ngắn, dài, 2 dòng); chưa xem trên web chạy thật và theme tối
 
 ### ✅ 2026-12-24 — Gắn hình nhân vật lên web (đã deploy)
 - tools/xuat_hinh.py xuất web/static/nhanvat/<id>.svg + web/hinh.json (id -> read_order bắt đầu hiện); chạy lại sau mỗi lần sửa hình hoặc gộp/tách nhân vật
