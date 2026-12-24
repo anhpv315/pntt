@@ -31,3 +31,5 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - Thú bốn chân (user nhắc 2026-12-24, sau khi thân quá mỏng và chân sai phối cảnh): dựng khối trước rồi mới vẽ nét. Thân bầu dày gấp ~3,5 lần bề rộng chân, bụng hơi thon về sau; hai chân bên kia cùng lệch một hướng (về phía đầu) và cao hơn chân gần; chân đi thành cặp trước, cặp sau, chừa khoảng bụng ở giữa.
 - Báo Lân Thú: đốm chấm đơn rải khắp thân, chân, đuôi, màu nâu nhạt, dẹt và nghiêng theo chiều lông; vàng cam tròn đều bị chê như thủy đậu (user chốt 2026-12-24).
 - Báo Lân Thú (2026-12-24): má xù hai túm, ria hai sợi mỗi bên, bờm yếm kem nhiều túm, chân có vằn nâu nhạt; theo mặt báo ở bản 3 user gửi lại.
+- Nét viền chung 4, bằng hình nhân vật (`NET` trong `net.py`; user bảo thử 2026-12-24).
+- Mắt trên khung chỉ là mắt tạm: khi vẽ từng con thì theo mô tả của con đó (hình, màu, số mắt) (user chốt 2026-12-24).

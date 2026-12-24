@@ -5,7 +5,7 @@ import subprocess
 import tempfile
 
 from bao_lan_b import bao_b as bao_lan
-from net import But, cong, deu, doi, gap, long_
+from net import NET, But, cong, deu, doi, gap, long_
 from ve_lua_chon import giao_cuon as mac_giao
 
 D = pathlib.Path(__file__).parent
@@ -22,7 +22,7 @@ def mat(b, x, y, rx, ry, mau, ngoai='#1E2127'):
 
 
 def phe_kim_trung():
-    b = But('a', V, 3.6)
+    b = But('a', V, NET)
     canh = lambda g, L, h, m: f'<g transform="translate(66,-128) rotate({g})">' + b.p(f'M0 0C{L * .3:.0f} {-h} {L * .8:.0f} {-h} {L} {-h * .15:.0f}C{L * .8:.0f} {h * .5:.0f} {L * .35:.0f} {h * .6:.0f} 0 0Z', m) + b.n_(f'M{L * .4:.0f} -2L{L * .82:.0f} {-h * .2:.0f}', 3, '#FFFFFF') + '</g>'
     canh_ = doi(canh(-50, 184, 40, '#FFF1C2') + canh(-18, 142, 38, '#FFE59A'))
     bung = b.p('M-56-110C-66-190-38-228 0-228C38-228 66-190 56-110Z', '#8A5F1E')
@@ -41,7 +41,7 @@ def phe_kim_trung():
 
 def suong_cong():
     """Thân liền một dải, toàn thân màu băng (user chốt 2026-12-24)."""
-    b = But('b', '#26425A', 3.6)
+    b = But('b', '#26425A', NET)
     nhat, vua, dam = '#E6F5FC', '#A9D8F0', '#5FA6D0'
     P = [(176, -30, 2), (120, -24, 17), (30, -32, 27), (-70, -46, 33), (-122, -116, 37), (-96, -196, 40), (-20, -232, 43), (44, -196, 45), (48, -140, 45)]
     C = cong(P)
@@ -72,7 +72,7 @@ def suong_cong():
 
 
 def huyet_ngoc():
-    b = But('c', V, 3.6)
+    b = But('c', V, NET)
     s = '#F4F8F6'
 
     def chan(a, g, c, r, f):
@@ -87,7 +87,7 @@ def huyet_ngoc():
 
 
 def de_hon():
-    b = But('d', V, 3.6)
+    b = But('d', V, NET)
     l1, l2, da, tay_ = '#4B4E57', '#2F3138', '#B9BBC2', '#74777F'
     duoi = b.n_('M58-34C140-10 186-66 158-128C142-160 108-152 112-126', 29) + b.n_('M58-34C140-10 186-66 158-128C142-160 108-152 112-126', 21, l1)
     than = b.p(long_(0, -84, 72, 70, 16, 14, 7), l1) + b.e(0, -76, 36, 46, '#7C8089', 0)
@@ -95,7 +95,7 @@ def de_hon():
     tay = doi(b.p('M50-142C90-134 98-88 80-54C70-34 54-26 40-22L22-38C42-56 50-76 44-98Z', l1) + b.p('M46-38C52-20 40-4 26-4C12-4 10-20 18-32C26-42 40-46 46-38Z', tay_))
     tai = doi(b.p('M80-228C104-252 128-232 122-204C116-180 94-172 80-184Z', da))
     dau = b.p(long_(0, -210, 90, 80, 18, 15, 5), l1)
-    chom = b.p('M-46-272C-44-304-24-318-20-340C-10-326-6-322 0-316C4-332 12-340 24-348C20-326 34-312 48-270Q0-256-46-272Z', l1, 0) + b.n_('M-46-274C-44-304-24-318-20-340C-10-326-6-322 0-316C4-332 12-340 24-348C20-326 34-312 48-272', 3.6)
+    chom = b.p('M-46-272C-44-304-24-318-20-340C-10-326-6-322 0-316C4-332 12-340 24-348C20-326 34-312 48-270Q0-256-46-272Z', l1, 0) + b.n_('M-46-274C-44-304-24-318-20-340C-10-326-6-322 0-316C4-332 12-340 24-348C20-326 34-312 48-272', NET)
     mat_ = b.p('M0-232C16-262 74-262 78-216C78-164 48-132 0-132C-48-132-78-164-78-216C-74-262-16-262 0-232Z', da)
     may = doi(b.n_('M18-246Q42-258 64-242', 7, l2))
     m = doi(mat(b, 38, -204, 20, 21, '#F2A92A'))
@@ -116,7 +116,7 @@ def dai(C, k1, k2):
 
 def hoa_dieu():
     """Bản thể là lửa bạc (Thái Âm Chân Hỏa + Thái Dương Tinh Hỏa, nuốt Phệ Viêm, ch. 1243): cánh, mào, đuôi đều là ngọn lửa, lõi trắng."""
-    b = But('e', '#3C4A74', 3.6)
+    b = But('e', '#3C4A74', NET)
     ngoai, giua, loi = '#A9BCEB', '#DCE6FB', '#FFFFFF'
 
     def lop(d, x, y, k1=.7, k2=.4):         # lửa 3 lớp: thu nhỏ dần về gốc (x, y)
@@ -133,7 +133,7 @@ def hoa_dieu():
 
 
 def hoa_thiem():
-    b = But('h', '#3A1C18', 3.6)
+    b = But('h', '#3A1C18', NET)
     do, bung, u = '#DB4A32', '#F5BE8E', '#F58A4B'
     lua = b.p('M-74-150C-96-196-58-214-66-256C-36-242-34-218-28-208C-20-244-12-262 10-290C12-254 36-238 34-206C46-216 50-232 50-250C78-224 92-190 74-150Z', '#FF9A3C') + b.p('M-40-150C-50-184-24-196-22-218C-6-206-4-196 2-188C8-204 12-214 18-228C28-206 50-186 40-150Z', '#FFD36B', 0)
     dui = doi(b.p('M96-8C96-20 112-22 132-20C156-18 172-10 170 0C168 8 152 8 132 8C112 8 96 4 96-8Z', do) + b.p('M70-86C118-104 160-72 154-34C150-8 128 2 104 4L70 6Z', do))

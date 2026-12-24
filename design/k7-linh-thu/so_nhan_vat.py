@@ -1,5 +1,5 @@
 """So khung linh thú với hình nhân vật thật trên web -> so-nhan-vat.png. Chỉ để so, không sửa khung.
-Hàng 1: khung hiện tại. Hàng 2: thêm viền trắng, nét 4 như nhân vật. Hàng 3: như hàng 2, mắt nhỏ kiểu nhân vật."""
+Hàng 1: khung hiện tại. Hàng 2: thêm viền trắng như nhân vật. Hàng 3: như hàng 2, mắt nhỏ kiểu nhân vật."""
 import re
 import subprocess
 
@@ -23,14 +23,14 @@ def nhan_vat(i, x, y):
 
 
 def vien(s):
-    """Tách bóng dưới chân ra khỏi viền trắng, đổi nét 3.6 thành 4."""
+    """Tách bóng dưới chân ra khỏi viền trắng."""
     bong, than = re.match(r'(<ellipse[^>]*/>|<g[^>]*><ellipse[^>]*/></g>)?(.*)', s, re.S).groups()
-    return (bong or '') + f'<g filter="url(#hao)">{than}</g>'.replace('stroke-width="3.6"', 'stroke-width="4"').replace('#22262C', '#2A2E33')
+    return (bong or '') + f'<g filter="url(#hao)">{than}</g>'
 
 
 def main():
     W, H, ds, o = 420, 540, dict(K.KHUNG), ''
-    for r, nhan in enumerate(('1. Hiện tại', '2. Thêm viền trắng, nét dày 4', '3. Như 2, mắt nhỏ kiểu nhân vật')):
+    for r, nhan in enumerate(('1. Hiện tại', '2. Thêm viền trắng', '3. Như 2, mắt nhỏ kiểu nhân vật')):
         cu = K.mat
         if r == 2:
             K.mat = mat_nho

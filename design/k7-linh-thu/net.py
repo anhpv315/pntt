@@ -3,6 +3,9 @@ import math
 import random
 
 
+NET = 4      # độ dày viền chung, bằng hình nhân vật (user bảo thử 2026-12-24, trước là 3.6)
+
+
 class But:
     """Gom gradient của một con; ten = tiền tố id để nhiều hình chung một SVG không đụng nhau."""
     def __init__(self, ten, vien='#20242B', day=2.6):
