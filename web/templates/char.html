@@ -2,7 +2,8 @@
 {% from '_m.html' import ch, ref, rel_groups, pager, back, look_row, tf_block, life_block, tabbar %}
 {% block title %}{{ c.name }}{% endblock %}
 {% block main %}
-<header class="ph">
+<header class="ph{% if hinh %} co-hinh{% endif %}">
+  {% if hinh %}<img class="hinh" src="{{ asset(hinh) }}" alt="Hình vẽ {{ c.name }}" width="408" height="554" decoding="async">{% endif %}
   <p class="kicker">Nhân vật · xuất hiện từ {{ ch(first_goc) }}</p>
   <div class="titlerow">{{ back('/nhan-vat', 'danh sách nhân vật') }}<h1>{{ c.name }}</h1></div>
   {% if aliases %}<p class="aka">Còn gọi: {{ aliases[:14]|join(', ') }}{% if aliases|length > 14 %}…{% endif %}</p>{% endif %}
@@ -102,3 +103,6 @@
 </aside>
 </div>
 {% endblock %}
+{% block notes %}{% if hinh %}
+<li>Hình nhân vật do wiki vẽ theo câu tả trong truyện; chi tiết truyện không tả là phỏng đoán.</li>
+{% endif %}{% endblock %}

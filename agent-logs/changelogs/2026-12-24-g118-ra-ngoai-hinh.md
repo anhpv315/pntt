@@ -47,3 +47,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - Tách/gộp làm 10 nhân vật thiếu dòng đời B14: ghi G-120.
 - **Vẽ lại (P4):** so ngoại hình với `.bak-g118` cho cả bộ đã vẽ: 46 người có câu tả đổi, phần lớn không ảnh hưởng hình; thêm các ca audit 12-23 bỏ nhầm vì lệch chương (Bích Ảnh, Húc Thiên, Linh Long, Kim lão quái, Liễu nhi). Vẽ lại hoặc vẽ mới 17, đổi tên theo đúng chủ 4, gộp 2 hình trùng (Huyết Thị vào Thiết La, Bất Diệt vào Mộng Tường). Bộ còn 584 người. Khai báo: cuối `bang_them.py`; nguồn: cuối `nguon-luot-lon.md`.
 - Ba người vẽ khác điều user chốt 12-23 vì thông tin lúc đó sai (Bích Ảnh, Húc Thiên, Linh Long): `can-chot.md`, mục "Lật lại".
+
+## Gắn hình lên web
+- Mỗi người 1 file SVG riêng, tải lười ở danh sách, thay vì nhúng vào trang.
+- Mốc hiện hình tính theo câu tả: trải ≤ 10 chương lấy chương cuối, dài hơn lấy chương đầu; hình dùng chi tiết lộ muộn (chân thân, hoá hình) thì đặt tay trong `MOC` của `tools/xuat_hinh.py`.
+- Hình luôn đặt trên nền giấy sáng ở cả hai theme vì viền vẽ màu sẫm.

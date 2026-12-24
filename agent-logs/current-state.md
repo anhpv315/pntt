@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-118/G-119: vẽ lại người có ngoại hình đổi; tiếp theo gắn hình lên web
-state: IN_PROGRESS
-stopped_at: Vẽ lại xong, user đã chốt các ca mâu thuẫn; bộ 584 người; chưa commit, chưa deploy
-next: Gắn hình nhân vật lên web, rồi deploy cả DB G-118/G-119
-blocker: -
+task: Gắn hình nhân vật lên web, deploy cả DB G-118/G-119
+state: BLOCKED
+stopped_at: Đã gắn 584 hình vào trang nhân vật và danh sách, kiểm ở máy đạt; chưa deploy
+next: deploy/deploy.sh (code + DB), rồi kiểm web thật; sau đó G-120, G-121
+blocker: user xác nhận deploy
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Gắn hình nhân vật lên web
+- tools/xuat_hinh.py xuất web/static/nhanvat/<id>.svg + web/hinh.json (id -> read_order bắt đầu hiện); chạy lại sau mỗi lần sửa hình hoặc gộp/tách nhân vật
+- Hình hiện ở đầu trang nhân vật và thẻ /nhan-vat, chỉ khi mốc đọc đã tới (db.hinh); người chưa có hình giữ nguyên giao diện cũ
+- Đã kiểm ở máy: 584 trang mở được, không hình nào hiện trước khi nhân vật xuất hiện, không hình nào tràn khung; xem 2 theme, desktop và 500px
+- Script đổi nét non-scaling-stroke sang nét theo tỉ lệ, nếu không ảnh nhỏ bị đen kịt
 
 ### 🚧 2026-12-24 — Vẽ lại theo G-118/G-119
 - Bảng xem: design/k6-nhan-vat/ve-lai-g118.png (21 hình); khai báo ở cuối bang_them.py

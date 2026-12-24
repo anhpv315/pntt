@@ -137,7 +137,7 @@
     </div>
 {% endmacro %}
 {% macro ent_card(e) %}<li><a href="/thuc-the/{{ e.id }}"><b>{{ e.name }}</b><span>{{ e.etype }}{% if e.type %} · {{ e.type }}{% endif %} · từ ch. {{ e.goc|so }}</span>{% if e.cls %}<span class="cls">{{ cls_tags(e.cls, '') }}</span>{% endif %}</a></li>{% endmacro %}
-{% macro char_card(c) %}<li><a href="/nhan-vat/{{ c.id }}"><b>{{ c.name }}{% if c.dead %} <em class="chip-dead">Đã mất</em>{% endif %}</b>
+{% macro char_card(c) %}<li><a href="/nhan-vat/{{ c.id }}"{% if c.hinh %} class="co-hinh"{% endif %}>{% if c.hinh %}<img class="hinh-nho" src="{{ asset(c.hinh) }}" alt="" width="408" height="554" loading="lazy" decoding="async">{% endif %}<b>{{ c.name }}{% if c.dead %} <em class="chip-dead">Đã mất</em>{% endif %}</b>
     <span>{{ c.gender or '' }}{% if c.race and c.race != 'người' %} · {{ c.race }}{% endif %} · từ ch. {{ c.goc|so }}</span></a></li>{% endmacro %}
 {#- Nhóm khi xem: mỗi nhóm 1 khung; thu gọn hiện 1 hàng mục nổi bật + ô "Xem thêm" (static/groups.js);
     thu gọn hiện 4 hàng; mở rộng tải toàn bộ nhóm từ frag_base ~ quote(nhãn). Không JS: hiện đủ các mục gửi sẵn. #}

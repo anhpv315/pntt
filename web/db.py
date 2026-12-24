@@ -182,6 +182,22 @@ def link_of(id_, name=None, L=None):
     return None, name or id_ or ''
 
 
+@functools.lru_cache(maxsize=1)
+def _hinh():
+    """{id nhân vật: read_order bắt đầu hiện hình}, do tools/xuat_hinh.py ghi; thiếu file thì không có hình nào."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hinh.json'), encoding='utf-8') as f:
+            return json.load(f)
+    except OSError:
+        return {}
+
+
+def hinh(cid, L):
+    """Tên file tĩnh của hình nhân vật nếu ngoại hình trong hình đã lộ ở mốc L, không thì None."""
+    ro = _hinh().get(cid)
+    return f'nhanvat/{cid}.svg' if ro and ro <= L else None
+
+
 def visible(id_, L):
     m = meta()
     if id_ in m.named:
@@ -615,7 +631,7 @@ def characters_list(L, text='', pick=(), group='', sort='', only=None):
           'ten': lambda c: fold(m.cname(c['id'], L))}[sort]
     keyed = [((0, ''), c) for c in rows] if pick else sorted(((gkey(c), c) for c in rows),
                                                              key=lambda x: (x[0][0], x[0][1], sk(x[1])))
-    build = lambda c: dict(c, name=m.cname(c['id'], L), goc=m.goc(c['first_ro']), dead=dead(c))
+    build = lambda c: dict(c, name=m.cname(c['id'], L), goc=m.goc(c['first_ro']), dead=dead(c), hinh=hinh(c['id'], L))
     if only is not None:
         return _groups(keyed, None, build, only)
     if pick:
@@ -746,7 +762,7 @@ def character(cid, L, ev_page=1):
     evs = evs[(ev_page - 1) * size: ev_page * size]
     dead = c['death_ro'] and c['death_ro'] <= L
     return {
-        'c': c, 'aliases': aliases, 'first_goc': m.goc(c['first_ro']), 'profile': latest, 'hints': hints[:12],
+        'c': c, 'hinh': hinh(cid, L), 'aliases': aliases, 'first_goc': m.goc(c['first_ro']), 'profile': latest, 'hints': hints[:12],
         'looks': looks(cid, L), 'tf': transforms(cid, L), 'life': life(cid, L),
         'history': history, 'realms': realm_runs(cid, L), 'aff': aff, 'loc': loc[-1] if loc else None,
         'status': status[-6:], 'items': items, 'rels': relations_of(cid, L),

@@ -161,6 +161,10 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .titlerow{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:6px 0 8px}
 .titlerow .back{order:2}
 .ph .titlerow h1{margin:0}
+.ph.co-hinh{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;grid-auto-rows:min-content}
+.ph.co-hinh>*{grid-column:2}
+.ph.co-hinh>.hinh{grid-column:1;grid-row:1/span 6;width:200px;height:272px;box-shadow:var(--card-flat)}
+@media (max-width:640px){.ph.co-hinh{grid-template-columns:112px minmax(0,1fr);column-gap:14px}.ph.co-hinh>.hinh{width:112px;height:152px;grid-row:1/span 3}.ph.co-hinh>.tags{grid-column:1/-1}}
 .back{flex:none;display:inline-flex;align-items:center;gap:6px;margin:0;padding:6px 12px 6px 10px;border-radius:8px;border:1px solid var(--line2);background:var(--card-c);color:var(--soft);font-size:14px;text-decoration:none;box-shadow:0 2px 8px rgba(60,45,30,.18)}
 .back:hover{border-color:var(--glow);color:var(--hi);text-decoration:none}
 .ph h1{font-size:clamp(32px,4.5vw,46px);font-weight:700;margin:6px 0 8px;color:var(--hi)}
@@ -215,6 +219,10 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 .cards a{display:grid;align-content:start;gap:2px;height:100%;padding:12px 14px;border-radius:10px;background:var(--card);box-shadow:var(--card-sh);color:var(--ink);transition:box-shadow .25s}
 .cards a:hover{box-shadow:var(--card-hov);text-decoration:none}
 .cards span{font-size:13px;color:var(--faint)}
+/* Hình vẽ nhân vật (tools/xuat_hinh.py): SVG nền trong suốt, viền sẫm nên luôn đặt trên nền giấy sáng */
+.hinh,.hinh-nho{display:block;object-fit:contain;background:radial-gradient(circle at 50% 42%,#fbf7ec,#e9e0cd);border-radius:12px}
+.cards li a.co-hinh{position:relative;padding-left:80px;min-height:76px;box-sizing:border-box}
+.hinh-nho{position:absolute;left:12px;top:50%;width:56px;height:60px;margin-top:-30px;border-radius:8px}
 .cards.arcs{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .cards.arcs a{gap:4px}
 .cards.arcs a[aria-current]{box-shadow:0 0 0 2px var(--glow),var(--card-sh)}

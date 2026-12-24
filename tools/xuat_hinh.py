@@ -1,0 +1,133 @@
+"""Xuất hình nhân vật chibi (design/k6-nhan-vat) ra web: mỗi người 1 SVG nền trong suốt + mốc hiện hình.
+
+  python -B tools/xuat_hinh.py    -> web/static/nhanvat/<id>.svg, web/hinh.json {id: read_order bắt đầu hiện}
+
+Mốc hiện hình (tránh lộ trước nội dung):
+  - câu tả trải <= 10 chương: chương của câu tả cuối cùng; trải dài hơn: câu tả đầu tiên
+  - MOC ghi đè khi hình vẽ dùng chi tiết chỉ lộ về sau (chân thân, hoá hình, đổi dạng). Đơn vị: read_order.
+Chạy lại sau khi sửa hình hoặc gộp/tách nhân vật. Dừng lỗi nếu id không có trong DB hoặc hai hình trùng id.
+"""
+import json
+import re
+import sqlite3
+import sys
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+K6 = ROOT / 'design/k6-nhan-vat'
+OUT = ROOT / 'web/static/nhanvat'
+sys.path.insert(0, str(K6))
+import luot_lon  # noqa: E402
+import ve_nhan_vat as v  # noqa: E402
+
+# (tên hình, bảng) -> id khi tra theo tên không ra đúng người
+ID = {('Bạch Quả', 19): 'c03645', ('Trần Xảo Thiến', 6): 'c00112', ('Trần Xảo Thiên', 23): 'c01457',
+      ('Phong tiên sư', 7): 'c00204', ('Phong Nhạc', 10): 'c00252', ('Từ tiên sư', 13): 'c00140',
+      ('Tú tiên sư', 23): 'c01538', ('Phú lão', 16): 'c00469', ('Phù lão', 20): 'c00507',
+      ('Tiểu Hắc (tiệm luyện khí)', 14): 'c03636', ('Tư chưởng quỹ (Khung Vũ Cát)', 11): 'c03642'}
+MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, 'Hướng Chi Lễ': 188, 'Đổng Huyên Nhi': 244,
+       'Lăng Khiếu Phong': 1114, 'Ô Sửu': 399, 'Tử Linh': 402, 'Lăng Ngọc Linh': 1088, 'Hứa Vân': 540, 'Diệu Hạc': 546,
+       'Phong Hi': 1197, 'Ngân Nguyệt': 619, 'Nam Lũng Hầu': 775, 'Mộc Linh Anh': 1143, 'Vân Lộ lão ma': 744,
+       'Kim lão quái': 1131, 'Nguyên Sát': 1886, 'Hàn Ly': 1058, 'Băng Phượng': 1207, 'Băng Phách': 2294,
+       'Ôn Thanh': 1114, 'Điền Cầm Nhi': 1124, 'Phách Hoàng': 1733, 'Đại Nhi': 1746, 'Hắc Phượng Yêu Vương': 1732,
+       'Thanh Nguyên Tử': 1789, 'Lục Túc': 1425, 'Mộc Thanh': 1442, 'Cửu Dạ': 1572, 'Huyết Quang': 1884,
+       'Hắc Ngạc': 1889, 'Chi tiên': 1864, 'Thạch Côn': 1636, 'Hiểu Phong tiên tử': 1758, 'Huyết Phách': 2238,
+       'Khí Linh Tử': 1715, 'Bạch Quả Nhi': 1800, 'Bảo Hoa': 1888, 'Kim Diễm Hậu': 2251, 'Báo Lân thú': 1905,
+       'Niết Bàn': 2176, 'Lục Dực': 2316, 'Nguyên Yểm': 2023, 'Bích Ảnh': 2270, 'Điền Phi Nhi': 2270,
+       'Hoa Thiên Kỳ': 977, 'Ngân Sí Dạ Xoa': 979, 'Lệnh Hồ lão tổ': 703, 'Liệt hỏa lão quái': 1131,
+       'Tống sư điệt': 1130, 'Hợp Hoan lão ma': 839, 'Phong Tà': 2043, 'Minh Tôn': 2335, 'Mai Ngưng': 723,
+       'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144}
+
+
+def khoa(s, ngoac=True):
+    s = unicodedata.normalize('NFD', s.lower())
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn').replace('đ', 'd')
+    if ngoac:
+        s = re.sub(r'\(.*?\)', '', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def net_theo_ti_le(s):
+    """Bỏ non-scaling-stroke (thu nhỏ hình thì viền vẫn dày 4px, đen kịt); chia sẵn độ dày cho tỉ lệ các <g> bao ngoài."""
+    chong = [1.0]
+
+    def ti_le(tag):
+        k = 1.0
+        for a in re.findall(r'scale\(([^)]*)\)', tag):
+            x = [abs(float(t)) for t in re.split(r'[ ,]+', a.strip())]
+            k *= (x[0] * x[-1]) ** .5
+        return k
+
+    def doi(m):
+        tag = m[0]
+        if tag == '</g>':
+            chong.pop()
+            return tag
+        k = chong[-1] * ti_le(tag)
+        if tag.startswith('<g') and not tag.endswith('/>'):
+            chong.append(k)
+        if 'non-scaling-stroke' in tag:
+            tag = tag.replace(' vector-effect="non-scaling-stroke"', '')
+            tag = re.sub(r'stroke-width="([\d.]+)"', lambda w: f'stroke-width="{float(w[1]) / k:.3g}"', tag)
+        return tag
+    s = re.sub(r'<[^>]+>', doi, s)
+    assert len(chong) == 1 and 'non-scaling' not in s
+    return s
+
+
+def main():
+    db = sqlite3.connect(f"file:{ROOT / 'data/pntt.db'}?mode=ro", uri=True)
+    red = dict(db.execute('SELECT old_id, new_id FROM char_redirect'))
+    first = dict(db.execute('SELECT id, first_ro FROM characters'))
+    ten = {}
+    for ngoac in (False, True):                         # khớp cả ngoặc trước, rồi mới bỏ ngoặc
+        for sql in ('SELECT id, name FROM characters ORDER BY id', 'SELECT char_id, name FROM character_names ORDER BY char_id'):
+            for i, n in db.execute(sql):
+                ten.setdefault(khoa(n, ngoac), i)
+    hang = {khoa(x['ten'], False): x['id'] for x in json.loads((K6 / 'hang-doi/hang-doi.json').read_text(encoding='utf8'))}
+    parts = {}
+    for i, ro, kind in db.execute('SELECT ref_id, ro, kind FROM appearance_parts'):
+        parts.setdefault(i, []).append((kind == 'temp', ro))
+
+    nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds]
+    hinh, svg, loi = {}, {}, []
+    dung = set()
+    for c, bang in nguoi:
+        cid = ID.get((c.ten, bang)) or hang.get(khoa(c.ten, False)) or ten.get(khoa(c.ten, False)) or ten.get(khoa(c.ten))
+        cid = red.get(cid, cid)
+        if cid not in first:
+            loi.append(f'không có id: {c.ten} (bảng {bang})')
+            continue
+        if cid in hinh:
+            loi.append(f'trùng id {cid}: {c.ten} (bảng {bang})')
+            continue
+        ros = [ro for tam, ro in parts.get(cid, ()) if not tam] or [ro for _, ro in parts.get(cid, ())]
+        if c.ten in MOC:
+            moc = MOC[c.ten]
+            dung.add(c.ten)
+        elif ros:
+            moc = max(ros) if max(ros) - min(ros) <= 10 else min(ros)
+        else:
+            loi.append(f'không có câu tả để đặt mốc: {c.ten} {cid}')
+            continue
+        hinh[cid] = max(moc, first[cid] or 0)
+        svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554"><ellipse rx="{112 * c.vai[0]:g}" ry="14" '
+                                  f'fill="#2A2E33" opacity=".16"/><g transform="scale({c.co})">{v.A(c)}</g></svg>')
+    loi += [f'MOC thừa: {t}' for t in MOC if t not in dung]
+    if loi:
+        sys.exit('\n'.join(loi))
+    OUT.mkdir(parents=True, exist_ok=True)
+    for f in OUT.glob('c*.svg'):
+        if f.stem not in svg:
+            f.unlink()
+    for cid, s in svg.items():
+        f = OUT / f'{cid}.svg'
+        if not f.exists() or f.read_text(encoding='utf8') != s:   # giữ mtime khi hình không đổi (?v= dùng mtime)
+            f.write_text(s, encoding='utf8')
+    (ROOT / 'web/hinh.json').write_text(json.dumps(dict(sorted(hinh.items())), separators=(',', ':')) + '\n', encoding='utf8')
+    print(len(hinh), 'hình,', sum(map(len, svg.values())) // 1024, 'KB')
+
+
+if __name__ == '__main__':
+    main()
