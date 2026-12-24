@@ -182,7 +182,7 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 
 ## Đã đóng
-- **G-122** ⚪ ✅ (2026-12-24) Thiếu quan hệ Đổng Huyên Nhi – Vân Lộ lão ma. **Đóng 2026-12-24:** thêm vào `relations` (mục `relations_add` trong `curate.json`, mốc s1156) Vân Lộ là cha, Hồng Phất là mẹ, theo xác nhận của user. Truyện chỉ viết "huyết mạch đích truyền", "vị tổ tiên Vân Lộ lão ma" (s1156) và "bà cô tổ trong nhà - Hồng Phất" (s165), nên để `kind=inferred`. Chờ deploy.
+- **G-122** ⚪ ✅ (2026-12-24) Thiếu quan hệ Đổng Huyên Nhi – Vân Lộ lão ma. **Đóng 2026-12-24:** thêm vào `relations` (mục `relations_add` trong `curate.json`, mốc s1156) Vân Lộ là cha, Hồng Phất là mẹ, theo xác nhận của user. Truyện chỉ viết "huyết mạch đích truyền", "vị tổ tiên Vân Lộ lão ma" (s1156) và "bà cô tổ trong nhà - Hồng Phất" (s165), nên để `kind=inferred`. Đã deploy.
 - **G-121** ⚪ ✅ (2026-12-24) G-118 xoá nhầm "mặt đỏ" của Diệp Tính; Phúc Thiên Cư Sĩ sai giới tính và trùng c03102; Samus là người dịch; 97 người có câu tả mà chưa vẽ. **Đóng 2026-12-24:** đã sửa DB, vẽ thêm 42 người (bảng 32–34), deploy. Còn 54 người có câu tả nhưng quá ít hoặc không có dáng người: dùng bóng hoặc để trống.
 - **G-120** ⚪ ✅ (2026-12-24) 10 nhân vật thiếu dòng đời sau tách/gộp G-119. **Đóng 2026-12-24:** B14 đủ 100%, đã deploy.
 - **G-118** 🟠 ✅ (2026-12-23) Ngoại hình trong DB gán nhầm người hoặc lệch chương (khoảng 1/3 cờ audit hình báo nhầm vì lý do này). **Đóng 2026-12-24:** rà đủ 76/76 task bằng AI đọc chương gốc, áp DB, vẽ lại người bị ảnh hưởng, đã deploy. Bài học: kiểm câu trích có thật là chưa đủ, phải kiểm câu đó tả ai. Quan hệ còn thiếu chuyển sang G-122.

@@ -5,9 +5,9 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: Gộp cổ ma Huyết Diễm, G-122, hình mới của Hàn Lập
-state: IN_PROGRESS
-stopped_at: Đã xong ở máy, đang deploy code và DB
-next: Kiểm web thật sau deploy
+state: DONE
+stopped_at: Đã deploy prod 2026-12-24: hình Hàn Lập mới, cổ ma Huyết Diễm đã gộp, G-122; kiểm web thật đạt
+next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->

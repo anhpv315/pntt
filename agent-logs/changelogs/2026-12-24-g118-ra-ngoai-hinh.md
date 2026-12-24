@@ -75,3 +75,4 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - `design/k6-nhan-vat/han_lap_lvt.py`: vẽ theo hai ảnh phim, user duyệt từng chi tiết. Áo choàng không tay xanh cổ vịt viền vàng, vai nhọn vát xuống nách, tay áo xanh lam tối, áo trong xanh da trời nhạt, dây lưng vàng nằm trong áo choàng, tóc rẽ ngôi lệch phải với hai lọn mái.
 - User chốt làm hình hiển thị của Hàn Lập: `THAY` trong `tools/xuat_hinh.py` thay hình khi xuất web, mốc hiện vẫn từ chương 1.
 - Bài học: để hở da ở thái dương thì đầu chibi trông như hói; tóc phải phủ kín thái dương.
+- Đã deploy prod 2026-12-24 cùng DB A117 và G-122.
