@@ -1,0 +1,62 @@
+{
+ "id": "c00634",
+ "related_ids": [],
+ "note": "Phàn Bào Tử (4 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [2184, 2327, 2428, 2432]",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2184,
+  2327,
+  2431,
+  2432
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phàn Bào Tử",
+    "first_seq": 2184
+   },
+   {
+    "name": "Phàn huynh",
+    "first_seq": 2184
+   },
+   {
+    "name": "Phàn đạo hữu",
+    "first_seq": 2184
+   },
+   {
+    "name": "Tử Tình Chân Long",
+    "first_seq": 2184
+   },
+   {
+    "name": "Phàn sư huynh",
+    "first_seq": 2327
+   },
+   {
+    "name": "Phiền Bào Tử",
+    "first_seq": 2432
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "rời đi về giới diện của mình",
+     "first_seq": 2184,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

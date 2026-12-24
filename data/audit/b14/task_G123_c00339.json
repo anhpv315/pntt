@@ -1,0 +1,139 @@
+{
+ "id": "c00339",
+ "related_ids": [],
+ "note": "Linh Vương (12 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [2013, 2085, 2087, 2095, 2101, 2247, 2254, 2256, 2268, 2294, 2297, 2425]",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2005,
+  2442
+ ],
+ "summary_mentions": [
+  2013,
+  2014,
+  2015,
+  2085,
+  2086,
+  2087,
+  2247,
+  2254,
+  2258,
+  2259,
+  2260,
+  2261,
+  2294,
+  2295,
+  2425,
+  2426
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Linh Vương",
+    "first_seq": 2013
+   },
+   {
+    "name": "Linh Vương đại nhân",
+    "first_seq": 2013
+   },
+   {
+    "name": "bạch bào lão giả",
+    "first_seq": 2013
+   },
+   {
+    "name": "lão giả tóc bạc mặt trẻ",
+    "first_seq": 2013
+   },
+   {
+    "name": "Bạch Phát lão giả",
+    "first_seq": 2085
+   },
+   {
+    "name": "gã Linh Vương nọ",
+    "first_seq": 2087
+   },
+   {
+    "name": "lão quỷ",
+    "first_seq": 2087
+   },
+   {
+    "name": "vị Linh tộc Đại Thừa",
+    "first_seq": 2087
+   },
+   {
+    "name": "Linh vương",
+    "first_seq": 2095
+   },
+   {
+    "name": "lão Linh Vương",
+    "first_seq": 2247
+   },
+   {
+    "name": "lão quái vật Linh tộc",
+    "first_seq": 2247
+   },
+   {
+    "name": "Linh huynh",
+    "first_seq": 2256
+   },
+   {
+    "name": "Linh lão quái",
+    "first_seq": 2256
+   },
+   {
+    "name": "Linh đạo hữu",
+    "first_seq": 2256
+   },
+   {
+    "name": "bổn vương",
+    "first_seq": 2256
+   },
+   {
+    "name": "Linh Vương huynh",
+    "first_seq": 2294
+   },
+   {
+    "name": "lão giả áo bào trắng",
+    "first_seq": 2294
+   },
+   {
+    "name": "Linh mỗ",
+    "first_seq": 2425
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2247
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "vào trong băng phong",
+     "first_seq": 2015,
+     "n": 1
+    }
+   ],
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "sâu trong lòng núi Phục Linh (núi băng)",
+     "first_seq": 2261,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

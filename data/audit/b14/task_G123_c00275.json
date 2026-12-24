@@ -1,0 +1,86 @@
+{
+ "id": "c00275",
+ "related_ids": [],
+ "note": "Thiên Tinh Chân Nhân (9 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [656, 657, 664, 777, 780, 790, 811, 816, 830]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  656,
+  657,
+  659,
+  660,
+  663,
+  664,
+  780,
+  790,
+  811,
+  816,
+  817
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Tinh Chân Nhân",
+    "first_seq": 656
+   },
+   {
+    "name": "Thiên Tinh lão hữu",
+    "first_seq": 656
+   },
+   {
+    "name": "Thiên Tinh",
+    "first_seq": 657
+   },
+   {
+    "name": "Thiên Tinh lão quỷ",
+    "first_seq": 657
+   },
+   {
+    "name": "Thiên Tinh thượng nhân",
+    "first_seq": 657
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 657
+   },
+   {
+    "name": "Thiên Tinh chân nhân",
+    "first_seq": 780
+   },
+   {
+    "name": "Thiên Tinh đạo hữu",
+    "first_seq": 780
+   },
+   {
+    "name": "Thiên Tinh Thượng Nhân",
+    "first_seq": 830
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 780,
+    "value": "tạm liên thủ với Đông Môn Đồ để phá cấm chế"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "vào nội cốc",
+     "first_seq": 790,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

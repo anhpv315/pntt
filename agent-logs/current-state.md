@@ -4,13 +4,22 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Kéo dài gạch chân tiêu đề trang web
-state: DONE
-stopped_at: Đã sửa site.css: gạch chân dài bằng tiêu đề; chưa deploy, chưa xem trên web thật và theme tối
-next: -
-blocker: -
-changelog: -
+task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
+state: PAUSED
+stopped_at: Đã gộp 59 id, mở 26 trang mới, nạp 179 mốc đời cho 28 người, đã thử web ở máy; chưa deploy, chưa có hình
+next: Gộp c00485 vào c00162, rà 28 + 175 id còn lại của G-123 rồi trình user duyệt; deploy; vẽ hình 26 trang mới
+blocker: user chốt có rà tiếp phần còn lại và deploy không
+changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — G-123: nhân vật bị ẩn nhầm vì cờ generic
+- Trọng thần sư: 6 id (thêm c01419, seq 739), đã đối chiếu chương gốc, cùng một người. Còn được nhắc ở seq 827 (chém một đầu Cổ ma) và 862
+- Hồ sơ c00199 ở seq 747 ghi 'cường giả phe Thiên Nam' là SAI: chương gốc cho thấy ông về phe Mộ Lan; sửa qua mục `profiles` của curate.json
+- c01513 (824) gom chung nhiều thần sư/thượng sư, không gộp nguyên vào c00199
+- Web thử ở máy: 39 trang mở được, 59 id cũ chuyển hướng, không lộ nội dung khi đặt mốc đọc 500
+- Còn sót: c00485 "Mộc phu nhân" (1012–1015) gần như chắc là c00162, chưa gộp (dòng đời c00162 đã có đoạn này)
+- Còn rà: 28 danh xưng riêng ở 1 lô; 175 id "họ + chức danh"/mô tả từ 2 lô (tính cả c00485). Cách làm: đọc chương, lập danh sách gộp / mở trang / giữ ẩn, user duyệt rồi mới sửa DB. Khoảng 2.266 id còn lại ở 1 lô: đề nghị không rà
+- Đã gộp A118–A156 trong curate.json; bản lưu DB trước khi gộp: data/pntt.db.bak-g123. Nhóm C chốt: Linh Vương là một người (trừ c02766), Huyết Linh đại nhân = Huyết Phách, c00484/c01804 = phân thần Nguyên Sát
 
 ### ✅ 2026-12-24 — Gạch chân tiêu đề dài bằng chữ (chưa deploy)
 - web/static/site.css .ph h1: width fit-content, gạch 100% bề rộng chữ, nét đậm tới 55% rồi mờ dần (trước: 60%, tối đa 260px)

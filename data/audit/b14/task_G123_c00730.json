@@ -1,0 +1,41 @@
+{
+ "id": "c00730",
+ "related_ids": [],
+ "note": "Thanh Nhan chân nhân (2 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [128, 141]",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  128
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thanh Nhan chân nhân",
+    "first_seq": 128
+   },
+   {
+    "name": "Thanh lão",
+    "first_seq": 128
+   },
+   {
+    "name": "lão giả áo xanh",
+    "first_seq": 128
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

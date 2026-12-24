@@ -1,0 +1,53 @@
+{
+ "id": "c00181",
+ "related_ids": [],
+ "note": "Thiên Đỉnh chân nhân (6 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [2338, 2342, 2348, 2354, 2362, 2376]",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2353,
+  2354,
+  2356,
+  2357,
+  2376
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Đỉnh chân nhân",
+    "first_seq": 2338
+   },
+   {
+    "name": "Thiên Đỉnh Chân Nhân",
+    "first_seq": 2348
+   },
+   {
+    "name": "Thiên Đỉnh Chân Nhân (tượng)",
+    "first_seq": 2348
+   },
+   {
+    "name": "Thiên Đỉnh tổ sư",
+    "first_seq": 2348
+   },
+   {
+    "name": "thiên Đỉnh Chân Nhân",
+    "first_seq": 2354
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

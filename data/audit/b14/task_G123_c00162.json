@@ -1,0 +1,86 @@
+{
+ "id": "c00162",
+ "related_ids": [],
+ "note": "Mộc phu nhân (5 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [976, 979, 983, 991, 997]",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  868,
+  900,
+  914,
+  938,
+  954,
+  970,
+  971,
+  972,
+  976,
+  979,
+  980,
+  981,
+  983,
+  992,
+  993,
+  997,
+  998,
+  1013,
+  1015,
+  1071,
+  1142
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Mộc phu nhân",
+    "first_seq": 976
+   },
+   {
+    "name": "sư tỷ",
+    "first_seq": 976
+   },
+   {
+    "name": "phụ nhân",
+    "first_seq": 979
+   },
+   {
+    "name": "Mộc Phu",
+    "first_seq": 991
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "đi theo sau nhóm Kiền lão ma tới sơn môn Côn Ngô điện",
+     "first_seq": 976,
+     "n": 1
+    },
+    {
+     "place": "trước bàn án trong hậu điện Côn Ngô điện",
+     "first_seq": 979,
+     "n": 1
+    },
+    {
+     "place": "Nhật Nguyệt toa chui vào Bắc Cực Nguyên Quang, trốn trong ng",
+     "first_seq": 983,
+     "n": 1
+    },
+    {
+     "place": "không rõ, biến mất cùng Nhật Nguyệt Toa",
+     "first_seq": 998,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

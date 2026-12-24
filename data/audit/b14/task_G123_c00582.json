@@ -1,0 +1,98 @@
+{
+ "id": "c00582",
+ "related_ids": [],
+ "note": "Hắc Vũ thượng nhân (4 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [1932, 1936, 1962, 2203]",
+ "arcs": [
+  {
+   "name": "Hợp Thể và Ma kiếp",
+   "seq_from": 1688,
+   "seq_to": 2004
+  },
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  },
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  1688,
+  2442
+ ],
+ "summary_mentions": [
+  1932,
+  1933,
+  1934,
+  1935,
+  1936,
+  1937,
+  1938,
+  1939,
+  1962,
+  2341
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Hắc vũ thượng nhân",
+    "first_seq": 1932
+   },
+   {
+    "name": "Vũ Khiếu Thiên",
+    "first_seq": 1932
+   },
+   {
+    "name": "lão giả xấu xí",
+    "first_seq": 1932
+   },
+   {
+    "name": "vũ huynh",
+    "first_seq": 1932
+   },
+   {
+    "name": "Hắc Vũ thượng nhân",
+    "first_seq": 1936
+   },
+   {
+    "name": "Vũ huynh",
+    "first_seq": 1936
+   },
+   {
+    "name": "Hắc Vũ",
+    "first_seq": 1962
+   },
+   {
+    "name": "Hắc Vũ Thượng Nhân",
+    "first_seq": 2203
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1932
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1932,
+    "value": "Thánh đảo"
+   }
+  ],
+  "locations_by_arc": {
+   "Hợp Thể và Ma kiếp": [
+    {
+     "place": "về Thánh đảo mang theo thạch linh",
+     "first_seq": 1937,
+     "n": 1
+    }
+   ],
+   "Ma giới": [],
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

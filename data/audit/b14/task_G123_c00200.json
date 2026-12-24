@@ -1,0 +1,114 @@
+{
+ "id": "c00200",
+ "related_ids": [],
+ "note": "Chí Dương thượng nhân (10 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [730, 731, 738, 739, 747, 825, 833, 834, 840, 1134]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  730,
+  731,
+  732,
+  733,
+  736,
+  770,
+  833,
+  834,
+  838,
+  839,
+  840,
+  895,
+  909,
+  997,
+  1098,
+  1134,
+  1135
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Chí Dương thượng nhân",
+    "first_seq": 730
+   },
+   {
+    "name": "Chí Dương đạo hữu",
+    "first_seq": 730
+   },
+   {
+    "name": "Dương thượng nhân",
+    "first_seq": 738
+   },
+   {
+    "name": "Chí dương đạo hữu",
+    "first_seq": 739
+   },
+   {
+    "name": "Chí Dương",
+    "first_seq": 833
+   },
+   {
+    "name": "Chí Dương Thượng Nhân",
+    "first_seq": 833
+   },
+   {
+    "name": "Chí Dương Thượng nhân",
+    "first_seq": 834
+   },
+   {
+    "name": "Chí Dương huynh",
+    "first_seq": 834
+   },
+   {
+    "name": "bần đạo",
+    "first_seq": 834
+   },
+   {
+    "name": "lão đạo sĩ",
+    "first_seq": 834
+   },
+   {
+    "name": "lão đạo",
+    "first_seq": 840
+   },
+   {
+    "name": "đạo sĩ",
+    "first_seq": 840
+   },
+   {
+    "name": "trung niên đạo sĩ",
+    "first_seq": 1134
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 730
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "đến Bách Xảo Viện tìm Hàn Lập",
+     "first_seq": 833,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "c00424",
+ "related_ids": [],
+ "note": "Ôn Thiên Nhân (5 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [556, 561, 579, 596, 954]",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  356,
+  490,
+  551,
+  556,
+  557,
+  558,
+  559,
+  560,
+  561,
+  562,
+  563,
+  579,
+  596,
+  665,
+  940,
+  1098
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lục Đạo Truyền Nhân",
+    "first_seq": 556
+   },
+   {
+    "name": "Lục đạo Thiếu Chủ",
+    "first_seq": 556
+   },
+   {
+    "name": "Ôn Thiên Nhân",
+    "first_seq": 556
+   },
+   {
+    "name": "Ôn Thiếu Chủ",
+    "first_seq": 556
+   },
+   {
+    "name": "Ôn công tử",
+    "first_seq": 556
+   },
+   {
+    "name": "Thiếu chủ Nghịch Tinh Minh",
+    "first_seq": 561
+   },
+   {
+    "name": "bổn công tử",
+    "first_seq": 561
+   },
+   {
+    "name": "Lục đạo truyền nhân",
+    "first_seq": 579
+   },
+   {
+    "name": "Thiếu chủ",
+    "first_seq": 579
+   },
+   {
+    "name": "Lục Đạo truyền nhân",
+    "first_seq": 596
+   },
+   {
+    "name": "Lục đạo thiếu chủ",
+    "first_seq": 954
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 557,
+    "value": "Nghịch Tinh Minh (Thần Cưu Đường, đệ tử Lục Đạo Cực Thánh)"
+   }
+  ],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

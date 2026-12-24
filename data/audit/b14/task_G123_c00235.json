@@ -1,0 +1,82 @@
+{
+ "id": "c00235",
+ "related_ids": [],
+ "note": "Tam Toàn đạo nhân (4 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [2299, 2306, 2307, 2312]",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2299,
+  2300,
+  2306,
+  2307,
+  2309,
+  2310,
+  2312
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tam Toàn",
+    "first_seq": 2299
+   },
+   {
+    "name": "Tam Toàn đạo hữu",
+    "first_seq": 2299
+   },
+   {
+    "name": "Tam Toàn đạo nhân",
+    "first_seq": 2299
+   },
+   {
+    "name": "Đạo Sĩ trẻ tuổi",
+    "first_seq": 2306
+   },
+   {
+    "name": "Bần Đạo",
+    "first_seq": 2307
+   },
+   {
+    "name": "Tam Toàn Đạo Nhân",
+    "first_seq": 2307
+   },
+   {
+    "name": "Đạo sĩ trẻ tuổi",
+    "first_seq": 2307
+   },
+   {
+    "name": "Tam Toàn huynh",
+    "first_seq": 2312
+   },
+   {
+    "name": "Tam Toàn đạo sĩ",
+    "first_seq": 2312
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2308
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": [
+    {
+     "place": "ngọn núi cách sơn cốc vạn dặm, rình Thanh Nguyên Tử",
+     "first_seq": 2306,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

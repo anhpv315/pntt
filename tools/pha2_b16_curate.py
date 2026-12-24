@@ -319,6 +319,8 @@ def merge(con, m, ro, red):
     refresh(con, keep, ro)
     if m.get('name'):
         con.execute(f'UPDATE {kt} SET name=? WHERE id=?', (m['name'], keep))
+        if is_char(keep):
+            con.execute('UPDATE web_char SET name=? WHERE id=?', (m['name'], keep))
     n = con.execute('SELECT count(*) FROM life_events WHERE subj_id=?', (keep,)).fetchone()[0]
     return f"{keep} <- {','.join(olds)} | dòng đời {'+'.join(str(len(by[i])) for i in ids)} -> {n}"
 

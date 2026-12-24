@@ -1,0 +1,88 @@
+{
+ "id": "c00212",
+ "related_ids": [],
+ "note": "Long phu nhân (4 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [1046, 1049, 1054, 1059]",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  898,
+  899,
+  1046,
+  1049,
+  1050,
+  1051,
+  1054,
+  1055,
+  1059,
+  1060,
+  1066,
+  1067,
+  1068
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Long phu nhân",
+    "first_seq": 1046
+   },
+   {
+    "name": "lão ẩu",
+    "first_seq": 1046
+   },
+   {
+    "name": "Long đạo hữu",
+    "first_seq": 1049
+   },
+   {
+    "name": "lão thân",
+    "first_seq": 1049
+   },
+   {
+    "name": "Long trưởng lão",
+    "first_seq": 1059
+   },
+   {
+    "name": "Lão ẩu",
+    "first_seq": 1059
+   },
+   {
+    "name": "lão bà",
+    "first_seq": 1059
+   },
+   {
+    "name": "lão phụ",
+    "first_seq": 1059
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 1046,
+    "value": "Liễu Thúy phái (đại trưởng lão)"
+   },
+   {
+    "seq": 1060,
+    "value": "trưởng lão ngoại môn Tiểu Cực Cung, chưởng Liễu Thúy phái"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "Huyền Ngọc Động",
+     "first_seq": 1049,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "c00733",
+ "related_ids": [],
+ "note": "Khổ Tang (3 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [129, 135, 142]",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [
+  131,
+  135,
+  137
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khổ Tang",
+    "first_seq": 129
+   },
+   {
+    "name": "Khổ Tang đại sư",
+    "first_seq": 129
+   },
+   {
+    "name": "tiểu hòa thượng",
+    "first_seq": 129
+   },
+   {
+    "name": "Khổ Tang hòa thượng",
+    "first_seq": 135
+   },
+   {
+    "name": "hòa thượng",
+    "first_seq": 135
+   },
+   {
+    "name": "Khẩu Tang hòa thượng",
+    "first_seq": 142
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

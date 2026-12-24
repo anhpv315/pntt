@@ -1,0 +1,72 @@
+{
+ "id": "c00148",
+ "related_ids": [],
+ "note": "Vạn Hoa phu nhân (6 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [2335, 2336, 2342, 2348, 2357, 2360]",
+ "arcs": [
+  {
+   "name": "Đại Thừa và phi thăng Tiên giới",
+   "seq_from": 2137,
+   "seq_to": 2442
+  }
+ ],
+ "seq_range": [
+  2137,
+  2442
+ ],
+ "summary_mentions": [
+  2207,
+  2226,
+  2228,
+  2229,
+  2335,
+  2336,
+  2337,
+  2338,
+  2341,
+  2344,
+  2348,
+  2358,
+  2359,
+  2360,
+  2362
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Vạn Hoa phu nhân",
+    "first_seq": 2335
+   },
+   {
+    "name": "Vạn Hoa đạo hữu",
+    "first_seq": 2335
+   },
+   {
+    "name": "bà lão",
+    "first_seq": 2335
+   },
+   {
+    "name": "Vạn Hoa Phu Nhân",
+    "first_seq": 2348
+   },
+   {
+    "name": "lão phụ",
+    "first_seq": 2348
+   },
+   {
+    "name": "Vạn Hoa",
+    "first_seq": 2357
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Đại Thừa",
+    "first_seq": 2344
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Thừa và phi thăng Tiên giới": []
+  },
+  "b13_draft": []
+ }
+}

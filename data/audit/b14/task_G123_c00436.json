@@ -1,0 +1,64 @@
+{
+ "id": "c00436",
+ "related_ids": [],
+ "note": "Toái Hồn Chân Nhân (7 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [637, 644, 729, 731, 739, 748, 771]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  638,
+  647
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Toái Hồn Chân Nhân",
+    "first_seq": 637
+   },
+   {
+    "name": "Toái hồn chân nhân",
+    "first_seq": 637
+   },
+   {
+    "name": "tu sĩ áo bào trơn",
+    "first_seq": 637
+   },
+   {
+    "name": "Toái Hồn mô",
+    "first_seq": 644
+   },
+   {
+    "name": "Toái Hồn tiền bối",
+    "first_seq": 644
+   },
+   {
+    "name": "Toái Hồn",
+    "first_seq": 729
+   },
+   {
+    "name": "Toái Hồn chân nhân",
+    "first_seq": 748
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "Yểm Nguyệt Tông (mật thất)",
+     "first_seq": 638,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

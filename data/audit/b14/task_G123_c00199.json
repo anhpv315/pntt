@@ -1,0 +1,120 @@
+{
+ "id": "c00199",
+ "related_ids": [],
+ "note": "Trọng thần sư (10 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [718, 719, 737, 739, 747, 770, 774, 792, 806, 844]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  612,
+  614,
+  617,
+  618,
+  639,
+  640,
+  645,
+  718,
+  719,
+  770,
+  792,
+  794,
+  795,
+  801,
+  802,
+  803,
+  804
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trọng Thần Sư",
+    "first_seq": 718
+   },
+   {
+    "name": "Trọng huynh",
+    "first_seq": 718
+   },
+   {
+    "name": "Trọng mỗ",
+    "first_seq": 718
+   },
+   {
+    "name": "bổn Thần Sư",
+    "first_seq": 718
+   },
+   {
+    "name": "nho sinh",
+    "first_seq": 718
+   },
+   {
+    "name": "pháp sĩ bộ dáng nho sinh",
+    "first_seq": 718
+   },
+   {
+    "name": "Mộ Lan Thần sư",
+    "first_seq": 719
+   },
+   {
+    "name": "Trọng thần sư",
+    "first_seq": 719
+   },
+   {
+    "name": "Trọng đạo hữu",
+    "first_seq": 737
+   },
+   {
+    "name": "nho sinh họ Trọng",
+    "first_seq": 737
+   },
+   {
+    "name": "Trọng nho sinh",
+    "first_seq": 739
+   },
+   {
+    "name": "trung niên nho sinh",
+    "first_seq": 739
+   },
+   {
+    "name": "Mộ Lan thần sư",
+    "first_seq": 770
+   },
+   {
+    "name": "Mộ Lan thần sư họ Trọng",
+    "first_seq": 792
+   },
+   {
+    "name": "Thần sư Mộ Lan pháp sĩ họ Trọng",
+    "first_seq": 806
+   },
+   {
+    "name": "thần sư họ Trọng",
+    "first_seq": 806
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 718
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "bên trong Trụy Ma Cốc (cùng nữ tử họ Nhạc và pháp sĩ Mộ Lan)",
+     "first_seq": 772,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

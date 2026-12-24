@@ -1,0 +1,74 @@
+{
+ "id": "c00473",
+ "related_ids": [],
+ "note": "Khô Trúc lão nhân (4 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [933, 934, 1182, 1185]",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  933,
+  934,
+  935,
+  936,
+  1183
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Khô trúc lão nhân",
+    "first_seq": 933
+   },
+   {
+    "name": "Khô trúc đảo chủ",
+    "first_seq": 933
+   },
+   {
+    "name": "Khô Trúc",
+    "first_seq": 934
+   },
+   {
+    "name": "Khô Trúc lão nhân",
+    "first_seq": 934
+   },
+   {
+    "name": "Khô Trúc đảo chủ",
+    "first_seq": 934
+   },
+   {
+    "name": "Khổ Trúc lão nhân",
+    "first_seq": 934
+   },
+   {
+    "name": "Khổ tú lão nhân",
+    "first_seq": 934
+   },
+   {
+    "name": "Khổ Trúc đạo hữu",
+    "first_seq": 1182
+   },
+   {
+    "name": "khổ trúc lão nhân",
+    "first_seq": 1185
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 1183
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "c00097",
+ "related_ids": [],
+ "note": "Thương Khôn Thượng Nhân (16 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [666, 674, 677, 684, 705, 724, 726, 757, 773, 775, 781, 786, 794, 801, 806, 810]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  666,
+  678,
+  685,
+  686,
+  731,
+  732,
+  736,
+  781,
+  782,
+  795,
+  833,
+  834,
+  840
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thương Khôn Thượng Nhân",
+    "first_seq": 666
+   },
+   {
+    "name": "cuồng tu",
+    "first_seq": 666
+   },
+   {
+    "name": "Thương Không Thượng Nhân",
+    "first_seq": 684
+   },
+   {
+    "name": "Thương Khung Thượng Nhân",
+    "first_seq": 705
+   },
+   {
+    "name": "Thương Khôn thượng nhân",
+    "first_seq": 724
+   },
+   {
+    "name": "Thượng nhân",
+    "first_seq": 781
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "Trụy Ma Cốc (xông vào mà sống sót)",
+     "first_seq": 666,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

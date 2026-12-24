@@ -1,0 +1,52 @@
+{
+ "id": "c00276",
+ "related_ids": [],
+ "note": "Thai phu nhân (3 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [666, 670, 677]",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  674,
+  676,
+  677
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thai phu nhân",
+    "first_seq": 666
+   },
+   {
+    "name": "lão phụ nhân",
+    "first_seq": 666
+   },
+   {
+    "name": "Thai phụ nhân",
+    "first_seq": 677
+   },
+   {
+    "name": "Thai đạo hữu",
+    "first_seq": 677
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 680,
+    "value": "phe Vương Thiên Cổ"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "c00370",
+ "related_ids": [],
+ "note": "Hồng Liên tán nhân (2 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [129, 134]",
+ "arcs": [
+  {
+   "name": "Thất Huyền Môn",
+   "seq_from": 1,
+   "seq_to": 145
+  }
+ ],
+ "seq_range": [
+  1,
+  145
+ ],
+ "summary_mentions": [],
+ "hints": {
+  "names": [
+   {
+    "name": "Hồng Liên tán nhân",
+    "first_seq": 129
+   }
+  ],
+  "realms": [],
+  "affiliations": [
+   {
+    "seq": 135,
+    "value": "nhóm tán tu của Tùng Văn đạo sĩ"
+   }
+  ],
+  "locations_by_arc": {
+   "Thất Huyền Môn": []
+  },
+  "b13_draft": []
+ }
+}

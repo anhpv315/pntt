@@ -1521,6 +1521,316 @@
     "c00209",
     "c01780"
    ]
+  },
+  {
+   "code": "A118",
+   "keep": "c00199",
+   "from": [
+    "c01419",
+    "c00456",
+    "c01489",
+    "c01496",
+    "c01533"
+   ],
+   "named": true
+  },
+  {
+   "code": "A119",
+   "keep": "c00097",
+   "from": [
+    "c00198",
+    "c01365",
+    "c00449",
+    "c01449"
+   ],
+   "named": true
+  },
+  {
+   "code": "A120",
+   "keep": "c00200",
+   "from": [
+    "c01434",
+    "c00201",
+    "c01951"
+   ],
+   "named": true
+  },
+  {
+   "code": "A121",
+   "keep": "c00275",
+   "from": [
+    "c00285",
+    "c00459",
+    "c01520"
+   ],
+   "named": true
+  },
+  {
+   "code": "A122",
+   "keep": "c00294",
+   "from": [
+    "c01659",
+    "c01749",
+    "c00481"
+   ],
+   "named": true
+  },
+  {
+   "code": "A123",
+   "keep": "c00436",
+   "from": [
+    "c00450",
+    "c01415",
+    "c01439",
+    "c01470"
+   ],
+   "named": true
+  },
+  {
+   "code": "A124",
+   "keep": "c00424",
+   "from": [
+    "c01199",
+    "c01224",
+    "c01717"
+   ],
+   "named": true
+  },
+  {
+   "code": "A125",
+   "keep": "c00634",
+   "from": [
+    "c03266",
+    "c03468"
+   ],
+   "named": true
+  },
+  {
+   "code": "A126",
+   "keep": "c00339",
+   "from": [
+    "c00230",
+    "c00616",
+    "c03021",
+    "c03594",
+    "c03388"
+   ],
+   "named": true
+  },
+  {
+   "code": "A127",
+   "keep": "c00181",
+   "from": [
+    "c03519"
+   ],
+   "named": true
+  },
+  {
+   "code": "A128",
+   "keep": "c00582",
+   "from": [
+    "c02940",
+    "c03302"
+   ],
+   "named": true,
+   "name": "Hắc Vũ thượng nhân"
+  },
+  {
+   "code": "A129",
+   "keep": "c00568",
+   "from": [
+    "c00571"
+   ],
+   "named": true
+  },
+  {
+   "code": "A130",
+   "keep": "c00301",
+   "from": [
+    "c02652"
+   ],
+   "named": true
+  },
+  {
+   "code": "A131",
+   "keep": "c00473",
+   "from": [
+    "c00501"
+   ],
+   "named": true,
+   "name": "Khô Trúc lão nhân"
+  },
+  {
+   "code": "A132",
+   "keep": "c00730",
+   "from": [
+    "c00746"
+   ],
+   "named": true
+  },
+  {
+   "code": "A133",
+   "keep": "c00162",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A134",
+   "keep": "c00147",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A135",
+   "keep": "c00148",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A136",
+   "keep": "c00235",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A137",
+   "keep": "c00213",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A138",
+   "keep": "c00212",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A139",
+   "keep": "c00276",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A140",
+   "keep": "c00471",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A141",
+   "keep": "c00521",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A142",
+   "keep": "c00629",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A143",
+   "keep": "c00370",
+   "from": [],
+   "named": true
+  },
+  {
+   "code": "A144",
+   "keep": "c00025",
+   "from": [
+    "c03578",
+    "c00347",
+    "c03627"
+   ]
+  },
+  {
+   "code": "A145",
+   "keep": "c03508",
+   "from": [
+    "c03482",
+    "c03504"
+   ]
+  },
+  {
+   "code": "A146",
+   "keep": "c00136",
+   "from": [
+    "c01128",
+    "c01150"
+   ]
+  },
+  {
+   "code": "A147",
+   "keep": "c00733",
+   "from": [
+    "c00738",
+    "c00751"
+   ]
+  },
+  {
+   "code": "A148",
+   "keep": "c00185",
+   "from": [
+    "c00714",
+    "c00749"
+   ]
+  },
+  {
+   "code": "A149",
+   "keep": "c00063",
+   "from": [
+    "c00502"
+   ]
+  },
+  {
+   "code": "A150",
+   "keep": "c00050",
+   "from": [
+    "c02200"
+   ]
+  },
+  {
+   "code": "A151",
+   "keep": "c00416",
+   "from": [
+    "c01894"
+   ]
+  },
+  {
+   "code": "A152",
+   "keep": "c00033",
+   "from": [
+    "c01375"
+   ]
+  },
+  {
+   "code": "A153",
+   "keep": "c00328",
+   "from": [
+    "c02674"
+   ]
+  },
+  {
+   "code": "A154",
+   "keep": "c00603",
+   "from": [
+    "c03242"
+   ]
+  },
+  {
+   "code": "A155",
+   "keep": "c00042",
+   "from": [
+    "c02814"
+   ]
+  },
+  {
+   "code": "A156",
+   "keep": "c00032",
+   "from": [
+    "c00484",
+    "c01804"
+   ]
   }
  ],
  "cross": [
@@ -1819,6 +2129,114 @@
     "seq": 1003,
     "note": "bị Hàn Lập chém nốt đầu còn lại rồi diệt cả nguyên thần trong Trấn Ma tháp"
    }
+  },
+  {
+   "code": "S-G123a",
+   "from": "c00339",
+   "aliases": [
+    "đám người Linh Vương",
+    "vị đại nhân kia"
+   ]
+  },
+  {
+   "code": "S-G123b",
+   "from": "c00032",
+   "aliases": [
+    "Ma vật",
+    "lão ma (Lung Mộng gọi)"
+   ]
+  },
+  {
+   "code": "D-G123-1",
+   "from": "c00275",
+   "aliases": [],
+   "death": {
+    "seq": 817,
+    "note": "bị Ma hồn giết, Nguyên Anh bị nuốt"
+   }
+  },
+  {
+   "code": "D-G123-2",
+   "from": "c00294",
+   "aliases": [],
+   "death": {
+    "seq": 1024,
+    "note": "bị khe nứt không gian cắt nát, nuốt mất cả Nguyên Anh"
+   }
+  },
+  {
+   "code": "D-G123-3",
+   "from": "c00213",
+   "aliases": [],
+   "death": {
+    "seq": 1068,
+    "note": "bị Hàn Lập giết bằng Đại Canh Kiếm Trận"
+   }
+  },
+  {
+   "code": "D-G123-4",
+   "from": "c00212",
+   "aliases": [],
+   "death": {
+    "seq": 1068,
+    "note": "bị Hàn Lập giết bằng Đại Canh Kiếm Trận"
+   }
+  },
+  {
+   "code": "D-G123-5",
+   "from": "c00424",
+   "aliases": [],
+   "death": {
+    "seq": 579,
+    "note": "bị Hàn Lập giết"
+   }
+  },
+  {
+   "code": "D-G123-6",
+   "from": "c03508",
+   "aliases": [],
+   "death": {
+    "seq": 2364,
+    "note": "bị chém giết ở dãy Tề Vân"
+   }
+  },
+  {
+   "code": "D-G123-7",
+   "from": "c00582",
+   "aliases": [],
+   "death": {
+    "seq": 1962,
+    "note": "vẫn lạc sau khi bắt Hoàng Lương thạch linh, bổn mạng bài bị hủy"
+   }
+  },
+  {
+   "code": "D-G123-8",
+   "from": "c00301",
+   "aliases": [],
+   "death": {
+    "seq": 1294,
+    "note": "bị Tử Ảnh đoạt thân, xác bị Kim Việt thiêu hủy"
+   }
+  },
+  {
+   "code": "D-G123-9",
+   "from": "c00471",
+   "aliases": [],
+   "death": {
+    "seq": 928,
+    "note": "tọa hóa từ trước truyện"
+   }
+  },
+  {
+   "code": "D-G123-10",
+   "from": "c00097",
+   "aliases": [
+    "Thượng nhân"
+   ],
+   "death": {
+    "seq": 666,
+    "note": "tọa hóa từ trước truyện"
+   }
   }
  ],
  "gender": {
@@ -1962,6 +2380,18 @@
    "0999-1003",
    1003,
    "Cổ ma hai đầu bốn tay, thuộc hạ của Nguyên Sát thánh tổ, trốn khỏi Trụy Ma Cốc rồi sang Đại Tấn tìm cách cứu chủ. Trong Trấn Ma tháp, khi đang canh Truyền Tống Trận thì bị nhóm Hàn Lập đánh lén, mất cả hai đầu và bị diệt cả nguyên thần; Hàn Lập lấy lại được hai thanh Thanh Trúc Phong Vân Kiếm."
+  ],
+  [
+   "c00199",
+   "0745-0750",
+   747,
+   "Thần sư Mộ Lan; cùng ải tử họ Tất đấu với đại tu sĩ Thiên Nam trên trời cao rồi bình yên trở về khi hai bên tạm ngừng chiến."
+  ],
+  [
+   "c00276",
+   "0664-0669",
+   666,
+   "Tu sĩ Nguyên Anh Kỳ, từng đấu với pháp sĩ Mộ Lan hơn trăm năm trước."
   ]
  ],
  "states": [

@@ -1,0 +1,34 @@
+{
+ "id": "c00521",
+ "related_ids": [],
+ "note": "Thiên Bảo Thượng Nhân (2 lô): từ chương đầu đến cuối của đối tượng; các seq đã biết có nhắc: [1278, 1282]",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1278,
+  1282
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thiên Bảo Thượng Nhân",
+    "first_seq": 1278
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}
