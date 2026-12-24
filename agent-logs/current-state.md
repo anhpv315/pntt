@@ -4,13 +4,17 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Vẽ lại đợt 2, 3 linh thú theo skill pntt-linh-thu (bản đầu bị chê ẩu: bộ phận rời, không đọc mô tả)
+task: Vẽ lại đợt 2 linh thú theo skill pntt-linh-thu (lô 1–4 xong), lô 5 chờ khung dáng người
 state: IN_PROGRESS
-stopped_at: Đã có skill pntt-linh-thu + ghep.py + phiếu 64 con (ra-soat-dot2.md); chưa vẽ lại lô nào
-next: Phiên mới: gọi skill pntt-linh-thu, vẽ lại lô 1 theo phiếu trong ra-soat-dot2.md, soi từng con, commit+push từng lô
-blocker: G-132 (khung dáng người) chờ user
+stopped_at: Lô 1–4 vẽ lại, soi từng con, đã push (4476619, 3400c7c, e8df0e5, 9eeb8c2); chờ user duyệt
+next: User duyệt dot2-1..4.png; chốt G-132 rồi vẽ lại lô 5 (khôi lỗi, quỷ thi, dáng người)
+blocker: G-132 (khung dáng người), G-134 (Hàn Thủy Tê tê giác hay bò biển)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
+- 48 con ghép đúng logic hình thể: bộ phận mọc từ thân, hoa văn cắt theo đường bao, vật cầm trong tay, không chi tiết lơ lửng
+- Phiếu ra-soat-dot2.md bổ sung mô tả chương gốc (ám thú, Từ Quang, Hàn Thủy Tê); bài học mới ghi trong SKILL.md
 
 ### 🚧 2026-12-25 — 2026-12-25 — Linh thú đợt 2, 3 trên khung mới
 - - dot2.py: khung user chốt đổi màu (map hex) + lớp chi tiết riêng từng con theo DB; 5 lô, mỗi lô 1 commit + push
