@@ -186,6 +186,13 @@
   - Nên GỘP: c01065 = c01067 Cát Lạp; c01062 = c01073 Lý huynh; c01106 = c01107 Triệu hộ pháp; c01066 = c01068; c01127 = c01131 (họ Tuyên); c01171 = c01176, c01172 = c01175 (huynh muội họ Mai); c01253 = c01260 Việt huynh; c01248 = c01258 Bạch nho sinh; c01278 = c01318 (cặp trưởng lão Lạc Vân Tông: Trình tóc bạc + Lữ); c01302 = c01312 (họ Khuyết); c01462 = c01463; c01486 = c01487; c01456 = c01472 Trình sư huynh; c01556 = c01559 Từ đạo hữu; c01642 = c01644; c01656 = c01665; c01653 = c01672 (có thể cả c01673); c01581 = c01578 Vương nhi.
   - Nghi: c01504/c01507 cổ ma; c01623, c01624 có thể là Hàn Lập cải dạng (s895–896).
   - Nên TÁCH: c01083 gộp 2 trưởng lão Tinh Cung (lãnh diện / từ thiện, s455).
+- Đợt t060–t067 (worker nêu, chưa kiểm; phải mở chương xác nhận trước khi gộp):
+  - Nên GỘP: c01868 = c01870; c01974 = c01975 (họ Yến); c02175 = c02178; c02198 = c02200 Kim Việt đại sư; c02229 = c02232 (họ Chúc); c02230 = c02233; c02212 = Lũng Đông; c02161 = c02164 Xích lão; c02122 = c02121 Lý huynh; c02120 = Triệu Vô Quy; c01766 = c01767 = c01795 (có thể cả c01761; sư muội Mộc phu nhân); c01776 = c01774 Vũ đạo hữu; c01715 = c01716 = c01729 (họ Thường); c01709 = c01731 (họ Tông); c02056 = c02074; c02054 = c02069 = c02087 (họ Tần); c02058 = c02077 (Triệu, thành chủ An Viễn).
+  - Nên GỘP, Diệp gia: "Nhị ca" mặt chữ điền c01702 = c01719 = c01723 = c01746 = c01758 = c01785 (có thể c01679); đại trưởng lão nho sinh c01739 = c01745 = c01770 = c01778 = c01781 = c01784.
+  - Suy đoán: c01930 = c01933 (họ Mạnh); c01995 = c01982 Mã trưởng lão; c01677 nghi là Thiên Lan Thánh nữ.
+  - KHÔNG gộp: c01891 và c01893 (hai người đi cùng Thần Kinh).
+  - Nên TÁCH: c01757 gộp hai hắc sam lão giả (s975).
+  - Khác: c02119 là hư ảnh từ phù triện, không phải người; c01960 nguồn gọi lẫn Lâm sư đệ / Ngô sư điệt; c01815 tên "Cốc đạo hữu" có thể do lỗi dịch (s1035, Cốc Thiên Khải là người trung niên); c02272/c02273 vẻ "hiền hòa"/"uy nghiêm" gán theo thứ tự câu (s1352).
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
