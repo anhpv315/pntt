@@ -64,8 +64,8 @@ def suong_cong():
         ngan += b.n_(f'M{ax:.1f} {ay:.1f}Q{x + ux * r * .5:.1f} {y + uy * r * .5:.1f} {bx:.1f} {by:.1f}', 3, dam)
     vien = 'M' + day([d(c, 1) for c in C]) + 'L' + day([d(c, -1) for c in reversed(C)]) + 'Z'
     than = b.p(vien, nhat) + ngan + b.p(vien, 'none')
-    sung = doi(b.p('M18-44C46-66 42-94 16-116C62-106 70-62 44-32Z', dam))
-    cang = doi(b.p('M40 22C86 18 102 66 62 96C48 102 32 98 22 88C48 86 58 70 50 58C42 48 26 46 20 36Z', dam))
+    sung = doi(b.p('M40-34C86-30 102-78 62-108C48-114 32-110 22-100C48-98 58-82 50-70C42-60 26-58 20-48Z', dam))      # sừng cong quặp, hàm cong ít và khép gần miệng (user chốt 2026-12-24)
+    cang = doi(b.p('M10 36C31 52 29 74 9 93C46 85 55 50 38 24Z', dam))
     dau = b.p('M-72-6C-74-42-42-62 0-62C42-62 74-42 72-6C68 26 40 40 0 42C-40 40-68 26-72-6Z', nhat)
     m = doi(b.p('M14-2C20-26 48-32 58-14C52 8 26 14 14-2Z', '#E8384A', 3) + b.e(42, -14, 5, 5, '#FFF', 0)) + b.n_('M-10 26Q0 32 10 26', 3.4)
     return bong(160) + canh_sau + chan + than + canh_truoc + f'<g transform="translate(46,-122) scale(1.06)">{sung}{cang}{dau}{m}</g>'
