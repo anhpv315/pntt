@@ -41,7 +41,7 @@ LIMITS = {
     'heavy': _lim('PNTT_LIMIT_HEAVY', '0.5,5,15,150'),
     'ip': _lim('PNTT_LIMIT_IP', '10,60,400,3000'),       # trần chung cả IP (mọi khách trên IP đó cộng lại)
 }
-SUGGEST_RATE, SUGGEST_BURST = 5.0, 20.0                  # /api/goi-y: chỉ giới hạn giây (theo IP)
+SUGGEST_RATE, SUGGEST_BURST = 5.0, 20.0                  # /api/goi-y, /api/xem: chỉ giới hạn giây (theo IP)
 MOC_MAX = int(os.environ.get('PNTT_MOC_MAX', '40'))       # số mốc `doc_den` khác nhau mỗi IP trong cửa sổ
 MOC_WINDOW = 600
 CONCURRENCY = int(os.environ.get('PNTT_CONCURRENCY', '4'))
@@ -66,6 +66,7 @@ UA_FAMILY = re.compile(r'(googlebot|bingbot|yandex|baiduspider|duckduckbot|apple
 
 HEAVY = ('/tim', '/api/quan-he.json', '/dong-thoi-gian')
 SUGGEST = '/api/goi-y'
+BEACON = '/api/xem'                                     # báo lượt xem lấy từ cache trình duyệt (G-108)
 EXEMPT = ('/static/', '/healthz', '/robots.txt', '/favicon.ico', '/api/monitor')
 
 BAD_UA = re.compile(
@@ -175,7 +176,7 @@ class Guard:
 
     def _limit(self, path, ipk, vk, now, wall):
         """None nếu cho qua (đã trừ lượt), không thì (lý do, mã thông báo, giây chờ)."""
-        if path.startswith(SUGGEST):
+        if path.startswith((SUGGEST, BEACON)):    # không trừ hạn mức trang: người đọc không chủ động gọi
             w = self.sug.setdefault(ipk, _Bucket(SUGGEST_BURST)).wait(SUGGEST_RATE, SUGGEST_BURST, now)
             if w:
                 return 'sec', 'slow_down', w

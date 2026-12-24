@@ -25,9 +25,9 @@ tmp=$(mktemp -d)
 mkdir -p "$tmp/app"
 cp deploy/Dockerfile "$tmp/app/"
 tar --exclude='__pycache__' -cf - web | tar -xf - -C "$tmp/app"
-cp deploy/compose.yml deploy/pntt.caddy "$tmp/"
+cp deploy/compose.yml deploy/compose.rieng.yml deploy/pntt.caddy "$tmp/"
 mkdir -p "$tmp/monitor" && cp deploy/monitor/*.py deploy/monitor/*.sh "$tmp/monitor/"   # K4: dữ liệu ở monitor/data, không bị ghi đè
-tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml pntt.caddy monitor
+tar -czf "$tmp/pntt-app.tgz" -C "$tmp" app compose.yml compose.rieng.yml pntt.caddy monitor
 
 echo "== chép code"
 $SSH "mkdir -p $DIR/data"

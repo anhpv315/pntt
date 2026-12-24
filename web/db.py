@@ -22,7 +22,8 @@ GROUPS = {'su': 'Sư môn', 'than': 'Thân tình', 'dong': 'Đồng minh', 'thu'
           'owner': 'Sở hữu', 'other': 'Khác'}
 MAIN_GROUPS = ('su', 'than', 'dong', 'thu')
 INV = {'sư phụ': 'đệ tử', 'đệ tử': 'sư phụ', 'cha mẹ': 'con', 'con': 'cha mẹ', 'chủ sở hữu': 'thuộc quyền',
-       'thành viên': 'có thành viên'}
+       'thành viên': 'có thành viên', 'thuộc quyền': 'chủ sở hữu', 'phân thân': 'bản thể', 'ân nhân': 'người chịu ơn',
+       'người chịu ơn': 'ân nhân', 'người chỉ dạy': 'người được chỉ dạy', 'người được chỉ dạy': 'người chỉ dạy'}
 ETYPES = {'location': 'Địa danh', 'faction': 'Thế lực', 'item': 'Vật phẩm', 'technique': 'Công pháp',
           'creature': 'Linh thú, linh trùng'}
 ATTRS = {'status': 'Trạng thái', 'owner': 'Chủ sở hữu', 'location': 'Vị trí', 'cultivation': 'Cảnh giới',
@@ -252,18 +253,19 @@ def relations_of(xid, L):
         if oid and not visible(oid, L):
             continue
         k = oid or ('?' + (oname or ''))
-        a = agg.setdefault(k, {'id': oid, 'name': oname, 'n': 0, 'groups': Counter(), 'last': None})
+        a = agg.setdefault(k, {'id': oid, 'name': oname, 'n': 0, 'groups': Counter(), 'recs': {}, 'last': None})
         a['n'] += 1
-        a['groups'][r['rel_group']] += 1
+        if r['relation'] != 'khác':
+            a['groups'][r['rel_group']] += 1
+            a['recs'][r['rel_group']] = r
         a['last'] = r
     out = defaultdict(list)
     for a in agg.values():
         last = a['last']
+        if last['rel_group'] not in MAIN_GROUPS and a['groups']:   # cùng luật graph.js::relAt (G-055): nhóm nhiều bản ghi
+            last = max((c, a['recs'][gg]['start_ro'], gg) for gg, c in a['groups'].items())   # nhất, hoà thì lấy mới hơn
+            last = a['recs'][last[2]]
         g = last['rel_group']
-        if g not in MAIN_GROUPS:
-            mains = [(c, gg) for gg, c in a['groups'].items() if gg in MAIN_GROUPS]
-            if mains:
-                g = max(mains)[1]
         url, name = link_of(a['id'], a['name'])
         out[g].append({'url': url, 'name': name, 'id': a['id'], 'role': _role(last, xid), 'note': last['note'],
                        'goc': m.goc(last['start_ro']), 'n': a['n'], 'is_char': bool(a['id'] and a['id'] in m.named)})

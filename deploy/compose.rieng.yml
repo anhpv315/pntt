@@ -1,0 +1,21 @@
+# Dự phòng G-054: chạy wiki với Caddy riêng khi Caddy/mạng của thuyengiay ngừng hẳn. KHÔNG bật khi Caddy của họ còn chạy
+# (trùng cổng 80/443). Trên máy chủ, ở /home/deploy/pntt:
+#   docker compose -f compose.yml -f compose.rieng.yml up -d      # bật
+#   docker compose -f compose.yml -f compose.rieng.yml down && docker compose up -d   # về dùng chung như cũ
+services:
+  caddy:
+    image: caddy:2
+    container_name: pntt-caddy
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./pntt.caddy:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data              # chứng chỉ TLS, xin mới ở lần chạy đầu
+    mem_limit: 64m
+    networks: [edge]
+networks:
+  edge:
+    external: false
+    name: pntt_edge
+volumes:
+  caddy_data:

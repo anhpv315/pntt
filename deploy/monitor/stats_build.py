@@ -8,8 +8,8 @@ Log thô chỉ giữ 30 ngày; bảng tổng hợp giữ mãi (không IP, không
   python3 stats_build.py --all           # dựng lại mọi ngày còn log
 
 Định nghĩa (G-110):
-- "lượt xem" = GET trang HTML (không /api, không /doc-den), status 200 hoặc 304, UA không phải bot/công cụ.
-  Trang trình duyệt lấy từ cache (max-age 1 ngày) không tới server → đếm thiếu lượt xem lặp lại (G-108).
+- "lượt xem" = GET trang HTML (không /api, không /doc-den), status 200 hoặc 304, UA không phải bot/công cụ;
+  cộng lượt lấy từ cache trình duyệt do web/static/dem.js báo qua POST /api/xem (204, phải có cookie vid; G-108).
 - "khách" = cookie vid, chưa có vid thì ip_hash (băm theo ngày, muối đổi khi container khởi động lại → có thể đếm
   trùng trong ngày có restart).
 - Từ khoá tìm kiếm (/tim?q=) chỉ lưu khi có ≥ 2 khách khác nhau tìm trong ngày (không giữ chữ riêng của 1 người).
@@ -115,13 +115,18 @@ def build_day(con, day, path):
         if ua in BOTS:
             bot += 1
             continue
-        if s not in (200, 304) or r.get('m', 'GET') != 'GET':
-            continue
         v = r.get('v', '-')
+        beacon = p == '/api/xem' and r.get('m') == 'POST' and s == 204 and v != '-'
+        if not beacon and (s not in (200, 304) or r.get('m', 'GET') != 'GET'):
+            continue
         who = v if v != '-' else 'ip:' + r.get('ip', '-')
         if r.get('dd'):
             last_dd[who] = r['dd']
         q = urllib.parse.parse_qs(r.get('q', ''))
+        if beacon:
+            p = q.get('p', [''])[0]
+            if not p.startswith('/'):
+                continue
         if p == '/api/cap.json':
             a, b = sorted([q.get('a', [''])[0][:12], q.get('b', [''])[0][:12]])
             if a and b:

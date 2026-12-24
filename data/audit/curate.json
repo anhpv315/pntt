@@ -2915,6 +2915,35 @@
    ],
    "named": true,
    "name": "Triệu trưởng lão (Tinh Cung)"
+  },
+  {
+   "code": "R3-1",
+   "keep": "c00087",
+   "from": [
+    "c01764"
+   ]
+  },
+  {
+   "code": "R3-2",
+   "keep": "c01702",
+   "from": [
+    "c01679"
+   ]
+  },
+  {
+   "code": "R3-3",
+   "keep": "c00032",
+   "from": [
+    "c01762",
+    "c01773"
+   ]
+  },
+  {
+   "code": "R3-4",
+   "keep": "i00547",
+   "from": [
+    "i00566"
+   ]
   }
  ],
  "cross": [
@@ -3903,5 +3932,288 @@
     2363
    ]
   ]
- }
+ },
+ "looks_add": [
+  {
+   "id": "x00206",
+   "seq": 1888,
+   "parts": [
+    [
+     "dáng như viên hầu phóng đại mấy chục lần",
+     "dang"
+    ],
+    [
+     "toàn thân đỏ, không lông",
+     "da"
+    ],
+    [
+     "hai sừng đen nhánh, đuôi móc câu xanh biếc",
+     "than"
+    ]
+   ],
+   "quote": "Bốn đầu quỷ lệ này toàn thân màu đỏ, không có lông"
+  },
+  {
+   "id": "x00201",
+   "seq": 1727,
+   "parts": [
+    [
+     "to như một mảnh lục địa, đứng dậy thành ngọn núi đen cao hơn nghìn trượng",
+     "dang"
+    ],
+    [
+     "mắt lóe lục quang lạnh lẽo",
+     "mat2"
+    ]
+   ],
+   "quote": "liền biến thành một hắc sắc cụ sơn cao hơn nghìn trượng"
+  },
+  {
+   "id": "x00220",
+   "seq": 2123,
+   "parts": [
+    [
+     "quái vật to lớn màu vàng sẫm",
+     "dang"
+    ],
+    [
+     "hơn mười con mắt lồi",
+     "mat2"
+    ]
+   ],
+   "quote": "một con quái vật màu vàng sẫm to lớn từ trong lòng núi lao ra, hơn mười con mắt lồi"
+  },
+  {
+   "id": "x00222",
+   "seq": 2158,
+   "parts": [
+    [
+     "ong đỏ chói, to bằng ngón tay, mùi tanh gay mũi",
+     "dang"
+    ]
+   ],
+   "quote": "những con ong đỏ chói to như những ngón tay"
+  },
+  {
+   "id": "x00189",
+   "seq": 1551,
+   "parts": [
+    [
+     "chim lạ toàn thân đen, miệng đỏ rực",
+     "dang"
+    ],
+    [
+     "mắt vàng",
+     "mat2"
+    ]
+   ],
+   "quote": "một con quái điểu toàn thân đen thui, miệng màu hỏa hồng, hai mắt màu vàng"
+  },
+  {
+   "id": "x00162",
+   "seq": 1304,
+   "parts": [
+    [
+     "phượng hoàng đen bóng, thân dài ba bốn trượng",
+     "dang"
+    ],
+    [
+     "hai mắt trong suốt",
+     "mat2"
+    ]
+   ],
+   "quote": "Linh điểu toàn thân đen thùi sáng bóng, hai mắt trong suốt"
+  },
+  {
+   "id": "x00133",
+   "seq": 776,
+   "parts": [
+    [
+     "chim nhỏ toàn thân vàng kim",
+     "dang"
+    ]
+   ],
+   "quote": "Một con tiểu điểu cả người màu vàng kim"
+  },
+  {
+   "id": "x01254",
+   "seq": 1554,
+   "parts": [
+    [
+     "giao long màu bạc",
+     "dang"
+    ],
+    [
+     "mắt ánh huyết quang",
+     "mat2"
+    ]
+   ],
+   "quote": "một đầu giao long màu bạc nhất thời lướt sóng bắn ra"
+  },
+  {
+   "id": "x01253",
+   "seq": 1210,
+   "parts": [
+    [
+     "rùa khổng lồ, cao bốn năm trượng, ngang bảy tám trượng",
+     "dang"
+    ]
+   ],
+   "quote": "một con cự quy khổng lồ cao khoảng bốn năm trượng"
+  },
+  {
+   "id": "x00234",
+   "seq": 2421,
+   "parts": [
+    [
+     "giao long to hơn trăm trượng, do người tí hon đỏ thẫm biến thành",
+     "dang"
+    ]
+   ],
+   "quote": "bất ngờ biến hình thành quái giao to hơn trăm trượng"
+  },
+  {
+   "id": "x00196",
+   "seq": 1616,
+   "parts": [
+    [
+     "giống sói lớn gấp ba bốn lần, lông đen tuyền, đuôi dài",
+     "dang"
+    ]
+   ],
+   "quote": "giống như cự lang được phóng to lên ba bốn lần nhưng màu lông lại đen thui"
+  },
+  {
+   "id": "x00193",
+   "seq": 1578,
+   "parts": [
+    [
+     "chuột khổng lồ thân người, cao mấy trượng",
+     "dang"
+    ]
+   ],
+   "quote": "một gã Cự thử nhân thân cao mấy trượng"
+  },
+  {
+   "id": "x00126",
+   "seq": 631,
+   "parts": [
+    [
+     "người tí hon màu lục",
+     "dang"
+    ]
+   ],
+   "quote": "Lục sắc tiểu nhân"
+  },
+  {
+   "id": "i03896",
+   "seq": 2178,
+   "parts": [
+    [
+     "hồ lô vàng óng",
+     "dang"
+    ]
+   ],
+   "quote": "một chiếc hồ lô vàng óng"
+  },
+  {
+   "id": "i00647",
+   "seq": 2336,
+   "parts": [
+    [
+     "trâm gỗ đen, vẻ cổ xưa",
+     "dang"
+    ]
+   ],
+   "quote": "một cây trâm bằng gỗ màu đen trông có vẻ cổ xưa"
+  },
+  {
+   "id": "i00640",
+   "seq": 2265,
+   "parts": [
+    [
+     "quả cầu trắng, lớn bằng trứng chim",
+     "dang"
+    ]
+   ],
+   "quote": "một tinh cầu màu trắng lớn bằng quả trứng chim"
+  },
+  {
+   "id": "i00631",
+   "seq": 2165,
+   "parts": [
+    [
+     "thuyền ngọc bích xanh biếc",
+     "dang"
+    ]
+   ],
+   "quote": "một chiếc thuyền bằng ngọc bích xanh biếc"
+  },
+  {
+   "id": "i00637",
+   "seq": 2252,
+   "parts": [
+    [
+     "nhiều con rối mặc giáp vệ sĩ",
+     "dang"
+    ]
+   ],
+   "quote": "rất nhiều các con rối vệ sỹ mặc giáp"
+  },
+  {
+   "id": "i00600",
+   "seq": 1905,
+   "parts": [
+    [
+     "chiến thuyền dài hơn nghìn trượng, có mấy cánh cửa lớn",
+     "dang"
+    ]
+   ],
+   "quote": "chiến thuyền dài hơn nghìn trượng"
+  },
+  {
+   "id": "i00569",
+   "seq": 1677,
+   "parts": [
+    [
+     "viên đan vàng, bằng ngón tay cái",
+     "dang"
+    ]
+   ],
+   "quote": "một viên kim sắc yêu đan bằng ngón cái"
+  },
+  {
+   "id": "i00547",
+   "seq": 1578,
+   "parts": [
+    [
+     "ngọn lửa trắng sữa",
+     "dang"
+    ]
+   ],
+   "quote": "Hoả diễm màu trắng kia"
+  },
+  {
+   "id": "i00493",
+   "seq": 1316,
+   "parts": [
+    [
+     "cự kiếm đỏ dài hơn mười trượng, do cột máu ngưng tụ, nồng mùi huyết tinh",
+     "dang"
+    ]
+   ],
+   "quote": "ngưng tụ thành cự kiếm dài hơn mười trượng"
+  },
+  {
+   "id": "i00420",
+   "seq": 699,
+   "parts": [
+    [
+     "tấm lưới phát ánh sáng tím",
+     "dang"
+    ]
+   ],
+   "quote": "một cái lưới phát ra ánh sáng màu tím"
+  }
+ ]
 }

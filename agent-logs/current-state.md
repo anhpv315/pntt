@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
-state: DONE
-stopped_at: Đã deploy: gộp 96 id, mở 82 trang, 107 hình mới, Báo Lân thú dạng thú; web thật kiểm đạt
-next: -
-blocker: -
-changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
+task: Xử lý gap nhóm Web, vận hành và Dữ liệu hiển thị
+state: PAUSED
+stopped_at: Xong ở máy: sửa 341 quan hệ, thêm 83 cạnh, 23 ngoại hình, gộp 5 id, beacon đếm lượt xem; chưa commit, chưa deploy
+next: Commit rồi chạy deploy/deploy.sh khi user duyệt
+blocker: user duyệt commit và deploy
+changelog: agent-logs/changelogs/2026-12-24-gap-web-du-lieu.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Gap nhóm Web và Dữ liệu hiển thị (chưa deploy)
+- Kiểm ở máy: 1.096 trang không lỗi, không cạnh quan hệ nào lộ sau mốc, 14 kịch bản hạn mức đạt
+- Bản lưu DB trước khi sửa: data/pntt.db.bak-g055
+- Đóng: G-055, G-057, G-080, G-095, G-116, G-125; còn mở: G-054, G-059, G-067, G-076, G-077, G-108, G-119
 
 ### ✅ 2026-12-24 — Dọn phần còn dở bằng subagent (đã deploy 2026-12-24)
 - Kết quả: 1.079 trang nhân vật, 10.718 mốc đời, 733 hình. Kiểm web ở máy: mọi trang 200, 284 link cũ chuyển hướng đúng, 82 trang mới không lộ mốc về sau

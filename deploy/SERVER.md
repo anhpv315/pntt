@@ -53,6 +53,11 @@ Mạng Docker chung: `thuyengiay_default`.
 - Chỉnh hạn mức không cần sửa code: env `PNTT_LIMIT_PAGE`, `PNTT_LIMIT_HEAVY`, `PNTT_LIMIT_IP` (dạng `rate,burst,/phút,/ngày`), `PNTT_ACCESS_LOG=0` tắt log.
 - Gỡ: `cd ~/pntt && docker compose down`, xoá `/opt/thuyengiay/caddy-sites/pntt.caddy` rồi `caddy reload`.
 
+- **Khi Caddy/mạng của thuyengiay ngừng hẳn** (G-054): dùng `compose.rieng.yml` (Caddy riêng, mạng riêng), lệnh bật và lệnh trả lại
+  ghi ở đầu file. Chỉ bật khi cổng 80/443 trống. Nếu cả máy chủ mất: dựng `~/pntt` ở máy khác bằng `PNTT_HOST=… deploy/deploy.sh`
+  rồi đổi bản ghi DNS A.
+- Đồng bộ DB giữa các máy dev: `tools/db_sync.sh` (so), `tools/db_sync.sh --pull` (kéo bản trên web về, giữ bản cũ).
+
 ## Giám sát + thống kê (K4, deploy 2026-12-23)
 
 - **Theo dõi sập từ ngoài**: `.github/workflows/uptime.yml` gọi `https://pnttwiki.io.vn/healthz` 10 phút/lần (thử 3 lần).

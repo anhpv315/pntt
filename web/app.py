@@ -10,6 +10,7 @@ Biến môi trường:
 """
 import logging
 import os
+import re
 import time
 from urllib.parse import quote, urlsplit
 
@@ -29,6 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONTACT_EMAIL = os.environ.get('PNTT_CONTACT_EMAIL', '').strip()
 READ_URL = os.environ.get('PNTT_READ_URL', 'https://webnovel.vn/pham-nhan-tu-tien/chuong-{n}/').strip()
 COOKIE = 'doc_den'
+PAGE_RE = re.compile(r'/(?!api/|static/|doc-den)[a-z0-9/-]{0,60}')      # đường dẫn trang hợp lệ cho /api/xem
 log = logging.getLogger('pntt')
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
@@ -206,6 +208,14 @@ def timeline(request: Request, q: str = '', trang: str = '1', xep: str = 'nhac',
     p = int_arg(trang)
     pick = ids_arg(chon)
     return page(request, 'timeline.html', q=q, trang=p, **db.timeline(L, n, q.strip(), p, xep, loc, pick=pick))
+
+
+@app.post('/api/xem')
+def seen(request: Request, p: str = ''):
+    """Lượt xem trình duyệt lấy từ cache (dem.js, G-108). Không ghi gì ở đây: dòng log của guard là số liệu,
+    deploy/monitor/stats_build.py chỉ tính bản 204 có cookie vid."""
+    ok = PAGE_RE.fullmatch(p) and request.headers.get('sec-fetch-site', 'same-origin') == 'same-origin'
+    return Response(status_code=204 if ok else 400, headers={'Cache-Control': 'no-store'})
 
 
 @app.get('/api/goi-y')

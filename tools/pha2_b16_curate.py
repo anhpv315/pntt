@@ -163,6 +163,27 @@ def add_relations(con, rows, ro):
     return len(rows)
 
 
+def fix_relations(con, rows):
+    """G-055: quan hệ ghi 'khác' hoặc ngược chiều -> đúng vai trò (data/audit/relations_fix.json). Đã áp thì không khớp nữa."""
+    n = 0
+    for b, s, t, seq, old, note, rel, g in rows:
+        n += con.execute('UPDATE relations SET relation=?, rel_group=? WHERE batch=? AND source=? AND target=? AND start_seq=? '
+                         'AND relation=? AND note=?', (rel, g, b, s, t, seq, old, note)).rowcount
+    return n
+
+
+def add_looks(con, rows, ro):
+    """Ngoại hình thêm tay (G-076): {id, seq, parts [[lời, khía cạnh]], quote}. Xoá rồi nạp lại nên chạy lại được."""
+    con.execute("DELETE FROM appearance_parts WHERE (ref_id, src) IN (SELECT ref_id, text FROM appearances WHERE source='tay')")
+    con.execute("DELETE FROM appearances WHERE source='tay'")
+    for x in rows:
+        src = '; '.join(t for t, _ in x['parts'])
+        con.execute("INSERT INTO appearances VALUES(?,?,?,'tay')", (x['id'], ro[x['seq']], src))
+        con.executemany("INSERT INTO appearance_parts VALUES(?,?,?,?,?,?,'base')",
+                        [(x['id'], ro[x['seq']], src, k, t, a) for k, (t, a) in enumerate(x['parts'])])
+    return len(rows)
+
+
 def fix_looks(con, rows):
     """Chốt tay ngoại hình sau khi gộp: [id, ro, text cũ, text mới | null = bỏ, kind]. Đã áp thì không khớp nữa."""
     n = 0
@@ -397,8 +418,11 @@ def main():
             con.execute("INSERT INTO state_changes(batch, entity, entity_type, entity_id, attribute, new_value, seq, ro, quote, kind, value_id) "
                         "SELECT 'tay', name, 'character', id, ?, ?, ?, ?, ?, 'explicit', ? FROM characters WHERE id=?",
                         (x['attribute'], x['value'], x['seq'], ro[x['seq']], x['quote'], x.get('value_id'), x['id']))
-        print('quan hệ thêm tay:', add_relations(con, spec.get('relations_add', []), ro),
-              '| ngoại hình chốt tay:', fix_looks(con, spec.get('looks', [])))
+        rf = json.load(open(os.path.join(ROOT, 'data/audit/relations_fix.json'), encoding='utf-8'))
+        print('quan hệ sửa vai trò:', fix_relations(con, rf['fix']))
+        print('quan hệ thêm tay:', add_relations(con, spec.get('relations_add', []) + rf['add'], ro),
+              '| ngoại hình chốt tay:', fix_looks(con, spec.get('looks', [])),
+              '| ngoại hình thêm tay:', add_looks(con, spec.get('looks_add', []), ro))
         print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
     if cmd == 'va':
         print('sửa lẻ:', va(con, spec.get('va', {}), ro))

@@ -38,7 +38,7 @@ const ORDER = ['su', 'than', 'dong', 'thu', 'khac'];
 const SEC = { su: [198, 270], than: [270, 342], thu: [342, 414], khac: [54, 126], dong: [126, 198] };
 /* Ghi chú trích xuất, không phải vai trò */
 const META = /nhắc đến|nhắc tới|không rõ|suy luận|gián tiếp/i;
-const INV = { 'sư phụ': 'đệ tử', 'đệ tử': 'sư phụ', 'cha mẹ': 'con', 'con': 'cha mẹ', 'chủ sở hữu': 'thuộc quyền', 'thành viên': 'có thành viên' };
+const INV = { 'sư phụ': 'đệ tử', 'đệ tử': 'sư phụ', 'cha mẹ': 'con', 'con': 'cha mẹ', 'chủ sở hữu': 'thuộc quyền', 'thành viên': 'có thành viên', 'thuộc quyền': 'chủ sở hữu', 'phân thân': 'bản thể', 'ân nhân': 'người chịu ơn', 'người chịu ơn': 'ân nhân', 'người chỉ dạy': 'người được chỉ dạy', 'người được chỉ dạy': 'người chỉ dạy' };
 const SMALL = matchMedia('(max-width: 1000px)').matches;
 const CAP = SMALL ? 10 : 16, SECCAP = SMALL ? 3 : 5;
 const grp = g => (g in T ? g : 'khac');
@@ -50,7 +50,7 @@ const pairs = new Map(), nbr = new Map();
 D.rels.forEach(([s, t, g, rel, ch, note]) => {
   const k = key(s, t);
   if (!pairs.has(k)) pairs.set(k, []);
-  pairs.get(k).push({ s, t, g: grp(g), rel, ch, note });
+  pairs.get(k).push({ s, t, g: grp(g), g0: g, rel, ch, note });
   if (!nbr.has(s)) nbr.set(s, new Set());
   if (!nbr.has(t)) nbr.set(t, new Set());
   nbr.get(s).add(t); nbr.get(t).add(s);
@@ -69,9 +69,11 @@ function relAt(c, x, cut, from = 0) {
   }
   if (!r) return null;
   if (r.g === 'khac') {
-    const cnt = {};
-    for (const e of L) { if (e.ch > cut) break; if (e.ch >= from && e.g !== 'khac') { cnt[e.g] = (cnt[e.g] || 0) + 1; if (cnt[e.g] >= (cnt.best ? cnt[cnt.best] : 0)) { cnt.best = e.g; cnt.rec = e; } } }
-    if (cnt.rec) r = Object.assign({}, cnt.rec, { note: cnt.rec.note });
+    // bản ghi cuối không thuộc nhóm chính: lấy nhóm có nhiều bản ghi nhất (kể cả chủ - tớ), bỏ 'khác' vì không nói vai trò
+    const cnt = {}, rec = {};
+    for (const e of L) { if (e.ch > cut) break; if (e.ch >= from && e.rel !== 'khác') { cnt[e.g0] = (cnt[e.g0] || 0) + 1; rec[e.g0] = e; } }
+    const best = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || rec[b].ch - rec[a].ch)[0];
+    if (best) r = rec[best];
   }
   const mine = r.s === x;
   const label = r.rel === 'khác' ? 'liên quan' : (mine ? r.rel : (INV[r.rel] || r.rel));

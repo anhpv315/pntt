@@ -1,6 +1,6 @@
 """Xuất hình nhân vật chibi (design/k6-nhan-vat) ra web: mỗi người 1 SVG nền trong suốt + mốc hiện hình.
 
-  python -B tools/xuat_hinh.py    -> web/static/nhanvat/<id>.svg, web/hinh.json {id: read_order bắt đầu hiện}
+  python -B tools/xuat_hinh.py [--doi-id]    -> web/static/nhanvat/<id>.svg, web/hinh.json {id: read_order bắt đầu hiện}
                                      web/static/nhanvat/bong-<dáng>.svg, web/bong.json {id: dáng}
 
 Hình bóng chung (user chốt 2026-12-24): người trong danh sách web chưa có hình, hoặc hình chưa tới mốc.
@@ -9,7 +9,8 @@ Không dùng bóng người cho thú, nhóm người, đồ vật (KHONG_BONG) v
 Mốc hiện hình (tránh lộ trước nội dung):
   - câu tả trải <= 10 chương: chương của câu tả cuối cùng; trải dài hơn: câu tả đầu tiên
   - MOC ghi đè khi hình vẽ dùng chi tiết chỉ lộ về sau (chân thân, hoá hình, đổi dạng). Đơn vị: read_order.
-Chạy lại sau khi sửa hình hoặc gộp/tách nhân vật. Dừng lỗi nếu id không có trong DB hoặc hai hình trùng id.
+Chạy lại sau khi sửa hình hoặc gộp/tách nhân vật. Dừng lỗi nếu id không có trong DB, hai hình trùng id,
+hoặc một hình đã xuất nay tra ra người khác (so design/k6-nhan-vat/hinh-id.json, G-125). Hình đổi người có chủ ý: thêm --doi-id.
 """
 import json
 import re
@@ -125,7 +126,7 @@ def main():
         parts.setdefault(i, []).append((kind == 'temp', ro))
 
     nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds]
-    hinh, svg, loi, id_ten = {}, {}, [], {}
+    hinh, svg, loi, id_ten, hinh_id = {}, {}, [], {}, {}
     dung = set()
     for c, bang in nguoi:
         cid = ID.get((c.ten, bang)) or hang.get(khoa(c.ten, False)) or ten.get(khoa(c.ten, False)) or ten.get(khoa(c.ten))
@@ -146,9 +147,15 @@ def main():
             loi.append(f'không có câu tả để đặt mốc: {c.ten} {cid}')
             continue
         id_ten[cid] = c.ten
+        hinh_id[f'{c.ten}|{bang}'] = cid
         hinh[cid] = max(moc, first[cid] or 0)
         svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}<ellipse rx="{112 * c.vai[0]:g}" ry="14" '
                                   f'fill="#808080" opacity=".28"/><g filter="url(#hao)"><g transform="scale({c.co})">{v.A(THAY.get(c.ten, c))}</g></g></svg>')
+    khoa_id = K6 / 'hinh-id.json'                      # {tên|bảng: id} của lần xuất trước
+    cu = json.loads(khoa_id.read_text(encoding='utf8')) if khoa_id.exists() else {}
+    if '--doi-id' not in sys.argv:
+        loi += [f'hình đổi người: {k} {red.get(cu[k], cu[k])} -> {i} (đúng ý thì chạy lại với --doi-id, sai thì ghi id vào ID)'
+                for k, i in hinh_id.items() if k in cu and red.get(cu[k], cu[k]) != i]
     loi += [f'MOC thừa: {t}' for t in MOC if t not in dung]
     if loi:
         sys.exit('\n'.join(loi))
@@ -160,6 +167,7 @@ def main():
         f = OUT / f'{cid}.svg'
         if not f.exists() or f.read_text(encoding='utf8') != s:   # giữ mtime khi hình không đổi (?v= dùng mtime)
             f.write_text(s, encoding='utf8')
+    khoa_id.write_text(json.dumps(dict(sorted(hinh_id.items())), ensure_ascii=False, indent=0) + '\n', encoding='utf8')
     (ROOT / 'web/hinh.json').write_text(json.dumps(dict(sorted(hinh.items())), separators=(',', ':')) + '\n', encoding='utf8')
     bongs = {}
     for i, gt, toc in db.execute('SELECT id, gender, race FROM web_char ORDER BY id'):
