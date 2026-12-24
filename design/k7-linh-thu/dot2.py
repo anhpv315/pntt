@@ -110,7 +110,103 @@ def oan_vien():
     return khung('03', None, tai + mau)()
 
 
-LO = {'1': [('Hỏa Lân thú', hoa_lan), ('Thiên Hổ Thú', thien_ho), ('Tuyết Hống thú', tuyet_hong), ('cự lang', cu_lang), ('Chân linh Kỳ lân', ky_lan), ('ám thú', am_thu), ('Điệp Vĩ Thú', diep_vi),
+# ---------- lô 2: chim ----------
+def dau_chim(x, y, f, mo='#E2A448', mc='#E8A93A', k=1, nanh=False):
+    s = e(0, 0, 50, 46, f, 3.6) + ''.join(e(q, -4, 11, 13, mc, 3) + e(q + 2, -3, 4, 8, '#17191F', 0) for q in (-20, 20))
+    s += p('M-9 12L9 12L0 30Z', mo, 3) + n_('M-32-14L-10-8M32-14L10-8', 4)
+    return dat(x, y, k, s)
+
+
+C6 = {'#A9BBCD': '#A9BBCD'}
+
+
+def chim(ma, mau, tren='', duoi='', k=1):
+    return khung(ma, mau, tren, duoi, k)()
+
+
+def song_thu_vu():
+    """135: quái điểu hai đầu bốn mắt, lông xám dài, móng như liêm đao."""
+    return chim('06', {'#A9BBCD': '#8E8E94', '#6F849B': '#55565E', '#EDF2F7': '#C9C9CE'}, '', dau_chim(-78, -214, '#8E8E94'))
+
+
+def thanh_cuc():
+    """Linh thú Thanh Dịch, thân lục, cánh gai xanh."""
+    return chim('06', {'#A9BBCD': '#4FA07A', '#6F849B': '#2E6B52', '#EDF2F7': '#CFEBD6'})
+
+
+def loi_bang():
+    """531: chim cực nhanh, thượng cổ, mang sét."""
+    return chim('06', {'#A9BBCD': '#7A66C8', '#6F849B': '#41318A', '#EDF2F7': '#E6E0FF'}, t_set(-92, -140) + t_set(92, -140))
+
+
+def t_set(x, y):
+    return dat(x, y, .8, p('M4-32L-14 4L-1 3L-7 30L14-8L2-7L12-32Z', '#FFF07A', 3))
+
+
+def ly():
+    """776: chim vàng kim."""
+    return chim('07', {'#A9BBCD': '#E8C23A', '#6F849B': '#B88E1A', '#EDF2F7': '#FFF1B0'})
+
+
+def hao_duong():
+    """Chim nhà Nhạc Dương cung, hỏa dương: trắng ngà, lửa vàng."""
+    return chim('05', {'#FAFCFE': '#FFF4D0', '#BCC7D4': '#F2C24A', '#E3E9F0': '#FFE08A'}, lua(-80, -210, .8, '#F2A42B') + lua(80, -210, .8, '#F2A42B'))
+
+
+def vien_thuu():
+    """850: đầu vượn thân chim, cánh dài, có cánh tay vượn."""
+    d = e(0, -212, 52, 50, '#B98A52', 3.6) + e(0, -198, 34, 30, '#E4C79A', 0) + ''.join(e(q, -214, 9, 11, '#17191F', 0) for q in (-17, 17)) + e(0, -192, 6, 5, '#7A5232', 0) + n_('M-16-176Q0-168 16-176', 3.2) + e(-58, -222, 15, 17, '#B98A52', 3) + e(58, -222, 15, 17, '#B98A52', 3)
+    return chim('07', {'#A9BBCD': '#7A5A3A', '#6F849B': '#4A3420', '#EDF2F7': '#D9C09A'}, d)
+
+
+def o_phung():
+    """894: nhánh hỏa phượng, thượng cổ."""
+    return chim('05', {'#FAFCFE': '#4A3A50', '#BCC7D4': '#1F1826', '#E3E9F0': '#6B4A5E', '#8FA9C9': '#F28A2B'}, lua(0, -270, 1.3, '#E8501E') + lua(-110, -150, .8, '#E8501E') + lua(110, -150, .8, '#E8501E'))
+
+
+def bao_cam():
+    """1222: thân ưng đầu báo, cánh một vàng một trắng, mắt tử hồng."""
+    d = ''.join(p(f'M{x} -190l6 8l-3-14Z', '#2B2729', 0) for x in (-30, 14, 30))
+    return chim('06', {'#A9BBCD': '#E8B83A', '#6F849B': '#B88E1A', '#EDF2F7': '#E9DFC0'}, d)
+
+
+def hai_dau():
+    """1297: quái điểu óng vàng hai đầu."""
+    return chim('06', {'#A9BBCD': '#F0C84A', '#6F849B': '#C79A1E', '#EDF2F7': '#FFF2B8'}, '', dau_chim(-80, -218, '#F0C84A'))
+
+
+def cuu_dau():
+    """1466: hung điểu chín đầu, sát khí."""
+    ds = ''.join(dau_chim(x, y, '#5A4A66', mc='#F0504A', k=.55) for x, y in ((-110, -190), (-72, -232), (-26, -258), (26, -258), (72, -232), (110, -190), (-130, -140), (130, -140)))
+    return chim('07', {'#A9BBCD': '#5A4A66', '#6F849B': '#33283D', '#EDF2F7': '#8E7AA0'}, '', ds)
+
+
+def song_ung():
+    """1496: ưng hai đầu mặc chiến giáp trắng Giác Xi tộc."""
+    giap = p('M-40-120L40-120L34-80L-34-80Z', '#F4F6FA', 3) + n_('M-40-100H40', 3, '#B8C0CC')
+    return chim('07', {'#A9BBCD': '#8A6A48', '#6F849B': '#5A422A', '#EDF2F7': '#F4F6FA'}, giap, dau_chim(-78, -214, '#8A6A48'))
+
+
+def nhan_dien():
+    """1555: đại bàng mặt nữ nhân, bốn mắt bích lục, lông đen trắng."""
+    mt = e(0, -210, 44, 48, '#F0D3BE', 3.4) + ''.join(e(q, y, 7, 8, '#3EBF8E', 2.6) for q in (-18, 18) for y in (-216, -196)) + p('M-6-176Q0-170 6-176Z', '#C85A5A', 2.6) + p('M-48-214C-52-260 52-260 48-214C40-236-40-236-48-214Z', '#17191F', 3)
+    return chim('07', {'#A9BBCD': '#33353C', '#6F849B': '#17191F', '#EDF2F7': '#F4F4F6'}, mt)
+
+
+def ma_yen():
+    """1559: chim đậu vai Tiêm Tiêm, không bị khói đen ảnh hưởng."""
+    khoi = ''.join(e(x, y, r, r * .8, '#4A4A52', 0) for x, y, r in ((-90, -40, 26), (-60, -20, 20), (90, -50, 28), (60, -24, 20), (0, -4, 18)))
+    return chim('07', {'#A9BBCD': '#4A4458', '#6F849B': '#28232F', '#EDF2F7': '#8B8296'}, '', khoi)
+
+
+def bach_hac():
+    """1751: hạc trắng ngậm hộp gỗ đen."""
+    hop = dat(0, -150, 1, p('M-18 0H18V20H-18Z', '#3A2E24', 3) + p('M-18 0L-11-7H11L18 0Z', '#5A4636', 3))
+    return chim('07', {'#A9BBCD': '#FFFFFF', '#6F849B': '#D8DEE6', '#EDF2F7': '#FFFFFF', '#E2A448': '#E8503A'}, hop)
+
+
+LO = {'2': [('Song thủ vụ', song_thu_vu), ('Thanh Cức Điểu', thanh_cuc), ('Lôi Bằng điểu', loi_bang), ('thiên lý ly', ly), ('Hạo Dương Điểu', hao_duong), ('viên thứu', vien_thuu), ('Ô phượng', o_phung), ('Báo Cầm Thú', bao_cam), ('quái điểu hai đầu', hai_dau), ('Cửu Đầu Điểu', cuu_dau), ('Song đầu ưng', song_ung), ('Nhân diện thứu', nhan_dien), ('Ma Yên Điểu', ma_yen), ('Bạch hạc', bach_hac)],
+      '1': [('Hỏa Lân thú', hoa_lan), ('Thiên Hổ Thú', thien_ho), ('Tuyết Hống thú', tuyet_hong), ('cự lang', cu_lang), ('Chân linh Kỳ lân', ky_lan), ('ám thú', am_thu), ('Điệp Vĩ Thú', diep_vi),
             ('Hàn Thủy Tê', han_thuy_te), ('Từ Quang Thú', tu_quang), ('mộc viên thú', moc_vien), ('Oán viên thú', oan_vien)]}
 
 
