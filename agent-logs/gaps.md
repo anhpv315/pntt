@@ -171,6 +171,8 @@
 
 ### G-121 ⚪ 🔓 G-118 xoá nhầm "mặt đỏ" của Diệp Tính (c00752)
 - **2026-12-24:** worker xoá vì ch. 143 là "mặt đỏ tới mang tai" (tức giận), nhưng ch. 144 tả "một vị lão giả mặt đỏ" chính là họ Diệp. Hình vẽ giữ mặt đỏ; DB cần trả lại mệnh đề (qua `luot2.json`, ch. 144).
+- ĐÍNH CHÍNH 2026-12-24: người trong danh sách web có câu tả mà chưa vẽ là 97, không phải 11 như dòng dưới; đang dùng hình bóng chung. Lấy danh sách: `web_char` có trong `appearance_parts` mà không có trong `web/hinh.json`. Một số là thú, nhóm hoặc câu tả quá ít.
+- c02923 Samus là người dịch (ghi chú ngoài truyện), không phải nhân vật: nên gỡ khỏi danh sách web.
 - c00593 Phúc Thiên Cư Sĩ: DB ghi giới tính nam, ch. 2046 tả "nữ tử tóc tím"; hình vẽ nữ là đúng, cần sửa DB.
 - Chưa có hình vì không còn câu tả riêng: Thiên Sát Chân Quân, Bạch Ảnh, Tiểu Hắc (đệ nhị Nguyên Anh). Có câu tả mà chưa vẽ: Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, Lý tiên sinh, Phan Thanh, Triệu lão (Hóa Thần canh núi), Âu Dương (Ngọc Hoàn Cư), Âu Dương (Linh giới), Kim sắc đồng tử, bạch y trưởng lão Tinh Cung, Phù lão (Vân thành).
 

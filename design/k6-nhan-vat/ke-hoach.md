@@ -107,7 +107,7 @@ Vẽ 350 người, bỏ 18 (trùng người đã vẽ, nhóm không tách đư�
 - `tat-ca.png` chụp ở nửa cỡ (2280 px ngang) vì Chrome không vẽ nổi ảnh cao 30.000 px.
 - User chốt: Bất Diệt (Dạ Xoa Vương) và Bất Diệt Thiên Tôn là 2 người; Phúc Thiên Cư Sĩ là lão tổ Bạch gia (đã ghi trong `ta`); Tần Mị Nhi giữ mặt trẻ con.
 - **Nhóm chỉ có hình thú: vẽ cùng đợt linh trùng, linh thú** (user dặn): Sư Cầm thú, Tam thủ thanh hoa cự mãng, tam thủ cự mãng (có thể là 1 con), Minh lão quái (hoá thân giao), Thiên Vu (thi cốt nửa người nửa ngựa); thêm các yêu thú bị bỏ ở đợt sau. Nhóm nhiều đầu/nhiều tay (Huyết Diễm, Phạm Thánh kim thân) cũng để đợt đó.
-- Người không có câu tả: vẽ chung một hình bóng (đang chọn mẫu, xem `bong.py`).
+- Người không có câu tả: dùng hình bóng chung (user chốt 2026-12-24; ba dáng nam, nữ, trùm áo trong `bong.py`), xuất ra web bằng `tools/xuat_hinh.py`.
 
 ## Cần ảnh phim
 - [ ] **Chưa vẽ vì truyện gần như không tả hình người:** Dư Tử Đồng, Thiên Hận lão quái, Thiên Khuê Lang Vương, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.

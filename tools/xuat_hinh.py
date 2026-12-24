@@ -1,6 +1,10 @@
 """Xuất hình nhân vật chibi (design/k6-nhan-vat) ra web: mỗi người 1 SVG nền trong suốt + mốc hiện hình.
 
   python -B tools/xuat_hinh.py    -> web/static/nhanvat/<id>.svg, web/hinh.json {id: read_order bắt đầu hiện}
+                                     web/static/nhanvat/bong-<dáng>.svg, web/bong.json {id: dáng}
+
+Hình bóng chung (user chốt 2026-12-24): người trong danh sách web chưa có hình, hoặc hình chưa tới mốc.
+Không dùng bóng người cho thú, nhóm người, đồ vật (KHONG_BONG) và người có hình nhưng gốc không phải người (bóng sẽ lộ trước hoá hình).
 
 Mốc hiện hình (tránh lộ trước nội dung):
   - câu tả trải <= 10 chương: chương của câu tả cuối cùng; trải dài hơn: câu tả đầu tiên
@@ -18,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 K6 = ROOT / 'design/k6-nhan-vat'
 OUT = ROOT / 'web/static/nhanvat'
 sys.path.insert(0, str(K6))
+import bong  # noqa: E402
 import luot_lon  # noqa: E402
 import ve_nhan_vat as v  # noqa: E402
 
@@ -38,6 +43,12 @@ MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, '
        'Hoa Thiên Kỳ': 977, 'Ngân Sí Dạ Xoa': 979, 'Lệnh Hồ lão tổ': 703, 'Liệt hỏa lão quái': 1131,
        'Tống sư điệt': 1130, 'Hợp Hoan lão ma': 839, 'Phong Tà': 2043, 'Minh Tôn': 2335, 'Mai Ngưng': 723,
        'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144}
+
+# không phải một người có dáng người: nhóm, gia tộc / thú, yêu vương, chân linh / pháp tướng, khí linh, Nguyên Anh / dáng nửa thú / ghi chú người dịch
+KHONG_BONG = {f'c{i:05d}' for i in (
+    141, 509, 510, 566, 747, 963, 1051, 1285, 1310, 1430, 1595, 1596, 1597, 1801, 2872,
+    98, 211, 227, 280, 293, 538, 569, 583, 1830, 1831, 1838, 1843, 1959, 2126, 2127, 2252, 2258, 2276, 2489, 2625, 2682, 2684, 2707, 2709,
+    3062, 3465, 3466, 3469, 3558, 92, 182, 221, 225, 379, 2342, 2901, 3249, 3344, 3596, 621, 626, 1763, 3516, 2923)}
 
 
 def khoa(s, ngoac=True):
@@ -91,7 +102,7 @@ def main():
         parts.setdefault(i, []).append((kind == 'temp', ro))
 
     nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds]
-    hinh, svg, loi = {}, {}, []
+    hinh, svg, loi, id_ten = {}, {}, [], {}
     dung = set()
     for c, bang in nguoi:
         cid = ID.get((c.ten, bang)) or hang.get(khoa(c.ten, False)) or ten.get(khoa(c.ten, False)) or ten.get(khoa(c.ten))
@@ -111,6 +122,7 @@ def main():
         else:
             loi.append(f'không có câu tả để đặt mốc: {c.ten} {cid}')
             continue
+        id_ten[cid] = c.ten
         hinh[cid] = max(moc, first[cid] or 0)
         svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554"><ellipse rx="{112 * c.vai[0]:g}" ry="14" '
                                   f'fill="#2A2E33" opacity=".16"/><g transform="scale({c.co})">{v.A(c)}</g></svg>')
@@ -126,6 +138,20 @@ def main():
         if not f.exists() or f.read_text(encoding='utf8') != s:   # giữ mtime khi hình không đổi (?v= dùng mtime)
             f.write_text(s, encoding='utf8')
     (ROOT / 'web/hinh.json').write_text(json.dumps(dict(sorted(hinh.items())), separators=(',', ':')) + '\n', encoding='utf8')
+    bongs = {}
+    for i, gt, toc in db.execute('SELECT id, gender, race FROM web_char ORDER BY id'):
+        toc = (toc or '').strip().lower()
+        nguoi_that = toc.startswith(('nhân', 'người', 'phàm nhân')) or (not toc and id_ten.get(i) not in MOC)
+        if i in KHONG_BONG or (i in hinh and not nguoi_that):
+            continue
+        bongs[i] = {'nam': 'nam', 'nữ': 'nu'}.get((gt or '').strip().lower(), 'trum')
+    for d in bong.DANG:
+        s = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{bong.DEFS}{bong.bong(d)}</svg>')
+        f = OUT / f'bong-{d}.svg'
+        if not f.exists() or f.read_text(encoding='utf8') != s:
+            f.write_text(s, encoding='utf8')
+    (ROOT / 'web/bong.json').write_text(json.dumps(bongs, separators=(',', ':')) + '\n', encoding='utf8')
+    print(sum(i not in hinh for i in bongs), 'người dùng bóng vì chưa có hình;', sum(i in hinh for i in bongs), 'người dùng bóng trước mốc hiện hình')
     print(len(hinh), 'hình,', sum(map(len, svg.values())) // 1024, 'KB')
 
 

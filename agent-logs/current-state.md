@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-120/G-121: bổ sung dòng đời 10 người, sửa 2 lỗi DB nhỏ
-state: IN_PROGRESS
-stopped_at: Đã deploy hình nhân vật + DB G-118/G-119 lên prod 2026-12-24, kiểm web thật đạt
-next: G-121 (Diệp Tính, Phúc Thiên Cư Sĩ), rồi G-120: run_batches.py b14 D2, D3, D4; deploy lại DB
-blocker: -
+task: Hình bóng chung cho nhân vật chưa có hình trên web
+state: BLOCKED
+stopped_at: Đã gắn bóng cho 332 người, kiểm ở máy đạt; chưa deploy
+next: deploy/deploy.sh --no-db; rồi G-121 (sửa DB, vẽ người có câu tả), G-120
+blocker: user xác nhận deploy
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
@@ -40,7 +40,7 @@ changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 - Quan hệ lấy từ DB relations: vừa xét cặp giống (QT9b), vừa làm cơ sở suy đoán (QT18.2b).
 - Việc vẽ còn dở: mẫu bóng thu-bong.png chờ user duyệt; user rà bảng 13-31.
 
-### 🚧 2026-12-23 — Hình bóng cho người không có câu tả
+### ✅ 2026-12-23 — Hình bóng cho người không có câu tả (gắn web 2026-12-24)
 - Mẫu: design/k6-nhan-vat/bong.py -> thu-bong.png (bóng mực khói, nam đội quan, nữ búi đuôi, giữ dải đai + lá chữ ký)
 - Còn 365 người không có tả (46 nữ); cần lọc thú, nhóm, pháp bảo sang đợt linh thú trước khi dựng
 - Quy tắc audit hình vẽ: skill pntt-ve-audit (.claude/skills/pntt-ve-audit/)

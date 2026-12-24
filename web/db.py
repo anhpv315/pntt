@@ -182,20 +182,23 @@ def link_of(id_, name=None, L=None):
     return None, name or id_ or ''
 
 
-@functools.lru_cache(maxsize=1)
-def _hinh():
-    """{id nhân vật: read_order bắt đầu hiện hình}, do tools/xuat_hinh.py ghi; thiếu file thì không có hình nào."""
+@functools.lru_cache(maxsize=2)
+def _hinh(ten='hinh'):
+    """hinh: {id nhân vật: read_order bắt đầu hiện hình}; bong: {id: dáng bóng}. tools/xuat_hinh.py ghi; thiếu file thì không có hình."""
     try:
-        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hinh.json'), encoding='utf-8') as f:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ten + '.json'), encoding='utf-8') as f:
             return json.load(f)
     except OSError:
         return {}
 
 
 def hinh(cid, L):
-    """Tên file tĩnh của hình nhân vật nếu ngoại hình trong hình đã lộ ở mốc L, không thì None."""
+    """Tên file tĩnh của hình nhân vật nếu ngoại hình trong hình đã lộ ở mốc L; chưa thì hình bóng chung, không hợp dáng người thì None."""
     ro = _hinh().get(cid)
-    return f'nhanvat/{cid}.svg' if ro and ro <= L else None
+    if ro and ro <= L:
+        return f'nhanvat/{cid}.svg'
+    dang = _hinh('bong').get(cid)
+    return f'nhanvat/bong-{dang}.svg' if dang else None
 
 
 def visible(id_, L):

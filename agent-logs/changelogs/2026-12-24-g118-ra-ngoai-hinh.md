@@ -53,3 +53,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - Mốc hiện hình tính theo câu tả: trải ≤ 10 chương lấy chương cuối, dài hơn lấy chương đầu; hình dùng chi tiết lộ muộn (chân thân, hoá hình) thì đặt tay trong `MOC` của `tools/xuat_hinh.py`.
 - Hình luôn đặt trên nền giấy sáng ở cả hai theme vì viền vẽ màu sẫm.
 - Đã deploy prod 2026-12-24 (code + DB); trả lại bản trước: `deploy/deploy.sh --rollback`.
+
+## Hình bóng chung
+- User chốt dùng hình bóng cho người chưa có hình. Ba dáng: nam, nữ, trùm áo (chưa rõ giới tính).
+- 332 người dùng bóng; 59 mục để trống vì không có dáng người (thú, nhóm người, pháp tướng...): danh sách `KHONG_BONG` trong `tools/xuat_hinh.py`.
+- Người có hình nhưng chưa tới mốc cũng dùng bóng, trừ khi gốc không phải người (bóng người sẽ lộ trước chuyện hoá hình).
