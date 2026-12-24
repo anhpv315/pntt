@@ -4,19 +4,26 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Đổi tên Lục sư huynh, sửa chip và khung hình trang nhân vật
-state: DONE
-stopped_at: Đã deploy kèm DB (e266747), kiểm đạt trên web thật
-next: -
-blocker: -
-changelog: -
+task: Vẽ linh thú, linh trùng theo kế hoạch design/k7-linh-thu/ke-hoach.md
+state: BLOCKED
+stopped_at: B2: đủ 8 con vẽ thử (design/k7-linh-thu/thu-mau3.png), Mặc Giao đã vẽ lại nhìn thẳng, chờ user duyệt cả bảng
+next: User duyệt thì sang B3: dựng khung thân dùng chung theo dáng từ ve_thu_mau3.py (Opus)
+blocker: Chờ user duyệt 8 con vẽ thử
+changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-24 — Linh thú, linh trùng — B1 xong, B2 chờ duyệt
+- design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)
+- User chốt làm hết, lần lượt từng bước
+- B2: đủ 8 con trong thu-mau3.png, đã sửa theo góp ý từng con; user chưa nói duyệt cả bảng
+- Các chốt về màu, dáng, hướng nhìn: mục "Phong cách" trong ke-hoach.md, đọc trước khi vẽ
+- Chờ user: duyệt 8 con; đồng ý bỏ 14 mục cuối danh-sach.md
+- Dở: Mặc Giao còn mấu nhỏ ở mép trong chỗ gập thân bên phải, làm mượt khi dựng khung giao ở B3
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184
 - Hình căn giữa: thêm/sửa hình thì chạy xuat_hinh.py -> tools/do_hinh.py -> xuat_hinh.py
 - Nền động khung: .khung trong site.css; theme sáng phải trong suốt (user chốt)
-- Linh thú, linh trùng: ước tính ~100 con (đợt 1+2), chờ user chốt phạm vi
 
 ### ✅ 2026-12-24 — Thiết kế lại các trang lỗi (đã deploy)
 - Nguồn chung: web/errors.py (section, medal, _trang); CSS .err trong site.css; msg.html, trang khoá mốc và trang nhẹ của guard cùng bố cục
