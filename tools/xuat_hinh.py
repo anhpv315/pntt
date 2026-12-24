@@ -30,7 +30,9 @@ import ve_nhan_vat as v  # noqa: E402
 ID = {('Bạch Quả', 19): 'c03645', ('Trần Xảo Thiến', 6): 'c00112', ('Trần Xảo Thiên', 23): 'c01457',
       ('Phong tiên sư', 7): 'c00204', ('Phong Nhạc', 10): 'c00252', ('Từ tiên sư', 13): 'c00140',
       ('Tú tiên sư', 23): 'c01538', ('Phú lão', 16): 'c00469', ('Phù lão', 20): 'c00507',
-      ('Tiểu Hắc (tiệm luyện khí)', 14): 'c03636', ('Tư chưởng quỹ (Khung Vũ Cát)', 11): 'c03642'}
+      ('Tiểu Hắc (tiệm luyện khí)', 14): 'c03636', ('Tư chưởng quỹ (Khung Vũ Cát)', 11): 'c03642',
+      ('Chu Nho', 7): 'c00185', ('Chu Nho (Địa Uyên)', 32): 'c02338', ('Huyết Anh', 19): 'c00552', ('Huyết Ảnh', 33): 'c03489',
+      ('Phù lão (Vân thành)', 32): 'c03650', ('Bạch Anh', 33): 'c03071', ('Âu Dương', 11): 'c00194'}
 MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, 'Hướng Chi Lễ': 188, 'Đổng Huyên Nhi': 244,
        'Lăng Khiếu Phong': 1114, 'Ô Sửu': 399, 'Tử Linh': 402, 'Lăng Ngọc Linh': 1088, 'Hứa Vân': 540, 'Diệu Hạc': 546,
        'Phong Hi': 1197, 'Ngân Nguyệt': 619, 'Nam Lũng Hầu': 775, 'Mộc Linh Anh': 1143, 'Vân Lộ lão ma': 744,

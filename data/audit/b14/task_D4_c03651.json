@@ -1,0 +1,56 @@
+{
+ "id": "c03651",
+ "related_ids": [],
+ "note": "Phan Thanh (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1220,
+  1221
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phan Thanh",
+    "first_seq": 1215
+   },
+   {
+    "name": "Thiếu Đông Chủ",
+    "first_seq": 1215
+   },
+   {
+    "name": "lam bào thanh niên",
+    "first_seq": 1215
+   },
+   {
+    "name": "Phan hiền đệ",
+    "first_seq": 1221
+   },
+   {
+    "name": "Phan sư đệ",
+    "first_seq": 1221
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "An Viễn Thành",
+     "first_seq": 1220,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

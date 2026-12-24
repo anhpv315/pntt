@@ -1,0 +1,135 @@
+{
+ "id": "c01273",
+ "related_ids": [],
+ "note": "Trình Thiên Khôn (15 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  586,
+  618,
+  619,
+  721,
+  751,
+  756,
+  811,
+  817,
+  819,
+  826,
+  827,
+  829,
+  832,
+  835
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Trình Thiên Khôn",
+    "first_seq": 619
+   },
+   {
+    "name": "Trịnh mỗ",
+    "first_seq": 619
+   },
+   {
+    "name": "lão giả tóc bạc",
+    "first_seq": 619
+   },
+   {
+    "name": "Trình đạo hữu",
+    "first_seq": 751
+   },
+   {
+    "name": "Ngân phát lão giả",
+    "first_seq": 757
+   },
+   {
+    "name": "bạch phát lão giả",
+    "first_seq": 757
+   },
+   {
+    "name": "Trình sư bá",
+    "first_seq": 762
+   },
+   {
+    "name": "Trình huynh",
+    "first_seq": 811
+   },
+   {
+    "name": "Trình sư huynh",
+    "first_seq": 811
+   },
+   {
+    "name": "ngân phát lão giả họ Trình",
+    "first_seq": 811
+   },
+   {
+    "name": "Đại trưởng lão Lạc Vân Tông",
+    "first_seq": 811
+   },
+   {
+    "name": "Ngân lão",
+    "first_seq": 816
+   },
+   {
+    "name": "Trình lão",
+    "first_seq": 816
+   },
+   {
+    "name": "ngân phát lão giả",
+    "first_seq": 816
+   },
+   {
+    "name": "lão giả họ Trình",
+    "first_seq": 826
+   },
+   {
+    "name": "lão Trình",
+    "first_seq": 829
+   },
+   {
+    "name": "Lão giả Trình",
+    "first_seq": 834
+   },
+   {
+    "name": "Trình sư huynh (hai người)",
+    "first_seq": 843
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 621
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "rời tông bám theo Hàn Lập cùng Hỏa Long Đồng Tử và vài Nguyê",
+     "first_seq": 751,
+     "n": 1
+    },
+    {
+     "place": "Trụy Ma cốc",
+     "first_seq": 763,
+     "n": 1
+    },
+    {
+     "place": "bên trong Trụy Ma Cốc (cùng hai lão giả gần hết thọ nguyên)",
+     "first_seq": 772,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

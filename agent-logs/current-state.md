@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-121/G-120: vẽ người có câu tả, sửa lỗi DB nhỏ, bổ sung dòng đời 10 người
-state: IN_PROGRESS
-stopped_at: Đã deploy hình bóng + nền gần trong suốt lên prod 2026-12-24, kiểm web thật đạt
-next: G-121 (sửa DB, vẽ người có câu tả trong nhóm 97), rồi G-120: run_batches.py b14 D2, D3, D4; deploy lại DB
-blocker: -
+task: G-120/G-121: vẽ bổ sung, sửa lỗi DB nhỏ, dòng đời 10 người
+state: BLOCKED
+stopped_at: Xong ở máy: B14 100%, 626 hình, 4 sửa DB; kiểm đạt; chưa deploy
+next: deploy/deploy.sh (code + DB), kiểm web thật
+blocker: user xác nhận deploy
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 

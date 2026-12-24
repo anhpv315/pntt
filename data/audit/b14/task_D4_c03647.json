@@ -1,0 +1,82 @@
+{
+ "id": "c03647",
+ "related_ids": [],
+ "note": "Tiêu tiên tử (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1210,
+  1220,
+  1224,
+  1225,
+  1270,
+  1302,
+  1315,
+  1328,
+  1329,
+  1333,
+  1334,
+  1336
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Tiêu tiên tử",
+    "first_seq": 1328
+   },
+   {
+    "name": "Tiếu tiên tử",
+    "first_seq": 1328
+   },
+   {
+    "name": "nữ tu sĩ họ Tiêu",
+    "first_seq": 1328
+   },
+   {
+    "name": "nữ tử họ Tiêu",
+    "first_seq": 1328
+   },
+   {
+    "name": "Tiêu nữ tu",
+    "first_seq": 1330
+   },
+   {
+    "name": "Tiếu đạo hữu",
+    "first_seq": 1330
+   },
+   {
+    "name": "nữ tu họ Tiêu",
+    "first_seq": 1330
+   },
+   {
+    "name": "nữ tử họ Tiếu",
+    "first_seq": 1330
+   },
+   {
+    "name": "nàng",
+    "first_seq": 1336
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": [
+    {
+     "place": "sơn cốc xa lạ, gặp hai Dạ Xoa Vương",
+     "first_seq": 1333,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

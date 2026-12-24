@@ -1,0 +1,55 @@
+{
+ "id": "c03639",
+ "related_ids": [],
+ "note": "Kim sắc đồng tử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Linh giới: Thiên Uyên Thành",
+   "seq_from": 1208,
+   "seq_to": 1358
+  }
+ ],
+ "seq_range": [
+  1208,
+  1358
+ ],
+ "summary_mentions": [
+  1282,
+  1283
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "tổ phụ của Kim bàn tử",
+    "first_seq": 1258
+   },
+   {
+    "name": "Kim sắc đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Kim đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Tiểu đồng tử",
+    "first_seq": 1282
+   },
+   {
+    "name": "Tổ phụ",
+    "first_seq": 1282
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1283
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Linh giới: Thiên Uyên Thành": []
+  },
+  "b13_draft": []
+ }
+}

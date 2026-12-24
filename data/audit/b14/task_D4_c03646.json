@@ -1,0 +1,57 @@
+{
+ "id": "c03646",
+ "related_ids": [],
+ "note": "Nguyệt tiên tử (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1666,
+  1669,
+  1670,
+  1675,
+  1677
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Nguyệt tiên tử",
+    "first_seq": 1608
+   },
+   {
+    "name": "Nguyệt đạo hữu",
+    "first_seq": 1666
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 1677
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": [
+    {
+     "place": "tiểu đảo gần đó khôi phục pháp lực",
+     "first_seq": 1670,
+     "n": 1
+    },
+    {
+     "place": "Phục Giao thành",
+     "first_seq": 1680,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

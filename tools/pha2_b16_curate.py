@@ -310,6 +310,11 @@ def main():
                 con.execute('UPDATE entities SET flags=? WHERE id=?', (','.join(x for x in (r[0], 'hidden') if x), i))
         for i, t in spec.get('retype', {}).items():
             con.execute('UPDATE entities SET type=? WHERE id=?', (t, i))
+        for i, g in spec.get('gender', {}).items():   # giới tính sai trong DB, sửa theo chương gốc
+            for t in ('characters', 'web_char'):
+                con.execute(f'UPDATE {t} SET gender=? WHERE id=?', (g, i))
+        for i in spec.get('not_char', {}):            # không phải nhân vật (vd người dịch): gỡ khỏi danh sách web
+            con.execute('DELETE FROM web_char WHERE id=?', (i,))
         print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
     for x in spec[cmd] if cmd != 'hidden' else []:
         print(x['code'], split(con, x, ro) if cmd == 'split' else strip(con, x, ro) if cmd == 'strip' else merge(con, x, ro, None))

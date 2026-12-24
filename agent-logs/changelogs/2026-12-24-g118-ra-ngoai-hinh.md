@@ -59,3 +59,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - 332 người dùng bóng; 59 mục để trống vì không có dáng người (thú, nhóm người, pháp tướng...): danh sách `KHONG_BONG` trong `tools/xuat_hinh.py`.
 - Người có hình nhưng chưa tới mốc cũng dùng bóng, trừ khi gốc không phải người (bóng người sẽ lộ trước chuyện hoá hình).
 - Hình bóng và nền mới đã deploy prod 2026-12-24 (`--no-db`).
+
+## G-120, G-121
+- Dòng đời 10 người (5 worker Sonnet): B14 đủ 100%.
+- `curate.json` thêm hai mục: `gender` (sửa giới tính) và `not_char` (gỡ khỏi web), áp bằng `pha2_b16_curate.py hidden --write`.
+- Vẽ thêm 42 người có câu tả (bảng 32–34), bộ hình 626 người. Tên trùng hoặc chỉ khác dấu phải gán tay trong `ID` của `tools/xuat_hinh.py` (đã gặp: Bạch Anh bị gán sang Bạch Ảnh).

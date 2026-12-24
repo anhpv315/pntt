@@ -1,8 +1,8 @@
 {
  "counts": {
   "giu": 4004,
-  "sua_ro": 1287,
-  "xoa": 17,
+  "sua_ro": 1288,
+  "xoa": 16,
   "sua": 26,
   "chuyen": 37,
   "khong_ro": 2
@@ -10744,9 +10744,10 @@
    "src": "mặt đỏ",
    "ord": 0,
    "clause": "mặt đỏ",
-   "action": "xoa",
-   "quote": "",
-   "note": "Chỉ là mặt đỏ vì tức giận nhất thời (\"mặt đỏ tới mang tai\"), không phải ngoại hình cố hữu"
+   "action": "sua_ro",
+   "quote": "còn có một vị lão giả mặt đỏ",
+   "note": "s143 là mặt đỏ vì cãi nhau, nhưng s144 tả lại \"vị lão giả mặt đỏ\" (họ Diệp): nét cố hữu",
+   "new_ro": 144
   },
   {
    "char": "c00886",

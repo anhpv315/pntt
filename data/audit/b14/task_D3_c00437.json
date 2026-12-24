@@ -1,0 +1,102 @@
+{
+ "id": "c00437",
+ "related_ids": [],
+ "note": "Hỏa Long Đồng Tử (8 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  582,
+  1207
+ ],
+ "summary_mentions": [
+  612,
+  616,
+  617,
+  656,
+  657,
+  701,
+  703,
+  707,
+  756,
+  975,
+  1128,
+  1189
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Lam lão quỷ",
+    "first_seq": 612
+   },
+   {
+    "name": "Lam sư thúc",
+    "first_seq": 612
+   },
+   {
+    "name": "đồng tử họ Lam",
+    "first_seq": 612
+   },
+   {
+    "name": "Hỏa Long Đồng Tử",
+    "first_seq": 656
+   },
+   {
+    "name": "Lam huynh",
+    "first_seq": 656
+   },
+   {
+    "name": "Lam đạo hữu",
+    "first_seq": 656
+   },
+   {
+    "name": "Hỏa Long đồng tử",
+    "first_seq": 701
+   },
+   {
+    "name": "Lam tiền bối",
+    "first_seq": 707
+   },
+   {
+    "name": "Hỏa Long",
+    "first_seq": 831
+   },
+   {
+    "name": "Lam mỗ",
+    "first_seq": 1128
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 612
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 660,
+    "value": "Cổ Kiếm Môn (trưởng lão)"
+   }
+  ],
+  "locations_by_arc": {
+   "Lạc Vân Tông": [
+    {
+     "place": "rời tông mấy tháng, đến Vân Sơn phường thị tìm ấu trứng Hỏa ",
+     "first_seq": 832,
+     "n": 1
+    }
+   ],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

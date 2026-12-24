@@ -1,0 +1,59 @@
+{
+ "id": "c02586",
+ "related_ids": [],
+ "note": "Thục Thử (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Các đại lục Linh giới",
+   "seq_from": 1359,
+   "seq_to": 1687
+  }
+ ],
+ "seq_range": [
+  1359,
+  1687
+ ],
+ "summary_mentions": [
+  1659,
+  1660,
+  1661,
+  1662,
+  1663
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thục Thử",
+    "first_seq": 1659
+   },
+   {
+    "name": "Thục Thử đặc sứ",
+    "first_seq": 1659
+   },
+   {
+    "name": "kim giác thanh niên",
+    "first_seq": 1659
+   },
+   {
+    "name": "tên thanh niên kia",
+    "first_seq": 1664
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Luyện Hư",
+    "first_seq": 1662
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 1659,
+    "value": "Giác Xi Tộc (đặc sứ)"
+   }
+  ],
+  "locations_by_arc": {
+   "Các đại lục Linh giới": []
+  },
+  "b13_draft": []
+ }
+}

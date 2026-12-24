@@ -169,14 +169,16 @@
 - 2026-12-23 (audit): vẫn thiếu; chạy kiem_ve.py --giong bằng venv scratchpad (numpy, pillow), render gọi thẳng `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome` (gọi qua symlink google-chrome bị Trace trap).
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp phải chụp nửa cỡ (đã ghi ở .claude/skills/pntt-ve-audit/quy-tac.md mục H).
 
-### G-121 ⚪ 🔓 G-118 xoá nhầm "mặt đỏ" của Diệp Tính (c00752)
+### G-121 ⚪ 🟡 G-118 xoá nhầm "mặt đỏ" của Diệp Tính (c00752)
+- **2026-12-24, đã làm ở máy, chờ deploy DB:** trả "mặt đỏ" cho Diệp Tính (ch. 144); Phúc Thiên Cư Sĩ thành nữ và gộp c03102 (A116); gỡ Samus khỏi web (`not_char` trong curate.json); vẽ thêm 42 người (bảng 32–34). Còn 54 người có câu tả nhưng quá ít hoặc không có dáng người, dùng bóng hoặc để trống.
 - **2026-12-24:** worker xoá vì ch. 143 là "mặt đỏ tới mang tai" (tức giận), nhưng ch. 144 tả "một vị lão giả mặt đỏ" chính là họ Diệp. Hình vẽ giữ mặt đỏ; DB cần trả lại mệnh đề (qua `luot2.json`, ch. 144).
 - ĐÍNH CHÍNH 2026-12-24: người trong danh sách web có câu tả mà chưa vẽ là 97, không phải 11 như dòng dưới; đang dùng hình bóng chung. Lấy danh sách: `web_char` có trong `appearance_parts` mà không có trong `web/hinh.json`. Một số là thú, nhóm hoặc câu tả quá ít.
 - c02923 Samus là người dịch (ghi chú ngoài truyện), không phải nhân vật: nên gỡ khỏi danh sách web.
 - c00593 Phúc Thiên Cư Sĩ: DB ghi giới tính nam, ch. 2046 tả "nữ tử tóc tím"; hình vẽ nữ là đúng, cần sửa DB.
 - Chưa có hình vì không còn câu tả riêng: Thiên Sát Chân Quân, Bạch Ảnh, Tiểu Hắc (đệ nhị Nguyên Anh). Có câu tả mà chưa vẽ: Nguyệt tiên tử, Tiêu tiên tử, Lan nhi, Lý tiên sinh, Phan Thanh, Triệu lão (Hóa Thần canh núi), Âu Dương (Ngọc Hoàn Cư), Âu Dương (Linh giới), Kim sắc đồng tử, bạch y trưởng lão Tinh Cung, Phù lão (Vân thành).
 
-### G-120 ⚪ 🔓 10 nhân vật chưa có dòng đời sau tách/gộp G-119
+### G-120 ⚪ 🟡 10 nhân vật chưa có dòng đời sau tách/gộp G-119
+- **2026-12-24, đã làm ở máy, chờ deploy DB:** dòng đời đủ 10 người (B14 100%).
 - **2026-12-24:** B14 trước đó đủ 100%, sau G-119 còn thiếu D2 1, D3 1, D4 8: c01273 Trình Thiên Khôn, c00437 Hỏa Long Đồng Tử, c03646 Nguyệt tiên tử, c03647 Tiêu tiên tử, c03651 Phan Thanh, c01067 Cát Lạp, c02240 Mộng Tường, c02586 Thục Thử, c03581 Ô Linh, c03639 Kim sắc đồng tử.
 - Cách làm: `python3 tools/run_batches.py b14 D2` (rồi D3, D4). Không chặn việc vẽ lại.
 
