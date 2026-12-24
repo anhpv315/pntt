@@ -178,6 +178,9 @@
 - Nghi: c00295 Triệu lão gộp Triệu trưởng lão Tinh Cung (ro 1112) với lão giả canh gác đoàn Chúc tiền bối (ro 1330); c00302 Diệp Sở lẫn thiếu chủ áo bào trắng.
 - Thêm: c00558 Bạch Quả (bé gái con Bạch Hóa Cập) nhận mô tả của nữ Giác Xi tộc cùng tên (ch. 1659); c00392 Huyết Thị nhận 4 mệnh đề của Thiết La c00398 (đại hán đầu bóng áo đỏ máu, ch. 302); c00524 Xích Ảnh gộp Tử Vân thượng nhân (ch. 1303).
 - Thêm (lượt hai): c02245 Bất Diệt và c02240 Mộng Tường (Bất Tử Vương) nhiều khả năng là một Dạ Xoa Vương (s1334, s1337), cần gộp. Nghi c00507 Phù lão gộp 2 người: thầy kim châm Nhân tộc s1210 và Phù lão ở Vân thành s1537. c00558 Bạch Quả trùng cả c03645 (Giác Xi Tộc) lẫn c00043 Bạch Quả Nhi.
+- Đợt t040, t045–t051 (worker nêu, phiên chính mới kiểm mục có dấu ✓; còn lại phải mở chương trước khi gộp/tách):
+  - Nên TÁCH: c00135 Thanh nhi (sủng cơ Hinh Vương s283) / Phan Thanh (thiếu chủ lam bào s1220–1223); c01262 Thiên Sát Chân Quân / Vệ sư huynh (bị mượn thân s616); c00431 bỏ alias Đỗ Hối (s612 "Đỗ Hối, Vũ Sơn" là 2 người).
+  - Nên GỘP: c00586 nam tử họ Tư = c02941 Tuần đạo hữu ✓ (s1962–1965, cùng "nam tử trắng trẻo" đi với bạch phát lão giả); c00187 Trần sư muội = c00112 Trần Xảo Thiến; c00437 = c00442 Hỏa Long Đồng Tử; c00460 = c00482 cổ ma hai đầu bốn tay (s998); c00701 = c00703; c00748 = c00780; c00739 = c00786 (có thể cả c00811); c00754 = c00761.
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương

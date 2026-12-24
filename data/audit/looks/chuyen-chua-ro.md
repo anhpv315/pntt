@@ -19,3 +19,5 @@
 - c00065|1330|1 «thanh tú» -> Tiêu tiên tử (nữ tu họ Tiêu, đạo lữ nhóm Chúc, khắc chế ảnh trùng thú) | seq 1329 | hiện ra là một tiểu nữ tử xinh xắn dung mạo thanh tú, lại chính là vị”Tiêu tiên tử” kia.
 - c00102|1224|0 «vóc dáng thon thả» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
 - c00102|1224|1 «gương mặt thanh tú» -> Lan nhi (thiếu nữ hầu cận Đại nhi tiểu thư, không phải Lôi Lan) | seq 1224 | một thiếu nữ vóc dáng thon thả gương mặt thanh tú
+- c00265|375|0 «đại hán thân báo» -> Cổ trưởng lão | seq 375 | liền hiện ra Miêu trưởng lão và một vị đại hán thân báo tóc rối bời.
+- c00265|375|1 «tóc rối bời» -> Cổ trưởng lão | seq 375 | liền hiện ra Miêu trưởng lão và một vị đại hán thân báo tóc rối bời.
