@@ -46,7 +46,7 @@ Lưu ý: số chương trong phiếu là read_order; file chương là seq (lệ
 | Ma Yên Điểu | 1559: chim nhỏ đậu vai, bay xuyên vách khí đen | khói tròn rải dưới chân | chim nhỏ đen tím, không khói rời |
 | Bạch hạc | 1751: thân trắng như tuyết, mỏ ngậm hộp gỗ đen | dáng cú, hộp nằm dưới chân | vẽ dáng hạc: cổ dài, chân dài, mào đỏ, chót cánh đen, hộp ngậm ở mỏ |
 
-## Lô 3 — rắn, giao, rùa, cóc
+## Lô 3 — rắn, giao, rùa, cóc (vẽ lại xong 2026-12-25, `dot2-3.png`)
 
 | Con | Chương gốc | Bản đầu sai | Vẽ lại |
 |---|---|---|---|
