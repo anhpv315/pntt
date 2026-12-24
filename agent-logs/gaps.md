@@ -181,6 +181,11 @@
 - Đợt t040, t045–t051 (worker nêu, phiên chính mới kiểm mục có dấu ✓; còn lại phải mở chương trước khi gộp/tách):
   - Nên TÁCH: c00135 Thanh nhi (sủng cơ Hinh Vương s283) / Phan Thanh (thiếu chủ lam bào s1220–1223); c01262 Thiên Sát Chân Quân / Vệ sư huynh (bị mượn thân s616); c00431 bỏ alias Đỗ Hối (s612 "Đỗ Hối, Vũ Sơn" là 2 người).
   - Nên GỘP: c00586 nam tử họ Tư = c02941 Tuần đạo hữu ✓ (s1962–1965, cùng "nam tử trắng trẻo" đi với bạch phát lão giả); c00187 Trần sư muội = c00112 Trần Xảo Thiến; c00437 = c00442 Hỏa Long Đồng Tử; c00460 = c00482 cổ ma hai đầu bốn tay (s998); c00701 = c00703; c00748 = c00780; c00739 = c00786 (có thể cả c00811); c00754 = c00761.
+- Đợt t052–t059 (worker nêu, chưa kiểm trừ mục ✓):
+  - Alias "Đại trưởng lão Yểm Nguyệt Tông" chuyển từ c00003 sang c01355 sư tỷ của Nam Cung Uyển ✓ (s694, s806).
+  - Nên GỘP: c01065 = c01067 Cát Lạp; c01062 = c01073 Lý huynh; c01106 = c01107 Triệu hộ pháp; c01066 = c01068; c01127 = c01131 (họ Tuyên); c01171 = c01176, c01172 = c01175 (huynh muội họ Mai); c01253 = c01260 Việt huynh; c01248 = c01258 Bạch nho sinh; c01278 = c01318 (cặp trưởng lão Lạc Vân Tông: Trình tóc bạc + Lữ); c01302 = c01312 (họ Khuyết); c01462 = c01463; c01486 = c01487; c01456 = c01472 Trình sư huynh; c01556 = c01559 Từ đạo hữu; c01642 = c01644; c01656 = c01665; c01653 = c01672 (có thể cả c01673); c01581 = c01578 Vương nhi.
+  - Nghi: c01504/c01507 cổ ma; c01623, c01624 có thể là Hàn Lập cải dạng (s895–896).
+  - Nên TÁCH: c01083 gộp 2 trưởng lão Tinh Cung (lãnh diện / từ thiện, s455).
 - Cần: gom danh sách đầy đủ sau khi rà xong G-118 (các mục `chuyen` mà target trùng alias của chính nhân vật), rồi tách bằng B16 split.
 
 ### G-118 🟠 🔓 Ngoại hình trong DB gán nhầm người / lệch chương
