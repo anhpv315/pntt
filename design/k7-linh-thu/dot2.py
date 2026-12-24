@@ -274,99 +274,189 @@ def oan_vien():
     return T(s)
 
 
-# ---------- lô 2: chim ----------
-def dau_chim(x, y, f, mo='#E2A448', mc='#E8A93A', k=1, nanh=False):
-    s = e(0, 0, 50, 46, f, 3.6) + ''.join(e(q, -4, 11, 13, mc, 3) + e(q + 2, -3, 4, 8, '#17191F', 0) for q in (-20, 20))
-    s += p('M-9 12L9 12L0 30Z', mo, 3) + n_('M-32-14L-10-8M32-14L10-8', 4)
-    return dat(x, y, k, s)
+# ---------- lô 2: chim (vẽ lại 2026-12-25 theo ra-soat-dot2.md, skill pntt-linh-thu) ----------
+# Khung 06/07: đầu = từ '<g transform="translate(0,-246) rotate(-32)"' tới hết, tâm (0,-201), rộng ±62; thân 06 ellipse cy -108, 07 ellipse cy -104.
+DAU_CHIM = '<g transform="translate(0,-246) rotate(-32)"'
+GUONG = '<g transform="scale(-1,1)" >'
 
 
-C6 = {'#A9BBCD': '#A9BBCD'}
+def tach_dau(ma, mau_than=None, mau_dau=None):
+    """Tách khung chim thành (thân, đầu); đầu dời về tâm (0,0) để đặt lại bằng G.dat."""
+    s = G.doc(ma)
+    i = s.index(DAU_CHIM)
+    return G.to(s[:i], mau_than), f'<g transform="translate(0,201)">{G.to(s[i:], mau_dau or mau_than)}</g>'
 
 
-def chim(ma, mau, tren='', duoi='', k=1):
-    return khung(ma, mau, tren, duoi, k)()
+def ong(d, w, f):
+    """Ống liền (cổ, tay): viền + lõi, đầu bo tròn."""
+    return G.n_(d, w + 7.2, VIEN) + G.n_(d, w, f)
+
+
+def ben_phai(s, moc, mau):
+    """Đổi màu riêng bản lật (bên trái người xem) của nhóm gương chứa mốc."""
+    j = s.index(moc, s.index(moc) + 1)
+    a = s.rindex(GUONG, 0, j)
+    b = s.index('</g>', j) + 4
+    return s[:a] + G.to(s[a:b], mau) + s[b:]
+
+
+def cat2(s, moc, ten, nd):
+    """Hoa văn cắt theo một path có ở cả hai bên (bản gốc và bản lật)."""
+    d = G.duong(s, moc)
+    el = re.search(r'<path d="' + re.escape(d) + r'"[^>]*/>', s).group(0)
+    k = iter(range(1, 9))
+    return re.sub(re.escape(el), lambda m: m.group(0) + G.cat(f'{ten}{next(k)}', d, nd), s)
+
+
+def nhieu_dau(than, dau, cho, co, ma_than, w=30):
+    """Nhiều đầu: mỗi đầu một cổ mọc từ ngực (gốc cổ chèn trước ellipse thân để thân che). cho: [(x, y, k, xoay)]."""
+    goc = 'cy="-108"' if ma_than == '06' else 'cy="-104"'
+    cs = ''.join(ong(f'M{x * .12:.0f},-150 Q{x * .5:.0f},{(y - 150) / 2 - 20:.0f} {x},{y}', w * k / .7, co) for x, y, k, r in cho)
+    i = than.index('<ellipse cx="0" ' + goc)
+    return than[:i] + cs + than[i:] + ''.join(G.dat(x, y, k, dau, r) for x, y, k, r in cho)
 
 
 def song_thu_vu():
-    """135: quái điểu hai đầu bốn mắt, lông xám dài, móng như liêm đao."""
-    return chim('06', {'#A9BBCD': '#8E8E94', '#6F849B': '#55565E', '#EDF2F7': '#C9C9CE'}, '', dau_chim(-78, -214, '#8E8E94'))
+    """135, 244: quái ưng hai đầu bốn mắt, lớn chở hai người, lông xám dài, móng như liêm đao. Hai cổ từ ngực, vuốt liềm."""
+    m = {'#A9BBCD': '#8E8E94', '#6F849B': '#55565E', '#EDF2F7': '#C9C9CE', '#E0A63A': '#E8C23A'}
+    than, dau = tach_dau('06', m)
+    s = nhieu_dau(than, dau, [(-56, -226, .68, -14), (56, -226, .68, 14)], '#8E8E94', '06')
+    liem = ''.join(G.p(f'M{q - 2},-6 C{q + 18 * h},-4 {q + 22 * h},10 {q + 14 * h},20 C{q + 14 * h},10 {q + 8 * h},4 {q - 2},2Z', '#3A3A40', 2.6) for q, h in ((-34, -1), (-24, -.3), (-14, .4), (14, -.4), (24, .3), (34, 1)))
+    return T(s + liem)
 
 
 def thanh_cuc():
-    """Linh thú Thanh Dịch, thân lục, cánh gai xanh."""
-    return chim('06', {'#A9BBCD': '#4FA07A', '#6F849B': '#2E6B52', '#EDF2F7': '#CFEBD6'})
+    """468: to bằng nắm tay, mỏ sắc, cánh cứng, thanh quang. Chim đậu nhỏ xanh, mỏ nhọn sẫm dài hơn khung."""
+    s = G.to(G.doc('07'), {'#A9BBCD': '#3F9AA8', '#6F849B': '#246878', '#EDF2F7': '#D2EEEA', '#E0A63A': '#F2E25A', '#E2A448': '#3A3F48'})
+    s = s.replace(G.duong(s, 'M-13,-186'), 'M-10,-188 C-4,-192 4,-192 10,-188 C8,-170 3,-156 0,-146 C-3,-156 -8,-170 -10,-188Z')
+    return T(s, .78)
 
 
 def loi_bang():
-    """531: chim cực nhanh, thượng cổ, mang sét."""
-    return chim('06', {'#A9BBCD': '#7A66C8', '#6F849B': '#41318A', '#EDF2F7': '#E6E0FF'}, t_set(-92, -140) + t_set(92, -140))
-
-
-def t_set(x, y):
-    return dat(x, y, .8, p('M4-32L-14 4L-1 3L-7 30L14-8L2-7L12-32Z', '#FFF07A', 3))
+    """531: bằng thượng cổ, tốc độ top mười, lôi quang điện hỏa; di hài xương bạc. Chim bằng bạc tím, đường sét chạy trong lông cánh."""
+    s = G.to(G.doc('06'), {'#A9BBCD': '#8C84C2', '#6F849B': '#4E4592', '#EDF2F7': '#E8E8F2', '#E0A63A': '#F6E04A'})
+    set_ = G.n_('M104,-190 L122,-206 L120,-194 L142,-222 M104,-150 L124,-158 L122,-148 L146,-160 M90,-104 L108,-110 L106,-100 L128,-108', 4.4, '#FFE65A')
+    s = cat2(s, 'M30,-140 C50,-200', 'set-loibang', set_)
+    return T(s)
 
 
 def ly():
-    """776: chim vàng kim."""
-    return chim('07', {'#A9BBCD': '#E8C23A', '#6F849B': '#B88E1A', '#EDF2F7': '#FFF1B0'})
+    """776: linh điểu vàng kim dò sương. Chim đậu vàng kim."""
+    return T(G.to(G.doc('07'), {'#A9BBCD': '#E8C23A', '#6F849B': '#B88E1A', '#EDF2F7': '#FFF1B0', '#E0A63A': '#C8502A'}))
 
 
 def hao_duong():
-    """Chim nhà Nhạc Dương cung, hỏa dương: trắng ngà, lửa vàng."""
-    return chim('05', {'#FAFCFE': '#FFF4D0', '#BCC7D4': '#F2C24A', '#E3E9F0': '#FFE08A'}, lua(-80, -210, .8, '#F2A42B') + lua(80, -210, .8, '#F2A42B'))
+    """897-898: dài một trượng, lông đuôi hơn nửa thân, giống khổng tước to lớn đỏ rực, cánh đỏ hồng. Khung khổng tước đổi toàn bộ sang đỏ."""
+    return T(G.to(G.doc('08'), {'#3FA088': '#D8352A', '#EBBB45': '#F57A6E', '#2E86AB': '#C8201E', '#1C5575': '#7A1010', '#F0A92B': '#FFD04A', '#E2A448': '#F2B03A'}))
 
 
 def vien_thuu():
-    """850: đầu vượn thân chim, cánh dài, có cánh tay vượn."""
-    d = e(0, -212, 52, 50, '#B98A52', 3.6) + e(0, -198, 34, 30, '#E4C79A', 0) + ''.join(e(q, -214, 9, 11, '#17191F', 0) for q in (-17, 17)) + e(0, -192, 6, 5, '#7A5232', 0) + n_('M-16-176Q0-168 16-176', 3.2) + e(-58, -222, 15, 17, '#B98A52', 3) + e(58, -222, 15, 17, '#B98A52', 3)
-    return chim('07', {'#A9BBCD': '#7A5A3A', '#6F849B': '#4A3420', '#EDF2F7': '#D9C09A'}, d)
+    """850-851: đầu vượn thân chim, cánh dài hơn hai trượng, có cánh tay vượn, lợi trảo; bóng xám nâu.
+    Thân chim xòe (06) + đầu vượn (đầu khung 04 đúng chỗ đầu chim) + hai tay vượn mọc từ vai (gốc tay sau thân)."""
+    long_, da = '#7A6A58', '#C8A88A'
+    than, _ = tach_dau('06', {'#A9BBCD': long_, '#6F849B': '#4E4234', '#EDF2F7': '#CDBBA4'})
+    v = G.doc('04')
+    dau = G.to(v[v.index('<g transform="translate(0,-66) scale(.86)" >'):], {'#53565F': long_, '#6B6F79': '#5E5040', '#B3A299': da, '#CDBDB3': '#DCC0A4', '#7FD26A': '#F0B83A'})
+    tay = ''.join(ong(f'M{q * 30},-150 C{q * 54},-136 {q * 62},-110 {q * 60},-84', 22, long_) + G.e(q * 60, -76, 15, 14, da, 3.6) for q in (-1, 1))
+    i = than.index('<ellipse cx="0" cy="-108"')
+    return T(than[:i] + tay + than[i:] + dau)
 
 
 def o_phung():
-    """894: nhánh hỏa phượng, thượng cổ."""
-    return chim('05', {'#FAFCFE': '#4A3A50', '#BCC7D4': '#1F1826', '#E3E9F0': '#6B4A5E', '#8FA9C9': '#F28A2B'}, lua(0, -270, 1.3, '#E8501E') + lua(-110, -150, .8, '#E8501E') + lua(110, -150, .8, '#E8501E'))
+    """894: linh cầm hỏa thuộc tính, nhánh hỏa phượng. Khung chim lửa: lông đen, mào và đuôi lửa cam."""
+    s = G.doc('05')
+    a, b, c = s.index('M30,-140'), s.index('<g transform="translate(-22,-238)'), s.index('M-62,-198')
+    a = s.rindex('<path', 0, a)
+    c = s.rindex('<path', 0, c)
+    lua_ = {'#BCC7D4': '#F2662B', '#FAFCFE': '#FFC94A', '#E3E9F0': '#F2662B'}
+    s = G.to(s[:a], lua_) + G.to(s[a:b], {'#BCC7D4': '#2E2A33', '#FAFCFE': '#4A4452', '#8E9DAF': '#5E5668', '#E3E9F0': '#3A3540'}) + G.to(s[b:c], lua_) + G.to(s[c:], {'#E3E9F0': '#3A3540', '#FAFCFE': '#F2662B', '#8FA9C9': '#FF9A3A', '#7E8C9E': '#E8A43A'})
+    return T(s)
+
+
+def dau_meo_tron(mau, ten, van):
+    """Đầu thú họ mèo (đầu khung 01, tâm (0,-161)) với tai tròn và hoa văn cắt theo viền đầu."""
+    h = G.doc('01')
+    h = h[h.index(DAU01) + len(DAU01):h.rindex('</g></g>')]
+    h = G.bo(G.to(h, mau), 'M-11,-232', *TAI01)
+    h = ''.join(G.e(q, -214, 24, 22, mau['#F0B72F'], 3.6) + G.e(q, -212, 12, 11, '#2B2729', 0) for q in (-64, 64)) + h
+    return G.sau(h, VIEN01, G.cat(ten, G.duong(h, VIEN01), van))
 
 
 def bao_cam():
-    """1222: thân ưng đầu báo, cánh một vàng một trắng, mắt tử hồng."""
-    d = ''.join(p(f'M{x} -190l6 8l-3-14Z', '#2B2729', 0) for x in (-30, 14, 30))
-    return chim('06', {'#A9BBCD': '#E8B83A', '#6F849B': '#B88E1A', '#EDF2F7': '#E9DFC0'}, d)
+    """1222: thân phủ lông lục, đầu báo dữ tợn, hai cánh, kịch độc; DB: cánh một vàng một trắng, mắt tử hồng.
+    Thân chim xòe lục + đầu báo đốm; cánh trái của nó (bên phải người xem) vàng, cánh phải trắng."""
+    than, _ = tach_dau('06', {'#A9BBCD': '#E8C23A', '#6F849B': '#3E6E34', '#EDF2F7': '#F6E08A'})
+    than = ben_phai(than, 'M30,-140 C50,-200', {'#E8C23A': '#F4F4F0', '#F6E08A': '#E2E4DE', '#3E6E34': '#B8BCB4'})
+    than = re.sub(r'(<ellipse cx="0" cy="-108"[^>]*fill=")#[0-9A-F]{6}', r'\g<1>#5E9E4A', than)
+    dom = ''.join(G.e(x, y, 7, 5.5, '#4A3420', 0) for x, y in ((-56, -190), (-70, -160), (-40, -150), (56, -190), (70, -160), (40, -150), (-22, -218), (22, -218), (0, -228), (-40, -214), (40, -214)))
+    h = dau_meo_tron({'#F0B72F': '#E8B84A', '#FFE08A': '#FFF4DE', '#D3DBE6': '#D04A9A'}, 'dom-baocam', dom)
+    return T(than + f'<g transform="translate(0,-82) scale(.76)">{h}</g>')
 
 
 def hai_dau():
-    """1297: quái điểu óng vàng hai đầu."""
-    return chim('06', {'#A9BBCD': '#F0C84A', '#6F849B': '#C79A1E', '#EDF2F7': '#FFF2B8'}, '', dau_chim(-80, -218, '#F0C84A'))
+    """1297: dài hơn trăm trượng, toàn thân óng ánh vàng, hai đầu. Hai cổ từ ngực."""
+    m = {'#A9BBCD': '#F0C84A', '#6F849B': '#C79A1E', '#EDF2F7': '#FFF2B8', '#E0A63A': '#C8502A', '#E2A448': '#E8803A'}
+    than, dau = tach_dau('06', m)
+    return T(nhieu_dau(than, dau, [(-56, -226, .68, -14), (56, -226, .68, 14)], '#F0C84A', '06'))
 
 
 def cuu_dau():
-    """1466: hung điểu chín đầu, sát khí."""
-    ds = ''.join(dau_chim(x, y, '#5A4A66', mc='#F0504A', k=.55) for x, y in ((-110, -190), (-72, -232), (-26, -258), (26, -258), (72, -232), (110, -190), (-130, -140), (130, -140)))
-    return chim('07', {'#A9BBCD': '#5A4A66', '#6F849B': '#33283D', '#EDF2F7': '#8E7AA0'}, '', ds)
+    """1466: hung điểu chín đầu (di hài xương trắng), sát khí. Chín cổ mọc từ ngực xòe hình quạt, hai lớp; lông sẫm, mắt đỏ (tự chọn)."""
+    m = {'#A9BBCD': '#5A4A66', '#6F849B': '#33283D', '#EDF2F7': '#8E7AA0', '#E0A63A': '#F0504A'}
+    than, dau = tach_dau('07', m)
+    cho = []
+    for i, g in enumerate(range(-72, 73, 18)):
+        r = 128 if i % 2 == 0 else 96
+        a = math.radians(g)
+        cho.append((round(r * math.sin(a)), round(-150 - r * math.cos(a)), .4, g * .5))
+    cho.sort(key=lambda c: -math.hypot(c[0], c[1] + 150))   # cổ dài vẽ trước, cổ ngắn đè lên
+    return T(nhieu_dau(than, dau, cho, '#5A4A66', '07', 26))
 
 
 def song_ung():
-    """1496: ưng hai đầu mặc chiến giáp trắng Giác Xi tộc."""
-    giap = p('M-40-120L40-120L34-80L-34-80Z', '#F4F6FA', 3) + n_('M-40-100H40', 3, '#B8C0CC')
-    return chim('07', {'#A9BBCD': '#8A6A48', '#6F849B': '#5A422A', '#EDF2F7': '#F4F6FA'}, giap, dau_chim(-78, -214, '#8A6A48'))
+    """1496: ưng trắng hai đầu, to ba bốn trượng, mặc chiến giáp trắng, hai cự trảo bọc chỉ sáo kim loại sắc. Khung chim đậu, hai cổ, giáp ngực, bao vuốt."""
+    m = {'#A9BBCD': '#E4E8EE', '#6F849B': '#A8B4C4', '#EDF2F7': '#FFFFFF', '#E0A63A': '#E8A93A', '#E2A448': '#E8B83A'}
+    than, dau = tach_dau('07', m)
+    giap = G.p('M-44,-150 C-22,-162 22,-162 44,-150 L40,-92 C22,-80 -22,-80 -40,-92Z', '#F4F6FA', 3.4) + G.n_('M-42,-130 C-20,-138 20,-138 42,-130 M0,-158 L0,-84', 3, '#B8C0CC') + G.e(0, -132, 7, 7, '#E2B24A', 2.6)
+    than = G.sau(than, 'M-20,-118', giap)
+    s = nhieu_dau(than, dau, [(-52, -222, .66, -14), (52, -222, .66, 14)], '#E4E8EE', '07')
+    sao = ''.join(G.p(f'M{q - 7},-6 L{q + 7},-6 L{q + 4},6 L{q},12 L{q - 4},6Z', '#B8C0CC', 2.6) for q in (-37, -24, -11, 11, 24, 37))
+    return T(s + sao)
 
 
 def nhan_dien():
-    """1555: đại bàng mặt nữ nhân, bốn mắt bích lục, lông đen trắng."""
-    mt = e(0, -210, 44, 48, '#F0D3BE', 3.4) + ''.join(e(q, y, 7, 8, '#3EBF8E', 2.6) for q in (-18, 18) for y in (-216, -196)) + p('M-6-176Q0-170 6-176Z', '#C85A5A', 2.6) + p('M-48-214C-52-260 52-260 48-214C40-236-40-236-48-214Z', '#17191F', 3)
-    return chim('07', {'#A9BBCD': '#33353C', '#6F849B': '#17191F', '#EDF2F7': '#F4F4F6'}, mt)
+    """1555: ma cầm dáng đại bàng mặt nữ nhân, bốn mắt bích lục, lông đen trắng. Mặt người làm đầu, tóc đen ôm mặt, bốn mắt lục."""
+    than, _ = tach_dau('07', {'#A9BBCD': '#33353C', '#6F849B': '#17191F', '#EDF2F7': '#F4F4F6'})
+    toc = G.p('M-50,-196 C-56,-250 -24,-262 0,-262 C24,-262 56,-250 50,-196 C54,-170 58,-150 50,-132 C40,-140 34,-150 30,-160 L-30,-160 C-34,-150 -40,-140 -50,-132 C-58,-150 -54,-170 -50,-196Z', '#17191F', 3.6)
+    mat_ = G.e(0, -200, 40, 46, '#F2D6C2', 3.4)
+    mai = G.p('M-40,-206 C-40,-240 -16,-250 0,-250 C16,-250 40,-240 40,-206 C30,-224 14,-230 0,-226 C-14,-230 -30,-224 -40,-206Z', '#17191F', 3)
+    mat4 = ''.join(G.e(q, y, 6.5, 7.5, '#3EBF8E', 2.6) + G.e(q, y + .5, 2.6, 3.4, '#17191F', 0) for q in (-17, 17) for y in (-206, -186))
+    mieng = G.p('M-7,-168 C-3,-171 3,-171 7,-168 C4,-164 -4,-164 -7,-168Z', '#C8505A', 2.2)
+    return T(than + toc + mat_ + mai + mat4 + mieng)
 
 
 def ma_yen():
-    """1559: chim đậu vai Tiêm Tiêm, không bị khói đen ảnh hưởng."""
-    khoi = ''.join(e(x, y, r, r * .8, '#4A4A52', 0) for x, y, r in ((-90, -40, 26), (-60, -20, 20), (90, -50, 28), (60, -24, 20), (0, -4, 18)))
-    return chim('07', {'#A9BBCD': '#4A4458', '#6F849B': '#28232F', '#EDF2F7': '#8B8296'}, '', khoi)
+    """1559: chim nhỏ đậu vai, bay xuyên vách khí đen. Chim đậu nhỏ đen tím, mắt tím (tự chọn); không khói rời."""
+    return T(G.to(G.doc('07'), {'#A9BBCD': '#4A4458', '#6F849B': '#28232F', '#EDF2F7': '#8B8296', '#E0A63A': '#D86AF0', '#E2A448': '#5E5468'}), .7)
 
 
 def bach_hac():
-    """1751: hạc trắng ngậm hộp gỗ đen."""
-    hop = dat(0, -150, 1, p('M-18 0H18V20H-18Z', '#3A2E24', 3) + p('M-18 0L-11-7H11L18 0Z', '#5A4636', 3))
-    return chim('07', {'#A9BBCD': '#FFFFFF', '#6F849B': '#D8DEE6', '#EDF2F7': '#FFFFFF', '#E2A448': '#E8503A'}, hop)
+    """1751: hạc trắng như tuyết, ngậm hộp gỗ (đen) trong mỏ. Dáng hạc: chân dài, cổ dài, đầu nhỏ mào đỏ, chót cánh đen, hộp ngậm ở mỏ."""
+    than, _ = tach_dau('07', {'#A9BBCD': '#FFFFFF', '#6F849B': '#C8CED8', '#EDF2F7': '#F6F7F9'})
+    i = than.index('<ellipse cx="0" cy="-104"')
+    chan, than = than[:i], than[i:]
+    den = G.p('M20,-64 L34,-80 L42,-62 L54,-84 L62,-64 L74,-90 L80,-66 L100,-80 L100,0 L20,0Z', '#2A2A30', 0)
+    than = cat2(than, 'M36,-160', 'chot-hac', den)
+    duoi = G.to(chan[chan.index('<g transform="translate(0,-72) rotate(-24)"'):chan.index('<path d="M24,-46')], {'#C8CED8': '#2A2A30'})
+    chan_dai = ''.join(G.n_(f'M{q * 16},-104 L{q * 18},-4 M{q * 18 - 12},2 L{q * 18},-6 L{q * 18 + 12},2', 10, VIEN) + G.n_(f'M{q * 16},-104 L{q * 18},-4 M{q * 18 - 12},2 L{q * 18},-6 L{q * 18 + 12},2', 4, '#4A4A52') for q in (-1, 1))
+    co = ong('M0,-150 C-16,-200 16,-236 0,-272', 24, '#FFFFFF')
+    dau = G.e(0, -286, 36, 33, '#FFFFFF', 3.6)
+    dau += G.cat('mao-hac', 'M-36,-286 A36,33 0 1 1 36,-286 A36,33 0 1 1 -36,-286Z', G.e(0, -318, 20, 14, '#D8322A', 0))
+    dau += G.e(-15, -288, 5, 6, '#17191F', 0) + G.e(15, -288, 5, 6, '#17191F', 0)
+    hop = G.p('M-26,-234 L26,-234 L26,-198 L-26,-198Z', '#3A2A22', 3.4) + G.n_('M-26,-224 L26,-224', 2.6, '#1E1612') + G.e(0, -214, 4, 4, '#C9A24A', 2)
+    mo = G.p('M-9,-276 C-3,-280 3,-280 9,-276 L2,-230 L0,-224 L-2,-230Z', '#D8C89A', 3)
+    body = f'<g transform="translate(0,-70) scale(.86)">{duoi}{co}{than}</g>'
+    return T(chan_dai + body + f'<g transform="translate(0,-70) scale(.86)">{hop}{dau}{mo}</g>')
 
 
 # ---------- lô 3: rắn, giao, rùa, cóc ----------

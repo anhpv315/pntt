@@ -27,7 +27,7 @@ Lưu ý: số chương trong phiếu là read_order; file chương là seq (lệ
 | mộc viên thú | 1312: lông trắng bạch, cao bảy tám trượng, cầm đại côn màu vàng | nâu, cắm lá | vượn đứng lông trắng, tay nắm gậy vàng |
 | Oán viên thú | 1377: yêu hầu, đầu bốn tai, cầm thạch mâu thô tỏa bạch quang nhạt, lông vàng thẫm | tai là hai quả bóng, mâu đứng rời | vượn đứng lông vàng thẫm, bốn tai mọc từ đầu, tay nắm mâu đá |
 
-## Lô 2 — chim
+## Lô 2 — chim (vẽ lại xong 2026-12-25, `dot2-2.png`)
 
 | Con | Chương gốc | Bản đầu sai | Vẽ lại |
 |---|---|---|---|
