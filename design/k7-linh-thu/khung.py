@@ -82,14 +82,15 @@ def chim_xoe(m):
 
 
 def chim_dau(m, bo=False, mao=True, nghieng=0):
-    """bo=True: chỉ lấy thân để ghép (khổng tước), không vẽ đuôi ngắn và bóng; nghieng: độ nghiêng thân, chân giữ nguyên."""
+    """bo=True: chỉ lấy thân để ghép (khổng tước), không vẽ đuôi ngắn và bóng; nghieng: thân xoay quanh cổ, hông đưa về phía đuôi; đầu và chân vẫn thẳng."""
     b = But('k4' + ('c' if bo else ''), m['vien'], 3.6)
     duoi = '' if bo else b.p('M-24-70C-34-46-34-34-30-20C-14-26 14-26 30-20C34-34 34-46 24-70Z', m['d'])
     chan = vuot(b, -26, -50) + vuot(b, 26, -50)
     s = b.p(kin(-222, [(54, -222, 78, -164, 78, -122), (78, -72, 44, -44, 0, -44)]), m['f']) + b.p(kin(-190, [(32, -178, 48, -146, 48, -114), (48, -78, 28, -58, 0, -58)]), m['k'], 0)
     s += doi(b.p('M56-200C102-176 116-108 90-48C86-40 78-42 74-50C68-44 60-48 60-58C46-96 42-158 56-200Z', m['d']) + b.n_('M74-50C82-76 84-96 82-116', 3))
-    s += dat(0, -240, .98, dau_chim(b, m, mao))
-    s = duoi + chan + (f'<g transform="rotate({nghieng} 0 -56)">{s}</g>' if nghieng else s)
+    if nghieng:
+        s, chan = f'<g transform="rotate({-nghieng} 0 -225)">{s}</g>', dat(round(170 * math.sin(math.radians(nghieng))), 0, 1, chan)
+    s = duoi + chan + s + dat(0, -240, .98, dau_chim(b, m, mao))
     return s if bo else bong(76) + s
 
 
@@ -104,7 +105,7 @@ def cong_(m):
         A, B = t.ong(C, 1), t.ong(C, -1)[::-1]
         s += b.p(t.L(A) + f'A{r} {r} 0 0 1 {B[0][0]:.1f} {B[0][1]:.1f}' + t.L(B).replace('M', 'L', 1) + 'Z', m['v']) + b.n_(t.L([(q[0], q[1]) for q in C[8:-9]]), 3, m['d'])
         s += dat(round(x - 3 * math.cos(a), 1), round(y - 3 * math.sin(a), 1), 1, b.e(0, 0, 17, 14, m['k'], 0) + b.e(2, 0, 9, 8, m['d'], 0), round(math.degrees(a)))
-    return dat(-10, 0, 1, bong(178)) + s + dat(-116, 0, .9, chim_dau(m, True, nghieng=8))
+    return dat(-10, 0, 1, bong(178)) + s + dat(-122, 0, .9, chim_dau(m, True, nghieng=13))
 
 
 # ---------- rắn, rùa, thằn lằn ----------
