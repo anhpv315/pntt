@@ -1506,6 +1506,21 @@
    "from": [
     "c03102"
    ]
+  },
+  {
+   "code": "A117",
+   "keep": "c01763",
+   "from": [
+    "c00460",
+    "c01526",
+    "c01633",
+    "c01653",
+    "c01680",
+    "c01696",
+    "c01722",
+    "c00209",
+    "c01780"
+   ]
   }
  ],
  "cross": [
@@ -1776,6 +1791,34 @@
      1659
     ]
    ]
+  },
+  {
+   "code": "S6",
+   "from": "c01763",
+   "aliases": [
+    "yêu ma",
+    "Yêu ma",
+    "tên cổ ma",
+    "Hàn lão",
+    "Hàn huynh",
+    "Hàn mỗ",
+    "Hàn đạo hữu",
+    "thanh sam thanh niên",
+    "thanh niên áo xanh",
+    "Hàn trưởng lão (cổ ma hóa thân)",
+    "Hàn trưởng lão Diệp gia",
+    "Cổ ma Hàn Lập",
+    "ma vật hai đầu bốn tay",
+    "yêu ma hai đầu",
+    "Ma Ảnh song thủ tứ tí"
+   ],
+   "to_alias": [
+    "Hàn trưởng lão"
+   ],
+   "death": {
+    "seq": 1003,
+    "note": "bị Hàn Lập chém nốt đầu còn lại rồi diệt cả nguyên thần trong Trấn Ma tháp"
+   }
   }
  ],
  "gender": {
@@ -1783,5 +1826,161 @@
  },
  "not_char": {
   "c02923": "người dịch, ghi chú ngoài truyện"
- }
+ },
+ "looks": [
+  [
+   "c01763",
+   914,
+   "thanh niên gầy",
+   "biến hoá thành người, nhận là Hàn trưởng lão của Diệp gia: thanh niên gầy mặc thanh sam, giống Hàn Lập bảy phần, mắt lạnh như băng, ánh mắt đen tím",
+   "temp"
+  ],
+  [
+   "c01763",
+   914,
+   "mặc thanh sam",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   914,
+   "tướng mạo giống Hàn Lập bảy phần",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   914,
+   "mắt lạnh như băng",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   914,
+   "đồng tử có quang mang đen tím",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   919,
+   "tướng mạo giống người Âm La tông truy đuổi bảy tám phần",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   919,
+   "áo xanh",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   923,
+   "thanh bào",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   923,
+   "mắt lóe quang mang đen tím",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   943,
+   "dạng thanh niên giống Hàn Lập",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   943,
+   "hóa hình thanh niên bình thường giống Hàn Lập",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   958,
+   "tướng mạo bình thường",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   958,
+   "thần sắc bình tĩnh",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   834,
+   "mất hai đầu và vài cánh tay",
+   null,
+   null
+  ],
+  [
+   "c01763",
+   834,
+   "yêu dạng ba đầu sáu tay",
+   "trong trận bị ba đại tu sĩ vây diệt: hoá yêu dạng ba đầu sáu tay",
+   "temp"
+  ]
+ ],
+ "relations_add": [
+  {
+   "source_id": "c00138",
+   "target_id": "c00072",
+   "relation": "cha mẹ",
+   "rel_group": "than",
+   "seq": 1156,
+   "note": "cha; nàng nói mình là huyết mạch đích truyền của lão, có chỗ gọi lão là tổ tiên",
+   "quote": "Ta đúng là huyết mạch đích truyền của Hợp Hoan Tông Vân Lộ lão ma",
+   "kind": "inferred"
+  },
+  {
+   "source_id": "c00110",
+   "target_id": "c00072",
+   "relation": "cha mẹ",
+   "rel_group": "than",
+   "seq": 1156,
+   "note": "mẹ, cũng là sư phụ; bản dịch không nói thẳng",
+   "quote": "",
+   "kind": "inferred"
+  }
+ ],
+ "profiles": [
+  [
+   "c01763",
+   "0999-1003",
+   1003,
+   "Cổ ma hai đầu bốn tay, thuộc hạ của Nguyên Sát thánh tổ, trốn khỏi Trụy Ma Cốc rồi sang Đại Tấn tìm cách cứu chủ. Trong Trấn Ma tháp, khi đang canh Truyền Tống Trận thì bị nhóm Hàn Lập đánh lén, mất cả hai đầu và bị diệt cả nguyên thần; Hàn Lập lấy lại được hai thanh Thanh Trúc Phong Vân Kiếm."
+  ]
+ ],
+ "states": [
+  [
+   "c01763",
+   968,
+   "affiliation",
+   "Diệp gia (trưởng lão khách)",
+   "Diệp gia (giả làm Hàn trưởng lão)"
+  ]
+ ],
+ "states_add": [
+  {
+   "id": "c01763",
+   "attribute": "affiliation",
+   "value": "Thánh tộc, thuộc hạ của Nguyên Sát thánh tổ",
+   "seq": 977,
+   "quote": "Tham kiến đại nhân. Thuộc hạ năm đó chạy tới thì đã muộn một bước",
+   "value_id": "f00016"
+  }
+ ]
 }

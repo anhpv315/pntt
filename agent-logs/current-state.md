@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: G-120/G-121: vẽ bổ sung, sửa lỗi DB nhỏ, dòng đời 10 người
-state: DONE
-stopped_at: Đã deploy 626 hình, hình bóng chung, DB G-118 đến G-121 lên prod 2026-12-24; kiểm web thật đạt
-next: -
-blocker: -
+task: Gộp cổ ma Huyết Diễm (Hàn trưởng lão Diệp gia) và G-122
+state: IN_PROGRESS
+stopped_at: Đã sửa DB và kiểm ở máy, chưa đưa lên prod
+next: Deploy code và DB khi user đồng ý
+blocker: chờ user đồng ý deploy
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 <!-- STATUS:END -->
 
@@ -26,7 +26,7 @@ changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md
 ### ✅ 2026-12-24 — G-118 rà ngoại hình, G-119 tách/gộp nhân vật
 - G-118 xong 76/76 task, 5.373 mệnh đề, đã áp DB: 1.287 sửa chương, 26 sửa lời, 37 chuyển người, 17 xoá, 2 không rõ.
 - G-119 áp DB: tách 11, gộp 63 nhóm (nhân vật 3.620 còn 3.538). Nam Cung Bình chính là Nam Cung Uyển cải trang (s693), không tách.
-- Nạp lại khi đổi curate/luot2: `pha2_b16_curate.py split|merge|cross|strip|hidden --write` → `looks_review.py fixes` → `pha2_b12_looks.py load`.
+- Nạp lại khi đổi curate/luot2: `pha2_b16_curate.py split|merge|cross|strip|hidden --write` → `looks_review.py fixes` → `pha2_b12_looks.py load` → `pha2_b16_curate.py hidden --write` (ngoại hình chốt tay).
 - Vẽ lại chắc chắn cần: Bích Ảnh (lão già áo xanh lục), Húc Thiên (hắc bào). Người khác: lập danh sách bằng cách so ngoại hình với `data/pntt.db.bak-g118`.
 - Trước khi deploy: xem trang web thật (máy này thiếu `fastapi`). Thiếu dòng đời 10 người: G-120. Push cần user đăng nhập GitHub.
 

@@ -65,3 +65,8 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 - `curate.json` thêm hai mục: `gender` (sửa giới tính) và `not_char` (gỡ khỏi web), áp bằng `pha2_b16_curate.py hidden --write`.
 - Vẽ thêm 42 người có câu tả (bảng 32–34), bộ hình 626 người. Tên trùng hoặc chỉ khác dấu phải gán tay trong `ID` của `tools/xuat_hinh.py` (đã gặp: Bạch Anh bị gán sang Bạch Ảnh).
 - G-118, G-120, G-121 đóng; DB và 42 hình mới đã deploy prod 2026-12-24.
+
+## Gộp cổ ma và G-122 (cuối ngày 24)
+- A117: gộp 9 mục rời (c00460, c01526, c01633, c01653, c01680, c01696, c01722, c00209, c01780) vào c01763 Huyết Diễm. Căn cứ: s943 và s958 nói thẳng thanh niên giống Hàn Lập ở Diệp gia là cổ ma hoá thân; s976–977 cổ ma đi cùng quái nhân Diệp gia được thánh tổ gọi là Huyết Diễm; s998 Hàn Lập nhận ra đó là cổ ma trốn từ Trụy Ma Cốc; s1003 bị diệt.
+- Theo user, Hàn trưởng lão chỉ là hình dáng nhất thời: để ở tên gọi khác, mục biến hình / cải trang và một mốc dòng đời; ngoại hình chính là hai đầu bốn tay. c01525 (chủ hồn) là kẻ khác, không gộp.
+- `pha2_b16_curate.py`: thêm `relations_add`, `looks`, `profiles`, `states`, `states_add`; `strip` có `to_alias` và ghi chương chết; `merge` giữ mốc lộ sớm nhất khi trùng tên. Sao lưu: `data/pntt.db.bak-g122`.

@@ -139,11 +139,38 @@ def finish(con, s, src, new, ro):
 
 
 def strip(con, s, ro):
-    """Gỡ/chuyển tên gọi khác gán nhầm; 'death': null = xoá thông tin tử vong gán nhầm."""
+    """Gỡ/chuyển tên gọi khác gán nhầm; 'to_alias': hạ tên riêng xuống tên gọi khác (thân phận nhất thời);
+    'death': null = xoá thông tin tử vong gán nhầm, {seq, note} = ghi chương chết."""
     n = move_alias(con, s['from'], s.get('to'), s.get('aliases', []))
+    for nm in s.get('to_alias', []):
+        n += con.execute("UPDATE character_names SET kind='alias' WHERE char_id=? AND name=?", (s['from'], nm)).rowcount
     if 'death' in s:
-        con.execute('UPDATE web_char SET death_ro=NULL, death_note=NULL, death_low=0 WHERE id=?', (s['from'],))
+        d = s['death'] or {}
+        con.execute('UPDATE web_char SET death_ro=?, death_note=?, death_low=0 WHERE id=?',
+                    (ro[d['seq']] if d else None, d.get('note'), s['from']))
     return f"{s['from']}: {n} tên"
+
+
+def add_relations(con, rows, ro):
+    """Quan hệ thêm tay (batch='tay'): xoá rồi nạp lại nên chạy lại được."""
+    con.execute("DELETE FROM relations WHERE batch='tay'")
+    for r in rows:
+        nm = [con.execute('SELECT name FROM characters WHERE id=? UNION SELECT name FROM entities WHERE id=?', (r[k],) * 2).fetchone()[0]
+              for k in ('source_id', 'target_id')]
+        con.execute('INSERT INTO relations(batch, source, source_id, relation, rel_group, target, target_id, start_seq, start_ro, note, quote, kind) '
+                    "VALUES('tay',?,?,?,?,?,?,?,?,?,?,?)", (nm[0], r['source_id'], r['relation'], r['rel_group'], nm[1], r['target_id'],
+                                                         r['seq'], ro[r['seq']], r.get('note', ''), r.get('quote', ''), r['kind']))
+    return len(rows)
+
+
+def fix_looks(con, rows):
+    """Chốt tay ngoại hình sau khi gộp: [id, ro, text cũ, text mới | null = bỏ, kind]. Đã áp thì không khớp nữa."""
+    n = 0
+    for i, r, old, new, kind in rows:
+        w = 'WHERE ref_id=? AND ro=? AND text=?'
+        n += (con.execute(f'UPDATE appearance_parts SET text=?, kind=? {w}', (new, kind, i, r, old)) if new else
+              con.execute(f'DELETE FROM appearance_parts {w}', (i, r, old))).rowcount
+    return n
 
 
 def split(con, s, ro):
@@ -274,6 +301,9 @@ def merge(con, m, ro, red):
         t = 'char_redirect' if is_char(o) else 'ent_redirect'
         con.execute(f'UPDATE {t} SET new_id=? WHERE new_id=?', (keep, o))
         con.execute(f'INSERT OR REPLACE INTO {t} VALUES(?,?)', (o, keep))
+    if is_char(keep):  # tên trùng giữa các id: giữ mốc lộ sớm nhất
+        con.execute('UPDATE character_names SET first_ro=(SELECT min(x.first_ro) FROM character_names x WHERE x.char_id=character_names.char_id '
+                    'AND x.name=character_names.name) WHERE char_id=?', (keep,))
     con.execute(f'DELETE FROM {kn} WHERE {kc}=? AND rowid NOT IN (SELECT min(rowid) FROM {kn} WHERE {kc}=? GROUP BY name)', (keep, keep))
     con.execute('DELETE FROM appearance_parts WHERE ref_id=? AND rowid NOT IN (SELECT min(rowid) FROM appearance_parts '
                 'WHERE ref_id=? GROUP BY ro, text, aspect)', (keep, keep))
@@ -315,6 +345,17 @@ def main():
                 con.execute(f'UPDATE {t} SET gender=? WHERE id=?', (g, i))
         for i in spec.get('not_char', {}):            # không phải nhân vật (vd người dịch): gỡ khỏi danh sách web
             con.execute('DELETE FROM web_char WHERE id=?', (i,))
+        for i, b, r, d in spec.get('profiles', []):   # mô tả kể trước chuyện xảy ra sau: lùi mốc hiện, viết lại lời
+            con.execute('UPDATE character_profiles SET ro=?, description=? WHERE char_id=? AND batch=?', (r, d, i, b))
+        for i, r, a, old, new in spec.get('states', []):  # sửa giá trị trạng thái
+            con.execute('UPDATE state_changes SET new_value=? WHERE entity_id=? AND ro=? AND attribute=? AND new_value=?', (new, i, r, a, old))
+        con.execute("DELETE FROM state_changes WHERE batch='tay'")
+        for x in spec.get('states_add', []):
+            con.execute("INSERT INTO state_changes(batch, entity, entity_type, entity_id, attribute, new_value, seq, ro, quote, kind, value_id) "
+                        "SELECT 'tay', name, 'character', id, ?, ?, ?, ?, ?, 'explicit', ? FROM characters WHERE id=?",
+                        (x['attribute'], x['value'], x['seq'], ro[x['seq']], x['quote'], x.get('value_id'), x['id']))
+        print('quan hệ thêm tay:', add_relations(con, spec.get('relations_add', []), ro),
+              '| ngoại hình chốt tay:', fix_looks(con, spec.get('looks', [])))
         print('đang ẩn:', con.execute("SELECT count(*) FROM entities WHERE flags LIKE '%hidden%'").fetchone()[0])
     for x in spec[cmd] if cmd != 'hidden' else []:
         print(x['code'], split(con, x, ro) if cmd == 'split' else strip(con, x, ro) if cmd == 'strip' else merge(con, x, ro, None))
