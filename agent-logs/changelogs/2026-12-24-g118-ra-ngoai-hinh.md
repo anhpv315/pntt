@@ -51,7 +51,7 @@ Kiểm từng mệnh đề ngoại hình (`appearance_parts`, 5.373 mệnh đề
 ## Gắn hình lên web
 - Mỗi người 1 file SVG riêng, tải lười ở danh sách, thay vì nhúng vào trang.
 - Mốc hiện hình tính theo câu tả: trải ≤ 10 chương lấy chương cuối, dài hơn lấy chương đầu; hình dùng chi tiết lộ muộn (chân thân, hoá hình) thì đặt tay trong `MOC` của `tools/xuat_hinh.py`.
-- Hình luôn đặt trên nền giấy sáng ở cả hai theme vì viền vẽ màu sẫm.
+- Nền hình gần trong suốt (user chọn, thay nền giấy sáng); mỗi SVG có sẵn viền sáng mảnh ôm quanh người (`HAO` trong `tools/xuat_hinh.py`) để dùng được trên nền đen lẫn trắng.
 - Đã deploy prod 2026-12-24 (code + DB); trả lại bản trước: `deploy/deploy.sh --rollback`.
 
 ## Hình bóng chung

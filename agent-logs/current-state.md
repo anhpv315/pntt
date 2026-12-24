@@ -6,7 +6,7 @@ updated: 2026-12-24
 branch: web-wiki
 task: Hình bóng chung cho nhân vật chưa có hình trên web
 state: BLOCKED
-stopped_at: Đã gắn bóng cho 332 người, kiểm ở máy đạt; chưa deploy
+stopped_at: Đã gắn bóng cho 332 người, đổi nền hình gần trong suốt + viền sáng; kiểm ở máy đạt; chưa deploy
 next: deploy/deploy.sh --no-db; rồi G-121 (sửa DB, vẽ người có câu tả), G-120
 blocker: user xác nhận deploy
 changelog: agent-logs/changelogs/2026-12-24-g118-ra-ngoai-hinh.md

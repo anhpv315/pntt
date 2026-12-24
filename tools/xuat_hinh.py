@@ -50,6 +50,12 @@ KHONG_BONG = {f'c{i:05d}' for i in (
     98, 211, 227, 280, 293, 538, 569, 583, 1830, 1831, 1838, 1843, 1959, 2126, 2127, 2252, 2258, 2276, 2489, 2625, 2682, 2684, 2707, 2709,
     3062, 3465, 3466, 3469, 3558, 92, 182, 221, 225, 379, 2342, 2901, 3249, 3344, 3596, 621, 626, 1763, 3516, 2923)}
 
+# viền sáng mảnh ôm quanh người: hình đặt được trên cả nền đen lẫn nền trắng
+HAO = ('<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-204" y="-514" width="408" height="554" color-interpolation-filters="sRGB">'
+       '<feMorphology in="SourceAlpha" operator="dilate" radius="7"/><feGaussianBlur stdDeviation="1" result="b"/>'
+       '<feFlood flood-color="#F1ECE0" flood-opacity=".95"/><feComposite in2="b" operator="in" result="h"/>'
+       '<feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>')
+
 
 def khoa(s, ngoac=True):
     s = unicodedata.normalize('NFD', s.lower())
@@ -124,8 +130,8 @@ def main():
             continue
         id_ten[cid] = c.ten
         hinh[cid] = max(moc, first[cid] or 0)
-        svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554"><ellipse rx="{112 * c.vai[0]:g}" ry="14" '
-                                  f'fill="#2A2E33" opacity=".16"/><g transform="scale({c.co})">{v.A(c)}</g></svg>')
+        svg[cid] = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}<ellipse rx="{112 * c.vai[0]:g}" ry="14" '
+                                  f'fill="#808080" opacity=".28"/><g filter="url(#hao)"><g transform="scale({c.co})">{v.A(c)}</g></g></svg>')
     loi += [f'MOC thừa: {t}' for t in MOC if t not in dung]
     if loi:
         sys.exit('\n'.join(loi))
@@ -146,7 +152,7 @@ def main():
             continue
         bongs[i] = {'nam': 'nam', 'nữ': 'nu'}.get((gt or '').strip().lower(), 'trum')
     for d in bong.DANG:
-        s = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{bong.DEFS}{bong.bong(d)}</svg>')
+        s = net_theo_ti_le(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-204 -514 408 554">{HAO}{bong.DEFS}<g filter="url(#hao)">{bong.bong(d)}</g></svg>')
         f = OUT / f'bong-{d}.svg'
         if not f.exists() or f.read_text(encoding='utf8') != s:
             f.write_text(s, encoding='utf8')

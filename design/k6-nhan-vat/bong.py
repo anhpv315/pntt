@@ -6,7 +6,7 @@ import pathlib
 import ve_nhan_vat as v
 import luot_lon as L
 
-MUC = '#30343C'  # màu mực
+MUC = '#6E7480'  # màu mực: xám trung tính, đọc được trên cả nền đen và trắng
 DEFS = ('<defs><filter id="khoi" x="-25%" y="-20%" width="150%" height="140%">'
         f'<feFlood flood-color="{MUC}" result="f"/><feComposite in="f" in2="SourceAlpha" operator="in" result="s"/>'
         '<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="n"/>'
@@ -25,8 +25,8 @@ DANG = {'nam': _nam, 'nu': _nu, 'trum': _trum}
 def bong(dang):
     c = DANG[dang]
     a, b = v.x_hong(-95), v.x_hong(-70)
-    dai = v.p(f'M{-a},-95 Q0,-86 {a},-95 L{b},-70 Q0,-61 {-b},-70Z', '#4A4F58', '')  # dải đai nhạt hơn bóng
-    la = dai + v.la_ky(a, b, -95, -70).replace(f'stroke="{v.LINE}"', 'stroke="#9AA0AA"')
+    dai = v.p(f'M{-a},-95 Q0,-86 {a},-95 L{b},-70 Q0,-61 {-b},-70Z', '#565B66', '')  # dải đai nhạt hơn bóng
+    la = dai + v.la_ky(a, b, -95, -70).replace(f'stroke="{v.LINE}"', 'stroke="#D5D9E0"')
     khoi = ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#5A606A" opacity=".35" filter="url(#mo)"/>'
                    for x, y, rx, ry in ((-70, -4, 60, 16), (60, -8, 70, 18), (0, 4, 90, 14)))
     return khoi + f'<g mask="url(#nhat)"><g filter="url(#khoi)">{v.A(c)}</g>{la}</g>'
