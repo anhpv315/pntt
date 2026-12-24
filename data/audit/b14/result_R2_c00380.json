@@ -1,0 +1,71 @@
+{
+ "id": "c00380",
+ "items": [
+  {
+   "type": "xuat_than",
+   "pre": true,
+   "at": null,
+   "reveal": 229,
+   "title": "Thiếu giáo chủ Thiên Trúc giáo",
+   "desc": "Con trai độc nhất của giáo chủ đời trước; cha bị Kim Nam Thiên ám toán, hắn giả chết trốn sang Việt quốc.",
+   "place": "Thiên Trúc giáo",
+   "quote": "ta thân là thiếu giáo chủ",
+   "conf": "high"
+  },
+  {
+   "type": "canh_gioi",
+   "pre": true,
+   "at": null,
+   "reveal": 229,
+   "title": "Trúc Cơ thành công",
+   "desc": "Trúc Cơ hơn trăm năm trước khi mới ngoài hai mươi, từ đó tu Đại Diễn quyết.",
+   "place": "",
+   "quote": "Trúc Cơ thành công là sự việc hơn trăm năm về trước",
+   "conf": "high"
+  },
+  {
+   "type": "the_luc",
+   "pre": false,
+   "at": 147,
+   "reveal": 147,
+   "title": "Ẩn mình ở Hoàng Phong cốc",
+   "desc": "Lâm sư đệ áo xám ở khu nhà đá, ngày ngày điêu khắc gỗ, giao đồ cho đệ tử mới.",
+   "place": "Hoàng Phong cốc",
+   "quote": "một lão giả áo xám nhàu nát đang ngồi.",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 227,
+   "reveal": 227,
+   "title": "Lộ mặt trước Hoàng Long, trúng cổ độc",
+   "desc": "Cởi khăn trùm nhận sư đệ cũ để mưu nửa sau Đại Diễn quyết, bị Hoàng Long hạ Hắc Ti Cổ.",
+   "place": "",
+   "quote": "Đó có lẽ là Hắc Ti Cổ mà sư đệ phải ngàn cay vạn đắng mới cầu được",
+   "conf": "high"
+  },
+  {
+   "type": "su_kien",
+   "pre": false,
+   "at": 228,
+   "reveal": 228,
+   "title": "Chết vì độc, nguyên thần toan đoạt xá",
+   "desc": "Thân xác tuyệt khí bên trận pháp của Hàn Lập; nguyên thần đoạt xá thất bại và bị bắt.",
+   "place": "",
+   "quote": "Lâm sư huynh lúc này thần tình đen kịt, thất khiếu đổ máu, sớm đã tuyệt khí.",
+   "conf": "high"
+  },
+  {
+   "type": "ket_cuc",
+   "pre": false,
+   "at": 229,
+   "reveal": 229,
+   "title": "Nguyên thần bị Hàn Lập bóp nát",
+   "desc": "Sau khi khai về Đại Diễn quyết, nguyên thần bị Hàn Lập tiêu diệt.",
+   "place": "",
+   "quote": "hoàn toàn biến mất khỏi thế gian.",
+   "conf": "high"
+  }
+ ]
+}

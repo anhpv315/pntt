@@ -443,11 +443,16 @@ def F(c):
         + collar(c, 34, -134, 62) + p('M-94,-60 Q0,-46 94,-60 L95,-42 Q0,-28 -95,-42Z', c.dai)
         + both(arm) + el(0, -78, 32, 15, c.da) + pouch(c, 58, -42, .8) + co_long(c, -122, 74))
 
+def nhan(ten):  # phần trong ngoặc xuống dòng hai, chữ co theo độ dài để không đè ô bên
+    a, _, b = ten.partition(' (')
+    co = lambda s, m: min(m, 640 / max(len(s), 1))
+    return (f'<text y="60" font-size="{co(a, 26):.3g}" font-weight="700" fill="#2A2E33">{a}</text>'
+            + (f'<text y="84" font-size="{co(b, 19):.3g}" fill="#5C5F5E">({b}</text>' if b else ''))
 def bang(ds, cot=4, W=380, H=620):  # bảng khung A
     o = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W*cot} {H*-(-len(ds)//cot)}" font-family="Noto Sans, Arial, sans-serif" text-anchor="middle"><rect width="100%" height="100%" fill="#F3EFE4"/>'
     for i, c in enumerate(ds):
         o += (f'<g transform="translate({W*(i%cot) + W/2},{H*(i//cot) + 520})"><ellipse rx="{112*c.vai[0]}" ry="14" fill="#D8D1BF"/><g transform="scale({c.co})">{A(c)}</g>'
-              f'<text y="62" font-size="26" font-weight="700" fill="#2A2E33">{c.ten}</text></g>')
+              f'{nhan(c.ten)}</g>')
     return o + '</svg>'
 
 if __name__ == '__main__':

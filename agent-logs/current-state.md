@@ -5,25 +5,28 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
-state: IN_PROGRESS
-stopped_at: Lượt 1: 8 subagent đang rà 227 nhân vật generic (kq_g123_1..8.json); bản lưu DB data/pntt.db.bak-g123b
-next: Lượt 2: 4 subagent rà vat_1..4.json (156 mục gaps); áp phần chắc vào curate/DB; dòng đời + hình trang mới; Báo Lân thú; kiểm web; hỏi deploy
-blocker: -
+state: BLOCKED
+stopped_at: Xong lượt 2 ở máy: gộp 96 id, mở 82 trang, 314 mốc đời, 107 hình mới, Báo Lân thú dạng thú; web kiểm đạt; chưa deploy, chưa push
+next: User xem bảng 35-40, chốt cho-chot.md (G-124) và đồng ý deploy
+blocker: chờ user duyệt deploy
 changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — Kế hoạch dọn phần còn dở (user duyệt chạy bằng subagent)
+### ✅ 2026-12-24 — Dọn phần còn dở bằng subagent (chờ deploy)
+- Kết quả: 1.079 trang nhân vật, 10.718 mốc đời, 733 hình. Kiểm web ở máy: mọi trang 200, 284 link cũ chuyển hướng đúng, 82 trang mới không lộ mốc về sau
+- Bản lưu DB: bak-g123b (trước lượt gộp), bak-g123c (trước khi nạp dòng đời)
+- 36 cặp hình cũ giống nhau nhất đã soi, không sửa vì bảng đã duyệt
 - Hướng dẫn + dữ liệu: data/audit/ra-soat/ (huong-dan.md, g123_1..8, vat_1..4); kết quả kq_*.json cùng thư mục
 - Chỉ áp conf high/med đã kiểm quote; ca mơ hồ gom lại cho user chốt; deploy hỏi user trước
 - User duyệt 8 hình theo phim; râu Lý Hóa Nguyên vẽ lại (rau_kieu quai_ngan)
 
-### 🚧 2026-12-24 — Vẽ 8 hình theo ảnh phim và lời user (chờ duyệt)
+### ✅ 2026-12-24 — Vẽ 8 hình theo ảnh phim và lời user
 - Bảng xem: design/k6-nhan-vat/theo-phim.png; khai báo ở cuối bang_them.py; đã chạy xuat_hinh.py (627 hình), chưa deploy
 - Thiên Hận theo phim (truyện ch. 738: đầu trọc); Mai Ngưng áo lục theo phim (truyện: áo vàng); Vân Lộ thêm dấu đỏ dọc giữa trán, đổi sang rẽ ngôi giữa
 - Thiên Khuê Lang Vương tự thiết kế, hiện từ mốc 1026 (MOC trong xuat_hinh.py); truyện không tả hình dạng
 - User chốt: 5 người còn lại của nhóm 7 giữ nguyên hoặc để bóng
 
-### 🚧 2026-12-24 — G-123: nhân vật bị ẩn nhầm vì cờ generic
+### ✅ 2026-12-24 — G-123: nhân vật bị ẩn nhầm vì cờ generic
 - Trọng thần sư: 6 id (thêm c01419, seq 739), đã đối chiếu chương gốc, cùng một người. Còn được nhắc ở seq 827 (chém một đầu Cổ ma) và 862
 - Hồ sơ c00199 ở seq 747 ghi 'cường giả phe Thiên Nam' là SAI: chương gốc cho thấy ông về phe Mộ Lan; sửa qua mục `profiles` của curate.json
 - c01513 (824) gom chung nhiều thần sư/thượng sư, không gộp nguyên vào c00199

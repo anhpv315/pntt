@@ -123,7 +123,9 @@ Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyệ
 - Huyền Cốt (đợt 2, vẽ sớm): thân thiếu niên (ch. 420, 432), mái lệch, áo lam, lửa xanh lam (theo phim).
 - Hết nhóm từ 7 lô trở lên, trừ 7 người thiếu tả ở mục "Cần ảnh phim". Người dưới 7 lô: đã vẽ 50 người ở bảng 7–9, số còn lại chưa lên kế hoạch.
 
-- [ ] Báo Lân thú: vẽ lại theo dạng thú (user chốt 2026-12-24); bản thể thú vàng, hai sừng xanh biếc. Hiện đang là nữ đồng.
+- [x] Báo Lân thú: đã vẽ dạng thú 2026-12-24 (`bao-lan-thu.png`, chờ user xem): báo vàng ngồi, hai sừng xanh biếc, đồng tử bạc (ch. 1389).
+- [x] Lượt 6 (bảng 35–40): 107 người mới mở trang ở G-123, chờ user xem. Bỏ 2 người truyện không tả: Thiên Phù chân nhân, Thiên Bảo Thượng Nhân.
+- [ ] Râu mảng đặc `quai` (user chê ở Lý Hóa Nguyên) còn 15 người ở các bảng đã duyệt; hỏi user có đổi sang `quai_ngan` không.
 
 ## Phiên bản khác của một nhân vật
 - [x] Hàn Lập, "Hàn trưởng lão Lạc Vân Tông" (`han_lap_lvt.py`, user chốt 2026-12-24 theo hai ảnh phim): hình hiển thị của Hàn Lập trên web, thay bản khung A. Bản gốc vẫn giữ trong `khung-a.svg`.

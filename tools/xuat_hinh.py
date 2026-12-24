@@ -33,7 +33,8 @@ ID = {('Bạch Quả', 19): 'c03645', ('Trần Xảo Thiến', 6): 'c00112', ('T
       ('Tú tiên sư', 23): 'c01538', ('Phú lão', 16): 'c00469', ('Phù lão', 20): 'c00507',
       ('Tiểu Hắc (tiệm luyện khí)', 14): 'c03636', ('Tư chưởng quỹ (Khung Vũ Cát)', 11): 'c03642',
       ('Chu Nho', 7): 'c00185', ('Chu Nho (Địa Uyên)', 32): 'c02338', ('Huyết Anh', 19): 'c00552', ('Huyết Ảnh', 33): 'c03489',
-      ('Phù lão (Vân thành)', 32): 'c03650', ('Bạch Anh', 33): 'c03071', ('Âu Dương', 11): 'c00194'}
+      ('Phù lão (Vân thành)', 32): 'c03650', ('Bạch Anh', 33): 'c03071', ('Âu Dương', 11): 'c00194',
+      ('Triệu lão', 11): 'c00295', ('Yên Vũ', 40): 'c03508'}
 MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, 'Hướng Chi Lễ': 188, 'Đổng Huyên Nhi': 244,
        'Lăng Khiếu Phong': 1114, 'Ô Sửu': 399, 'Tử Linh': 402, 'Lăng Ngọc Linh': 1088, 'Hứa Vân': 540, 'Diệu Hạc': 546,
        'Phong Hi': 1197, 'Ngân Nguyệt': 619, 'Nam Lũng Hầu': 775, 'Mộc Linh Anh': 1143, 'Vân Lộ lão ma': 744,
@@ -45,7 +46,19 @@ MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, '
        'Niết Bàn': 2176, 'Lục Dực': 2316, 'Nguyên Yểm': 2023, 'Bích Ảnh': 2270, 'Điền Phi Nhi': 2270,
        'Hoa Thiên Kỳ': 977, 'Ngân Sí Dạ Xoa': 979, 'Lệnh Hồ lão tổ': 703, 'Liệt hỏa lão quái': 1131,
        'Tống sư điệt': 1130, 'Hợp Hoan lão ma': 839, 'Phong Tà': 2043, 'Minh Tôn': 2335, 'Mai Ngưng': 723,
-       'Thiên Khuê Lang Vương': 1026, 'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144}
+       'Thiên Khuê Lang Vương': 1026, 'Oa oa': 1690, 'Hải Đại Thiếu': 1712, 'Thiên Thu thánh nữ': 1767, 'Diệp Tính': 144, 'Độc Giao': 530,
+       # truyện không tả hình dáng: hiện từ lần xuất hiện đầu
+       'Mã phó môn chủ (Thất Huyền môn)': 5,
+       'Tiễn trưởng lão (Thất Huyền môn)': 68,
+       'Phu nhân của Lý Hóa Nguyên (sư nương Hàn Lập)': 235,
+       'Phong sư huynh (Hoàng Phong cốc)': 245,
+       'Vương sư huynh (Lạc Vân Tông, nhóm bắt Tuyết Vân Hồ)': 590,
+       'Lão giả họ Mã (trưởng lão Hạo Nhiên Tông)': 718,
+       'Chung trưởng lão (Quỷ Linh Môn)': 774,
+       'Trưởng lão Diệp gia (ngọc xích trắng)': 975,
+       'Lục Dư Nhân (Mặc Lục tộc)': 1497,
+       'Nanh huynh (Giác Xi tộc)': 1499,
+       'Phụng tông chủ': 2279}
 
 # không phải một người có dáng người: nhóm, gia tộc / thú, yêu vương, chân linh / pháp tướng, khí linh, Nguyên Anh / dáng nửa thú / ghi chú người dịch
 KHONG_BONG = {f'c{i:05d}' for i in (
