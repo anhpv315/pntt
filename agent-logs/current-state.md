@@ -5,14 +5,14 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: G-123: mở trang cho nhân vật có danh xưng riêng bị gắn nhầm cờ generic
-state: BLOCKED
-stopped_at: Xong lượt 2 ở máy: gộp 96 id, mở 82 trang, 314 mốc đời, 107 hình mới, Báo Lân thú dạng thú; web kiểm đạt; chưa deploy, chưa push
-next: User xem bảng 35-40, chốt cho-chot.md (G-124) và đồng ý deploy
-blocker: chờ user duyệt deploy
+state: DONE
+stopped_at: Đã deploy: gộp 96 id, mở 82 trang, 107 hình mới, Báo Lân thú dạng thú; web thật kiểm đạt
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-g123-generic.md
 <!-- STATUS:END -->
 
-### ✅ 2026-12-24 — Dọn phần còn dở bằng subagent (chờ deploy)
+### ✅ 2026-12-24 — Dọn phần còn dở bằng subagent (đã deploy 2026-12-24)
 - Kết quả: 1.079 trang nhân vật, 10.718 mốc đời, 733 hình. Kiểm web ở máy: mọi trang 200, 284 link cũ chuyển hướng đúng, 82 trang mới không lộ mốc về sau
 - Bản lưu DB: bak-g123b (trước lượt gộp), bak-g123c (trước khi nạp dòng đời)
 - 36 cặp hình cũ giống nhau nhất đã soi, không sửa vì bảng đã duyệt
