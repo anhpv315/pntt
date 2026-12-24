@@ -383,6 +383,9 @@ def merge(con, m, ro, red):
         con.execute(f'UPDATE {kt} SET name=? WHERE id=?', (m['name'], keep))
         if is_char(keep):
             con.execute('UPDATE web_char SET name=? WHERE id=?', (m['name'], keep))
+            if m.get('tim'):  # tên mới do user đặt, chưa có trong truyện: thêm vào tên gọi để tìm kiếm ra
+                con.execute("INSERT INTO character_names SELECT id, name, ?, 'name', first_ro FROM characters WHERE id=? "
+                            'AND NOT EXISTS (SELECT 1 FROM character_names x WHERE x.char_id=characters.id AND x.name=characters.name)', (m['name'].lower(), keep))
     n = con.execute('SELECT count(*) FROM life_events WHERE subj_id=?', (keep,)).fetchone()[0]
     return f"{keep} <- {','.join(olds)} | dòng đời {'+'.join(str(len(by[i])) for i in ids)} -> {n}"
 

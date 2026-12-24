@@ -110,7 +110,8 @@ Vẽ 350 người, bỏ 18 (trùng người đã vẽ, nhóm không tách đư�
 - Người không có câu tả: dùng hình bóng chung (user chốt 2026-12-24; ba dáng nam, nữ, trùm áo trong `bong.py`), xuất ra web bằng `tools/xuat_hinh.py`.
 
 ## Cần ảnh phim
-- [x] **Không vẽ, giữ nguyên hoặc để bóng (user chốt 2026-12-24):** Dư Tử Đồng, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma, Ma Anh.
+- [x] **Không vẽ, giữ nguyên hoặc để bóng (user chốt 2026-12-24):** Dư Tử Đồng, Thiên Diệu Linh Hoàng, Thiên ngoại Ma quân, Thiết Sí ma.
+- [x] **Đệ nhị Nguyên Anh Hàn Lập** (c00225, trước gọi Ma Anh; user đổi ý 2026-12-24): bản sao Hàn Lập, áo vải giản dị, `de_nhi_nguyen_anh.py`.
 - [x] **Vẽ 2026-12-24 (theo-phim.png):** theo ảnh phim: Thiên Hận lão quái (truyện ch. 738 tả đầu trọc, user chốt theo phim), Mai Ngưng (áo lục thay áo vàng của truyện), Yến Như Yên, Văn Tư Nguyệt (áo tím), Lý Hóa Nguyên; theo lời user: Trần Xảo Thiến (đồng phục trắng vàng Hoàng Phong cốc); tự thiết kế: Thiên Khuê Lang Vương.
 - [ ] **Đã vẽ nhưng thiếu điểm nhấn từ truyện:** Tống sư điệt, Điền Cầm Nhi, Mặc Ngọc Châu, Mặc Thải Hoàn, Phượng Băng, Hồng Phất, Lung Mộng, Lữ Lạc, Tống Mông, Vương Thiên Cổ, Hợp Hoan lão ma; lượt 50: Nghiêm thị, Trương Tụ Nhi, Hoa Tây tiên tử, Triệu Vô Quy, Vô Cấu lão tổ, Đồng Nha.
 Người quá ít thông tin hoặc không có điểm nhấn lấy từ truyện; hỏi user có ảnh chụp từ hoạt hình không.

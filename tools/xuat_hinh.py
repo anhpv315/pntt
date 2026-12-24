@@ -24,6 +24,7 @@ K6 = ROOT / 'design/k6-nhan-vat'
 OUT = ROOT / 'web/static/nhanvat'
 sys.path.insert(0, str(K6))
 import bong  # noqa: E402
+import de_nhi_nguyen_anh  # noqa: E402
 import han_lap_lvt  # noqa: E402
 import luot_lon  # noqa: E402
 import ve_nhan_vat as v  # noqa: E402
@@ -38,7 +39,7 @@ ID = {('Bạch Quả', 19): 'c03645', ('Trần Xảo Thiến', 6): 'c00112', ('T
       ('Triệu lão', 11): 'c00295', ('Yên Vũ', 40): 'c03508'}
 MOC = {'Mặc Thải Hoàn': 247, 'Khúc Hồn': 78, 'Chung Linh Đạo': 216, 'Hướng Chi Lễ': 188, 'Đổng Huyên Nhi': 244,
        'Lăng Khiếu Phong': 1114, 'Ô Sửu': 399, 'Tử Linh': 402, 'Lăng Ngọc Linh': 1088, 'Hứa Vân': 540, 'Diệu Hạc': 546,
-       'Phong Hi': 1197, 'Ngân Nguyệt': 619, 'Nam Lũng Hầu': 775, 'Mộc Linh Anh': 1143, 'Vân Lộ lão ma': 744,
+       'Phong Hi': 1197, 'Ngân Nguyệt': 619, 'Nam Lũng Hầu': 775, 'Mộc Linh Anh': 1143, 'Đệ nhị Nguyên Anh Hàn Lập': 1199, 'Vân Lộ lão ma': 744,
        'Kim lão quái': 1131, 'Nguyên Sát': 1886, 'Hàn Ly': 1058, 'Băng Phượng': 1207, 'Băng Phách': 2294,
        'Ôn Thanh': 1114, 'Điền Cầm Nhi': 1124, 'Phách Hoàng': 1733, 'Đại Nhi': 1746, 'Hắc Phượng Yêu Vương': 1732,
        'Thanh Nguyên Tử': 1789, 'Lục Túc': 1425, 'Mộc Thanh': 1442, 'Cửu Dạ': 1572, 'Huyết Quang': 1884,
@@ -125,7 +126,7 @@ def main():
     for i, ro, kind in db.execute('SELECT ref_id, ro, kind FROM appearance_parts'):
         parts.setdefault(i, []).append((kind == 'temp', ro))
 
-    nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds]
+    nguoi = [(c, 0) for c in v.NV] + [(c, k) for k, (_, ds) in sorted(luot_lon.BANG.items()) for c in ds] + [(de_nhi_nguyen_anh.DNNA, 0)]
     hinh, svg, loi, id_ten, hinh_id = {}, {}, [], {}, {}
     dung = set()
     for c, bang in nguoi:
