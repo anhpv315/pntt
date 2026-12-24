@@ -365,7 +365,97 @@ def phi_hong():
     return K.ca(K.M('#E8689A', '#FDE6F0', '#A02E66', mat='#7FE8C8')) + cb
 
 
-LO = {'4': [('Song vĩ nhân diện hạt', hat), ('Cự Tích Dịch', tich_dich), ('cự giải', cu_giai), ('Bọ ngựa', bo_ngua_), ('Thiết Hỏa Kiến', thiet_hoa), ('Tam Sắc Phệ Kim Trùng', tam_sac), ('Hắc Huyết Nghĩ', hac_nghi), ('ma phong', ma_phong), ('đàn ong đỏ', ong_do), ('cự linh hoa', linh_hoa), ('Phi Hồng Ngư', phi_hong)],
+# ---------- lô 5: dáng người, khôi lỗi, quỷ thi (khung vượn đứng làm dáng người tạm, ghi G-130) ----------
+V4 = {'#53565F': '#53565F', '#B3A299': '#B3A299'}
+
+
+def vuon4(thân, mat_, da, tren='', duoi='', k=1):
+    return khung('04', {'#53565F': thân, '#B3A299': da, '#CDBDB3': da, '#7FD26A': mat_}, tren, duoi, k)()
+
+
+def giap_nguc(c='#8A94A2'):
+    return p('M-42-170C-30-180 30-180 42-170L38-110C20-100-20-100-38-110Z', c, 3.4) + n_('M0-176V-106', 3, '#4A5360')
+
+
+def thi_lang():
+    """949: sói lông xanh biến dị cao ba trượng, phun thi hỏa xanh."""
+    return khung('01', {'#F0B72F': '#4C8A6A', '#B9822A': '#2A4A3A', '#FFE08A': '#8EC8A8', '#D3DBE6': '#7FFFB0'}, lua(150, -240, 1, '#3EE8A0', '#C8FFE8') + lua(-70, -216, .8, '#3EE8A0', '#C8FFE8'))()
+
+
+def khoi_loi_vien():
+    """440: mười con khỉ lớn khôi lỗi; thân gỗ, ốc kim loại."""
+    oc = ''.join(e(x, y, 5, 5, '#B9B4A6', 2.4) for x, y in ((-44, -100), (44, -100), (-30, -230), (30, -230)))
+    return vuon4('#8A5A32', '#E8403A', '#C99A62', oc)
+
+
+def khoi_loi_thu():
+    """308: cơ quan thú Hàn Lập dùng; thân gỗ kim, mắt đỏ."""
+    oc = ''.join(e(x, y, 5, 5, '#B9B4A6', 2.4) for x, y in ((-50, -120), (50, -150), (90, -90)))
+    return khung('01', {'#F0B72F': '#9A6A3A', '#B9822A': '#5E3E1E', '#FFE08A': '#B9B4A6', '#D3DBE6': '#E8403A'}, oc)()
+
+
+def dong_giap():
+    """737: thi binh luyện chế của Âm La Tông; mặt xám, giáp đồng."""
+    return vuon4('#B9824A', '#E8D24A', '#9AA79A', giap_nguc('#C9893A'))
+
+
+def huyet_khoi():
+    """1388: huyết hồng tiểu nhân mặc hồng sắc chiến giáp."""
+    return vuon4('#B02A34', '#FFE04A', '#E4504A', giap_nguc('#D8404A'))
+
+
+def yeu_thi():
+    """401: luyện thi xanh biếc mặc giáp sắt đen."""
+    return vuon4('#2A2E36', '#FF5A4A', '#3EA878', giap_nguc('#3A3E48'))
+
+
+def da_xoa():
+    """430: cương thi lông xanh có sừng, cầm bạch cốt đoản xoa, phun quỷ hỏa."""
+    xoa = n_('M110-20V-200', 7, '#EDE6D2') + p('M96-200L110-232L124-200Z', '#EDE6D2', 3) + p('M96-200C96-190 124-190 124-200', 'none', 3)
+    return vuon4('#3E7A5A', '#FF5A4A', '#7FBF9A', sung(-30, -262, 36, 8, '#EDE6D2', -12) + sung(30, -262, 36, 8, '#EDE6D2', 12) + xoa + lua(-70, -150, .7, '#3EE8A0', '#C8FFE8'))
+
+
+def xuong_no():
+    """1334: bán quỷ bán yêu, hình sói tay vượn cánh dơi đỏ tươi."""
+    return vuon4('#B02A34', '#FFE04A', '#D86A5A', '', canh(30, -190, '#C8202E', '#7A1018', .7) + canh(-30, -190, '#C8202E', '#7A1018', .7, True))
+
+
+def am_giap():
+    """1414: quỷ binh hắc giáp, da xám, đầu bao quỷ hỏa xanh."""
+    return vuon4('#23262E', '#3EE8A0', '#8A8F96', giap_nguc('#17191F') + lua(0, -256, 1.3, '#3EC8E8', '#C8F4FF') + lua(-36, -250, .8, '#3EC8E8', '#C8F4FF') + lua(36, -250, .8, '#3EC8E8', '#C8F4FF'))
+
+
+def thanh_dong():
+    """1831: đồng nhân khôi lỗi, đồng giáp khôi lỗi."""
+    return vuon4('#2F8A7A', '#E8D24A', '#5BB8A0', giap_nguc('#3EA890'))
+
+
+def thien_quy():
+    """1825: quỷ đỏ không lông như viên hầu, hai sừng đen, đuôi móc xanh, cánh tím khi xuất kích."""
+    return vuon4('#C8302E', '#FFE04A', '#E8584A', sung(-34, -262, 40, 9, '#17191F', -14) + sung(34, -262, 40, 9, '#17191F', 14), canh(30, -190, '#8A4EC8', '#4A2288', .7) + canh(-30, -190, '#8A4EC8', '#4A2288', .7, True))
+
+
+def cu_thu():
+    """1578: cự thử nhân cao mấy trượng, cầm pháp bàn."""
+    tai = e(-62, -250, 26, 28, '#B3A299', 3.4) + e(62, -250, 26, 28, '#B3A299', 3.4)
+    ban = e(100, -60, 30, 30, '#C9A24A', 3.4) + e(100, -60, 12, 12, '#8A5A18', 2.6)
+    return vuon4('#6E5A48', '#E8403A', '#C9B8A6', tai + ban)
+
+
+def cu_nhan():
+    """1231: người khổng lồ cao hơn mười trượng."""
+    return vuon4('#8A6A4A', '#2A2E33', '#E4B88E', '', '', 1.0)
+
+
+def tu_mau():
+    """1825: hài cốt hóa ma nữ trắng cao hai trượng, ma diễm đen, phun độc khí."""
+    d = ''.join(e(x, y, r, r * .8, '#2A2438', 0) for x, y, r in ((-60, -120, 20), (60, -110, 22), (0, -40, 18)))
+    return vuon4('#E8E4DA', '#6A3AA8', '#F4F2EA', '', d)
+
+
+LO = {'5': [('thi lang', thi_lang), ('khôi lỗi cự viên', khoi_loi_vien), ('khôi lỗi thú', khoi_loi_thu), ('đồng giáp luyện thi', dong_giap), ('huyết khôi lỗi', huyet_khoi), ('Yêu thi (Cực Âm)', yeu_thi), ('Quỷ Dạ Xoa', da_xoa), ('Xương Nô', xuong_no),
+            ('Âm giáp huyền quỷ', am_giap), ('Thanh Đồng khôi lỗi', thanh_dong), ('Thiên Quỷ', thien_quy), ('Cự thử', cu_thu), ('Thượng Cổ Cự Nhân', cu_nhan), ('Tử Mẫu Chân Ma', tu_mau)],
+      '4': [('Song vĩ nhân diện hạt', hat), ('Cự Tích Dịch', tich_dich), ('cự giải', cu_giai), ('Bọ ngựa', bo_ngua_), ('Thiết Hỏa Kiến', thiet_hoa), ('Tam Sắc Phệ Kim Trùng', tam_sac), ('Hắc Huyết Nghĩ', hac_nghi), ('ma phong', ma_phong), ('đàn ong đỏ', ong_do), ('cự linh hoa', linh_hoa), ('Phi Hồng Ngư', phi_hong)],
       '3': [('hỏa mãng', hoa_mang), ('Ngân giáp giác mãng', ngan_giap), ('Huyết Tuyến Giao', huyet_tuyen), ('Hàn Giao', han_giao), ('Địa Giao', dia_giao), ('phi xà lam sắc', phi_xa), ('Giao Long trắng', giao_long_trang),
             ('Ly Quy', ly_quy), ('Tham Linh', tham_linh), ('Thạch Nguyên Quy', thach_nguyen), ('Huyền Vũ', huyen_vu), ('cự quy Linh giới', cu_quy), ('cự quy khôi lỗi', quy_khoi_loi), ('Hỏa Thiềm cổ thú', thiem_co)],
       '2': [('Song thủ vụ', song_thu_vu), ('Thanh Cức Điểu', thanh_cuc), ('Lôi Bằng điểu', loi_bang), ('thiên lý ly', ly), ('Hạo Dương Điểu', hao_duong), ('viên thứu', vien_thuu), ('Ô phượng', o_phung), ('Báo Cầm Thú', bao_cam), ('quái điểu hai đầu', hai_dau), ('Cửu Đầu Điểu', cuu_dau), ('Song đầu ưng', song_ung), ('Nhân diện thứu', nhan_dien), ('Ma Yên Điểu', ma_yen), ('Bạch hạc', bach_hac)],
