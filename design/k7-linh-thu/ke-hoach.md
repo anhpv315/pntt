@@ -4,8 +4,8 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 
 - [x] B1. Lập danh sách từ 2 lô, phân đợt và dáng khung
 - [x] B2. Vẽ thử 8 con: `bang-mau.png`, sinh từ `linh_thu.py` (Báo Lân Thú ở `bao_lan_b.py`, Mặc Giao ở `ve_lua_chon.py`). User cho sang B3 ngày 2026-12-24
-- [ ] B3. Khung thân theo dáng: `khung.png`, sinh từ `khung.py`, 25 dáng (17 dáng mới có dấu *), mỗi khung mới nhận bảng màu. ⏸ chờ user duyệt
-- [ ] B4. Nối hình lên trang linh thú trên web, có mốc hiện hình chống lộ truyện
+- [x] B3. Khung thân theo dáng: `khung.png`, sinh từ `khung.py`, 25 dáng (17 dáng mới có dấu *), mỗi khung mới nhận bảng màu. User chốt 2026-12-24 (nét 4, thêm viền trắng khi xuất)
+- [x] B4. Hình lên trang linh thú và thẻ danh sách, có mốc chống lộ truyện: thêm con vào `HINH` trong `tools/xuat_linh_thu.py` rồi chạy (`.venv/bin/python -B`). Chưa deploy
 - [ ] B5. Đợt 1 (từ 3 lô): vẽ, soi, user duyệt, deploy
 - [ ] B6. Đợt 2 (2 lô): như B5
 - [ ] B7. Đợt 3 (khôi lỗi, quỷ/thi từ 2 lô): như B5

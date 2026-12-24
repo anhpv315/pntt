@@ -1,8 +1,9 @@
 {% extends 'base.html' %}
-{% from '_m.html' import ch, ref, rel_groups, back, look_row, cls_tags, tf_block, life_block, tabbar %}
+{% from '_m.html' import ch, ref, rel_groups, back, look_row, cls_tags, tf_block, life_block, tabbar, khung_hinh %}
 {% block title %}{{ e.name }}{% endblock %}
 {% block main %}
-<header class="ph">
+<header class="ph{% if hinh %} co-hinh{% endif %}">
+  {% if hinh %}{{ khung_hinh(hinh, 'Hình vẽ ' ~ e.name, 440, 440, 'vuong') }}{% endif %}
   <p class="kicker"><a href="/thuc-the?loai={{ e.etype }}">{{ etype }}</a>{% if e.type %} · {{ e.type }}{% endif %} · xuất hiện từ {{ ch(first_goc) }}</p>
   {% if chain %}<p class="path">{% for c in chain %}<a href="{{ c.url }}">{{ c.name }}</a> › {% endfor %}</p>{% endif %}
   <div class="titlerow">{{ back('/thuc-the?loai=' ~ e.etype, 'danh sách ' ~ etype|lower) }}<h1>{{ e.name }}</h1></div>

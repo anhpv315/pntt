@@ -223,6 +223,8 @@ body:has(.progress-dlg[data-auto][open]) :is(.page,.foot){filter:blur(18px);poin
 /* Khung hình nhân vật: nền động riêng từng theme. Thanh Trúc = quầng ngọc, sương, lá trúc rơi; Huyết Ma = lửa huyết, tàn lửa bay lên.
    Chỉ chạy transform/opacity; thẻ danh sách không có nền động vì mỗi trang có nhiều thẻ. */
 .khung{position:relative;overflow:hidden;border-radius:12px;isolation:isolate;background:var(--k-bg);box-shadow:0 0 0 1px var(--k-bd)}
+.ph.co-hinh>.khung.vuong{height:200px}
+@media (max-width:640px){.ph.co-hinh>.khung.vuong{height:112px}.ph.co-hinh .titlerow{flex-wrap:wrap;gap:10px}.ph.co-hinh .titlerow h1{flex:1 1 100%}}
 .khung>.hinh{position:relative;width:100%;height:100%;background:none;border-radius:0}
 .k-nen,.k-nen i{position:absolute;pointer-events:none}
 .k-nen{inset:0;z-index:-1}

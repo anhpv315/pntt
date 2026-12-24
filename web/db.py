@@ -183,7 +183,7 @@ def link_of(id_, name=None, L=None):
     return None, name or id_ or ''
 
 
-@functools.lru_cache(maxsize=2)
+@functools.lru_cache(maxsize=3)
 def _hinh(ten='hinh'):
     """hinh: {id nhân vật: read_order bắt đầu hiện hình}; bong: {id: dáng bóng}. tools/xuat_hinh.py ghi; thiếu file thì không có hình."""
     try:
@@ -200,6 +200,12 @@ def hinh(cid, L):
         return f'nhanvat/{cid}.svg'
     dang = _hinh('bong').get(cid)
     return f'nhanvat/bong-{dang}.svg' if dang else None
+
+
+def hinh_vat(eid, L):
+    """Tên file tĩnh của hình linh thú (tools/xuat_linh_thu.py) nếu dáng trong hình đã lộ ở mốc L; chưa thì None (không có hình bóng: bóng thú cũng lộ loài)."""
+    ro = _hinh('linh-thu').get(eid)
+    return f'linhthu/{eid}.svg' if ro and ro <= L else None
 
 
 def visible(id_, L):
@@ -943,7 +949,7 @@ def entities_list(L, etype='', text='', pick=(), flt=None, group='', sort='', on
     else:
         keyed = sorted(((gkey(eid, e), (eid, e)) for eid, e in rows), key=lambda x: (x[0][0], x[0][1], sk(x[1])))
     row = lambda eid, e: {'id': eid, 'name': e[0], 'etype': ETYPES.get(e[1], e[1]), 'type': nb[eid][1],
-                          'goc': m.goc(e[2]), 'cls': cls_of(eid, L) if e[1] in CLS_ETYPES else None}
+                          'goc': m.goc(e[2]), 'cls': cls_of(eid, L) if e[1] in CLS_ETYPES else None, 'hinh': hinh_vat(eid, L)}
     build = lambda r: row(*r)
     if only is not None:
         return _groups(keyed, None, build, only)
@@ -1091,7 +1097,7 @@ def entity(eid, L):
     n_owner = one("SELECT count(*) n FROM state_changes WHERE entity_id=? AND attribute='owner' AND ro<=?", eid, L)['n'] \
         if 'heirloom' in (e['flags'] or '') else 0          # chỉ vật truyền thừa (cờ heirloom) mới có nút xem chuỗi
     places, present = places_of(eid, L, e['first_ro']) if e['etype'] != 'location' else ({}, [])
-    return {'e': dict(e), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
+    return {'e': dict(e), 'hinh': hinh_vat(eid, L), 'etype': ETYPES.get(e['etype'], e['etype']), 'aliases': aliases, 'chain': chain, 'n_owner': n_owner,
             'children': children, 'extra': dict(extra), 'hist': hist, 'events': evs, 'rels': relations_of(eid, L),
             'first_goc': m.goc(e['first_ro']), 'places': places, 'present': present,
             'looks': looks(eid, L) if e['etype'] in LOOK_ETYPES else None, 'cls': cls_of(eid, L),

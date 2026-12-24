@@ -5,14 +5,14 @@ project: pntt
 updated: 2026-12-24
 branch: web-wiki
 task: Vẽ linh thú, linh trùng theo kế hoạch B1–B9
-state: BLOCKED
-stopped_at: B3: đã dựng 25 khung dáng, chờ user duyệt khung.png
-next: User duyệt khung thì làm B4: nối hình lên trang linh thú trên web
-blocker: user duyệt design/k7-linh-thu/khung.png
+state: IN_PROGRESS
+stopped_at: B4 xong: 8 con đã lên trang web tại máy, có mốc hiện hình, chưa deploy
+next: B5: vẽ đợt 1 (46 mục) trên 25 khung, đọc mô tả và chương gốc từng con
+blocker: -
 changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — Linh thú, linh trùng — B1, B2 xong, B3 chờ duyệt
+### 🚧 2026-12-24 — Linh thú, linh trùng — B1–B4 xong, tiếp B5
 - design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)
 - User chốt làm hết, lần lượt từng bước
 - B2: phong cách bản 3 (dáng tự nhiên, mảng phẳng); bảng 8 con là bang-mau.png từ linh_thu.py; user đã cho sang B3
@@ -20,8 +20,10 @@ changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 - B3: khung.py -> khung.png, 25 dáng (17 mới); màu trên khung mới chỉ là màu thử
 - Luật bỏ user chốt: hình thái phép; nhân vật đã có hình; không tả hình và tên không gợi dáng. Đã áp trong lap_ds.py (BO)
 - Đã sửa theo góp ý: khổng tước đuôi dài vắt một bên; kiến nhìn thẳng, chân đối xứng; ong và cá thân một khối liền, không ghép mảng; ong bụng bầu; cua thêm 3 gai mỗi bên mai (linh thú nên có nét dữ hơn con vật thường); răng bọ cạp và rết là lưỡi liềm cong ít, khép gần miệng; sừng rết cong quặp (đã đổi kiểu răng và sừng cho nhau); thằn lằn, cá sấu mặt thuôn, mõm dài (cute vẫn phải giữ đặc trưng loài); đầu cá sấu hạ thấp, thân chếch ra sau cho gọn khung; kiến bỏ eo, bụng nối thẳng vào ngực; khổng tước chỉ thân lượn về phía đuôi, đầu và cánh thẳng, chân gắn dưới hông; rồng bay hai chân trước vươn về phía đầu, hai chân sau duỗi về phía đuôi
-- So với hình nhân vật (so_nhan_vat.py -> so-nhan-vat.png): nét đã nâng lên 4 cho bằng nhân vật (NET trong net.py); mắt vẽ theo mô tả từng con; viền trắng chưa thêm, chờ user
-- Chờ user: duyệt nét 4, có thêm viền trắng không, chốt khung.png
+- User chốt 25 khung, nét 4 (NET trong net.py), viền trắng khi xuất; mắt vẽ theo mô tả từng con
+- B4: tools/xuat_linh_thu.py (bảng HINH: id, hàm vẽ, mốc) -> web/static/linhthu, web/linh-thu.json; db.hinh_vat; macro khung_hinh trong _m.html dùng chung với trang nhân vật. 8 con đã lên web tại máy, chưa deploy
+- Mốc phải đọc chương gốc: dữ liệu ghi sai được (G-130). Trước mốc thì không hiện gì, kể cả hình bóng
+- Chờ user: Mặc Giao lệch truyện (G-129); deploy
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184

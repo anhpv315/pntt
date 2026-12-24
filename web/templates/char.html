@@ -1,9 +1,9 @@
 {% extends 'base.html' %}
-{% from '_m.html' import ch, ref, rel_groups, pager, back, look_row, tf_block, life_block, tabbar %}
+{% from '_m.html' import ch, ref, rel_groups, pager, back, look_row, tf_block, life_block, tabbar, khung_hinh %}
 {% block title %}{{ c.name }}{% endblock %}
 {% block main %}
 <header class="ph{% if hinh %} co-hinh{% endif %}">
-  {% if hinh %}<div class="khung"><span class="k-nen" aria-hidden="true"><i class="k-sang"></i><i class="k-vong"></i><i class="k-suong"></i>{% for x, s, t, d in [(12,8,9,0),(30,6,11,3.4),(47,7,8,6.1),(63,9,12,1.7),(78,6,9.5,4.8),(90,8,10.5,7.6),(22,5,13,8.9)] %}<i class="k-hat" style="left:{{ x }}%;--s:{{ s }}px;--t:{{ t }}s;--d:-{{ d }}s"></i>{% endfor %}</span><img class="hinh" src="{{ asset(hinh) }}" alt="{{ 'Hình bóng, chưa có hình vẽ' if '/bong-' in hinh else 'Hình vẽ ' ~ c.name }}" width="408" height="554" decoding="async"></div>{% endif %}
+  {% if hinh %}{{ khung_hinh(hinh, 'Hình bóng, chưa có hình vẽ' if '/bong-' in hinh else 'Hình vẽ ' ~ c.name, 408, 554) }}{% endif %}
   <p class="kicker">Nhân vật · xuất hiện từ {{ ch(first_goc) }}</p>
   <div class="titlerow">{{ back('/nhan-vat', 'danh sách nhân vật') }}<h1>{{ c.name }}</h1></div>
   {% if aliases %}<p class="aka">Còn gọi: {{ aliases[:14]|join(', ') }}{% if aliases|length > 14 %}…{% endif %}</p>{% endif %}
