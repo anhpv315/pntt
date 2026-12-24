@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-24
 branch: web-wiki
-task: Thiết kế lại các trang lỗi và gốc trúc cắm đất
+task: Đổi tên Lục sư huynh, sửa chip và khung hình trang nhân vật
 state: DONE
-stopped_at: Đã deploy; trang 404 và trang bế quan đều kiểm đạt trên web thật
+stopped_at: Đã deploy kèm DB (e266747), kiểm đạt trên web thật
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-24-trang-loi.md
+changelog: -
 <!-- STATUS:END -->
+
+### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
+- c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184
+- Hình căn giữa: thêm/sửa hình thì chạy xuat_hinh.py -> tools/do_hinh.py -> xuat_hinh.py
+- Nền động khung: .khung trong site.css; theme sáng phải trong suốt (user chốt)
+- Linh thú, linh trùng: ước tính ~100 con (đợt 1+2), chờ user chốt phạm vi
 
 ### ✅ 2026-12-24 — Thiết kế lại các trang lỗi (đã deploy)
 - Nguồn chung: web/errors.py (section, medal, _trang); CSS .err trong site.css; msg.html, trang khoá mốc và trang nhẹ của guard cùng bố cục
