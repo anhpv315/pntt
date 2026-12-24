@@ -4,6 +4,7 @@
 
 - **G-129** 🟠 🔓 Hình Mặc Giao đã chốt (đen, hai sừng) lệch truyện: đọc chương read_order 203, sau khi lột da hoá giao thì thân trắng, một sừng đen, móng trắng; con đen trước đó chưa có sừng. Chờ user quyết: giữ, hay đổi màu và sừng.
 - **G-130** ⚪ 🔓 `transforms` của Lục Dực Sương Công (x00004) ghi "sáu cánh" ở mốc 1157; chương gốc 1157-1158 mới bốn cánh, sáu cánh từ 1230-1231. Mốc hình đã đặt đúng 1230, dữ liệu dòng đời chưa sửa.
+- **G-131** ⚪ 🔓 Toan Lang Thú (x00148) trong DB không có mô tả ngoại hình; chương gốc 1208 tả rõ: cự lang màu xanh, sừng dài đen nhánh, giáp dày từ eo lưng đến tứ chi. Hình đã vẽ theo truyện, dữ liệu chưa bổ sung.
 
 - **G-001** 🟠 🔓 Chương nguồn bị gộp do tiêu đề gõ sai: seq 401, 424, 429, 499 (mỗi file 2 chương), seq 1270 (4 chương: in 1277, 1330, 1331, 1332; ba chương sau khác nội dung seq 1323-1325 cùng số in). Giữ nguyên seq; chi tiết `data/audit/overrides.json` → `merged_chapters`. Cần rà soát.
 - **G-002** 🟠 🔓 Bản sao: seq 2278 trùng 100% seq 2277 ("Cuộc chiến với Tu La Thù(3)"); phần (4) có thể mất. Đã ghi `skip_seq`.

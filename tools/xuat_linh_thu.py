@@ -19,6 +19,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'web/static/linhthu'
 sys.path.insert(0, str(ROOT / 'design/k7-linh-thu'))
+import dot1 as d1  # noqa: E402
 import linh_thu as lt  # noqa: E402
 
 HINH = {
@@ -30,6 +31,45 @@ HINH = {
     'x00014': ('Mặc Giao', lt.mac_giao, 203),                   # hoá giao, mọc sừng
     'x00016': ('Huyết Ngọc Tri Chu', lt.huyet_ngoc, 392),       # thân trong như ngọc
     'x00020': ('Hỏa Thiềm thú', lt.hoa_thiem, 784),
+    # đợt 1 (B5)
+    'x00007': ('Thiên Phượng', d1.thien_phuong, 1896),
+    'x00008': ('Kim Mao Cự Viên', d1.kim_mao_vien, 1742),
+    'x00010': ('Sơn Nhạc Cự Viên', d1.son_nhac, 1849),
+    'x00011': ('Cự Viên', d1.cu_vien, 519),
+    'x00015': ('Sư Cầm Thú', d1.su_cam, 960),
+    'x00019': ('Kim Ti Tằm', d1.kim_ti_tam, 466),
+    'x00021': ('Thổ Giáp Long', d1.tho_giap, 898),
+    'x00023': ('Chân Long', d1.chan_long, 1315),                # đầu rồng vàng, sừng như cây nhỏ
+    'x00025': ('Linh Tê Khổng Tước', d1.linh_te, 972),
+    'x00026': ('Minh Lôi Thú', d1.minh_loi, 1427),
+    'x00027': ('Ám thú vương', d1.am_thu, 1619),
+    'x00028': ('Bát Túc Ma Tích', d1.bat_tuc, 1986),            # ở 1950 mới chỉ nhắc tên
+    'x00030': ('Vân sí điểu', d1.van_si, 40),
+    'x00032': ('Anh Lý Thú', d1.anh_ly, 375),
+    'x00037': ('Tuyết Vân Hồ', d1.tuyet_ho, 596),
+    'x00041': ('Xích Hỏa Giao', d1.xich_hoa, 930),              # hiện bản thể
+    'x00042': ('Côn Bằng', d1.con_bang, 1880),                  # ngân sắc cự bằng
+    'x00043': ('Lôi thú', d1.loi_thu, 1361),
+    'x00044': ('Ngũ Sắc Khổng Tước', d1.ngu_sac, 1489),
+    'x00048': ('Minh Trùng', d1.minh_trung, 2142),
+    'x00053': ('Âm Chi Mã', d1.am_chi_ma, 959),
+    'x00057': ('Quái Nga', d1.quai_nga, 1488),                  # đầu mãng mở mắt vàng
+    'x00059': ('Cửu Mục Huyết Thiềm', d1.huyet_thiem, 2274),
+    'x00062': ('Bạch tri thù', d1.bach_tri, 264),
+    'x00063': ('Huyễn Diễm Nga', d1.huyen_diem, 504),
+    'x00065': ('Lưu Ly thú', d1.luu_ly, 510),
+    'x00073': ('Du Thiên Côn Bằng', d1.du_thien, 1120),
+    'x00078': ('Mặc kỳ lân', d1.mac_ky_lan, 1560),
+    'x00081': ('Kim Tủy Tinh Trùng', d1.tinh_trung, 1341),
+    'x00093': ('Tử Văn Phệ Kim Trùng', d1.tu_van, 1801),
+    'x00097': ('Hợp Tức thú', d1.hop_tuc, 1846),
+    'x00099': ('Hoàng Lương thạch linh', d1.thach_linh, 1873),  # lộ mắt thứ ba màu đỏ
+    'x00102': ('Thanh Loan', d1.thanh_loan, 2012),
+    'x00104': ('Thiên Long', d1.thien_long, 2076),              # hư ảnh; trước đó chỉ nhắc tên
+    'x00106': ('Ngụy Phệ Kim Trùng Vương', d1.nguy_vuong, 2140),
+    'x00107': ('Xa Khấp Tử', d1.xa_khap, 2209),
+    'x00148': ('Toan Lang Thú', d1.toan_lang, 1209),
+    'x00217': ('Tam Thủ Ma Giao', d1.tam_thu, 2041),            # hắc giao ba đầu hiện thân
 }
 CO = 440
 HAO = (f'<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-{CO // 2 + 10}" y="-{CO + 10}" width="{CO + 20}" height="{CO + 60}" color-interpolation-filters="sRGB">'

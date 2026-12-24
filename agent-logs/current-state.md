@@ -6,13 +6,13 @@ updated: 2026-12-24
 branch: web-wiki
 task: Vẽ linh thú, linh trùng theo kế hoạch B1–B9
 state: IN_PROGRESS
-stopped_at: B4 xong: 8 con đã lên trang web tại máy, có mốc hiện hình, chưa deploy
-next: B5: vẽ đợt 1 (46 mục) trên 25 khung, đọc mô tả và chương gốc từng con
-blocker: -
+stopped_at: B5: vẽ đủ 46 con đợt 1, đã lên web tại máy, chưa deploy
+next: User duyệt dot1-1/2/3.png, sửa góp ý, deploy; rồi B6 đợt 2 (52 mục)
+blocker: chờ user duyệt hình đợt 1
 changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-24 — Linh thú, linh trùng — B1–B4 xong, tiếp B5
+### 🚧 2026-12-24 — Linh thú, linh trùng — B1–B4 xong, B5 chờ duyệt
 - design/k7-linh-thu/: ke-hoach.md (B1–B9), danh-sach.md, lap_ds.py (sửa phân loại ở đây)
 - User chốt làm hết, lần lượt từng bước
 - B2: phong cách bản 3 (dáng tự nhiên, mảng phẳng); bảng 8 con là bang-mau.png từ linh_thu.py; user đã cho sang B3
@@ -23,7 +23,8 @@ changelog: agent-logs/changelogs/2026-12-24-linh-thu.md
 - User chốt 25 khung, nét 4 (NET trong net.py), viền trắng khi xuất; mắt vẽ theo mô tả từng con
 - B4: tools/xuat_linh_thu.py (bảng HINH: id, hàm vẽ, mốc) -> web/static/linhthu, web/linh-thu.json; db.hinh_vat; macro khung_hinh trong _m.html dùng chung với trang nhân vật. 8 con đã lên web tại máy, chưa deploy
 - Mốc phải đọc chương gốc: dữ liệu ghi sai được (G-130). Trước mốc thì không hiện gì, kể cả hình bóng
-- Chờ user: Mặc Giao lệch truyện (G-129); deploy
+- B5: dot1.py (38 con, 3 lượt) -> dot1-1/2/3.png; mốc trong xuat_linh_thu.py; khung.py có tham số thay đầu, đuôi, cánh
+- Chờ user: duyệt đợt 1; Mặc Giao lệch truyện (G-129); deploy
 
 ### ✅ 2026-12-24 — Lục sư huynh, chip nhận diện, khung hình nhân vật (đã deploy)
 - c00154 đổi tên, gộp c00872; bản lưu data/pntt.db.bak-a184
