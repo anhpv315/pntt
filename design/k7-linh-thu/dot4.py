@@ -309,19 +309,20 @@ def di_thu_dau_ca():
     # chín sợi mọc từ đầu khúc, xếp theo thứ tự, cùng uốn nhẹ, ngọn cuộn; khúc + chín sợi vẽ bằng lien_khoi() nên chỉ có một đường viền bao ngoài.
     L_CAT = 'M150 -86L300 -80'
     # mép khúc bám đúng mép đuôi gốc (lấy từ t.ong của đường đuôi), thu vào 1 để viền lien_khoi (nằm ngoài mép) trùng viền đuôi gốc (nằm giữa mép)
-    khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 176,-106 178.5,-112 '
-            'L191.5,-112 C192.6,-106 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
+    khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 175.6,-103 176.4,-105 '
+            'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
     soi = []
     huong = lambda g: (math.cos(math.radians(g)), math.sin(math.radians(g)))
-    for i, L in enumerate((104, 120, 132, 142, 148, 142, 132, 120, 104)):
-        g0 = -116 + i * 9          # hướng lúc tách: vừa ra khỏi đuôi đã rời nhau
+    for i, L in enumerate((72, 86, 72)):      # user 2026-12-26: phần tõe nhỏ lại, chỉ hiện ba sợi
+        g0 = -110 + i * 26         # hướng lúc tách: vừa ra khỏi đuôi đã rời nhau
         g1 = -84 + (g0 + 84) * .3  # rồi chạy gần song song theo hướng chung, bó gọn, không xòe quạt
-        x0, y0 = 178.6 + i * 1.5, -104
+        x0, y0 = 179 + i * 6, -104
         (ax, ay), (bx, by) = huong(g0), huong(g1)
         P1 = (x0 + .22 * L * ax, y0 + .22 * L * ay)
         P2 = (P1[0] + .45 * L * bx, P1[1] + .45 * L * by)
         P3 = (P2[0] + .3 * L * math.cos(math.radians(g1 - 28)), P2[1] + .3 * L * math.sin(math.radians(g1 - 28)))
-        cuon = [(P3[0] - 10, P3[1] - 8, P3[0] - 20, P3[1] + 2, P3[0] - 14, P3[1] + 10), (P3[0] - 9, P3[1] + 15, P3[0] - 4, P3[1] + 9, P3[0] - 7, P3[1] + 5)]
+        c = L / 120      # cỡ ngọn cuộn theo độ dài sợi
+        cuon = [(P3[0] - 10 * c, P3[1] - 8 * c, P3[0] - 20 * c, P3[1] + 2 * c, P3[0] - 14 * c, P3[1] + 10 * c), (P3[0] - 9 * c, P3[1] + 15 * c, P3[0] - 4 * c, P3[1] + 9 * c, P3[0] - 7 * c, P3[1] + 5 * c)]
         soi.append(thuon_d((x0, y0), [(x0 + .12 * L * ax, y0 + .12 * L * ay, P1[0] - .1 * L * bx, P1[1] - .1 * L * by, *P1),
                                       (P1[0] + .2 * L * bx, P1[1] + .2 * L * by, P2[0] - .15 * L * bx, P2[1] - .15 * L * by, *P2),
                                       (P2[0] + .15 * L * bx, P2[1] + .15 * L * by, P3[0] + 6, P3[1] + 10, *P3)] + cuon, 6.5, .25))
