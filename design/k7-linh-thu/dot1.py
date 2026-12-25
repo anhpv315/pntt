@@ -1,6 +1,7 @@
 """Đợt 1 linh thú (B5): 38 con dựng trên khung đã chốt. Chạy `python3 -B dot1.py [lượt]` -> dot1-<lượt>.svg/png.
 Câu tả trong chương gốc ghi ngay trên từng hàm (số = read_order); chỉ vẽ dấu hiệu truyện có tả hoặc tên gọi gợi ra."""
 import math
+import re
 import subprocess
 import sys
 
@@ -394,20 +395,34 @@ def chan_long():
     return dat(8, 0, 1.3, s.replace('#17191F" stroke-width', '#3A2410" stroke-width'))
 
 
-def thien_long():
-    """2030, 2076, 2111: chân linh, truyện chỉ nhắc tên và hư ảnh. Rồng trời: lam trắng, cuộn trên mây."""
-    def ve():
-        b = But('th', '#1C2E48', NET)
-        may = b.p('M-150 12C-186 14-188-24-154-24C-150-54-104-58-92-34C-70-56-34-46-28-26C-4-44 30-40 38-22C62-46 100-40 108-18C148-34 180 8 148 12Z', '#F4F8FB') + b.n_('M-120-6C-116-20-98-20-94-8M-40 0C-36-14-18-14-14-2M60-2C64-16 84-16 88-4', 3, '#A9BED2')
-        C = cong([(150, -262, 3), (182, -216, 14), (172, -158, 24), (118, -122, 32), (40, -118, 37), (-6, -100, 39), (-30, -48, 37)])
-        than = t.gai(b, C[6:-26], -1, .5) + t.than_giao(b, C, 1)
-        duoi = b.p('M150-248C126-262 128-292 154-316C154-298 178-292 174-264C170-248 160-240 150-248Z', t.BOM)
-        chan = lambda x, y, r: dat(x, y, .8, b.p('M-4-24C-28-20-46-6-56 12C-80 6-98 26-90 45C-81 65-50 62-42 42C-24 38-2 28 14 12C24-2 12-26-4-24Z', t.MUC, round(NET / .8, 2)), r)
-        co = cong([(-40, -40, 38), (4, -72, 40), (10, -130, 38), (-12, -186, 35), (-20, -230, 33)])
-        s = duoi + dat(112, -76, .8, b.p('M4-44C28-30 46-6 56 12C80 6 98 26 90 45C81 65 50 62 42 42C24 38-14 28-30 2Z', t.MUC2, round(NET / .8, 2)), 16) + than
-        s += t.gai(b, co, 1, .45, .9) + b.p(t.dai(co, 1, -1), t.MUC, 0) + b.p(t.dai(co, .6, -.6), t.BUNG, 0) + ''.join(b.n_(f'M{x - r * .56:.0f} {y:.0f}Q{x:.0f} {y + 9:.0f} {x + r * .56:.0f} {y:.0f}', 3, t.VAN) for x, y, r, a in deu(co, .5)[4:]) + b.n_(t.L(t.ong(co, 1)), NET) + b.n_(t.L(t.ong(co, -1)), NET)
-        return bong(150) + s + chan(-22, -96, -6) + may + dat(-24, -262, 1, t.dau_giao(b, True))
-    return nhuom(ve, MUC='#7FB6E6', MUC2='#4F86C6', MUC3='#2F5A94', BUNG='#F4FAFF', VAN='#A9C8E4', BOM='#FFFFFF', LUC='#F2C14A', TRAN='#F2D272').replace('#666D7E', '#E9EEF4')
+THIEN_VANG = {'#4F7DAE': '#E2A32B', '#3E6893': '#B87A1C', '#EFE3C2': '#FFF6DA', '#F0E3BC': '#FFF3CC', '#CBB98A': '#D0A24C', '#E2B24A': '#FFFFFF', '#F2D27A': '#4FA6DE', '#F0C24A': '#4CC38E'}
+THIEN_LAM = {'#4F7DAE': '#7FB6E6', '#3E6893': '#4F86C6', '#EFE3C2': '#E9EEF4', '#F0E3BC': '#F4FAFF', '#CBB98A': '#A9C8E4', '#E2B24A': '#FFFFFF', '#F2D27A': '#F2D272', '#F0C24A': '#F2C14A'}
+RAU_DUOI = ((46, 638), (68, 642, 86, 672, 114, 694), (146, 718, 200, 724, 203, 694), (204, 676, 182, 674, 183, 689), (184, 698, 194, 698, 193, 691))      # cặp râu thứ hai, ngắn hơn, mọc hai bên cằm
+
+
+def thien_long(mau=THIEN_VANG, vay='#B87A1C', mong='#8A5A16', net='#3A2410'):
+    """2324: ngũ trảo kim long, vảy thấy rõ, bốn râu trước miệng, "so với Thiên Long chân linh hoàn toàn giống nhau". Hình mẫu rồng user chốt 2026-12-25 + vảy, cặp râu thứ hai, biển mây."""
+    import dot2      # nạp trong hàm vì dot2 viết sau
+    b = But('th', net, NET)
+    may = b.p('M-150 12C-186 14-188-24-154-24C-150-54-104-58-92-34C-70-56-34-46-28-26C-4-44 30-40 38-22C62-46 100-40 108-18C148-34 180 8 148 12Z', '#F4F8FB') + b.n_('M-120-6C-116-20-98-20-94-8M-40 0C-36-14-18-14-14-2M60-2C64-16 84-16 88-4', 3, '#A9BED2')
+    s = dot2.rong({}, mong)
+    s = re.sub(r'^<ellipse[^>]*/>', '', s)                # đứng trên mây, không có bóng đất
+    C = cong([(-62, -214, 30), (-86, -150, 35), (-46, -88, 38), (24, -76, 38), (84, -116, 35), (112, -178, 29), (152, -214, 21), (174, -262, 10), (166, -296, 3)])
+    v = ''
+    for hang, k in enumerate((.62, .1)):                  # hai hàng vảy so le trên lưng, nằm dưới mảng bụng
+        for x, y, r, a in deu(C, .62)[2 + hang:]:
+            if r < 15:                                    # chót đuôi nhỏ quá, thêm vảy sẽ dày dít
+                break
+            x, y = t.ong([(x, y, r, a)], k)[0]
+            q = r / 38
+            v += b.n_(f'M{x - 8 * q:.1f} {y - 2 * q:.1f}Q{x:.1f} {y + 8 * q:.1f} {x + 8 * q:.1f} {y - 2 * q:.1f}', round(2.8 * max(q, .6), 1), vay)
+    bung = re.search(r'<path d="[^"]*" fill="#F0E3BC"', s).start()
+    s = s[:bung] + v + s[bung:]
+    rau = dot2.rau_rong(dot2.RAU_CU * 2, duong=RAU_DUOI, day=6)
+    rau = rau[:len(rau) // 2]
+    mieng = s.index('<path d="M-46 594Q0 626')
+    s = s[:mieng] + rau + f'<g transform="scale(-1,1)">{rau}</g>' + s[mieng:]
+    return may + dat(8, -10, 1.24, dot2.G.to(s, mau).replace('#17191F" stroke-width', net + '" stroke-width'))
 
 
 def xich_hoa():
