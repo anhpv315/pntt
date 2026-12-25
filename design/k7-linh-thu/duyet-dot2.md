@@ -224,7 +224,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Cự mãng dài 4–5 trượng, toàn thân lân phiến đỏ như lửa; dưới đầu bảy tấc có một vòng hoa văn quái dị hình tròn; mắt loé hồng quang như có lửa cháy bên trong
 - **Vẽ và lý do:** Rắn đỏ lửa phủ vảy, mắt đỏ có lửa cam trong tròng. Theo góp ý user: vòng hoa văn ở cổ là lửa cuộn tròn (`lua_cuon()`), aura lửa nhạt ôm quanh thân (`aura_lua()`)
 - **Cần soi:** Thân thu còn 0.92 để chừa chỗ cho aura
-- **Duyệt:** User góp ý 2026-12-25: vòng cũ trông như bánh xe; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: vòng cũ trông như bánh xe; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-2. Ngân giáp giác mãng
 - **Tộc · hệ:** Yêu · không nêu
@@ -232,7 +232,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Rắn cực lớn dài hơn hai mươi trượng, vằn bạc lấp lánh, trên đỉnh đầu một cái sừng lớn màu đen, dữ tợn
 - **Vẽ và lý do:** Rắn xám bạc, một sừng đen lớn cong mọc từ trán. Theo góp ý user: vằn bạc là sao bốn cạnh lấp lánh, thưa và nhỏ (9 sao), trên thân và đuôi (`sao4()`)
 - **Cần soi:** Màu mắt vàng tự chọn; đuôi sát mép nên cỡ chỉ tăng 1.03
-- **Duyệt:** User góp ý 2026-12-25: thay chi tiết vảy bằng sao bốn cạnh; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thay chi tiết vảy bằng sao bốn cạnh; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-3. Huyết Tuyến Giao
 - **Tộc · hệ:** Yêu · không nêu
@@ -240,7 +240,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Không tả hình
 - **Vẽ và lý do:** Giao đỏ máu theo tên; vảy đỏ sẫm, mắt vàng. Theo góp ý user: aura khói đỏ mờ ôm quanh thân (`aura_khoi()`)
 - **Cần soi:** Truyện không tả hình; thân giữ màu đỏ. Thân thu còn 0.92 để chừa chỗ cho khói
-- **Duyệt:** User góp ý 2026-12-25: thêm aura khói đỏ mờ; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thêm aura khói đỏ mờ; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-4. Hàn Giao
 - **Tộc · hệ:** Yêu · băng
@@ -248,7 +248,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Tiểu giao màu trắng lớn chừng mấy trượng, phun bạch quang hàn khí
 - **Vẽ và lý do:** Giao trắng, vảy lam nhạt, mắt lam băng. Theo góp ý user: luồng hàn khí trắng sương, mờ, phà ra trước miệng, có ba tinh thể băng nhỏ (`han_khi()`); không dùng xanh nước biển
 - **Cần soi:** Màu mắt tự chọn
-- **Duyệt:** User góp ý 2026-12-25: thêm hơi băng trước miệng; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thêm hơi băng trước miệng; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-5. Địa Giao
 - **Tộc · hệ:** Yêu · thổ (suy từ tên)
@@ -264,7 +264,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; miệng phun từng đoàn lam sắc hàn khí (seq 1815:413, 1816:41)
 - **Vẽ và lý do:** Theo góp ý user: thân lam một màu, điểm sao và chấm lấp lánh thưa; đôi cánh trong của khung 23 rết, mỗi bên một cánh lớn, bản rộng hơn khung khoảng 1,3 lần (`canh_ret()`); phun hàn khí cùng kiểu Hàn Giao
 - **Cần soi:** Truyện ghi hàn khí màu lam; vẽ trắng sương theo ý user ở Hàn Giao
-- **Duyệt:** User góp ý 2026-12-25: thân màu đơn giản điểm lấp lánh; cánh dùng cánh rết (bỏ cánh phiến băng nhọn và cánh lông vũ); cánh hạ thấp xuống một chút; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thân màu đơn giản điểm lấp lánh; cánh dùng cánh rết (bỏ cánh phiến băng nhọn và cánh lông vũ); cánh hạ thấp xuống một chút; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-7. Giao Long trắng
 - **Tộc · hệ:** Không xếp tộc · không nêu
@@ -281,7 +281,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Rùa lớn trong suốt kỳ dị, đôi mắt nhỏ xanh biếc, phun hàn khí
 - **Vẽ và lý do:** Mai trong suốt nhìn thấy thân bên trong, vệt sáng trên mai, mắt xanh biếc thu nhỏ; hàn khí trắng mờ phà ra từ miệng (`han_khi()`)
 - **Cần soi:** Độ trong suốt
-- **Duyệt:** User góp ý 2026-12-25: bổ sung thở ra hàn khí giống Hàn Giao; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: bổ sung thở ra hàn khí giống Hàn Giao; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-9. Tham Linh
 - **Tộc · hệ:** Chân linh · không nêu
@@ -289,7 +289,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Rùa viễn cổ khổng lồ, trên lưng cả tòa thành
 - **Vẽ và lý do:** Rùa xanh rêu; toà thành kiểu thành lâu mái cong thay lâu đài kiểu Tây
 - **Cần soi:** Kiểu thành tự chọn
-- **Duyệt:** User góp ý 2026-12-25: cho nhỏ tòa thành lại, giảm chiều cao tường thành; rồi: cho tòa thành lên trước mai; rồi: tường thành cao lên 1,4 lần; rồi: rộng hơn 1,1 lần, cửa thành cao theo tường; đã sửa (`thanh(k=.8, thap=-2.4, chan=-165, rong=1.1)`), chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: cho nhỏ tòa thành lại, giảm chiều cao tường thành; rồi: cho tòa thành lên trước mai; rồi: tường thành cao lên 1,4 lần; rồi: rộng hơn 1,1 lần, cửa thành cao theo tường; đã sửa (`thanh(k=.8, thap=-2.4, chan=-165, rong=1.1)`), **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-10. Thạch Nguyên Quy
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)
@@ -297,7 +297,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
 - **Vẽ và lý do:** Chân thành vây bơi; viền chân mai là dải sóng cổ mạ vàng (`HV.dai_song()`), hai bên đổ ra ngoài, cắt gọn theo hình viền mai, đứt một đoạn trống dưới cằm; hoa văn cổ ở mũi, đầu cuộn ôm lỗ mũi; sáu vòi trước mai có đai vàng ở chân (dấu cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
 - **Cần soi:** Màu tím của vòi tự chọn
-- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; rồi: sóng cách điệu bằng hoạ tiết cổ, mạ vàng; rồi: hình chữ S cuộn hai đầu nằm ngang, móc liên tục thành dải viền; rồi user chỉnh từng bước trên bản thử và chốt dải sóng (nghiêng 30 độ, xếp sát, đầu to đè đầu nhỏ, tô vàng kín khoảng trống liền đường viền chân); đã thay vào mai; rồi: cho bé lại, cắt theo viền mai; rồi: xoá phần dưới cổ, thêm hoa văn ở mũi; rồi: hoa văn mũi gần nhau, viền mai chỉ làm đứt trống ở giữa, chân xúc tu viền vàng; rồi: khoảng trống dưới cổ rộng thêm hai bên, vòng chân vòi khép kín, không hở như chữ U; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; rồi: sóng cách điệu bằng hoạ tiết cổ, mạ vàng; rồi: hình chữ S cuộn hai đầu nằm ngang, móc liên tục thành dải viền; rồi user chỉnh từng bước trên bản thử và chốt dải sóng (nghiêng 30 độ, xếp sát, đầu to đè đầu nhỏ, tô vàng kín khoảng trống liền đường viền chân); đã thay vào mai; rồi: cho bé lại, cắt theo viền mai; rồi: xoá phần dưới cổ, thêm hoa văn ở mũi; rồi: hoa văn mũi gần nhau, viền mai chỉ làm đứt trống ở giữa, chân xúc tu viền vàng; rồi: khoảng trống dưới cổ rộng thêm hai bên, vòng chân vòi khép kín, không hở như chữ U; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-11. Huyền Vũ
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu
@@ -305,7 +305,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Như mảnh lục địa đen khô hạn đầy rãnh sâu, thành đen trên lưng; đầu dữ tợn, mười mấy sừng cong nhọn; cổ phủ kín vảy đen
 - **Vẽ và lý do:** Mai nâu xám tối, khe nứt gấp khúc đan xen (`nut()`, `NUT_MAI`); da xám đen có nét vảy ở trán, má, chân; 12 sừng cong trên đỉnh đầu (8 dài phía sau, 4 ngắn phía trước); thành đen cùng kiểu, cỡ và vị trí với Tham Linh
 - **Cần soi:** Truyện gọi mảng lưng là "hắc sắc đại địa" (seq 1727:62); màu đất sẫm theo ý user để tách mai khỏi da vảy đen
-- **Duyệt:** User góp ý 2026-12-25: cổ vảy đen không hiện ra ở tư thế này; trên lưng phải có rãnh, vết nứt; da vảy đen nhưng mai chưa chắc đen; tòa thành vẽ lại giống Tham Linh; rồi: mai không quá sáng, nâu xám tối một chút; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: cổ vảy đen không hiện ra ở tư thế này; trên lưng phải có rãnh, vết nứt; da vảy đen nhưng mai chưa chắc đen; tòa thành vẽ lại giống Tham Linh; rồi: mai không quá sáng, nâu xám tối một chút; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-12. cự quy Linh giới
 - **Tộc · hệ:** Chưa có mục trong DB
@@ -313,7 +313,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Cao 4–5 trượng, ngang 7–8 trượng; trên lưng có thùng xe bằng gỗ xanh, phía trước là chỗ ngồi của phu xe; bên trong chứa được hơn mười người; khi rúc đầu và chân lại, mai như "tảng đá xanh khổng lồ" (seq 1213)
 - **Vẽ và lý do:** Mai xanh đá, da vàng đất; thùng xe gỗ xanh theo ảnh mẫu xe ngựa cổ trang của user (mui vòm có nẹp viền, cột góc, cửa hai cánh có ô chấn song), bệ ngồi là một thanh ngang có hai thanh chống xuống mai. Phiếu cũ ghi "không có mô tả" là sai
 - **Cần soi:** Màu da tự chọn; mui, chấn song theo ảnh mẫu, truyện không tả
-- **Duyệt:** User góp ý 2026-12-25: thùng gỗ to hơn, chỗ ngồi phu xe đủ to, đưa ra phía trước mai; rồi: vẽ phức tạp quá, chỉ là thùng xe ngựa phim cổ trang với bệ ngồi một thanh ngang, hai thanh chống xuống mai; rồi: gửi ảnh mẫu xe ngựa cổ đại, mai đổi sang xanh đá; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thùng gỗ to hơn, chỗ ngồi phu xe đủ to, đưa ra phía trước mai; rồi: vẽ phức tạp quá, chỉ là thùng xe ngựa phim cổ trang với bệ ngồi một thanh ngang, hai thanh chống xuống mai; rồi: gửi ảnh mẫu xe ngựa cổ đại, mai đổi sang xanh đá; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-13. cự quy khôi lỗi
 - **Tộc · hệ:** Khôi lỗi (Nhân) · băng và quang lam
@@ -321,7 +321,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Cao ba trượng, linh quang lấp lóe; trên mai hiện băng trùy dài sắc nhọn; há miệng phun quang trụ lam (seq 814, 816)
 - **Vẽ và lý do:** Theo ảnh mẫu khôi lỗi của user: kim loại vàng đồng sỉn (`DONG`), mắt và chấm cyan neon ở khớp, viền mai, chân (`cham_neon()`); miệng phun quang trụ lam (`quang_tru()`); aura xanh nhạt; 11 băng trùy, sáu chiếc trước mai có đế đồng tròn, năm chiếc sau mai ngắn hơn
 - **Cần soi:** Truyện không tả chất liệu
-- **Duyệt:** User góp ý 2026-12-25: màu kim loại sỉn, vàng đồng, điểm cyan neon ở mắt và chấm; miệng phun quang lam; aura xanh nhạt; gai bố trí như xúc tu Thạch Nguyên Quy; rồi: lam quang phả xuống phía dưới; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: màu kim loại sỉn, vàng đồng, điểm cyan neon ở mắt và chấm; miệng phun quang lam; aura xanh nhạt; gai bố trí như xúc tu Thạch Nguyên Quy; rồi: lam quang phả xuống phía dưới; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 3-14. Hỏa Thiềm cổ thú
 - **Tộc · hệ:** Yêu · hỏa (Thiên Lân Yêu Hỏa)
@@ -329,7 +329,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; khi hít thở trên thân hiện đám mây màu hồng
 - **Vẽ và lý do:** Cóc đỏ, mắt xanh lục; hơi thở hồng mờ phụt từ hai lỗ mũi (thay mây hồng đặc), aura lửa đỏ mờ, hoa văn cổ vàng nhỏ ở bốn chân, nghiêng xuôi theo chiều chân; một cặp dáng ria mép, đầu cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên (dấu cổ thú, `hoa_van_co.py`), thay đốm vàng của khung. Bản cũ sai: mắt vàng, lửa trên lưng
 - **Cần soi:** -
-- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; rồi: cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên, hoa văn chân bé lại và nghiêng xuôi theo chân; rồi: cổ đeo kiềng vàng, miệng thở khói hồng mờ, aura lửa đỏ mờ; rồi: kiềng mỏng, có hoạ tiết cổ; rồi: bỏ kiềng, hơi thở hồng thẳng ra phía trước; rồi: hơi thở từ mũi, nét hồng ngắn và tự nhiên hơn; rồi: chỉ sửa nét hồng đậm, làn khói giữ như cũ; rồi: chọn phương án A, bỏ hết nét hồng đậm; rồi: hoa văn chân liền thành một mảnh, hoa văn vàng làm xỉn đi; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; rồi: cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên, hoa văn chân bé lại và nghiêng xuôi theo chân; rồi: cổ đeo kiềng vàng, miệng thở khói hồng mờ, aura lửa đỏ mờ; rồi: kiềng mỏng, có hoạ tiết cổ; rồi: bỏ kiềng, hơi thở hồng thẳng ra phía trước; rồi: hơi thở từ mũi, nét hồng ngắn và tự nhiên hơn; rồi: chỉ sửa nét hồng đậm, làn khói giữ như cũ; rồi: chọn phương án A, bỏ hết nét hồng đậm; rồi: hoa văn chân liền thành một mảnh, hoa văn vàng làm xỉn đi; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ## Lô 2-4: Giáp xác, trùng, hoa, cá (11 con)
 

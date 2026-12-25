@@ -43,9 +43,10 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 Áp cho MỌI con truyện gọi là "cổ thú", vẽ mới hay sửa. Dùng `hoa_van_co.py` (`import hoa_van_co as HV`), không vẽ hoa văn kiểu khác.
 - **Hình** (theo ba ảnh mẫu của user): móc xoáy `HV.moc()` đuôi nhọn uốn chữ S, thân dày dần, đầu cuộn xoắn ốc; xoáy ba nhánh `HV.ba_nhanh()`. Hai bên đối xứng thì bọc `HV.doi()`.
 - **Màu**: vàng cổ xỉn (`VANG_CO`, `VANG_SANG`; user bảo làm xỉn đi, không dùng vàng tươi bóng), viền nâu mảnh, vệt sáng dọc lưng móc. Ảnh mẫu còn có bản lục, trắng xanh; đổi bằng `f`, `sang`, `vien` khi thân đã vàng.
-- **Chỗ đặt**: trán, má, đùi, tay, cánh, mai. Vài hoa văn lớn chạy theo chiều cơ thể, không rải đều. Nằm gọn trong bộ phận: không đè mắt, lông mày, viền thân; chi tiết truyện tả (đốm đồng tiền) giữ nguyên. Đốm, ngấn của khung mà truyện không tả thì bỏ để hoa văn rõ.
+- **Chỗ đặt**: ưu tiên mũi (cặp ria), chân, và đường viền có sẵn của bộ phận; cánh cũng được. Trán, má, mặt mai: user đã bỏ ở cả Hỏa Thiềm lẫn Thạch Nguyên Quy, đừng đặt lại. Ít và nhỏ, nghiêng xuôi theo chiều bộ phận, không rải đều. Nằm gọn trong bộ phận: không đè mắt, lông mày, viền thân; chi tiết truyện tả (đốm đồng tiền) giữ nguyên. Đốm, ngấn của khung mà truyện không tả thì bỏ để hoa văn rõ.
 - **Hỏa Thiềm** (user chỉnh): chỉ bốn chân (mỗi chân một chữ S liền khối `HV.moc_s()`, cỡ nhỏ, nghiêng xuôi theo chiều chân) và một cặp dáng ria mép: đầu cuộn ôm vào lỗ mũi, đuôi vuốt sang hai bên; bỏ ở trán, má.
 - **Dải sóng cổ mạ vàng** (user chốt từng bước, mẫu cho mọi đường viền kiểu cổ): `HV.dai_song(duong, x_cuoi, k, so)`. Mỗi sóng là MỘT khối chữ S liền viền (`HV.moc_s()`), hai đầu cuộn, thân cong; nghiêng 30 độ, xếp sát; đầu to đè lên nhưng không che đầu nhỏ; khoảng trống tô kín vàng sẫm, liền khối với đường viền chân, không có nét ngăn. Cỡ sóng vừa bề dày viền, cắt theo hình viền bằng `G.cat()`, không chờm sang bộ phận khác. Đang dùng: viền chân mai Thạch Nguyên Quy (con này còn hoa văn ở mũi như Hỏa Thiềm, không dán ở trán, mai, vây; viền mai đứt một đoạn trống dưới cằm, hai mút bo tròn; chân vòi có vòng vàng khép kín, không hở thành chữ U, `voi(..., vang=True)`).
+- Hai cuộn ở mũi đặt sát nhau, chỉ chừa một khe nhỏ. Không thêm trang sức (kiềng cổ đã thử, user bỏ).
 - Hoa văn ghép từ hai móc phải làm liền thành một khối, không để nét chồng ở chỗ nối.
 - **Con nào là cổ thú**: tìm chữ "cổ thú" trong chương có con đó. Đã áp: Hỏa Thiềm (706, 784), Thạch Nguyên Quy (1688), Cự Tích Dịch (1298, 1300), Hắc Huyết Nghĩ (1328). Seq 1338 định nghĩa cổ thú là thú sinh trưởng ở Linh Giới; chưa áp rộng như vậy, chờ user chốt.
 
@@ -99,6 +100,11 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Cánh thêm cho rắn (phi xà): user chọn cánh trong của khung 23 rết (`canh_ret()`), không dùng cánh lông vũ, không tự chế phiến nhọn xòe quạt.
 - Hơi lạnh, khói: mờ, màu tự nhiên (trắng sương), không xanh nước biển (`han_khi()`, `aura_khoi()`). Hoa văn tròn không vẽ có nan, trông như bánh xe.
 
+### Khói, hơi thở, aura (user chốt ở lô 2-3)
+- Khói mờ, mép nhòe, không kẻ nét đậm trong làn khói (Hỏa Thiềm: ba lần vẽ nét đều bị chê, chốt bản không nét). Khói thay cho mây đặc có viền.
+- Con nhìn thẳng thì hơi thở phả thẳng về phía người xem, đối xứng, gốc đúng ở mũi hoặc miệng theo lời user.
+- Aura chọn theo hệ: lửa có lưỡi lửa bám mép thân, khói thì nhòe, băng và khôi lỗi là quầng nhạt. Bỏ bớt vật bên cạnh thân thì kiểm lại lưỡi lửa có bị rời thân không.
+
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
 - Phiếu ghi "không có mô tả" thì vẫn quét cả tên gọi chung (cự quy, cự mãng, phi xà) trong `data/chapters/` bằng script Python (grep kèm ngữ cảnh tiếng Việt bị lỗi độ phức tạp): lô 2-3 có 3 con vẽ sai mắt hoặc thiếu bộ phận vì tin phiếu (hỏa mãng, Hỏa Thiềm, cự quy Linh giới).
@@ -107,6 +113,8 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Mở ảnh phóng to VÀ bảng nhỏ. Sửa một chỗ xong nhìn lại cả con: cằm có bị bè, hai đầu có chạm nhau, bộ phận khác có đổi màu theo không.
 
 ### Khi user góp ý
+- User nói sửa một chi tiết thì mọi thứ khác giữ y nguyên, kể cả khoảng cách, cỡ, dáng khói. Muốn đổi thêm để đạt yêu cầu thì hỏi trước (đã bị nhắc: bảo cuộn nhỏ lại mà tự giãn khoảng cách; bảo sửa nét hồng mà đổi cả làn khói).
+- Hoa văn, chi tiết khó: tách ra vẽ thử phóng to trên nền phẳng, chốt từng bước với user, xong mới đặt vào con vật. Sửa mù hai lần không đạt thì đưa 2–3 phương án cạnh nhau.
 - Chỉ sửa đúng chỗ được nói; phần user bảo "giữ nguyên" thì trả đúng đường nét cũ, không vẽ gần giống.
 - "1 chút", "nhẹ" là đổi ít nhưng nhìn ra được. Lông, tia, lửa: hỏi mình ngay về hướng (hất lên hay xuống, ra ngoài hay vào trong), cỡ, độ cao, vì user thường phải sửa mấy điểm này.
 - User gửi ảnh mẫu: phóng to ảnh, liệt kê nét đặc trưng rồi mới vẽ; giữ màu theo truyện.
