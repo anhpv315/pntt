@@ -753,7 +753,10 @@ def vuot_giao(s, f, truoc=30, sau=8, k=1):
     def thay(m):
         goc, da = next(chan)
         duoi, tren = tran_ung(da, f)
-        return dat(-101, 34, k, duoi, goc) + m[1] + n_('M-84 32L-103 34', 11, da) + dat(-101, 34, k, tren, goc)
+        # cổ chân to ra một chút (user 2026-12-25)
+        chan_ = m[1].replace('C-68 14-80 18-92 22C-97 23-100 24-101 28L-102 39C-102 42-99 44-94 44C-80 48-62 46-50 40', 'C-68 12.5-80 16.5-92 20C-96 21-99 22-101 25L-102 42C-102 46-99 47.5-94 47.5C-80 50.5-62 48-50 40')
+        assert chan_ != m[1]
+        return dat(-101, 34, k, duoi, goc) + n_('M-92 34L-105 36', 27.5, '#17191F') + chan_ + n_('M-86 32.5L-94 34L-105 36', 18, da) + dat(-101, 34, k, tren, goc)
     s, n = re.subn(ba, thay, s)
     assert n == 4
     return s
