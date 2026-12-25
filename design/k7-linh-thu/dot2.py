@@ -963,8 +963,8 @@ def tham_linh():
     return T(G.truoc(s, VIEN_MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=-2.4, chan=-165, rong=1.1)))          # user 2026-12-25: thành nhỏ, đứng trước mai, tường cao 1,4 lần bản thap=16
 
 
-def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4', tron=False):
-    """Xúc tu kiểu vòi bạch tuộc: gốc to thon dần, đầu cuộn, giác mút ở mặt trong. r = hướng mọc (độ), cong_ = chiều cuộn (+1 phải, -1 trái). tron: gốc loe nhẹ và bo tròn, cho vòi mọc lộ gốc trên mặt mai."""
+def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4', tron=False, vang=False):
+    """Xúc tu kiểu vòi bạch tuộc: gốc to thon dần, đầu cuộn, giác mút ở mặt trong. r = hướng mọc (độ), cong_ = chiều cuộn (+1 phải, -1 trái). tron: gốc loe nhẹ và bo tròn, cho vòi mọc lộ gốc trên mặt mai. vang: đai vàng ôm quanh chân vòi."""
     P, a, q = [(0, 0)], 0, 26
     for i in range(q):
         u = i / q
@@ -979,6 +979,10 @@ def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4', tron=False):
     ben = lambda k: [(P[i][0] + k * N[i][0] * R_[i], P[i][1] + k * N[i][1] * R_[i]) for i in range(q + 1)]
     d = 'M' + 'L'.join(f'{a_:.1f},{b_:.1f} ' for a_, b_ in ben(1) + ben(-1)[::-1]) + ('A{0:.1f},{1:.1f} 0 0 0 {2:.1f},{3:.1f}Z'.format(R_[0], R_[0], *ben(1)[0]) if tron else 'Z')
     s = G.p(d, f, 3.2) + ''.join(G.e(P[i][0] + cong_ * N[i][0] * R_[i] * .35, P[i][1] + cong_ * N[i][1] * R_[i] * .35, R_[i] * .36, R_[i] * .36, g, 0) for i in range(5, 20, 3))
+    if vang:
+        b_ = R_[0] + 2.6
+        d = f'M{-b_ + 1:.1f},-7 L{-b_:.1f},0 A{b_:.1f},{b_:.1f} 0 0 0 {b_:.1f},0 L{b_ - 1:.1f},-7'
+        s = G.n_(d, 9, HV.VIEN_CO) + G.n_(d, 5.4, HV.VANG_CO) + G.n_(d.replace('-7', '-5'), 1.2, HV.VANG_SANG) + s
     return G.dat(x, y, 1, s, r)
 
 
@@ -991,18 +995,21 @@ def thach_nguyen():
     # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn; vòi sau ở xa nên ngắn hơn vòi trước, độ dài không đều
     sau = ''.join(voi(*tren_mai(g), d, c, w=7.4) for g, d, c in ((-69, 74, -1), (67, 66, 1), (-41, 82, -1), (38, 90, 1), (2, 86, 1)))
     def truoc(g, d, c, lui):
-        return voi(*mat_mai(g, lui), d, c, tron=True)
+        return voi(*mat_mai(g, lui), d, c, tron=True, vang=True)          # user 2026-12-25: chân xúc tu viền vàng
     tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
     # user 2026-12-25: dải sóng cổ mạ vàng làm viền chân mai, cỡ vừa bề dày viền, cắt theo đúng hình viền mai
-    # mép dưới viền nâng lên ở giữa để khuất hẳn sau đầu, không lòi ra dưới cổ
-    dv = 'M-112,-62 C-80,-42 80,-42 112,-62 C120,-54 120,-42 112,-36 C80,-25 -80,-25 -112,-36 C-120,-42 -120,-54 -112,-62Z'
-    song = HV.dai_song(lambda x: -29.8 - 8.3 * (x / 112) ** 2, 114, .56, 7, x_mut=130)
-    s = s.replace(vien, G.cat('vien-song', dv, G.p(dv, '#1F4A5A', 0) + song))
+    # viền đứt một đoạn trống ở giữa, dưới cằm: vẽ nửa phải từ x = HO rồi lật
+    HO = 25
+    mep = lambda giua: [(x, y) for x, y in ((112 * (u ** 3 - (1 - u) ** 3) + 240 * (u * u * (1 - u) - u * (1 - u) ** 2), -(giua[0] * (u ** 3 + (1 - u) ** 3) + 3 * giua[1] * u * (1 - u))) for u in (i / 60 for i in range(30, 61))) if x > HO + 3]
+    noi = lambda ds: ' L'.join(f'{x:.1f},{y:.1f}' for x, y in ds)
+    dv = f'M{HO},-45 L{noi(mep((62, 42)))} C120,-54 120,-42 112,-36 L{noi(mep((36, 18))[::-1])} Q{HO},-23 {HO},-28Z'
+    song = HV.dai_song(lambda x: -24.6 - 13.5 * (x / 112) ** 2, 114, .56, 7, x_mut=130)
+    s = s.replace(vien, HV.doi(G.cat('vien-song', dv, G.p(dv, '#1F4A5A', 0) + song)))
     # hoa văn mũi: đầu cuộn ôm lỗ mũi, đuôi vuốt sang hai bên (như Hỏa Thiềm)
-    s += HV.doi(HV.moc(12, -55, 90, .62, 56, -8, 10, 8.4, 1.1) + G.e(12, -55, 2.4, 2.9, VIEN, 0))
+    s += HV.doi(HV.moc(9.4, -55, 90, .62, 56, -8, 10, 8.4, 1.1) + G.e(9.4, -55, 2.4, 2.9, VIEN, 0))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
