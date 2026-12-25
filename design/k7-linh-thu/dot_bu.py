@@ -409,18 +409,16 @@ def linh_toc():
         c.__dict__.update(k)
         return NV.A(c)
     # Thủy: nữ, tóc và áo như nước, gợn sóng trên áo, giọt nước trên đầu
-    thuy = nguoi_(nu=True, kieu='xoa', da='#CDEEFB', toc='#2F9FD8', ao='#63C4EC', ao_d='#3794C4', vien='#E6F8FF', dai='#2778AE', giay='#2778AE', co_ao='v')
+    thuy = nguoi_(nu=True, kieu='xoa', da='#CDEEFB', toc='#2F9FD8', ao='#63C4EC', ao_d='#3794C4', vien='#E6F8FF', dai='#C4EEFC', giay='#2778AE', co_ao='v')
     thuy += ''.join(G.n_(f'M{x},{y} q11,-10 22,0 t22,0 t22,0', 4, '#E6F8FF') for x, y in ((-42, -52), (-20, -30)))
-    thuy += G.p('M-58,-97 Q0,-86 58,-97 L62,-72 Q0,-61 -62,-72Z', '#BDEBFB', 3.6) + G.p('M-8,-78 C-16,-52 -22,-40 -26,-22 L-10,-26 L-4,-48 L4,-24 L20,-24 C14,-44 8,-60 6,-78Z', '#BDEBFB', 3.2)   # dây lưng xanh nhạt
     tai = G.n_('M92,-252 L92,-240', 3) + G.p('M92,-242 C86,-230 80,-222 80,-214 C80,-206 86,-202 92,-202 C98,-202 104,-206 104,-214 C104,-222 98,-230 92,-242Z', '#CFF4FF', 3.4) + G.e(87, -214, 3, 4, '#fff', 0)
     thuy += tai + G.lat(tai)                                        # khuyên tai giọt nước
     # Kim: nam, tóc bạc, giáp vai và đai kim loại, ánh bạc quanh người
-    kim = nguoi_(kieu='quan', da='#E4E8EF', toc='#9AA5B8', ao='#C3CBD8', ao_d='#8A95AA', vien='#F6F8FB', dai='#D9DFEA', giay='#6E788C', co_ao='dung')
+    kim = nguoi_(kieu='ngan', da='#E4E8EF', toc='#9AA5B8', ao='#C3CBD8', ao_d='#8A95AA', vien='#F6F8FB', dai='#F4F6FB', giay='#6E788C', co_ao='dung')
     vai = G.p('M42,-212 C74,-218 98,-196 104,-164 C86,-160 66,-166 52,-180Z', '#EEF1F6', 3.6) + G.n_('M60,-200 Q82,-194 94,-174', 3, '#8A95AA')
     mao = G.p('M-50,-386 L-56,-430 L-32,-410 L-20,-446 L0,-418 L20,-446 L32,-410 L56,-430 L50,-386 Q0,-400 -50,-386Z', '#E4E9F2', 3.6) + G.p('M-50,-386 Q0,-400 50,-386 L48,-372 Q0,-386 -48,-372Z', '#C9A45A', 3.2)
     mao += G.e(0, -403, 8, 9, '#6FA8DC', 2.8) + ''.join(G.e(x, y, 4.5, 4.5, '#C9A45A', 2.4) for x, y in ((-56, -430), (-20, -446), (20, -446), (56, -430)))   # mão đầu
-    dai_ = G.p('M-58,-97 Q0,-86 58,-97 L62,-72 Q0,-61 -62,-72Z', '#E4E9F2', 3.6) + G.n_('M-59,-91 Q0,-80 59,-91 M-61,-78 Q0,-67 61,-78', 2.6, '#C9A45A') + G.p('M-15,-92 L15,-92 L19,-78 L0,-62 L-19,-78Z', '#F6F8FB', 3.2) + G.e(0, -79, 6, 6, '#6FA8DC', 2.6)   # đai bạc kim
-    kim += dai_ + mao
+    kim += mao
     kim = mo('lt-kim', G.e(0, -200, 118, 215, '#F4F7FF', 0), .8, 14) + kim + vai + G.lat(vai) + G.p('M-44,-62 L-36,-34 L-26,-58Z M30,-50 L40,-24 L48,-48Z', '#F6F8FB', 0)
     # Hỏa: nam, tóc là ngọn lửa, áo đỏ cam, gấu áo liếm lửa
     hoa = nguoi_(kieu='xu', da='#FFD9B0', toc='#F0602A', ao='#E8562A', ao_d='#B23A1C', vien='#FFC24A', dai='#FFC24A', giay='#8E2A18', co_ao='ho', mat='may_kiem')
