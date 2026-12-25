@@ -122,9 +122,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · lôi
 - **Bối cảnh:** Nhân giới, ch.531, chim bằng thượng cổ, chỉ còn di hài
 - **Truyện tả:** Tốc độ top mười, lôi quang điện hỏa; xương bạc
-- **Vẽ và lý do:** Bằng bạc tím; mỗi cánh một tia sét mảnh loang ra, đứt quãng chỗ ẩn chỗ hiện, nhánh mờ hơn, chéo từ trên phải xuống dưới trái (theo ý user); vệt gió dưới cánh vì tốc độ thuộc mười loại nhanh nhất. Màu lông tự chọn
+- **Vẽ và lý do:** Bằng bạc tím; mỗi cánh một tia chớp khối, một tia mảnh có nhánh, một tia nhỏ, chéo từ trên phải xuống dưới trái, không chạm thân (user chọn 2026-12-25); vệt gió dưới cánh vì tốc độ thuộc mười loại nhanh nhất. Màu lông tự chọn
 - **Cần soi:** Sét và vệt gió mới
-- **Duyệt:** ok; tia sét để tạm, không lấy làm mẫu sét cho con khác
+- **Duyệt:** ok; sét chốt lại 2026-12-25 (trộn tia khối và tia mảnh có nhánh)
 
 ### 2-4. thiên lý ly
 - **Tộc · hệ:** Yêu · không nêu

@@ -422,41 +422,55 @@ def thanh_cuc():
     return T(quang(s, '#4FE3C8') + s, .78)
 
 
+# Tia chớp (user chốt 2026-12-25 cho Lôi Bằng): cạnh thẳng, góc sắc, bề dày đều, chỉ nhọn ở đầu mút. Trộn tia khối và tia mảnh có nhánh.
+TIA_KHOI = [(24, -48), (-15, 3), (-1, 1), (-22, 46), (17, -9), (3, -7)]
+TIA_MANH = [(30, -48), (0, -14), (13, -10), (-12, 16), (-1, 20), (-30, 50)]
+TIA_NHANH = [(1, -15), (-30, 3)]
+
+
+def dat_tia(q, x, y, k, r):
+    c, n = math.cos(math.radians(r)), math.sin(math.radians(r))
+    return [(x + (a * c - b * n) * k, y + (a * n + b * c) * k) for a, b in q]
+
+
+def da_giac(q):
+    return 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in q) + 'Z'
+
+
+def ve_tia(v, ruot='#FFE24A', vien='#4E4592', day=4.2):
+    """Viền trước, ruột sau, góc sắc (miter)."""
+    return ''.join(f'<path d="{q}" fill="{vien}" stroke="{vien}" stroke-width="{day}" stroke-linejoin="miter" stroke-miterlimit="5"/>' for q in v) + ''.join(f'<path d="{q}" fill="{ruot}"/>' for q in v)
+
+
+def dai_tia(diem, w, goc_day=False):
+    """Dải gấp khúc cạnh thẳng, bề dày đều, chỉ vuốt nhọn ở hai đoạn đầu mút."""
+    n = len(diem) - 1
+    ph = []
+    for (x0, y0), (x1, y1) in zip(diem, diem[1:]):
+        l = math.hypot(x1 - x0, y1 - y0)
+        ph.append((-(y1 - y0) / l, (x1 - x0) / l))
+    a, b = [], []
+    for i, (x, y) in enumerate(diem):
+        r = 0 if i == n or (i == 0 and not goc_day) else w / 2
+        (ax, ay), (bx, by) = ph[max(i - 1, 0)], ph[min(i, n - 1)]
+        mx, my = ax + bx, ay + by
+        l = math.hypot(mx, my)
+        mx, my = mx / l, my / l
+        r /= max(.45, mx * ax + my * ay)
+        a.append((x + mx * r, y + my * r))
+        b.append((x - mx * r, y - my * r))
+    return da_giac(a + b[::-1])
+
+
 def loi_bang():
     """531: bằng thượng cổ, tốc độ trong mười loại nhanh nhất, lôi điện lực mạnh; di hài xương bạc. Bạc tím.
-    Mỗi cánh một tia sét mảnh loang ra, chỗ ẩn chỗ hiện, chéo từ trên phải xuống dưới trái; vệt gió dưới cánh."""
+    User chốt 2026-12-25: mỗi cánh một tia khối, một tia mảnh có nhánh, một tia nhỏ, chéo từ trên phải xuống dưới trái, không chạm thân; vệt gió dưới cánh."""
     s = G.to(G.doc('06'), {'#A9BBCD': '#8C84C2', '#6F849B': '#4E4592', '#EDF2F7': '#E8E8F2', '#E0A63A': '#F6E04A'})
-    # mỗi cánh là MỘT tia sét mảnh loang ra: thân đứt quãng chỗ ẩn chỗ hiện, nhánh mờ hơn; mọi đoạn thon nhọn hai đầu, không chồng nhau (theo góp ý user; TẠM, không bắt chước sang con khác)
-    def tia(diem, w, mo):
-        tr, ph, n = [], [], len(diem) - 1
-        for i, (x, y) in enumerate(diem):
-            (x0, y0), (x1, y1) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
-            dai = math.hypot(x1 - x0, y1 - y0)
-            r = 0 if i in (0, n) else w / 2
-            nx, ny = -(y1 - y0) / dai * r, (x1 - x0) / dai * r
-            tr.append(f'{x + nx:.1f},{y + ny:.1f}')
-            ph.append(f'{x - nx:.1f},{y - ny:.1f}')
-        v = 'M' + ' L'.join(tr + ph[-2:0:-1]) + 'Z'
-        return f'<g opacity="{mo}"><path d="{v}" fill="#4E4592" stroke="#4E4592" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="8"/><path d="{v}" fill="#FFE24A" stroke="none"/></g>'
-    # chéo từ trên phải xuống dưới trái theo người xem; bộ thứ hai nằm ở cánh lật nên x chạy ngược
-    # các đoạn cách nhau xa cho thoáng, mỗi cánh chỉ một thân và hai nhánh (theo góp ý user; TẠM, chưa phải mẫu sét chuẩn)
-    bo_tia = ((([(132, -230), (116, -204), (124, -201), (113, -185)], 3.8, 1),
-               ([(104, -171), (91, -152), (98, -149), (84, -128)], 4, 1),
-               ([(76, -115), (67, -101), (73, -99), (63, -84)], 3.2, 1),
-               ([(82, -182), (70, -173), (73, -168), (54, -155)], 2.8, .9),
-               ([(139, -180), (131, -163), (137, -160), (127, -139)], 2.8, .9)),
-              (([(60, -192), (76, -176), (70, -171), (83, -158)], 3.8, 1),
-               ([(93, -147), (106, -134), (100, -129), (115, -114)], 3.8, 1),
-               ([(102, -192), (117, -181), (113, -176), (134, -163)], 2.8, .9),
-               ([(62, -138), (70, -123), (65, -120), (75, -100)], 2.8, .9)))
-    d, trong = G.duong(s, 'M30,-140 C50,-200'), G.duong(s, 'M30,-140 C50,-184')
-    el = re.search(r'<path d="' + re.escape(trong) + r'"[^>]*/>', s).group(0)
-    k = iter(range(2))        # hai cánh hai bộ tia khác nhau cho hỗn loạn
-
-    def gan(m):
-        i = next(k)
-        return m.group(0) + G.cat(f'set-loibang{i}', d, ''.join(tia(*q) for q in bo_tia[i]))
-    s = re.sub(re.escape(el), gan, s)
+    manh = ((-112, -112, .74, -4), (136, -196, .82, -2))
+    khoi = ((-110, -186, .82, 6), (84, -107, .68, 8), (124, -118, .42, 4))
+    tia = ve_tia([dai_tia(dat_tia(TIA_MANH, *q), 5) for q in manh] + [dai_tia(dat_tia(TIA_NHANH, *q), 4, True) for q in manh]
+                 + [dai_tia(dat_tia(TIA_MANH, -143, -208, .4, 0), 3)] + [da_giac(dat_tia(TIA_KHOI, *q)) for q in khoi])
+    s = G.truoc(s, '<ellipse cx="0" cy="-108" rx="51"', tia)      # trên cánh, dưới thân
     gio = G.p('M44,-60 C84,-42 136,-54 178,-104 C146,-34 86,-22 44,-60Z', '#A9C4EA', 0) + G.p('M52,-34 C88,-14 128,-20 164,-54 C134,-4 86,2 52,-34Z', '#C4D8F2', 0)
     gio += G.n_('M150,-22 C166,-28 180,-42 186,-58 M60,-6 C84,4 108,4 128,-6', 4.4, '#A9C4EA')
     return T(gio + G.lat(gio) + s)
@@ -582,6 +596,7 @@ def nhan_dien():
     mat1 = G.e(36, 23, 10, 12, VIEN, 0) + G.e(36, 25, 7.4, 9, '#2FBF8A', 0) + G.e(39, 19, 3, 4, '#fff', 0) + G.p('M20,17 Q34,8 52,14 L50,8 L24,6Z', da, 0) + G.n_('M20,17 Q34,8 52,14 L61,6', 5.4, VIEN)
     doi = mat1 + G.lat(mat1)
     ma = G.e(60, 47, 12, 7, '#F2A9A0', 0)
+    mieng = G.p('M-11,55 Q-4,51 0,54 Q4,51 11,55 Q0,65 -11,55Z', '#C8384A', 0)
     mat = mat_ + ma + G.lat(ma) + doi + G.dat(0, -34, .66, doi) + mieng + mai
     return T(than + G.dat(0, -200, .6, mat))
 

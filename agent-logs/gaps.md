@@ -193,6 +193,7 @@
 
 ## Đã đóng
 
+- **G-136** ✅ Mẫu sét: đã chốt riêng cho Minh Lôi Thú (quấn chân, rẽ nhánh) và Lôi Bằng điểu (tia khối trộn tia mảnh) ngày 2026-12-25. Không có mẫu chung cho hệ lôi, con khác đưa phương án cho user.
 - **G-133** ✅ Thiếu Pillow: .venv đã có Pillow 13.0.0, `tools/xuat_linh_thu.py` chạy được 2026-12-25. Lưu ý: chạy lại sẽ đổi cả Mặc Giao (G-129), Chân Long, Thiên Long trên web; ba hình này đang giữ bản cũ.
 - **G-135** ✅ Vẽ lại 5 con đợt 1 theo mẫu lang, lân: user duyệt cả 5 ngày 2026-12-25, đã xuất vào web/static/linhthu (chưa deploy).
 - **G-132** 🟠 ✅ Khung dáng người cho quỷ thi, khôi lỗi, cự nhân: user duyệt cả lô 2-5 vẽ bằng `nguoi()`, `dau_nguoi()` ngày 2026-12-25; Xương Nô chuyển sang dáng sói.
@@ -235,7 +236,6 @@
 - **G-079** ⚪ 🔓 Dòng đời của đối tượng khái niệm chung (Huyền Thiên chi bảo, Thông Thiên Linh Bảo, Túi linh thú) là gộp nhiều vật; cân nhắc tách hoặc đánh dấu. Hint tự động lẫn tên người/vật cùng tên nên mỗi lô cần agent đối chiếu; còn D2 47, D3 232, D4 934 chưa làm.
 
 - **G-134** ⚪ 🔓 Mô tả DB thiếu ngoại hình đã có ở chương gốc (seq): ám thú (x00196, 1616: như cự lang phóng to, lông đen, đuôi dài), Từ Quang Thú (x00220, 2123: hơn mười mắt lồi trên đỉnh đầu), Hàn Thủy Tê (x00216, 2076: lam quang, dáng bò biển). Hình đã vẽ theo truyện; Hình cả ba con user đã duyệt 2026-12-25; còn lại chỉ là bổ sung mô tả vào DB.
-- **G-136** ⚪ 🔓 Tia sét của Lôi Bằng điểu user chưa ưng, để tạm; chưa có mẫu sét chuẩn cho các con hệ lôi. Minh Lôi Thú: user chọn tia lớn quấn chéo quanh chân có nhánh rẽ (`set_nhanh()` trong dot1_lai.py), đã chốt 2026-12-25, user nói không dùng cho mọi con hệ lôi. Lôi Bằng: user chọn màu vàng; user chọn tách đôi cả hai cánh, hai lần chỉnh dáng chưa đạt; user chọn trộn kiểu A (tia khối) và C (tia mảnh có nhánh): `kieu_tron()`, ô 3 thu-loi-bang.png, chờ duyệt rồi thay vào dot2.loi_bang().
 - **G-137** ⚪ 🔓 Mô tả DB lô 2-3 thiếu hoặc lệch so với chương gốc (seq): hỏa mãng Cực Âm (467: vảy đỏ lửa, vòng hoa văn tròn dưới đầu, mắt hồng quang), Hỏa Thiềm (784: mắt xanh lục, mây hồng khi thở), cự quy Linh giới (1210: thùng xe gỗ xanh), Giao Long trắng (2242). Hình đã sửa theo truyện 2026-12-25, dữ liệu chưa bổ sung. Lô 2-4, 2-5 cũng vậy: câu tả và seq từng con nằm ở dòng "Truyện tả" trong design/k7-linh-thu/duyet-dot2.md.
 - **G-138** 🟠 🔓 "ma phong" (x00186, DB ghi "Đàn ong ma") nhiều khả năng là gió ma: 1579:57 và 1582:77 tả ma phong là luồng gió đen ma thú cưỡi, 1554:61 chỉ nói "vượt qua đám ma phong". User chốt 2026-12-25: là gió, hình 2-4 đã vẽ lại thành cơn lốc xám đen. Còn lại: DB vẫn xếp là sinh vật với mô tả "Đàn ong ma", chờ user cho sửa (lưu ý 1579:35, 1581 có đoạn dùng "ma phong" cho đàn trùng có cánh, cần tách).
 - **G-139** ⚪ 🔓 Khi xuất web, khôi lỗi thú (x00012) phải dùng hình đại diện gộp trâu và rắn (`khoi_loi_thu_gop()`), chưa khai trong bảng `HINH` của `tools/xuat_linh_thu.py`.

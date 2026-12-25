@@ -6,21 +6,20 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Lôi Bằng: đã trộn sét kiểu A và C theo user (thu-loi-bang.png ô 3), chờ duyệt; 5 con đợt 1 đã vào web tại máy, chưa deploy
-next: User duyệt thì đưa kieu_tron() vào dot2.loi_bang(); đặt mốc chương rồi xuất web 64 con đợt 2
-blocker: Chờ user: chọn sét Lôi Bằng (G-136); sửa DB x00114, x00186 (G-138); hình Mặc Giao (G-129)
+stopped_at: Đã chốt 5 con đợt 1 (vào web tại máy) và sét Lôi Bằng (dot2-2.png); chưa deploy, chưa push
+next: Đặt mốc chương theo truyện gốc rồi xuất web 64 con đợt 2
+blocker: Chờ user: Mặc Giao, Chân Long, Thiên Long có lên web bản mới không (G-129); sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-25 — Vẽ lại 5 con linh thú đợt 1
-- design/k7-linh-thu/dot1_lai.py -> dot1-lai.png; bảng duyệt: duyet-dot1-lai.md
-- Bản cũ trong dot1.py, bao_lan_b.py giữ nguyên cho tới khi user duyệt
-- Câu hỏi: hoa văn Báo Lân Thú giữ nâu nhạt (user chốt 24/12) hay đen tuyền theo truyện 1690
+### ✅ 2026-12-25 — Vẽ lại 5 con linh thú đợt 1
+- design/k7-linh-thu/dot1_lai.py -> dot1-lai.png; user duyệt cả 5 con (duyet-dot1-lai.md), đã xuất vào web/static/linhthu, chưa deploy
+- Mặc Giao, Chân Long, Thiên Long có bản vẽ mới nhưng web giữ bản cũ, chờ user quyết
 
 ### 🚧 2026-12-25 — Duyệt từng con linh thú đợt 2
 - Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
-- Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
+- Lôi Bằng điểu: sét chốt lại 2026-12-25 (tia khối trộn tia mảnh có nhánh)
 - Đợt 2 đã duyệt đủ 64 con (lô 2-1 đến 2-5)
 - Hoa văn cổ thú: hoa_van_co.py, đã áp 4 con, user đã duyệt cả 4
 - Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; sửa DB x00186 ma phong thành gió, tách đàn trùng 1579–1581 (G-138); sửa DB x00114 thành Kim Bối Yêu Lang (lộ tên sớm: xuất hiện 336, gọi tên 340); hai chân dài của cự linh hoa (seq 1377, hình không vẽ)
