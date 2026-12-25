@@ -825,13 +825,30 @@ DUOI_CU = 'M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-
 DUOI_RONG = 'M178-282C156-299 161-329 194.5-348C192.5-337 198-327 202.5-314C206.5-316.5 209.3-321.5 209.3-328.5C215.3-322 216.8-311 211-300C205-286 192-274 178-282Z'      # ngọn lửa hai lọn: lọn chính ngọn ở giữa chùm, lọn phụ bên phải thấp hơn hẳn
 
 
+def mat_nho(s, k=.78):
+    """Thu nhỏ mắt khung 11 quanh tâm mỗi mắt (mắt, con ngươi, đốm sáng, mí trên), bề dày nét viền giữ nguyên. User 2026-12-25: mắt quá to so với mặt."""
+    X, Y = 94, 496
+    t = lambda x, y: (round((X + (abs(x) - X) * k) * (1 if x > 0 else -1), 1), round(Y + (y - Y) * k, 1))
+    for d in ('M42 508C54 456 116 446 146 482C136 534 74 548 42 508Z', 'M34 492C54 444 116 430 154 470'):
+        assert s.count(d) == 2
+        s = s.replace(d, re.sub(r'([\d.]+) ([\d.]+)', lambda m: '%s %s' % t(float(m[1]), float(m[2])), d))
+    def tron(m):
+        # đốm sáng lệch phải ở cả hai mắt, nên dời theo tâm mắt chứ không lấy đối xứng
+        x, y, rx, ry = map(float, m.groups())
+        c = X if x > 0 else -X
+        return '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f"' % (c + (x - c) * k, Y + (y - Y) * k, rx * k, ry * k)
+    s, n = re.subn(r'<ellipse cx="(-?(?:94|84|104)\.0)" cy="(4(?:94|80)\.0)" rx="([\d.]+)" ry="([\d.]+)"', tron, s)
+    assert n == 4, n
+    return s
+
+
 def rong(mau, mong='#93A1B5', may=False):
     """HÌNH MẪU RỒNG user chốt 2026-12-25: khung 11 + mặt má vuốt nhọn, râu mảnh cuộn, chân trảo ưng, lông đuôi ngọn lửa.
     mau: bảng đổi màu khung 11 (4F7DAE thân, 3E6893 gai lưng và chân xa, EFE3C2 sừng và râu, F0E3BC bụng, CBB98A vạch bụng, E2B24A bờm và đuôi, F2D27A ngọc trán, F0C24A mắt); mong: màu móng; may: giữ hai đám mây."""
     s = G.doc('11')
     if not may:
         s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', s)
-    s = rau_rong(vuot_giao(s, mong))
+    s = mat_nho(rau_rong(vuot_giao(s, mong)))
     for cu, moi in ((MAT_CU, MAT_RONG), (DUOI_CU, DUOI_RONG)):
         assert s.count(cu) == 1
         s = s.replace(cu, moi)
