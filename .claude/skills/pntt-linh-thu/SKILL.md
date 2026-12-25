@@ -143,7 +143,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Đuôi mảnh nhiều chiếc: như xúc tu mảnh cùng mọc từ chót đuôi, chụm lại, chồng lên nhau, ngọn cuộn; không xòe quạt đều, không thẳng như tua rua. Hàm `dot4.thuon()` vẽ dải thuôn.
 - Vây cá trên đầu: gốc giữa đầu, nằm phía trước mặt (đè lên đầu).
 - **Aura lửa cho MỌI con (thú, trùng, người)**: một ngọn lửa lớn màu nhạt phía sau bao lấy cả thân, mép nhòe, không viền: `dot4.aura_ngon(id, x, y, kx, ky)`. Không dùng `d.aura_lua()` rải từng lưỡi lửa quanh mép (user chê "rất phèn"). Ngọn cao nhất nằm sau đầu (lật kx âm nếu đầu bên trái).
-- Nhiều đuôi mọc từ một đuôi: cắt bỏ chóp đuôi gốc (clipPath evenodd), gốc các đuôi nằm trong đuôi gốc, phủ mảng màu thân không viền lên chỗ nối cho liền.
+- Nhiều đuôi mọc từ một đuôi (mẫu `dot4.di_thu_dau_ca()`): cắt bỏ chóp đuôi gốc (clipPath evenodd), nối một khúc đuôi ngắn tiếp đúng hai mép và dải bụng; vẽ các đuôi đè lên khúc, rồi phủ lại phần dưới khúc (không viền) để gốc chìm vào, kẻ lại hai mép. Không để gốc đuôi đứng trên mặt cắt thành khối đáy bằng, không để chóp nhọn cũ. Soi chỗ nối bằng ảnh phóng to riêng vùng đó.
 - Nhiều đầu trên thú bốn chân: đầu gắn thẳng vào vai, thấp, không vẽ cổ (user 2026-12-26).
 
 ### Trước khi đưa user xem
