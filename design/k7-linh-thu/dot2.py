@@ -703,13 +703,13 @@ def huyet_tuyen():
     return G.dat(-17, 0, .92, aura_khoi(s, cum, dai) + s)          # user 2026-12-25: aura khói đỏ mờ
 
 
-def han_khi():
+def han_khi(ngoai='#C3D0D6', trong='#FFFFFF', net='#B7C6CE', sao='#A9BBC5'):
     """Hàn khí phà ra trước miệng: luồng hơi trắng sương mờ (user: mờ thôi, không xanh nước biển), hẹp ở miệng, nở dần sang trái xuống dưới; trong luồng có vài tinh thể băng."""
     hoi = ((-4, -203, 6), (-18, -198, 9), (-36, -191, 13), (-58, -184, 17), (-84, -177, 22), (-114, -172, 26), (-146, -170, 24), (-128, -194, 19), (-100, -154, 18), (-134, -148, 18), (-166, -154, 15), (-168, -182, 14))
     ve = lambda k, m: ''.join(G.e(x, y, r * k, r * k, m, 0) for x, y, r in hoi)
     nh = lambda i, d, o, nd: f'<filter id="{i}" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="{d}"/></filter><g opacity="{o}" filter="url(#{i})">{nd}</g>'
-    xoay = n_('M-30 -193C-56 -190 -72 -196 -92 -188M-62 -174C-90 -160 -112 -178 -140 -166C-156 -158 -148 -144 -138 -150', 2.6, '#B7C6CE')
-    return nh('hk1', 7, .5, ve(1.12, '#C3D0D6')) + nh('hk2', 6, .75, ve(.8, '#FFFFFF')) + xoay + ''.join(sao4(x, y, r, '#A9BBC5') for x, y, r in ((-110, -192, 6), (-156, -172, 7), (-118, -146, 5)))
+    xoay = n_('M-30 -193C-56 -190 -72 -196 -92 -188M-62 -174C-90 -160 -112 -178 -140 -166C-156 -158 -148 -144 -138 -150', 2.6, net)
+    return nh('hk1', 7, .5, ve(1.12, ngoai)) + nh('hk2', 6, .75, ve(.8, trong)) + xoay + ''.join(sao4(x, y, r, sao) for x, y, r in ((-110, -192, 6), (-156, -172, 7), (-118, -146, 5)))
 
 
 def han_giao():
@@ -1091,7 +1091,7 @@ def quy_khoi_loi():
 
 
 def thiem_co():
-    """784:19-21, 113: như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; mỗi khi hít thở trên thân hiện một đám mây màu hồng. Mây toả hai bên thân, gốc khuất sau lưng.
+    """784:19-21, 113: như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; mỗi khi hít thở trên thân hiện một đám mây màu hồng: vẽ thành khói hồng mờ thở ra từ miệng (user 2026-12-25).
     Cổ thú (user 2026-12-25): hoa văn cổ vàng ở bốn chân và dáng ria mép cuộn vào lỗ mũi, thay các đốm vàng của khung."""
     s = re.sub(r'<ellipse [^>]*fill="#F6A53C"[^>]*/>', '', G.doc('13'))
     # user 2026-12-25: hoa văn nhỏ ở bốn chân, nghiêng xuôi theo chiều chân; cặp ria: đầu cuộn vào lỗ mũi, đuôi vuốt sang hai bên; trán, má bỏ
@@ -1101,11 +1101,13 @@ def thiem_co():
     s = re.sub(r'<ellipse cx="9" cy="-140"[^>]*/>', '', s)
     ria = HV.moc(14, -140, 90, .86, 62, -10, 10, 8.4, 1.1) + G.e(14, -140, 3, 3.6, G.VIEN, 0)
     s += HV.doi(ria + chan(55, -26, .66, -7))
-    m = ((-172, -28, 20), (-146, -58, 27), (-112, -84, 30), (-128, -22, 24), (-112, -48, 28), (112, -48, 28), (172, -26, 19), (150, -52, 25), (118, -84, 32), (128, -22, 24), (154, -88, 18))
-    may = ''.join(G.e(x, y, r, r, '#F6A9BC', 3.6) for x, y, r in m) + ''.join(G.e(x, y, r - 1.8, r - 1.8, '#F6A9BC', 0) for x, y, r in m)
-    may += G.n_('M-160,-62 C-156,-74 -140,-74 -136,-62 M-180,-26 C-178,-36 -166,-36 -162,-26 M134,-50 C138,-62 154,-62 158,-50 M160,-22 C162,-32 174,-32 176,-22', 3, '#DE7F98')
-    i = s.index('/>') + 2          # sau bóng đổ
-    return T(s[:i] + may + s[i:])
+    # user 2026-12-25: kiềng vàng ở cổ, miệng thở khói hồng mờ, aura lửa đỏ mờ
+    cung = 'M-66,-84 C-44,-40 44,-40 66,-84'
+    kieng = G.n_(cung, 17, G.VIEN) + G.n_(cung, 10.4, '#E8B33C') + G.n_('M-50,-67 C-30,-49 -10,-45 6,-46', 2.8, '#FBE08A')
+    s = G.truoc(s, '<path d="M-106,-128', kieng)
+    cho = ((-62, -190, 1, -34), (0, -204, 1.15, 0), (62, -190, 1, 34), (-102, -156, .95, -52), (102, -156, .95, 52), (-90, -112, .9, -44), (90, -112, .9, 44), (-106, -70, .85, -52), (106, -70, .85, 52), (-112, -34, .75, -66), (112, -34, .75, 66))
+    khoi = han_khi('#F29BB4', '#FFD3DF', '#DE7F98', '#F6A9BC')
+    return T(aura_lua(s, cho, ('#E8392A', '#FF7A55')) + s + G.dat(-22, -102, .78, G.dat(4, 203, 1, khoi), 8))
 
 
 # ---------- lô 4: giáp xác, trùng, hoa, cá (vẽ lại 2026-12-25 theo ra-soat-dot2.md, skill pntt-linh-thu) ----------
