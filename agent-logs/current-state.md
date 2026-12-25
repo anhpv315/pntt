@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: đưa 129 hình lên web và deploy
-state: IN_PROGRESS
-stopped_at: Đang push và deploy bản 129 hình linh thú
+state: PAUSED
+stopped_at: Đã deploy 129 hình linh thú lên pnttwiki.io.vn; push GitHub chưa được (máy thiếu thông tin đăng nhập)
 next: Chọn cách vẽ đợt 4 (riêng từng con hay chung khung)
-blocker: Chờ user: cách vẽ đợt 4; Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138)
+blocker: Chờ user: git push; cách vẽ đợt 4; G-129; G-138
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
 
