@@ -6,9 +6,9 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-3 (14 con) đã sửa theo chương gốc, chờ user duyệt từng con
-next: User góp ý lô 2-3, sửa rồi duyệt tiếp lô 2-4, 2-5; vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
-blocker: G-132 (khung dáng người) chỉ chặn vẽ lại lô 2-5
+stopped_at: Lô 2-3, 2-4, 2-5 (39 con) đã áp góp ý và sửa theo chương gốc, chờ user góp ý từng con
+next: Sửa theo góp ý user cho lô 2-3 đến 2-5; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
+blocker: Chờ user góp ý; 6 câu cần chốt ở mục chi tiết
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
@@ -16,8 +16,9 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
 - Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
-- Lô 2-3 cần hỏi user: ba con giao cùng khung chỉ khác màu; cự quy Linh giới không có mô tả, có thể bỏ
-- Lô 5 vẽ lại sau G-132; thi lang dùng form lang(). Chưa xuất web (G-133)
+- Lô 2-3, 2-4, 2-5 đã áp góp ý và đối chiếu chương gốc, user xem cả ba lô một lượt
+- Chờ user chốt: màu Huyết Tuyến Giao; giữ hay bỏ Địa Giao; mây hồng Hỏa Thiềm; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
+- Chưa xuất web (G-133)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
 - 48 con ghép đúng logic hình thể: bộ phận mọc từ thân, hoa văn cắt theo đường bao, vật cầm trong tay, không chi tiết lơ lửng

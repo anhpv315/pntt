@@ -337,33 +337,33 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 ### 4-1. Song vĩ nhân diện hạt
 - **Tộc · hệ:** Yêu · độc (suy: bọ cạp)
 - **Bối cảnh:** Nhân giới, ch.1062, hạng 29 bảng linh trùng, ấu trùng nuôi trong bảo kính
-- **Truyện tả:** Hai đuôi, bốn cánh, văn mặt người trên lưng
-- **Vẽ và lý do:** Đủ ba đặc điểm. Màu cam nâu tự chọn
-- **Cần soi:** Văn mặt người rất mờ
+- **Truyện tả:** Hai đuôi, bốn cánh, văn mặt người trên lưng (seq 1062:67-75)
+- **Vẽ và lý do:** Thân xanh biếc, hai đuôi đen, mắt vàng, bốn cánh trong; văn mặt người trên trán
+- **Cần soi:** Văn mặt người nhỏ, ở bảng thu nhỏ khó thấy
 - **Duyệt:** 
 
 ### 4-2. Cự Tích Dịch
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Linh giới, ch.1297, cỡ Luyện Hư, nghi phá Linh Vân Chu
-- **Truyện tả:** Bích lục, đốm đen như đồng tiền, hai sừng đỏ san hô, lưỡi dài trong suốt
-- **Vẽ và lý do:** Đúng theo từng chi tiết
-- **Cần soi:** Hình nhỏ so với con cao năm sáu chục trượng
+- **Truyện tả:** Bích lục, đốm đen như đồng tiền, hai sừng đỏ san hô, lưỡi dài trong suốt (seq 1297:97)
+- **Vẽ và lý do:** Đủ từng chi tiết; lưỡi cuộn gọn trước mõm, tăng cỡ nhẹ (1.16)
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 4-3. cự giải
 - **Tộc · hệ:** Yêu · không nêu (phun bọt tinh khí)
 - **Bối cảnh:** Linh giới, ch.1472, bị xà nhân giết
-- **Truyện tả:** Hai càng lớn, con ngươi xanh, giáp xanh có gai, tám chân
-- **Vẽ và lý do:** Cua xanh, mắt xanh, bỏ bọt rời
-- **Cần soi:** Thấy ba chân mỗi bên (6), truyện ghi tám chân
+- **Truyện tả:** Cao hơn mười trượng, thanh quang như mặc chiến giáp xanh, giáp có gai nhọn, hai càng lớn, mắt xanh (seq 1472:115-119)
+- **Vẽ và lý do:** Đủ tám chân, gai trên mép mai, càng nối liền tay
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 4-4. Bọ ngựa
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Nhân giới, ch.337-340, "Kim bối yêu lang" hạng 73, bị Hàn Lập giết
-- **Truyện tả:** Xám đen, mắt lục, cánh xám dài, chi trước như khảm đao
-- **Vẽ và lý do:** Xám đen, mắt lục, cánh khép dọc bụng
-- **Cần soi:** Chi trước nhỏ, không ra khảm đao
+- **Truyện tả:** Xám đen, mắt lục, cánh xám dài, chi trước như khảm đao (seq 337:33-61)
+- **Vẽ và lý do:** Chi trước là lưỡi đao thép lớn, cánh xám khép dọc bụng
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 4-5. Thiết Hỏa Kiến
@@ -385,25 +385,25 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 ### 4-7. Hắc Huyết Nghĩ
 - **Tộc · hệ:** Không xếp tộc · không nêu
 - **Bối cảnh:** Linh giới, ch.1328, đàn hơn trăm con, bát cấp
-- **Truyện tả:** Kiến máu đen dài một thước, cánh xanh
-- **Vẽ và lý do:** Thân đen, bụng đỏ máu, cánh xanh
-- **Cần soi:** Cùng khung với Thiết Hỏa Kiến
+- **Truyện tả:** Kiến máu đen dài một thước, có cánh xanh (seq 1329:125-127)
+- **Vẽ và lý do:** Thân xám đen, một đôi cánh lục lớn, răng nanh, mắt độc
+- **Cần soi:** Bỏ bụng đỏ máu của bản trước vì truyện không tả
 - **Duyệt:** 
 
 ### 4-8. ma phong
 - **Tộc · hệ:** Ma · không nêu
 - **Bối cảnh:** Linh giới, ch.1554, cản đường ba người hai ngày
-- **Truyện tả:** Chỉ nhắc đàn ong ma
-- **Vẽ và lý do:** Ong đen tím, màu tự chọn
-- **Cần soi:** Toàn bộ là suy đoán
+- **Truyện tả:** Chỉ nhắc "ma phong"; đọc quanh các chỗ này thì nhiều khả năng là GIÓ ma, không phải ong (seq 1554:61, 1577-1582)
+- **Vẽ và lý do:** Giữ nguyên hình ong đen tím
+- **Cần soi:** User quyết: bỏ con này hay giữ (G-138)
 - **Duyệt:** 
 
 ### 4-9. đàn ong đỏ
 - **Tộc · hệ:** Ma · huyết (bắn tia máu)
 - **Bối cảnh:** Linh giới, ch.2095
-- **Truyện tả:** Ong đỏ to bằng ngón tay, tanh nồng, bay thành mây
-- **Vẽ và lý do:** Ong đỏ, kim đuôi đỏ máu
-- **Cần soi:** Nét dễ thương, không gợi hung dữ
+- **Truyện tả:** Ong đỏ tươi to bằng ngón tay, tanh nồng, bay thành mây (seq 2158:75-77)
+- **Vẽ và lý do:** Không đổi: ong đỏ, kim đuôi đỏ máu
+- **Cần soi:** Nét còn hiền
 - **Duyệt:** 
 
 ### 4-10. cự linh hoa
@@ -417,123 +417,123 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 ### 4-11. Phi Hồng Ngư
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Linh giới, ch.1664, sống đàn, đã tuyệt diệt, nội đan làm Thất Thải đan
-- **Truyện tả:** Dài nửa thước, bích lục, hai cánh lưng, đầu như độc xà, bụng có móng trong suốt
-- **Vẽ và lý do:** Khung cá đổi xanh, thay vây lưng bằng cánh, thêm mắt khe và lưỡi chẻ, móng dưới bụng
-- **Cần soi:** Đầu vẫn tròn như cá voi, chưa ra đầu độc xà; cánh nhỏ
+- **Truyện tả:** Dài nửa thước, bích lục, lưng hai cánh, đầu như độc xà, bụng có đôi móng trong suốt (seq 1664:61)
+- **Vẽ và lý do:** Đầu độc xà lấy từ khung rắn, má bạnh; đôi cánh mọc từ lưng; móng trong mờ dưới bụng
+- **Cần soi:** -
 - **Duyệt:** 
 
-## Lô 2-5: Khôi lỗi, quỷ thi, dáng người (CHƯA vẽ lại, đây là bản đầu) (14 con)
+## Lô 2-5: Khôi lỗi, quỷ thi, dáng người (14 con)
 
 ![lô 5](dot2-5.png)
 
 ### 5-1. thi lang
 - **Tộc · hệ:** Quỷ · thi hỏa xanh
 - **Bối cảnh:** Nhân giới, ch.949, cao ba trượng, bị phi châm đâm rồi chạy
-- **Truyện tả:** Sói khổng lồ lông xanh, lục diễm hộ thể, phun thi hỏa
-- **Vẽ và lý do:** Khung thú xanh, mắt sáng, lửa xanh
-- **Cần soi:** Mặt mèo, lửa bay rời thân. Định sửa: đầu sói, lửa ôm thân
+- **Truyện tả:** Sói khổng lồ lông xanh, vuốt đen, mắt đỏ, phun thi hỏa khi đánh (seq 949:37-41)
+- **Vẽ và lý do:** Dáng theo mẫu lang() đã chốt; bỏ lửa rời thân
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 5-2. khôi lỗi cự viên
 - **Tộc · hệ:** Khôi lỗi (Nhân) · không nêu
 - **Bối cảnh:** Nhân giới, ch.420-440, đàn hàng chục đến hơn trăm con
-- **Truyện tả:** Hình vượn cao to, cao hai trượng, mắt lạnh
-- **Vẽ và lý do:** Vượn nâu gỗ, ốc kim loại, mắt đỏ. Chất gỗ tự chọn
-- **Cần soi:** Ốc quá nhỏ, trông như vượn thường
+- **Truyện tả:** Thanh sắc cự hầu (khỉ lớn màu xanh), cao hai trượng, miệng rộng răng to, mắt lạnh (seq 401:189, 420:107)
+- **Vẽ và lý do:** Vượn xanh kim loại, tấm giáp ngực, khớp vai, đinh tán
+- **Cần soi:** Tấm giáp ngực, khớp vai, đinh tán tự thêm để ra chất khôi lỗi
 - **Duyệt:** 
 
 ### 5-3. khôi lỗi thú
 - **Tộc · hệ:** Khôi lỗi (Nhân) · không nêu
 - **Bối cảnh:** Nhân giới, ch.308, Hàn Lập dùng
-- **Truyện tả:** Cao một trượng, dữ tợn, hình thanh mãng hoặc hồng ngưu, miệng khổng lồ
-- **Vẽ và lý do:** Khung thú nâu, đinh ốc
-- **Cần soi:** Đang là mèo nâu. Định sửa: dáng hồng ngưu
+- **Truyện tả:** Khôi lỗi thú há miệng bắn cột sáng to như miệng bát; DB: cao một trượng, dáng hồng ngưu hoặc thanh mãng (seq 302, 305)
+- **Vẽ và lý do:** Dáng hồng ngưu, đinh tán, miệng có ánh sáng
+- **Cần soi:** Chỉ vẽ dạng hồng ngưu, không vẽ dạng thanh mãng
 - **Duyệt:** 
 
 ### 5-4. đồng giáp luyện thi
 - **Tộc · hệ:** Quỷ · thi
 - **Bối cảnh:** Nhân giới, ch.737, thi binh Âm La Tông
-- **Truyện tả:** Không tả ngoài tên "đồng giáp"
-- **Vẽ và lý do:** Mặt xám, giáp đồng
-- **Cần soi:** Mặt vượn (G-132)
+- **Truyện tả:** Luyện thi mặc giáp đồng (seq 743:91-93)
+- **Vẽ và lý do:** Dáng người, mũ và giáp đồng, mắt đỏ, răng nanh
+- **Cần soi:** Khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-5. huyết khôi lỗi
 - **Tộc · hệ:** Không xếp tộc · huyết
 - **Bối cảnh:** Linh giới, ch.1388, phân thân khôi lỗi của Địa Huyết
-- **Truyện tả:** Tiểu nhân đỏ máu, mặt vô cảm, cánh đỏ, huyết sắc trường đao, giáp đỏ
-- **Vẽ và lý do:** Đỏ, giáp đỏ
-- **Cần soi:** Mặt vượn, thiếu cánh và đao (G-132)
+- **Truyện tả:** Tiểu nhân đỏ máu, mặt vô cảm, cánh đỏ, huyết sắc trường đao, giáp đỏ (seq 1388:13-17, 37)
+- **Vẽ và lý do:** Đủ cánh, đao nằm trong tay, giáp có phù văn, mặt vô cảm
+- **Cần soi:** Khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-6. Yêu thi (Cực Âm)
 - **Tộc · hệ:** Chưa có mục trong DB · thi
 - **Bối cảnh:** Nhân giới, ch.401
-- **Truyện tả:** Xanh biếc, giáp sắt đen, mắt lục, móng hắc mang
-- **Vẽ và lý do:** Da xanh, giáp đen, mắt đỏ
-- **Cần soi:** Mặt vượn; mắt phải lục, thiếu móng (G-132)
+- **Truyện tả:** Xanh biếc, giáp sắt đen, mắt lục, móng hắc mang (seq 401:143, 171)
+- **Vẽ và lý do:** Đủ bốn điểm; đầu trọc, răng vàng
+- **Cần soi:** Khung dáng người tạm (G-132); đầu trọc tự chọn nếu bạn thấy khác phim
 - **Duyệt:** 
 
 ### 5-7. Quỷ Dạ Xoa
 - **Tộc · hệ:** Quỷ · quỷ hỏa
 - **Bối cảnh:** Nhân giới, ch.430
-- **Truyện tả:** Cương thi lông xanh có sừng, cầm bạch cốt xoa
-- **Vẽ và lý do:** Lông xanh, hai sừng, xoa, lửa xanh
-- **Cần soi:** Mặt vượn, xoa đứng rời tay, lửa lơ lửng (G-132)
+- **Truyện tả:** Hình người phủ lông dài xanh của cương thi, đầu có cái sừng, tay nắm bạch cốt đoản xoa (seq 430:157-159)
+- **Vẽ và lý do:** Một sừng, mặt cương thi, xoa xương trong tay; bỏ lửa
+- **Cần soi:** Thân dùng khung vượn đổi mặt
 - **Duyệt:** 
 
 ### 5-8. Xương Nô
 - **Tộc · hệ:** Quỷ · huyết
 - **Bối cảnh:** Linh giới, ch.1334-1336, Dạ Xoa Vương nuôi bằng máu
-- **Truyện tả:** Hình sói, tay vượn, cánh dơi đỏ tươi, xúc tu huyết hồng
-- **Vẽ và lý do:** Vượn đỏ thêm cánh
-- **Cần soi:** Chưa ra dáng sói, thiếu xúc tu. Định sửa: dáng sói đứng
+- **Truyện tả:** Hình sói, tay vượn, cánh dơi đỏ tươi; xúc tu huyết hồng chỉ phun ra khi đánh (seq 1335:49-65, 1336:55)
+- **Vẽ và lý do:** Đầu sói theo mẫu, thân và tay vượn, cánh dơi; lưỡi chẻ, không vẽ cả chùm xúc tu
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 5-9. Âm giáp huyền quỷ
 - **Tộc · hệ:** Quỷ · quỷ hỏa xanh
 - **Bối cảnh:** Linh giới, ch.1414, tám nghìn quỷ binh
-- **Truyện tả:** Hắc giáp, da xám như xác khô, đầu bọc lửa xanh, ẩn hiện đầu lâu
-- **Vẽ và lý do:** Giáp đen, da xám, lửa trên đầu
-- **Cần soi:** Mặt vượn, lửa không bọc đầu, không đầu lâu (G-132)
+- **Truyện tả:** Hắc giáp, da xám như xác khô, đầu bọc lửa xanh, ẩn hiện đầu lâu (seq 1414:91)
+- **Vẽ và lý do:** Đầu lâu trong lửa xanh, giáp đen, tay xám cầm giáo
+- **Cần soi:** Loại binh khí tự chọn; khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-10. Thanh Đồng khôi lỗi
 - **Tộc · hệ:** Khôi lỗi (Nhân) · kim (suy từ tên)
 - **Bối cảnh:** Linh giới, ch.1831, hơn bảy vạn còn lại trước trận
-- **Truyện tả:** Đồng nhân khoác chiến giáp, cầm binh khí
-- **Vẽ và lý do:** Xanh đồng, giáp ngực
-- **Cần soi:** Mặt vượn, thiếu binh khí (G-132)
+- **Truyện tả:** Đồng nhân khoác chiến giáp, cầm binh khí (seq 1833:107)
+- **Vẽ và lý do:** Tượng đồng xanh, mũ, giáp, đao trong tay
+- **Cần soi:** Loại binh khí tự chọn; khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-11. Thiên Quỷ
 - **Tộc · hệ:** Quỷ · không nêu
 - **Bối cảnh:** Minh giới, ch.1825, tương đương Luyện Hư hậu kỳ
-- **Truyện tả:** Đỏ, không lông, như viên hầu, sừng đen, đuôi móc xanh, cánh tím, cao hơn mười trượng
-- **Vẽ và lý do:** Vượn đỏ, sừng, cánh tím
-- **Cần soi:** Vẫn có lông, thiếu đuôi móc, cánh mọc sau đầu
+- **Truyện tả:** Đỏ, không lông, như viên hầu, sừng đen, đuôi móc xanh, cánh tím, cao hơn mười trượng (seq 1817:37, 47)
+- **Vẽ và lý do:** Thân trơn không lông, đủ sừng, đuôi móc, cánh mọc từ lưng, tăng cỡ nhẹ
+- **Cần soi:** -
 - **Duyệt:** 
 
 ### 5-12. Cự thử
 - **Tộc · hệ:** Ma · không nêu
 - **Bối cảnh:** Linh giới, ch.1578, dẫn ma thú tìm Chi tiên
-- **Truyện tả:** Chuột khổng lồ thân người, cầm pháp bàn
-- **Vẽ và lý do:** Vượn nâu, tai tròn, pháp bàn
-- **Cần soi:** Không ra chuột, tai và bàn rời (G-132)
+- **Truyện tả:** Chuột khổng lồ thân người, cầm pháp bàn (seq 1558, 1578:45)
+- **Vẽ và lý do:** Đầu chuột, đuôi, khố, pháp bàn trong tay, tăng cỡ nhẹ
+- **Cần soi:** Khố tự thêm; khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-13. Thượng Cổ Cự Nhân
 - **Tộc · hệ:** Dị tộc · không nêu
 - **Bối cảnh:** Linh giới, ch.1231, chỉ nghe đồn
-- **Truyện tả:** Cao hơn mười trượng, hai bàn tay cực lớn, loại một mắt
-- **Vẽ và lý do:** Vượn nâu trơn
-- **Cần soi:** Không một mắt, tay không lớn (G-132)
+- **Truyện tả:** Cao mấy trăm trượng, nửa thân trên bám bùn vàng, hai cánh tay khổng lồ, mũi tẹt, miệng rộng tới má, răng sắc (seq 1245:35-43); loại một mắt theo mô tả DB
+- **Vẽ và lý do:** Một mắt, bùn vàng trên ngực, tay lớn, mũi tẹt, miệng rộng răng nhọn, tăng cỡ (1.13)
+- **Cần soi:** Khố da tự thêm; khung dáng người tạm (G-132)
 - **Duyệt:** 
 
 ### 5-14. Tử Mẫu Chân Ma
 - **Tộc · hệ:** Ma · ma diễm đen, độc
 - **Bối cảnh:** Ma giới, ch.1825, mười ba cỗ, tử ma của Lam tôn giả
-- **Truyện tả:** Hài cốt hóa ma nữ trắng cao hai trượng, ma diễm đen, mắt lưu ly
-- **Vẽ và lý do:** Vượn trắng, mảng tối sau thân
-- **Cần soi:** Không ra hài cốt hay nữ, ma diễm không thấy (G-132)
+- **Truyện tả:** Hài cốt trắng hếu, mắt huyết quang, tiếng cười nữ tử, tay sinh tiêm giáp dài; DB: ma diễm đen (seq 1816:45, 65-75)
+- **Vẽ và lý do:** Bộ xương nữ tóc dài, mắt đỏ, móng dài, hắc khí mỏng ôm thân
+- **Cần soi:** Tóc dài tự thêm để ra dáng nữ
 - **Duyệt:** 

@@ -135,5 +135,5 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 - Ghi lỗi mới gặp vào mục "Bài học" ở trên nếu là lỗi kiểu mới.
 
 ## Giới hạn hiện tại
-- Chưa có khung dáng người cho quỷ thi, khôi lỗi người, cự nhân (G-132); đang chờ user chốt dùng khung chibi nhân vật (`design/k6-nhan-vat`, skill `pntt-ve`) hay làm khung riêng.
+- Khung dáng người (quỷ thi, khôi lỗi người, cự nhân): đang dùng tạm `nguoi()`, `dau_nguoi()` trong `dot2.py`, mặt theo khung nhân vật k6; user chưa chốt (G-132).
 - Máy chưa có Pillow: `tools/xuat_linh_thu.py` không chạy được cho tới khi cài.
