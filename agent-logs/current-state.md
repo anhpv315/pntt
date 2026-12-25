@@ -20,6 +20,8 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Hoa văn cổ thú: hoa_van_co.py, đã áp 4 con, user đã duyệt cả 4
 - Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; sửa DB x00186 ma phong thành gió, tách đàn trùng 1579–1581 (G-138); sửa DB x00114 thành Kim Bối Yêu Lang (lộ tên sớm: xuất hiện 336, gọi tên 340); hai chân dài của cự linh hoa (seq 1377, hình không vẽ); khung dáng người tạm (G-132)
 - Chưa xuất web (G-133)
+- Đề xuất chờ user trả lời: x00114 chỉ hiện tên Kim Bối Yêu Lang từ chương 340; sửa x00186 thành gió; cự linh hoa giữ hình không chân; push nhánh web-wiki (hơn 100 commit chưa lên GitHub)
+- Điểm bắt đầu phiên sau: đổi màu khôi lỗi lô 2-5 theo mục "Khôi lỗi" trong skill, xuất `python3 -B dot2.py 5`, đưa dot2-5.png cho user góp ý
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
 - 48 con ghép đúng logic hình thể: bộ phận mọc từ thân, hoa văn cắt theo đường bao, vật cầm trong tay, không chi tiết lơ lửng
