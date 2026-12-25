@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: Xếp lại mục linh thú và vẽ phần còn thiếu
 state: IN_PROGRESS
-stopped_at: Đã vẽ 19 mục bù và hình bóng không xác định (dot-bu-1/2.png), chờ duyệt; chưa xuất web, chưa push
+stopped_at: Đã sửa 6 con đợt bù theo góp ý lần 1 (dot-bu-1.png), chờ duyệt; dot-bu-2.png chưa có góp ý; chưa xuất web, chưa push
 next: User duyệt dot-bu, rồi đặt mốc chương và xuất web 64 con đợt 2, 3 cùng 19 mục bù
 blocker: Chờ user: duyệt dot-bu; bản mới Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md

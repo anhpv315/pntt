@@ -11,7 +11,6 @@ import dot2 as d
 import ghep as G
 import hoa_van_co as HV
 import khung as K
-import linh_thu as lt
 import ve_lua_chon as t
 
 V = d.VIEN
@@ -32,18 +31,6 @@ def mo(ten, x, o=.5, n=7):
     return f'<filter id="{ten}" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="{n}"/></filter><g opacity="{o}" filter="url(#{ten})">{x}</g>'
 
 
-def gai_long(cx, cy, rx, ry, dai, so, f, a0=0, a1=360, hat=3):
-    """Lông cứng dựng quanh một hình bầu dục, dài ngắn không đều."""
-    r = random.Random(hat)
-    o = ''
-    for i in range(so):
-        a = math.radians(a0 + (a1 - a0) * (i + .5) / so + r.uniform(-3, 3))
-        L = dai * r.uniform(.72, 1.12)
-        x, y, ux, uy = cx + rx * math.cos(a), cy - ry * math.sin(a), math.cos(a), -math.sin(a)
-        o += G.p(f'M{x - uy * 6:.1f},{y + ux * 6:.1f} L{x + ux * L:.1f},{y + uy * L:.1f} L{x + uy * 6:.1f},{y - ux * 6:.1f}Z', f, 3)
-    return o
-
-
 # ---------- thú, chim ----------
 def liet_phong():
     """531: "Phong huynh thân thể Linh Cầm", có đôi Phong Hỏa Sí; 524: loài phong, nổi tiếng tốc độ. Loài chim xanh gió, chót cánh màu lửa. Màu lông tự chọn theo thuộc tính phong."""
@@ -56,7 +43,30 @@ def liet_phong():
     for k in (1, 2):
         j = phan[k].index('/>') + 2
         ra += f'd="{c}"' + phan[k][:j] + lop(k) + phan[k][j:]
-    return d.T(ra)
+    # user 2026-12-25: thêm chút gió quanh thân; luồng gió cuộn đầu, vòng sau và vòng trước chân, có dải mờ đi kèm
+    def luong(P, w):
+        """Một luồng gió: đi theo các đoạn bezier, thon nhọn hai đầu."""
+        D = []
+        for a, b, c_, e_ in P:
+            for k in range(17):
+                u = k / 16
+                D.append(tuple((1 - u) ** 3 * a[q] + 3 * (1 - u) ** 2 * u * b[q] + 3 * (1 - u) * u * u * c_[q] + u ** 3 * e_[q] for q in (0, 1)))
+        D = [p for k, p in enumerate(D) if not k or p != D[k - 1]]
+        L, R = [], []
+        for k, (x, y) in enumerate(D):
+            (x0, y0), (x1, y1) = D[max(k - 1, 0)], D[min(k + 1, len(D) - 1)]
+            n = math.hypot(x1 - x0, y1 - y0) or 1
+            h = w / 2 * math.sin(math.pi * min(1, (k + .4) / len(D))) ** .7
+            L.append(f'{x - (y1 - y0) / n * h:.1f},{y + (x1 - x0) / n * h:.1f}'); R.append(f'{x + (y1 - y0) / n * h:.1f},{y - (x1 - x0) / n * h:.1f}')
+        return G.p('M' + ' L'.join(L + R[::-1]) + 'Z', '#F2FFFB', 1.8).replace(V, '#6DBFB2')
+    guong = lambda P: [[(-x, y) for x, y in q] for q in P]
+    tren = [[(-66, -286), (-96, -322), (-160, -326), (-184, -290)], [(-184, -290), (-198, -262), (-178, -240), (-166, -254)]]
+    duoi = [[(-196, -118), (-170, -66), (-110, -46), (-58, -52)]]
+    truoc_ = [[(-160, -22), (-100, 4), (-10, -2), (62, -20)], [(62, -20), (112, -32), (146, -34), (142, -54)], [(142, -54), (137, -70), (116, -64), (123, -50)]]
+    phu = [[(-128, -38), (-96, -24), (-62, -22), (-32, -27)]]
+    sau_ = luong(tren, 6) + luong(guong(tren), 6) + luong(duoi, 6) + luong(guong(duoi), 6)
+    suong = mo('phong-mo', luong(tren, 30) + luong(guong(tren), 30) + luong(duoi, 34) + luong(guong(duoi), 34) + luong(truoc_, 34), .55, 8)
+    return d.T(suong.replace('#F2FFFB', '#BDEBE1').replace('#6DBFB2', '#BDEBE1') + sau_ + ra + luong(truoc_, 7) + luong(phu, 5))
 
 
 def la_mien():
@@ -81,36 +91,45 @@ def la_mien():
 
 
 def am_thu_bon_mat():
-    """567-568: cự thú đứng hai chân, tay cầm cự bổng, bốn mắt huyết quang, lông cứng dựng đứng màu đen phóng ra được, da dày; phun âm phong. Dáng vượn suy từ "cánh tay vung cự bổng"."""
+    """567-568: cự thú đứng hai chân, tay cầm cự bổng, bốn mắt huyết quang, lông cứng dựng đứng màu đen, da dày; phun âm phong. Dáng vượn suy từ "cánh tay vung cự bổng".
+    User 2026-12-25: lông chỉ gai gai như cự viên, Báo Lân Thú, không vẽ gai nhọn; bốn mắt vẽ đẹp hơn, thưa ra."""
     f = '#3B3A45'
     s = G.to(G.doc('04'), {'#53565F': f, '#757983': '#5A5966', '#6B6F79': '#26252E', '#B3A299': '#77727E', '#CDBDB3': '#94909A', '#7FD26A': '#F0303A'})
     a = s.index('<ellipse cx="82" cy="-170"'); b = s.index('</g>', a) + 4
-    s = s[:a] + s[b:]                                            # bỏ tai vượn, chỗ đó là lông dựng
-    s = G.bo(s, 'M14,-194', 'M-14,-125')                          # bỏ mày (đè cặp mắt trên), miệng cũ
-    s = sau_bong(s, gai_long(0, -108, 62, 58, 40, 15, '#26252E', -40, 220, 5) + gai_long(0, -214, 62, 60, 36, 17, '#26252E', -50, 230, 8))
-    mat2 = G.e(25, -194, 8, 7.4, '#F0303A', 3) + G.e(25, -194, 3, 4.6, V, 0) + G.e(23, -197, 2, 2.4, '#fff', 0)
+    s = s[:a] + s[b:]                                            # bỏ tai vượn, chỗ đó là lông
+    s = G.bo(s, 'M14,-194', 'M-14,-125', 'cx="28" cy="-174"', 'cx="28" cy="-173"', 'cx="24.6" cy="-179"')
+    mat1 = G.p('M12,-170 C18,-186 34,-188 41,-176 C38,-161 20,-157 12,-170Z', '#F0303A', 3.2) + G.e(27, -172.5, 4, 7, V, 0) + G.e(30, -177, 2.4, 2.8, '#fff', 0)
+    mat2 = G.p('M33,-196 C40,-206 53,-203 56,-192 C52,-183 39,-184 33,-196Z', '#F0303A', 3) + G.e(45.5, -194, 2.8, 5, V, 0) + G.e(47.6, -197, 1.7, 2, '#fff', 0)
+    may = G.p('M8,-184 L31,-198 L30,-190 L10,-178Z', V, 0)
     mieng = G.p('M-26,-128 Q0,-134 26,-128 Q22,-112 0,-112 Q-22,-112 -26,-128Z', '#2A1518', 3.2) + ''.join(G.p(f'M{q - 4.5},-129 L{q},-144 L{q + 4.5},-129Z', '#fff', 2.2) for q in (-17, 17))
     i = s.rindex('</g>')
-    s = s[:i] + mat2 + G.lat(mat2) + mieng + s[i:]
+    m = G.dat(1, 4, 1, mat1) + G.dat(-3, 0, 1, mat2) + G.dat(-1, 2, 1, may)
+    s = s[:i] + m + G.lat(m) + mieng + s[i:]
+    # lông tay: mép ngoài răng cưa ngắn, cùng màu, liền với cánh tay
+    rc = 'M80,-149 L95,-149 L93,-139 L107,-134 L102,-124 L114,-117 L106,-108 L115,-99 L106,-93 L111,-83 L101,-76'
+    tay = G.p(rc + ' L88,-80 L88,-112 L80,-136Z', f, 0) + G.n_(rc, 3.6)
+    s = G.truoc(s, '<path d="M76,-68', tay).replace('<g transform="translate(0,-66) scale(.86)"', G.lat(tay) + '<g transform="translate(0,-66) scale(.86)"', 1)
+    phay = ''.join(G.n_(f'M{x - 5},{y - 5} Q{x + 1},{y - 1} {x},{y + 6}', 2.8, '#6B6A78') for x, y in ((-46, -142), (-52, -116), (-48, -92), (-24, -138), (0, -134), (24, -138), (46, -142), (52, -116), (48, -92), (-20, -58), (4, -53), (26, -60)))
+    s = G.sau(s, 'cx="0" cy="-88" rx="31"', phay)
     bong_ = G.dat(88, -50, 1, G.p('M-7,40 L-9,-20 C-18,-70 -26,-120 -20,-150 C-10,-168 14,-168 22,-150 C28,-120 18,-70 9,-20 L7,40Z', '#7A5636', 3.6)
                   + G.n_('M-8,-40 L-12,-88 M8,-60 L12,-112 M-2,-92 L-4,-128', 3, '#54381F') + ''.join(G.e(x, y, 5, 5, '#54381F', 0) for x, y in ((4, -136), (-12, -112), (6, -30))), 20)
-    # lông cứng dọc mép ngoài hai cánh tay, vẽ sau tay
-    long_ = ''.join(G.p(f'M{x - 6},{y - 6} L{x + a},{y - 13} L{x - 2},{y + 8}Z', '#26252E', 3) for x, y, a in ((78, -146, 19), (92, -128, 21), (100, -108, 20), (101, -88, 18)))
-    s = sau_bong(s, long_ + G.lat(long_))
     s = G.truoc(s, '<path d="M76,-68', bong_)
     return d.T(s)
 
 
 def la_hau():
-    """1448: hình thể kinh người, nuốt được nhật nguyệt, trong người có không gian độc lập, thân chìm trong hắc vụ. Miệng khổng lồ mở ra khoảng không có sao và mặt trời đang bị nuốt; dáng thú bốn chân tự chọn."""
+    """1448: hình thể kinh người, nuốt được nhật nguyệt, trong người có không gian độc lập, thân chìm trong hắc vụ. Miệng khổng lồ như hố đen; dáng thú bốn chân tự chọn."""
     f, dam = '#4A4560', '#2E2A40'
     s = G.to(G.doc('01'), {'#F0B72F': f, '#B9822A': dam, '#FFE08A': '#6E6888', '#D3DBE6': '#FFD23A', '#2B2729': '#1D1A29'})
     s = s.replace(G.duong(s, d.THAN01), dl.THAN_THO, 1)
     s = G.sau(s, 'M116,-114', d.duoi_bong(f, dam))
     s = dong(s[:s.index(d.DAU01)])
     m = 'M-74,-150 C-40,-166 40,-166 74,-150 C82,-108 48,-66 0,-66 C-48,-66 -82,-108 -74,-150Z'
-    trong = G.p(m, '#15122A', 0) + G.e(0, -106, 25, 25, '#FFB52E', 0) + G.e(0, -106, 18, 18, '#FFE07A', 0)
-    trong += ''.join(d.sao4(x, y, r, '#EDE8FF') for x, y, r in ((-48, -126, 6), (46, -132, 5), (-36, -92, 4.5), (52, -104, 6), (24, -80, 4), (-58, -106, 3.5)))
+    # user 2026-12-25: bỏ trăng sao, miệng như hố đen: vành xoáy hút vào, giữa đen đặc
+    xoay = lambda g, r0, r1, w, m_: G.n_('M' + ' L'.join(f'{(r0 + (r1 - r0) * u / 24) * 1.28 * math.cos(math.radians(g + u * 7)):.1f},{-112 + (r0 + (r1 - r0) * u / 24) * .86 * math.sin(math.radians(g + u * 7)):.1f}' for u in range(25)), w, m_)
+    trong = G.p(m, '#3A2566', 0) + G.e(0, -112, 62, 41, '#2A1A4C', 0) + G.e(0, -112, 48, 32, '#1B1034', 0)
+    trong += ''.join(xoay(g, 62, 33, 4.4, '#8A5CD6') for g in (0, 90, 180, 270)) + ''.join(xoay(g, 50, 31, 2.6, '#C9A8FF') for g in (45, 165, 285))
+    trong += G.e(0, -112, 37, 25, '#B58CFF', 0) + G.e(0, -112, 34, 22.4, '#050409', 0)
     h = G.p('M0,-262 C64,-262 108,-226 108,-164 C108,-96 62,-52 0,-52 C-62,-52 -108,-96 -108,-164 C-108,-226 -64,-262 0,-262Z', f, 3.6)
     h += G.cat('hau-mieng', m, trong)
     rang = ''.join(G.p(f'M{x - 9},{-160.5 + abs(x) * .11:.1f} L{x},{-134 + abs(x) * .05:.1f} L{x + 9},{-160.5 + abs(x) * .11:.1f}Z', '#F4F0E2', 2.8) for x in (-56, -33, 33, 56))
@@ -137,34 +156,50 @@ def ngan_am():
 
 # ---------- giao, nhện, trùng ----------
 def huyet_giao():
-    """1392: "một yêu vật đầu giao, toàn thân màu đỏ"; 1389-1393 thủ hạ Linh Suất kỳ, dáng người, dùng huyết châm. Giáp vảy, vuốt tự chọn."""
-    do = dict(MUC='#C2303C', MUC2='#8E1D2C', MUC3='#5E0F1C', BUNG='#F2B8A8', VAN='#D8586A', LUC='#FFD23A')
-    dau = dl.d.D1.nhuom(lambda: t.dau_giao(t.But('hg', '#17191F', t.NET), sung_giua=True), **do)
-    s = d.nguoi('#C2303C', '#A32634', '#5E1420', '#2E0C14', G.dat(0, -219, .86, dau), '#7E1826', '#4A0E18', vuot='#F2E6D2')
-    return s
+    """1392: "một yêu vật đầu giao, toàn thân màu đỏ", hiện ra từ huyết vụ. User 2026-12-25: vẽ con giao màu đỏ. Dáng giao chung; đỏ tươi cả bụng và sừng để khác Huyết Tuyến Giao (đỏ sẫm, bụng hồng, có khói)."""
+    s = d.giao_('#9E1420', MUC='#DE2F35', MUC2='#A81C28', MUC3='#6E0F1A', BUNG='#F27A62', VAN='#B8242E', LUC='#FFD23A')
+    return G.dat(-17, 0, .92, s.replace('#666D7E', '#8E1622').replace('#A6ABBE', '#E0605E'))
 
 
 def tu_la():
-    """2213: nhện toàn thân xanh như ngọc, quanh người mọc đầy lông cứng như cương châm. Mắt đỏ tự chọn."""
+    """2213: nhện toàn thân xanh như ngọc, quanh người mọc đầy lông cứng như cương châm. Mắt đỏ tự chọn. User 2026-12-25: lông vẽ bằng nét phẩy trên lưng và chân, không vẽ gai."""
     s = G.to(G.doc('15'), {'#FAFAF8': '#4DB992', '#35B377': '#E0363C', '#DEE0E3': '#2E8567'})
-    s = G.bo(s, 'M0,-335')                                        # bỏ sợi tơ treo của khung
-    s = sau_bong(s, gai_long(0, -168, 74, 70, 34, 21, '#1F5F4A', -18, 198, 4))
-    # lông trên cẳng chân: gốc nằm trong mép ngoài của chân, mũi chĩa ra
-    chan = ''
-    for (x0, y0), (x1, y1), T_ in (((110, -214), (150, -86), (.12, .3, .48, .66)), ((115, -149), (140, -12), (.12, .32, .52, .7))):
+    s = G.bo(s, 'M0,-335', 'M14,-222 C26')                        # bỏ sợi tơ treo và vệt bóng xám của khung
+    toi = '#1F6A52'
+    # nét phẩy trên lưng: thon nhọn, tỏa từ giữa lưng ra, thưa, lệch hàng
+    r = random.Random(3)
+    phay = ''
+    for (R, so, le) in ((34, 7, 0), (50, 9, 10), (66, 13, 0)):
+        for i in range(so):
+            a = math.radians(-8 + le / 2 + (196 - le) * i / (so - 1) + r.uniform(-3, 3))
+            x, y = R * math.cos(a), -158 - R * .95 * math.sin(a)
+            if abs(x) < 13 and y < -188:
+                continue                                          # chừa hoa văn thoi giữa lưng
+            phay += G.dat(round(x, 1), round(y, 1), 1, G.p('M-2.2,5 C-1.6,-1 0,-6 4,-10 C3.4,-4 2.6,1 2,5.4Z', toi, 0), round(90 - math.degrees(a) + (10 if x > 0 else -30), 1))
+    s = G.sau(s, 'cx="0" cy="-160" rx="80"', phay)
+    # nét phẩy trên chân: mọc từ mép chân, ngắn, xuôi xuống
+    ch = ''
+    for (x0, y0), (x1, y1), T_ in (((108, -205), (150, -84), (.2, .36, .52, .68)), ((112, -138), (140, -10), (.2, .36, .52, .68)), ((88, -90), (106, -2), (.25, .45, .65)), ((62, -60), (72, -2), (.35, .6)),
+                                   ((56, -124), (104, -196), (.45, .68)), ((60, -96), (108, -138), (.45, .7))):
         for u in T_:
             x, y = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
-            chan += G.p(f'M{x - 5:.1f},{y - 5:.1f} L{x + 17:.1f},{y - 14:.1f} L{x - 2:.1f},{y + 5:.1f}Z', '#1F5F4A', 2.6)
-    return d.T(sau_bong(s, chan + G.lat(chan)))
+            ch += G.n_(f'M{x:.1f},{y:.1f} q6,0 9,6', 2.8, toi)
+    i = s.index('<ellipse cx="0" cy="-160"')                       # sau khi vẽ xong chân, trước thân
+    return d.T(s[:i] + ch + G.lat(ch) + s[i:])
 
 
 def trung_vuong():
-    """2033-2036: hơn mười đầu Phệ Kim Trùng Vương hậu tuyển, răng nanh cắn được màn sáng; 2035: hơn mười đầu Tử Văn Phệ Kim Trùng. Theo Phệ Kim Trùng đã duyệt, đốm nâu đổi thành vân tím."""
-    s = lt.phe_kim_trung()
-    s = s.replace('#B87A1A', '#8A3FD0').replace('#D42A2A', '#7A2CE0')
-    rang = G.p('M-24,-66 Q0,-58 24,-66 Q20,-48 0,-48 Q-20,-48 -24,-66Z', '#4A1F1C', 3.2) + ''.join(G.p(f'M{q - 5},-65 L{q},-50 L{q + 5},-65Z', '#fff', 2.2) for q in (-14, 0, 14))
-    i = s.rindex('</g>')
-    return s[:i] + rang + s[i:]
+    """2033-2036: hơn mười đầu Phệ Kim Trùng Vương hậu tuyển, răng nanh cắn được màn sáng. User 2026-12-25: trùng màu bạc, có gờ dọc cánh, hoa văn cổ màu bạc trên đỉnh đầu và trên cánh, theo dáng Tam Sắc Phệ Kim Trùng."""
+    bac, dam, gio = '#C6CDD8', '#8791A2', '#F6F9FD'
+    s = G.to(d.tam_sac(), {'#DDA93F': bac, '#D5D9E0': bac, '#878D98': bac, '#F6E9C6': gio, '#F2C75C': '#DCE1E9', '#C8923A': dam, '#A9782E': '#6C7586', '#E3B23C': bac,
+                           '#F8D5DE': '#E3EEF8', '#E29DB2': '#9DB6CF'})
+    s = s.replace('tamsac', 'trungvuong')
+    xin = {'f': '#9AA5B8', 'sang': '#FFFFFF', 'vien': '#3E4656'}
+    hv = G.dat(102, -142, .92, HV.moc_s(**xin), 8) + G.dat(50, -128, .8, HV.moc_s(**xin), -4) + G.dat(62, -200, .62, HV.moc_s(**xin), -20)
+    vien = re.findall(r'<path d="M45,-246 C50,-258[^>]*fill="none" stroke="#2A2E33"[^>]*/>', s)
+    assert len(vien) == 2, len(vien)
+    s = s.replace(vien[0], hv + vien[0])
+    return s[:s.rindex('</g>')] + HV.ba_nhanh(0, -98, .4, 0, **xin) + '</g>'
 
 
 def anh_trung():

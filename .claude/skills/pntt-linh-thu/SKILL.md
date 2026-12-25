@@ -87,6 +87,12 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Truyện tả rãnh, nứt thì phải vẽ ra: `nut()`, khe gấp khúc thon hai đầu, đan xen, rải không đều.
 - Hơi, quang phun từ miệng: hàn khí `han_khi()` phà ngang, mờ; quang trụ phả xuống dưới.
 
+### Lông cứng, gió, hố đen (user góp ý 2026-12-25, `dot_bu.py`, chờ duyệt)
+- Lông dựng, lông cứng: mép răng cưa ngắn, liền với thân (`am_thu_bon_mat()`); lông nhện là nét phẩy trên lưng và chân (`tu_la()`). Không vẽ gai nhọn tua tủa.
+- Bốn mắt trên một mặt: hai cặp hình hạnh nhân, cặp trên nhỏ hơn và lệch ra ngoài, không xếp chồng sát nhau.
+- Gió: luồng thon nhọn hai đầu, cuộn đầu, kèm dải mờ (`liet_phong()`).
+- "Giao" thì vẽ cả con giao (`giao_()`), kể cả khi truyện tả nó ở dạng người.
+
 ### Màu
 - Hệ độc: lông tối (đen, xám), xanh lá hơi neon, mắt dáng mắt rắn.
 - Khổng tước, chim đỏ: đỏ hơi cam nhẹ (bảng màu ở `hao_duong()`).
