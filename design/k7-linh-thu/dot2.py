@@ -752,7 +752,7 @@ BAN_CHAN_SAU = -101
 VUOT_SAU = ((-4.6, 1.9, 26), (-.3, 8.2, 8), (4, 14.5, -11))
 
 
-def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
+def vuot_giao(s, f, truoc=30, sau=0, k=1, co_sau=.92):
     """Đổi móng bẹt của khung 11 thành nguyên bàn chân ưng (user 2026-12-25). Chân trước nghiêng truoc độ về phía trước, chân sau dùng đúng bộ móng chân trước, lật theo bàn chân, cỡ co_sau, xoay sau độ; mép dưới móng dưới cùng liền với lòng bàn chân."""
     chan = iter(((truoc + 16, '#3E6893', False), (sau + 14, '#3E6893', True), (truoc + 14, '#4F7DAE', False), (sau + 16, '#4F7DAE', True)))      # trước xa, sau xa, trước gần, sau gần; cộng bù góc xoay của chân
     ba = r'(?:<path d="M-96 (?:23|30|37)\.5Q[^>]*/>\s*){3}(<path d="M-4-24[^>]*/>\s*<path d="M-26-17[^>]*/>)'
