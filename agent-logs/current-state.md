@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Đã sửa Toan Lang Thú (giáp kín) và Ám thú vương (vàng bò) theo góp ý, chờ user xem lại cả 5 con; web vẫn dùng bản cũ
+stopped_at: Đã sửa Toan Lang Thú (giáp kín), Ám thú vương (vàng bò), Mặc kỳ lân (mắt hổ phách), chờ user xem lại; web vẫn dùng bản cũ
 next: Sửa theo góp ý; duyệt xong thì thay hàm trong tools/xuat_linh_thu.py rồi xuất web
 blocker: Chờ user: duyệt 5 con, chọn sét A/B (G-136); sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md

@@ -152,7 +152,7 @@ def am_vuong():
 # ---------- Mặc kỳ lân ----------
 def mac_lan():
     """1560:81 tối đen như mực; 1561:3 toàn thân ô quang; 1573:95 bốn chân to thô, thân mập mạp cao lớn; 1275 có lân phiến, thủy thuộc tính."""
-    s = d.lan('#3C404C', '#25272F', '#A3ACBC', '#566A8C', '#7F95B8', '#B4BCCA', '#E0483E', '#626A7E', co_lua=False)
+    s = d.lan('#3C404C', '#25272F', '#A3ACBC', '#566A8C', '#7F95B8', '#B4BCCA', '#F0A21E', '#626A7E', co_lua=False)
     cu = G.duong(s, THAN)
     s = s.replace(cu, THAN_THO)
     s = re.sub(r'<path d="[^"]*" fill="#3A3E48"[^>]*/>', '', s)
