@@ -66,6 +66,16 @@ def kieu_c():
     return mieng([dai(dat_(ZIC, *q), 5) for q in CHO] + [dai(dat_(NHANH, *q), 3.6, True) for q in CHO] + [dai(dat_(ZIC, *q), 3) for q in CHO_NHO])
 
 
+NHANH_RONG = [(1, -15), (-30, 3)]      # nhánh mở góc hơn kiểu C để thu nhỏ vẫn thấy
+
+
+def kieu_tron():
+    """User 2026-12-25: trộn A và C. Mỗi cánh một tia khối, một tia mảnh có nhánh, đổi chỗ trên dưới giữa hai cánh."""
+    khoi, manh = (CHO[0], (84, -107, .68, 8)), (CHO[1], (136, -196, .82, -2))
+    return mieng([dai(dat_(ZIC, *q), 5) for q in manh] + [dai(dat_(NHANH_RONG, *q), 4, True) for q in manh] + [dai(dat_(ZIC, *CHO_NHO[0]), 3)]
+                 + [da_giac(dat_(KHOI, *q)) for q in khoi + CHO_NHO[1:]], 4.2)
+
+
 def thu(net):
     s = d.loi_bang()
     s, n = re.subn(r'<g opacity="[^"]*"><path d="[^"]*" fill="#4E4592" stroke="#4E4592"[^>]*/><path [^>]*/></g>', '', s)      # bỏ sét tạm
@@ -73,7 +83,7 @@ def thu(net):
     return G.truoc(s, '<ellipse cx="0" cy="-108" rx="51"', net)
 
 
-DS = [('A. Tia chớp khối', lambda: thu(kieu_a())), ('B. Tia mảnh gấp khúc', lambda: thu(kieu_b())), ('C. Tia mảnh có nhánh', lambda: thu(kieu_c()))]
+DS = [('A. Tia chớp khối', lambda: thu(kieu_a())), ('C. Tia mảnh có nhánh', lambda: thu(kieu_c())), ('Trộn A và C', lambda: thu(kieu_tron()))]
 
 if __name__ == '__main__':
     if sys.argv[1:]:
