@@ -211,21 +211,48 @@ def anh_trung():
     s = d.T(s)
     cum = ((-112, -80, 26), (112, -80, 26), (-90, -160, 26), (90, -160, 26), (-108, -22, 26), (108, -22, 26), (0, -6, 26), (-56, -4, 24), (56, -4, 24))
     dai = ((-72, -196, .95, -14), (76, -198, .95, 14), (6, -214, .9, 2), (-118, -120, .8, -22), (120, -120, .8, 22))
-    return d.aura_khoi(s, cum, dai, '#2B2342', 1.4) + s
+    # user 2026-12-25: bóng tối tỏa rộng hơn: quầng lớn nhạt dần ra ngoài, dải bóng vươn dài, vũng bóng loang trên đất
+    xa = G.e(0, -112, 158, 132, '#2B2342', 0) + G.e(0, -6, 184, 20, '#2B2342', 0)
+    xa += ''.join(G.dat(x, y, c, G.p('M-26,20 C-34,-20 8,-34 -6,-72 C-10,-88 0,-104 12,-114 C10,-90 24,-76 20,-50 C18,-24 12,-10 28,20Z', '#2B2342', 0), g) for x, y, c, g in
+                  ((-104, -178, 1.05, -38), (-48, -214, 1.1, -14), (52, -212, 1.15, 16), (108, -174, 1, 40), (-126, -92, .66, -62), (128, -88, .7, 60)))
+    gan = G.e(0, -104, 128, 112, '#1D1830', 0)
+    return mo('at-1', xa, .42, 15) + mo('at-2', gan, .4, 13) + d.aura_khoi(s, cum, dai, '#2B2342', 1.4) + s.replace('#D8D1BF', '#3A3350')
+
+
+def canh_trung(x, y, k, goc, sang, dam, gan):
+    """Cánh côn trùng: gốc thon ở (x, y), đầu cánh tròn, gân tỏa từ gốc; goc âm = hất lên."""
+    phien = 'M0,0 C22,-30 74,-50 122,-42 C152,-36 160,-12 142,6 C116,30 46,24 0,0Z'
+    c = G.p(phien, sang, 3.6 / k) + G.p('M14,-3 C40,-24 80,-36 116,-31 C136,-27 140,-11 128,0 C102,17 50,14 14,-3Z', dam, 0)
+    c += G.n_('M4,-1 C46,-16 92,-24 138,-22 M4,0 C48,-2 94,-4 140,-5 M4,1 C44,9 80,12 114,12 M74,-21 L88,-40 M96,-4 L112,-23 M84,-3 L98,13', 2.4, gan)
+    return G.dat(x, y, k, c, goc)
+
+
+def linh_van(x, y, r, goc, mau='#F6D27A'):
+    """Linh văn trên một đốt: vòng cung ôm theo khối đốt, hai đầu vuốt nhọn rồi cuộn vào, giữa có một hạt thoi; goc = hướng phần đốt lộ ra."""
+    c = G.p('M12,-34 C32,-24 36,22 12,34 C24,18 24,-16 12,-34Z', mau, 0)
+    c += G.n_('M13,-33 C4,-38 -4,-30 1,-23 C4,-19 10,-22 8,-26 M13,33 C4,38 -4,30 1,23 C4,19 10,22 8,26', 2.6, mau)
+    c += G.p('M7,0 L12,-8 L17,0 L12,8Z', mau, 0)
+    return G.dat(x, y, r / 43, c, goc)
 
 
 def minh_trung_no():
-    """2146: toàn thân đỏ rực; 2153: sâu quái dị đỏ thẫm như lửa, khắp người phủ linh văn vàng kim nhạt, hai mắt xanh biếc, có cánh (rung đôi cánh rồi biến mất), ánh lửa trên thân bùng lên khi tự bạo."""
+    """2146: toàn thân đỏ rực; 2153: sâu quái dị đỏ thẫm như lửa, khắp người phủ linh văn vàng kim nhạt, hai mắt xanh biếc, có cánh (rung đôi cánh rồi biến mất), ánh lửa trên thân bùng lên khi tự bạo.
+    User 2026-12-25: cánh mọc ở đốt ngực sát đầu, một cánh trước thân, một cánh sau thân; linh văn vẽ lại, ôm theo từng đốt."""
     b = K.M('#C8242C', '#F0604A', '#7E1018', '#7E1018', '#2FD0B0', V)
     s = K.tam(b)
-    van = ''.join(G.n_(f'M{x - 15},{y + 3} q7,-12 15,-5 q8,7 15,-5', 3, '#F6D27A') for x, y in ((139, -52), (97, -50), (48, -54), (2, -62)))
-    van += G.n_('M-60,-90 q8,-10 16,-2 q8,8 15,-4', 3, '#F6D27A')
-    canh = d.canh_xoay(20, -84, 1.5, -26, '#FFD9A0', '#E8803A', False, .92) + d.canh_xoay(40, -72, 1.15, 4, '#FFD9A0', '#E8803A', False, .92)
+    s = re.sub(r'<ellipse [^>]*rx="5\.5" ry="5\.5"[^>]*/>', '', s)      # bỏ đốm của khung, nhường chỗ linh văn
+    dot = [(168, -62, 22), (140, -38, 30), (98, -34, 36), (48, -38, 40), (-4, -46, 43), (-46, -78, 45), (-56, -130, 45)]
+    ke = dot[1:] + [(-62, -186, 60)]
+    for (x, y, r), (x1, y1, _) in zip(dot, ke):                  # chèn ngay sau đốt, đốt kế tiếp sẽ che phần khuất
+        m = re.search(rf'<ellipse cx="{x}(?:\.0)?" cy="{y}(?:\.0)?" rx="{r}(?:\.0)?"[^>]*/>', s)
+        s = s[:m.end()] + linh_van(x, y, r, math.degrees(math.atan2(y - y1, x - x1))) + s[m.end():]
+    sau_ = canh_trung(-16, -104, 1.36, -54, '#F7C98C', '#DE7434', '#A8481E')
+    truoc_ = canh_trung(-30, -88, 1.34, -21, '#FFDDA6', '#F0914A', '#B9531F')
     i = s.index('<g transform="translate(-62,-186)')
-    s = s[:i] + van + s[i:]
+    s = s[:i] + truoc_ + s[i:]
     s = G.bo(s, 'M-13 30Q')                                       # bỏ nụ cười của khung tằm
     s += G.dat(-62, -160, 1, G.p('M-20,-4 Q0,2 20,-4 Q16,14 0,14 Q-16,14 -20,-4Z', '#4A0E14', 3.2) + ''.join(G.p(f'M{q - 4},-2 L{q},9 L{q + 4},-2Z', '#fff', 2) for q in (-11, 0, 11)))
-    s = sau_bong(s, canh)
+    s = sau_bong(s, sau_)
     lua_ = ''.join(G.e(x, y, r, r, '#FF8A3A', 0) for x, y, r in ((-62, -186, 92), (-50, -100, 62), (10, -52, 56), (70, -46, 54), (130, -48, 52)))
     return d.T(G.dat(-14, 0, 1, mo('no-1', lua_, .34, 12) + s))
 
