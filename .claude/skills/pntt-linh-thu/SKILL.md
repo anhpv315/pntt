@@ -52,6 +52,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
+- Phiếu ghi "không có mô tả" thì vẫn quét cả tên gọi chung (cự quy, cự mãng, phi xà) trong `data/chapters/` bằng script Python (grep kèm ngữ cảnh tiếng Việt bị lỗi độ phức tạp): lô 2-3 có 3 con vẽ sai mắt hoặc thiếu bộ phận vì tin phiếu (hỏa mãng, Hỏa Thiềm, cự quy Linh giới).
 - Từ Hán Việt phải hiểu đúng: "lợi trảo" là móng sắc, "chỉ sáo" là bao móng, "hỏa hồng" là đỏ lửa.
 - Không thêm lửa, quang, chi tiết hệ khi truyện không tả con đó.
 - Mở ảnh phóng to VÀ bảng nhỏ. Sửa một chỗ xong nhìn lại cả con: cằm có bị bè, hai đầu có chạm nhau, bộ phận khác có đổi màu theo không.

@@ -220,114 +220,114 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 
 ### 3-1. hỏa mãng
 - **Tộc · hệ:** Không xếp tộc · hỏa
-- **Bối cảnh:** Nhân giới, ch.442, 472, linh thú của Cực Âm
-- **Truyện tả:** Hồng quang đẩy hàn khí
-- **Vẽ và lý do:** Rắn đỏ, vằn lửa cam
-- **Cần soi:** -
+- **Bối cảnh:** Nhân giới, seq 467 (ch.442, 472), hai con linh thú của Cực Âm
+- **Truyện tả:** Cự mãng dài 4–5 trượng, toàn thân lân phiến đỏ như lửa; dưới đầu bảy tấc có một vòng hoa văn quái dị hình tròn; mắt loé hồng quang như có lửa cháy bên trong
+- **Vẽ và lý do:** Rắn đỏ lửa phủ vảy, vòng hoa văn tròn ở cổ, mắt đỏ có lửa cam trong tròng. Bản cũ sai: mắt vàng, vằn lửa tự thêm
+- **Cần soi:** Hình bên trong vòng hoa văn tự chọn (truyện chỉ nói quái dị)
 - **Duyệt:** 
 
 ### 3-2. Ngân giáp giác mãng
 - **Tộc · hệ:** Yêu · không nêu
-- **Bối cảnh:** Nhân giới, ch.171, Trúc Cơ trung kỳ, chở người bay
-- **Truyện tả:** Rắn lớn màu bạc, sừng đen
-- **Vẽ và lý do:** Rắn bạc, một sừng đen trên đỉnh đầu
-- **Cần soi:** Truyện không nói mấy sừng
+- **Bối cảnh:** Nhân giới, seq 171, Trúc Cơ trung kỳ, linh thú của Lý sư tổ, chở người bay
+- **Truyện tả:** Rắn cực lớn dài hơn hai mươi trượng, vằn bạc lấp lánh, trên đỉnh đầu một cái sừng lớn màu đen, dữ tợn
+- **Vẽ và lý do:** Rắn xám bạc, vằn bạc sáng hình lưỡi liềm, một sừng đen lớn cong mọc từ trán
+- **Cần soi:** Màu mắt vàng tự chọn; đuôi sát mép nên cỡ chỉ tăng 1.03
 - **Duyệt:** 
 
 ### 3-3. Huyết Tuyến Giao
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Nhân giới, ch.173, chỉ nhắc nội đan
 - **Truyện tả:** Không tả hình
-- **Vẽ và lý do:** Giao đỏ máu theo tên
-- **Cần soi:** Cùng khung với Hàn Giao, Địa Giao, chỉ khác màu
+- **Vẽ và lý do:** Giao đỏ máu theo tên; vảy đỏ sẫm (bỏ màu vảy sót của Mặc Giao), mắt vàng
+- **Cần soi:** Truyện không tả hình. "Huyết Tuyến" là chỉ máu: giữ giao đỏ, hay đổi thành giao sẫm màu có đường chỉ đỏ chạy dọc thân?
 - **Duyệt:** 
 
 ### 3-4. Hàn Giao
 - **Tộc · hệ:** Yêu · băng
-- **Bối cảnh:** Nhân giới, ch.465
-- **Truyện tả:** Tiểu giao trắng dài mấy trượng, phun hàn khí
-- **Vẽ và lý do:** Giao trắng
-- **Cần soi:** -
+- **Bối cảnh:** Nhân giới, seq 465, 470, linh thú của Phong Bà Tử, Vạn Thiên Minh dùng
+- **Truyện tả:** Tiểu giao màu trắng lớn chừng mấy trượng, phun bạch quang hàn khí
+- **Vẽ và lý do:** Giao trắng, vảy lam nhạt, mắt lam băng
+- **Cần soi:** Màu mắt tự chọn
 - **Duyệt:** 
 
 ### 3-5. Địa Giao
 - **Tộc · hệ:** Yêu · thổ (suy từ tên)
 - **Bối cảnh:** Linh giới, ch.1217, cấp thấp, bị giết lấy gân
-- **Truyện tả:** Không tả hình
-- **Vẽ và lý do:** Giao nâu đất theo tên
+- **Truyện tả:** Không tả hình; chỉ tả gân màu vàng, tinh tế, co dãn
+- **Vẽ và lý do:** Giao nâu đất theo tên, vảy nâu, mắt hổ phách
 - **Cần soi:** Toàn bộ là suy đoán
 - **Duyệt:** 
 
 ### 3-6. phi xà lam sắc
 - **Tộc · hệ:** Ma · băng (cánh băng)
-- **Bối cảnh:** Ma giới, ch.1823, hơn trăm con từ túi da
-- **Truyện tả:** Óng lam, dài ba thước, đôi cánh băng trong suốt sau lưng
-- **Vẽ và lý do:** Rắn lam, hai cánh băng hai bên cổ
-- **Cần soi:** Cánh nhỏ, gốc khuất sau cổ
+- **Bối cảnh:** Ma giới, seq 1815–1818, hơn trăm con từ túi da của Ma tộc lam văn
+- **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; phun huyền băng khí
+- **Vẽ và lý do:** Rắn lam, đôi cánh băng to hơn bản cũ, gốc khuất sau cổ
+- **Cần soi:** Chót cánh phải gần chóp đuôi
 - **Duyệt:** 
 
 ### 3-7. Giao Long trắng
 - **Tộc · hệ:** Không xếp tộc · không nêu
-- **Bối cảnh:** Linh giới, ch.2180, bị Nguyên Sát chém khúc
-- **Truyện tả:** Giao long trắng, dài mấy chục trượng
-- **Vẽ và lý do:** Khung rồng bay, thân trắng
-- **Cần soi:** Bờm vàng, sừng nhánh và mây đến từ khung, truyện không tả; mây tách rời thân
+- **Bối cảnh:** Linh giới, seq 2242, bị bàn tay màu lam chém thành mấy khúc
+- **Truyện tả:** Giao long màu trắng dài đến mấy chục trượng
+- **Vẽ và lý do:** Khung rồng bay, bỏ hai đám mây; thân trắng, bờm và bụng trắng bạc; tăng cỡ (khung gốc nhỏ)
+- **Cần soi:** Sừng nhánh, bờm đến từ khung, truyện không tả; mắt vàng tự chọn
 - **Duyệt:** 
 
 ### 3-8. Ly Quy
 - **Tộc · hệ:** Yêu · không nêu
-- **Bối cảnh:** Nhân giới, ch.465-469, bị Thanh Cức Điểu giữ chân
-- **Truyện tả:** Rùa lớn trong suốt, mắt nhỏ xanh biếc
-- **Vẽ và lý do:** Mai lam trong, mắt xanh biếc
-- **Cần soi:** Độ trong suốt khó nhận ra, mắt không nhỏ
+- **Bối cảnh:** Nhân giới, seq 465–470, linh thú của Thiên Duyên Tử
+- **Truyện tả:** Rùa lớn trong suốt kỳ dị, đôi mắt nhỏ xanh biếc, phun hàn khí
+- **Vẽ và lý do:** Mai trong suốt nhìn thấy thân bên trong, vệt sáng trên mai, mắt xanh biếc thu nhỏ
+- **Cần soi:** Độ trong suốt
 - **Duyệt:** 
 
 ### 3-9. Tham Linh
 - **Tộc · hệ:** Chân linh · không nêu
 - **Bối cảnh:** Linh giới, ch.1218, mang Huyền Vũ Thành trên biển, trận nhãn đại trận
 - **Truyện tả:** Rùa viễn cổ khổng lồ, trên lưng cả tòa thành
-- **Vẽ và lý do:** Rùa xanh rêu, thành trên đỉnh mai
-- **Cần soi:** -
+- **Vẽ và lý do:** Rùa xanh rêu; toà thành kiểu thành lâu mái cong thay lâu đài kiểu Tây
+- **Cần soi:** Kiểu thành tự chọn
 - **Duyệt:** 
 
 ### 3-10. Thạch Nguyên Quy
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)
-- **Bối cảnh:** Linh giới, ch.1685-1686, bị Hàn Lập giết lấy yêu đan
-- **Truyện tả:** Rùa biển lớn, hơn mười xúc tu trên lưng
-- **Vẽ và lý do:** 11 xúc tu mọc từ mai. Màu tím tự chọn
-- **Cần soi:** Truyện tả rùa biển, hình là rùa cạn
+- **Bối cảnh:** Linh giới, seq 1685–1686, bị Hàn Lập giết lấy nội đan
+- **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
+- **Vẽ và lý do:** Chân thành vây bơi có đốm; 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
+- **Cần soi:** Màu tím của vòi tự chọn
 - **Duyệt:** 
 
 ### 3-11. Huyền Vũ
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu
-- **Bối cảnh:** Linh giới, ch.1727, dòng sau của Tham Linh
-- **Truyện tả:** Cự quy như lục địa, hơn mười sừng cong, cổ vảy đen, thành đen
-- **Vẽ và lý do:** 11 sừng quanh đầu, thành đen; cổ bị đầu che nên không vẽ vảy
-- **Cần soi:** Sừng xòe tròn trông như vòng cổ hơn là sừng
+- **Bối cảnh:** Linh giới, seq 1727, thú cưỡi của Bá Hoàng, dòng sau của Tham Linh
+- **Truyện tả:** Như mảnh lục địa đen khô hạn đầy rãnh sâu, thành đen trên lưng; đầu dữ tợn, mười mấy sừng cong nhọn; cổ phủ kín vảy đen
+- **Vẽ và lý do:** 12 sừng cong trên đỉnh đầu (8 dài phía sau, 4 ngắn phía trước), cổ vảy đen lộ quanh cằm, thành đen
+- **Cần soi:** Cổ vảy có bị hiểu thành vòng cổ không
 - **Duyệt:** 
 
 ### 3-12. cự quy Linh giới
 - **Tộc · hệ:** Chưa có mục trong DB
-- **Bối cảnh:** Linh giới
-- **Truyện tả:** Không có mô tả
-- **Vẽ và lý do:** Rùa vàng đất, giữ khung trơn
-- **Cần soi:** Cân nhắc bỏ vì không có gì để tả
+- **Bối cảnh:** Linh giới, seq 1210–1213, cự quy chở hàng của thương đội cứu Hàn Lập
+- **Truyện tả:** Cao 4–5 trượng, ngang 7–8 trượng; trên lưng có thùng xe bằng gỗ xanh, phía trước là chỗ ngồi của phu xe
+- **Vẽ và lý do:** Rùa vàng đất, thùng xe gỗ xanh có cửa và cửa sổ, ghế phu xe phía trước. Phiếu cũ ghi "không có mô tả" là sai
+- **Cần soi:** Màu rùa tự chọn; cửa sổ và mái xe tự thêm
 - **Duyệt:** 
 
 ### 3-13. cự quy khôi lỗi
 - **Tộc · hệ:** Khôi lỗi (Nhân) · băng và quang lam
-- **Bối cảnh:** Nhân giới, ch.812-814, khôi lỗi của Hàn Lập
-- **Truyện tả:** Rùa khôi lỗi, phun băng trùy, cột sáng lam
-- **Vẽ và lý do:** Kim loại lam, đinh tán, khớp nối, mắt sáng lam
-- **Cần soi:** -
+- **Bối cảnh:** Nhân giới, seq 784, 812–816, khôi lỗi của Hàn Lập
+- **Truyện tả:** Cao ba trượng, linh quang lấp lóe; trên mai hiện băng trùy dài sắc nhọn; phun quang trụ lam
+- **Vẽ và lý do:** Kim loại lam, đinh tán, khớp nối, mắt sáng lam; bảy băng trùy mọc trên mai
+- **Cần soi:** Chất liệu kim loại tự chọn
 - **Duyệt:** 
 
 ### 3-14. Hỏa Thiềm cổ thú
 - **Tộc · hệ:** Yêu · hỏa (Thiên Lân Yêu Hỏa)
-- **Bối cảnh:** Trụy Ma Cốc, ch.706, sống vạn năm
-- **Truyện tả:** Cổ thú dạng cóc lửa
-- **Vẽ và lý do:** Cóc đỏ, lửa bám lưng
-- **Cần soi:** -
+- **Bối cảnh:** Trụy Ma Cốc, seq 784 (ch.706), sống vạn năm
+- **Truyện tả:** Như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; khi hít thở trên thân hiện đám mây màu hồng
+- **Vẽ và lý do:** Cóc đỏ, mắt xanh lục, mây hồng hai bên thân. Bản cũ sai: mắt vàng, lửa trên lưng
+- **Cần soi:** Đốm vàng là của khung; mây hồng giữ hay bỏ
 - **Duyệt:** 
 
 ## Lô 2-4: Giáp xác, trùng, hoa, cá (11 con)

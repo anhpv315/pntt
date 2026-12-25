@@ -5,9 +5,9 @@ project: pntt
 updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
-state: PAUSED
-stopped_at: Lô 2-1, 2-2 đã duyệt (25 con); lô 2-3 đã soi trước, chưa sửa con nào
-next: User duyệt tiếp lô 2-3 đến 2-5 theo góp ý từng con; vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135, user đã đồng ý)
+state: IN_PROGRESS
+stopped_at: Lô 2-3 (14 con) đã sửa theo chương gốc, chờ user duyệt từng con
+next: User góp ý lô 2-3, sửa rồi duyệt tiếp lô 2-4, 2-5; vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
 blocker: G-132 (khung dáng người) chỉ chặn vẽ lại lô 2-5
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
