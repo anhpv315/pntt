@@ -17,6 +17,11 @@ p, e, n_ = d.p, d.e, d.n_
 # ---------- tiện ích ----------
 def thuon(goc, doan, day, mau, vien=3.4, ngon=.12):
     """Dải thuôn dần từ gốc tới ngọn (xúc tua, đuôi mảnh): goc (x, y), doan = [(c1x, c1y, c2x, c2y, x, y)...] các đoạn bezier bậc ba; day: bề ngang ở gốc."""
+    return G.p(thuon_d(goc, doan, day, ngon), mau, vien)
+
+
+def thuon_d(goc, doan, day, ngon=.12):
+    """d của dải thuôn (xem thuon)."""
     x0, y0 = goc
     diem = []
     for a, b, c, d_, e_, g in doan:
@@ -32,7 +37,12 @@ def thuon(goc, doan, day, mau, vien=3.4, ngon=.12):
         r = day / 2 * (1 - (1 - ngon) * i / n)
         tren.append((x + (yb - ya) / L * r, y - (xb - xa) / L * r))
         duoi.append((x - (yb - ya) / L * r, y + (xb - xa) / L * r))
-    return G.p('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z', mau, vien)
+    return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z'
+
+
+def lien_khoi(ds, mau, net, vien='#17191F'):
+    """Vẽ nhiều mảnh thành MỘT khối liền: kẻ viền mọi mảnh trước (nét dày gấp đôi), rồi tô ruột mọi mảnh đè lên; chỗ chồng nhau không còn nét ngăn."""
+    return ''.join(f'<path d="{d}" fill="none" stroke="{vien}" stroke-width="{2 * net}" stroke-linejoin="round"/>' for d in ds) + ''.join(f'<path d="{d}" fill="{mau}"/>' for d in ds)
 
 
 NGON_LUA = 'M-62,2 C-122,-22 -152,-84 -132,-148 C-126,-126 -116,-116 -104,-118 C-118,-178 -104,-232 -68,-276 C-70,-246 -62,-230 -48,-228 C-52,-286 -30,-338 14,-384 C8,-344 22,-316 42,-292 C54,-302 60,-318 60,-334 C96,-292 112,-240 104,-188 C118,-194 126,-208 128,-224 C156,-160 146,-64 62,2Z'      # dáng lửa của tu_mau
@@ -295,20 +305,29 @@ def di_thu_dau_ca():
     mieng = G.dat(0, ngoai_dau(600), 1, p('M-14,-4 C-14,-12 14,-12 14,-4 C14,6 -14,6 -14,-4Z', '#F2A08A', 3) + n_('M-10,-3 L10,-3', 2.4))
     s = s.rstrip() + G.dat(0, ngoai_dau(372), 1, vay_ca) + mieng      # vây gốc giữa trán, nằm trên mặt
     import math
-    duoi = ''
-    # bỏ chóp đuôi cũ: cắt đuôi gốc theo đường nối hai mép đuôi ở y ~ -91 (vùng x 150-300 chỉ có đuôi);
-    # nối một đoạn đuôi thuôn liền viền hai bên, có dải bụng; chín đuôi mảnh giấu gốc trong đoạn này, tách ra ở ngọn (user 2026-12-26)
-    for k, (g, L, h) in enumerate(((-80, 128, 1), (-72, 136, -1), (-90, 118, 1), (-64, 124, 1), (-78, 144, -1), (-58, 112, -1), (-86, 132, -1), (-68, 122, 1), (-82, 112, -1))):
-        x0, y0 = 177.5 + k * 1.6, -106
-        ux, uy = math.cos(math.radians(g)), math.sin(math.radians(g))
-        q = lambda a_, b_: (x0 + L * (a_ * ux - b_ * h * uy), y0 + L * (a_ * uy + b_ * h * ux))
-        duoi += thuon((x0, y0), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
-                                 (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 8.5, '#F6CC52', 2.6, .2)
-    # đoạn nối: đuôi gốc thuôn tiếp lên thành chóp tròn ngắn, viền liền hai mép và chóp; gốc chín đuôi giấu sau chóp, các đuôi tỏa ra từ đầu đuôi (user 2026-12-26)
-    vien = 'M169.4,-82.1 C170.6,-88 172.3,-96 173.6,-103 C175.4,-114 179,-124 185,-126 C191,-124 194.4,-114 195.4,-102 C196,-92 196.3,-84 196.3,-77.7'
-    noi = (f'<path d="{vien}Z" fill="#F0BE3A"/><path d="M186.2,-78 C187.4,-90 189.4,-102 190,-122 C192.6,-118 194.6,-110 195.4,-102 C196,-92 196.3,-84 196.3,-78Z" fill="#FFF0B8"/>'
-           + f'<path d="{vien}" fill="none" stroke="#17191F" stroke-width="{t.NET}" stroke-linejoin="round" stroke-linecap="round"/>')
-    s = '<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z M150 -86L300 -80V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi + noi
+    # MỘT cái đuôi tõe ra chín sợi mảnh, liền khối (user 2026-12-26): cắt chóp đuôi gốc theo đường L; khúc đuôi thuôn tiếp từ chỗ cắt lên chỗ tõe,
+    # chín sợi mọc từ đầu khúc, xếp theo thứ tự, cùng uốn nhẹ, ngọn cuộn; khúc + chín sợi vẽ bằng lien_khoi() nên chỉ có một đường viền bao ngoài.
+    L_CAT = 'M150 -86L300 -80'
+    # mép khúc bám đúng mép đuôi gốc (lấy từ t.ong của đường đuôi), thu vào 1 để viền lien_khoi (nằm ngoài mép) trùng viền đuôi gốc (nằm giữa mép)
+    khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 176,-106 178.5,-112 '
+            'L191.5,-112 C192.6,-106 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
+    soi = []
+    huong = lambda g: (math.cos(math.radians(g)), math.sin(math.radians(g)))
+    for i, L in enumerate((104, 120, 132, 142, 148, 142, 132, 120, 104)):
+        g0 = -116 + i * 9          # hướng lúc tách: vừa ra khỏi đuôi đã rời nhau
+        g1 = -84 + (g0 + 84) * .3  # rồi chạy gần song song theo hướng chung, bó gọn, không xòe quạt
+        x0, y0 = 178.6 + i * 1.5, -104
+        (ax, ay), (bx, by) = huong(g0), huong(g1)
+        P1 = (x0 + .22 * L * ax, y0 + .22 * L * ay)
+        P2 = (P1[0] + .45 * L * bx, P1[1] + .45 * L * by)
+        P3 = (P2[0] + .3 * L * math.cos(math.radians(g1 - 28)), P2[1] + .3 * L * math.sin(math.radians(g1 - 28)))
+        cuon = [(P3[0] - 10, P3[1] - 8, P3[0] - 20, P3[1] + 2, P3[0] - 14, P3[1] + 10), (P3[0] - 9, P3[1] + 15, P3[0] - 4, P3[1] + 9, P3[0] - 7, P3[1] + 5)]
+        soi.append(thuon_d((x0, y0), [(x0 + .12 * L * ax, y0 + .12 * L * ay, P1[0] - .1 * L * bx, P1[1] - .1 * L * by, *P1),
+                                      (P1[0] + .2 * L * bx, P1[1] + .2 * L * by, P2[0] - .15 * L * bx, P2[1] - .15 * L * by, *P2),
+                                      (P2[0] + .15 * L * bx, P2[1] + .15 * L * by, P3[0] + 6, P3[1] + 10, *P3)] + cuon, 6.5, .25))
+    bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
+    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + bung + '</g>'
+    s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
     duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
 
