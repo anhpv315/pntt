@@ -825,13 +825,20 @@ DUOI_CU = 'M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-
 DUOI_RONG = 'M178-282C156-299 161-329 194.5-348C192.5-337 198-327 202.5-314C206.5-316.5 209.3-321.5 209.3-328.5C215.3-322 216.8-311 211-300C205-286 192-274 178-282Z'      # ngọn lửa hai lọn: lọn chính ngọn ở giữa chùm, lọn phụ bên phải thấp hơn hẳn
 
 
-def mat_nho(s, k=.78):
-    """Thu nhỏ mắt khung 11 quanh tâm mỗi mắt (mắt, con ngươi, đốm sáng, mí trên), bề dày nét viền giữ nguyên. User 2026-12-25: mắt quá to so với mặt."""
+MAY_CU = '<path d="M34 492C54 444 116 430 154 470" fill="none" stroke="#17191F" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />'
+MAY_RONG = '<path d="M40 470C46 447 70 430 100 426C117 424 129 415 136 401C141 413 139 422 134 429C145 427 153 422 160 413C159 434 142 449 114 450C86 451 61 456 40 470Z" fill="#E2B24A" stroke="#17191F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />'
+
+
+def mat_nho(s, k=.68):
+    """Thu nhỏ mắt khung 11 quanh tâm mỗi mắt (mắt, con ngươi, đốm sáng), bề dày nét viền giữ nguyên; thay nét mày dính mắt bằng lông mày rồng dáng lửa, cùng màu bờm, cách hẳn mắt. User 2026-12-25."""
+    assert s.count(MAY_CU) == 2
+    s = s.replace(MAY_CU, MAY_RONG)
     X, Y = 94, 496
-    t = lambda x, y: (round((X + (abs(x) - X) * k) * (1 if x > 0 else -1), 1), round(Y + (y - Y) * k, 1))
-    for d in ('M42 508C54 456 116 446 146 482C136 534 74 548 42 508Z', 'M34 492C54 444 116 430 154 470'):
-        assert s.count(d) == 2
-        s = s.replace(d, re.sub(r'([\d.]+) ([\d.]+)', lambda m: '%s %s' % t(float(m[1]), float(m[2])), d))
+    t = lambda x, y: (round(X + (x - X) * k, 1), round(Y + (y - Y) * k, 1))
+    d = 'M42 508C54 456 116 446 146 482C136 534 74 548 42 508Z'
+    assert s.count(d) == 2
+    s = s.replace(d, re.sub(r'([\d.]+) ([\d.]+)', lambda m: '%s %s' % t(float(m[1]), float(m[2])), d))
+
     def tron(m):
         # đốm sáng lệch phải ở cả hai mắt, nên dời theo tâm mắt chứ không lấy đối xứng
         x, y, rx, ry = map(float, m.groups())
