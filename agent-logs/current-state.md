@@ -5,12 +5,16 @@ project: pntt
 updated: 2026-12-25
 branch: web-wiki
 task: Linh thú đợt 4: vẽ 757 con theo 51 lô (ke-hoach-dot4.md)
-state: PAUSED
-stopped_at: Đã lập kế hoạch đợt 4: 51 lô theo dáng (dot4.json, ke-hoach-dot4.md); chưa vẽ lô nào; DB ẩn 241 mục chưa deploy
-next: Phiên mới: vẽ lô 4-01 theo skill pntt-linh-thu (tra chương, phiếu, ghép khung, soi), gửi user duyệt
+state: IN_PROGRESS
+stopped_at: Lô 4-01 đã vẽ (dot4-4-01.png, 17 ô cho 19 mục), chờ user duyệt; trấn tông tam thú để sau
+next: Sửa lô 4-01 theo góp ý user, rồi vẽ lô 4-02 (rắn, giao)
 blocker: Chờ user: cho deploy DB (ẩn 241 mục)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-25 — 2026-12-25 — Đợt 4 linh thú: lô 4-01 rồng
+- design/k7-linh-thu/dot4.py -> dot4-4-01.png; phiếu và phân vân ở duyet-dot4-01.md
+- Mẫu mới chờ chốt: đầu rồng mẫu trên thân khung 01 (dau_rong, thu_dau_rong), dải thuôn thuon()
 
 ### ✅ 2026-12-25 — Lọc đợt 4 linh thú (G-143)
 - design/k7-linh-thu/loc4_goi.py: đóng gói (dò đoạn trích theo cụm hai chữ khi tên do máy đặt), --gop áp sua-tay.json -> loc4/ket-qua.md
