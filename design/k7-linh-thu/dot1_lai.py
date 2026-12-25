@@ -34,31 +34,48 @@ def tren_dau(s, x):
 SET, SET_VIEN = '#F6F9FF', '#4F74C8'
 
 
-def tia_nho(x, y, goc, k=1, g=1):
-    """Tia sét nhỏ: gốc (x,y) đè nhẹ lên chân, tỏa ra theo góc goc (0 = sang phải, dương = hất lên)."""
-    c, n = math.cos(math.radians(goc)), math.sin(math.radians(goc))
-    q = [(0, 1), (20, -6.5), (19, -1.5), (38, -2), (16, 7), (17, 2)]      # một khối liền, nhọn hai đầu, gấp khúc ở giữa
-    v = 'M' + ' L'.join(f'{x + (a * c + b * g * n) * k:.1f},{y + (b * g * c - a * n) * k:.1f}' for a, b in q) + 'Z'
-    return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="2.6" stroke-linejoin="round"/>'
+def dai_set(diem, w, goc_day=False):
+    """Đường bao một tia gấp khúc thon nhọn; goc_day: đầu gốc giữ bề dày (nhánh mọc ra từ tia lớn)."""
+    n = len(diem) - 1
+    ph = []
+    for (x0, y0), (x1, y1) in zip(diem, diem[1:]):
+        l = math.hypot(x1 - x0, y1 - y0)
+        ph.append((-(y1 - y0) / l, (x1 - x0) / l))
+    a, b = [], []
+    for i, (x, y) in enumerate(diem):
+        r = w / 2 * ((1 - i / n) if goc_day else min(1, 2.2 * i / n, 2.2 * (1 - i / n)))
+        (ax, ay), (bx, by) = ph[max(i - 1, 0)], ph[min(i, n - 1)]
+        mx, my = ax + bx, ay + by
+        l = math.hypot(mx, my) or 1
+        mx, my = mx / l, my / l
+        r *= min(1.7, 1 / max(.3, mx * ax + my * ay))      # giữ đều bề dày ở chỗ gấp
+        a.append(f'{x + mx * r:.1f},{y + my * r:.1f}')
+        b.append(f'{x - mx * r:.1f},{y - my * r:.1f}')
+    return 'M' + ' L'.join(a + b[::-1]) + 'Z'
 
 
-# mỗi chân hai tia, thấp, quanh bàn chân; chỗ đặt, hướng (lên hoặc ra ngoài), cỡ mỗi chân một khác, không lặp;
-# chân khuất phía sau không có sét (user 2026-12-25). (x gốc, y gốc, góc, cỡ, chiều gấp)
-TIA_CHAN = ((-58, -14, 142, .95, -1), (-38, -11, 74, .7, 1),       # trái: một tia chếch ra ngoài, một tia dựng trên mu bàn chân
-            (30, -15, 118, .8, -1), (58, -6, 12, .9, 1),           # phải: một tia hất lên ở mép trong, một tia là sát đất
-            (131, -31, 98, .68, 1), (146, -30, 48, 1, -1))         # sau: một tia dựng thẳng, một tia hất chéo về phía đuôi
+def set_nhanh(than_, nhanh, soi, w=6.4):
+    """Tia lớn quấn chéo quanh chân có nhánh rẽ, thêm một sợi mảnh. Viền vẽ trước, ruột vẽ sau để nhánh liền khối với tia."""
+    v = [dai_set(than_, w)] + [dai_set(q, 4.6, True) for q in nhanh] + [dai_set(soi, 3.2)]
+    return ''.join(f'<path d="{q}" fill="{SET_VIEN}" stroke="{SET_VIEN}" stroke-width="4.4" stroke-linejoin="round"/>' for q in v) + ''.join(f'<path d="{q}" fill="{SET}"/>' for q in v)
 
 
-# user chọn 2026-12-25: bản nhiều sét (mẫu 6), bốn đến năm tia mỗi chân, to nhỏ xen kẽ, phóng to thêm một chút (TO_SET)
-TO_SET = 1.25
-TIA_NHIEU = TIA_CHAN + ((-61, -42, 112, .7, 1), (-24, -20, 38, .75, -1), (-45, -36, 82, .55, -1),
-                        (24, -5, 166, .62, 1), (44, -14, 80, .75, 1), (61, -28, 34, .85, -1),
-                        (117, -24, 150, .6, 1), (149, -24, 4, .75, 1), (150, -58, 62, .6, 1))
+# user 2026-12-25: kiểu 1 (quấn chéo), tia lớn rẽ nhánh một chút; mỗi chân một dáng; chân khuất không có sét
+SET_CHAN = (
+    ([(-80, -33), (-64, -21), (-56, -31), (-39, -17), (-33, -25), (-19, -11), (-4, -18)],
+     [[(-56, -31), (-53, -41), (-47, -40), (-44, -52)], [(-33, -25), (-26, -33), (-21, -31), (-11, -41)]],
+     [(-75, -9), (-61, -6), (-57, -11), (-43, -5)]),
+    ([(5, -13), (20, -20), (25, -12), (41, -26), (47, -18), (62, -36), (67, -30), (83, -46)],
+     [[(41, -26), (36, -35), (41, -38), (34, -50)], [(67, -30), (75, -24), (74, -19), (86, -13)]],
+     [(28, -5), (42, -9), (46, -4), (61, -8)]),
+    ([(106, -57), (120, -45), (126, -54), (139, -37), (144, -45), (155, -33), (171, -39)],
+     [[(144, -45), (151, -53), (156, -52), (166, -65)]],
+     [(124, -24), (138, -28), (142, -23), (159, -27)]))
 
 
-def minh_loi(cac_tia=TIA_NHIEU, to=TO_SET):
+def minh_loi():
     """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh.
-    User 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, thấp, bám theo bàn chân; chân khuất không cần sét."""
+    User 2026-12-25: một tia lớn quấn chéo quanh chân, có nhánh rẽ nhỏ; mỗi chân một dáng; chân khuất không cần sét."""
     than, toi, yem = '#6C7894', '#47506A', '#C9D1E0'
     s = soi_nen(than, toi, yem, '#F5C22F')
     s = s.replace(G.duong(s, THAN), THAN_THO)      # tứ chi thô to
@@ -70,7 +87,7 @@ def minh_loi(cac_tia=TIA_NHIEU, to=TO_SET):
             mang += G.p(q + f' L{x + 11},{y - 16} L{x - 11},{y - 16}Z', toi, 0)
             v += q + ' '
     s = G.sau(s, THAN, G.cat('vay-minhloi', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
-    tren = ''.join(tia_nho(x, y, a, k * to, g) for x, y, a, k, g in cac_tia)
+    tren = ''.join(set_nhanh(*q) for q in SET_CHAN)
     s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
     s = G.truoc(s, d.DAU01, tren)
     s = d.lang(s, than, yem)
