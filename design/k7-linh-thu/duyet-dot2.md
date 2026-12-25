@@ -261,10 +261,10 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 ### 3-6. phi xà lam sắc
 - **Tộc · hệ:** Ma · băng (cánh băng)
 - **Bối cảnh:** Ma giới, seq 1815–1818, hơn trăm con từ túi da của Ma tộc lam văn
-- **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; phun huyền băng khí
-- **Vẽ và lý do:** Rắn lam, đôi cánh băng to hơn bản cũ, gốc khuất sau cổ
-- **Cần soi:** Chót cánh phải gần chóp đuôi
-- **Duyệt:** 
+- **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; miệng phun từng đoàn lam sắc hàn khí (seq 1815:413, 1816:41)
+- **Vẽ và lý do:** Theo góp ý user: thân lam chuyển sắc óng ánh kèm vảy sáng (`ong_anh()`), cánh băng nhiều phiến xòe quạt (`canh_bang()`), phun hàn khí cùng kiểu Hàn Giao
+- **Cần soi:** Truyện ghi hàn khí màu lam; vẽ trắng sương theo ý user ở Hàn Giao
+- **Duyệt:** User góp ý 2026-12-25: thân óng ánh, cánh đẹp hơn, phun hàn khí; đã sửa, chờ xem lại
 
 ### 3-7. Giao Long trắng
 - **Tộc · hệ:** Không xếp tộc · không nêu

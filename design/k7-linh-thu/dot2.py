@@ -721,10 +721,34 @@ def dia_giao():
     return giao_('#5E4424', MUC='#9A7A4A', MUC2='#6E5230', MUC3='#463018', BUNG='#E6D0A0', VAN='#B8985E', BOM='#6E5230', LUC='#F0A92B')
 
 
+def canh_bang():
+    """Đôi cánh băng trong: mỗi bên bốn phiến băng dài xòe quạt từ lưng, mỗi phiến có nửa sáng và gân giữa, thêm hàng phiến ngắn phủ gốc. Cổ rắn lệch phải nên gốc cánh trái dời vào cho khuất sau cổ."""
+    def phien(L, goc, w, f, g):
+        x = p(f'M0 {-w * .4:.1f}C{L * .3:.0f} {-w:.1f} {L * .72:.0f} {-w:.1f} {L} 0C{L * .7:.0f} {w * .62:.1f} {L * .3:.0f} {w * .8:.1f} 0 {w * .4:.1f}Z', f, 3)
+        x += p(f'M8 0C{L * .32:.0f} {-w * .68:.1f} {L * .7:.0f} {-w * .7:.1f} {L * .93:.0f} -1Z', g, 0) + n_(f'M10 0L{L * .84:.0f} 0', 2, '#8CC4DC')
+        return dat(0, 0, 1, x, -goc)
+    a, b, c_, d = '#BFE3F2', '#E6F6FC', '#C9E9F5', '#EDF9FD'
+    c = ''.join(phien(*q) for q in ((206, 76, 21, a, b), (218, 64, 23, c_, d), (214, 52, 23, a, b), (190, 41, 21, c_, d), (118, 68, 15, '#DDF2FA', '#FFFFFF'), (116, 55, 15, '#DDF2FA', '#FFFFFF'), (102, 42, 14, '#DDF2FA', '#FFFFFF')))
+    return '<g opacity=".9">' + dat(44, -138, 1, c) + G.lat(dat(-10, -140, 1.15, c, 7)) + '</g>'
+
+
+def ong_anh(s, nen, mau, sang):
+    """Thân rắn óng ánh: màu nền nen chuyển mềm qua các sắc trong mau (như ánh trên vảy), hàng vảy mảnh sáng và vài vệt bóng ngắn trên hai khoanh."""
+    s = thoi(s, '#1F4A8C', lambda x, y: '')
+    chuyen = '<linearGradient id="oanh" gradientUnits="userSpaceOnUse" x1="-160" y1="-150" x2="190" y2="20">' + ''.join(f'<stop offset="{k / (len(mau) - 1):.3f}" stop-color="{m}"/>' for k, m in enumerate(mau)) + '</linearGradient>'
+    s = s.replace(f'fill="{nen}"', 'fill="url(#oanh)"')
+    vay = lambda y0: '<g opacity=".6">' + ''.join(n_(f'M{x - 9} {y0 + h * 18 - 5}Q{x} {y0 + h * 18 + 6} {x + 9} {y0 + h * 18 - 5}', 2.4, sang) for h in range(2) for x in range(-150 + 17 * (h % 2), 160, 34)) + '</g>'
+    for ten, moc, y0, bong_ in (('oa1', 'M-84-122', -84, 'M-88 -106C-76 -101 -62 -98 -46 -96M-32 -95L-24 -94.5M58 -99C72 -101 82 -104 92 -107'), ('oa2', 'M-120-74', -34, 'M-126 -59C-106 -52 -84 -48 -62 -46M-46 -45L-36 -44.5M76 -48C94 -51 108 -54 122 -59')):
+        d = re.search('d="(' + re.escape(moc) + '[^"]*)"', s)[1]
+        el = re.search(r'<path d="' + re.escape(d) + r'"[^>]*/>', s)[0]
+        s = s.replace(el, el + G.cat(ten, d, vay(y0) + n_(bong_, 4.5, '#EAFBFF'), NET), 1)
+    return chuyen + s
+
+
 def phi_xa():
-    """1815:413-415: dài ba thước, toàn thân lam óng ánh, sau lưng mọc một đôi cánh bằng băng trong suốt. Gốc cánh khuất sau cổ."""
-    c = canh(30, -134, '#DDF4FF', '#9ED4EE', 1.12) + canh(24, -134, '#DDF4FF', '#9ED4EE', 1.12, True)
-    return f'<g opacity=".92">{c}</g>' + ran('#3E7ED0', '#CFE6FA', '#234E92', '#F2F8FF')
+    """1815:413-415, 1816:41: dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt, miệng phun hàn khí."""
+    s = ong_anh(ran('#3A7FD0', '#D3EAFA', '#2C5FA8', '#F2F8FF', v='#1F4A8C'), '#3A7FD0', ('#3A7FD0', '#52B8E6', '#3D84D4', '#7283E2', '#4096DC', '#66D0EC', '#3A7FD0', '#7486E2', '#4CAEE2'), '#D6F3FC')
+    return canh_bang() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -4)
 
 
 def giao_long_trang():
