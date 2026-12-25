@@ -35,6 +35,15 @@ def thuon(goc, doan, day, mau, vien=3.4, ngon=.12):
     return G.p('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z', mau, vien)
 
 
+NGON_LUA = 'M-62,2 C-122,-22 -152,-84 -132,-148 C-126,-126 -116,-116 -104,-118 C-118,-178 -104,-232 -68,-276 C-70,-246 -62,-230 -48,-228 C-52,-286 -30,-338 14,-384 C8,-344 22,-316 42,-292 C54,-302 60,-318 60,-334 C96,-292 112,-240 104,-188 C118,-194 126,-208 128,-224 C156,-160 146,-64 62,2Z'      # dáng lửa của tu_mau
+
+
+def aura_ngon(ma, x=0, y=0, kx=1, ky=1, ngoai='#FFB070', trong='#FFD89A'):
+    """Aura lửa: MỘT ngọn lửa lớn màu nhạt phía sau, bao lấy thân, mép nhòe, không viền, không rải từng lưỡi lửa (user 2026-12-25, theo mẫu tu_mau)."""
+    lop = lambda o, k, m: f'<g opacity="{o}" filter="url(#{ma})"><g transform="translate({x},{y}) scale({kx * k},{ky * k})">{G.p(NGON_LUA, m, 0)}</g></g>'
+    return f'<filter id="{ma}" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="6"/></filter>' + lop(.5, 1, ngoai) + lop(.6, .8, trong)
+
+
 # ---------- rồng theo hình mẫu d.rong() (khung 11) ----------
 THAN11 = 'M-34.5 -202.1'      # đường thân khung 11 (trong nhóm scale .7)
 
@@ -129,14 +138,12 @@ def chan_long_thien_phuong():
 # ---------- trùng ----------
 def hoa_long_trung():
     """446-447: Bặc Tự bỏ số tiền lớn mua "một con Hỏa Long trùng" để vượt Dung Nham lộ đoạt Hư Thiên đỉnh; không tả hình.
-    Theo tên: sâu (khung 24 tằm) màu đỏ lửa, đốm cam, giữ đôi râu sâu, thêm một sừng rồng giữa đỉnh đầu, aura lửa bám mép thân (user 2026-12-25)."""
+    Theo tên: sâu (khung 24 tằm) màu đỏ lửa, đốm cam, giữ đôi râu sâu, thêm một sừng rồng giữa đỉnh đầu; aura là một ngọn lửa lớn màu nhạt phía sau bao lấy thân (user 2026-12-25)."""
     s = K.tam(K.M('#E0482A', '#F28A5A', '#9A2414', v='#FFA23A', mat='#FFD23A'))
     # một sừng rồng mọc giữa đỉnh đầu (đầu trong nhóm translate(-62,-186)), vẽ sau đầu để sừng nằm trên
     sung = p('M-9,6 C-11,-14 -5,-36 8,-56 C10,-44 15,-40 23,-40 C17,-31 14,-19 11,4Z', '#F6D27A', 3.2) + n_('M-2,-18 L11,-24', 2.4, '#C89A3A')
     s += G.dat(-62, -186, 1, G.dat(-1, -54, 1, sung))
-    lua = ((-62, -272, 1, 0), (-112, -244, .8, -26), (-14, -250, .8, 22), (-128, -170, .7, -36), (-102, -112, .7, -30),
-           (0, -112, .75, -4), (50, -102, .75, 4), (100, -94, .7, 8), (148, -82, .65, 14), (190, -78, .6, 30))
-    return d.aura_lua(s, lua) + s
+    return aura_ngon('lua-hlt', 6, 4, -1.5, .9) + s
 
 
 def thien_long_thu():
@@ -208,15 +215,13 @@ def long_ma_thu():
 
 def nanh_ma(thuan=True):
     """2430: kéo Phi Xa "là bốn đầu quái thú, từ thân sinh ra bốn vó, trên đầu mọc ra Long Giác, toàn thân là Lân Phiến màu đỏ thẫm, phảng phất như là bị một tầng hỏa diễm bao phủ lập lòe bên ngoài, đúng là bộ dáng nửa ngựa nửa rồng"; khi thúc thì "trong miệng mọc ra vài cái răng nanh thô to, hai mắt cũng thoáng cái biến thành màu vàng ròng".
-    Thân khung 01, móng guốc, vảy đỏ thẫm, đầu rồng mẫu bờm đỏ cam; lửa mờ bao ngoài; răng nanh to, mắt vàng ròng (dạng khi thúc, để nhận ra tên Nanh Mã)."""
+    Thân khung 01, móng guốc, vảy đỏ thẫm, đầu rồng mẫu bờm đỏ cam; một ngọn lửa lớn màu nhạt phía sau bao lấy thân (user 2026-12-25); răng nanh to, mắt vàng ròng (dạng khi thúc, để nhận ra tên Nanh Mã)."""
     than, _ = tach01({'#F0B72F': '#A82A22', '#B9822A': '#7A1C16', '#FFE08A': '#E07A4A'})
     dau = dau_rong(MA_RONG('#A82A22', '#7A1C16', '#E8A07A', '#E0562A', '#F2D69A', '#FFC21A', '#FFB02E'), '#5A2A1E')
     nanh = ''.join(G.p(f'M{x},-128 L{x + 3 * h},-104 L{x + 9 * h},-127Z', '#FFFFFF', 2.6) for x, h in ((10, 1), (-10, -1)))
     s = thu_dau_rong(than, dau, 'nm', vay='#5E140F', chop='#E0562A', them='')
     s = s[:-4] + nanh + '</g>'
-    lua = ((-30, -258, 1, 0), (-78, -246, .85, -16), (18, -246, .85, 16), (-112, -196, .7, -34), (52, -196, .7, 30), (66, -150, .75, 8), (104, -168, .75, 10), (138, -170, .7, 16),
-           (112, -282, .8, 6), (-112, -122, .6, -40), (150, -120, .6, 30))
-    return d.T(d.aura_lua(s, lua) + s)
+    return d.T(aura_ngon('lua-nm', 14, 4, 1.18, .86, '#FF9A6A', '#FFC890') + s)
 
 
 def long_ma():
@@ -292,11 +297,16 @@ def di_thu_dau_ca():
     s = s.rstrip() + G.dat(0, ngoai_dau(372), 1, vay_ca) + mieng      # vây gốc giữa trán, nằm trên mặt
     import math
     duoi = ''
-    for g, L, h in ((-60, 128, 1), (-50, 136, -1), (-70, 118, 1), (-44, 120, 1), (-56, 144, -1), (-38, 110, -1), (-66, 132, -1), (-52, 124, 1), (-62, 112, -1)):
+    # chín đuôi mảnh mọc ra từ bên trong đuôi gốc (gốc nằm trong đuôi, đoạn (184,-102) bề ngang ~20), vẽ đè lên rồi phủ mảng màu thân không viền che chỗ nối
+    for k, (g, L, h) in enumerate(((-84, 150, 1), (-74, 158, -1), (-94, 140, 1), (-66, 146, 1), (-80, 166, -1), (-60, 132, -1), (-90, 154, -1), (-70, 144, 1), (-86, 134, -1))):
+        x0, y0 = 177 + k * 1.8, -88
         ux, uy = math.cos(math.radians(g)), math.sin(math.radians(g))
-        q = lambda a_, b_: (180 + L * (a_ * ux - b_ * h * uy), -126 + L * (a_ * uy + b_ * h * ux))      # toạ độ dọc đuôi -> khung
-        duoi += thuon((180, -126), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
-                                    (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 10, '#F6CC52', 2.6, .2)      # uốn chữ S, ngọn cuộn như xúc tu
+        q = lambda a_, b_: (x0 + L * (a_ * ux - b_ * h * uy), y0 + L * (a_ * uy + b_ * h * ux))
+        duoi += thuon((x0, y0), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
+                                 (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 9, '#F6CC52', 2.6, .2)
+    noi = p('M176,-84 C175,-96 177,-110 182,-118 C186,-112 192,-100 193,-86Z', '#F0BE3A', 0)
+    s = s.rstrip() + duoi + noi
+    duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
 
 

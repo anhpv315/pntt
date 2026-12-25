@@ -142,6 +142,8 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Con biển bay (hải long): aura nước, không bóng đất. Cá voi: đuôi nằm ngang liền thân, không dùng đuôi cá đứng của khung 25.
 - Đuôi mảnh nhiều chiếc: như xúc tu mảnh cùng mọc từ chót đuôi, chụm lại, chồng lên nhau, ngọn cuộn; không xòe quạt đều, không thẳng như tua rua. Hàm `dot4.thuon()` vẽ dải thuôn.
 - Vây cá trên đầu: gốc giữa đầu, nằm phía trước mặt (đè lên đầu).
+- **Aura lửa cho MỌI con (thú, trùng, người)**: một ngọn lửa lớn màu nhạt phía sau bao lấy cả thân, mép nhòe, không viền: `dot4.aura_ngon(id, x, y, kx, ky)`. Không dùng `d.aura_lua()` rải từng lưỡi lửa quanh mép (user chê "rất phèn"). Ngọn cao nhất nằm sau đầu (lật kx âm nếu đầu bên trái).
+- Nhiều đuôi mọc từ một đuôi: gốc các đuôi nằm trong đuôi gốc, phủ mảng màu thân không viền lên chỗ nối cho liền.
 
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).

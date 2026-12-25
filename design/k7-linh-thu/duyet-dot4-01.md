@@ -12,6 +12,8 @@ Bảng: `dot4-4-01.png` (`python3 -B dot4.py 4-01`). Câu gốc và chi tiết t
 - Dị thú đầu cá: bỏ hai nét dưới mắt và râu; vây mọc giữa đầu phía trước; chín đuôi mảnh như xúc tu, cùng mọc từ chót đuôi, chồng lên nhau.
 - Ảnh gộp Chân Long, Thiên Phượng: so le chéo.
 
+**Vòng 2 (user 2026-12-25):** aura lửa thành một ngọn lửa lớn màu nhạt phía sau bao thân (`aura_ngon()`): Hỏa Long trùng, và cả Nanh Mã cho cùng luật; chín đuôi dị thú mọc liền từ đuôi gốc.
+
 | # | Mã | Tên | Dáng | Truyện tả | Tự chọn / phân vân | Duyệt |
 |---|---|---|---|---|---|---|
 | 1 | x00308 | Hỏa Long trùng | khung 24 tằm | không tả (446-447) | đỏ lửa, đôi sừng rồng thay râu tằm, không lửa | sửa vòng 1, chờ |
