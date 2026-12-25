@@ -996,8 +996,10 @@ def thach_nguyen():
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
-    # user 2026-12-25: dải sóng cổ mạ vàng thay hẳn viền chân mai
-    s = s.replace(vien, HV.dai_song(lambda x: -23 - 13.5 * (x / 112) ** 2, 116, .84, 4, x_mut=121))
+    # user 2026-12-25: dải sóng cổ mạ vàng làm viền chân mai, cỡ vừa bề dày viền, cắt theo đúng hình viền mai
+    dv = G.duong(vien, VIEN_MAI[9:])
+    song = HV.dai_song(lambda x: -24.6 - 13.5 * (x / 112) ** 2, 114, .56, 7, x_mut=130)
+    s = s.replace(vien, G.cat('vien-song', dv, G.p(dv, '#1F4A5A', 0) + song))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
