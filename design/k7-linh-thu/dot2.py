@@ -795,7 +795,7 @@ def vuot_giao(s, f, truoc=30, sau=0, k=1, co_sau=.92):
 
 
 RAU_CU = '<path d="M80 584C120 572 146 594 164 610C190 630 224 622 216 600C212 592 202 594 202 602" fill="none" stroke="#17191F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />'
-RAU_RONG = ((78, 586), (114, 568, 154, 574, 194, 584), (244, 597, 316, 612, 318, 572), (318, 550, 289, 551, 291, 572), (293, 584, 306, 582, 305, 573))      # đường giữa râu, toạ độ đầu khung 11; đi giữa hai chóp bờm
+RAU_RONG = ((78, 586), (114, 576, 150, 596, 188, 620), (232, 650, 304, 670, 314, 624), (319, 599, 289, 598, 290, 620), (291, 633, 305, 632, 304, 622))      # đường giữa râu, toạ độ đầu khung 11; đi giữa hai chóp bờm
 
 
 def rau_rong(s, mau='#EFE3C2', duong=RAU_RONG, day=6.5, vien=3.6):
