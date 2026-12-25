@@ -746,7 +746,7 @@ def tran_ung(da, f, d1=(0, 0), d2=(0, 0)):
     return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14 + d1[0], 5 + d1[1], .84, 11) + xoe(-6 + d2[0], 12.5 + d2[1], .77, 0) + xoe(4, 14.5, .72, -11)
 
 
-DOI_DUOI, DOI_GIUA = (9.3, 2), (7.3, 1)      # chân sau: giữ vuốt trên (ngoài cùng), vuốt giữa và vuốt dưới dời trái cho ba vuốt cách đều (user 2026-12-25)
+DOI_DUOI, DOI_GIUA = (7.3, 5.4), (6.3, 2.7)      # chân sau: giữ vuốt trên (ngoài cùng), vuốt giữa và vuốt dưới dời trái cho ba vuốt cách đều (user 2026-12-25)
 
 
 def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
