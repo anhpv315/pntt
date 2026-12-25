@@ -1027,14 +1027,16 @@ def huyen_vu():
 
 
 def cu_quy():
-    """1210:45-47: cự quy kéo hàng của thương đội, cao bốn năm trượng, bề ngang bảy tám trượng; trên lưng có thùng xe bằng gỗ xanh (bên trong chứa được hơn mười người), phía trước là chỗ ngồi của phu xe. Màu rùa tự chọn.
-    User 2026-12-25: thùng xe to, đứng trước mai, đơn giản như xe ngựa phim cổ trang; bệ ngồi chỉ là một thanh ngang với hai thanh chống xuống mai."""
-    s = rua_({'#8DAF8C': '#B89A4A', '#7C9A78': '#8A6E2E', '#587A5E': '#5E4818'})
-    go, dam = '#5E9E86', '#3C7562'
-    xe = G.p('M-68,-170 L-68,-256 L68,-256 L68,-170 Q0,-163 -68,-170Z', go, 3.6)
-    xe += G.p('M-27,-167 L-27,-240 L27,-240 L27,-167 Q0,-165 -27,-167Z', dam, 3.2) + G.n_('M0,-240 L0,-166', 2.6)          # cửa hai cánh
-    xe += G.p('M-84,-252 C-66,-258 -54,-284 0,-284 C54,-284 66,-258 84,-252 C60,-246 -60,-246 -84,-252Z', dam, 3.6)          # mui cong
-    be = ''.join(G.p(f'M{q * 38},-162 L{q * 46},-162 L{q * 51},-141 L{q * 43},-141Z', '#7DB8A0', 3) for q in (-1, 1)) + G.p('M-60,-171 L60,-171 L60,-160 L-60,-160Z', '#7DB8A0', 3.4)
+    """1210:45-47: cự quy kéo hàng của thương đội, cao bốn năm trượng, bề ngang bảy tám trượng; trên lưng có thùng xe bằng gỗ xanh (bên trong chứa được hơn mười người), phía trước là chỗ ngồi của phu xe; 1213: mai rụt lại như tảng đá xanh khổng lồ.
+    User 2026-12-25: mai xanh đá; thùng xe như xe ngựa cổ trang (ảnh mẫu: mui vòm có nẹp viền, thân hộp có cột góc, ô chấn song), đứng trước mai; bệ ngồi chỉ là một thanh ngang với hai thanh chống xuống mai."""
+    s = rua_({'#8DAF8C': '#B89A4A', '#7C9A78': '#80979B', '#587A5E': '#5F777D', '#D9E6C6': '#B4C5C6'})
+    go, dam, sang = '#5E9E86', '#3C7562', '#8CC4AC'
+    xe = G.p('M-64,-170 L-64,-250 C-54,-284 54,-284 64,-250 L64,-170 Q0,-163 -64,-170Z', go, 3.6)          # mặt trước thùng, đầu hồi vòm
+    xe += G.p('M-28,-167 L-28,-240 L28,-240 L28,-167 Q0,-165 -28,-167Z', dam, 3.2) + G.n_('M0,-240 L0,-166', 2.6)          # cửa hai cánh
+    xe += ''.join(G.p(f'M{x},-234 L{x + 16},-234 L{x + 16},-206 L{x},-206Z', '#24483D', 2.2) + G.n_(f'M{x + 5.3},-233 L{x + 5.3},-207 M{x + 10.7},-233 L{x + 10.7},-207 M{x + 1},-220 L{x + 15},-220', 1.8, sang) for x in (-22, 6))          # chấn song
+    xe += ''.join(G.p(f'M{x},-169 L{x},-250 L{x + 9},-250 L{x + 9},-168Z', dam, 3) for x in (-67, 58)) + G.p('M-67,-252 L67,-252 L67,-243 L-67,-243Z', dam, 3)          # cột góc, xà ngang
+    xe += G.p('M-78,-248 C-62,-292 62,-292 78,-248 L67,-248 C52,-278 -52,-278 -67,-248Z', sang, 3.4)          # nẹp mui vòm
+    be = ''.join(G.p(f'M{q * 38},-162 L{q * 46},-162 L{q * 51},-141 L{q * 43},-141Z', sang, 3) for q in (-1, 1)) + G.p('M-60,-171 L60,-171 L60,-160 L-60,-160Z', sang, 3.4)
     return T(G.truoc(s, VIEN_MAI, dat(0, 5, 1, xe + be)))
 
 
