@@ -39,6 +39,13 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
 
+### Cổ thú: hoa văn cổ để nhận diện (user, 2026-12-25)
+Áp cho MỌI con truyện gọi là "cổ thú", vẽ mới hay sửa. Dùng `hoa_van_co.py` (`import hoa_van_co as HV`), không vẽ hoa văn kiểu khác.
+- **Hình** (theo ba ảnh mẫu của user): móc xoáy `HV.moc()` đuôi nhọn uốn chữ S, thân dày dần, đầu cuộn xoắn ốc; xoáy ba nhánh `HV.ba_nhanh()`. Hai bên đối xứng thì bọc `HV.doi()`.
+- **Màu**: vàng cổ, viền nâu mảnh, vệt sáng dọc lưng móc. Ảnh mẫu còn có bản lục, trắng xanh; đổi bằng `f`, `sang`, `vien` khi thân đã vàng.
+- **Chỗ đặt**: trán, má, đùi, tay, cánh, mai. Vài hoa văn lớn chạy theo chiều cơ thể, không rải đều. Nằm gọn trong bộ phận: không đè mắt, lông mày, viền thân; chi tiết truyện tả (đốm đồng tiền) giữ nguyên. Đốm, ngấn của khung mà truyện không tả thì bỏ để hoa văn rõ.
+- **Con nào là cổ thú**: tìm chữ "cổ thú" trong chương có con đó. Đã áp: Hỏa Thiềm (706, 784), Thạch Nguyên Quy (1688), Cự Tích Dịch (1298, 1300), Hắc Huyết Nghĩ (1328). Seq 1338 định nghĩa cổ thú là thú sinh trưởng ở Linh Giới; chưa áp rộng như vậy, chờ user chốt.
+
 ### Khôi lỗi: màu áp dụng cho MỌI khôi lỗi (user 2026-12-25, kèm ảnh mẫu khôi lỗi giáp đồng)
 Áp cho mọi khôi lỗi, bất kể dáng thú hay dáng người. Hình mẫu: `quy_khoi_loi()`.
 - **Kim loại sỉn**, kiểu vàng đồng xỉn màu. Không dùng kim loại sáng bóng, không dùng kim loại lam. Bảng `DONG`: `sam` nét khớp, `dam` mảng tối, `vua` mảng giữa, `sang` thân và mặt, `vien` viền, nẹp, đế.

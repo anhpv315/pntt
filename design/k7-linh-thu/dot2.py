@@ -10,6 +10,7 @@ import ve_lua_chon as t
 from khung import dat, bong
 from net import NET, But
 import ghep as G
+import hoa_van_co as HV
 from bo_thu import kin
 
 R = t.D / 'mau-user' / 'khung-roi'
@@ -987,13 +988,14 @@ def thach_nguyen():
     s = G.bo(s, 'M72,1 L72,-6')
     vay_ = 'M46,-50 C86,-62 134,-44 158,-8 C162,2 150,6 138,2 C112,-8 86,-10 62,-8 C54,-20 50,-30 46,-50Z'
     s = s.replace(G.duong(s, CHAN_RUA), vay_)
-    s = cat2(s, 'M46,-50 C86', 'vay-boi', ''.join(G.e(x, y, a, b_, '#34687A', 0) for x, y, a, b_ in ((96, -26, 9, 6), (118, -18, 8, 5), (136, -8, 6, 4), (80, -20, 6, 4))))
     # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn; vòi sau ở xa nên ngắn hơn vòi trước, độ dài không đều
     sau = ''.join(voi(*tren_mai(g), d, c, w=7.4) for g, d, c in ((-69, 74, -1), (67, 66, 1), (-41, 82, -1), (38, 90, 1), (2, 86, 1)))
     def truoc(g, d, c, lui):
         return voi(*mat_mai(g, lui), d, c, tron=True)
     tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
-    s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
+    s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, HV.ba_nhanh(0, -161, .46, 180) + tr)
+    # cổ thú (1688 "cổ thú Luyện Hư cấp"): hoa văn cổ ở trán, giữa mai, vây bơi (thay đốm tự chọn)
+    s += HV.doi(HV.moc(9, -113, 0, .72, 24, 4, 10, lat=True) + HV.moc(103, -20, 99, .78, 40, -5, 9.5))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
@@ -1089,8 +1091,13 @@ def quy_khoi_loi():
 
 
 def thiem_co():
-    """784:19-21, 113: như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; mỗi khi hít thở trên thân hiện một đám mây màu hồng. Mây toả hai bên thân, gốc khuất sau lưng; đốm vàng của khung."""
-    s = G.doc('13')
+    """784:19-21, 113: như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; mỗi khi hít thở trên thân hiện một đám mây màu hồng. Mây toả hai bên thân, gốc khuất sau lưng.
+    Cổ thú (user 2026-12-25): hoa văn cổ vàng ở trán, má, tay, đùi, thay các đốm vàng của khung."""
+    s = re.sub(r'<ellipse [^>]*fill="#F6A53C"[^>]*/>', '', G.doc('13'))
+    dui = HV.moc(100, -34, -8, .98, 32, -5, 10)
+    s = s.replace('stroke-width="3.6" /><path d="M78,-6 C92', 'stroke-width="3.6" />' + dui + '<path d="M78,-6 C92')
+    tran = HV.moc(44, -157, -66, .8, 26, 5, 10, lat=True) + HV.moc(18, -159, 0, 1.12, 34, 3, 11, lat=True)      # móc nhỏ mọc từ dưới móc lớn
+    s += HV.doi(tran + HV.ba_nhanh(76, -147, .6, 50) + HV.moc(54, -27, -12, .84, 30, 2, 10))
     m = ((-172, -28, 20), (-146, -58, 27), (-112, -84, 30), (-128, -22, 24), (-112, -48, 28), (112, -48, 28), (172, -26, 19), (150, -52, 25), (118, -84, 32), (128, -22, 24), (154, -88, 18))
     may = ''.join(G.e(x, y, r, r, '#F6A9BC', 3.6) for x, y, r in m) + ''.join(G.e(x, y, r - 1.8, r - 1.8, '#F6A9BC', 0) for x, y, r in m)
     may += G.n_('M-160,-62 C-156,-74 -140,-74 -136,-62 M-180,-26 C-178,-36 -166,-36 -162,-26 M134,-50 C138,-62 154,-62 158,-50 M160,-22 C162,-32 174,-32 176,-22', 3, '#DE7F98')
@@ -1142,7 +1149,9 @@ def tich_dich():
     tien = ''.join(G.e(x, y, 8, 7, '#1A2418', 0) + G.p(f'M{x - 2.4},{y - 2.4} L{x + 2.4},{y - 2.4} L{x + 2.4},{y + 2.4} L{x - 2.4},{y + 2.4}Z', '#4FC07E', 0) for x, y in ((-28, -82), (4, -86), (34, -84), (64, -76), (90, -66), (-10, -64), (20, -66), (50, -60), (112, -58)))
     s = G.truoc(s, '<path d="M-48,-78', tien)        # đốm trên thân, dưới chân gần
     luoi = G.p('M-146,-50 C-164,-49 -174,-38 -175,-22 C-176,-6 -160,-2 -156,-14 C-160,-12 -165,-16 -164,-24 C-163,-36 -156,-42 -146,-43Z', '#F4B8C8', 2.6, ex='fill-opacity=".55"')
-    return T(luoi + s)
+    # cổ thú (1298, 1300 "biến dị Cổ Thú"): hoa văn cổ ở hai đùi, má; giữ đốm đồng tiền truyện tả
+    hv = HV.moc(-37, -41, -10, .95, 27, -5, 10.5) + HV.moc(51, -42, -10, 1, 27, -5, 10.5) + HV.moc(-64, -53, -84, .46, 34, 5, 10)
+    return T(luoi + s + hv)
 
 
 def cu_giai():
@@ -1196,7 +1205,9 @@ def hac_nghi():
     """1329:125-127: phi nghĩ dài khoảng một thước, răng nanh lộ ra ngoài, lưng có một đôi cánh lục sắc thật lớn như phi điểu; máu đen cực độc. Thân xám đen để rõ nét, mắt độc."""
     s = G.to(G.doc('19'), {'#C65D33': '#454350', '#7D321B': '#24232B', '#F3CB97': '#6B6878', '#F0A92B': '#8CFF3A'})
     i = s.index('/>') + 2
-    s = s[:i] + hai_canh(8, -132, 1.22, -26, '#A6E8B4', '#3FA860', .95) + s[i:]
+    # cổ thú (1328 "hai loại cổ thú khác, một là hắc huyết nghĩ"): hoa văn cổ trên cánh và bụng (thay hai ngấn bụng của khung)
+    s = s[:i] + hai_canh(8, -132, 1.22, -26, '#A6E8B4', '#3FA860', .95) + HV.doi(HV.moc(66, -181, 36, 1, 50, -4, 10.5)) + s[i:]
+    s = G.sau(G.bo(s, 'M-26,-78 Q0', 'M-26,-54 Q0'), 'M0,-108 C18', HV.ba_nhanh(0, -63, .68))
     nanh = ''.join(G.p(f'M{q * 5},-160 L{q * 9},-143 L{q * 13},-161Z', '#fff', 2.6) for q in (-1, 1))
     return T(s + nanh)
 

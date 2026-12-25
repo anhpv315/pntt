@@ -6,8 +6,8 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-3: đã sửa đến cự quy khôi lỗi; còn Hỏa Thiềm; Thiên Long chờ chọn màu và số móng
-next: Hỏa Thiềm, rồi góp ý lô 2-4, 2-5; đổi màu khôi lỗi lô 2-5 theo quy tắc mới; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
+stopped_at: Lô 2-3 đã sửa hết 14 con, thêm hoa văn cổ cho 4 cổ thú; chờ user xem lại; Thiên Long chờ chọn màu và số móng
+next: Góp ý lô 2-4, 2-5; đổi màu khôi lỗi lô 2-5 theo quy tắc mới; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
 blocker: Chờ user góp ý; 6 câu cần chốt ở mục chi tiết
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->

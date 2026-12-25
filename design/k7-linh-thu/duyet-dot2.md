@@ -295,7 +295,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)
 - **Bối cảnh:** Linh giới, seq 1685–1686, bị Hàn Lập giết lấy nội đan
 - **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
-- **Vẽ và lý do:** Chân thành vây bơi có đốm; 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
+- **Vẽ và lý do:** Chân thành vây bơi; hoa văn cổ ở trán, giữa mai, vây bơi (cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
 - **Cần soi:** Màu tím của vòi tự chọn
 - **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; đã sửa, chờ xem lại
 
@@ -327,9 +327,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · hỏa (Thiên Lân Yêu Hỏa)
 - **Bối cảnh:** Trụy Ma Cốc, seq 784 (ch.706), sống vạn năm
 - **Truyện tả:** Như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; khi hít thở trên thân hiện đám mây màu hồng
-- **Vẽ và lý do:** Cóc đỏ, mắt xanh lục, mây hồng hai bên thân. Bản cũ sai: mắt vàng, lửa trên lưng
-- **Cần soi:** Đốm vàng là của khung; mây hồng giữ hay bỏ
-- **Duyệt:** 
+- **Vẽ và lý do:** Cóc đỏ, mắt xanh lục, mây hồng hai bên thân; hoa văn cổ vàng ở trán, má, tay, đùi (dấu cổ thú, `hoa_van_co.py`), thay đốm vàng của khung. Bản cũ sai: mắt vàng, lửa trên lưng
+- **Cần soi:** Mây hồng giữ hay bỏ
+- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; đã thêm, chờ xem lại
 
 ## Lô 2-4: Giáp xác, trùng, hoa, cá (11 con)
 
@@ -347,7 +347,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Linh giới, ch.1297, cỡ Luyện Hư, nghi phá Linh Vân Chu
 - **Truyện tả:** Bích lục, đốm đen như đồng tiền, hai sừng đỏ san hô, lưỡi dài trong suốt (seq 1297:97)
-- **Vẽ và lý do:** Đủ từng chi tiết; lưỡi cuộn gọn trước mõm, tăng cỡ nhẹ (1.16)
+- **Vẽ và lý do:** Đủ từng chi tiết; lưỡi cuộn gọn trước mõm, tăng cỡ nhẹ (1.16); hoa văn cổ ở má, hai đùi (cổ thú biến dị, seq 1298, 1300)
 - **Cần soi:** -
 - **Duyệt:** 
 
@@ -387,7 +387,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Không xếp tộc · không nêu
 - **Bối cảnh:** Linh giới, ch.1328, đàn hơn trăm con, bát cấp
 - **Truyện tả:** Kiến máu đen dài một thước, có cánh xanh (seq 1329:125-127)
-- **Vẽ và lý do:** Thân xám đen, một đôi cánh lục lớn, răng nanh, mắt độc
+- **Vẽ và lý do:** Thân xám đen, một đôi cánh lục lớn, răng nanh, mắt độc; hoa văn cổ trên cánh và bụng (cổ thú, seq 1328)
 - **Cần soi:** Bỏ bụng đỏ máu của bản trước vì truyện không tả
 - **Duyệt:** 
 
