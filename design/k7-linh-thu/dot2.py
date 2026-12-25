@@ -1051,7 +1051,7 @@ def cham_neon(x, y, r=4):
 
 
 def quang_tru(x, y, dai, goc, w0=9, w1=25):
-    """Quang trụ lam phun từ miệng (x, y) sang trái: chùm sáng nở dần, lõi trắng, tan ở cuối."""
+    """Quang trụ lam phun từ miệng (x, y) sang trái: chùm sáng nở dần, lõi trắng, tan ở cuối. goc: xoay chùm, -90 là phả thẳng xuống."""
     lop = lambda k, m, o: f'<path d="M0,{-w0 * k} L{-dai},{-w1 * k} L{-dai},{w1 * k} L0,{w0 * k} Z" fill="url(#{m})" opacity="{o}"/>'
     mau = lambda i, c: f'<linearGradient id="{i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{-dai}" y2="0"><stop offset="0" stop-color="{c}"/><stop offset=".6" stop-color="{c}" stop-opacity=".85"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient>'
     nhoe = '<filter id="qt-nhoe" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>'
@@ -1079,7 +1079,9 @@ def quy_khoi_loi():
     s = cat2(s, 'M44,-50', 'khop-quy', G.n_('M40,-22 L110,-22', 3, DONG['sam']) + G.e(80, -14, 3.6, 3.6, NEON, 1.8))
     dd = G.duong(s, 'M-48,-2 C-50,-34')
     s = G.sau(s, 'M-48,-2 C-50,-34', G.cat('tam-dau-quy', dd, G.n_('M-34,-46 C-42,-20 -42,10 -32,40 M34,-46 C42,-20 42,10 32,40', 2.6, DONG['sam']) + G.p('M-9,-50 L9,-50 L6,-28 L0,-22 L-6,-28Z', DONG['vien'], 2.6) + G.e(0, -36, 3.4, 3.4, NEON, 1.6)))
-    return T(aura_khoi(s, (), (), '#9FEBF2', 1.7) + s + quang_tru(-6, -41, 178, 1))
+    # user 2026-12-25: lam quang phả xuống phía dưới, loang thành vũng sáng trên đất trước mặt
+    vung = '<filter id="vung-nhoe" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="5"/></filter><g filter="url(#vung-nhoe)">' + G.e(0, 26, 84, 15, '#4FA6FF', 0).replace('/>', ' fill-opacity=".6"/>') + G.e(0, 26, 50, 8, '#D6F0FF', 0).replace('/>', ' fill-opacity=".9"/>') + '</g>'
+    return T(dat(0, -20, 1, aura_khoi(s, (), (), '#9FEBF2', 1.7) + s + vung + quang_tru(0, -43, 78, -90, 10, 44)))
 
 
 def thiem_co():
