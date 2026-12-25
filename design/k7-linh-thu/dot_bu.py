@@ -305,7 +305,7 @@ def ma_dau():
     cum = ((-108, -200, 32, 0), (-20, -240, 26, 1), (78, -222, 36, 0), (-48, -160, 40, 1), (44, -148, 30, 0), (122, -140, 26, 1), (-122, -100, 26, 1), (-32, -72, 30, 0), (70, -70, 38, 1))
     khoi_cau = ''.join(cau(x, y, r, *(('#E9E6F2', '#241B38') if k == 0 else ('#4C4468', '#E4572E')), f'c{n}') for n, (x, y, r, k) in enumerate(cum))
     mong = mo('md-truoc', khoi_(((-86, -62, 52), (16, -48, 62), (108, -76, 46), (-130, -140, 34), (10, -196, 36))), .34, 12)
-    return d.T(d.bong(130) + may + khoi_cau + mong)
+    return d.T(may + khoi_cau + mong)
 
 
 # ---------- khôi lỗi ----------
@@ -356,7 +356,13 @@ def gia_luan():
     ng += dao(104, -64, 58) + G.lat(kiem(104, -64, 62)) + hai(d.ong('M34,-70 C60,-66 82,-62 100,-64', 14, da) + G.e(104, -64, 10, 10, da, 3.2))
     quy = lambda ten: G.p(d.MAT_NGUOI, '#6C7A78', 6) + d.mat_ng('#FF5A2A', lom='#241A1E') + d.rang(42, 46, 30, n=6) + G.p('M36,-86 C40,-116 62,-124 66,-150 C86,-116 82,-84 62,-62Z', '#D9CDB4', 6)
     ng += hai(G.dat(66, -134, .41, quy('p'), 16))
-    ng += G.p('M-34,6 C-40,-30 -42,-62 -36,-92 C-20,-100 20,-100 36,-92 C42,-62 40,-30 34,6 C18,16 -18,16 -34,6Z', giap, 3.6) + G.n_('M0,-92 L0,8 M-32,-62 Q-16,-48 0,-56 Q16,-48 32,-62', 3, '#C9A45A') + G.p('M-37,-10 Q0,2 37,-10 L36,4 Q0,16 -36,4Z', '#C9A45A', 3.2)
+    # user 2026-12-25: eo chưa hợp lý: thân người thắt eo, dưới đai là váy giáp xòe phủ lên ức thú để hai phần liền nhau
+    ng += G.p('M-27,-12 C-30,-36 -44,-62 -36,-92 C-20,-100 20,-100 36,-92 C44,-62 30,-36 27,-12Z', giap, 3.6) + G.n_('M0,-92 L0,-18 M-32,-62 Q-16,-48 0,-56 Q16,-48 32,-62', 3, '#C9A45A')
+    ta = lambda d: G.p(d, giap, 3.4)
+    ben = ta('M-28,-12 C-46,0 -58,18 -62,40 L-44,36 L-34,50 L-14,-4Z') + G.n_('M-54,32 L-44,28 L-35,40', 2.6, '#C9A45A')
+    ng += ben + G.lat(ben)
+    ng += ta('M-22,-8 L22,-8 L28,34 L0,58 L-28,34Z') + G.n_('M-23,30 L0,50 L23,30 M0,-4 L0,30', 2.8, '#C9A45A')
+    ng += G.p('M-30,-22 Q0,-12 30,-22 L31,-6 Q0,6 -31,-6Z', '#C9A45A', 3.2) + G.e(0, -9, 8, 8, '#9C3A3A', 3)
     ng += G.lat(dao(76, -10, 112)) + kiem(76, -10, 108) + hai(d.ong('M36,-78 C56,-58 66,-34 73,-14', 14, da) + G.e(76, -10, 10, 10, da, 3.2) + G.p('M26,-98 C46,-104 62,-92 62,-72 C50,-66 38,-68 30,-78Z', giap, 3.4))
     toc = 'M-98,30 C-112,-10 -104,-60 -78,-92 C-54,-122 54,-122 78,-92 C104,-60 112,-10 98,30 C90,14 86,-8 80,-28 C52,-34 20,-48 4,-72 C-14,-44 -48,-32 -78,-28 C-86,-8 -90,14 -98,30Z'
     giua = G.p('M-96,-10 C-108,50 -100,96 -84,120 L-60,90 L60,90 L84,120 C100,96 108,50 96,-10Z', '#2B2636', 6) + G.p(d.MAT_NGUOI, '#F1DCCF', 6) + d.mat_ng('#8FA8C8', False) + G.n_('M-12,56 L12,56', 5) + G.p(toc, '#2B2636', 6) + G.p('M-12,-74 L0,-104 L12,-74 L0,-58Z', '#C9A45A', 5)
@@ -391,8 +397,8 @@ def ma_ky():
     ks += d.ong('M12,-6 C34,-2 40,18 36,44', 21, giap) + G.p('M26,40 L50,40 C52,54 50,60 44,62 L18,62 C18,52 22,46 26,40Z', dam, 3.4)
     s = G.truoc(s, d.DAU01, G.dat(90, -156, 1, ks))
     may = lambda o, n, k, m, ten: mo(ten, ''.join(G.e(x, y, r * k, r * k * .72, m, 0) for x, y, r in ((-96, -4, 30), (-62, 0, 34), (-20, 2, 34), (24, 0, 34), (66, -4, 34), (106, -8, 34), (140, -12, 28))), o, n)
-    # user 2026-12-25: cả thú và mây nhấc lên, dưới có bóng đất
-    return d.bong(150) + G.dat(-22, -20, .9, may(.45, 9, 1.15, '#1B1826', 'mk-1') + d.T(s) + may(.62, 5, .8, '#2A2438', 'mk-2'))
+    # user 2026-12-25: cả thú và mây lơ lửng, không bóng đất
+    return G.dat(-22, -20, .9, may(.45, 9, 1.15, '#1B1826', 'mk-1') + d.T(s) + may(.62, 5, .8, '#2A2438', 'mk-2'))
 
 
 def linh_toc():
@@ -405,16 +411,26 @@ def linh_toc():
     # Thủy: nữ, tóc và áo như nước, gợn sóng trên áo, giọt nước trên đầu
     thuy = nguoi_(nu=True, kieu='xoa', da='#CDEEFB', toc='#2F9FD8', ao='#63C4EC', ao_d='#3794C4', vien='#E6F8FF', dai='#2778AE', giay='#2778AE', co_ao='v')
     thuy += ''.join(G.n_(f'M{x},{y} q11,-10 22,0 t22,0 t22,0', 4, '#E6F8FF') for x, y in ((-42, -52), (-20, -30)))
-    thuy += G.p('M0,-418 C-24,-428 -26,-450 -2,-478 C-4,-460 10,-456 16,-464 C24,-442 20,-424 0,-418Z', '#63C4EC', 3.6)
+    thuy += G.p('M-58,-97 Q0,-86 58,-97 L62,-72 Q0,-61 -62,-72Z', '#BDEBFB', 3.6) + G.p('M-8,-78 C-16,-52 -22,-40 -26,-22 L-10,-26 L-4,-48 L4,-24 L20,-24 C14,-44 8,-60 6,-78Z', '#BDEBFB', 3.2)   # dây lưng xanh nhạt
+    tai = G.n_('M92,-252 L92,-240', 3) + G.p('M92,-242 C86,-230 80,-222 80,-214 C80,-206 86,-202 92,-202 C98,-202 104,-206 104,-214 C104,-222 98,-230 92,-242Z', '#CFF4FF', 3.4) + G.e(87, -214, 3, 4, '#fff', 0)
+    thuy += tai + G.lat(tai)                                        # khuyên tai giọt nước
     # Kim: nam, tóc bạc, giáp vai và đai kim loại, ánh bạc quanh người
-    kim = nguoi_(kieu='quan', da='#E4E8EF', toc='#9AA5B8', ao='#C3CBD8', ao_d='#8A95AA', vien='#F6F8FB', dai='#C9A45A', giay='#6E788C', co_ao='dung')
+    kim = nguoi_(kieu='quan', da='#E4E8EF', toc='#9AA5B8', ao='#C3CBD8', ao_d='#8A95AA', vien='#F6F8FB', dai='#D9DFEA', giay='#6E788C', co_ao='dung')
     vai = G.p('M42,-212 C74,-218 98,-196 104,-164 C86,-160 66,-166 52,-180Z', '#EEF1F6', 3.6) + G.n_('M60,-200 Q82,-194 94,-174', 3, '#8A95AA')
+    mao = G.p('M-50,-386 L-56,-430 L-32,-410 L-20,-446 L0,-418 L20,-446 L32,-410 L56,-430 L50,-386 Q0,-400 -50,-386Z', '#E4E9F2', 3.6) + G.p('M-50,-386 Q0,-400 50,-386 L48,-372 Q0,-386 -48,-372Z', '#C9A45A', 3.2)
+    mao += G.e(0, -403, 8, 9, '#6FA8DC', 2.8) + ''.join(G.e(x, y, 4.5, 4.5, '#C9A45A', 2.4) for x, y in ((-56, -430), (-20, -446), (20, -446), (56, -430)))   # mão đầu
+    dai_ = G.p('M-58,-97 Q0,-86 58,-97 L62,-72 Q0,-61 -62,-72Z', '#E4E9F2', 3.6) + G.n_('M-59,-91 Q0,-80 59,-91 M-61,-78 Q0,-67 61,-78', 2.6, '#C9A45A') + G.p('M-15,-92 L15,-92 L19,-78 L0,-62 L-19,-78Z', '#F6F8FB', 3.2) + G.e(0, -79, 6, 6, '#6FA8DC', 2.6)   # đai bạc kim
+    kim += dai_ + mao
     kim = mo('lt-kim', G.e(0, -200, 118, 215, '#F4F7FF', 0), .8, 14) + kim + vai + G.lat(vai) + G.p('M-44,-62 L-36,-34 L-26,-58Z M30,-50 L40,-24 L48,-48Z', '#F6F8FB', 0)
     # Hỏa: nam, tóc là ngọn lửa, áo đỏ cam, gấu áo liếm lửa
     hoa = nguoi_(kieu='xu', da='#FFD9B0', toc='#F0602A', ao='#E8562A', ao_d='#B23A1C', vien='#FFC24A', dai='#FFC24A', giay='#8E2A18', co_ao='ho', mat='may_kiem')
-    lua_ = G.p('M-96,-270 C-132,-330 -104,-372 -84,-404 C-82,-378 -70,-370 -60,-376 C-62,-428 -30,-452 0,-490 C-2,-452 18,-436 34,-420 C46,-432 52,-444 52,-458 C92,-420 128,-360 98,-272Z', '#F0602A', 3.6) + G.p('M-58,-376 C-58,-408 -30,-430 -2,-462 C6,-430 44,-414 56,-380 C24,-370 -26,-370 -58,-376Z', '#FFC24A', 0)
+    toc_lua = G.p('M-94,30 C-108,-10 -114,-36 -106,-58 C-126,-74 -130,-100 -118,-126 C-112,-104 -100,-96 -88,-96 C-96,-132 -82,-164 -54,-186 C-58,-156 -46,-140 -32,-134 '
+                  'C-38,-176 -12,-208 12,-236 C6,-198 26,-178 40,-156 C52,-166 62,-180 62,-200 C88,-174 98,-138 88,-110 C102,-108 114,-118 122,-134 C132,-98 122,-70 104,-54 C114,-32 108,-4 94,30 '
+                  'C86,10 84,-8 76,-26 L54,-40 L36,-28 L16,-48 L-6,-30 L-28,-48 L-48,-28 L-76,-26 C-84,-8 -86,10 -94,30Z', '#F0602A', 3.6)
+    toc_lua += G.p('M-66,-52 C-76,-84 -68,-108 -52,-126 C-50,-104 -34,-92 -18,-94 C-26,-130 -10,-156 4,-176 C4,-142 28,-124 38,-100 C50,-108 60,-120 62,-134 C76,-108 76,-78 62,-54 L40,-62 L22,-50 L2,-70 L-20,-52 L-44,-66Z', '#FFC24A', 0)
+    toc_lua = G.dat(0, -280, 1, toc_lua)                            # tóc là ngọn lửa, không thêm lửa sau lưng
     gau = G.p('M-98,-18 C-74,-30 -76,-52 -64,-70 C-60,-46 -42,-44 -36,-28 C-22,-46 -16,-66 0,-86 C4,-60 24,-52 34,-30 C44,-44 56,-52 62,-72 C74,-48 78,-30 98,-18 C40,-2 -40,-2 -98,-18Z', '#FFC24A', 0)
-    hoa = mo('lt-hoa', G.e(0, -230, 140, 250, '#FF9A3A', 0), .38, 14) + lua_ + hoa + gau
+    hoa = hoa + toc_lua + gau
     dung = lambda x, y, k, n: G.dat(x, y, k, '<ellipse rx="100" ry="14" fill="#808080" opacity=".28"/>' + n)
     return dung(-106, -14, .52, kim) + dung(106, -14, .52, hoa) + dung(0, 6, .62, thuy)
 
@@ -438,12 +454,10 @@ def bong_khong_ro():
     """Hình bóng không xác định: khối sương xám không có đầu, chân, cánh để khỏi gợi loài nào; chỉ có hai đốm sáng nhạt."""
     m = '#6E7480'
     ngoai = 'M-86,-6 C-124,-26 -128,-82 -104,-116 C-116,-168 -76,-222 -26,-226 C10,-256 74,-236 88,-190 C124,-164 128,-108 108,-78 C126,-40 100,-8 64,-2 C20,8 -46,8 -86,-6Z'
-    s = G.e(0, 0, 108, 12, '#D8D1BF', 0)
-    s += mo('bkr-1', G.dat(0, -4, 1.08, G.p(ngoai, m, 0)), .34, 12) + mo('bkr-2', G.p(ngoai, m, 0), .8, 5)
+    s = mo('bkr-1', G.dat(0, -4, 1.08, G.p(ngoai, m, 0)), .34, 12) + mo('bkr-2', G.p(ngoai, m, 0), .8, 5)
     s += mo('bkr-3', G.n_('M-70,-60 C-40,-30 20,-34 34,-64 C42,-84 16,-94 8,-76 M-62,-164 C-44,-196 2,-204 22,-186 M52,-40 C78,-52 86,-84 74,-104', 9, '#9298A4'), .7, 2.4)
     s += mo('bkr-4', G.e(-30, -138, 10, 8, '#F1ECE0', 0) + G.e(30, -138, 10, 8, '#F1ECE0', 0), .9, 2.6)
-    bong_ = re.search(r'<ellipse[^>]*#D8D1BF[^>]*/>', s)[0]
-    return bong_ + f'<g transform="scale(1,1.32)">{s.replace(bong_, "")}</g>'      # user 2026-12-25: cao lên
+    return G.dat(0, -52, 1, s)                                      # user 2026-12-25: lơ lửng cao khỏi mặt đất, không bóng
 
 
 DS = [('Liệt Phong Thú', liet_phong), ('Âm thú', am_thu_bon_mat), ('Ngân sắc Tam nhãn ám thú', ngan_am), ('La Miên Thú', la_mien), ('La Hầu Thú', la_hau),
@@ -451,12 +465,9 @@ DS = [('Liệt Phong Thú', liet_phong), ('Âm thú', am_thu_bon_mat), ('Ngân s
       ('Âm Quỷ', am_quy), ('băng sát yêu vương', bang_sat), ('Thiên Ngoại Ma Đầu', ma_dau), ('tử huyết khôi lỗi', tu_huyet), ('Khôi lỗi ác quỷ', ac_quy),
       ('Già Luân Chiến Ma', gia_luan), ('Vạn Tượng Ma Kỵ', ma_ky), ('Linh tộc', linh_toc), ('Thiên Mục Cự Nhân', thien_muc), ('Hình bóng không xác định', bong_khong_ro)]
 
-# user 2026-12-25: mọi con đều có bóng đất xám rõ như nhau (bóng màu kem của khung gần như chìm vào nền)
-def bong_xam(ve):
-    def doi(m):
-        return re.sub(r' opacity="[^"]*"', '', m[0]).replace('fill="#D8D1BF"', 'fill="#808080" opacity=".28"')
-    return lambda: re.sub(r'<ellipse[^>]*fill="#D8D1BF"[^>]*/>', doi, ve())
-DS = [(ten, bong_xam(ve)) for ten, ve in DS]
+# user 2026-12-25: con lơ lửng (Ma Kỵ, Ma Đầu, hình bóng) không có bóng đất
+khong_bong = lambda ve: lambda: re.sub(r'<ellipse[^>]*fill="#D8D1BF"[^>]*/>', '', ve())
+DS = [(ten, khong_bong(ve) if ve in (ma_dau, ma_ky, bong_khong_ro) else ve) for ten, ve in DS]
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['soi']:
