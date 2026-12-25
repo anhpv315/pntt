@@ -769,8 +769,8 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
             q[0], q[1], q[12] = '-54.5 8', '-62 13.5', '-64 38'      # nắn hai bên gối cho liền với đùi
             ong_ = f'{q[0]}C{q[1]} {q[2]} {q[3]}C{q[4]} {q[5]} {q[6]}L{q[7]}C{q[8]} {q[9]} {q[10]}C{q[11]} {q[12]} {q[13]}'
             lat = f'<g transform="matrix({a_:.4f} {b_:.4f} {b_:.4f} {-a_:.4f} {e_:.2f} {f_:.2f})">'
-            got += n_('M-93 46L-97 50L-104 53', 20, '#17191F')      # nối gót với ngón cho mu bàn chân liền một đường
-            thit += n_('M-93 45.5L-97 49.5L-104 52.5', 12, da)
+            got += n_('M-93 46L-97 48L-103 49', 20, '#17191F')      # nối gót với ngón cho mu bàn chân liền một đường
+            thit += n_('M-93 45.5L-97 47.5L-103 48.5', 12, da)
             got, thit = lat + got + '</g>', lat + thit + '</g>'
         dui, sau_goi = ('-26-20-44-4', '-42 33.2') if la_sau else ('-26-20-45-5', '-32 27')
         dui_v, sau_v = ('-36-10-45 1', '-43 33.4') if la_sau else ('-38-8-47 1', '-41 31')
@@ -778,7 +778,7 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
         chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C{dui} {ong_}C{sau_goi}-10 24 14 12C24-2 12-26-4-24Z"', m[1])
         chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26{noi}"', chan_)
         assert n2 == n3 == 1
-        duoi, tren = (dat(-104.5 if la_sau else -101, 42.5 if la_sau else 34, k * (co_sau if la_sau else 1), x, goc) for x in (duoi, tren))
+        duoi, tren = (dat(-103.5 if la_sau else -101, 37.5 if la_sau else 34, k * (co_sau if la_sau else 1), x, goc) for x in (duoi, tren))
         if la_sau:      # chân sau dùng đúng bộ móng chân trước, lật theo bàn chân (user 2026-12-25)
             duoi, tren = lat + duoi + '</g>', lat + tren + '</g>'
         return duoi + got + chan_ + thit + tren
