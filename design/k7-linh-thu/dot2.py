@@ -1110,7 +1110,7 @@ def thiem_co():
     s = re.sub(r'<ellipse [^>]*fill="#F6A53C"[^>]*/>', '', G.doc('13'))
     # user 2026-12-25: hoa văn nhỏ ở bốn chân, nghiêng xuôi theo chiều chân; cặp ria: đầu cuộn vào lỗ mũi, đuôi vuốt sang hai bên; trán, má bỏ
     def chan(x, y, k, r):
-        return G.dat(x, y, k, HV.moc(4, -28, 176, .55, 22, -4, 10) + HV.moc(-3, 0, 0, 1, 33, -5, 10), r)
+        return G.dat(x, y, k, G.dat(-3, 0, 1, HV.moc_s()), r)          # một khối liền
     s = s.replace('stroke-width="3.6" /><path d="M78,-6 C92', 'stroke-width="3.6" />' + chan(107, -33, .74, -24) + '<path d="M78,-6 C92')
     s = re.sub(r'<ellipse cx="9" cy="-140"[^>]*/>', '', s)
     ria = HV.moc(14, -140, 90, .86, 62, -10, 10, 8.4, 1.1) + G.e(14, -140, 3, 3.6, G.VIEN, 0)

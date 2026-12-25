@@ -5,8 +5,8 @@ import math
 
 import ghep as G
 
-VANG_CO = '#E8B33C'      # vàng cổ
-VANG_SANG = '#FBE08A'    # vệt sáng dọc lưng móc
+VANG_CO = '#C4984A'      # vàng cổ xỉn (user 2026-12-25: làm xỉn đi một mức)
+VANG_SANG = '#E0C482'    # vệt sáng dọc lưng móc
 VIEN_CO = '#4A2A12'      # viền nâu sẫm, mảnh hơn viền thân
 
 
@@ -89,7 +89,7 @@ def moc_s(f=VANG_CO, sang=VANG_SANG, vien=VIEN_CO, day=8.6, nho=1, ha=0):
     return s.replace(G.VIEN, vien) + G.n_('M' + noi(ll), 1.6, sang)
 
 
-def dai_song(duong, x_cuoi, k=.8, so=4, mut=10, x_mut=None, nen='#C8922C'):
+def dai_song(duong, x_cuoi, k=.8, so=4, mut=10, x_mut=None, nen='#A07A38'):
     """Dải sóng cổ mạ vàng đối xứng, đổ ra hai bên (user chốt từng bước 2026-12-25): chữ S `moc_s` nghiêng 30 độ, xếp sát,
     đầu to đè đầu nhỏ, khoảng trống tô vàng sẫm liền một khối với đường viền chân.
     duong(x) = y của đường chân; x_cuoi = tâm xoáy to ngoài cùng; k = cỡ; so = số sóng mỗi bên; x_mut = mút đường chân."""
