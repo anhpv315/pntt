@@ -738,12 +738,15 @@ def phi_xa():
     return canh_ret() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -5)
 
 
-def tran_ung(da, f):
-    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. Vuốt thấp nhất là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25). Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
-    ngon = 'M0,0 L-11,6 M0,0 L-3,11 M0,0 L6,11'
+def tran_ung(da, f, d1=(0, 0), d2=(0, 0)):
+    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. Vuốt thấp nhất là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25). d1, d2: dời vuốt thứ nhất và vuốt giữa cùng ngón của nó. Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
+    ngon = f'M0,0 L{-11 + d1[0]:g},{6 + d1[1]:g} M0,0 L{-3 + d2[0]:g},{11 + d2[1]:g} M0,0 L6,11'
     v = lambda x, y, k: G.p(f'M{x + 2},{y - 6} C{x - 17 * k:.1f},{y - 8} {x - 27 * k:.1f},{y + 5} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 12 * k:.1f} {x - 10 * k:.1f},{y + 6} {x + 2},{y + 5}Z', f, 3.4)
     xoe = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">{v(x, y, k)}</g>'      # gốc vuốt giữ nguyên, chỉ mũi hơi giãn ra (user 2026-12-25)
-    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14, 5, .84, 11) + xoe(-6, 12.5, .77, 0) + xoe(4, 14.5, .72, -11)
+    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14 + d1[0], 5 + d1[1], .84, 11) + xoe(-6 + d2[0], 12.5 + d2[1], .77, 0) + xoe(4, 14.5, .72, -11)
+
+
+DOI_DUOI, DOI_GIUA = (9.3, 2), (7.3, 1)      # chân sau: giữ vuốt trên (ngoài cùng), vuốt giữa và vuốt dưới dời trái cho ba vuốt cách đều (user 2026-12-25)
 
 
 def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
@@ -753,7 +756,8 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
 
     def thay(m):
         goc, da, la_sau = next(chan)
-        duoi, tren = tran_ung(da, f)
+        doi = lambda u, w: (.39 * u + 1.01 * w, -1.01 * u + .39 * w)      # chân sau: dời vuốt sang trái u, lên w trên hình
+        duoi, tren = tran_ung(da, f, doi(*DOI_DUOI), doi(*DOI_GIUA)) if la_sau else tran_ung(da, f)
         # cổ chân to ra, mặt dưới gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót cho tự nhiên; khấc lùi về phía thân để gót to (user 2026-12-25)
         # cẳng chân thon lại từ cổ chân, bàn chân giữ nguyên cỡ (user 2026-12-25)
         ong_ = '-57 11C-67 18-80 21.5-92 23C-96 23.5-99 24-101 26L-102 43C-102 47-99 48.6-93 47.6C-79 46-64 42-50 35'
