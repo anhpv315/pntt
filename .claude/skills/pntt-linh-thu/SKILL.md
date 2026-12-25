@@ -135,6 +135,14 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Tên có thể không phải con vật (ma phong là gió lốc): tra chương trước khi vẽ.
 - Hoa văn cổ: Cự Tích Dịch ở mũi và phần dưới hai đùi; Hắc Huyết Nghĩ ba nhánh nhỏ trên cánh, chữ S sát viền hông.
 
+### Góp ý lô 4-01 (user 2026-12-25)
+- Ảnh gộp hai con trở lên: đặt so le chéo (một con sau, cao, lệch trái; một con trước, thấp, lệch phải), không xếp hàng ngang.
+- Sừng thêm vào đầu giao (sừng trâu...): nhỏ, gần nhau trên trán, thấy chân tròn nằm trước mặt; không thêm tai.
+- Nhiều đuôi trên thú: dùng đuôi sói xù `d.duoi_bong()` xoay quanh hông, không vẽ que mảnh.
+- Con biển bay (hải long): aura nước, không bóng đất. Cá voi: đuôi nằm ngang liền thân, không dùng đuôi cá đứng của khung 25.
+- Đuôi mảnh nhiều chiếc: như xúc tu mảnh cùng mọc từ chót đuôi, chụm lại, chồng lên nhau, ngọn cuộn; không xòe quạt đều, không thẳng như tua rua. Hàm `dot4.thuon()` vẽ dải thuôn.
+- Vây cá trên đầu: gốc giữa đầu, nằm phía trước mặt (đè lên đầu).
+
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
 - Phiếu ghi "không có mô tả" thì vẫn quét cả tên gọi chung (cự quy, cự mãng, phi xà) trong `data/chapters/` bằng script Python (grep kèm ngữ cảnh tiếng Việt bị lỗi độ phức tạp): lô 2-3 có 3 con vẽ sai mắt hoặc thiếu bộ phận vì tin phiếu (hỏa mãng, Hỏa Thiềm, cự quy Linh giới).

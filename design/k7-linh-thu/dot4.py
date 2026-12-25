@@ -55,9 +55,19 @@ def tho_long():
 
 
 def hai_long():
-    """1341: "hải long thú mới Hóa Hình"; không tả hình. Rồng mẫu màu biển tự chọn: thân xanh ngọc, bụng trắng xanh, bờm và đuôi lục lam, mắt vàng."""
-    return d.rong({'#4F7DAE': '#2F8C96', '#3E6893': '#226C76', '#EFE3C2': '#E6F2EE', '#F0E3BC': '#E2F1EA', '#CBB98A': '#93C2B6',
-                   '#E2B24A': '#5CC6BC', '#F2D27A': '#BFEAF2', '#F0C24A': '#F2C23A'}, '#6E8F96')
+    """1341: "hải long thú mới Hóa Hình"; không tả hình. Rồng mẫu màu biển tự chọn: thân xanh ngọc, bụng trắng xanh, bờm và đuôi lục lam, mắt vàng.
+    User 2026-12-25: thêm aura nước (dòng nước mờ ôm thân, vài dải sóng cuộn), không bóng đất, nâng khỏi mặt đất."""
+    s = d.rong({'#4F7DAE': '#2F8C96', '#3E6893': '#226C76', '#EFE3C2': '#E6F2EE', '#F0E3BC': '#E2F1EA', '#CBB98A': '#93C2B6',
+                '#E2B24A': '#5CC6BC', '#F2D27A': '#BFEAF2', '#F0C24A': '#F2C23A'}, '#6E8F96')
+    s = re.sub(r'^<ellipse[^>]*/>', '', s)
+    cum = ((-72, -168, 34), (-112, -150, 26), (-34, -160, 26), (-66, -104, 26), (-40, -62, 26), (12, -50, 26), (54, -80, 26), (74, -124, 24), (100, -150, 22), (118, -186, 20),
+           (-60, -24, 20), (40, -24, 20), (90, -40, 18))
+    dai = ((-112, -214, .7, -14), (-30, -222, .6, 12), (130, -214, .6, 16), (-120, -60, .6, -24), (110, -70, .55, 22))
+    song = ''.join(thuon(g, dd, 9, '#9FE0F0', 0, .1) for g, dd in (
+        ((-132, -40), [(-150, -70, -138, -104, -112, -100), (-96, -98, -98, -82, -110, -84)]),
+        ((136, -100), [(160, -122, 150, -152, 128, -150), (114, -148, 116, -134, 126, -136)]),
+        ((-20, -12), [(10, -2, 40, -14, 46, -34), (48, -46, 36, -48, 34, -40)])))
+    return G.dat(0, -26, 1, d.aura_khoi(s, cum, dai, '#4FB8E0', 1.6) + f'<g opacity=".75">{song}</g>' + s)
 
 
 def nghiet_long():
@@ -79,13 +89,13 @@ def ngoai_dau(y):
 
 def ngu_giao():
     """861: "yêu thú ngưu giao long, thân thể đỏ đậm ... chỉ có ba bốn trượng, nhưng toàn thân lại gắn vào trong một tầng ánh sáng xanh mênh mông, có chút mơ hồ không rõ".
-    Giao chung đỏ đậm; "ngưu" nên thay sừng giữa bằng đôi sừng trâu cong lên (theo tên); ánh sáng xanh là khói xanh mờ ôm thân."""
+    Giao chung đỏ đậm, bỏ tai; "ngưu": thay sừng giữa bằng đôi sừng trâu nhỏ, gần nhau trên trán, chân sừng tròn nằm trước mặt trán (user 2026-12-25); ánh sáng xanh là khói xanh mờ ôm thân."""
     s = d.giao_('#5E1A14', MUC='#8E2A20', MUC2='#6E1E16', MUC3='#4A120C', BUNG='#E8C29A', VAN='#B8765A', LUC='#F2C23A')
-    s = re.sub(r'<path d="' + SUNG_GIUA + r'[^>]*/>', '', s)
-    s = re.sub(r'<path d="M-13 356Q0 364 13 356[^>]*/>', '', s)
-    y = ngoai_dau(330)
-    sung = p('M18,6 C30,-10 52,-16 70,-16 C86,-18 96,-30 98,-48 C110,-32 108,-6 92,6 C76,16 50,14 30,20Z', '#E9DCC0', 3.6) + n_('M78,-6 C86,-10 92,-16 95,-26 M60,0 C66,-2 72,-4 76,-8', 2.6, '#B9A886')
-    s = s.replace(f'<g transform="{DAU_GIAO}">', G.dat(0, y + 8, 1, sung + G.lat(sung)) + f'<g transform="{DAU_GIAO}">', 1)
+    for moc in (SUNG_GIUA, 'M-13 356Q0 364 13 356', 'M134 378C160', 'M211 357C190'):
+        s = re.sub(r'<path d="' + re.escape(moc) + r'[^>]*/>', '', s)
+    sung = p('M-7,1 C-9,-10 -4,-22 8,-29 C16,-33 20,-40 20,-48 C29,-37 26,-21 14,-11 C10,-7 8,-3 7,1Z', '#E9DCC0', 3.2) + n_('M10,-24 C14,-27 17,-31 18,-36', 2.2, '#B9A886') + e(0, 2, 9, 5.5, '#D8C8A6', 3)
+    y = ngoai_dau(392)
+    s = s.rstrip() + G.dat(-20, y, 1, G.lat(sung)) + G.dat(20, y, 1, sung)      # sau mặt: sừng nằm trên
     return G.dat(-17, 0, .92, d.aura_khoi(s, d.CUM_GIAO, d.DAI_GIAO, '#46C08A', 1.2) + s)
 
 
@@ -112,19 +122,21 @@ def giao_ngu_trao():
 
 # ---------- ảnh gộp ----------
 def chan_long_thien_phuong():
-    """2389: chỉ nhắc "Thượng Cổ Chân Linh như Chân Long, Thiên Phượng" làm ví dụ. Gộp hai hình đã duyệt (dot1.chan_long, dot1.thien_phuong), mỗi con nhỏ lại."""
-    return G.dat(-112, -30, .5, D1.chan_long()) + G.dat(108, 0, .54, D1.thien_phuong())
+    """2389: chỉ nhắc "Thượng Cổ Chân Linh như Chân Long, Thiên Phượng" làm ví dụ. Gộp hai hình đã duyệt (dot1.chan_long, dot1.thien_phuong), mỗi con nhỏ lại, đặt so le chéo: rồng phía sau bên trái cao hơn, phượng phía trước bên phải thấp hơn (user 2026-12-25)."""
+    return G.dat(-74, -150, .56, D1.chan_long()) + G.dat(84, 0, .58, D1.thien_phuong())
 
 
 # ---------- trùng ----------
 def hoa_long_trung():
     """446-447: Bặc Tự bỏ số tiền lớn mua "một con Hỏa Long trùng" để vượt Dung Nham lộ đoạt Hư Thiên đỉnh; không tả hình.
-    Theo tên: trùng (khung 24 tằm) màu đỏ lửa, đốm cam, đầu có đôi sừng rồng nhỏ và râu rồng ngắn. Không thêm lửa vì truyện không tả."""
+    Theo tên: sâu (khung 24 tằm) màu đỏ lửa, đốm cam, giữ đôi râu sâu, thêm một sừng rồng giữa đỉnh đầu, aura lửa bám mép thân (user 2026-12-25)."""
     s = K.tam(K.M('#E0482A', '#F28A5A', '#9A2414', v='#FFA23A', mat='#FFD23A'))
-    s = G.bo(s, 'M22-50C24-66')      # bỏ đôi râu tằm, thay bằng sừng rồng
-    # đôi sừng rồng nhỏ mọc trên đỉnh đầu (đầu trong nhóm translate(-62,-186)), vẽ sau đầu cùng để sừng nằm trên
-    sung = p('M-7,4 C-9,-12 -4,-30 8,-46 C10,-36 14,-32 21,-32 C16,-25 13,-15 10,2Z', '#F6D27A', 3.2) + n_('M-1,-14 L10,-19', 2.4, '#C89A3A')
-    return s + G.dat(-62, -186, 1, G.dat(-24, -50, 1, G.lat(sung), -12) + G.dat(24, -50, 1, sung, 12))
+    # một sừng rồng mọc giữa đỉnh đầu (đầu trong nhóm translate(-62,-186)), vẽ sau đầu để sừng nằm trên
+    sung = p('M-9,6 C-11,-14 -5,-36 8,-56 C10,-44 15,-40 23,-40 C17,-31 14,-19 11,4Z', '#F6D27A', 3.2) + n_('M-2,-18 L11,-24', 2.4, '#C89A3A')
+    s += G.dat(-62, -186, 1, G.dat(-1, -54, 1, sung))
+    lua = ((-62, -272, 1, 0), (-112, -244, .8, -26), (-14, -250, .8, 22), (-128, -170, .7, -36), (-102, -112, .7, -30),
+           (0, -112, .75, -4), (50, -102, .75, 4), (100, -94, .7, 8), (148, -82, .65, 14), (190, -78, .6, 30))
+    return d.aura_lua(s, lua) + s
 
 
 def thien_long_thu():
@@ -226,61 +238,66 @@ def hac_nghe():
 
 def thu_liet():
     """1136: "Thử Liệt hung thú ba mắt ... sinh ra có ba đầu, năm đuôi, đầu ở giữa chỉ có một con mắt, chính là Phá Diệt Pháp Mục"; tử địch trời sinh của chân long, ở Linh Giới.
-    Thân thú khung 01, ba cổ mọc từ ngực, năm đuôi xòe từ hông. Đầu giữa một mắt to giữa mặt (vẽ đang mở để nhận ra); hai đầu bên hai mắt. Màu xám tím, mắt đỏ tự chọn."""
+    Thân thú khung 01, ba cổ mọc từ ngực, năm đuôi sói xù mọc từ hông. Đầu giữa một mắt to giữa mặt (vẽ đang mở để nhận ra); hai đầu bên hai mắt. Màu xám tím, mắt đỏ tự chọn."""
     mau = {'#F0B72F': '#6E5C80', '#B9822A': '#4E405E', '#FFE08A': '#B8A8C8', '#D3DBE6': '#F05A3A'}
     than, dau = tach01(mau)
     dau = dau.replace(d.DAU01, '<g transform="translate(0,167)">', 1)      # tâm đầu về (0,0)
     mot_mat = e(0, -164, 17, 20, '#FFD23A', 3.4) + e(0, -164, 4, 15, '#2A2E33', 0) + e(-4, -171, 3.6, 4.4, '#fff', 0) + G.p('M-26,-192 C-14,-198 14,-198 26,-192', 'none', 4.6)
     giua = G.bo(dau, 'cx="36" cy="-164"', 'cx="32.6" cy="-169"', 'M20,-184')
     giua = giua[:-4] + mot_mat + '</g>'      # mắt giữa nằm trong nhóm đầu
-    # năm đuôi mảnh xòe từ hông (đuôi khung giữ làm đuôi thứ ba)
-    duoi = ''.join(d.ong(f'M112,-150 C{112 + a},{-190 - b} {120 + a * 1.4},{-230 - b} {128 + a * 1.6},{-262 - b * 1.1}', 9, '#6E5C80') for a, b in ((-40, -6), (-18, 8), (22, 4), (44, -14)))
+    # năm đuôi sói xù (d.duoi_bong) mọc từ hông: bốn đuôi xoay quanh gốc, nằm sau thân; đuôi giữa phủ lên đuôi mảnh của khung (user 2026-12-25)
+    bong_ = d.duoi_bong('#6E5C80', '#4E405E')
+    xoe = lambda g, k: f'<g transform="rotate({g} 122 -166) translate(122,-166) scale({k}) translate(-122,166)">{bong_}</g>'
+    duoi = ''.join(xoe(g, k) for g, k in ((86, .95), (62, 1), (40, 1.04), (18, 1.08)))      # xòe sang phải, không bị đầu phải che
     co = ''.join(d.ong(f'M{x * .2:.0f},-110 Q{x * .7:.0f},-130 {x},{y + 20}', 30, '#6E5C80') for x, y in ((-84, -170), (84, -170)))
     s = than[:than.index('<path d="M-40,-128')] + duoi + than[than.index('<path d="M-40,-128'):]
-    s += co + G.dat(-84, -170, .66, dau, -18) + G.dat(84, -170, .66, dau, 18) + G.dat(0, -190, .86, giua) + '</g>'
+    s += xoe(-6, 1.08) + co + G.dat(-84, -170, .66, dau, -18) + G.dat(84, -170, .66, dau, 18) + G.dat(0, -190, .86, giua) + '</g>'
     return d.T(s, .96)
 
 
 def cu_kinh():
     """1492: "hình thể của nó giống cá voi ... thân hình cùng cái đuôi đều giống như cự kình bình thường, cái khác duy nhất là trên đầu Hải thú này có rất nhiều vảy, phía trên đầu lại có một cái sừng màu vàng cùng một đôi xúc tua thật dài, dĩ nhiên có bảy tám phần giống như đầu rồng"; "một đôi mắt quái dị".
-    Khung 25 cá màu cá voi xám lam (tự chọn), bỏ vây lưng trên đầu; vảy chồng phủ nửa trên đầu, sừng vàng giữa đỉnh đầu, đôi xúc tua dài như râu rồng mọc hai bên miệng."""
-    s = K.ca(K.M('#5E7F96', '#DDE6EA', '#3E5A70', mat='#D8E84A'))
-    s = G.bo(s, 'M-66-228C-50-282', 'M-24-240C-14-264')
+    Khung 25 cá màu cá voi xám lam (tự chọn), bỏ vây lưng trên đầu; vảy chồng phủ nửa trên đầu. User 2026-12-25: đuôi cá voi nằm ngang liền thân; sừng vàng thấy chân tròn, hơi nghiêng về trước; đôi vây hai bên thành đôi xúc tua cuộn ngọn; không râu."""
+    TH, BU, DA = '#5E7F96', '#DDE6EA', '#3E5A70'
+    s = K.ca(K.M(TH, BU, DA, mat='#D8E84A'))
+    s = G.bo(s, 'M-66-228C-50-282', 'M-24-240C-14-264', 'M146-216C140-262', 'M160-226C160-250', 'M-146-110C-176', 'M8-134C42-140', 'M24-120C38-114')
     T = re.search(r'd="(M[^"]*C-128-56-166-96-166-148[^"]*)"', s)[1]
+    # đuôi cá voi: hai thùy nằm ngang, vuông góc với cuống đuôi; chèn trước thân để thân che gốc, cùng màu thân nên liền một khối
+    duoi = p('M150,-214 C138,-238 126,-266 128,-292 C150,-282 168,-264 178,-246 C196,-240 218,-234 236,-222 C214,-206 184,-204 158,-210Z', TH, 3.6) + n_('M178,-246 C170,-236 164,-226 158,-216', 2.8, DA)
+    i = s.index(f'<path d="{T}"')
+    s = s[:i] + duoi + s[i:]
     v = ''.join(f'M{x - 11},{y} Q{x},{y + 12} {x + 11},{y} ' for i, y in enumerate(range(-238, -176, 13)) for x in range(-160 + (11 if i % 2 else 0), 10, 22))
-    vay = G.cat('kinh-vay', T, G.n_(v, 2.6, '#3E5A70'))
-    i = s.index('<path d="M8-134C42-140')
-    s = s[:i] + vay + s[i:]
-    sung = p('M-12,0 C-10,-24 -4,-44 0,-62 C4,-44 10,-24 12,0Z', '#F2C23A', 3.4) + n_('M-8,-16 Q0,-12 8,-16 M-5,-32 Q0,-29 5,-32', 2.4, '#C08A1E')
-    xa = thuon((-50, -232), [(-40, -286, 6, -312, 60, -302), (96, -296, 108, -266, 90, -262), (78, -260, 78, -274, 88, -274)], 9, '#8FB0C6', 3)
-    gan = thuon((-104, -228), [(-108, -296, -52, -340, 26, -334), (72, -330, 90, -300, 70, -292), (56, -288, 56, -304, 68, -304)], 10, '#8FB0C6', 3)
-    return G.dat(14, 0, .98, xa + gan + s + G.dat(-80, -236, 1, sung))      # gốc xúc tua khuất sau đỉnh đầu
+    s = G.sau(s, f'<path d="{T}" fill="none"', G.cat('kinh-vay', T, G.n_(v, 2.6, DA)))
+    sung = e(0, 0, 13, 6, '#E0AE2E', 3.2) + p('M-10,-2 C-9,-24 -4,-44 0,-62 C4,-44 9,-24 10,-2Z', '#F2C23A', 3.4) + n_('M-7,-16 Q0,-12 7,-16 M-5,-32 Q0,-29 5,-32', 2.4, '#C08A1E')
+    # xúc tua mọc ở chỗ hai vây cũ: bên xa (trái) chèn sau thân, bên gần (phải) đè lên thân; ngọn cuộn
+    xa = thuon((-136, -92), [(-170, -84, -196, -60, -196, -32), (-196, -10, -178, -4, -172, -18), (-168, -28, -178, -32, -182, -24)], 15, DA, 3.4, .2)
+    gan = thuon((30, -112), [(66, -110, 90, -84, 86, -52), (82, -26, 104, -12, 118, -26), (126, -36, 116, -46, 108, -38)], 17, DA, 3.4, .2)
+    i = s.index('<path d="M20-78C24-46')
+    s = s[:i] + xa + s[i:]
+    goc = e(34, -110, 11, 10, DA, 3.4)      # gốc xúc tua gần bo tròn, bám trên mặt thân; lớp phủ không viền che mép cắt của xúc tua
+    phu = e(34, -110, 9.2, 8.2, DA, 0)
+    noi = e(161, -224, 9, 9, TH, 0)      # xoá góc viền ở chót cuống đuôi để đuôi liền thân
+    return G.dat(-6, 0, .88, s + noi + goc + gan + phu + G.dat(-82, -234, 1, sung, -12))
 
 
 def di_thu_dau_ca():
     """1699: dưới kén có mười hai dị thú khổng lồ khô quắt: "có con có hai đầu, sáu mắt, bốn cánh, ba trảo, thậm chí trong đó còn có một con đầu cá mình giao long, toàn thân kim quang chói mắt thế nhưng lại có tới chín cái đuôi mảnh khảnh, bộ dáng xinh đẹp cực kỳ".
-    Hình đại diện: con đầu cá mình giao long (con duy nhất tả đủ). Thân giao cuộn màu vàng kim có quầng kim quang; đầu giao bỏ sừng, thêm vây lưng cá trên đỉnh, miệng cá chu, mang cá; chín đuôi mảnh xòe từ chót đuôi. Vẽ lúc còn sống, không vẽ khô quắt."""
+    Hình đại diện: con đầu cá mình giao long (con duy nhất tả đủ). Thân giao cuộn vàng kim, quầng kim quang; đầu bỏ sừng, tai, nanh, râu; miệng cá chu; vây cá mọc giữa đầu phía trước.
+    Chín đuôi mảnh như chín xúc tu cùng mọc từ chót đuôi, chụm lại, chồng lên nhau (user 2026-12-25). Vẽ lúc sống, không vẽ khô quắt."""
     s = d.giao_('#B8860F', MUC='#F0BE3A', MUC2='#D09A1E', MUC3='#9A6E10', BUNG='#FFF0B8', VAN='#D8A848', LUC='#3A9AD8')
-    s = re.sub(r'<path d="' + SUNG_GIUA + r'[^>]*/>', '', s)
-    s = re.sub(r'<path d="M-13 356Q0 364 13 356[^>]*/>', '', s)
-    y = ngoai_dau(300)
-    vay_ca = p('M-34,8 C-30,-22 -10,-44 18,-52 C12,-36 18,-20 30,-10 C24,0 12,8 -4,10Z', '#D09A1E', 3.4) + n_('M-16,0 C-12,-16 0,-30 12,-38 M4,2 C8,-8 14,-16 20,-20', 2.4, '#9A6E10')
-    s = s.replace(f'<g transform="{DAU_GIAO}">', G.dat(0, y + 4, 1, vay_ca) + f'<g transform="{DAU_GIAO}">', 1)
-    # miệng cá chu và mang cá (toạ độ khung 10), đè lên miệng giao
+    for moc in (SUNG_GIUA, 'M-13 356Q0 364 13 356', 'M19 605L27 630L38 600Z', 'M-46 594Q0 626 46 594', 'M134 378C160', 'M211 357C190', 'M80 584C120 572'):
+        s = re.sub(r'<path d="' + re.escape(moc) + r'[^>]*/>', '', s)
+    vay_ca = p('M-12,6 C-16,-20 -6,-46 16,-60 C12,-42 18,-26 28,-16 C22,-4 10,4 -2,8Z', '#D09A1E', 3.4) + n_('M-4,0 C-4,-18 4,-34 12,-46 M8,0 C10,-10 14,-18 20,-22', 2.4, '#9A6E10')
     mieng = G.dat(0, ngoai_dau(600), 1, p('M-14,-4 C-14,-12 14,-12 14,-4 C14,6 -14,6 -14,-4Z', '#F2A08A', 3) + n_('M-10,-3 L10,-3', 2.4))
-    mang = n_('M-56,-232 C-64,-218 -64,-204 -56,-192 M56,-232 C64,-218 64,-204 56,-192', 3, '#9A6E10')
-    s = re.sub(r'(</g></g>)$', lambda m: m[1], s) + mieng + mang
+    s = s.rstrip() + G.dat(0, ngoai_dau(372), 1, vay_ca) + mieng      # vây gốc giữa trán, nằm trên mặt
     import math
     duoi = ''
-    for k in range(9):      # chín đuôi mảnh xòe quạt từ chót đuôi, cong nhẹ, ngọn thuôn
-        a = math.radians(-150 + k * 18)
-        L = 96 + (14 if k % 2 else 0)
-        x1, y1 = 182 + L * math.cos(a), -126 + L * math.sin(a)
-        b_ = a - .5
-        duoi += thuon((182, -126), [(182 + L * .4 * math.cos(a), -126 + L * .4 * math.sin(a), 182 + L * .8 * math.cos(b_), -126 + L * .8 * math.sin(b_), x1, y1)], 15, '#F6CC52', 2.6, .3)
-    for moc in ('M19 605L27 630L38 600Z', 'M-46 594Q0 626 46 594', 'M134 378C160', 'M211 357C190'):
-        s = re.sub(r'<path d="' + re.escape(moc) + r'[^>]*/>', '', s)
-    return G.dat(-17, 0, .9, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
+    for g, L, h in ((-60, 128, 1), (-50, 136, -1), (-70, 118, 1), (-44, 120, 1), (-56, 144, -1), (-38, 110, -1), (-66, 132, -1), (-52, 124, 1), (-62, 112, -1)):
+        ux, uy = math.cos(math.radians(g)), math.sin(math.radians(g))
+        q = lambda a_, b_: (180 + L * (a_ * ux - b_ * h * uy), -126 + L * (a_ * uy + b_ * h * ux))      # toạ độ dọc đuôi -> khung
+        duoi += thuon((180, -126), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
+                                    (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 10, '#F6CC52', 2.6, .2)      # uốn chữ S, ngọn cuộn như xúc tu
+    return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
 
 
 DS = [('Hỏa Long trùng', hoa_long_trung), ('thổ long', tho_long), ('long mã thú', long_ma_thu), ('ngưu giao long', ngu_giao), ('Thử Liệt thú', thu_liet),
