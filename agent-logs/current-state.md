@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Duyệt linh thú đợt 2 (xong), tiếp theo vẽ lại 5 con đợt 1 theo mẫu lân, lang
+task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Đợt 2 đã duyệt đủ 64 con (lô 2-1 đến 2-5); chưa vẽ lại 5 con đợt 1, chưa xuất web
-next: Vẽ lại Minh Lôi Thú, Toan Lang Thú, Ám thú vương theo lang(); Mặc kỳ lân, Báo Lân Thú theo lan() (G-135)
-blocker: Chờ user: sửa DB x00114 và x00186 (G-138), mẫu sét (G-136)
+stopped_at: Đã vẽ lại đủ 5 con (dot1-lai.png), chờ user duyệt; web vẫn dùng bản cũ
+next: Sửa theo góp ý; duyệt xong thì thay hàm trong tools/xuat_linh_thu.py rồi xuất web
+blocker: Chờ user: duyệt 5 con, chọn sét A/B (G-136); sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-25 — Vẽ lại 5 con linh thú đợt 1
+- design/k7-linh-thu/dot1_lai.py -> dot1-lai.png, set-minh-loi.png; bảng duyệt: duyet-dot1-lai.md
+- Bản cũ trong dot1.py, bao_lan_b.py giữ nguyên cho tới khi user duyệt
+- Câu hỏi: hoa văn Báo Lân Thú giữ nâu nhạt (user chốt 24/12) hay đen tuyền theo truyện 1690
 
 ### 🚧 2026-12-25 — Duyệt từng con linh thú đợt 2
 - Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)

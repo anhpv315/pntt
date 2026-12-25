@@ -1,0 +1,184 @@
+"""Vẽ lại 5 con đợt 1 theo mẫu user đã chốt ở đợt 2 (G-135): lang() cho Minh Lôi Thú, Toan Lang Thú, Ám thú vương; lan() cho Mặc kỳ lân, Báo Lân Thú.
+Số trong docstring là seq chương gốc. Bản cũ vẫn ở dot1.py, bao_lan_b.py cho tới khi user duyệt.
+  python3 -B dot1_lai.py                 -> dot1-lai.svg/png (5 con) + set-minh-loi.svg/png (2 phương án sét)
+  python3 -B dot1_lai.py soi <thư mục>   -> chụp riêng từng con gấp đôi"""
+import math
+import re
+import sys
+
+import dot2 as d
+import ghep as G
+
+THAN = d.THAN01
+SAU_THAN = 'M116,-114'      # nếp đùi: phần tử ngay sau thân; chèn sau nó để phủ lên viền cat() kẻ lại
+
+
+# thân mập, chân thô: cùng đường thân khung 01, nới bề ngang chân và hạ bụng
+THAN_THO = ('M-40,-128C-62,-122 -74,-106 -73,-88C-72,-60 -71,-36 -69,-14C-69,-4 -61,0 -52,0L-30,0C-20,0 -16,-4 -16,-12C-15,-28 -15,-36 -13,-43C-6,-39 6,-39 13,-43C15,-36 16,-28 16,-12C16,-4 20,0 30,0L52,0C61,0 69,-4 69,-14'
+            'C70,-30 70,-38 71,-46C84,-44 94,-46 102,-54C106,-59 108,-56 108,-50C108,-42 108,-36 108,-28C108,-21 112,-18 120,-18L142,-18C150,-18 155,-21 156,-28C159,-56 165,-82 166,-102C167,-130 158,-152 140,-166'
+            'C144,-172 149,-180 152,-192C158,-212 152,-236 142,-250C138,-240 134,-230 133,-220C133,-198 128,-180 118,-168C100,-166 72,-160 48,-140L-40,-128Z')
+
+
+def soi_nen(than, toi, yem, mat, tai='#2B2729', con=.8):
+    s = G.to(G.doc('01'), {'#F0B72F': than, '#B9822A': toi, '#FFE08A': yem, '#D3DBE6': mat, '#2B2729': tai})
+    return d.mat_tron(d.dau_soi(s, yem, tai), mat, con)
+
+
+def tren_dau(s, x):
+    """Chèn lên trên cùng của đầu (sừng không bị nét mặt đè)."""
+    i = s.rindex('</g></g>')
+    return s[:i] + x + s[i:]
+
+
+# ---------- Minh Lôi Thú ----------
+SET, SET_VIEN = '#F6F9FF', '#4F74C8'
+
+
+def tia(diem, w=6, vien=2.4):
+    """Một tia hồ quang bạc thon nhọn hai đầu."""
+    tr, ph, n = [], [], len(diem) - 1
+    for i, (x, y) in enumerate(diem):
+        (x0, y0), (x1, y1) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
+        dai = math.hypot(x1 - x0, y1 - y0)
+        r = 0 if i in (0, n) else w / 2
+        nx, ny = -(y1 - y0) / dai * r, (x1 - x0) / dai * r
+        tr.append(f'{x + nx:.1f},{y + ny:.1f}')
+        ph.append(f'{x - nx:.1f},{y - ny:.1f}')
+    v = 'M' + ' L'.join(tr + ph[-2:0:-1]) + 'Z'
+    return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="{vien * 2}" stroke-linejoin="round" paint-order="stroke"/>'
+
+
+# chân: (tâm x, đáy y, nửa bề ngang)
+CHAN = ((-42.5, 0, 26), (42.5, 0, 26), (132, -18, 23))
+TIA_XA = [(76, -50), (90, -42), (93, -50), (104, -43), (107, -50), (122, -42)]      # chân sau phía xa: một sợi ngắn, chân gần che đầu phải
+
+
+def set_a(x, y, w, i):
+    """A: một vòng hồ quang quấn chéo quanh chân, hai đầu vòng ra sau; thêm một sợi mảnh ngắn. Mỗi chân nghiêng một kiểu."""
+    g = 1 if i % 2 else -1
+    cao = (0, 5, 2)[i % 3]
+    q = [(x - g * (w + 10), y - 19 - cao), (x - g * (w - 5), y - 14 - cao), (x - g * (w - 14), y - 24 - cao), (x + g * 3, y - 19 - cao), (x + g * 7, y - 31 - cao), (x + g * (w - 6), y - 28 - cao), (x + g * (w + 11), y - 43 - cao)]
+    m = [(x + g * (w + 6), y - 11 - cao), (x + g * (w - 7), y - 14 - cao), (x + g * (w - 10), y - 9 - cao), (x + g * 2, y - 8 - cao)]
+    return tia(q, 5.6, 2) + tia(m, 3, 1.6)
+
+
+def set_b(x, y, w, i):
+    """B: một tia sét leo dọc chân, từ bàn chân lên."""
+    g = 1 if i % 2 else -1
+    q = [(x + g * 15, y - 5), (x - g * 7, y - 20), (x + g * 6, y - 23), (x - g * 12, y - 40), (x + g * 1, y - 42), (x - g * 6, y - 60)]
+    return tia(q, 7, 2)
+
+
+def minh_loi(kieu='A'):
+    """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh."""
+    than, toi, yem = '#6C7894', '#47506A', '#C9D1E0'
+    s = soi_nen(than, toi, yem, '#F5C22F')
+    s = s.replace(G.duong(s, THAN), THAN_THO)      # tứ chi thô to
+    # vảy chỉ ở lưng: mảng sẫm mép răng vảy, cắt theo thân
+    v, mang = '', ''
+    for i, y in enumerate(range(-172, -104, 14)):
+        for x in range(30 + (11 if i % 2 else 0), 176, 22):
+            q = f'M{x - 11},{y} C{x - 11},{y + 14} {x + 11},{y + 14} {x + 11},{y}'
+            mang += G.p(q + f' L{x + 11},{y - 16} L{x - 11},{y - 16}Z', toi, 0)
+            v += q + ' '
+    s = G.sau(s, THAN, G.cat(f'vay-minhloi{kieu}', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
+    ve = {'A': set_a, 'B': set_b}[kieu]
+    tren = ''.join(ve(*c, i) for i, c in enumerate(CHAN))
+    s = G.truoc(s, '<path d="' + THAN, tia(TIA_XA, 4.6, 2))      # sau thân, trước chân xa
+    s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
+    s = G.truoc(s, d.DAU01, tren)
+    s = d.lang(s, than, yem)
+    sung = G.p('M-14,-212 C-13,-244 -7,-274 3,-300 C11,-274 14,-244 14,-212 C8,-204 -8,-204 -14,-212Z', '#E6EBF2') + G.n_('M-9,-232 Q1,-227 10,-235 M-6,-254 Q2,-250 8,-256 M-2,-274 Q2,-271 6,-275', 2.6, '#8E9BB0')
+    return d.T(tren_dau(s, sung), 1.04)
+
+
+# ---------- Toan Lang Thú ----------
+def toan_lang():
+    """1208:103 cự lang màu xanh, một sừng dài đen nhánh dựng đứng trên đỉnh đầu, giáp dày từ eo lưng đến tứ chi, cao chừng hai trượng, dữ tợn."""
+    than, toi, yem = '#3E93A0', '#285F6B', '#CDE7E4'
+    thep, ria, sam = '#8D97A5', '#C6CED8', '#5C6674'
+    s = soi_nen(than, toi, yem, '#E8D24A')
+    dt = G.duong(s, THAN)
+    # giáp lưng: hai tấm xếp chồng từ eo tới mông, tấm đùi liền xuống ống chân sau; viền sáng, đinh tán
+    def tam(ten, duong_, dai=13):
+        return G.cat(ten, duong_, f'<path d="{duong_}" fill="{thep}" stroke="{ria}" stroke-width="{dai}"/>')
+    g = tam('tam-lung', 'M70,-200 C60,-150 62,-100 72,-40 L190,-30 L190,-210Z')
+    g += G.n_('M98,-176 C89,-146 89,-110 95,-56', 3.4, sam)
+    g += tam('tam-dui', 'M112,-64 C100,-92 104,-124 130,-134 C146,-138 164,-130 180,-118 L180,-30 L108,-30Z')
+    g += G.n_('M108,-52 Q132,-44 156,-54', 3.4, sam)
+    g += ''.join(G.e(x, y, 3, 3, sam, 0) for x, y in ((84, -146), (82, -120), (84, -92), (128, -110), (124, -88), (144, -112)))
+    # ống giáp hai chân trước
+    def ong(x, i):
+        return tam(f'tam-ong{i}', f'M{x - 40},-46 Q{x},-38 {x + 40},-46 L{x + 40},-17 Q{x},-11 {x - 40},-17Z', 11) + G.e(x, -28, 2.8, 2.8, sam, 0)
+    s = G.sau(s, THAN, G.cat('giap-toanlang', dt, g + ong(-41.5, 0) + ong(41.5, 1)))
+    # chân sau phía xa
+    xa = G.duong(s, 'M90,-92')
+    s = G.sau(s, 'M90,-92', G.cat('giap-toanlang-xa', xa, G.p('M80,-100 L130,-100 L130,-42 Q106,-37 80,-42Z', sam, 3.4)))
+    # nếp đùi của khung nằm dưới tấm giáp đùi
+    s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi) + G.n_('M118,-169 C126,-163 134,-163 141,-166', 3.6))      # mép giáp ôm gốc đuôi
+    s = G.bo(s, SAU_THAN)
+    s = d.lang(s, than, yem)
+    sung = G.p('M-14,-212 C-14,-252 -8,-292 2,-330 C11,-292 15,-252 14,-212 C8,-204 -8,-204 -14,-212Z', '#23262E') + G.n_('M-8,-236 Q1,-231 9,-239 M-6,-262 Q2,-258 8,-265 M-3,-288 Q2,-285 6,-290', 2.6, '#5A6070')
+    return d.T(tren_dau(s, sung), 1.08)
+
+
+# ---------- Ám thú vương ----------
+def am_vuong():
+    """1619:81, 1664:11, 1676:55 kim sắc cự lang, lông vàng, cả người kim quang chói mắt, hai mắt đen như mực. Lớn hơn ám thú thường."""
+    than, toi, yem = '#F0B92C', '#B47A1A', '#FFEDB0'
+    s = soi_nen(than, toi, yem, '#1B1D22', '#4A3312', .01)
+    s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
+    s = d.T(d.lang(s, than, yem), 1.08)
+    return '<g stroke-linejoin="round">' + d.quang(s, '#FFD84A', ((46, .2), (28, .32), (13, .55))) + '</g>' + s
+
+
+# ---------- Mặc kỳ lân ----------
+def mac_lan():
+    """1560:81 tối đen như mực; 1561:3 toàn thân ô quang; 1573:95 bốn chân to thô, thân mập mạp cao lớn; 1275 có lân phiến, thủy thuộc tính."""
+    s = d.lan('#3C404C', '#25272F', '#A3ACBC', '#566A8C', '#7F95B8', '#B4BCCA', '#E0483E', '#626A7E', co_lua=False)
+    cu = G.duong(s, THAN)
+    s = s.replace(cu, THAN_THO)
+    s = re.sub(r'<path d="[^"]*" fill="#3A3E48"[^>]*/>', '', s)
+    mong = ''.join(G.p(f'M{x - w},{y - 15} L{x + w},{y - 15} C{x + w + 4},{y - 6} {x + w + 2},{y} {x + w - 5},{y} L{x - w + 5},{y} C{x - w - 2},{y} {x - w - 4},{y - 6} {x - w},{y - 15}Z', '#7D8799', 3.2) for x, y, w in ((86.5, -28, 15), (-42.5, 0, 26), (42.5, 0, 26), (132, -18, 23)))
+    s = G.truoc(s, d.DAU01, mong)
+    return f'<g transform="scale(1.08)">{s}</g>'
+
+
+# ---------- Báo Lân Thú ----------
+def bao_lan():
+    """1690:17-23 như con báo, lông vàng rực rỡ; khi lớn: nanh lộ, hoa văn đen tuyền trên người, đôi sừng bạc dài vài tấc.
+    User chốt 2026-12-24 (giữ): đốm và vằn chân nâu nhạt, dẹt, nghiêng theo chiều lông. Có lông nên không vảy, chân báo không guốc."""
+    VANG, KEM, NAU, BAC, DOM = '#F2BC38', '#FBE7B2', '#4A3420', '#DDE3EA', '#A87A38'
+    s = d.lan(VANG, '#B9822A', KEM, KEM, '#FFF4D6', BAC, BAC, DOM, co_lua=False)
+    dom = ''.join(f'<g transform="translate({x},{y}) rotate({g})">{G.e(0, 0, r, r * .58, DOM, 0)}</g>' for x, y, r, g in (
+        (108, -150, 7.5, 24), (134, -146, 7, 38), (92, -128, 7.5, 20), (120, -128, 7, 30), (146, -122, 6.5, 50), (100, -104, 7.5, 18), (132, -100, 7, 34), (80, -84, 7, 14), (108, -80, 7, 18),
+        (138, -178, 5.5, -60), (145, -202, 5.5, -80), (-52, -80, 6, 60), (-44, -60, 6, 40), (52, -78, 6.5, 20)))
+    van = ''.join(G.p(q, DOM, 0) for q in ('M-68,-42 Q-50,-42 -40,-36 Q-50,-32 -68,-32Z', 'M-68,-25 Q-52,-25 -43,-20 Q-52,-16 -68,-16Z', 'M68,-42 Q50,-42 40,-36 Q50,-32 68,-32Z', 'M68,-25 Q52,-25 43,-20 Q52,-16 68,-16Z',
+                                           'M162,-76 Q144,-76 133,-70 Q144,-66 162,-65Z', 'M162,-56 Q142,-56 131,-50 Q142,-46 162,-45Z'))
+    s = re.sub(r'(<g clip-path="url\(#vay-F2BC38\)">).*?</g>', lambda m: m[1] + dom + van + '</g>', s, count=1, flags=re.S)
+    s = re.sub(r'<path d="[^"]*" fill="#3A3E48"[^>]*/>', '', s)                                     # bỏ guốc
+    # trán: ba vệt đen thay hình thoi; lông mày, mũi, chóp đuôi nâu sẫm
+    vet = G.p('M0,-227 C6,-227 7,-218 5,-209 C4,-202 2,-197 0,-194 C-2,-197 -4,-202 -5,-209 C-7,-218 -6,-227 0,-227Z', NAU, 0)
+    ben = G.p('M19,-224 C25,-223 25,-215 22,-209 C19,-203 15,-200 12,-198 C11,-204 12,-210 13,-215 C14,-220 16,-224 19,-224Z', NAU, 0)
+    s = G.sau(s, 'M0,-226 L10', vet + ben + G.lat(ben))
+    s = G.bo(s, 'M0,-226 L10')
+    for moc in ('M14,-181', 'M-13,-142', 'M133,-232'):
+        s = re.sub(r'(d="' + re.escape(moc) + r'[^"]*" fill=")[^"]*', lambda m: m[1] + NAU, s)
+    # sừng ngắn (vài tấc) hơn mẫu lân, thu quanh chân sừng; vạch sừng xám bạc
+    sung = G.p('M22,-218 C24,-248 34,-274 54,-288 C62,-268 60,-240 52,-214Z', BAC)
+    sung_day = sung.replace('stroke-width="3.6"', 'stroke-width="4.7"')      # bù nét vì thu nhỏ
+    vach = lambda f: G.n_('M29,-244 L55,-250 M36,-262 L57,-267', 2.6, f)
+    s = s.replace(sung + vach('#B9822A'), f'<g transform="translate(37,-212) scale(.76) translate(-37,212)">{sung_day}{vach("#9AA6B8")}</g>')
+    assert s.count('scale(.76)') == 2
+    return s
+
+
+DS = [('Minh Lôi Thú', minh_loi), ('Toan Lang Thú', toan_lang), ('Ám thú vương', am_vuong), ('Mặc kỳ lân', mac_lan), ('Báo Lân Thú', bao_lan)]
+SET_DS = [(f'{k}. {n}', lambda k=k: minh_loi(k)) for k, n in (('A', 'Vòng quấn quanh chân'), ('B', 'Tia leo dọc chân'))]
+
+if __name__ == '__main__':
+    if sys.argv[1:2] == ['soi']:
+        G.soi(sys.argv[2], DS + SET_DS[1:])
+        sys.exit()
+    G.bang(d.t.D, 'dot1-lai', DS, 3)
+    G.bang(d.t.D, 'set-minh-loi', SET_DS, 3)
