@@ -992,19 +992,37 @@ def thach_nguyen():
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
+def nut(diem, w=5, f='#231B17'):
+    """Khe nứt gấp khúc: mảng thon, rộng nhất ở giữa, nhọn hai đầu."""
+    n, tr, ph = len(diem) - 1, [], []
+    for i, (x, y) in enumerate(diem):
+        (x0, y0), (x1, y1) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
+        d = math.hypot(x1 - x0, y1 - y0)
+        r = w / 2 * (0 if i in (0, n) else 1 - .35 * (i == n - 1))
+        tr.append((x - (y1 - y0) / d * r, y + (x1 - x0) / d * r))
+        ph.append((x + (y1 - y0) / d * r, y - (x1 - x0) / d * r))
+    return G.p('M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in tr + ph[-2:0:-1]) + 'Z', f, 0)
+
+
+NUT_MAI = (((-111, -100), (-99, -108), (-92, -101), (-81, -111), (-70, -105)), ((-92, -103), (-91, -89), (-83, -81), (-85, -70)), ((-90, -160), (-81, -148), (-88, -136), (-78, -126), (-81, -113)), ((-87, -137), (-98, -133), (-104, -123)),
+           ((-56, -178), (-62, -163), (-52, -153), (-58, -141), (-52, -134)), ((-27, -172), (-21, -161), (-28, -152), (-16, -144), (-18, -138)), ((-107, -76), (-98, -80), (-94, -70)),
+           ((113, -90), (101, -97), (94, -88), (82, -95), (72, -88)), ((94, -90), (97, -77), (89, -68), (91, -56)), ((94, -152), (83, -143), (87, -130), (76, -121), (80, -108)), ((86, -131), (99, -125), (103, -113)),
+           ((62, -178), (55, -164), (65, -152), (57, -143), (60, -130)), ((20, -172), (27, -160), (19, -152), (28, -143), (24, -138)), ((62, -153), (72, -157), (77, -150)), ((-54, -153), (-42, -156), (-38, -148)))
+
+
 def huyen_vu():
-    """1727:63-69, 137: như một mảnh lục địa đen khô hạn đầy rãnh sâu, trên lưng toà thành đen; đầu dữ tợn mọc mười mấy sừng cong nhọn, cổ phủ kín vảy đen.
-    12 sừng mọc trên đỉnh đầu: hàng sau 8 chiếc dài, hàng trước 4 chiếc ngắn, không chạm lông mày; cổ vảy đen lộ quanh cằm."""
-    s = rua_({'#8DAF8C': '#5A6876', '#7C9A78': '#2E3844', '#587A5E': '#1E2630', '#D9E6C6': '#6A7684', '#E3B23C': '#E8C040'})
-    s = G.truoc(s, '<path d="' + MAI, thanh('#3E4250', '#23252E', '#101114'))
+    """1727:62-68, 136: mảng lưng như đại địa sẫm màu khô hạn dị thường, vô số lỗ hổng thành rãnh rất sâu đan xen; toà thành đen ở giữa; đầu dữ tợn mọc mười mấy sừng cong nhọn, cổ có vảy đen.
+    User 2026-12-25: tư thế này không thấy cổ nên không vẽ; mai không đen mà màu đất khô nứt nẻ; da vảy đen; thành như Tham Linh. 12 sừng: hàng sau 8 chiếc dài, hàng trước 4 chiếc ngắn."""
+    s = rua_({'#8DAF8C': '#434B57', '#7C9A78': '#957F69', '#587A5E': '#7C6754', '#D9E6C6': '#B09A81', '#E3B23C': '#E8C040'})
+    vay_ = lambda ds: ''.join(G.n_(f'M{x - 4.5},{y} Q{x},{y + 6} {x + 4.5},{y}', 2, '#76818F') for x, y in ds)
+    s = cat2(s, CHAN_RUA, 'vay-chan', vay_((x + 5.5 * (k % 2), y) for k, y in enumerate((-40, -32, -24, -16)) for x in (56, 67, 78, 89, 100)))
+    mai = G.duong(s, MAI)
+    s = G.truoc(s, VIEN_MAI, G.cat('mai-nut', mai, ''.join(nut(d, 7.4 if len(d) > 4 else 5.4) for d in NUT_MAI)) + thanh('#3E4250', '#23252E', '#101114', k=.8, thap=-2.4, chan=-166, rong=1.1))
     sg = lambda x, y, k, r: ''.join(G.dat(q * x, y, 1, G.dat(0, 0, 1, f'<g transform="scale({q * k},{k})">' + G.p('M-7,2 C-7,-14 0,-30 16,-42 C11,-28 9,-14 7,2Z', '#D6CDB4', 2.8 / k) + '</g>'), q * r) for q in (-1, 1))
-    co = 'M-60,-6 C-62,-34 62,-34 60,-6 C62,26 34,49 0,49 C-34,49 -62,26 -60,-6Z'
-    vay_ = ''.join(G.n_(f'M{x - 7},{y} Q{x},{y + 9} {x + 7},{y}', 2.4, '#5C6878') for j, y in enumerate(range(-22, 50, 9)) for x in range(-63 + 7 * (j % 2), 70, 14))
-    truoc_ = G.p(co, '#171C24', 3) + G.cat('co-huyen-vu', co, vay_, 3) + sg(9, -42, .95, -6) + sg(24, -38, .92, 8) + sg(38, -27, .8, 26) + sg(47, -12, .62, 48)
-    s = s.replace(DAU_RUA, DAU_RUA + truoc_, 1)
+    s = s.replace(DAU_RUA, DAU_RUA + sg(9, -42, .45, 0) + sg(24, -38, .6, 16) + sg(38, -27, .72, 30) + sg(47, -12, .6, 50), 1)
     dau = 'M-48,-2 C-50,-34'
     i = s.index(dau)
-    s = s[:i] + G.sau(s[i:], dau, sg(7, -34, .4, 0) + sg(21, -32, .36, 10))
+    s = s[:i] + G.sau(s[i:], dau, G.cat('vay-mat', G.duong(s, dau), vay_((q * x, y) for q in (-1, 1) for x, y in ((42, 6), (34, 12), (42.5, 16), (34, 21), (4.8, -22))) + vay_(((0, -15),))) + sg(7, -34, .4, 0) + sg(21, -32, .36, 10))
     return T(s)
 
 
