@@ -1101,21 +1101,15 @@ def thiem_co():
     s = re.sub(r'<ellipse cx="9" cy="-140"[^>]*/>', '', s)
     ria = HV.moc(14, -140, 90, .86, 62, -10, 10, 8.4, 1.1) + G.e(14, -140, 3, 3.6, G.VIEN, 0)
     s += HV.doi(ria + chan(55, -26, .66, -7))
-    # user 2026-12-25: kiềng vàng ở cổ, miệng thở khói hồng mờ, aura lửa đỏ mờ
-    cung = 'M-66,-84 C-44,-40 44,-40 66,-84'
-    kieng = G.n_(cung, 13, G.VIEN) + G.n_(cung, 8, '#E8B33C')          # user 2026-12-25: kiềng mỏng, chạm hoạ tiết cổ
-    for i in range(1, 10):
-        u = i / 10
-        x = -66 * (1 - u) ** 3 - 132 * (1 - u) ** 2 * u + 132 * (1 - u) * u * u + 66 * u ** 3
-        y = -84 * (1 - u) ** 3 - 120 * (1 - u) * u - 84 * u ** 3
-        dx = 66 * (1 - u) ** 2 + 528 * (1 - u) * u + 66 * u * u
-        dy = 132 * (1 - u) ** 2 - 132 * u * u
-        hoa = G.n_('M-4,1 C-4,-3.6 2.4,-3.6 2,0 C1.8,2.2 -1.4,1.8 -.8,-.4 M2,0 C2.4,2.6 4,2.8 5,1.4', 1.5, '#4A2A12')
-        kieng += G.dat(round(x, 1), round(y, 1), 1, hoa, round(math.degrees(math.atan2(dy, dx)), 1))
-    s = G.truoc(s, '<path d="M-106,-128', kieng)
+    # user 2026-12-25: hơi thở hồng phả thẳng ra phía trước (không kiềng), aura lửa đỏ mờ
     cho = ((-62, -190, 1, -34), (0, -204, 1.15, 0), (62, -190, 1, 34), (-102, -156, .95, -52), (102, -156, .95, 52), (-90, -112, .9, -44), (90, -112, .9, 44), (-106, -70, .85, -52), (106, -70, .85, 52), (-112, -34, .75, -66), (112, -34, .75, 66))
-    khoi = han_khi('#F29BB4', '#FFD3DF', '#DE7F98', '#F6A9BC')
-    return T(aura_lua(s, cho, ('#E8392A', '#FF7A55')) + s + G.dat(-22, -102, .78, G.dat(4, 203, 1, khoi), 8))
+    # nhìn thẳng nên luồng hơi đi về phía người xem: hẹp ở miệng, nở đều hai bên khi xuống gần
+    hoi = ((0, -101, 7), (-7, -90, 10), (7, -89, 10), (0, -76, 15), (-17, -64, 16), (17, -63, 16), (0, -52, 21), (-30, -40, 19), (30, -39, 19), (-12, -28, 22), (14, -26, 22), (-42, -20, 15), (42, -19, 15))
+    ve = lambda k, m: ''.join(G.e(x, y, r * k, r * k, m, 0) for x, y, r in hoi)
+    nhoe = lambda i, d, o, nd: f'<filter id="{i}" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="{d}"/></filter><g opacity="{o}" filter="url(#{i})">{nd}</g>'
+    cuon = 'M-4,-94 C-6,-74 -22,-66 -24,-50 C-26,-36 -40,-34 -42,-44 M4,-92 C8,-72 24,-64 24,-46 C26,-32 40,-30 42,-40 M0,-80 C-2,-60 6,-44 0,-28'
+    khoi = nhoe('tho1', 7, .55, ve(1.12, '#F29BB4')) + nhoe('tho2', 6, .7, ve(.78, '#FFD3DF')) + G.n_(cuon, 2.6, '#DE7F98') + ''.join(sao4(x, y, r, '#FFFFFF') for x, y, r in ((-22, -36, 7), (26, -56, 6), (8, -20, 5)))
+    return T(aura_lua(s, cho, ('#E8392A', '#FF7A55')) + s + khoi)
 
 
 # ---------- lô 4: giáp xác, trùng, hoa, cá (vẽ lại 2026-12-25 theo ra-soat-dot2.md, skill pntt-linh-thu) ----------
