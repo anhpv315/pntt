@@ -283,18 +283,26 @@ def bang_sat():
     s += mo('bs-1', G.e(0, -186, 134, 128, '#1E2130', 0), .42, 12) + vt + G.p(dc, f, 3.6)
     s += ''.join(G.n_(q, 4, '#565C78') for q in ('M-70,-236 C-40,-262 6,-262 30,-244 C44,-232 30,-220 18,-230', 'M-78,-140 C-52,-112 -10,-108 6,-124', 'M44,-116 C72,-126 86,-150 80,-176'))
     mat_ = G.p('M18,-184 C32,-210 62,-214 78,-202 C70,-176 38,-166 18,-184Z', '#A8E6FF', 3.6) + G.e(49, -191, 5, 10, '#14324A', 0)
-    return d.T(G.dat(0, 0, .96, s + mat_ + G.lat(mat_) + G.dat(0, -166, .9, d.rang(0, 34, 26))))
+    # user 2026-12-25: thêm một xúc tu vươn về phía trước, to hơn, gốc tròn bám trên mặt khối
+    truoc_ = d.voi(-24, -108, -168, 98, 1, 17, f, '#565C78', cuon=1.6, tron=True)
+    return d.T(G.dat(0, 0, .96, s + mat_ + G.lat(mat_) + G.dat(0, -166, .9, d.rang(0, 34, 26)) + truoc_))
 
 
 def ma_dau():
-    """2112: trong mây đen, vô số khối cầu sáng đen xì, mỗi khối chứa ảo ảnh một con quỷ, to nhỏ, trắng đen, cất tiếng kêu quái dị. Vẽ một khối lớn (quỷ trắng) và hai khối nhỏ đè sau (quỷ đen, quỷ trắng)."""
+    """2112: trong mây đen, vô số khối cầu sáng đen xì, mỗi khối chứa ảo ảnh một con quỷ, to nhỏ, trắng đen, cất tiếng kêu quái dị. User 2026-12-25: mây đen mờ, trong đó nhiều khối cầu nhỏ (quỷ trắng, quỷ đen xen kẽ)."""
     def cau(x, y, r, mau, ma, ten):
         q = 'M-52,10 C-60,-46 -30,-74 0,-74 C30,-74 60,-46 52,10 C48,40 40,52 44,78 L24,58 L10,84 L-6,58 L-24,82 L-30,54 L-46,70 C-40,48 -48,36 -52,10Z'
         mt = G.p('M10,-14 C18,-36 38,-38 44,-24 C42,-2 20,4 10,-14Z', ma, 0)
         quy = G.p(q, mau, 3.6 / (r / 100)) + mt + G.lat(mt) + G.e(0, 28, 15, 21, ma, 0)
         return G.dat(x, y, r / 100, mo(f'md-{ten}', G.e(0, 0, 112, 112, '#5A2C8A', 0), .5, 9) + G.e(0, 0, 100, 100, '#241B38', 3.6 / (r / 100)) + G.e(0, 0, 84, 84, '#3A2C5C', 0) + f'<g opacity=".92">{quy}</g>' + G.n_('M-78,-34 C-68,-62 -44,-78 -20,-84', 7, '#B79CE8'))
-    may = mo('md-may', ''.join(G.e(x, y, r, r * .8, '#1C1828', 0) for x, y, r in ((-110, -70, 62), (-30, -46, 70), (60, -52, 72), (124, -80, 56), (-120, -190, 50), (120, -210, 54))), .42, 14)
-    return d.T(d.bong(120) + may + cau(-104, -226, 56, '#4C4468', '#E4572E', 'b') + cau(108, -250, 48, '#E9E6F2', '#241B38', 'c') + cau(4, -140, 112, '#E9E6F2', '#241B38', 'a'))
+    # user 2026-12-25: đám mây đen mờ là chính, bên trong là nhiều khối cầu nhỏ; một làn mây mỏng phủ phía trước
+    khoi_ = lambda ds: ''.join(G.e(x, y, r, r * .82, '#1C1828', 0) for x, y, r in ds)
+    may = mo('md-may', khoi_(((-112, -84, 66), (-36, -60, 74), (52, -62, 78), (122, -90, 62), (-130, -168, 62), (128, -176, 64), (-78, -230, 70), (20, -250, 74), (94, -232, 60), (0, -154, 108))), .58, 13)
+    may += mo('md-loi', khoi_(((-84, -110, 48), (10, -96, 60), (88, -124, 50), (-92, -196, 46), (58, -206, 54), (-14, -188, 62))), .5, 9)
+    cum = ((-108, -200, 32, 0), (-20, -240, 26, 1), (78, -222, 36, 0), (-48, -160, 40, 1), (44, -148, 30, 0), (122, -140, 26, 1), (-122, -100, 26, 1), (-32, -72, 30, 0), (70, -70, 38, 1))
+    khoi_cau = ''.join(cau(x, y, r, *(('#E9E6F2', '#241B38') if k == 0 else ('#4C4468', '#E4572E')), f'c{n}') for n, (x, y, r, k) in enumerate(cum))
+    mong = mo('md-truoc', khoi_(((-86, -62, 52), (16, -48, 62), (108, -76, 46), (-130, -140, 34), (10, -196, 36))), .34, 12)
+    return d.T(d.bong(130) + may + khoi_cau + mong)
 
 
 # ---------- khôi lỗi ----------
