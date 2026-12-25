@@ -42,10 +42,11 @@ def tia_nho(x, y, goc, k=1, g=1):
     return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="2.6" stroke-linejoin="round"/>'
 
 
-# mỗi chân hai tia, thấp, bám hai bên bàn chân; chân khuất phía sau không có sét (user 2026-12-25). (x gốc, y gốc, góc, cỡ, chiều gấp)
-TIA_CHAN = ((-57, -9, 160, .85, -1), (-27, -15, 14, .72, 1),
-            (27, -6, 172, .72, -1), (57, -9, 20, .85, 1),
-            (120, -25, 166, .72, -1), (144, -27, 20, .85, 1))
+# mỗi chân hai tia, thấp, quanh bàn chân; chỗ đặt, hướng (lên hoặc ra ngoài), cỡ mỗi chân một khác, không lặp;
+# chân khuất phía sau không có sét (user 2026-12-25). (x gốc, y gốc, góc, cỡ, chiều gấp)
+TIA_CHAN = ((-58, -14, 142, .95, -1), (-38, -11, 74, .7, 1),       # trái: một tia chếch ra ngoài, một tia dựng trên mu bàn chân
+            (30, -15, 118, .8, -1), (58, -6, 12, .9, 1),           # phải: một tia hất lên ở mép trong, một tia là sát đất
+            (131, -31, 98, .68, 1), (146, -30, 48, 1, -1))         # sau: một tia dựng thẳng, một tia hất chéo về phía đuôi
 
 
 def minh_loi():
