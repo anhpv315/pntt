@@ -262,9 +262,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Ma · băng (cánh băng)
 - **Bối cảnh:** Ma giới, seq 1815–1818, hơn trăm con từ túi da của Ma tộc lam văn
 - **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; miệng phun từng đoàn lam sắc hàn khí (seq 1815:413, 1816:41)
-- **Vẽ và lý do:** Theo góp ý user: thân lam chuyển sắc óng ánh kèm vảy sáng (`ong_anh()`), cánh băng nhiều phiến xòe quạt (`canh_bang()`), phun hàn khí cùng kiểu Hàn Giao
+- **Vẽ và lý do:** Theo góp ý user: thân lam một màu, điểm sao và chấm lấp lánh thưa; cánh dáng lông vũ của khung 06 đã duyệt ở lô chim, đổi màu băng (`canh_bang()`); phun hàn khí cùng kiểu Hàn Giao
 - **Cần soi:** Truyện ghi hàn khí màu lam; vẽ trắng sương theo ý user ở Hàn Giao
-- **Duyệt:** User góp ý 2026-12-25: thân óng ánh, cánh đẹp hơn, phun hàn khí; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25 hai lượt: cánh phiến băng nhọn vẫn xấu, thân chuyển sắc quá rối (muốn màu đơn giản, điểm lấp lánh); đã sửa, chờ xem lại
 
 ### 3-7. Giao Long trắng
 - **Tộc · hệ:** Không xếp tộc · không nêu

@@ -49,6 +49,9 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Vật ngậm phải thấy rõ đang bị kẹp: một nửa mỏ trước vật, một nửa sau, vật nằm ngoài cổ.
 - Tay, vũ khí, giáp phải đọc ra ngay là gì khi nhìn bảng thu nhỏ. Yên cưỡi: chữ U rộng bám viền lưng, bị che một phần cũng được.
 - Con truyện tả to thì tăng cỡ nhẹ (bảng `TO`).
+- "Óng ánh, lấp lánh": thân giữ một màu phẳng, điểm sao bốn cạnh nhỏ và thưa (`sao4()`, khoảng 8–9 sao), không chuyển sắc, không phủ kín (góp ý giác mãng, phi xà).
+- Cánh thêm cho con không phải chim: dùng dáng cánh khung 06 đổi màu (`canh_bang()`), không tự chế phiến nhọn xòe quạt.
+- Hơi lạnh, khói: mờ, màu tự nhiên (trắng sương), không xanh nước biển (`han_khi()`, `aura_khoi()`). Hoa văn tròn không vẽ có nan, trông như bánh xe.
 
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
