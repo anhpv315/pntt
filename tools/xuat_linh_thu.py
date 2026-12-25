@@ -32,7 +32,7 @@ HINH = {
     'x00003': ('Báo Lân Thú', dl.bao_lan, 1690),                # có sừng bạc
     'x00004': ('Lục Dực Sương Công', lt.suong_cong, 1230),      # đủ sáu cánh; ở 1157 mới có bốn
     'x00006': ('Phệ Linh Hỏa Điểu', lt.hoa_dieu, 1343),
-    'x00014': ('Mặc Giao', lt.mac_giao, 203),                   # hoá giao, mọc sừng
+    'x00014': ('Mặc Giao', d2.mac_giao_trang, 203),            # hoá giao: thân trắng không vảy, sừng đen (G-129)
     'x00016': ('Huyết Ngọc Tri Chu', lt.huyet_ngoc, 392),       # thân trong như ngọc
     'x00020': ('Hỏa Thiềm thú', lt.hoa_thiem, 784),
     # đợt 1 (B5)

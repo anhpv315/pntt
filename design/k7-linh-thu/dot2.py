@@ -698,6 +698,13 @@ def giao_(vay, **mau):
     return giao(**mau).replace('#6A768E', vay)
 
 
+def mac_giao_trang():
+    """203: hoá xà thành giao, "thân hình đen đúa trở nên trắng như tuyết không có vảy", một sừng đen trên đầu (user chốt 2026-12-25, G-129).
+    Khoanh không vẽ vảy (nét vảy cùng màu thân); bụng cổ giữ vạch nhạt cho có khối. Dáng giao chung không chân, dù truyện có nhắc một đôi vuốt trắng."""
+    s = giao_('#F4F6F9', MUC='#F4F6F9', MUC2='#D6DCE5', MUC3='#B4BDCA', BUNG='#E2E7EE', VAN='#C3CBD6')
+    return s.replace('#666D7E', '#23262E').replace('#A6ABBE', '#5E6675')
+
+
 def aura_khoi(s, cum, dai, mau='#C22638', dam=1):
     """Aura khói mờ ôm dáng, mép nhòe (khói nên được làm mờ, khác lửa): bóng phồng, cụm khói dính vào mép thân, dải khói uốn chữ S thuôn dần lên trên. cum = (x, y, bán kính); dai = (x, y, cỡ, góc), x < 0 thì lật."""
     dk = 'M-24,16 C-34,-14 6,-24 -8,-54 C-15,-72 -4,-90 12,-104 C6,-84 20,-74 19,-52 C18,-26 8,-16 26,16Z'

@@ -2,7 +2,8 @@
 
 ## Đang mở
 
-- **G-129** 🟠 🔓 Màu Mặc Giao lệch truyện: read_order 203 tả sau hóa giao thân trắng như tuyết không vảy, một sừng đen, một đôi vuốt trắng; hình web (khung giao mới, 2026-12-25) vẫn thân đen. Đã vẽ bản thân trắng để so ở design/k7-linh-thu/thu-rong.png, chờ user chọn.
+- **G-144** 🔴 🔓 Máy Mac (Anhs-MacBook-Pro) lệch môi trường: `data/pntt.db` cũ (2026-12-23, chưa áp curate.json: x00114 còn tên "Bọ ngựa", chưa ẩn 7 động vật thường và 45 mục), không có lệnh `google-chrome`; `.venv` thiếu Pillow (đã cài 2026-12-25). `deploy/deploy.sh` không có `--no-db` sẽ chép DB cũ này đè lên máy chủ. `tools/xuat_linh_thu.py` dừng ở bước kiểm DB; x00014 xuất riêng bằng script tạm.
+- **G-129** 🟠 🟡 Màu Mặc Giao: user chốt theo truyện (read_order 203: thân trắng như tuyết không vảy, một sừng đen). Hàm `dot2.mac_giao_trang()`, đã xuất web/static/linhthu/x00014.svg 2026-12-25; chờ deploy.
 - **G-130** ⚪ 🔓 `transforms` của Lục Dực Sương Công (x00004) ghi "sáu cánh" ở mốc 1157; chương gốc 1157-1158 mới bốn cánh, sáu cánh từ 1230-1231. Mốc hình đã đặt đúng 1230, dữ liệu dòng đời chưa sửa.
 - **G-131** ⚪ 🔓 Toan Lang Thú (x00148) trong DB không có mô tả ngoại hình; chương gốc 1208 tả rõ: cự lang màu xanh, sừng dài đen nhánh, giáp dày từ eo lưng đến tứ chi. Hình đã vẽ theo truyện, dữ liệu chưa bổ sung.
 
@@ -190,12 +191,13 @@
   - c00302 Diệp Sở lẫn thiếu chủ áo bào trắng; c00041 "Diệp Tiên tử" s2340 (áo xanh biếc) chưa chắc là Diệp Dĩnh.
   - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
-- **G-141** ⚪ 🔓 Mốc hiện hình của 83 hình linh thú đợt 2, 3, bù (`DOT_SAU` trong `tools/xuat_linh_thu.py`) lấy theo số chương ghi trong docstring, chưa đối chiếu lại từng chương; có thể lộ dáng sớm ở vài con.
 - **G-143** 🟠 🔓 Đợt 4 linh thú còn lẫn hình thái phép, hư ảnh, dạng biến thân (vd x00780 đại bàng của Hàn Lập, x01195 Hắc Long do pháp bảo hóa ra): theo luật phạm vi phải ẩn, chưa lọc. Động vật thường đã lọc và ẩn 7 con (2026-12-25).
-- **G-142** ⚪ 🔓 x00114 Kim Bối Yêu Lang hiện từ read_order 336 nhưng tên lộ ở 340 và mô tả nhắc cái chết ở 340 (lệch 4 chương; thực thể chưa có cơ chế đổi tên theo mốc).
 
 ## Đã đóng
 
+- **G-142** ✅ x00114 Kim Bối Yêu Lang lộ tên, cái chết sớm 4 chương (hiện từ 336, tên và cái chết ở 340): user chấp nhận, không sửa (2026-12-25).
+- **G-141** ✅ Mốc hiện hình 83 hình đợt 2, 3, bù lấy theo docstring: user chấp nhận, không đối chiếu lại (2026-12-25).
+- **G-139** ✅ Khôi lỗi thú x00012 đã dùng hình gộp `khoi_loi_thu_gop()` qua `DOT_SAU` (`khôi lỗi thú (đại diện)`), x00012.svg đã có; kiểm 2026-12-25.
 - **G-138** ✅ x00186 ma phong đã sửa thành gió (bỏ lần nhắc đàn ong phân thân, mô tả mới); x00114 đổi tên Kim Bối Yêu Lang (`va` trong curate.json), 2026-12-25.
 
 - **G-136** ✅ Mẫu sét: đã chốt riêng cho Minh Lôi Thú (quấn chân, rẽ nhánh) và Lôi Bằng điểu (tia khối trộn tia mảnh) ngày 2026-12-25. Không có mẫu chung cho hệ lôi, con khác đưa phương án cho user.
@@ -242,5 +244,4 @@
 
 - **G-134** ⚪ 🔓 Mô tả DB thiếu ngoại hình đã có ở chương gốc (seq): ám thú (x00196, 1616: như cự lang phóng to, lông đen, đuôi dài), Từ Quang Thú (x00220, 2123: hơn mười mắt lồi trên đỉnh đầu), Hàn Thủy Tê (x00216, 2076: lam quang, dáng bò biển). Hình đã vẽ theo truyện; Hình cả ba con user đã duyệt 2026-12-25; còn lại chỉ là bổ sung mô tả vào DB.
 - **G-137** ⚪ 🔓 Mô tả DB lô 2-3 thiếu hoặc lệch so với chương gốc (seq): hỏa mãng Cực Âm (467: vảy đỏ lửa, vòng hoa văn tròn dưới đầu, mắt hồng quang), Hỏa Thiềm (784: mắt xanh lục, mây hồng khi thở), cự quy Linh giới (1210: thùng xe gỗ xanh), Giao Long trắng (2242). Hình đã sửa theo truyện 2026-12-25, dữ liệu chưa bổ sung. Lô 2-4, 2-5 cũng vậy: câu tả và seq từng con nằm ở dòng "Truyện tả" trong design/k7-linh-thu/duyet-dot2.md.
-- **G-139** ⚪ 🔓 Khi xuất web, khôi lỗi thú (x00012) phải dùng hình đại diện gộp trâu và rắn (`khoi_loi_thu_gop()`), chưa khai trong bảng `HINH` của `tools/xuat_linh_thu.py`.
 - **G-140** ⚪ 🔓 Hình nhân vật là "thi" (vd Khúc Hồn, Huyễn vương, Vương nhi) chưa rà vết khâu; user chốt quy tắc này trên linh thú, chưa nói áp cho nhân vật.
