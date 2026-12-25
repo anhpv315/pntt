@@ -38,6 +38,8 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 | **Mọi con "thi"** (thi lang, luyện thi, yêu thi, cương thi; user 2026-12-25) | `vet_khau(x, y, k, r, màu)` | Bắt buộc có vết khâu: MỘT đường cong dài + 3 gạch vuông góc, không vẽ hai đường cong kép. User đã chốt: vết NHỎ (dài khoảng 1/5 bề ngang mặt), nằm chéo ở trán bên phải hình, màu tối hơn da; k = .6 trên khung 01, .8–.88 trên `dau_nguoi()`. Đội mũ kín thì đặt trên mũ |
 | Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
 
+**Sét quấn chân** (user chốt cho Minh Lôi Thú 2026-12-25, kiểu 7; chưa hỏi có dùng chung cho hệ lôi không): `set_nhanh()` và `SET_CHAN` trong `dot1_lai.py`. Một tia lớn quấn chéo quanh chân, đầu tia thò ra hai bên, rẽ 1–2 nhánh nhỏ liền khối, thêm một sợi mảnh sát bàn chân. Ruột trắng bạc, viền xanh. Đặt thấp, mỗi chân một dáng, chân khuất không có sét. User đã bỏ các kiểu tia nhỏ rời quanh chân (vụn khi thu nhỏ).
+
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
 
 ### Cổ thú: hoa văn cổ để nhận diện (user, 2026-12-25)
