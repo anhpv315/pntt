@@ -270,9 +270,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Không xếp tộc · không nêu
 - **Bối cảnh:** Linh giới, seq 2242, bị bàn tay màu lam chém thành mấy khúc
 - **Truyện tả:** Giao long màu trắng dài đến mấy chục trượng
-- **Vẽ và lý do:** Khung rồng bay, bỏ hai đám mây; thân trắng, bờm và bụng trắng bạc; tăng cỡ (khung gốc nhỏ). Theo góp ý user: móng là trảo ưng bạc, chân trước chếch về trước, chân sau quặp nhẹ về sau (`vuot_giao()`)
+- **Vẽ và lý do:** Khung rồng bay, bỏ hai đám mây; thân trắng, bờm và bụng trắng bạc; tăng cỡ (khung gốc nhỏ). Theo góp ý user: thay hẳn bàn chân bằng trảo ưng (ngón mập, vuốt liềm lớn như chim ưng lô 2-2), vuốt móc cùng chiều, chân trước chếch về trước, chân sau quặp nhẹ về sau (`tran_ung()`, `vuot_giao()`)
 - **Cần soi:** Sừng nhánh, bờm đến từ khung, truyện không tả; mắt vàng tự chọn
-- **Duyệt:** User góp ý 2026-12-25: chỉ sửa móng; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: chỉ sửa móng; lượt 1 chỉ đổi vuốt chưa được, phải áp hẳn trảo ưng; đã sửa lượt 2, chờ xem lại
 
 ### 3-8. Ly Quy
 - **Tộc · hệ:** Yêu · không nêu
