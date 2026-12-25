@@ -5,7 +5,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 | Lô | Dáng | Số con | Trạng thái |
 |---|---|---|---|
-| 4-01 | rồng | 19 | chưa vẽ |
+| 4-01 | rồng | 19 | chờ duyệt |
 | 4-02 | rắn, giao | 14 | chưa vẽ |
 | 4-03 | rắn, giao | 15 | chưa vẽ |
 | 4-04 | rắn, giao | 15 | chưa vẽ |
