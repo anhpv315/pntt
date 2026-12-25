@@ -1028,15 +1028,14 @@ def huyen_vu():
 
 def cu_quy():
     """1210:45-47: cự quy kéo hàng của thương đội, cao bốn năm trượng, bề ngang bảy tám trượng; trên lưng có thùng xe bằng gỗ xanh (bên trong chứa được hơn mười người), phía trước là chỗ ngồi của phu xe. Màu rùa tự chọn.
-    User 2026-12-25: thùng to hơn, ghế phu xe đủ to, cả hai đứng trước mai."""
+    User 2026-12-25: thùng xe to, đứng trước mai, đơn giản như xe ngựa phim cổ trang; bệ ngồi chỉ là một thanh ngang với hai thanh chống xuống mai."""
     s = rua_({'#8DAF8C': '#B89A4A', '#7C9A78': '#8A6E2E', '#587A5E': '#5E4818'})
-    go, dam, sang = '#5E9E86', '#3C7562', '#7DB8A0'
-    xe = G.cat('thung-xe', 'M-77,-153 L-77,-258 L77,-258 L77,-153 Q0,-143 -77,-153Z', f'<path d="M-90,-270 H90 V-130 H-90Z" fill="{go}"/>' + G.n_('M-80,-238 L80,-238 M-80,-218 L80,-218 M-80,-198 L80,-198 M-80,-178 L80,-178', 2.4, dam), 3.4)
-    xe += G.p('M-21,-160 L-21,-244 L21,-244 L21,-160Z', dam, 3) + G.e(13, -216, 2.8, 2.8, '#E8D08A', 0)
-    xe += ''.join(G.p(f'M{x},-242 L{x},-216 L{x + 28},-216 L{x + 28},-242Z', '#F0E2B8', 3) + G.n_(f'M{x + 14},-242 L{x + 14},-216', 2.4) for x in (-62, 34)) + mai_cong(-258, 100, 30, dam)
-    ghe = ''.join(G.p(f'M{x},-168 L{x},-212 L{x + 8},-212 L{x + 8},-168Z', dam, 3) for x in (-48, 40)) + ''.join(G.p(f'M-52,{y} L52,{y} L52,{y + 10} L-52,{y + 10}Z', sang, 3) for y in (-208, -193))          # lưng ghế gỗ: hai cọc, hai thanh ngang
-    ghe += ''.join(G.p(f'M{x},-168 L{x},-148 L{x + 9},-148 L{x + 9},-168Z', dam, 3) for x in (-49, 40)) + G.p('M-58,-176 L58,-176 L58,-164 L-58,-164Z', sang, 3.2) + G.p('M-62,-151 L62,-151 L62,-142 L-62,-142Z', dam, 3.2)          # mặt ghế, chân ghế, ván để chân
-    return T(G.truoc(s, VIEN_MAI, xe + ghe))
+    go, dam = '#5E9E86', '#3C7562'
+    xe = G.p('M-68,-170 L-68,-256 L68,-256 L68,-170 Q0,-163 -68,-170Z', go, 3.6)
+    xe += G.p('M-27,-167 L-27,-240 L27,-240 L27,-167 Q0,-165 -27,-167Z', dam, 3.2) + G.n_('M0,-240 L0,-166', 2.6)          # cửa hai cánh
+    xe += G.p('M-84,-252 C-66,-258 -54,-284 0,-284 C54,-284 66,-258 84,-252 C60,-246 -60,-246 -84,-252Z', dam, 3.6)          # mui cong
+    be = ''.join(G.p(f'M{q * 38},-162 L{q * 46},-162 L{q * 51},-141 L{q * 43},-141Z', '#7DB8A0', 3) for q in (-1, 1)) + G.p('M-60,-171 L60,-171 L60,-160 L-60,-160Z', '#7DB8A0', 3.4)
+    return T(G.truoc(s, VIEN_MAI, dat(0, 5, 1, xe + be)))
 
 
 def quy_khoi_loi():

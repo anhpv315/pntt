@@ -48,6 +48,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Lông má, tai, cánh thêm, đuôi: LIỀN với cơ thể. Lông má là một phần của đường viền mặt, không vẽ mảng rời. Tai có gốc khuất sau lông. Không tự bỏ tai.
 - Nhiều mắt: tất cả nằm gọn trong mặt, tính cả mắt chính, nhỏ dần lên trên; hai cặp mắt sát nhau thì bỏ lông mày kẹt ở giữa.
 - Thứ tự lớp: sừng trên cùng, nét mặt không đè lên sừng.
+- Đồ vật trên lưng thú (xe, thành, yên): dáng đơn giản, ít chi tiết, đứng trước mai và thấy chân đế; không thêm cửa sổ, lưng ghế, đồ trang trí truyện không tả.
 - Xa gần: bộ phận lặp (vòi, gai, chân) nằm phía sau phải ngắn và mảnh hơn cái phía trước; chênh vừa phải, độ dài không đều, hai bên không đối xứng cứng. Cái phía trước lộ gốc bo tròn, bám trên mặt thân.
 - Hai nét hoặc hai mảng không chồng lên nhau: mảng màu ở chót cánh phải nằm dưới nét lông, mép cong song song với nét.
 - Chi tiết lặp (tia, lông, đầu) phải thoáng: không dày dít, không chồng chéo, không xếp hàng đều, không sát mép. Đầu nhọn vẽ bằng mảng thon, không dùng nét đầu tròn.

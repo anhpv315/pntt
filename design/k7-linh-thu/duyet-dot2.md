@@ -311,9 +311,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Chưa có mục trong DB
 - **Bối cảnh:** Linh giới, seq 1210–1213, cự quy chở hàng của thương đội cứu Hàn Lập
 - **Truyện tả:** Cao 4–5 trượng, ngang 7–8 trượng; trên lưng có thùng xe bằng gỗ xanh, phía trước là chỗ ngồi của phu xe; bên trong chứa được hơn mười người; khi rúc đầu và chân lại, mai như "tảng đá xanh khổng lồ" (seq 1213)
-- **Vẽ và lý do:** Rùa vàng đất, thùng xe gỗ xanh có cửa và cửa sổ, ghế phu xe phía trước. Phiếu cũ ghi "không có mô tả" là sai
-- **Cần soi:** Màu rùa vàng đất là tự chọn, lệch với "đá xanh" ở seq 1213, chờ user chốt; cửa sổ và mái xe tự thêm
-- **Duyệt:** User góp ý 2026-12-25: thùng gỗ to hơn, chỗ ngồi phu xe đủ to, đưa ra phía trước mai; đã sửa, chờ xem lại
+- **Vẽ và lý do:** Rùa vàng đất, thùng xe gỗ xanh kiểu xe ngựa cổ trang (mui cong, cửa hai cánh), bệ ngồi là một thanh ngang có hai thanh chống xuống mai. Phiếu cũ ghi "không có mô tả" là sai
+- **Cần soi:** Màu rùa vàng đất là tự chọn, lệch với "đá xanh" ở seq 1213, chờ user chốt; mui xe tự thêm
+- **Duyệt:** User góp ý 2026-12-25: thùng gỗ to hơn, chỗ ngồi phu xe đủ to, đưa ra phía trước mai; rồi: vẽ phức tạp quá, chỉ là thùng xe ngựa phim cổ trang với bệ ngồi một thanh ngang, hai thanh chống xuống mai; đã sửa, chờ xem lại
 
 ### 3-13. cự quy khôi lỗi
 - **Tộc · hệ:** Khôi lỗi (Nhân) · băng và quang lam
