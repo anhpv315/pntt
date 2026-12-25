@@ -4,7 +4,7 @@ Hình: `dot1-lai.png`. Mã vẽ: `dot1_lai.py`. "seq" là số file chương. B�
 
 | Con | Mẫu | Truyện tả (seq) | Tự chọn | Duyệt |
 |---|---|---|---|---|
-| Minh Lôi Thú | `lang()` | 1427: như sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh | lông xám lam | user 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, thấp, quanh bàn chân, chỗ đặt và hướng (lên hoặc ra ngoài) ngẫu nhiên, không chân nào giống chân nào; chân khuất không có sét (`tia_nho()`); bỏ hai kiểu A, B. Đã sửa, chờ xem lại |
+| Minh Lôi Thú | `lang()` | 1427: như sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh | lông xám lam | user 2026-12-25 chọn mẫu 6 trong `so-set-minh-loi.png`, tia to hơn chút: 4–5 tia mỗi chân, to nhỏ xen kẽ, quanh bàn chân, hướng lên hoặc ra ngoài, không chân nào giống chân nào; chân khuất không có sét. Đã sửa, chờ xem lại |
 | Toan Lang Thú | `lang()` | 1208: cự lang xanh, sừng dài đen nhánh dựng đứng, giáp dày từ eo lưng đến tứ chi | giáp thép xám, mắt vàng | user 2026-12-25: giáp kín người trừ mặt, râu, bàn chân, đuôi; sừng ngắn hơn chút. Đã sửa, chờ xem lại |
 | Ám thú vương | `lang()` | 1619, 1664, 1676: cự lang lông vàng, kim quang chói mắt, mắt đen như mực | – | user 2026-12-25: lông vàng cam, vàng bò (không vàng tươi). Đã sửa, chờ xem lại |
 | Mặc kỳ lân | `lan()` không lửa | 1560, 1561, 1573: đen như mực, mập mạp, bốn chân to thô; 1275: có lân phiến, thủy thuộc tính | bờm lam sẫm, sừng xám bạc, mắt vàng hổ phách (user 2026-12-25) | đã sửa mắt, chờ xem lại |

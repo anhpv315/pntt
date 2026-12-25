@@ -14,4 +14,4 @@ def cu(ma):
 
 dau = cu('2aa4ef6')
 G.bang(nay.d.t.D, 'so-set-minh-loi', [('1. Quấn chéo quanh chân', lambda: dau('A')), ('2. Leo dọc chân', lambda: dau('B')), ('3. Tỏa hai bên, cao', cu('d4ec643')),
-                                      ('4. Tỏa hai bên, thấp', cu('edc66ac')), ('5. Hiện tại', nay.minh_loi), ('6. Mới: nhiều sét hơn', lambda: nay.minh_loi(nay.TIA_NHIEU))], 3)
+                                      ('4. Tỏa hai bên, thấp', cu('edc66ac')), ('5. Hai tia, mỗi chân một kiểu', lambda: nay.minh_loi(nay.TIA_CHAN, 1)), ('6. Mới: nhiều sét hơn', lambda: nay.minh_loi(nay.TIA_NHIEU, 1))], 3)
