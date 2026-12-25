@@ -20,7 +20,7 @@ Mọi file nằm ở `design/k6-nhan-vat/`:
 - Cùng màu trong truyện thì vẫn tách sắc theo tuổi và thân phận (hoàng sam thiếu nữ vàng nhạt, hoàng bào lão già vàng đất). Tuổi và vai vế phải nhìn ra được: chị, sư tỷ chững chạc hơn em.
 - **Mức chi tiết đồng đều cả bộ.** Có ảnh tham khảo cũng không vẽ kỹ hơn người khác: tối đa 3 dấu nhận diện, không chép phụ kiện, hoa văn, khói nền. Trang sức tối đa 1 món mỗi người.
 - Vóc khác thường (vd Man Hồ Tử lực lưỡng) chỉ phóng thân, đầu giữ cỡ. Tầm vóc nên chênh lệch nhưng không quá nhiều: `vai` tối đa khoảng (1.22, 1.22), `co` từ .86 trở lên (riêng Đại Diễn tí hon .8).
-- Yêu, trùng, khôi lỗi có bản thể: giữ 1–2 nét cơ thể của bản thể (càng, đuôi, cánh), kết hợp quần áo và đầu người. Đã có nét bản thể thì bớt vật đeo.
+- Yêu, trùng, khôi lỗi có bản thể: giữ 1–2 nét cơ thể của bản thể (càng, đuôi, cánh), kết hợp quần áo và đầu người. Đã có nét bản thể thì bớt vật đeo. Khôi lỗi: màu theo mục "Khôi lỗi" trong skill `pntt-linh-thu` (kim loại sỉn vàng đồng, điểm cyan neon; user 2026-12-25).
 
 ## Quy trình
 

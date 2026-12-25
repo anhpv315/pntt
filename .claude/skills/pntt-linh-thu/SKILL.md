@@ -34,10 +34,39 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 | Chân, móng rồng và giao long (khung 11), user chốt 2026-12-25 | `vuot_giao(s, màu)` | Thay cả bàn chân bằng trảo ưng (ngón và vuốt liềm lớn), không chỉ đổi móng; vuốt móc cùng chiều, gốc sát nhau, mũi chỉ giãn nhẹ, vuốt thấp nhất nằm trên cùng (không bị vuốt giữa che), ba vuốt nhỏ và sát nhau; mặt dưới chân gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót, khấc lùi về phía thân để gót đủ to (không thắt sâu, cũng không phẳng lì); chân trước chếch về trước, chân sau vuốt xoay ra phía đuôi, mũi cong về phía đuôi (không cắm xuống đất, không lật chiều cong); cẳng chân thon hơn bàn chân; riêng chân sau dùng đúng bộ móng chân trước (không vẽ kiểu móng khác), cẳng, bàn chân và móng cùng lật trên dưới, gót và khấc nằm mặt trên, gốc ba móng chồng lên nhau nhiều, móng dưới cùng nằm lớp ngoài cùng, móng trên cùng nằm trong cùng (giống chân trước), ba móng xếp bậc thang cách đều, móng dưới lùi về phía thân, gốc dồn sát còn mũi vẫn xòe ("sát lại" là sát gốc, không kéo mũi theo); bàn chân nhỏ gọn, đè lên chỉ che gốc móng, để lộ phần lớn móng (khác chân trước, nơi móng đè lên bàn chân), mũi móng xòe nhẹ; nét chân phía xa phải chạy khuất vào sau thân, không để hở |
 | Râu rồng (khung 11), user chốt 2026-12-25 | `rau_rong(s, màu)` | Không vẽ râu bằng nét đen mảnh trên bờm (lẫn vào viền bờm): râu có thân sáng màu và viền, mảnh (không to, dày), thuôn hai đầu, đi giữa hai chóp bờm, dáng gần như râu gốc của khung: chếch xuống từ gốc, võng sâu xuống rồi mới cuộn lên, vòng cuộn nằm ngoài mép bờm |
 | Mặt người trên thân thú | `nhan_dien()` | Lấy khung mặt của bộ nhân vật (`design/k6-nhan-vat/ve_nhan_vat.py`, hàm `head`, kiểu mắt trong `mat_rieng`): cằm tròn, mắt người có mí. Không tự vẽ cằm nhọn, không dùng mắt tròn của thú |
-| **Màu khôi lỗi nói chung**, user góp ý kèm ảnh mẫu 2026-12-25 | `DONG`, `NEON`, `cham_neon()` | Kim loại sỉn kiểu vàng đồng xỉn, điểm nhấn xanh cyan neon ở mắt, khớp, lõi; không dùng kim loại lam sáng bóng |
+| **Khôi lỗi**, **vật trên mai quy** (user hướng dẫn 2026-12-25) | xem hai mục riêng bên dưới | Bắt buộc cho mọi con cùng loại, cả khi vẽ mới lẫn khi sửa |
 | Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
 
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
+
+### Khôi lỗi: màu áp dụng cho MỌI khôi lỗi (user 2026-12-25, kèm ảnh mẫu khôi lỗi giáp đồng)
+Áp cho mọi khôi lỗi, bất kể dáng thú hay dáng người. Hình mẫu: `quy_khoi_loi()`.
+- **Kim loại sỉn**, kiểu vàng đồng xỉn màu. Không dùng kim loại sáng bóng, không dùng kim loại lam. Bảng `DONG`: `sam` nét khớp, `dam` mảng tối, `vua` mảng giữa, `sang` thân và mặt, `vien` viền, nẹp, đế.
+- **Điểm nhấn xanh cyan neon** (`NEON`, lõi `NEON_SANG`): hai mắt phát sáng, không con ngươi; chấm nhỏ có quầng (`cham_neon()`) ở khớp, đinh tán, lõi trán hoặc ngực, chân. Chỉ là điểm xuyết, không tô mảng lớn; không đặt chấm ở chỗ bị bộ phận khác che.
+- **Chất máy**: đường khớp, tấm ghép, đinh tán; không lông, không nếp da.
+- **Aura** (nếu có): xanh nhạt, mép nhòe, `aura_khoi(s, (), (), '#9FEBF2', 1.7)`.
+- **Phun quang** (nếu truyện tả): `quang_tru()`, miệng há, chùm sáng PHẢ XUỐNG DƯỚI (`goc=-90`), loang thành vũng sáng trước mặt; không bắn ngang vì che thân. Màu quang theo truyện.
+- Truyện tả rõ chất liệu hoặc màu khác (thanh đồng, huyết, bạc...) thì theo truyện, nhưng vẫn giữ độ sỉn và điểm neon hợp màu.
+
+### Quy: gai, xúc tu, vật thể trên mai (user 2026-12-25)
+**Gai, xúc tu, sừng mọc trên mai.** Hình mẫu: `thach_nguyen()`, `quy_khoi_loi()`.
+- Chia hai lớp ĐAN XEN: lớp sau mai và lớp trước mai, góc xen kẽ nhau (mẫu 11 chiếc: 6 trước, 5 sau).
+- Lớp sau: gốc ở viền mai, `tren_mai(góc)`, chèn trước `MAI` để mai che gốc. Ở xa nên NGẮN và mảnh hơn lớp trước.
+- Lớp trước: gốc nằm trên mặt mai, `mat_mai(góc, lui)`, chèn trước `VIEN_MAI`. Phải hiện CHÂN TRÒN: xúc tu dùng `voi(..., tron=True)`, gai có đế tròn ôm gốc.
+- Độ dài chênh nhau vừa phải và KHÔNG ĐỀU; góc và độ dài hai bên lệch nhau chút, không đối xứng cứng. Các chiếc không chạm nhau.
+
+**Vật thể đặt trên mai** (thành, thùng xe, nhà). Hình mẫu: `thanh()` ở Tham Linh và Huyền Vũ, `cu_quy()`.
+- Đứng TRƯỚC mai (chèn trước `VIEN_MAI`), thấy trọn chân đế; mép chân hơi cong theo mai.
+- Chân đế nằm lọt trong mặt mai. Góc chân chạm đúng viền mai sẽ làm mai trông như bị cắt phẳng; hạ thấp thêm chút là hết. Chừa một khoảng mai phía trên đầu, sát quá trông như đội vương miện.
+- Hình đơn giản, đúng loại vật của phim cổ trang, không thêm chi tiết truyện không tả. Thùng xe: mui vòm có nẹp viền, thân hộp có cột góc, cửa hai cánh; bệ ngồi phu xe chỉ là một thanh ngang với hai thanh chống xuống mai.
+- Tỉ lệ thành đã chốt: `thanh(..., k=.8, thap=-2.4, chan=-165, rong=1.1)`; tường cao lên thì cổng cao theo.
+- Vật phải đủ to so với công dụng trong truyện (thùng xe chứa hơn mười người).
+
+**Mai và thân.**
+- Tư thế nhìn thẳng này không thấy cổ: không vẽ mảng cổ, vòng vảy quanh cằm.
+- Màu mai tra riêng, không mặc định giống màu da. Da vảy đen thì mai vẫn có thể khác (Huyền Vũ: nâu xám tối, không sáng quá). Mai trong truyện như đá thì tô màu đá.
+- Truyện tả rãnh, nứt thì phải vẽ ra: `nut()`, khe gấp khúc thon hai đầu, đan xen, rải không đều.
+- Hơi, quang phun từ miệng: hàn khí `han_khi()` phà ngang, mờ; quang trụ phả xuống dưới.
 
 ### Màu
 - Hệ độc: lông tối (đen, xám), xanh lá hơi neon, mắt dáng mắt rắn.
@@ -49,7 +78,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Lông má, tai, cánh thêm, đuôi: LIỀN với cơ thể. Lông má là một phần của đường viền mặt, không vẽ mảng rời. Tai có gốc khuất sau lông. Không tự bỏ tai.
 - Nhiều mắt: tất cả nằm gọn trong mặt, tính cả mắt chính, nhỏ dần lên trên; hai cặp mắt sát nhau thì bỏ lông mày kẹt ở giữa.
 - Thứ tự lớp: sừng trên cùng, nét mặt không đè lên sừng.
-- Đồ vật trên lưng thú (xe, thành, yên): dáng đơn giản, ít chi tiết, đứng trước mai và thấy chân đế; không thêm cửa sổ, lưng ghế, đồ trang trí truyện không tả.
+- Đồ vật trên lưng thú: dáng đơn giản, thấy chân đế, không thêm đồ trang trí truyện không tả (chi tiết ở mục Quy).
 - Xa gần: bộ phận lặp (vòi, gai, chân) nằm phía sau phải ngắn và mảnh hơn cái phía trước; chênh vừa phải, độ dài không đều, hai bên không đối xứng cứng. Cái phía trước lộ gốc bo tròn, bám trên mặt thân.
 - Hai nét hoặc hai mảng không chồng lên nhau: mảng màu ở chót cánh phải nằm dưới nét lông, mép cong song song với nét.
 - Chi tiết lặp (tia, lông, đầu) phải thoáng: không dày dít, không chồng chéo, không xếp hàng đều, không sát mép. Đầu nhọn vẽ bằng mảng thon, không dùng nét đầu tròn.

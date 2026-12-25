@@ -913,6 +913,12 @@ def tren_mai(g):
     return (x if g >= 0 else -x), y, g
 
 
+def mat_mai(g, lui=.82):
+    """Gốc cho vật mọc TRƯỚC mai (vòi, gai): điểm viền mai theo góc g lùi vào mặt mai (lui .78 gần đỉnh, .88 gần mép dưới). Trả về (x, y, góc)."""
+    x, y, r = tren_mai(g)
+    return x * lui, -60 + (y + 60) * lui, r
+
+
 def mai_cong(y, w, h, f):
     """Mái cong đầu đao: mép dưới ở y, nửa rộng w, cao h."""
     return G.p(f'M{-w},{y - 5} C{-w * .72:.0f},{y - 3} {-w * .58:.0f},{y - h * .5:.0f} {-w * .46:.0f},{y - h} L{w * .46:.0f},{y - h} C{w * .58:.0f},{y - h * .5:.0f} {w * .72:.0f},{y - 3} {w},{y - 5} C{w * .8:.0f},{y + 5} {-w * .8:.0f},{y + 5} {-w},{y - 5}Z', f, 3.2)
@@ -985,8 +991,7 @@ def thach_nguyen():
     # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn; vòi sau ở xa nên ngắn hơn vòi trước, độ dài không đều
     sau = ''.join(voi(*tren_mai(g), d, c, w=7.4) for g, d, c in ((-69, 74, -1), (67, 66, 1), (-41, 82, -1), (38, 90, 1), (2, 86, 1)))
     def truoc(g, d, c, lui):
-        x, y, r = tren_mai(g)
-        return voi(x * lui, -60 + (y + 60) * lui, r, d, c, tron=True)
+        return voi(*mat_mai(g, lui), d, c, tron=True)
     tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
@@ -1067,8 +1072,7 @@ def quy_khoi_loi():
     bang = lambda x, y, r, h, w: G.dat(x, y, 1, G.p(f'M{-w},6 L0,{-h} L{w},6Z', '#D6F2FF', 3) + G.p(f'M{w * .1:.1f},4 L0,{-h + 10} L{w * .8:.1f},4Z', '#8CCFF0', 0), r)
     sau = ''.join(bang(*tren_mai(g), h, 8) for g, h in ((-69, 38), (67, 33), (-41, 42), (38, 46), (2, 44)))
     def truoc(g, h, lui):
-        x, y, r = tren_mai(g)
-        x, y = x * lui, -60 + (y + 60) * lui
+        x, y, r = mat_mai(g, lui)
         return bang(x, y, r, h, 9.5) + G.dat(x, y, 1, G.p('M-14,2 C-14,-3 14,-3 14,2 C14,12 -14,12 -14,2Z', DONG['vien'], 3), r)          # đế đồng tròn ôm gốc băng trùy
     tr = ''.join(truoc(*q) for q in ((-83, 58, .88), (81, 63, .86), (-54, 74, .82), (52, 67, .84), (-22, 80, .8), (20, 88, .78)))
     khop = ''.join(cham_neon(x, y) for x, y in ((88, -150), (-88, -150), (48, -146), (-48, -146)))
