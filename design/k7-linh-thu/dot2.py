@@ -702,9 +702,18 @@ def huyet_tuyen():
     return G.dat(-17, 0, .92, aura_khoi(s, cum, dai) + s)          # user 2026-12-25: aura khói đỏ mờ
 
 
+def han_khi():
+    """Hàn khí phà ra trước miệng: luồng hơi băng hẹp ở miệng, nở dần sang trái xuống dưới, mép nhòe; trong luồng có vài tinh thể băng."""
+    hoi = ((-4, -203, 6), (-18, -198, 9), (-36, -191, 13), (-58, -184, 17), (-84, -177, 22), (-114, -172, 26), (-146, -170, 24), (-128, -194, 19), (-100, -154, 18), (-134, -148, 18), (-166, -154, 15), (-168, -182, 14))
+    ve = lambda k, m: ''.join(G.e(x, y, r * k, r * k, m, 0) for x, y, r in hoi)
+    nh = lambda i, d, o, nd: f'<filter id="{i}" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="{d}"/></filter><g opacity="{o}" filter="url(#{i})">{nd}</g>'
+    xoay = n_('M-30 -193C-56 -190 -72 -196 -92 -188M-62 -174C-90 -160 -112 -178 -140 -166C-156 -158 -148 -144 -138 -150', 3, '#7CC3E8')
+    return nh('hk1', 4, .75, ve(1.12, '#86CBEE')) + nh('hk2', 3, .9, ve(.74, '#E6F7FF')) + xoay + ''.join(sao4(x, y, r, '#4FAEDF') for x, y, r in ((-112, -190, 8), (-160, -170, 9), (-86, -164, 6), (-124, -140, 7)))
+
+
 def han_giao():
     """465:121, 470: tiểu giao màu trắng lớn chừng mấy trượng, phun bạch quang hàn khí."""
-    return giao_('#A9C2D8', MUC='#EEF4F8', MUC2='#C8D6E2', MUC3='#98ABBE', BUNG='#FFFFFF', VAN='#B8CCE0', BOM='#BFE6FA', LUC='#5CC4F0')
+    return giao_('#A9C2D8', MUC='#EEF4F8', MUC2='#C8D6E2', MUC3='#98ABBE', BUNG='#FFFFFF', VAN='#B8CCE0', BOM='#BFE6FA', LUC='#5CC4F0') + han_khi()          # user 2026-12-25: hơi băng trước miệng
 
 
 def dia_giao():

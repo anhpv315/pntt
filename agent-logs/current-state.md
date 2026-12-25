@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-3: đã sửa hỏa mãng, Ngân giáp giác mãng, Huyết Tuyến Giao theo góp ý; chờ góp ý từ Hàn Giao trở đi
+stopped_at: Lô 2-3: đã sửa bốn con đầu theo góp ý (đến Hàn Giao); chờ góp ý từ Địa Giao trở đi
 next: Sửa theo góp ý user cho lô 2-3 đến 2-5; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
 blocker: Chờ user góp ý; 6 câu cần chốt ở mục chi tiết
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
