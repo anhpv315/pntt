@@ -4,12 +4,12 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Xếp lại mục linh thú và vẽ phần còn thiếu
+task: Linh thú: đưa 129 hình lên web và deploy
 state: IN_PROGRESS
-stopped_at: Đã xuất 129 hình linh thú vào web tại máy; chưa push, deploy
-next: User xem tại máy rồi cho push/deploy; chọn cách vẽ đợt 4
-blocker: Chờ user: bản mới Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138); push/deploy
-changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
+stopped_at: Đang push và deploy bản 129 hình linh thú
+next: Chọn cách vẽ đợt 4 (riêng từng con hay chung khung)
+blocker: Chờ user: cách vẽ đợt 4; Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138)
+changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-25 — Xếp lại mục linh thú theo luật mới của user

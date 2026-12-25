@@ -190,6 +190,7 @@
   - c00302 Diệp Sở lẫn thiếu chủ áo bào trắng; c00041 "Diệp Tiên tử" s2340 (áo xanh biếc) chưa chắc là Diệp Dĩnh.
   - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
+- **G-141** ⚪ 🔓 Mốc hiện hình của 83 hình linh thú đợt 2, 3, bù (`DOT_SAU` trong `tools/xuat_linh_thu.py`) lấy theo số chương ghi trong docstring, chưa đối chiếu lại từng chương; có thể lộ dáng sớm ở vài con.
 
 ## Đã đóng
 
