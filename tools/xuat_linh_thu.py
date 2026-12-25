@@ -21,6 +21,8 @@ OUT = ROOT / 'web/static/linhthu'
 sys.path.insert(0, str(ROOT / 'design/k7-linh-thu'))
 import dot1 as d1  # noqa: E402
 import dot1_lai as dl  # noqa: E402
+import dot2 as d2  # noqa: E402
+import dot_bu as bu  # noqa: E402
 import linh_thu as lt  # noqa: E402
 
 HINH = {
@@ -72,6 +74,94 @@ HINH = {
     'x00148': ('Toan Lang Thú', dl.toan_lang, 1209),
     'x00217': ('Tam Thủ Ma Giao', d1.tam_thu, 2041),            # hắc giao ba đầu hiện thân
 }
+# đợt 2, 3 và đợt bù (user duyệt 2026-12-25): id -> (tên trong DB, tên hàm vẽ trong dot2.LO / dot_bu.DS, mốc)
+VE = {n: f for ds in d2.LO.values() for n, f in ds} | dict(bu.DS)
+DOT_SAU = {
+    'x00018': ('khôi lỗi cự viên', 'khôi lỗi cự viên', 420),
+    'x00012': ('khôi lỗi thú', 'khôi lỗi thú (đại diện)', 777),
+    'x00036': ('Liệt Phong Thú', 'Liệt Phong Thú', 531),
+    'x00045': ('tử huyết khôi lỗi', 'tử huyết khôi lỗi', 1423),
+    'x00225': ('Tu La Thù', 'Tu La Thù', 2213),
+    'x00067': ('đồng giáp luyện thi', 'đồng giáp luyện thi', 743),
+    'x00071': ('thi lang', 'thi lang', 949),
+    'x00074': ('La Miên Thú', 'La Miên Thú', 1121),
+    'x00082': ('huyết khôi lỗi', 'huyết khôi lỗi', 1388),
+    'x00083': ('huyết giao', 'huyết giao', 1392),
+    'x00094': ('Già Luân Chiến Ma', 'Già Luân Chiến Ma', 1831),
+    'x00095': ('Vạn Tượng Ma Kỵ', 'Vạn Tượng Ma Kỵ', 1831),
+    'x00050': ('hỏa mãng', 'hỏa mãng', 467),
+    'x00109': ('Song thủ vụ', 'Song thủ vụ', 244),
+    'x00110': ('Ngân giáp giác mãng', 'Ngân giáp giác mãng', 171),
+    'x00111': ('Huyết Tuyến Giao', 'Huyết Tuyến Giao', 173),
+    'x00114': ('Bọ ngựa', 'Kim Bối Yêu Lang', 340),
+    'x00116': ('Yêu thi (Cực Âm)', 'Yêu thi (Cực Âm)', 401),
+    'x00118': ('Quỷ Dạ Xoa', 'Quỷ Dạ Xoa', 430),
+    'x00119': ('Thiết Hỏa Kiến', 'Thiết Hỏa Kiến', 449),
+    'x00120': ('Hàn Giao', 'Hàn Giao', 470),
+    'x00121': ('Ly Quy', 'Ly Quy', 469),
+    'x00122': ('Thanh Cức Điểu', 'Thanh Cức Điểu', 468),
+    'x00123': ('Lôi Bằng điểu', 'Lôi Bằng điểu', 531),
+    'x00124': ('Âm thú', 'Âm thú', 568),
+    'x00125': ('Hỏa Lân thú', 'Hỏa Lân thú', 565),
+    'x00128': ('Tam Sắc Phệ Kim Trùng', 'Tam Sắc Phệ Kim Trùng', 671),
+    'x00130': ('Hỏa Thiềm cổ thú', 'Hỏa Thiềm cổ thú', 784),
+    'x00131': ('Thiên Hổ Thú', 'Thiên Hổ Thú', 739),
+    'x00132': ('Khôi lỗi ác quỷ', 'Khôi lỗi ác quỷ', 770),
+    'x00133': ('thiên lý ly', 'thiên lý ly', 776),
+    'x00134': ('cự quy khôi lỗi', 'cự quy khôi lỗi', 816),
+    'x00135': ('Hạo Dương Điểu', 'Hạo Dương Điểu', 898),
+    'x00136': ('viên thứu', 'viên thứu', 851),
+    'x00137': ('Ô phượng', 'Ô phượng', 894),
+    'x00139': ('Âm Quỷ', 'Âm Quỷ', 945),
+    'x00141': ('Tuyết Hống thú', 'Tuyết Hống thú', 1043),
+    'x00142': ('Song vĩ nhân diện hạt', 'Song vĩ nhân diện hạt', 1062),
+    'x00149': ('Địa Giao', 'Địa Giao', 1217),
+    'x00150': ('Tham Linh', 'Tham Linh', 1218),
+    'x00152': ('Báo Cầm Thú', 'Báo Cầm Thú', 1222),
+    'x00155': ('cự lang', 'cự lang', 1227),
+    'x00156': ('Thượng Cổ Cự Nhân', 'Thượng Cổ Cự Nhân', 1245),
+    'x00157': ('Linh tộc', 'Linh tộc', 1242),
+    'x00158': ('Thiên Mục Cự Nhân', 'Thiên Mục Cự Nhân', 1297),
+    'x00159': ('Cự Tích Dịch', 'Cự Tích Dịch', 1298),
+    'x00160': ('quái điểu hai đầu', 'quái điểu hai đầu', 1297),
+    'x00163': ('mộc viên thú', 'mộc viên thú', 1312),
+    'x00167': ('Ảnh trùng thú', 'Ảnh trùng thú', 1327),
+    'x00168': ('Hắc Huyết Nghĩ', 'Hắc Huyết Nghĩ', 1329),
+    'x00169': ('Xương Nô', 'Xương Nô', 1336),
+    'x00173': ('Oán viên thú', 'Oán viên thú', 1378),
+    'x00174': ('cự linh hoa', 'cự linh hoa', 1377),
+    'x00175': ('băng sát yêu vương', 'băng sát yêu vương', 1385),
+    'x00176': ('Âm giáp huyền quỷ', 'Âm giáp huyền quỷ', 1414),
+    'x00177': ('La Hầu Thú', 'La Hầu Thú', 1448),
+    'x00178': ('Cửu Đầu Điểu', 'Cửu Đầu Điểu', 1466),
+    'x00179': ('cự giải', 'cự giải', 1472),
+    'x00180': ('Song đầu ưng', 'Song đầu ưng', 1496),
+    'x00186': ('ma phong', 'ma phong', 1587),
+    'x00187': ('Nhân diện thứu', 'Nhân diện thứu', 1555),
+    'x00189': ('Ma Yên Điểu', 'Ma Yên Điểu', 1559),
+    'x00191': ('Chân linh Kỳ lân', 'Chân linh Kỳ lân', 1573),
+    'x00193': ('Cự thử', 'Cự thử', 1578),
+    'x00196': ('ám thú', 'ám thú', 1616),
+    'x00197': ('Ngân sắc Tam nhãn ám thú', 'Ngân sắc Tam nhãn ám thú', 1663),
+    'x00198': ('Phi Hồng Ngư', 'Phi Hồng Ngư', 1664),
+    'x00199': ('Thạch Nguyên Quy', 'Thạch Nguyên Quy', 1688),
+    'x00201': ('Huyền Vũ (cự thú của Bá Hoàng)', 'Huyền Vũ', 1727),
+    'x00202': ('Bạch hạc', 'Bạch hạc', 1751),
+    'x00205': ('phi xà lam sắc', 'phi xà lam sắc', 1823),
+    'x00206': ('Thiên Quỷ', 'Thiên Quỷ', 1825),
+    'x00207': ('Tử Mẫu Chân Ma', 'Tử Mẫu Chân Ma', 1825),
+    'x00209': ('Thanh Đồng khôi lỗi', 'Thanh Đồng khôi lỗi', 1833),
+    'x00214': ('Điệp Vĩ Thú', 'Điệp Vĩ Thú', 1955),
+    'x00216': ('Hàn Thủy Tê', 'Hàn Thủy Tê', 2076),
+    'x00218': ('trùng vương (Phệ Kim Trùng sắp thành)', 'trùng vương (Phệ Kim Trùng)', 2036),
+    'x00220': ('Từ Quang Thú', 'Từ Quang Thú', 2125),
+    'x00222': ('đàn ong đỏ', 'đàn ong đỏ', 2095),
+    'x00223': ('minh trùng tự bạo', 'minh trùng tự bạo', 2153),
+    'x00224': ('Giao Long trắng', 'Giao Long trắng', 2242),
+    'x01253': ('cự quy (thú kéo xe Linh giới)', 'cự quy Linh giới', 1213),
+    'x01255': ('Thiên Ngoại Ma Đầu (kiếp số)', 'Thiên Ngoại Ma Đầu', 2112),
+}
+HINH |= {i: (ten, VE[ve], moc) for i, (ten, ve, moc) in DOT_SAU.items()}
 CO = 440
 HAO = (f'<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-{CO // 2 + 10}" y="-{CO + 10}" width="{CO + 20}" height="{CO + 60}" color-interpolation-filters="sRGB">'
        '<feMorphology in="SourceAlpha" operator="dilate" radius="7"/><feGaussianBlur stdDeviation="1" result="b"/>'

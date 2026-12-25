@@ -432,6 +432,13 @@ def linh_toc():
     gau = G.p('M-98,-18 C-74,-30 -76,-52 -64,-70 C-60,-46 -42,-44 -36,-28 C-22,-46 -16,-66 0,-86 C4,-60 24,-52 34,-30 C44,-44 56,-52 62,-72 C74,-48 78,-30 98,-18 C40,-2 -40,-2 -98,-18Z', '#FFC24A', 0)
     hoa = hoa + toc_lua + gau
     dung = lambda x, y, k, n: G.dat(x, y, k, '<ellipse rx="100" ry="14" fill="#808080" opacity=".28"/>' + n)
+    # khung nhân vật dùng nét không co giãn (đậm bết khi ảnh web thu nhỏ): đổi sang nét thường, giữ độ dày ở cỡ gốc
+    def net_thuong(n, k):
+        def doi(m):
+            t = m[0].replace(' vector-effect="non-scaling-stroke"', '')
+            return re.sub(r'stroke-width="([\d.]+)"', lambda w: f'stroke-width="{float(w[1]) / k:.1f}"', t)
+        return re.sub(r'<[^>]*vector-effect="non-scaling-stroke"[^>]*>', doi, n)
+    kim, hoa, thuy = net_thuong(kim, .52), net_thuong(hoa, .52), net_thuong(thuy, .62)
     return dung(-106, -14, .52, kim) + dung(106, -14, .52, hoa) + dung(0, 6, .62, thuy)
 
 
