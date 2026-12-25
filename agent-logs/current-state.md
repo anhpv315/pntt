@@ -4,13 +4,20 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Vẽ lại đợt 2 linh thú theo skill pntt-linh-thu (lô 1–4 xong), lô 5 chờ khung dáng người
+task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 1–4 vẽ lại, soi từng con, đã push (4476619, 3400c7c, e8df0e5, 9eeb8c2); chờ user duyệt
-next: User duyệt dot2-1..4.png; chốt G-132 rồi vẽ lại lô 5 (khôi lỗi, quỷ thi, dáng người)
-blocker: G-132 (khung dáng người), G-134 (Hàn Thủy Tê tê giác hay bò biển)
+stopped_at: Lô 2-1, 2-2 đã duyệt (25 con); lô 2-3 đã soi trước, chưa sửa con nào
+next: Lô 2-3: sửa Giao Long trắng, Ly Quy, Thạch Nguyên Quy, Huyền Vũ, phi xà lam sắc (chờ user đồng ý), rồi duyệt 2-4; lô 5 chờ G-132
+blocker: G-132 (khung dáng người) chỉ chặn lô 5
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-25 — Duyệt từng con linh thú đợt 2
+- Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)
+- Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
+- Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
+- Lô 2-3 cần hỏi user: ba con giao cùng khung chỉ khác màu; cự quy Linh giới không có mô tả, có thể bỏ
+- Lô 5 vẽ lại sau G-132; thi lang dùng form lang(). Chưa xuất web (G-133)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
 - 48 con ghép đúng logic hình thể: bộ phận mọc từ thân, hoa văn cắt theo đường bao, vật cầm trong tay, không chi tiết lơ lửng

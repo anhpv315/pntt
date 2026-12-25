@@ -281,7 +281,8 @@ def ca(m):
 
 
 R = t.D / 'mau-user' / 'khung-roi'
-CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+import shutil
+CHROME = shutil.which('google-chrome') or '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 
 
 def tinh(ma):

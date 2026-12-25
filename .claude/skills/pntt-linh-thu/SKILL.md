@@ -19,6 +19,49 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Mắt/chi tiết thêm vào đầu: chèn ở cuối nhóm đầu, không chèn trước mõm (mắt khung vẽ sau mõm sẽ đè mất).
 - Số chương ở phiếu là read_order, file `data/chapters/NNNN.txt` là seq: tìm file bằng `grep -l "<tên>" data/chapters/*.txt`.
 
+## Kinh nghiệm từ góp ý duyệt đợt 2 (user, 2026-12-25; lô 2-1 và 2-2 đã duyệt)
+Đọc hết mục này trước khi vẽ hoặc sửa. Đặc tả và trạng thái duyệt từng con: `duyet-dot2.md`.
+
+### Mẫu đã chốt, dùng lại hàm trong `dot2.py`, không vẽ lại từ đầu
+| Nhóm | Hàm | Nét bắt buộc |
+|---|---|---|
+| Lân | `lan()` (`co_lua=False` là dạng chuẩn) | 2 sừng, 2 răng nhô, ngực sáng có ngấn cong, lông mày, 2 tai nhỏ vểnh ngang, bờm và râu. Bờm khác màu ở má thì mặt trơn, không gai lông. Chân sau khuất tách ra một khoảng nhỏ. Chỉ con hệ hỏa mới có lửa, và khi đó bờm, đuôi, từng chân nhìn thấy đều có lửa; lửa chân nhỏ, chĩa ra ngoài |
+| Lang, sói, khuyển | `lang()` | Mõm dài, đầu và cằm gọn, lông gai theo viền mặt xuống cằm, nửa dưới mặt và chóp đuôi cùng màu yếm, mõm không viền, dải sống mũi hẹp không dính mắt |
+| Ưng | `dau_ung()` | Mày lá dày xếch, nối gốc mỏ, đè phần trên của mắt; mỏ trên vàng có lỗ mũi, nửa dưới đen; cằm thuôn trơn; mỗi bên ba chóp lông ngang đuôi mày, hất lên |
+| Vuốt sắc của chim | `vuot_liem(màu)` | Song thủ vụ đen, Song đầu ưng bạc kim |
+| Mặt người trên thân thú | `nhan_dien()` | Lấy khung mặt của bộ nhân vật (`design/k6-nhan-vat/ve_nhan_vat.py`, hàm `head`, kiểu mắt trong `mat_rieng`): cằm tròn, mắt người có mí. Không tự vẽ cằm nhọn, không dùng mắt tròn của thú |
+| Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
+
+**Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
+
+### Màu
+- Hệ độc: lông tối (đen, xám), xanh lá hơi neon, mắt dáng mắt rắn.
+- Khổng tước, chim đỏ: đỏ hơi cam nhẹ (bảng màu ở `hao_duong()`).
+- Lông đen: để xám đen (như `ma_yen()`), nếu không nét viền và nét cánh chìm mất. Giáp cùng tông với lông thì tách sắc: lông trắng tinh, giáp trắng bạc.
+- Đổi màu mỏ khung 06/07 (`#E2A448`) sẽ đổi luôn chân; tách riêng khi truyện chỉ tả mỏ.
+
+### Hình
+- Lông má, tai, cánh thêm, đuôi: LIỀN với cơ thể. Lông má là một phần của đường viền mặt, không vẽ mảng rời. Tai có gốc khuất sau lông. Không tự bỏ tai.
+- Nhiều mắt: tất cả nằm gọn trong mặt, tính cả mắt chính, nhỏ dần lên trên; hai cặp mắt sát nhau thì bỏ lông mày kẹt ở giữa.
+- Thứ tự lớp: sừng trên cùng, nét mặt không đè lên sừng.
+- Hai nét hoặc hai mảng không chồng lên nhau: mảng màu ở chót cánh phải nằm dưới nét lông, mép cong song song với nét.
+- Chi tiết lặp (tia, lông, đầu) phải thoáng: không dày dít, không chồng chéo, không xếp hàng đều, không sát mép. Đầu nhọn vẽ bằng mảng thon, không dùng nét đầu tròn.
+- Vật ngậm phải thấy rõ đang bị kẹp: một nửa mỏ trước vật, một nửa sau, vật nằm ngoài cổ.
+- Tay, vũ khí, giáp phải đọc ra ngay là gì khi nhìn bảng thu nhỏ. Yên cưỡi: chữ U rộng bám viền lưng, bị che một phần cũng được.
+- Con truyện tả to thì tăng cỡ nhẹ (bảng `TO`).
+
+### Trước khi đưa user xem
+- Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
+- Từ Hán Việt phải hiểu đúng: "lợi trảo" là móng sắc, "chỉ sáo" là bao móng, "hỏa hồng" là đỏ lửa.
+- Không thêm lửa, quang, chi tiết hệ khi truyện không tả con đó.
+- Mở ảnh phóng to VÀ bảng nhỏ. Sửa một chỗ xong nhìn lại cả con: cằm có bị bè, hai đầu có chạm nhau, bộ phận khác có đổi màu theo không.
+
+### Khi user góp ý
+- Chỉ sửa đúng chỗ được nói; phần user bảo "giữ nguyên" thì trả đúng đường nét cũ, không vẽ gần giống.
+- "1 chút", "nhẹ" là đổi ít nhưng nhìn ra được. Lông, tia, lửa: hỏi mình ngay về hướng (hất lên hay xuống, ra ngoài hay vào trong), cỡ, độ cao, vì user thường phải sửa mấy điểm này.
+- User gửi ảnh mẫu: phóng to ảnh, liệt kê nét đặc trưng rồi mới vẽ; giữ màu theo truyện.
+- Được chốt thì tách thành hàm dùng lại, ghi `duyet-dot2.md`, bảng mẫu ở trên và memory. "Để tạm" thì ghi rõ là tạm.
+
 ## Quy trình
 
 ### 1. Tra chương gốc
@@ -73,13 +116,14 @@ Mỗi con một dòng:
 ```
 python3 -B design/k7-linh-thu/dot2.py <lô>          # bảng dot2-<lô>.png
 ```
-Trong file vẽ gọi `ghep.soi(<scratchpad>/soi, LO['<lô>'])` để chụp riêng từng con gấp đôi, rồi mở TỪNG ảnh bằng Read. Không báo xong khi mới nhìn bảng thu nhỏ. Với mỗi con kiểm:
+Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <lô> [số thứ tự...]` (chạy trong `design/k7-linh-thu`), rồi mở TỪNG ảnh bằng Read. Không báo xong khi mới nhìn bảng thu nhỏ. Với mỗi con kiểm:
 - [ ] Đọc lại phiếu: đủ mọi chi tiết truyện tả (số đầu, đuôi, cánh, màu, vật cầm)?
 - [ ] Mỗi bộ phận thêm có chỗ nối với thân? Che chỗ nối mà vẫn thấy khe hoặc viền thừa?
 - [ ] Không có gì lơ lửng cách thân (lửa, bọt, mắt, tia, khói)?
 - [ ] Hoa văn không tràn ra ngoài đường bao, không đè mắt, mặt?
 - [ ] Vật cầm nằm trong tay?
 - [ ] Màu khung cũ không sót (tay, bụng, chân stroke)?
+- [ ] Đúng mẫu đã chốt nếu là lân, lang, ưng, mặt người? Không nét, mảng nào chồng lên nhau?
 - [ ] Che tên vẫn đoán được loài; đặt cạnh con cùng khung không lẫn?
 - [ ] Tự hỏi: con vật thật/đúng truyện có vậy không?
 
