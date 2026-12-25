@@ -702,13 +702,13 @@ def huyet_tuyen():
     return G.dat(-17, 0, .92, aura_khoi(s, cum, dai) + s)          # user 2026-12-25: aura khói đỏ mờ
 
 
-def han_khi(tinh_the=True):
+def han_khi():
     """Hàn khí phà ra trước miệng: luồng hơi trắng sương mờ (user: mờ thôi, không xanh nước biển), hẹp ở miệng, nở dần sang trái xuống dưới; trong luồng có vài tinh thể băng."""
     hoi = ((-4, -203, 6), (-18, -198, 9), (-36, -191, 13), (-58, -184, 17), (-84, -177, 22), (-114, -172, 26), (-146, -170, 24), (-128, -194, 19), (-100, -154, 18), (-134, -148, 18), (-166, -154, 15), (-168, -182, 14))
     ve = lambda k, m: ''.join(G.e(x, y, r * k, r * k, m, 0) for x, y, r in hoi)
     nh = lambda i, d, o, nd: f'<filter id="{i}" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="{d}"/></filter><g opacity="{o}" filter="url(#{i})">{nd}</g>'
     xoay = n_('M-30 -193C-56 -190 -72 -196 -92 -188M-62 -174C-90 -160 -112 -178 -140 -166C-156 -158 -148 -144 -138 -150', 2.6, '#B7C6CE')
-    return nh('hk1', 7, .5, ve(1.12, '#C3D0D6')) + nh('hk2', 6, .75, ve(.8, '#FFFFFF')) + xoay + ''.join(sao4(x, y, r, '#A9BBC5') for x, y, r in ((-110, -192, 6), (-156, -172, 7), (-118, -146, 5)) if tinh_the)
+    return nh('hk1', 7, .5, ve(1.12, '#C3D0D6')) + nh('hk2', 6, .75, ve(.8, '#FFFFFF')) + xoay + ''.join(sao4(x, y, r, '#A9BBC5') for x, y, r in ((-110, -192, 6), (-156, -172, 7), (-118, -146, 5)))
 
 
 def han_giao():
@@ -721,17 +721,12 @@ def dia_giao():
     return giao_('#5E4424', MUC='#9A7A4A', MUC2='#6E5230', MUC3='#463018', BUNG='#E6D0A0', VAN='#B8985E', BOM='#6E5230', LUC='#F0A92B')
 
 
-def canh_bang():
-    """Đôi cánh băng trong: dáng cánh lông vũ của khung 06 (user đã duyệt ở lô chim), đổi sang màu băng, điểm vài sao băng; xoay nhẹ lên cho thoáng đuôi."""
-    ngoai = re.search(r'd="(M30,-140 C50,-200[^"]*)"', G.doc('06'))[1]
-    trong = re.search(r'd="(M30,-140 C50,-184[^"]*)"', G.doc('06'))[1]
-    # bỏ chóp lông dưới cùng (thò ra lẻ loi sau khoanh rắn), kéo gốc cánh vào sâu dưới cổ
-    ngoai = ngoai.replace('C90,-78 97,-76 104,-77 C86,-60 54,-62 34,-84Z', 'C60,-80 30,-84 -6,-90 L-6,-140Z')
-    trong = trong.replace('C90,-108 58,-100 34,-108Z', 'C90,-108 58,-100 -6,-106 L-6,-140Z')
-    c = p(ngoai, '#B5DFF1', 3) + n_('M124,-206 C130,-214 137,-224 141,-234 M116,-166 C130,-170 142,-178 150,-187 M104,-126 C120,-128 134,-134 143,-143', 2.6, '#7DBEDB')
-    c += p(trong, '#E3F5FC', 3) + n_('M52,-146 C68,-166 90,-172 104,-186 M60,-128 C76,-138 90,-142 100,-150', 2.6, '#A9D8EC') + ''.join(sao4(x, y, r) for x, y, r in ((134, -184, 8), (84, -156, 7)))
-    c = dat(30, -146, 1.24, dat(-30, 140, 1, c), -18)
-    return '<g opacity=".92">' + c + G.lat(dat(-46, 6, 1.08, c, 5)) + '</g>'
+def canh_ret(goc=-40, k=1.42):
+    """Đôi cánh trong của khung 23 rết (user chọn 2026-12-25): phiến thon dài có vân, mỗi bên một cánh lớn mọc từ lưng. Cổ rắn lệch phải nên gốc cánh trái dời vào khuất sau cổ."""
+    s = G.doc('23')
+    phien, van = (re.search(r'd="(' + m + '[^"]*)"', s)[1] for m in ('M0,0 C37.5,-33', 'M8,-1 C60.0'))
+    c = G.p(phien, '#FBFDFF', 4 / k) + n_(van, 2, '#A9CFE0')
+    return dat(40, -146, k, c, goc) + G.lat(dat(-12, -140, k * 1.16, c, goc + 5))
 
 
 def phi_xa():
@@ -739,7 +734,7 @@ def phi_xa():
     s = thoi(ran('#3E7ED0', '#CFE6FA', '#2C5FA8', '#F2F8FF', v='#234E92'), '#234E92', lambda x, y: '')
     s += ''.join(sao4(x, y, r, '#E2F6FF') for x, y, r in ((-70, -86, 9), (4, -77, 11), (74, -88, 8), (-112, -30, 11), (-34, -33, 8), (46, -24, 11), (112, -36, 8), (184, -76, 8)))
     s += ''.join(e(x, y, r, r, '#A9DCF7', 0) for x, y, r in ((-36, -74, 3), (40, -88, 3), (-78, -18, 3), (8, -14, 3), (82, -40, 3.4), (-128, -52, 2.6), (170, -44, 3)))
-    return canh_bang() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi(False)), -9)
+    return canh_ret() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -5)
 
 
 def giao_long_trang():

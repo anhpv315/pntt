@@ -50,7 +50,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Tay, vũ khí, giáp phải đọc ra ngay là gì khi nhìn bảng thu nhỏ. Yên cưỡi: chữ U rộng bám viền lưng, bị che một phần cũng được.
 - Con truyện tả to thì tăng cỡ nhẹ (bảng `TO`).
 - "Óng ánh, lấp lánh": thân giữ một màu phẳng, điểm sao bốn cạnh nhỏ và thưa (`sao4()`, khoảng 8–9 sao), không chuyển sắc, không phủ kín (góp ý giác mãng, phi xà).
-- Cánh thêm cho con không phải chim: dùng dáng cánh khung 06 đổi màu (`canh_bang()`), không tự chế phiến nhọn xòe quạt.
+- Cánh thêm cho rắn (phi xà): user chọn cánh trong của khung 23 rết (`canh_ret()`), không dùng cánh lông vũ, không tự chế phiến nhọn xòe quạt.
 - Hơi lạnh, khói: mờ, màu tự nhiên (trắng sương), không xanh nước biển (`han_khi()`, `aura_khoi()`). Hoa văn tròn không vẽ có nan, trông như bánh xe.
 
 ### Trước khi đưa user xem
