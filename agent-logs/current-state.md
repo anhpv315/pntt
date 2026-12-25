@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Linh thú: lọc đợt 4 (G-143) trước khi vẽ
+task: Linh thú đợt 4: đã lọc, chờ deploy rồi vẽ 757 con
 state: PAUSED
-stopped_at: Lọc đợt 4 xong: vẽ 738, ẩn 244, phân vân 17 (loc4/ket-qua.md); chưa ghi curate.json
-next: User chốt 17 mục phân vân + duyệt danh sách ẩn -> ghi hidden vào curate.json, chạy b16 hidden
-blocker: Chờ user: khôi lỗi hình người có vẽ không; 5 mục phân vân khác
+stopped_at: Đã ẩn 241 mục đợt 4 trong curate.json + DB tại máy (tổng hidden 398); loc-dot4.md còn 758 mục (757 chưa vẽ)
+next: Deploy DB khi user cho phép; vẽ đợt 4 theo lô bằng skill pntt-linh-thu, dùng cột hinh trong loc4/kq-*.json
+blocker: Chờ user cho deploy
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-25 — Lọc đợt 4 linh thú (G-143)
+- design/k7-linh-thu/loc4_goi.py: đóng gói (dò đoạn trích theo cụm hai chữ khi tên do máy đặt), --gop áp sua-tay.json -> loc4/ket-qua.md
+- 25 worker Sonnet; lượt đầu sơ sài (không mở chương, lý do chung) đã bỏ, chạy lại với prompt chặt hơn (loc4/prompt.md)
+- Kết quả: vẽ 758, ẩn 241; user chốt khôi lỗi hình người vẽ, nhân vật có hình thì ẩn
+- Cột hinh trong kq-*.json là nét tả hình rút từ đoạn trích, dùng khi vẽ đợt 4
 
 ### ✅ 2026-12-25 — Mặc Giao thân trắng và deploy (phương án A)
 - dot2.mac_giao_trang() theo chương 203; x00014.svg; G-129 đóng sau deploy
