@@ -303,9 +303,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu
 - **Bối cảnh:** Linh giới, seq 1727, thú cưỡi của Bá Hoàng, dòng sau của Tham Linh
 - **Truyện tả:** Như mảnh lục địa đen khô hạn đầy rãnh sâu, thành đen trên lưng; đầu dữ tợn, mười mấy sừng cong nhọn; cổ phủ kín vảy đen
-- **Vẽ và lý do:** Mai màu đất khô sẫm, khe nứt gấp khúc đan xen (`nut()`, `NUT_MAI`); da xám đen có nét vảy ở trán, má, chân; 12 sừng cong trên đỉnh đầu (8 dài phía sau, 4 ngắn phía trước); thành đen cùng kiểu, cỡ và vị trí với Tham Linh
+- **Vẽ và lý do:** Mai nâu xám tối, khe nứt gấp khúc đan xen (`nut()`, `NUT_MAI`); da xám đen có nét vảy ở trán, má, chân; 12 sừng cong trên đỉnh đầu (8 dài phía sau, 4 ngắn phía trước); thành đen cùng kiểu, cỡ và vị trí với Tham Linh
 - **Cần soi:** Truyện gọi mảng lưng là "hắc sắc đại địa" (seq 1727:62); màu đất sẫm theo ý user để tách mai khỏi da vảy đen
-- **Duyệt:** User góp ý 2026-12-25: cổ vảy đen không hiện ra ở tư thế này; trên lưng phải có rãnh, vết nứt; da vảy đen nhưng mai chưa chắc đen; tòa thành vẽ lại giống Tham Linh; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: cổ vảy đen không hiện ra ở tư thế này; trên lưng phải có rãnh, vết nứt; da vảy đen nhưng mai chưa chắc đen; tòa thành vẽ lại giống Tham Linh; rồi: mai không quá sáng, nâu xám tối một chút; đã sửa, chờ xem lại
 
 ### 3-12. cự quy Linh giới
 - **Tộc · hệ:** Chưa có mục trong DB

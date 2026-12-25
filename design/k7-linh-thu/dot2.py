@@ -992,7 +992,7 @@ def thach_nguyen():
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
-def nut(diem, w=5, f='#231B17'):
+def nut(diem, w=5, f='#1B1613'):
     """Khe nứt gấp khúc: mảng thon, rộng nhất ở giữa, nhọn hai đầu."""
     n, tr, ph = len(diem) - 1, [], []
     for i, (x, y) in enumerate(diem):
@@ -1012,8 +1012,8 @@ NUT_MAI = (((-111, -100), (-99, -108), (-92, -101), (-81, -111), (-70, -105)), (
 
 def huyen_vu():
     """1727:62-68, 136: mảng lưng như đại địa sẫm màu khô hạn dị thường, vô số lỗ hổng thành rãnh rất sâu đan xen; toà thành đen ở giữa; đầu dữ tợn mọc mười mấy sừng cong nhọn, cổ có vảy đen.
-    User 2026-12-25: tư thế này không thấy cổ nên không vẽ; mai không đen mà màu đất khô nứt nẻ; da vảy đen; thành như Tham Linh. 12 sừng: hàng sau 8 chiếc dài, hàng trước 4 chiếc ngắn."""
-    s = rua_({'#8DAF8C': '#434B57', '#7C9A78': '#957F69', '#587A5E': '#7C6754', '#D9E6C6': '#B09A81', '#E3B23C': '#E8C040'})
+    User 2026-12-25: tư thế này không thấy cổ nên không vẽ; mai không đen mà nâu xám tối, khô nứt nẻ; da vảy đen; thành như Tham Linh. 12 sừng: hàng sau 8 chiếc dài, hàng trước 4 chiếc ngắn."""
+    s = rua_({'#8DAF8C': '#434B57', '#7C9A78': '#6E645B', '#587A5E': '#5A514A', '#D9E6C6': '#857A6F', '#E3B23C': '#E8C040'})
     vay_ = lambda ds: ''.join(G.n_(f'M{x - 4.5},{y} Q{x},{y + 6} {x + 4.5},{y}', 2, '#76818F') for x, y in ds)
     s = cat2(s, CHAN_RUA, 'vay-chan', vay_((x + 5.5 * (k % 2), y) for k, y in enumerate((-40, -32, -24, -16)) for x in (56, 67, 78, 89, 100)))
     mai = G.duong(s, MAI)
