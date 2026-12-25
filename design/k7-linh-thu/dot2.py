@@ -956,21 +956,21 @@ def tham_linh():
     return T(G.truoc(s, VIEN_MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=-2.4, chan=-165, rong=1.1)))          # user 2026-12-25: thành nhỏ, đứng trước mai, tường cao 1,4 lần bản thap=16
 
 
-def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4'):
-    """Xúc tu kiểu vòi bạch tuộc: gốc to thon dần, đầu cuộn, giác mút ở mặt trong. r = hướng mọc (độ), cong_ = chiều cuộn (+1 phải, -1 trái)."""
+def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4', tron=False):
+    """Xúc tu kiểu vòi bạch tuộc: gốc to thon dần, đầu cuộn, giác mút ở mặt trong. r = hướng mọc (độ), cong_ = chiều cuộn (+1 phải, -1 trái). tron: gốc loe nhẹ và bo tròn, cho vòi mọc lộ gốc trên mặt mai."""
     P, a, q = [(0, 0)], 0, 26
     for i in range(q):
         u = i / q
         a += cong_ * (-.055 if u < .35 else .02 + .42 * max(0, u - .45))
         P.append((P[-1][0] + dai / q * math.sin(a), P[-1][1] - dai / q * math.cos(a)))
-    R_ = [w * (1 - i / q) ** .8 + 1.4 for i in range(q + 1)]
+    R_ = [w * (1 - i / q) ** .8 + 1.4 + (1.8 * max(0, 1 - i / 5) ** 2 if tron else 0) for i in range(q + 1)]
     N = []
     for i in range(q + 1):
         A, C = P[max(0, i - 1)], P[min(q, i + 1)]
         d = math.hypot(C[0] - A[0], C[1] - A[1])
         N.append((-(C[1] - A[1]) / d, (C[0] - A[0]) / d))
     ben = lambda k: [(P[i][0] + k * N[i][0] * R_[i], P[i][1] + k * N[i][1] * R_[i]) for i in range(q + 1)]
-    d = 'M' + 'L'.join(f'{a_:.1f},{b_:.1f} ' for a_, b_ in ben(1) + ben(-1)[::-1]) + 'Z'
+    d = 'M' + 'L'.join(f'{a_:.1f},{b_:.1f} ' for a_, b_ in ben(1) + ben(-1)[::-1]) + ('A{0:.1f},{1:.1f} 0 0 0 {2:.1f},{3:.1f}Z'.format(R_[0], R_[0], *ben(1)[0]) if tron else 'Z')
     s = G.p(d, f, 3.2) + ''.join(G.e(P[i][0] + cong_ * N[i][0] * R_[i] * .35, P[i][1] + cong_ * N[i][1] * R_[i] * .35, R_[i] * .36, R_[i] * .36, g, 0) for i in range(5, 20, 3))
     return G.dat(x, y, 1, s, r)
 
@@ -982,8 +982,14 @@ def thach_nguyen():
     vay_ = 'M46,-50 C86,-62 134,-44 158,-8 C162,2 150,6 138,2 C112,-8 86,-10 62,-8 C54,-20 50,-30 46,-50Z'
     s = s.replace(G.duong(s, CHAN_RUA), vay_)
     s = cat2(s, 'M46,-50 C86', 'vay-boi', ''.join(G.e(x, y, a, b_, '#34687A', 0) for x, y, a, b_ in ((96, -26, 9, 6), (118, -18, 8, 5), (136, -8, 6, 4), (80, -20, 6, 4))))
-    xt = ''.join(voi(*tren_mai(g), d, c) for g, d, c in ((-88, 74, -1), (88, 74, 1), (-52, 92, -1), (52, 92, 1), (-18, 104, -1), (18, 104, 1), (-70, 90, -1), (70, 90, 1), (-35, 122, -1), (35, 122, 1), (0, 134, 1)))
-    return T(G.truoc(s, '<path d="' + MAI, xt))
+    # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn
+    sau = ''.join(voi(*tren_mai(g), d, c) for g, d, c in ((-70, 90, -1), (70, 90, 1), (-39, 122, -1), (39, 122, 1), (0, 134, 1)))
+    def truoc(g, d, c, lui):
+        x, y, r = tren_mai(g)
+        return voi(x * lui, -60 + (y + 60) * lui, r, d, c, tron=True)
+    tr = ''.join(truoc(*q) for q in ((-82, 88, -1, .88), (82, 88, 1, .88), (-52, 106, -1, .82), (52, 106, 1, .82), (-25, 116, -1, .8), (25, 116, 1, .8)))
+    s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
+    return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
 def huyen_vu():
@@ -1430,7 +1436,7 @@ LO = {'5': [('thi lang', thi_lang), ('khôi lỗi cự viên', khoi_loi_vien), (
 
 # Cỡ: con truyện tả to hơn bình thường thì tăng nhẹ (user chốt 2026-12-25); 1.08 = to, 1.13 = khổng lồ (trăm trượng, mang thành...)
 TO = {**dict.fromkeys(('Hỏa Lân thú', 'cự lang', 'ám thú', 'Hàn Thủy Tê', 'mộc viên thú', 'Song thủ vụ', 'viên thứu', 'Song đầu ưng', 'Bọ ngựa', 'cự quy Linh giới', 'cự linh hoa'), 1.08),
-      **dict.fromkeys(('Từ Quang Thú', 'quái điểu hai đầu', 'Tham Linh', 'Thạch Nguyên Quy', 'Huyền Vũ', 'cự giải'), 1.13), 'Cự Tích Dịch': 1.16, **dict.fromkeys(('thi lang', 'Thiên Quỷ', 'Cự thử'), 1.06), 'Thượng Cổ Cự Nhân': 1.13, 'Ngân giáp giác mãng': 1.03}
+      **dict.fromkeys(('Từ Quang Thú', 'quái điểu hai đầu', 'Tham Linh', 'Huyền Vũ', 'cự giải'), 1.13), 'Thạch Nguyên Quy': 1.07, 'Cự Tích Dịch': 1.16, **dict.fromkeys(('thi lang', 'Thiên Quỷ', 'Cự thử'), 1.06), 'Thượng Cổ Cự Nhân': 1.13, 'Ngân giáp giác mãng': 1.03}
 
 
 def phong(f, k):
