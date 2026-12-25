@@ -823,6 +823,9 @@ def giao_long_trang():
     """2242:105: giao long màu trắng dài đến mấy chục trượng. Khung rồng bay, bỏ mây; bờm, bụng cùng tông trắng bạc."""
     s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', G.doc('11'))
     s = rau_rong(vuot_giao(s, '#93A1B5'))
+    duoi = 'M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-274 178-282Z'      # chùm lông đuôi thêm một gai gợn (user 2026-12-25)
+    assert s.count(duoi) == 1
+    s = s.replace(duoi, 'M178-282C156-300 160-330 190-348C188-330 212-322 207-303C212-303 217-305 221-311C221-296 214-285 201-279C192-274 182-277 178-282Z')
     return T(G.to(s, {'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0', '#F0C24A': '#F0C24A'}))
 
 
