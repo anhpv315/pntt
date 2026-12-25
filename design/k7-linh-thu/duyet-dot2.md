@@ -264,7 +264,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; miệng phun từng đoàn lam sắc hàn khí (seq 1815:413, 1816:41)
 - **Vẽ và lý do:** Theo góp ý user: thân lam một màu, điểm sao và chấm lấp lánh thưa; đôi cánh trong của khung 23 rết, mỗi bên một cánh lớn, bản rộng hơn khung khoảng 1,3 lần (`canh_ret()`); phun hàn khí cùng kiểu Hàn Giao
 - **Cần soi:** Truyện ghi hàn khí màu lam; vẽ trắng sương theo ý user ở Hàn Giao
-- **Duyệt:** User góp ý 2026-12-25: thân màu đơn giản điểm lấp lánh; cánh dùng cánh rết (bỏ cánh phiến băng nhọn và cánh lông vũ); đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: thân màu đơn giản điểm lấp lánh; cánh dùng cánh rết (bỏ cánh phiến băng nhọn và cánh lông vũ); cánh hạ thấp xuống một chút; đã sửa, chờ xem lại
 
 ### 3-7. Giao Long trắng
 - **Tộc · hệ:** Không xếp tộc · không nêu
@@ -279,9 +279,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Nhân giới, seq 465–470, linh thú của Thiên Duyên Tử
 - **Truyện tả:** Rùa lớn trong suốt kỳ dị, đôi mắt nhỏ xanh biếc, phun hàn khí
-- **Vẽ và lý do:** Mai trong suốt nhìn thấy thân bên trong, vệt sáng trên mai, mắt xanh biếc thu nhỏ
+- **Vẽ và lý do:** Mai trong suốt nhìn thấy thân bên trong, vệt sáng trên mai, mắt xanh biếc thu nhỏ; hàn khí trắng mờ phà ra từ miệng (`han_khi()`)
 - **Cần soi:** Độ trong suốt
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: bổ sung thở ra hàn khí giống Hàn Giao; đã sửa, chờ xem lại
 
 ### 3-9. Tham Linh
 - **Tộc · hệ:** Chân linh · không nêu

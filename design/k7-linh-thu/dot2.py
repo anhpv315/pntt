@@ -727,7 +727,7 @@ def canh_ret(goc=-40, k=1.42, rong=1.28):
     phien, van = (re.search(r'd="(' + m + '[^"]*)"', s)[1] for m in ('M0,0 C37.5,-33', 'M8,-1 C60.0'))
     phien, van = (re.sub(r'(-?[\d.]+),(-?[\d.]+)', lambda m: f'{m[1]},{float(m[2]) * rong:.1f}', d) for d in (phien, van))      # bản cánh rộng hơn khung rết một chút (user 2026-12-25)
     c = G.p(phien, '#FBFDFF', 4 / k) + n_(van, 2, '#A9CFE0')
-    return dat(30, -148, k * 1.04, c, goc) + G.lat(dat(-12, -140, k * 1.16, c, goc + 5))
+    return dat(30, -130, k * 1.04, c, goc) + G.lat(dat(-12, -122, k * 1.16, c, goc + 5))          # hạ 18 (user 2026-12-25)
 
 
 def phi_xa():
@@ -936,7 +936,7 @@ def ly_quy():
     s = G.truoc(s, '<path d="' + MAI, trong)
     s = G.truoc(s, VIEN_MAI, G.n_('M-94,-96 C-90,-134 -68,-164 -40,-178', 6, '#FFFFFF'))
     s = s.replace('rx="11" ry="13"', 'rx="7.6" ry="8.6"').replace('rx="2.6" ry="10"', 'rx="2.2" ry="6.4"').replace('<ellipse cx="25.6" cy="-9" rx="3" ry="3.8"', '<ellipse cx="27" cy="-7.4" rx="2.2" ry="2.6"')
-    return T(s)
+    return T(s + dat(-10, -35, 1.1, dat(4, 203, 1, han_khi()), 25))          # user 2026-12-25: hàn khí như Hàn Giao
 
 
 def tham_linh():
