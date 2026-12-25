@@ -6,8 +6,8 @@ updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: sửa trùng vương, Kim Đồng, rồng
 state: PAUSED
-stopped_at: Đã ẩn 7 động vật thường khỏi mục linh thú (DB tại máy, chưa deploy); đợt 4 còn 999 con
-next: User chọn màu Mặc Giao (G-129); chốt cách vẽ đợt 4
+stopped_at: Đã cân cỡ hình linh thú trong ô (CO_WEB) và ẩn 7 động vật thường; tại máy, chưa deploy
+next: User xem so-co-web.png rồi deploy; lọc hình thái phép đợt 4 (G-143); màu Mặc Giao (G-129)
 blocker: Chờ user: git push; màu Mặc Giao (G-129); cách vẽ đợt 4
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->

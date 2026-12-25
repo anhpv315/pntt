@@ -4,7 +4,7 @@
 
 HINH: id thực thể -> (tên trong DB, hàm vẽ, mốc). Mốc = read_order đầu tiên truyện tả đúng dáng trong hình (chống lộ truyện);
 đọc chương gốc để đặt mốc, đừng chỉ dựa vào câu tả đầu tiên. Dừng lỗi nếu id không có, đã gộp, đổi tên, hoặc mốc sớm hơn lần xuất hiện đầu.
-Khung nhìn vuông 440, đặt giữa theo phần nhìn thấy của hình (đo bằng một lần chụp, cần Google Chrome và Pillow).
+Khung nhìn vuông 440 (CO_WEB chỉnh cỡ từng con), đặt giữa theo phần nhìn thấy của hình (đo bằng một lần chụp, cần Google Chrome và Pillow).
 """
 import json
 import re
@@ -169,6 +169,37 @@ HAO = (f'<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-{CO // 2 + 10}"
        '<feMerge><feMergeNode in="h"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>')
 
 
+# Cỡ hiện trên web (user 2026-12-25: ô nào cũng cân nhau, giao đỡ to, long đỡ bé). 1 = cỡ vẽ; phóng to tự dừng khi chạm mép khung.
+# Đặt theo diện tích thân thật trong ô; con không có tên ở đây giữ cỡ vẽ.
+CO_WEB = {i: k for k, ds in {
+    0.79: 'x00097',
+    0.84: 'x00014 x00120 x00149',
+    0.83: 'x00107',
+    0.86: 'x00010 x00217',
+    0.87: 'x00008 x00057 x00063 x00205',
+    0.88: 'x00004 x00007 x00015 x00044 x00224',
+    0.89: 'x00006 x00073',
+    0.9: 'x00011 x00041 x00043 x00083 x00111',
+    0.91: 'x00025 x00065 x00125',
+    0.93: 'x00001 x00042 x00174 x00206',
+    0.94: 'x00016 x00032 x00157',
+    0.95: 'x00062 x00102 x00199',
+    0.96: 'x00036 x00078',
+    0.97: 'x00110 x00136 x00160',
+    1.03: 'x00209',
+    1.04: 'x00132',
+    1.06: 'x00067 x00121',
+    1.08: 'x00116 x00176',
+    1.11: 'x00159 x00202 x00207',
+    1.12: 'x00139',
+    1.14: 'x00133 x00187',
+    1.15: 'x00030',
+    1.2: 'x00023 x00104',
+    1.36: 'x00122',
+    1.47: 'x00189',
+}.items() for i in ds.split()}
+
+
 def ruot(s):
     """Bóng dưới chân để ngoài viền sáng."""
     bong, than = re.match(r'(<ellipse[^>]*/>|<g[^>]*><ellipse[^>]*/></g>)?(.*)', s, re.S).groups()
@@ -176,7 +207,7 @@ def ruot(s):
 
 
 def do(ds):
-    """{id: (tâm x, tâm y)} của phần nhìn thấy, đo từ một ảnh chụp chung."""
+    """{id: (tâm x, tâm y, cạnh dài)} của phần nhìn thấy, đo từ một ảnh chụp chung."""
     M = 600                                             # ô đo rộng hơn khung để biết hình có tràn không
     with tempfile.TemporaryDirectory() as t:
         t = Path(t)
@@ -194,7 +225,7 @@ def do(ds):
             x0, y0, x1, y1 = Image.merge('RGB', (r, g.point(lambda v: 255 - v), b)).convert('L').point(lambda v: 255 if v > 24 else 0).getbbox()
             if max(x1 - x0, y1 - y0) > CO:
                 sys.exit(f'{i} tràn khung {CO}: {x1 - x0}x{y1 - y0}')
-            ra[i] = ((x0 + x1) / 2 - M / 2, (y0 + y1) / 2 - (M - 100))
+            ra[i] = ((x0 + x1) / 2 - M / 2, (y0 + y1) / 2 - (M - 100), max(x1 - x0, y1 - y0))
     return ra
 
 
@@ -216,8 +247,9 @@ def main():
         if f.stem not in ds:
             f.unlink()
     for i, s in ds.items():
-        x, y = tam[i]
-        s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x - CO / 2:g} {y - CO / 2:g} {CO} {CO}">{s}</svg>'
+        x, y, canh = tam[i]
+        o = round(max(CO / CO_WEB.get(i, 1), canh + 4), 1) if i in CO_WEB else CO      # cạnh khung nhìn: rộng hơn thì hình nhỏ đi
+        s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x - o / 2:g} {y - o / 2:g} {o:g} {o:g}">{s}</svg>'
         f = OUT / f'{i}.svg'
         if not f.exists() or f.read_text(encoding='utf8') != s:      # giữ mtime khi hình không đổi (?v= dùng mtime)
             f.write_text(s, encoding='utf8')

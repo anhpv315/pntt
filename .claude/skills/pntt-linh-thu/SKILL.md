@@ -103,6 +103,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Đổi màu mỏ khung 06/07 (`#E2A448`) sẽ đổi luôn chân; tách riêng khi truyện chỉ tả mỏ.
 
 ### Hình
+- Cỡ trong ô trên web phải cân nhau (user 2026-12-25: giao to quá, long bé quá): chỉnh ở bảng `CO_WEB` trong `tools/xuat_linh_thu.py`, không sửa hàm vẽ. Con mới dáng cuộn tròn hoặc to bè thường cần 0.84–0.9; con nằm ngang, mảnh thì phóng.
 - Sừng nhiều nhánh: một khối liền, vẽ viền mọi nhánh trước rồi tô ruột sau (mẫu `chan_long()` trong `dot1.py`); không dán thêm nhánh lên sừng có sẵn (user chê chắp vá 2026-12-25).
 - Lông má, tai, cánh thêm, đuôi: LIỀN với cơ thể. Lông má là một phần của đường viền mặt, không vẽ mảng rời. Tai có gốc khuất sau lông. Không tự bỏ tai.
 - Nhiều mắt: tất cả nằm gọn trong mặt, tính cả mắt chính, nhỏ dần lên trên; hai cặp mắt sát nhau thì bỏ lông mày kẹt ở giữa.
