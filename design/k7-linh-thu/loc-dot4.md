@@ -2,9 +2,8 @@
 
 Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 
-## Đủ loài, màu và nét dáng: vẽ được (455)
+## Đủ loài, màu và nét dáng: vẽ được (453)
 
-- x00237 **chim lông xám** (ro 41): Chim nhỏ vô danh bị Hàn Lập tóm thử Liễm tức công rồi thả.
 - x00240 **Kim Tình Viên** (ro 136): Yêu thú cấp hai, lông dùng chế phù bút
 - x00241 **Cật kim thử** (ro 138): Yêu thú bậc một hình chuột bạc
 - x00244 **rắn xanh cánh thịt tím** (ro 181): Rắn xanh biếc có cánh thịt tím kêu oa oa
@@ -301,7 +300,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00901 **Độc Dịch Ma Trùng** (ro 1813): Ma trùng như tằm xanh biếc mập, mọc cánh trong suốt khi tấn công; phun độc dịch ăn mòn tường thành, giết tu sĩ cấp thấp; có biến dị làm ô nhiễm pháp khí.
 - x00902 **cự hạc đen** (ro 1819): Cự hạc đen dài khoảng mười trượng, từ túi bên hông Lực tôn giả bay ra, biến bốn cánh.
 - x00905 **hài cốt ma nữ** (ro 1824): Mười ba hài cốt hóa thân từ mười ba Ma phiên, sau khi hấp thụ huyết đan thành mười ba ma nữ bán khỏa thân.
-- x00906 **Tử Văn quái trùng** (ro 1825): Giáp trùng kim quang tử văn của Hàn Lập, đuổi đánh Chân Ma; gọi là mười ba Trùng vương, Phệ Kim Trùng, tử văn bọ cánh cứng.
 - x00907 **Mẫu Ma** (ro 1827): Hài cốt khổng lồ 7-8 trượng do Lam tôn giả hợp thể mười ba tử ma, hai mươi sáu tay xương cầm Cốt Nhận, mười ba đầu lâu nhỏ ở ngực.
 - x00909 **ma thú tê giác** (ro 1830): Siêu cấp ma thú cao hơn trăm trượng, độc giác đen, hộ thể quang mạc vàng, chém tường thành bằng quầng sáng đen.
 - x00913 **kim sắc khôi lỗi** (ro 1841): Ba mươi khôi lỗi vàng cao chừng trăm trượng, tay không.
@@ -460,9 +458,8 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x01245 **quái điểu đen sì** (ro 2376): Quái điểu Đại Nhi đứng trên đầu.
 - x01246 **con chim khổng lồ màu bạc** (ro 2377): Bay ra từ hoa sen xanh, hóa thành ngàn trượng, biến ngàn dặm thành băng hà.
 
-## Biết loài, thêm màu hoặc nét dáng: vẽ được, phần thiếu suy ra (362)
+## Biết loài, thêm màu hoặc nét dáng: vẽ được, phần thiếu suy ra (355)
 
-- x00235 **hai con thỏ hoang lông xám** (ro 22): Thỏ thí nghiệm của Hàn Lập, uống lục dịch pha nước rồi nổ chết.
 - x00238 **quái ưng hai đầu** (ro 118): Con ưng khổng lồ hai đầu chở đôi nam nữ tu tiên giả
 - x00242 **Hàn băng thiềm** (ro 177): Yêu thú cấp thấp bậc một ở Ô Long đàm, màu lam, tính ôn thuận
 - x00245 **Xuyên sơn giáp** (ro 181): Dã thú giống xuyên sơn giáp
@@ -481,8 +478,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00265 **cơ quan thú thằn lằn** (ro 261): Khôi lỗi thằn lằn do Hàn Lập chế, thằn lằn vàng cơ quan
 - x00269 **Huyết tri chu** (ro 304): Con nhện máu hung ác, từng bị Già Thiên chung vây khốn (nhắc lại).
 - x00273 **khổng tước hồng (hào quang)** (ro 356): Con khổng tước màu phấn hồng do sáo ngọc của Điền công tử biến ra từ âm thanh và hào quang.
-- x00274 **hôi hùng** (ro 357): Con gấu xám lớn, chủ cũ của hang cây, bị Hàn Lập quẳng ra ngoài.
-- x00275 **cự ngư kéo thuyền** (ro 360): Hơn mười con cá dài mấy trượng, răng sắt, không có linh khí nên không phải yêu thú, kéo hải thuyền.
 - x00277 **Bạch tri trù** (ro 369): Kỳ trùng Hàn Lập nuôi dạy
 - x00279 **Lôi Vân Hạc** (ro 377): Được nhắc để so tốc độ pháp bảo
 - x00280 **Hải Viên** (ro 379): Giống viên hầu, trí tuệ bằng trẻ 7-8 tuổi, bắt cá, bị bắt bán làm tạp dịch
@@ -604,7 +599,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00612 **Huyền Qua Thú** (ro 1330): Trùng thú dài hai trượng như nhộng lớn, da dày thịt béo, nhát, còn gọi Cổ Minh Thú; một số tông môn thuần hóa làm canh gác.
 - x00615 **cổ thú dị tộc** (ro 1332): Đàn cổ thú hình thù kỳ quái do dị tộc có cánh cưỡi, như ba đầu hai cánh, đầu rồng đuôi quạ; phi xà mang cánh điện quang kéo tổ ong.
 - x00617 **Chuế Man** (ro 1334): Linh thú mà thực ảnh được nhận ra cùng Thiên Phượng phía sau Hàn Lập (chỉ được nhắc đến); hiện cùng đại điểu lôi điện thanh sắc.
-- x00623 **quái kê hai đầu** (ro 1339): Gà quái hai đầu xấu xí ăn thi thể thú
 - x00626 **hải long thú** (ro 1341): Hải long thú mới Hóa Hình bị đám yêu thuê đi đánh động phủ
 - x00627 **ngư yêu bụng sinh tứ chi** (ro 1341): Yêu cấp sáu, đầu cá mặt người
 - x00629 **chim lớn hai đầu** (ro 1347): Dài mười trượng, một đầu hổ một đầu giao long, lông năm màu; đi cùng Xích Dung tộc.
@@ -646,6 +640,7 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00737 **kim sí cự nhân** (ro 1531): Kẻ Khâu đạo hữu nói suýt mất mạng khi tranh vật (chỉ được nhắc đến).
 - x00745 **Tam đầu hoan** (ro 1551): Ma thú cầm đầu đàn ma nha (chỉ được nhắc đến)
 - x00746 **chuột bay** (ro 1552): Ma thú giống sóc, sau lưng có cánh dơi, răng nanh, đê giai
+- x00186 **ma phong** (ro 1554): Gió ma đen kịt, gào thét xoáy thành lốc; muốn vượt qua phải mất nhiều thời gian
 - x00754 **ma thú gấu chó** (ro 1558): Hai ma thú cao mấy trượng bốn tay vung trảo mang, giao đấu với hai Hóa Thần kỳ rồi chết
 - x00755 **ma thú dạng báo** (ro 1558): Năm ma thú trông như báo tấn công quầng sáng vàng trên đỉnh núi
 - x00757 **thánh giai ma thú trong hang** (ro 1559): Ma thú thánh giai đang ngủ say trong hang sau cửa vào Chân linh chi huyệt
@@ -713,7 +708,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00922 **ma vượn bốn tay** (ro 1845): Quái thú ảo do vụ khí hồng nhạt của Vũ tiên tử biến ra, vây công Ngân Quang tiên tử.
 - x00923 **Hoả Phong Vương** (ro 1846): Ba con ong rất lớn bay ra từ ba hồ lô, mỗi con phun một loại hỏa diễm.
 - x00925 **tử văn linh trùng** (ro 1848): Mười hai con tử văn linh trùng từ linh thú hoàn của Hàn Lập.
-- x00926 **Tử Văn Giáp Trùng** (ro 1849): Mười ba linh trùng tím của Hàn Lập, từ Phệ Kim trùng cắn nuốt mà thành, trùng vương hậu tuyển.
 - x00927 **khôi lỗi ngân sắc** (ro 1849): Khôi lỗi bạc canh các tầng tháp, tầng 1 Hóa Thần, tầng 2-3 mạnh hơn.
 - x00928 **khôi lỗi kim sắc** (ro 1849): Khôi lỗi vàng tầng 4-6, từ Luyện Hư sơ kỳ đến hậu kỳ đại thành.
 - x00931 **cự cáp lục bích** (ro 1852): Hư ảnh bò cạp xanh biếc sau lưng kiều tiểu nữ tử.
@@ -734,7 +728,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x00961 **hai điện mãng vàng kim** (ro 1910): Hai con mãng bằng điện hồ do Ích Tà Thần Lôi ngưng tụ, sau chui vào cự kiếm.
 - x00963 **hắc giao** (ro 1917): 81 con giao đen hiện từ thiên kiếp hậu kỳ.
 - x00964 **hoả điểu bạc** (ro 1917): Chim lửa bạc từ đỉnh tháp, hút thiên hoả.
-- x00967 **Phệ Kim trùng vương hậu tuyển** (ro 1922): Các con hậu tuyển trùng vương trong đám Phệ Kim trùng của Hàn Lập.
 - x00973 **ngũ thải phượng** (ro 1930): Phượng ngũ sắc bất động vô thần như khôi lỗi, cùng cự viên và cự bằng chú linh quang vào kim quang tráo.
 - x00974 **ngân sắc cự bằng** (ro 1930): Cự bằng trắng bạc vô thần như khôi lỗi trong kim quang bảo hộ.
 - x00978 **ma thú có cánh giống cá mập** (ro 1945): Ma thú cưỡi của đội Bạo Ma tộc, phun thanh quang thành màn bảo vệ
@@ -751,7 +744,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x01026 **Tam Thủ Cự Mãng** (ro 2010): Dạng phóng đại của Tam Thủ Thanh Xà.
 - x01028 **Hải thú kéo thuyền (cá voi)** (ro 2012): Hải thú dạng cá voi kéo hắc lục cự thuyền; sau được Hàn Lập ra lệnh đổi hướng.
 - x01032 **Ngụy Tiên Khôi Lỗi** (ro 2019): Khôi lỗi luyện thử nghiệm, bên trong chứa Ma Hồn lực chứ không phải Tiên Nguyên tinh; Chỉ Thủy là một cỗ; cuối lô có một cỗ bị tơ trắng chui vào
-- x01038 **hậu tuyển Phệ Kim Trùng Vương** (ro 2036): Hơn mười con hậu tuyển trùng vương
 - x01050 **Thông linh thánh thụ** (ro 2074): Cây thánh Mộc tộc cung phụng nhiều vạn năm, giúp đại trưởng lão thoát thân (chỉ được nhắc đến).
 - x01057 **quái vật vượn sói đỏ** (ro 2087): Quái vật nửa vượn nửa sói màu đỏ.
 - x01059 **ba bộ xương cốt** (ro 2096): Ba bộ xương trong như ngọc, cầm khiên xương và cốt chùy, tu vi Hợp Thể Trung Kỳ.
@@ -759,7 +751,6 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x01062 **hỏa giao trắng** (ro 2098): Ba con giao bằng lửa trắng từ bình ngọc.
 - x01066 **năm ảo ảnh Cự Viên, Thải Phượng, Ngân Bằng, Kim Long, Khổng Tước** (ro 2100): Năm ảo ảnh hòa vào nguyên anh để thi triển Niết Bàn Thánh Thể.
 - x01068 **pháp tướng sói bạc** (ro 2115): Pháp tướng của Ngân Nguyệt.
-- x01069 **con chim nhỏ màu vàng** (ro 2116): Chim vàng đậu vai Hàn Lập trong ảo cảnh.
 - x01071 **bán trùng vương** (ro 2120): Ba con phệ kim trùng sống sót, chưa thành trùng vương duy nhất.
 - x01074 **quái trùng hai đầu** (ro 2142): Minh Trùng lớn gần một trượng, ngang Hóa Thần hậu kỳ, bị Hàn Lập bắt và sưu hồn rồi diệt
 - x01076 **bạch giao** (ro 2147): Bốn con kéo thú xa ngọc trắng của đôi nam nữ
@@ -825,9 +816,8 @@ Sinh từ `loc_dot4.py`, dò từ khóa, chưa đọc chương gốc.
 - x01244 **ma lang song thủ** (ro 2372): Sói hai tay kéo xe đen của vệ sĩ Ma tộc tuần tra phong ấn.
 - x01247 **Lôi Long** (ro 2377): Hư ảnh rồng sét tím vàng trong mây ngũ sắc phun lôi cầu.
 
-## Chỉ có một manh mối: đọc chương rồi quyết (170)
+## Chỉ có một manh mối: đọc chương rồi quyết (169)
 
-- x00236 **hai con thỏ ăn dược thảo thôi sanh** (ro 24): Thỏ nhốt trong phòng Hàn Lập, ăn thuốc bổ xương từ dược thảo thôi sanh để thử độc.
 - x00239 **Tam vĩ miêu** (ro 127): Râu của nó nằm trong đồ Vạn Tiểu Sơn đem theo.
 - x00243 **bươm bướm cảnh giới** (ro 178): Bươm bướm nhiều màu đổi màu theo cảnh, sợ lạnh
 - x00248 **Truy phong thỏ** (ro 191): Yêu thú nhất cấp (chỉ được nhắc đến).

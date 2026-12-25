@@ -153,7 +153,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Được chốt thì tách thành hàm dùng lại, ghi `duyet-dot2.md`, bảng mẫu ở trên và memory. "Để tạm" thì ghi rõ là tạm.
 
 ## Con nào được vẽ (user chốt 2026-12-25)
-Xem "Phạm vi mục linh thú" trong `ke-hoach.md`. Tóm tắt: nhân vật đã có hình, hình thái phép, tên chung thì ẩn, không vẽ; truyện không tả hình vẫn vẽ theo suy luận từ tên, mô tả, nơi sống; chủng tộc vẽ một hình đại diện; chỉ khi không suy ra được gì mới dùng hình bóng không xác định.
+Xem "Phạm vi mục linh thú" trong `ke-hoach.md`. Tóm tắt: nhân vật đã có hình, hình thái phép, tên chung, động vật thường thì ẩn, không vẽ; truyện không tả hình vẫn vẽ theo suy luận từ tên, mô tả, nơi sống; chủng tộc vẽ một hình đại diện; chỉ khi không suy ra được gì mới dùng hình bóng không xác định.
 
 ## Quy trình
 

@@ -16,6 +16,7 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 
 ## Phạm vi mục linh thú (user chốt 2026-12-25)
 - Đã có hình ở mục nhân vật: là nhân vật, không xếp vào linh thú. Hình thái phép, hư ảnh: không phải linh thú. Tên gọi chung: tạm ẩn. Cả ba ẩn bằng `hidden` trong `data/audit/curate.json`.
+- Động vật thường (thỏ, chim, gấu, cá... không phải thú nuôi của nhân vật tu tiên, không có sức mạnh, không tác động hay tương tác đáng kể với nhân vật, sự kiện): ẩn, không vẽ, không bổ sung thông tin. Phân vân thì đọc chương gốc.
 - Một loài hoặc nhóm nhiều con (Liệt Phong Thú, Tu La Thù) không phải là nhân vật dù có một cá thể đã vẽ.
 - Truyện không tả hình: vẫn vẽ, suy từ tên, mô tả, môi trường sống. Nhóm người, chủng tộc: vẽ một hình đại diện cho tộc.
 - Hình bóng không xác định chỉ dùng khi không suy ra được gì (dáng, giống loài, màu).

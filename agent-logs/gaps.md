@@ -191,6 +191,7 @@
   - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-141** ⚪ 🔓 Mốc hiện hình của 83 hình linh thú đợt 2, 3, bù (`DOT_SAU` trong `tools/xuat_linh_thu.py`) lấy theo số chương ghi trong docstring, chưa đối chiếu lại từng chương; có thể lộ dáng sớm ở vài con.
+- **G-143** 🟠 🔓 Đợt 4 linh thú còn lẫn hình thái phép, hư ảnh, dạng biến thân (vd x00780 đại bàng của Hàn Lập, x01195 Hắc Long do pháp bảo hóa ra): theo luật phạm vi phải ẩn, chưa lọc. Động vật thường đã lọc và ẩn 7 con (2026-12-25).
 - **G-142** ⚪ 🔓 x00114 Kim Bối Yêu Lang hiện từ read_order 336 nhưng tên lộ ở 340 và mô tả nhắc cái chết ở 340 (lệch 4 chương; thực thể chưa có cơ chế đổi tên theo mốc).
 
 ## Đã đóng

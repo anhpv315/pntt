@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: sửa trùng vương, Kim Đồng, rồng
 state: PAUSED
-stopped_at: Đã deploy b1fd31c: rồng, giao khung mới, trùng vương, Kim Đồng aura; Mặc Giao đang thân đen
+stopped_at: Đã ẩn 7 động vật thường khỏi mục linh thú (DB tại máy, chưa deploy); đợt 4 còn 999 con
 next: User chọn màu Mặc Giao (G-129); chốt cách vẽ đợt 4
 blocker: Chờ user: git push; màu Mặc Giao (G-129); cách vẽ đợt 4
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
