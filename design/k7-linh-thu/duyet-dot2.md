@@ -297,7 +297,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
 - **Vẽ và lý do:** Chân thành vây bơi có đốm; 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
 - **Cần soi:** Màu tím của vòi tự chọn
-- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; đã sửa, chờ xem lại
 
 ### 3-11. Huyền Vũ
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu

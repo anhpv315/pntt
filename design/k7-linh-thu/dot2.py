@@ -982,12 +982,12 @@ def thach_nguyen():
     vay_ = 'M46,-50 C86,-62 134,-44 158,-8 C162,2 150,6 138,2 C112,-8 86,-10 62,-8 C54,-20 50,-30 46,-50Z'
     s = s.replace(G.duong(s, CHAN_RUA), vay_)
     s = cat2(s, 'M46,-50 C86', 'vay-boi', ''.join(G.e(x, y, a, b_, '#34687A', 0) for x, y, a, b_ in ((96, -26, 9, 6), (118, -18, 8, 5), (136, -8, 6, 4), (80, -20, 6, 4))))
-    # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn
-    sau = ''.join(voi(*tren_mai(g), d, c) for g, d, c in ((-70, 90, -1), (70, 90, 1), (-39, 122, -1), (39, 122, 1), (0, 134, 1)))
+    # user 2026-12-25: vòi trước mai và sau mai đan xen; vòi trước mọc ngay trên mặt mai, lộ gốc tròn; vòi sau ở xa nên ngắn hơn vòi trước, độ dài không đều
+    sau = ''.join(voi(*tren_mai(g), d, c, w=7.4) for g, d, c in ((-69, 74, -1), (67, 66, 1), (-41, 82, -1), (38, 90, 1), (2, 86, 1)))
     def truoc(g, d, c, lui):
         x, y, r = tren_mai(g)
         return voi(x * lui, -60 + (y + 60) * lui, r, d, c, tron=True)
-    tr = ''.join(truoc(*q) for q in ((-82, 88, -1, .88), (82, 88, 1, .88), (-52, 106, -1, .82), (52, 106, 1, .82), (-25, 116, -1, .8), (25, 116, 1, .8)))
+    tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
