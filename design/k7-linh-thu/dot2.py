@@ -826,15 +826,15 @@ DUOI_RONG = 'M178-282C156-299 161-329 194.5-348C192.5-337 198-327 202.5-314C206.
 
 
 MAY_CU = '<path d="M34 492C54 444 116 430 154 470" fill="none" stroke="#17191F" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />'
-MAY_RONG = '<path d="M40 470C46 447 70 430 100 426C117 424 129 415 136 401C141 413 139 422 134 429C145 427 153 422 160 413C159 434 142 449 114 450C86 451 61 456 40 470Z" fill="#E2B24A" stroke="#17191F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />'
+MAY_RONG = '<path d="M28 470C34 447 58 430 88 426C105 424 117 415 124 401C129 413 127 422 122 429C133 427 141 422 148 413C147 434 130 449 102 450C74 451 49 456 28 470Z" fill="#E2B24A" stroke="#17191F" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />'
 
 
-def mat_nho(s, k=.68):
-    """Thu nhỏ mắt khung 11 quanh tâm mỗi mắt (mắt, con ngươi, đốm sáng), bề dày nét viền giữ nguyên; thay nét mày dính mắt bằng lông mày rồng dáng lửa, cùng màu bờm, cách hẳn mắt. User 2026-12-25."""
+def mat_nho(s, k=.68, gan=16):
+    """Thu nhỏ mắt khung 11 quanh tâm mỗi mắt (mắt, con ngươi, đốm sáng), bề dày nét viền giữ nguyên; thay nét mày dính mắt bằng lông mày rồng dáng lửa, cùng màu bờm, cách hẳn mắt. gan: dời mỗi mắt vào giữa, để khe giữa hai mắt bằng khung gốc (thu nhỏ quanh tâm làm khe rộng ra). User 2026-12-25."""
     assert s.count(MAY_CU) == 2
     s = s.replace(MAY_CU, MAY_RONG)
     X, Y = 94, 496
-    t = lambda x, y: (round(X + (x - X) * k, 1), round(Y + (y - Y) * k, 1))
+    t = lambda x, y: (round(X - gan + (x - X) * k, 1), round(Y + (y - Y) * k, 1))
     d = 'M42 508C54 456 116 446 146 482C136 534 74 548 42 508Z'
     assert s.count(d) == 2
     s = s.replace(d, re.sub(r'([\d.]+) ([\d.]+)', lambda m: '%s %s' % t(float(m[1]), float(m[2])), d))
@@ -843,7 +843,7 @@ def mat_nho(s, k=.68):
         # đốm sáng lệch phải ở cả hai mắt, nên dời theo tâm mắt chứ không lấy đối xứng
         x, y, rx, ry = map(float, m.groups())
         c = X if x > 0 else -X
-        return '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f"' % (c + (x - c) * k, Y + (y - Y) * k, rx * k, ry * k)
+        return '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f"' % (c * (1 - gan / X) + (x - c) * k, Y + (y - Y) * k, rx * k, ry * k)
     s, n = re.subn(r'<ellipse cx="(-?(?:94|84|104)\.0)" cy="(4(?:94|80)\.0)" rx="([\d.]+)" ry="([\d.]+)"', tron, s)
     assert n == 4, n
     return s
