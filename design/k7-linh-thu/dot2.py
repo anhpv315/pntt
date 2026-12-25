@@ -738,22 +738,25 @@ def phi_xa():
     return canh_ret() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -5)
 
 
-def tran_ung(da, f):
+def tran_ung(da, f, sau=False):
     """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. Vuốt thấp nhất là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25). Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
     ngon = 'M0,0 L-11,6 M0,0 L-3,11 M0,0 L6,11'
     v = lambda x, y, k: G.p(f'M{x + 2},{y - 6} C{x - 17 * k:.1f},{y - 8} {x - 27 * k:.1f},{y + 5} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 12 * k:.1f} {x - 10 * k:.1f},{y + 6} {x + 2},{y + 5}Z', f, 3.4)
     xoe = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">{v(x, y, k)}</g>'      # gốc vuốt giữ nguyên, chỉ mũi hơi giãn ra (user 2026-12-25)
+    if sau:      # chân sau: vuốt chĩa xuống rồi cong mũi về phía sau (user 2026-12-25)
+        cong_ = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">' + G.p(f'M{x + 5.5},{y - 3} C{x + 7},{y + 12 * k:.1f} {x - 1},{y + 25 * k:.1f} {x - 17 * k:.1f},{y + 25 * k:.1f} C{x - 8 * k:.1f},{y + 19 * k:.1f} {x - 5.5},{y + 11 * k:.1f} {x - 5.5},{y - 1}Z', f, 3.4) + '</g>'
+        return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + cong_(-14, 8, .84, 6) + cong_(-4.5, 13, .8, 0) + cong_(5, 13.5, .76, -6)
     return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14, 5, .84, 11) + xoe(-6, 12.5, .77, 0) + xoe(4, 14.5, .72, -11)
 
 
-def vuot_giao(s, f, truoc=30, sau=8, k=1):
-    """Đổi móng bẹt của khung 11 thành nguyên bàn chân ưng (user 2026-12-25). Chân trước nghiêng truoc độ về phía trước, chân sau nghiêng sau độ, vuốt quặp về phía sau."""
-    chan = iter(((truoc + 16, '#3E6893'), (sau + 14, '#3E6893'), (truoc + 14, '#4F7DAE'), (sau + 16, '#4F7DAE')))      # trước xa, sau xa, trước gần, sau gần; cộng bù góc xoay của chân
+def vuot_giao(s, f, truoc=30, sau=0, k=1):
+    """Đổi móng bẹt của khung 11 thành nguyên bàn chân ưng (user 2026-12-25). Chân trước nghiêng truoc độ về phía trước, chân sau vuốt chĩa xuống, mũi cong về phía sau."""
+    chan = iter(((truoc + 16, '#3E6893', False), (sau + 14, '#3E6893', True), (truoc + 14, '#4F7DAE', False), (sau + 16, '#4F7DAE', True)))      # trước xa, sau xa, trước gần, sau gần; cộng bù góc xoay của chân
     ba = r'(?:<path d="M-96 (?:23|30|37)\.5Q[^>]*/>\s*){3}(<path d="M-4-24[^>]*/>\s*<path d="M-26-17[^>]*/>)'
 
     def thay(m):
-        goc, da = next(chan)
-        duoi, tren = tran_ung(da, f)
+        goc, da, la_sau = next(chan)
+        duoi, tren = tran_ung(da, f, la_sau)
         # cổ chân to ra, mặt dưới gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót cho tự nhiên; khấc lùi về phía thân để gót to (user 2026-12-25)
         chan_ = m[1].replace('C-68 14-80 18-92 22C-97 23-100 24-101 28L-102 39C-102 42-99 44-94 44C-80 48-62 46-50 40', 'C-68 12.5-80 16.5-92 20C-96 21-99 22-101 25L-102 44C-102 48-99 49.8-93 49.4C-79 49.5-63 47-50 40.2')
         assert chan_ != m[1]
