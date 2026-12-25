@@ -849,6 +849,10 @@ def mat_nho(s, k=.68, gan=16):
     return s
 
 
+# đỉnh bờm hạ khuất sau trán, không lòi vệt đen giữa trán và gốc sừng (user 2026-12-25)
+BOM_DINH = (('M-60 312C-150 300-226 352-236 430C', 'M-60 335C-135 300-226 352-236 430C'), ('C226 352 150 300 60 312Z', 'C226 352 135 300 60 335Z'))
+
+
 def rong(mau, mong='#93A1B5', may=False):
     """HÌNH MẪU RỒNG user chốt 2026-12-25: khung 11 + mặt má vuốt nhọn, râu mảnh cuộn, chân trảo ưng, lông đuôi ngọn lửa.
     mau: bảng đổi màu khung 11 (4F7DAE thân, 3E6893 gai lưng và chân xa, EFE3C2 sừng và râu, F0E3BC bụng, CBB98A vạch bụng, E2B24A bờm và đuôi, F2D27A ngọc trán, F0C24A mắt); mong: màu móng; may: giữ hai đám mây."""
@@ -856,7 +860,7 @@ def rong(mau, mong='#93A1B5', may=False):
     if not may:
         s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', s)
     s = mat_nho(rau_rong(vuot_giao(s, mong)))
-    for cu, moi in ((MAT_CU, MAT_RONG), (DUOI_CU, DUOI_RONG)):
+    for cu, moi in ((MAT_CU, MAT_RONG), (DUOI_CU, DUOI_RONG)) + BOM_DINH:
         assert s.count(cu) == 1
         s = s.replace(cu, moi)
     return G.to(s, mau)
