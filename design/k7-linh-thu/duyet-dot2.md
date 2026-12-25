@@ -329,7 +329,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; khi hít thở trên thân hiện đám mây màu hồng
 - **Vẽ và lý do:** Cóc đỏ, mắt xanh lục; hơi thở hồng mờ phụt từ hai lỗ mũi (thay mây hồng đặc), aura lửa đỏ mờ, hoa văn cổ vàng nhỏ ở bốn chân, nghiêng xuôi theo chiều chân; một cặp dáng ria mép, đầu cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên (dấu cổ thú, `hoa_van_co.py`), thay đốm vàng của khung. Bản cũ sai: mắt vàng, lửa trên lưng
 - **Cần soi:** -
-- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; rồi: cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên, hoa văn chân bé lại và nghiêng xuôi theo chân; rồi: cổ đeo kiềng vàng, miệng thở khói hồng mờ, aura lửa đỏ mờ; rồi: kiềng mỏng, có hoạ tiết cổ; rồi: bỏ kiềng, hơi thở hồng thẳng ra phía trước; rồi: hơi thở từ mũi, nét hồng ngắn và tự nhiên hơn; rồi: chỉ sửa nét hồng đậm, làn khói giữ như cũ; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; rồi: cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên, hoa văn chân bé lại và nghiêng xuôi theo chân; rồi: cổ đeo kiềng vàng, miệng thở khói hồng mờ, aura lửa đỏ mờ; rồi: kiềng mỏng, có hoạ tiết cổ; rồi: bỏ kiềng, hơi thở hồng thẳng ra phía trước; rồi: hơi thở từ mũi, nét hồng ngắn và tự nhiên hơn; rồi: chỉ sửa nét hồng đậm, làn khói giữ như cũ; rồi: chọn phương án A, bỏ hết nét hồng đậm; đã sửa, chờ xem lại
 
 ## Lô 2-4: Giáp xác, trùng, hoa, cá (11 con)
 
