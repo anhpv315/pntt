@@ -385,12 +385,13 @@ def loi_thu():
     return bong(100) + dat(0, 0, .95, s + dat(0, -246, .92, d))
 
 
-VANG_ = dict(MUC='#F2BE35', MUC2='#D8942A', MUC3='#A86A1C', BUNG='#FFF1BE', VAN='#D9A64A', BOM='#E0672E', LUC='#5AB7E8', TRAN='#D8483E')
 
 
 def chan_long():
     """1315: đầu rồng như đúc bằng vàng ròng, đôi sừng vàng như hai cây nhỏ; 2019: chân long ánh vàng rực rỡ."""
-    return nhuom(K.rong_bay, **VANG_).replace('#666D7E', '#FFE27A').replace('#17191F" stroke-width', '#3A2410" stroke-width')
+    import dot2      # hình mẫu rồng user chốt 2026-12-25 (nạp trong hàm vì dot2 viết sau)
+    s = dot2.rong({'#4F7DAE': '#F2BE35', '#3E6893': '#D8942A', '#EFE3C2': '#FFE27A', '#F0E3BC': '#FFF1BE', '#CBB98A': '#D9A64A', '#E2B24A': '#E0672E', '#F2D27A': '#D8483E', '#F0C24A': '#5AB7E8'}, '#A86A1C', may=True)
+    return dat(8, 0, 1.3, s.replace('#17191F" stroke-width', '#3A2410" stroke-width'))
 
 
 def thien_long():

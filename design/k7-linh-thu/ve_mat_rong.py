@@ -1,4 +1,4 @@
-"""Ba phương án viền mặt cho khung 11 (rồng), thử trên Giao Long trắng. Chỉ thay viền mặt; sừng, bờm, ngọc trán, mắt, mày, mũi, miệng, nanh, râu giữ nguyên.
+"""Ba phương án viền mặt cho khung 11 (rồng), thử trên Giao Long trắng. User chốt phương án 3 ngày 2026-12-25 (dùng trong dot2.rong()). Chỉ thay viền mặt; sừng, bờm, ngọc trán, mắt, mày, mũi, miệng, nanh, râu giữ nguyên.
 Chạy: python3 -B ve_mat_rong.py -> mat-rong.svg / .png"""
 import pathlib
 import sys
@@ -17,7 +17,7 @@ def doi_xung(dau, doan):
 
 
 MAT = {
-    'Hiện tại': CU,
+    'Mặt cũ': CU,
     '1. Thon cằm': doi_xung((0, 304), [(98, 304, 176, 350, 182, 436), (186, 500, 160, 540, 128, 584), (100, 624, 66, 664, 0, 664)]),
     '2. Gò má, mõm nở': doi_xung((0, 304), [(88, 304, 164, 340, 176, 424), (180, 452, 188, 474, 196, 500), (180, 524, 142, 534, 124, 564), (114, 584, 126, 600, 120, 622), (110, 650, 56, 660, 0, 660)]),
     '3. Má vuốt nhọn': doi_xung((0, 302), [(82, 302, 158, 332, 172, 404), (178, 434, 192, 452, 216, 462), (206, 492, 186, 512, 160, 522), (150, 580, 84, 672, 0, 672)]),
@@ -26,8 +26,8 @@ MAT = {
 
 def con(d):
     s = D.giao_long_trang()
-    assert s.count(CU) == 1
-    return s.replace(CU, d)
+    assert s.count(D.MAT_RONG) == 1
+    return s.replace(D.MAT_RONG, d)
 
 
 DS = [(n, D.phong(lambda d=d: con(d), 1.28)) for n, d in MAT.items()]

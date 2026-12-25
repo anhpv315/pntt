@@ -819,14 +819,28 @@ def rau_rong(s, mau='#EFE3C2', duong=RAU_RONG, day=6.5, vien=3.6):
     return s.replace(RAU_CU, G.p('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z', mau, vien).replace('#2A2E33', '#17191F'))
 
 
+MAT_CU = 'M0 304C104 304 180 362 184 462C188 580 120 657 0 657C-120 657 -188 580 -184 462C-180 362 -104 304 0 304Z'
+MAT_RONG = 'M0 302C82 302 158 332 172 404C178 434 192 452 216 462C206 492 186 512 160 522C150 580 84 672 0 672C-84 672 -150 580 -160 522C-186 512 -206 492 -216 462C-192 452 -178 434 -172 404C-158 332 -82 302 0 302Z'      # má vuốt nhọn, cằm thon (phương án 3 trong mat-rong.png)
+DUOI_CU = 'M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-274 178-282Z'
+DUOI_RONG = 'M178-282C156-299 161-329 194.5-348C192.5-337 198-327 202.5-314C206.5-316.5 209.3-321.5 209.3-328.5C215.3-322 216.8-311 211-300C205-286 192-274 178-282Z'      # ngọn lửa hai lọn: lọn chính ngọn ở giữa chùm, lọn phụ bên phải thấp hơn hẳn
+
+
+def rong(mau, mong='#93A1B5', may=False):
+    """HÌNH MẪU RỒNG user chốt 2026-12-25: khung 11 + mặt má vuốt nhọn, râu mảnh cuộn, chân trảo ưng, lông đuôi ngọn lửa.
+    mau: bảng đổi màu khung 11 (4F7DAE thân, 3E6893 gai lưng và chân xa, EFE3C2 sừng và râu, F0E3BC bụng, CBB98A vạch bụng, E2B24A bờm và đuôi, F2D27A ngọc trán, F0C24A mắt); mong: màu móng; may: giữ hai đám mây."""
+    s = G.doc('11')
+    if not may:
+        s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', s)
+    s = rau_rong(vuot_giao(s, mong))
+    for cu, moi in ((MAT_CU, MAT_RONG), (DUOI_CU, DUOI_RONG)):
+        assert s.count(cu) == 1
+        s = s.replace(cu, moi)
+    return G.to(s, mau)
+
+
 def giao_long_trang():
-    """2242:105: giao long màu trắng dài đến mấy chục trượng. Khung rồng bay, bỏ mây; bờm, bụng cùng tông trắng bạc."""
-    s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', G.doc('11'))
-    s = rau_rong(vuot_giao(s, '#93A1B5'))
-    duoi = 'M178-282C156-300 160-330 190-348C188-330 212-322 206-296C200-278 190-274 178-282Z'      # chùm lông đuôi dáng ngọn lửa: lọn chính ngọn ở giữa chùm, lọn phụ bên phải thấp hơn hẳn (user 2026-12-25)
-    assert s.count(duoi) == 1
-    s = s.replace(duoi, 'M178-282C156-299 161-329 194.5-348C192.5-337 198-327 202.5-314C206.5-316.5 209.3-321.5 209.3-328.5C215.3-322 216.8-311 211-300C205-286 192-274 178-282Z')
-    return T(G.to(s, {'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0', '#F0C24A': '#F0C24A'}))
+    """2242:105: giao long màu trắng dài đến mấy chục trượng. Hình mẫu rồng, bỏ mây; bờm, bụng cùng tông trắng bạc."""
+    return T(rong({'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0'}))
 
 
 # Khung 12 rùa: mai 'M-112,-50' đỉnh y -200; vân mai 'M-30,-180' và 'M48,-146'; viền mai 'M-112,-62'; đầu trong nhóm translate(0,-78) scale(1.36), đỉnh đầu y -141.

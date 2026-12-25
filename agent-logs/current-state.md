@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-3: đã sửa theo góp ý đến Giao Long trắng (trừ Địa Giao chờ chốt giữ hay bỏ); chờ góp ý các con rùa, cóc
+stopped_at: Lô 2-3: đã chốt hình mẫu rồng, áp cho Chân Long; Giao Long trắng đang mang hình rồng, chờ user chốt đổi sang dáng giao
 next: Sửa theo góp ý user cho lô 2-3 đến 2-5; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
 blocker: Chờ user góp ý; 6 câu cần chốt ở mục chi tiết
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
