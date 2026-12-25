@@ -760,10 +760,25 @@ def vuot_giao(s, f, truoc=30, sau=48, k=1):
         # cổ chân to ra, mặt dưới gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót cho tự nhiên; khấc lùi về phía thân để gót to (user 2026-12-25)
         # cẳng chân thon lại từ cổ chân, bàn chân giữ nguyên cỡ (user 2026-12-25)
         ong_ = '-57 11C-67 18-80 21.5-92 23C-96 23.5-99 24-101 26L-102 43C-102 47-99 48.6-93 47.6C-79 46-64 42-50 35'
-        chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C-26-20-45-5{ong_}C-32 27-10 24 14 12C24-2 12-26-4-24Z"', m[1])
-        chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C-38-8-47 1{ong_}C-41 31-33 28-25 26"', chan_)
+        got = n_('M-92 34L-105 36', 27.5, '#17191F') + n_('M-94 45.5L-104 46', 21, '#17191F')
+        thit = n_('M-88 34.5L-95 35L-105 36', 17, da) + n_('M-94 45L-104 46', 12.4, da)
+        if la_sau:      # chân sau: lật trên dưới cẳng chân và bàn chân quanh trục cẳng chân, gót lên trên, móng giữ nguyên (user 2026-12-25)
+            ux, uy, x0, y0 = -.9725, .233, -101.5, 34.5
+            a_, b_ = 2 * ux * ux - 1, 2 * ux * uy
+            e_, f_ = x0 - a_ * x0 - b_ * y0, y0 - b_ * x0 + a_ * y0
+            r = lambda x, y: f'{a_ * x + b_ * y + e_:.1f} {b_ * x - a_ * y + f_:.1f}'
+            so = [float(v) for v in re.findall(r'-?\d+(?:\.\d+)?', ong_)]
+            q = [r(*so[i:i + 2]) for i in range(0, len(so), 2)][::-1]
+            q[0], q[1], q[12] = '-54.5 8', '-62 13.5', '-64 38'      # nắn hai bên gối cho liền với đùi
+            ong_ = f'{q[0]}C{q[1]} {q[2]} {q[3]}C{q[4]} {q[5]} {q[6]}L{q[7]}C{q[8]} {q[9]} {q[10]}C{q[11]} {q[12]} {q[13]}'
+            lat = f'<g transform="matrix({a_:.4f} {b_:.4f} {b_:.4f} {-a_:.4f} {e_:.2f} {f_:.2f})">'
+            got, thit = lat + got + '</g>', lat + thit + '</g>'
+        dui, sau_goi = ('-26-20-44-4', '-42 33.2') if la_sau else ('-26-20-45-5', '-32 27')
+        dui_v, sau_v = ('-36-10-45 1', '-43 33.4') if la_sau else ('-38-8-47 1', '-41 31')
+        chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C{dui} {ong_}C{sau_goi}-10 24 14 12C24-2 12-26-4-24Z"', m[1])
+        chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26"', chan_)
         assert n2 == n3 == 1
-        return dat(-101, 34, k, duoi, goc) + n_('M-92 34L-105 36', 27.5, '#17191F') + n_('M-94 45.5L-104 46', 21, '#17191F') + chan_ + n_('M-88 34.5L-95 35L-105 36', 17, da) + n_('M-94 45L-104 46', 12.4, da) + dat(-101, 34, k, tren, goc)
+        return dat(-101, 34, k, duoi, goc) + got + chan_ + thit + dat(-101, 34, k, tren, goc)
     s, n = re.subn(ba, thay, s)
     assert n == 4
     return s
