@@ -949,7 +949,7 @@ def ly_quy():
 def tham_linh():
     """1218: viễn cổ cự quy, trên lưng là cả toà cự thành (Huyền Vũ Thành) chậm rãi di động trên biển."""
     s = rua_({'#8DAF8C': '#6F8A72', '#7C9A78': '#4F6A56', '#587A5E': '#34503C'})
-    return T(G.truoc(s, VIEN_MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=16, chan=-173)))          # user 2026-12-25: thành nhỏ, tường thấp, đứng trước mai
+    return T(G.truoc(s, VIEN_MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=-2.4, chan=-173)))          # user 2026-12-25: thành nhỏ, đứng trước mai, tường cao 1,4 lần bản thap=16
 
 
 def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4'):
