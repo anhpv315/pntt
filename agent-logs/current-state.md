@@ -6,8 +6,8 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Lôi Bằng: 3 bản sét vàng (một tia lớn, tách đôi trái, tách đôi cả hai) trong thu-loi-bang.png, chờ user chọn; 5 con đợt 1 đã vào web tại máy, chưa deploy
-next: User chọn bản sét thì đưa vào dot2.loi_bang(); đặt mốc chương rồi xuất web 64 con đợt 2
+stopped_at: Lôi Bằng: tách đôi tia sét cả hai cánh, dáng tia chỉnh lại (thu-loi-bang.png ô 2), chờ user xem lại; 5 con đợt 1 đã vào web tại máy, chưa deploy
+next: User duyệt thì đưa sét vào dot2.loi_bang(); đặt mốc chương rồi xuất web 64 con đợt 2
 blocker: Chờ user: chọn sét Lôi Bằng (G-136); sửa DB x00114, x00186 (G-138); hình Mặc Giao (G-129)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->

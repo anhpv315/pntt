@@ -27,25 +27,48 @@ def doi_tia(q, goc, dx, dy, tam=(-110, -137)):
 TIA = (TIA[0], doi_tia(TIA[1], 13, -9, -4))      # user 2026-12-25: cánh trái xoay một chút, lùi ra ngoài
 
 
-# tách tia lớn thành hai tia ngắn, mảnh hơn, cách nhau một khoảng (user 2026-12-25): mỗi tia một nhánh; sợi mảnh đi với tia trên
-TRAI_2 = (([(-90, -222), (-104, -182), (-96, -178), (-114, -151)], [[(-104, -182), (-119, -183), (-123, -175), (-141, -175)]], TIA[1][2]),
-          ([(-99, -138), (-119, -112), (-111, -108), (-131, -78)], [[(-111, -108), (-101, -97), (-95, -100), (-83, -84)]], None))
-PHAI_2 = (([(157, -226), (138, -200), (146, -193), (126, -168)], [[(146, -193), (154, -177), (148, -171), (155, -150)]], TIA[0][2]),
-          ([(110, -153), (87, -124), (94, -116), (64, -82)], [[(87, -124), (79, -129), (77, -137), (66, -139)]], None))
+# tách tia lớn thành hai tia, chỉnh dáng (user 2026-12-25: "oằn oèo như binh khí"): tia gãy khúc xuôi một chiều, không gập ngược;
+# nhánh ngắn, mảnh, tách theo hướng tia chạy, không dài ngang thân tia. Mỗi mục: (thân, nhánh hoặc None, bề dày)
+TIA_2 = (([(-86, -222), (-101, -207), (-100, -193), (-117, -178), (-116, -166), (-130, -148)], [(-101, -207), (-114, -203), (-118, -195), (-128, -192)], 6.4),
+         ([(-90, -143), (-102, -133), (-101, -119), (-119, -104), (-119, -94), (-132, -77)], [(-119, -104), (-108, -95), (-107, -87)], 6),
+         ([(-135, -228), (-143, -215), (-141, -206), (-149, -191)], None, 3.6),
+         ([(156, -230), (143, -216), (145, -202), (127, -186), (128, -175), (112, -157)], [(127, -186), (115, -184), (110, -176)], 6.4),
+         ([(108, -148), (97, -134), (98, -122), (80, -107), (81, -97), (66, -80)], [(97, -134), (84, -129), (81, -121), (70, -117)], 6),
+         ([(134, -136), (124, -123), (125, -114), (114, -98)], None, 3.6))
 
 
-def thu(ruot, vien, tia=TIA, w=7):
+def dai_xuoi(diem, w, nhanh=False):
+    """Tia thon dần từ gốc tới ngọn; gốc cũng nhọn, trừ nhánh (gốc chìm trong thân tia)."""
+    n = len(diem) - 1
+    a, b = [], []
+    for i, (x, y) in enumerate(diem):
+        (x0, y0), (x1, y1) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
+        l = math.hypot(x1 - x0, y1 - y0)
+        r = w / 2 * (1 - i / n) ** .7 * (1 if i or nhanh else 0) * 1.15
+        # bề dày lấy theo phương ngang tia: mặt gãy sắc, kiểu tia chớp
+        nx, ny = -(y1 - y0) / l * r, (x1 - x0) / l * r
+        a.append(f'{x + nx:.1f},{y + ny:.1f}')
+        b.append(f'{x - nx:.1f},{y - ny:.1f}')
+    return 'M' + ' L'.join(a + b[::-1]) + 'Z'
+
+
+def ve_tia_2(ruot, vien):
+    v = [dai_xuoi(q, w) for q, _, w in TIA_2] + [dai_xuoi(m, w * .62, True) for _, m, w in TIA_2 if m]
+    return ''.join(f'<path d="{q}" fill="{vien}" stroke="{vien}" stroke-width="4" stroke-linejoin="round"/>' for q in v) + ''.join(f'<path d="{q}" fill="{ruot}"/>' for q in v)
+
+
+def thu(net):
     s = d.loi_bang()
     s, n = re.subn(r'<g opacity="[^"]*"><path d="[^"]*" fill="#4E4592" stroke="#4E4592"[^>]*/><path [^>]*/></g>', '', s)      # bỏ sét tạm
     assert n == 9, n
-    return G.truoc(s, '<ellipse cx="0" cy="-108" rx="51"', ''.join(set_nhanh(*q, 5.4 if q[2] is None or len(q[0]) == 4 else w, ruot, vien) for q in tia))
+    return G.truoc(s, '<ellipse cx="0" cy="-108" rx="51"', net)
 
 
 V = ('#FFE24A', '#4E4592')
-DS = [('1. Một tia lớn mỗi cánh', lambda: thu(*V)), ('2. Tách đôi cánh trái', lambda: thu(*V, (TIA[0], *TRAI_2))), ('3. Tách đôi cả hai cánh', lambda: thu(*V, (*PHAI_2, *TRAI_2)))]
+DS = [('1. Một tia lớn mỗi cánh', lambda: thu(''.join(set_nhanh(*q, 7, *V) for q in TIA))), ('2. Tách đôi hai cánh, dáng mới', lambda: thu(ve_tia_2(*V)))]
 
 if __name__ == '__main__':
     if sys.argv[1:]:
         G.soi(sys.argv[1], DS)
     else:
-        G.bang(d.t.D, 'thu-loi-bang', DS, 3)
+        G.bang(d.t.D, 'thu-loi-bang', DS, 2)
