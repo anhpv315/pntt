@@ -748,6 +748,7 @@ def tran_ung(da, f, vuot=((-14, 5, 11), (-6, 12.5, 0), (4, 14.5, -11)), nguoc=Fa
 
 
 # Chân sau: vuốt trên giữ như chân trước, thứ tự lớp đảo lại (vuốt dưới cùng nằm ngoài cùng); gốc vuốt giữa, vuốt dưới dồn sát lại, cách đều; góc xoay bù để mũi vẫn xòe (user 2026-12-25)
+BAN_CHAN_SAU = -101
 VUOT_SAU = ((-4.6, 1.9, 26), (-.3, 8.2, 8), (4, 14.5, -11))
 
 
@@ -774,8 +775,9 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
             q[0], q[1], q[12] = '-54.5 8', '-62 13.5', '-64 38'      # nắn hai bên gối cho liền với đùi
             ong_ = f'{q[0]}C{q[1]} {q[2]} {q[3]}C{q[4]} {q[5]} {q[6]}L{q[7]}C{q[8]} {q[9]} {q[10]}C{q[11]} {q[12]} {q[13]}'
             lat = f'<g transform="matrix({a_:.4f} {b_:.4f} {b_:.4f} {-a_:.4f} {e_:.2f} {f_:.2f})">'
-            got += n_('M-93 46L-97 48L-103 49', 20, '#17191F')      # nối gót với ngón cho mu bàn chân liền một đường
-            thit += n_('M-93 45.5L-97 47.5L-103 48.5L-107.5 39L-107 33', 12, da)      # mép trước bàn chân tròn đều, không khấc
+            m_ = BAN_CHAN_SAU      # mép trước bàn chân; càng gần -92 bàn chân càng ngắn, móng lộ càng nhiều (user 2026-12-25)
+            got = n_(f'M-92 34L{m_} 35.5', 26.5, '#17191F') + n_(f'M-94 45L{m_ + 1} 47', 20, '#17191F')
+            thit = n_(f'M-88 34.5L-95 35L{m_} 35.5', 17, da) + n_(f'M-94 44.5L{m_ + 1} 46.5L{m_ - 2.5} 39L{m_ - 2} 33', 12, da)
             got, thit = lat + got + '</g>', lat + thit + '</g>'
         dui, sau_goi = ('-26-20-44-4', '-42 33.2') if la_sau else ('-26-20-45-5', '-32 27')
         dui_v, sau_v = ('-36-10-45 1', '-43 33.4') if la_sau else ('-38-8-47 1', '-41 31')
@@ -785,7 +787,7 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
         assert n2 == n3 == 1
         vien, ngon, vuot = (dat(-103.5 if la_sau else -101, 37.5 if la_sau else 34, k * (co_sau if la_sau else 1), x, goc) for x in bo_phan)
         if la_sau:      # chân sau dùng đúng bộ móng chân trước, lật theo bàn chân (user 2026-12-25)
-            return lat + vuot + vien + '</g>' + got + chan_ + thit + lat + ngon + '</g>'      # bàn chân đè lên, che gốc móng (user 2026-12-25)
+            return lat + vuot + '</g>' + got + chan_ + thit      # bàn chân đè lên, che gốc móng (user 2026-12-25)
         return vien + got + chan_ + thit + ngon + vuot
     s, n = re.subn(ba, thay, s)
     assert n == 4
