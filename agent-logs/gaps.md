@@ -2,7 +2,7 @@
 
 ## Đang mở
 
-- **G-129** 🟠 🔓 Hình Mặc Giao đã chốt (đen, hai sừng) lệch truyện: đọc chương read_order 203, sau khi lột da hoá giao thì thân trắng, một sừng đen, móng trắng; con đen trước đó chưa có sừng. Chờ user quyết: giữ, hay đổi màu và sừng.
+- **G-129** 🟠 🔓 Hình Mặc Giao trên web (đen) lệch truyện: read_order 203 tả thân trắng, một sừng đen, móng trắng; bản vẽ mới cũng còn đen. Chờ user quyết. (Chân Long, Thiên Long đã thay bản mới 2026-12-25.)
 - **G-130** ⚪ 🔓 `transforms` của Lục Dực Sương Công (x00004) ghi "sáu cánh" ở mốc 1157; chương gốc 1157-1158 mới bốn cánh, sáu cánh từ 1230-1231. Mốc hình đã đặt đúng 1230, dữ liệu dòng đời chưa sửa.
 - **G-131** ⚪ 🔓 Toan Lang Thú (x00148) trong DB không có mô tả ngoại hình; chương gốc 1208 tả rõ: cự lang màu xanh, sừng dài đen nhánh, giáp dày từ eo lưng đến tứ chi. Hình đã vẽ theo truyện, dữ liệu chưa bổ sung.
 

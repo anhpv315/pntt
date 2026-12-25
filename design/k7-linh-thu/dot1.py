@@ -389,10 +389,20 @@ def loi_thu():
 
 
 def chan_long():
-    """1315: đầu rồng như đúc bằng vàng ròng, đôi sừng vàng như hai cây nhỏ; 2019: chân long ánh vàng rực rỡ."""
+    """1315: đầu rồng như đúc bằng vàng ròng, đôi sừng vàng như hai cây nhỏ; 2019: chân long ánh vàng rực rỡ.
+    User 2026-12-25: vẽ theo mô tả trên khung rồng mẫu: sừng nhiều nhánh như cây, quầng kim quang, bay trên mây nên không bóng đất."""
     import dot2      # hình mẫu rồng user chốt 2026-12-25 (nạp trong hàm vì dot2 viết sau)
     s = dot2.rong({'#4F7DAE': '#F2BE35', '#3E6893': '#D8942A', '#EFE3C2': '#FFE27A', '#F0E3BC': '#FFF1BE', '#CBB98A': '#D9A64A', '#E2B24A': '#E0672E', '#F2D27A': '#D8483E', '#F0C24A': '#5AB7E8'}, '#A86A1C', may=True)
-    return dat(8, 0, 1.3, s.replace('#17191F" stroke-width', '#3A2410" stroke-width'))
+    s = re.sub(r'^<ellipse[^>]*/>', '', s)
+    sung = re.search(r'<path d="M92 335L142 362[^>]*/>', s)[0]
+    net = 'fill="#FFE27A" stroke="#17191F" stroke-width="9.52" stroke-linejoin="round" stroke-linecap="round"'
+    nhanh = ''.join(f'<path d="{d}" {net}/>' for d in (
+        'M168 286C196 288 208 270 214 250C218 236 236 238 234 254C232 290 204 318 166 322Z',       # nhánh ngoài
+        'M214 262C236 264 248 254 256 242C264 234 274 244 268 254C256 276 236 286 212 284Z',       # chạc của nhánh ngoài
+        'M168 214C160 190 164 170 178 160C190 154 196 166 188 172C180 182 184 198 188 214Z'))      # ngọn
+    s = s.replace(sung, nhanh + sung)
+    s = dat(8, 0, 1.24, s.replace('#17191F" stroke-width', '#3A2410" stroke-width'))
+    return dot2.quang(s, '#FFD24A', ((34, .16), (18, .26))) + s
 
 
 THIEN_VANG = {'#4F7DAE': '#E2A32B', '#3E6893': '#B87A1C', '#EFE3C2': '#FFF6DA', '#F0E3BC': '#FFF3CC', '#CBB98A': '#D0A24C', '#E2B24A': '#FFFFFF', '#F2D27A': '#4FA6DE', '#F0C24A': '#4CC38E'}

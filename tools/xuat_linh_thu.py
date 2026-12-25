@@ -23,6 +23,7 @@ import dot1 as d1  # noqa: E402
 import dot1_lai as dl  # noqa: E402
 import dot2 as d2  # noqa: E402
 import dot_bu as bu  # noqa: E402
+import trung_moi as tm  # noqa: E402
 import linh_thu as lt  # noqa: E402
 
 HINH = {
@@ -64,12 +65,12 @@ HINH = {
     'x00073': ('Du Thiên Côn Bằng', d1.du_thien, 1120),
     'x00078': ('Mặc kỳ lân', dl.mac_lan, 1560),
     'x00081': ('Kim Tủy Tinh Trùng', d1.tinh_trung, 1341),
-    'x00093': ('Tử Văn Phệ Kim Trùng', d1.tu_van, 1801),
+    'x00093': ('Tử Văn Phệ Kim Trùng', tm.tu_van, 1801),                # trùng vàng, văn tự tím
     'x00097': ('Hợp Tức thú', d1.hop_tuc, 1846),
     'x00099': ('Hoàng Lương thạch linh', d1.thach_linh, 1873),  # lộ mắt thứ ba màu đỏ
     'x00102': ('Thanh Loan', d1.thanh_loan, 2012),
-    'x00104': ('Thiên Long', d1.thien_long, 2076),              # hư ảnh; trước đó chỉ nhắc tên
-    'x00106': ('Ngụy Phệ Kim Trùng Vương', d1.nguy_vuong, 2140),
+    'x00104': ('Thiên Long', d1.thien_long, 2262),              # ngũ trảo kim long, vảy, bốn râu; trước đó chỉ nhắc tên/hư ảnh
+    'x00106': ('Ngụy Phệ Kim Trùng Vương', tm.nguy_vuong, 2140),
     'x00107': ('Xa Khấp Tử', d1.xa_khap, 2209),
     'x00148': ('Toan Lang Thú', dl.toan_lang, 1209),
     'x00217': ('Tam Thủ Ma Giao', d1.tam_thu, 2041),            # hắc giao ba đầu hiện thân
@@ -153,7 +154,6 @@ DOT_SAU = {
     'x00209': ('Thanh Đồng khôi lỗi', 'Thanh Đồng khôi lỗi', 1833),
     'x00214': ('Điệp Vĩ Thú', 'Điệp Vĩ Thú', 1955),
     'x00216': ('Hàn Thủy Tê', 'Hàn Thủy Tê', 2076),
-    'x00218': ('trùng vương (Phệ Kim Trùng sắp thành)', 'trùng vương (Phệ Kim Trùng)', 2036),
     'x00220': ('Từ Quang Thú', 'Từ Quang Thú', 2125),
     'x00222': ('đàn ong đỏ', 'đàn ong đỏ', 2095),
     'x00223': ('minh trùng tự bạo', 'minh trùng tự bạo', 2153),

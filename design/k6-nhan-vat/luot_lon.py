@@ -168,7 +168,7 @@ BANG = {
     F('Điền Phi Nhi', 'Chân Long tộc, da trắng, sừng ngắn xanh biếc', '#FEF4EF', '#1F1E28', '#8CCB9E', '#F4FBF0', '#3F9A78', sau='dai', mai='bay', nhin='nu', mong='#3FA88A', may='lieu', mieng='son', moi='#D2505A', co_ao='v', sung='#3FC7A6', phu=['giac_ngan'], lot='may', van='#F4FBF0'),
     M('Vô Cấu lão tổ', 'nửa người nửa thi, da ngăm, thật thà đờ đẫn', '#94705A', '#2C2826', '#7E8A92', '#D2D4CC', '#474F56', vai=(1.16, 1.08), sau='khong', dinh='nho', cai='dai', tram='#474F56', mai='nguoc', nhin='trang', mong='#C9CCC4', may='thang', mieng='mim', co_ao='tron'),
     F('Hoa Tây tiên tử', 'đạo lữ Vô Cấu, kiều mị như hoa', '#FEEBE2', '#4A2430', '#F2789A', '#FFF0E4', '#C23A62', sau='song', dinh='tron', cai='hoa', tram='#FFD0DC', mai='bay', nhin='nu_sac', mong='#B0486A', may='lieu', mieng='son', moi='#D21E3E', co_ao='v', lot='vay', ao2='#FBD2C4'),
-    M('Kim Đồng', 'Phệ Kim Trùng Vương, tiểu nhân tử kim', '#D9AE5E', '#5C3A78', '#7A4C9A', '#F0C858', '#F0C858', co=.86, sau='khong', mai='ngan', nhin='nu_to', mong='#9A5CD0', may='kiem', mieng='mim', co_ao='tron', phu=['rau_trung', 'canh_giap'], lot='vien'),
+    M('Kim Đồng', 'Phệ Kim Trùng Vương, tiểu nhân tử kim', '#D9AE5E', '#5C3A78', '#7A4C9A', '#F0C858', '#F0C858', co=.86, sau='khong', mai='ngan', nhin='nu_to', mong='#9A5CD0', may='kiem', mieng='mim', co_ao='tron', phu=['aura_vang_tim', 'rau_trung', 'canh_giap'], lot='vien'),
 ]),
 9: ('Ma giới, giới ngoại', [
     M('Phi Nha', 'thiếu niên ma tộc gầy yếu, áo trắng, lạnh như băng', '#EEF1F6', '#5A5F78', '#F6F8FC', '#8A90AC', '#5A5F78', co=.93, vai=(.9, 1), sau='vai', mai='toi', nhin='sac', mong='#7A8FD0', may='kiem', mieng='meo', co_ao='dung'),
@@ -328,3 +328,12 @@ if __name__ == '__main__':
     assert len({c.ten for c in tat}) == len(tat)
     d.joinpath('tat-ca.svg').write_text(v.bang(tat, 12), encoding='utf8')
     print(len(tat), 'người')
+
+# user 2026-12-25: Phệ Kim Trùng Vương (Kim Đồng) toàn thân aura ánh vàng pha tím
+def _aura_vang_tim(c):
+    g = lambda i, m, a: f'<radialGradient id="{i}"><stop offset="0" stop-color="{m}" stop-opacity="{a}"/><stop offset=".6" stop-color="{m}" stop-opacity="{a * .7}"/><stop offset="1" stop-color="{m}" stop-opacity="0"/></radialGradient>'
+    e = lambda i, rx, ry: f'<ellipse cx="0" cy="-205" rx="{rx}" ry="{ry}" fill="url(#{i})"/>'
+    return '<defs>' + g('kdv', '#FFD24A', .85) + g('kdt', '#A866E8', .65) + g('kdl', '#FFF3B0', .9) + '</defs>' + e('kdv', 196, 250) + e('kdt', 160, 220) + e('kdl', 118, 172)
+
+
+v.SAU['aura_vang_tim'] = _aura_vang_tim

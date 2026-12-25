@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Linh thú: đưa 129 hình lên web và deploy
+task: Linh thú: sửa trùng vương, Kim Đồng, rồng
 state: PAUSED
-stopped_at: Đã deploy 129 hình linh thú lên pnttwiki.io.vn; push GitHub chưa được (máy thiếu thông tin đăng nhập)
-next: Chọn cách vẽ đợt 4 (riêng từng con hay chung khung)
-blocker: Chờ user: git push; cách vẽ đợt 4; Mặc Giao, Chân Long, Thiên Long (G-129)
+stopped_at: Đã sửa tại máy: Tử Văn, Ngụy vương, aura Kim Đồng, gộp 4 mục trùng, ẩn x00218, Chân Long, Thiên Long mới; chờ user duyệt, chưa deploy
+next: User duyệt rồi deploy
+blocker: Chờ user: duyệt; git push; cách vẽ đợt 4; Mặc Giao (G-129)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
 
