@@ -721,12 +721,13 @@ def dia_giao():
     return giao_('#5E4424', MUC='#9A7A4A', MUC2='#6E5230', MUC3='#463018', BUNG='#E6D0A0', VAN='#B8985E', BOM='#6E5230', LUC='#F0A92B')
 
 
-def canh_ret(goc=-40, k=1.42):
+def canh_ret(goc=-40, k=1.42, rong=1.28):
     """Đôi cánh trong của khung 23 rết (user chọn 2026-12-25): phiến thon dài có vân, mỗi bên một cánh lớn mọc từ lưng. Cổ rắn lệch phải nên gốc cánh trái dời vào khuất sau cổ."""
     s = G.doc('23')
     phien, van = (re.search(r'd="(' + m + '[^"]*)"', s)[1] for m in ('M0,0 C37.5,-33', 'M8,-1 C60.0'))
+    phien, van = (re.sub(r'(-?[\d.]+),(-?[\d.]+)', lambda m: f'{m[1]},{float(m[2]) * rong:.1f}', d) for d in (phien, van))      # bản cánh rộng hơn khung rết một chút (user 2026-12-25)
     c = G.p(phien, '#FBFDFF', 4 / k) + n_(van, 2, '#A9CFE0')
-    return dat(40, -146, k, c, goc) + G.lat(dat(-12, -140, k * 1.16, c, goc + 5))
+    return dat(30, -148, k * 1.04, c, goc) + G.lat(dat(-12, -140, k * 1.16, c, goc + 5))
 
 
 def phi_xa():

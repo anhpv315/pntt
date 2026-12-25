@@ -262,7 +262,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Ma · băng (cánh băng)
 - **Bối cảnh:** Ma giới, seq 1815–1818, hơn trăm con từ túi da của Ma tộc lam văn
 - **Truyện tả:** Dài ba thước, toàn thân lam óng ánh, sau lưng một đôi cánh bằng băng trong suốt; miệng phun từng đoàn lam sắc hàn khí (seq 1815:413, 1816:41)
-- **Vẽ và lý do:** Theo góp ý user: thân lam một màu, điểm sao và chấm lấp lánh thưa; đôi cánh trong của khung 23 rết, mỗi bên một cánh lớn (`canh_ret()`); phun hàn khí cùng kiểu Hàn Giao
+- **Vẽ và lý do:** Theo góp ý user: thân lam một màu, điểm sao và chấm lấp lánh thưa; đôi cánh trong của khung 23 rết, mỗi bên một cánh lớn, bản rộng hơn khung khoảng 1,3 lần (`canh_ret()`); phun hàn khí cùng kiểu Hàn Giao
 - **Cần soi:** Truyện ghi hàn khí màu lam; vẽ trắng sương theo ý user ở Hàn Giao
 - **Duyệt:** User góp ý 2026-12-25: thân màu đơn giản điểm lấp lánh; cánh dùng cánh rết (bỏ cánh phiến băng nhọn và cánh lông vũ); đã sửa, chờ xem lại
 
