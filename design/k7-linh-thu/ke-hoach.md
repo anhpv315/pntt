@@ -11,7 +11,14 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - [ ] B6. Đợt 2 (2 lô): như B5
 - [ ] B7. Đợt 3 (khôi lỗi, quỷ/thi từ 2 lô): như B5
 - [ ] B8. Hình các giai đoạn tiến hóa (~10–15)
-- [ ] B9. Đợt 4 (1 lô): lọc con có tên riêng, đọc chương bổ sung mô tả, rồi vẽ theo lô
+- [ ] B7b. Vẽ bù 19 mục (mục "Đợt bù" trong `danh-sach.md`): con truyện không tả hình, đại diện các tộc, và 5 mục từng xếp nhầm
+- [ ] B9. Đợt 4 (1 lô): lọc sơ ở `loc-dot4.md`; đọc chương, vẽ mọi con suy ra được hình; không suy ra được gì thì dùng hình bóng không xác định
+
+## Phạm vi mục linh thú (user chốt 2026-12-25)
+- Đã có hình ở mục nhân vật: là nhân vật, không xếp vào linh thú. Hình thái phép, hư ảnh: không phải linh thú. Tên gọi chung: tạm ẩn. Cả ba ẩn bằng `hidden` trong `data/audit/curate.json`.
+- Một loài hoặc nhóm nhiều con (Liệt Phong Thú, Tu La Thù) không phải là nhân vật dù có một cá thể đã vẽ.
+- Truyện không tả hình: vẫn vẽ, suy từ tên, mô tả, môi trường sống. Nhóm người, chủng tộc: vẽ một hình đại diện cho tộc.
+- Hình bóng không xác định chỉ dùng khi không suy ra được gì (dáng, giống loài, màu).
 
 ## Phong cách (user góp ý 2026-12-24)
 - Giữa hai cực: không thú bông (lần 1), không nhiều chi tiết (lần 2). Dáng theo phim, mảng phẳng + 1 mảng tối, viền 3,6, đầu và mắt hơi to, ít đốt và vân.

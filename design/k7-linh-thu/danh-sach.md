@@ -34,11 +34,12 @@
 - **dáng người (dùng khung chibi sẵn có)** (7): đồng giáp luyện thi, huyết khôi lỗi, Yêu thi (Cực Âm), Quỷ Dạ Xoa, Xương Nô, Âm giáp huyền quỷ, Thanh Đồng khôi lỗi
 - **dáng riêng (cá, cây...)** (1): khôi lỗi thú
 
-## Bỏ qua (47)
+## Đợt bù (19)
 
-- **hình thái phép, hư ảnh (không phải một con vật)** (15): Ngũ Tử Đồng Tâm Ma, Mộ Lan thánh cầm, tử huyết khôi lỗi, Thải Phượng, Hắc mãng một sừng, Chí Dương Hỏa Nha, Thái Âm hỏa nha, Ngân xà, Bàn long, ma sư ba đầu, băng giao, Tử Sắc Khổng Tước, Phạm Thánh Ma Thần, Quái Giao, Ngân giao (nam tử họ Khuê)
-- **nhóm người, chủng tộc** (4): Già Luân Chiến Ma, Vạn Tượng Ma Kỵ, Linh tộc, Thiên Mục Cự Nhân *
-- **không tả hình, tên không gợi dáng** (10): La Miên Thú, Âm thú, Khôi lỗi ác quỷ, Âm Quỷ, Ảnh trùng thú, băng sát yêu vương, La Hầu Thú, Ngân sắc Tam nhãn ám thú, minh trùng tự bạo, Thiên Ngoại Ma Đầu (kiếp số) *
-- **nhân vật đã có hình** (18): Phệ Kim Trùng Vương, Cửu Khúc Linh Sâm, Minh Trùng Mẫu *, Oa oa *, Băng Phượng *, Ngân Nguyệt *, Ma viên *, Liệt Phong Thú, Ngân sí dạ xoa *, Tu La Thù *, huyết giao, Chi tiên *, Dương Lộc *, Ma ngạc, Mộc Linh Anh *, Hắc phượng, Đa nhãn ma *, trùng vương (Phệ Kim Trùng sắp thành)
+- **thú bốn chân** (5): Liệt Phong Thú, La Miên Thú, Âm thú, La Hầu Thú, Ngân sắc Tam nhãn ám thú
+- **rắn, giao** (1): huyết giao
+- **nhện, cua, bọ cạp, thằn lằn nhiều chân** (1): Tu La Thù *
+- **bọ, kiến, ong, ngài** (3): Ảnh trùng thú, trùng vương (Phệ Kim Trùng sắp thành), minh trùng tự bạo
+- **dáng người (dùng khung chibi sẵn có)** (9): tử huyết khôi lỗi, Già Luân Chiến Ma, Vạn Tượng Ma Kỵ, Khôi lỗi ác quỷ, Âm Quỷ, Linh tộc, Thiên Mục Cự Nhân *, băng sát yêu vương, Thiên Ngoại Ma Đầu (kiếp số) *
 
 `*` = cũng có trang nhân vật, soi hình đã có trước khi vẽ.
