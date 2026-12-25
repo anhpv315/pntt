@@ -299,17 +299,15 @@ def di_thu_dau_ca():
     # bỏ chóp đuôi cũ: cắt đuôi gốc theo đường nối hai mép đuôi ở y ~ -91 (vùng x 150-300 chỉ có đuôi);
     # nối một đoạn đuôi thuôn liền viền hai bên, có dải bụng; chín đuôi mảnh giấu gốc trong đoạn này, tách ra ở ngọn (user 2026-12-26)
     for k, (g, L, h) in enumerate(((-80, 128, 1), (-72, 136, -1), (-90, 118, 1), (-64, 124, 1), (-78, 144, -1), (-58, 112, -1), (-86, 132, -1), (-68, 122, 1), (-82, 112, -1))):
-        x0, y0 = 177.5 + k * 1.6, -100
+        x0, y0 = 177.5 + k * 1.6, -106
         ux, uy = math.cos(math.radians(g)), math.sin(math.radians(g))
         q = lambda a_, b_: (x0 + L * (a_ * ux - b_ * h * uy), y0 + L * (a_ * uy + b_ * h * ux))
         duoi += thuon((x0, y0), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
                                  (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 8.5, '#F6CC52', 2.6, .2)
-    khuc = lambda y: f'M169.4,-82.1 C170.6,-88 172.3,-96 172.9,-100 C173.5,-106 174,-110 174.6,{y} L193,{y} C194.5,-108 195.5,-100 196,-91 C196.3,-86 196.3,-82 196.3,-77.7Z'      # khúc đuôi ngắn nối tiếp chỗ cắt
-    nen = f'<path d="{khuc(-124)}" fill="#F0BE3A"/><path d="M186.2,-78 C187.4,-90 189.6,-100 190,-124 L193,-124 C194.5,-108 195.5,-100 196,-91 C196.3,-86 196.3,-82 196.3,-78Z" fill="#FFF0B8"/>'
-    phu = f'<path d="{khuc(-114)}" fill="#F0BE3A"/><path d="M186.2,-78 C187.4,-90 189.6,-100 190,-114 L193.4,-114 C194.8,-106 195.5,-100 196,-91 C196.3,-86 196.3,-82 196.3,-78Z" fill="#FFF0B8"/>'      # che gốc chín đuôi, không viền
-    hai_mep = f'<path d="M169.4,-82.1 C170.6,-88 172.3,-96 172.9,-100 C173.5,-106 174,-110 174.6,-116 M196.3,-77.7 C196.3,-82 196.3,-86 196,-91 C195.5,-100 194.5,-108 193.2,-116" fill="none" stroke="#17191F" stroke-width="{t.NET}" stroke-linecap="round"/>'
-    noi = phu + hai_mep
-    duoi = nen + duoi
+    # đoạn nối: đuôi gốc thuôn tiếp lên thành chóp tròn ngắn, viền liền hai mép và chóp; gốc chín đuôi giấu sau chóp, các đuôi tỏa ra từ đầu đuôi (user 2026-12-26)
+    vien = 'M169.4,-82.1 C170.6,-88 172.3,-96 173.6,-103 C175.4,-114 179,-124 185,-126 C191,-124 194.4,-114 195.4,-102 C196,-92 196.3,-84 196.3,-77.7'
+    noi = (f'<path d="{vien}Z" fill="#F0BE3A"/><path d="M186.2,-78 C187.4,-90 189.4,-102 190,-122 C192.6,-118 194.6,-110 195.4,-102 C196,-92 196.3,-84 196.3,-78Z" fill="#FFF0B8"/>'
+           + f'<path d="{vien}" fill="none" stroke="#17191F" stroke-width="{t.NET}" stroke-linejoin="round" stroke-linecap="round"/>')
     s = '<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z M150 -86L300 -80V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi + noi
     duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
