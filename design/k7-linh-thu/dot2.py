@@ -738,16 +738,16 @@ def phi_xa():
     return canh_ret() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -5)
 
 
-def tran_ung(da, f, vuot=((-14, 5, 11), (-6, 12.5, 0), (4, 14.5, -11))):
-    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. vuot: (x, y, góc xoay quanh gốc) của ba vuốt; vuốt cuối là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25). Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
+def tran_ung(da, f, vuot=((-14, 5, 11), (-6, 12.5, 0), (4, 14.5, -11)), nguoc=False):
+    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. vuot: (x, y, góc xoay quanh gốc) của ba vuốt; vuốt cuối là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25); nguoc=True đảo thứ tự lớp. Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
     lech = ((3, 1), (3, -1.5), (2, -3.5))      # đầu ngón so với gốc vuốt
     ngon = ' '.join(f'M0,0 L{x + a:g},{y + b:g}' for (x, y, _), (a, b) in zip(vuot, lech))
     v = lambda x, y, k: G.p(f'M{x + 2},{y - 6} C{x - 17 * k:.1f},{y - 8} {x - 27 * k:.1f},{y + 5} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 12 * k:.1f} {x - 10 * k:.1f},{y + 6} {x + 2},{y + 5}Z', f, 3.4)
     xoe = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">{v(x, y, k)}</g>'      # gốc vuốt giữ nguyên, chỉ mũi hơi giãn ra (user 2026-12-25)
-    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + ''.join(xoe(x, y, k, g) for (x, y, g), k in zip(vuot, (.84, .77, .72)))
+    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + ''.join([xoe(x, y, k, g) for (x, y, g), k in zip(vuot, (.84, .77, .72))][::-1 if nguoc else 1])
 
 
-# Chân sau: vuốt trên (ngoài cùng) giữ như chân trước; gốc vuốt giữa, vuốt dưới dồn sát lại, cách đều; góc xoay bù để mũi vẫn xòe (user 2026-12-25)
+# Chân sau: vuốt trên giữ như chân trước, thứ tự lớp đảo lại (vuốt dưới cùng nằm ngoài cùng); gốc vuốt giữa, vuốt dưới dồn sát lại, cách đều; góc xoay bù để mũi vẫn xòe (user 2026-12-25)
 VUOT_SAU = ((-4.6, 1.9, 26), (-.3, 8.2, 8), (4, 14.5, -11))
 
 
@@ -758,7 +758,7 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
 
     def thay(m):
         goc, da, la_sau = next(chan)
-        duoi, tren = tran_ung(da, f, VUOT_SAU) if la_sau else tran_ung(da, f)
+        duoi, tren = tran_ung(da, f, VUOT_SAU, nguoc=True) if la_sau else tran_ung(da, f)
         # cổ chân to ra, mặt dưới gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót cho tự nhiên; khấc lùi về phía thân để gót to (user 2026-12-25)
         # cẳng chân thon lại từ cổ chân, bàn chân giữ nguyên cỡ (user 2026-12-25)
         ong_ = '-57 11C-67 18-80 21.5-92 23C-96 23.5-99 24-101 26L-102 43C-102 47-99 48.6-93 47.6C-79 46-64 42-50 35'
