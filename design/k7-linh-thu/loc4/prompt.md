@@ -14,10 +14,11 @@ LOẠI (luật user đã chốt):
 - PHAN_VAN: đã đọc chương mà vẫn không đủ căn cứ chọn; ghi rõ vì sao vào ly_do.
 
 Cách làm:
-1. Đọc gói. Phán từ mô tả DB + đoạn trích nếu đủ rõ.
-2. Thiếu căn cứ (nhất là mục ghi "không thấy tên", hoặc phân vân PHEP/VE, THUONG/VE) thì mở chương gốc: file data/chapters/NNNN.txt (NNNN = seq, 4 chữ số). Seq từ ro: sqlite3 data/pntt.db "select seq from chapters where read_order=RO". Dùng grep -n -i "<tên hoặc từ khóa>" trên file đó (và 1-2 chương sau) rồi chỉ đọc ±15 dòng quanh chỗ khớp; không đọc cả chương nếu không cần. Tên trong DB có thể viết lệch, thử từ khóa ngắn.
-3. "hinh" lấy từ lời truyện, không bịa. Chỉ cần điền khi loai = VE.
-4. Ghi file JSON hợp lệ (kiểm bằng: python3 -c "import json;d=json.load(open('design/k7-linh-thu/loc4/kq-{NN}.json'));print(len(d))" phải ra đúng số mục của gói).
+1. Đọc từng mục: mô tả DB + các đoạn trích (đã lấy sẵn quanh tên, hoặc quanh cụm hai chữ của tên khi tên do máy đặt). Không cần mở chương gốc; chỉ mở khi đoạn trích không nói gì về con vật VÀ mô tả DB không đủ chọn loại: Read file data/chapters/NNNN.txt (NNNN = seq 4 chữ số, seq trong đoạn trích; mục không có đoạn trích thì seq = ro), dùng offset/limit hoặc Grep để chỉ đọc phần liên quan.
+2. Mỗi mục xét riêng. "ly_do" phải nêu căn cứ CỤ THỂ của chính mục đó (dẫn vài chữ trong đoạn trích hoặc mô tả, vd "lửa hóa thành chim do Hàn Lập thi pháp"); CẤM câu chung kiểu "theo mô tả DB và đoạn trích". 
+3. Cân nhắc kỹ VE với PHEP: con vật tồn tại riêng (kể cả linh hỏa, linh thể có ý thức riêng, khí linh có hình thú sống) là VE; còn thứ chỉ hiện ra lúc thi pháp rồi tan (lửa/kiếm quang/hắc khí hóa hình thú, hư ảnh, phân thân, người biến thân) là PHEP. Cân nhắc THUONG với VE: chim thú bình thường làm nền thì THUONG. Không chắc giữa hai loại thì chọn PHAN_VAN và ghi cả hai khả năng vào ly_do — đừng mặc định VE.
+4. "hinh": chỉ điền khi loai = VE, lấy từ lời truyện trong đoạn trích hoặc mô tả DB (loài, màu, dáng), không bịa; không có thì để rỗng.
+5. Ghi file JSON hợp lệ rồi kiểm: python3 -c "import json;d=json.load(open('design/k7-linh-thu/loc4/kq-{NN}.json'));print(len(d))" phải ra đúng số mục của gói.
 
 Báo cáo cuối (chỉ đúng khung này):
 STATUS: OK | PARTIAL | FAIL

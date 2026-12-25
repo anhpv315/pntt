@@ -3,7 +3,7 @@
   .venv/bin/python -B design/k7-linh-thu/loc4_goi.py [--per 40]   -> loc4/goi-NN.md (đầu vào), worker ghi loc4/kq-NN.json
   .venv/bin/python -B design/k7-linh-thu/loc4_goi.py --gop         -> kiểm đủ mục, gộp thành loc4/ket-qua.md
 
-Mỗi mục: tên + tên khác, read_order đầu, mô tả DB, tối đa 3 đoạn trích (±300 ký tự) quanh tên trong 3 chương từ mốc đầu.
+Mỗi mục: tên + tên khác, read_order đầu, mô tả DB, tối đa 3 đoạn trích (±400 ký tự) quanh tên (không thấy nguyên tên thì quanh cụm hai chữ của tên) trong 3 chương từ mốc đầu.
 Cùng truy vấn với loc_dot4.py (creature, chỉ 1 lô, chưa ẩn, không generic).
 """
 import json
@@ -24,19 +24,30 @@ def muc(db):
     for i, ten, ro, mt in db.execute(q).fetchall():
         names = [ten] + [n for (n,) in db.execute('select distinct name from entity_names where entity_id=?', (i,)) if n and n != ten]
         trich = []
-        for seq, t in db.execute('select seq, text from chapters where read_order between ? and ? order by read_order', (ro or 0, (ro or 0) + 2)):
-            for n in sorted(set(names), key=len, reverse=True):
-                for m in re.finditer(re.escape(n), t, re.I):
-                    a = max(0, m.start() - 300)
-                    if any(s == seq and abs(a - x) < 300 for s, x, _ in trich):
-                        continue
-                    trich.append((seq, a, ' '.join(t[a:m.end() + 300].split())))
+        chs = db.execute('select seq, text from chapters where read_order between ? and ? order by read_order', (ro or 0, (ro or 0) + 2)).fetchall()
+        # tên do bước trích xuất tự đặt (vd "con rết bảo vệ Tử hầu hoa") thường không có nguyên cụm trong truyện:
+        # thử nguyên tên trước, không thấy thì thử từng cụm hai chữ của tên (bỏ cụm toàn hư từ)
+        hu = {'con', 'của', 'cái', 'các', 'những', 'một', 'hai', 'ba', 'bị', 'do', 'và', 'trong', 'với', 'là', 'loài', 'đàn', 'bầy', 'thú', 'yêu'}
+        doi = []
+        for n in names:
+            w = re.sub(r'[()\[\],.:;"]', ' ', n.lower()).split()
+            doi += [f'{a} {b}' for a, b in zip(w, w[1:]) if not ({a, b} <= hu)]
+        for tu in (sorted(set(names), key=len, reverse=True), list(dict.fromkeys(doi))):
+            if trich:
+                break
+            for seq, t in chs:
+                for n in tu:
+                    for m in re.finditer(r'(?<!\w)' + re.escape(n) + r'(?!\w)', t, re.I):
+                        a = max(0, m.start() - 400)
+                        if any(s == seq and abs(a - x) < 400 for s, x, _ in trich):
+                            continue
+                        trich.append((seq, a, ' '.join(t[a:m.end() + 400].split())))
+                        if len(trich) >= 3:
+                            break
                     if len(trich) >= 3:
                         break
                 if len(trich) >= 3:
                     break
-            if len(trich) >= 3:
-                break
         yield i, names, ro, mt, trich
 
 
