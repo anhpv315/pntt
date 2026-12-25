@@ -746,7 +746,7 @@ def tran_ung(da, f, sau=False):
     if sau:      # chân sau: vuốt chĩa xuống rồi cong mũi về phía sau (user 2026-12-25)
         cong_ = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">' + G.p(f'M{x + 5.5},{y - 3} C{x + 7},{y + 12 * k:.1f} {x - 1},{y + 25 * k:.1f} {x - 17 * k:.1f},{y + 25 * k:.1f} C{x - 8 * k:.1f},{y + 19 * k:.1f} {x - 5.5},{y + 11 * k:.1f} {x - 5.5},{y - 1}Z', f, 3.4) + '</g>'
         ngon = 'M0,0 L-9,6.5 M0,0 L-3,11 M0,0 L4,11.5'
-        return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + cong_(-3.8, 12.8, .8, 0) + cong_(-10.5, 9.5, .84, 6) + cong_(2.8, 13.8, .76, -6)      # gốc ba vuốt sát nhau, chồng nhiều; vuốt giữa nằm lớp dưới cùng, hai vuốt ngoài đè lên (user 2026-12-25)
+        return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + cong_(2.8, 13.8, .76, -6) + cong_(-3.8, 12.8, .8, 0) + cong_(-10.5, 9.5, .84, 6)      # gốc ba vuốt sát nhau, chồng nhiều; vuốt trên cùng nằm ngoài cùng, vuốt dưới cùng nằm trong cùng (user 2026-12-25)
     return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14, 5, .84, 11) + xoe(-6, 12.5, .77, 0) + xoe(4, 14.5, .72, -11)
 
 
