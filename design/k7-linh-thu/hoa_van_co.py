@@ -53,3 +53,59 @@ def ba_nhanh(x, y, k=1, r=0, day=9, **kw):
 
 def doi(s):
     return s + G.lat(s)
+
+
+def moc_s(f=VANG_CO, sang=VANG_SANG, vien=VIEN_CO, day=8.6, nho=1, ha=0):
+    """Chữ S cuộn hai đầu, MỘT khối một viền (user 2026-12-25): xoáy nhỏ trên, thân nở, xoáy lớn dưới tại (0,0); cao ~40."""
+    ds = []                                            # (x, y, bề dày)
+    tx, ty = 3.5, -31 - ha
+    for i in range(41):                                # xoáy nhỏ: từ tâm ra, tới điểm trái nhất đang đi xuống
+        u = i / 40
+        g, r = math.pi + (1 - u) * 2.2 * math.pi, (2.2 + 4.6 * u) * nho
+        ds.append((tx + r * math.cos(g), ty + r * math.sin(g), (1.3 + 2.0 * u)))
+    P = ((tx - 6.8 * nho, ty), (tx - 6.8 * nho, ty + 18), (11, -19), (11, 0))
+    for i in range(1, 30):                             # thân
+        u = i / 30
+        b = ((1 - u) ** 3, 3 * (1 - u) ** 2 * u, 3 * (1 - u) * u * u, u ** 3)
+        ds.append((sum(k * p[0] for k, p in zip(b, P)), sum(k * p[1] for k, p in zip(b, P)), 3.3 + (day - 3.3) * u ** .8))
+    for i in range(49):                                # xoáy lớn: từ ngoài vào tâm
+        u = i / 48
+        g, r = u * 2.35 * math.pi, 11 - 8 * u
+        ds.append((r * math.cos(g), r * math.sin(g), day - (day - 3.2) * min(1, u * 1.5)))
+    tr, ph, ll = [], [], []
+    for i, (a, b, w) in enumerate(ds):
+        (x0, y0), (x1, y1) = ds[max(i - 1, 0)][:2], ds[min(i + 1, len(ds) - 1)][:2]
+        d = math.hypot(x1 - x0, y1 - y0) or 1
+        nx, ny = -(y1 - y0) / d, (x1 - x0) / d
+        tr.append((a + nx * w / 2, b + ny * w / 2))
+        ph.append((a - nx * w / 2, b - ny * w / 2))
+        if 30 <= i <= 100:
+            ll.append((a - nx * w * .18, b - ny * w * .18))
+    noi = lambda q: ' L'.join(f'{a:.1f},{b:.1f}' for a, b in q)
+    mut = [(ds[0][0], ds[0][1], ds[0][2] / 2), (ds[-1][0], ds[-1][1], ds[-1][2] / 2)]
+    s = ''.join(G.e(round(a, 1), round(b, 1), r, r, f, 1.8) for a, b, r in mut)
+    s += G.p('M' + noi(tr + ph[::-1]) + 'Z', f, 1.8)
+    s += ''.join(G.e(round(a, 1), round(b, 1), r - .4, r - .4, f, 0) for a, b, r in mut)
+    return s.replace(G.VIEN, vien) + G.n_('M' + noi(ll), 1.6, sang)
+
+
+def dai_song(duong, x_cuoi, k=.8, so=4, mut=10, x_mut=None, nen='#C8922C'):
+    """Dải sóng cổ mạ vàng đối xứng, đổ ra hai bên (user chốt từng bước 2026-12-25): chữ S `moc_s` nghiêng 30 độ, xếp sát,
+    đầu to đè đầu nhỏ, khoảng trống tô vàng sẫm liền một khối với đường viền chân.
+    duong(x) = y của đường chân; x_cuoi = tâm xoáy to ngoài cùng; k = cỡ; so = số sóng mỗi bên; x_mut = mút đường chân."""
+    x_mut = x_mut or x_cuoi + mut
+    goc = lambda x: math.atan((duong(x + .5) - duong(x - .5)))
+    def tren(x, h):                                    # điểm cách đường chân h theo pháp tuyến
+        g = goc(x)
+        return x + h * math.sin(g), duong(x) - h * math.cos(g)
+    xs = [-x_mut + 2 * x_mut * i / 60 for i in range(61)]
+    day = 'M' + ' L'.join(f'{x:.1f},{duong(x):.1f}' for x in xs)
+    trong = [x for x in xs if abs(x) <= x_cuoi]
+    cao = [tren(x, 22 * k) for x in trong[::-1]]
+    to = 'M' + ' L'.join(f'{x:.1f},{duong(x):.1f}' for x in xs) + ' L' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in cao) + 'Z'
+    ben = ''
+    for i in range(so):                                # từ ngoài vào: sóng trong đè lên đầu nhỏ của sóng ngoài
+        x = x_cuoi - i * 30.5 * k
+        a, b = tren(x, 21.5 * k)
+        ben += G.dat(round(a, 1), round(b, 1), k, G.e(0, 0, 10, 10, nen, 0) + moc_s(nho=.78, ha=4), round(math.degrees(goc(x)) - 120, 1))
+    return (G.n_(day, 6.4 * k + 1.6, VIEN_CO) + G.p(to, nen, 2.4).replace(G.VIEN, VIEN_CO) + G.p(to, nen, 0) + G.n_(day, 3.2 * k, VANG_CO) + G.n_(day, .9 * k, VANG_SANG) + doi(ben))

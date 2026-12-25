@@ -996,25 +996,8 @@ def thach_nguyen():
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
-    # user 2026-12-25: viền là dải hoa văn chữ S nằm ngang, cuộn hai đầu, móc liên tục vào nhau, mạ vàng
-    c, R = 12.5, 9.5
-    nua = []
-    for i in range(1, 17):          # từ giữa chữ S lên đỉnh vòng xoáy bên phải
-        u = i / 16
-        nua.append((3 * (1 - u) ** 2 * u * c * .6 + 3 * (1 - u) * u * u * c * .35 + u ** 3 * c, -3 * (1 - u) * u * u * R - u ** 3 * R))
-    for i in range(1, 41):          # xoáy vào trong
-        u = i / 40
-        g, r = -math.pi / 2 + u * 2.35 * math.pi, R * (1 - .66 * u)
-        nua.append((c + r * math.cos(g), r * math.sin(g)))
-    diem = [(-x, -y) for x, y in nua[::-1]] + [(0, 0)] + nua
-    d = 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in diem)
-    mot = G.n_(d, 8.6, '#4A2A12') + G.n_(d, 4.8, '#E8B33C') + G.n_(d, 1.3, '#FBE08A')
-    day_ = ''
-    for i in (-2.5, -1.5, -.5, .5, 1.5, 2.5):
-        x = i * 38.5
-        u = x / 116
-        day_ += G.dat(round(x, 1), round(-35 - 14 * u * u, 1), .98 if abs(i) < 2 else .9, mot, round(-math.degrees(math.atan(28 * u / 116)), 1))
-    s = s.replace(vien, vien.replace('#BFE0E6', '#173A47') + day_)
+    # user 2026-12-25: dải sóng cổ mạ vàng thay hẳn viền chân mai
+    s = s.replace(vien, HV.dai_song(lambda x: -23 - 13.5 * (x / 112) ** 2, 116, .84, 4, x_mut=121))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
