@@ -243,7 +243,7 @@ def hac_nghe():
 
 def thu_liet():
     """1136: "Thử Liệt hung thú ba mắt ... sinh ra có ba đầu, năm đuôi, đầu ở giữa chỉ có một con mắt, chính là Phá Diệt Pháp Mục"; tử địch trời sinh của chân long, ở Linh Giới.
-    Thân thú khung 01, ba cổ mọc từ ngực, năm đuôi sói xù mọc từ hông. Đầu giữa một mắt to giữa mặt (vẽ đang mở để nhận ra); hai đầu bên hai mắt. Màu xám tím, mắt đỏ tự chọn."""
+    Thân thú khung 01, ba đầu mọc sát vai, không cổ (user 2026-12-25), năm đuôi sói xù mọc từ hông. Đầu giữa một mắt to giữa mặt (vẽ đang mở để nhận ra); hai đầu bên hai mắt. Màu xám tím, mắt đỏ tự chọn."""
     mau = {'#F0B72F': '#6E5C80', '#B9822A': '#4E405E', '#FFE08A': '#B8A8C8', '#D3DBE6': '#F05A3A'}
     than, dau = tach01(mau)
     dau = dau.replace(d.DAU01, '<g transform="translate(0,167)">', 1)      # tâm đầu về (0,0)
@@ -254,9 +254,8 @@ def thu_liet():
     bong_ = d.duoi_bong('#6E5C80', '#4E405E')
     xoe = lambda g, k: f'<g transform="rotate({g} 122 -166) translate(122,-166) scale({k}) translate(-122,166)">{bong_}</g>'
     duoi = ''.join(xoe(g, k) for g, k in ((86, .95), (62, 1), (40, 1.04), (18, 1.08)))      # xòe sang phải, không bị đầu phải che
-    co = ''.join(d.ong(f'M{x * .2:.0f},-110 Q{x * .7:.0f},-130 {x},{y + 20}', 30, '#6E5C80') for x, y in ((-84, -170), (84, -170)))
     s = than[:than.index('<path d="M-40,-128')] + duoi + than[than.index('<path d="M-40,-128'):]
-    s += xoe(-6, 1.08) + co + G.dat(-84, -170, .66, dau, -18) + G.dat(84, -170, .66, dau, 18) + G.dat(0, -190, .86, giua) + '</g>'
+    s += xoe(-6, 1.08) + G.dat(-84, -170, .66, dau, -18) + G.dat(84, -170, .66, dau, 18) + G.dat(0, -190, .86, giua) + '</g>'
     return d.T(s, .96)
 
 
