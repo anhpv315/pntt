@@ -993,9 +993,18 @@ def thach_nguyen():
     def truoc(g, d, c, lui):
         return voi(*mat_mai(g, lui), d, c, tron=True)
     tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
-    s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, HV.ba_nhanh(0, -161, .46, 180) + tr)
-    # cổ thú (1688 "cổ thú Luyện Hư cấp"): hoa văn cổ ở trán, giữa mai, vây bơi (thay đốm tự chọn)
-    s += HV.doi(HV.moc(9, -113, 0, .72, 24, 4, 10, lat=True) + HV.moc(103, -20, 99, .78, 40, -5, 9.5))
+    s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
+    # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
+    vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
+    ngon = ('M-22,14 C-18,-4 -6,-19 10,-18 C23,-17 30,-4 24,6 C19,14 7,12 6,3 C5,-3 12,-7 16,-2 C16,-9 6,-11 1,-5 C-6,3 0,12 14,16 Z')
+    net = 'M-14,10 C-11,-1 -3,-11 8,-13'
+    song = ''
+    for x, k in ((106, .82), (78, .95), (48, 1.02), (18, 1.0)):      # ngọn sóng gối nhau, đổ ra hai bên; vẽ từ ngoài vào
+        u = x / 116
+        y = -38 - 13 * u * u
+        song += G.dat(x, round(y, 1), k * 1.08, G.p(ngon, '#BFE0E6', 3.4) + G.n_(net, 2.6, '#FFFFFF'), round(-math.degrees(math.atan(26 * u / 116)), 1))
+    de = G.p('M-112,-46 C-80,-28 80,-28 112,-46 C121,-44 120,-38 112,-34 C80,-16 -80,-16 -112,-34 C-120,-38 -121,-44 -112,-46Z', '#BFE0E6', 3.6)
+    s = s.replace(vien, HV.doi(song) + de + G.n_('M-100,-32 C-68,-19 68,-19 100,-32', 2.6, '#7FB4C0'))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
