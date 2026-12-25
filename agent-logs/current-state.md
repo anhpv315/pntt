@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-3, 2-4, 2-5 (39 con) đã áp góp ý và sửa theo chương gốc, chờ user góp ý từng con
+stopped_at: Lô 2-3: đã sửa hỏa mãng, Ngân giáp giác mãng, Huyết Tuyến Giao theo góp ý; chờ góp ý từ Hàn Giao trở đi
 next: Sửa theo góp ý user cho lô 2-3 đến 2-5; sau đó vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
 blocker: Chờ user góp ý; 6 câu cần chốt ở mục chi tiết
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
@@ -17,7 +17,7 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
 - Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
 - Lô 2-3, 2-4, 2-5 đã áp góp ý và đối chiếu chương gốc, user xem cả ba lô một lượt
-- Chờ user chốt: màu Huyết Tuyến Giao; giữ hay bỏ Địa Giao; mây hồng Hỏa Thiềm; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
+- Chờ user chốt: giữ hay bỏ Địa Giao; mây hồng Hỏa Thiềm; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
 - Chưa xuất web (G-133)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4

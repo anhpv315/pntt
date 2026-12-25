@@ -682,9 +682,24 @@ def giao_(vay, **mau):
     return giao(**mau).replace('#6A768E', vay)
 
 
+def aura_khoi(s, cum, dai, mau='#C22638'):
+    """Aura khói mờ ôm dáng, mép nhòe (khói nên được làm mờ, khác lửa): bóng phồng, cụm khói dính vào mép thân, dải khói uốn chữ S thuôn dần lên trên. cum = (x, y, bán kính); dai = (x, y, cỡ, góc), x < 0 thì lật."""
+    dk = 'M-24,16 C-34,-14 6,-24 -8,-54 C-15,-72 -4,-90 12,-104 C6,-84 20,-74 19,-52 C18,-26 8,-16 26,16Z'
+    kq = ''
+    for phong, k, mo, nhoe in ((30, 1, .2, 8), (12, .72, .2, 6)):
+        l = ''.join(G.e(x, y, r * k, r * k, mau, 0) for x, y, r in cum)
+        l += ''.join(G.dat(x, y, c * k, p(dk, mau, 0) if x >= 0 else G.lat(p(dk, mau, 0)), g) for x, y, c, g in dai)
+        kq += (f'<filter id="nhoe{phong}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="{nhoe}"/></filter><g opacity="{mo}" filter="url(#nhoe{phong})">{quang(s, mau, ((phong, 1),))}<g>{l}</g></g>'
+               .replace('id="quang-', f'id="khoi{phong}-').replace('url(#quang-', f'url(#khoi{phong}-'))
+    return kq
+
+
 def huyet_tuyen():
     """173: chỉ nhắc nội đan, không tả hình; giao đỏ máu theo tên."""
-    return giao_('#6A1420', MUC='#A82838', MUC2='#7A1A28', MUC3='#4A0E18', BUNG='#F2C2B0', VAN='#D8586A', LUC='#F2C23A')
+    s = giao_('#6A1420', MUC='#A82838', MUC2='#7A1A28', MUC3='#4A0E18', BUNG='#F2C2B0', VAN='#D8586A', LUC='#F2C23A')
+    cum = ((-98, -196, 30), (-116, -238, 24), (98, -200, 28), (114, -246, 24), (-62, -132, 26), (-104, -116, 26), (-140, -72, 28), (-156, -30, 26), (86, -130, 28), (126, -92, 28), (150, -60, 24), (198, -78, 24), (190, -34, 26))
+    dai = ((-50, -306, .95, -8), (52, -304, .85, 10), (-98, -262, .8, -18), (104, -262, .7, 20), (-108, -122, 1.05, -8), (-150, -66, .9, -20), (112, -118, .95, 6), (184, -124, .8, 4), (202, -72, .7, 20))
+    return G.dat(-17, 0, .92, aura_khoi(s, cum, dai) + s)          # user 2026-12-25: aura khói đỏ mờ
 
 
 def han_giao():

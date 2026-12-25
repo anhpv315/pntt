@@ -238,9 +238,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Nhân giới, ch.173, chỉ nhắc nội đan
 - **Truyện tả:** Không tả hình
-- **Vẽ và lý do:** Giao đỏ máu theo tên; vảy đỏ sẫm (bỏ màu vảy sót của Mặc Giao), mắt vàng
-- **Cần soi:** Truyện không tả hình. "Huyết Tuyến" là chỉ máu: giữ giao đỏ, hay đổi thành giao sẫm màu có đường chỉ đỏ chạy dọc thân?
-- **Duyệt:** 
+- **Vẽ và lý do:** Giao đỏ máu theo tên; vảy đỏ sẫm, mắt vàng. Theo góp ý user: aura khói đỏ mờ ôm quanh thân (`aura_khoi()`)
+- **Cần soi:** Truyện không tả hình; thân giữ màu đỏ. Thân thu còn 0.92 để chừa chỗ cho khói
+- **Duyệt:** User góp ý 2026-12-25: thêm aura khói đỏ mờ; đã sửa, chờ xem lại
 
 ### 3-4. Hàn Giao
 - **Tộc · hệ:** Yêu · băng
