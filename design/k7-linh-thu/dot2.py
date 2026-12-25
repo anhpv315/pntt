@@ -794,10 +794,35 @@ def vuot_giao(s, f, truoc=30, sau=0, k=1, co_sau=.92):
     return s
 
 
+RAU_CU = '<path d="M80 584C120 572 146 594 164 610C190 630 224 622 216 600C212 592 202 594 202 602" fill="none" stroke="#17191F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />'
+RAU_RONG = ((74, 588), (110, 566, 152, 576, 198, 582), (250, 589, 324, 594, 340, 550), (346, 526, 326, 514, 315, 530))      # đường giữa râu, toạ độ đầu khung 11; đi giữa hai chóp bờm
+
+
+def rau_rong(s, mau='#EFE3C2', duong=RAU_RONG, day=17):
+    """Râu rồng khung 11: thân sáng màu có viền, thuôn hai đầu, dài vượt ra ngoài bờm để không lẫn vào viền bờm (user 2026-12-25)."""
+    assert s.count(RAU_CU) == 2
+    x0, y0 = duong[0]
+    diem = []
+    for a, b, c, d, e, g in duong[1:]:
+        for i in range(12):
+            u, w = i / 12, 1 - i / 12
+            diem.append((w ** 3 * x0 + 3 * w * w * u * a + 3 * w * u * u * c + u ** 3 * e, w ** 3 * y0 + 3 * w * w * u * b + 3 * w * u * u * d + u ** 3 * g))
+        x0, y0 = e, g
+    diem.append((x0, y0))
+    n, tren, duoi = len(diem) - 1, [], []
+    for i, (x, y) in enumerate(diem):
+        (xa, ya), (xb, yb) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
+        d = ((xb - xa) ** 2 + (yb - ya) ** 2) ** .5
+        r = day / 2 * min(1, .35 + 2.6 * i / n) * (1 - .8 * max(0, i / n - .35) / .65)
+        tren.append((x + (yb - ya) / d * r, y - (xb - xa) / d * r))
+        duoi.append((x - (yb - ya) / d * r, y + (xb - xa) / d * r))
+    return s.replace(RAU_CU, G.p('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z', mau, 7).replace('#2A2E33', '#17191F'))
+
+
 def giao_long_trang():
     """2242:105: giao long màu trắng dài đến mấy chục trượng. Khung rồng bay, bỏ mây; bờm, bụng cùng tông trắng bạc."""
     s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', G.doc('11'))
-    s = vuot_giao(s, '#93A1B5')
+    s = dat(15, 0, 1, rau_rong(vuot_giao(s, '#93A1B5')))      # dời phải cho cân ô vì râu dài
     return T(G.to(s, {'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0', '#F0C24A': '#F0C24A'}))
 
 
