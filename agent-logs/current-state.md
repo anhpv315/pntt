@@ -6,8 +6,8 @@ updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: sửa trùng vương, Kim Đồng, rồng
 state: PAUSED
-stopped_at: Đã sửa tại máy: Tử Văn, Ngụy vương, aura Kim Đồng, gộp 4 mục trùng, ẩn x00218, Chân Long, Thiên Long mới; chờ user duyệt, chưa deploy
-next: User duyệt rồi deploy
+stopped_at: Chân Long sừng liền khối, Thiên Long sừng giữa màu gai lưng, 3 giao cũ về khung mới; web tại máy, chưa deploy
+next: User xem thu-rong.png, chọn màu Mặc Giao, rồi deploy
 blocker: Chờ user: duyệt; git push; cách vẽ đợt 4; Mặc Giao (G-129)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->

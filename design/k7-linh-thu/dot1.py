@@ -394,18 +394,21 @@ def chan_long():
     import dot2      # hình mẫu rồng user chốt 2026-12-25 (nạp trong hàm vì dot2 viết sau)
     s = dot2.rong({'#4F7DAE': '#F2BE35', '#3E6893': '#D8942A', '#EFE3C2': '#FFE27A', '#F0E3BC': '#FFF1BE', '#CBB98A': '#D9A64A', '#E2B24A': '#E0672E', '#F2D27A': '#D8483E', '#F0C24A': '#5AB7E8'}, '#A86A1C', may=True)
     s = re.sub(r'^<ellipse[^>]*/>', '', s)
-    sung = re.search(r'<path d="M92 335L142 362[^>]*/>', s)[0]
-    net = 'fill="#FFE27A" stroke="#17191F" stroke-width="9.52" stroke-linejoin="round" stroke-linecap="round"'
-    nhanh = ''.join(f'<path d="{d}" {net}/>' for d in (
-        'M168 286C196 288 208 270 214 250C218 236 236 238 234 254C232 290 204 318 166 322Z',       # nhánh ngoài
-        'M214 262C236 264 248 254 256 242C264 234 274 244 268 254C256 276 236 286 212 284Z',       # chạc của nhánh ngoài
-        'M168 214C160 190 164 170 178 160C190 154 196 166 188 172C180 182 184 198 188 214Z'))      # ngọn
-    s = s.replace(sung, nhanh + sung)
+    # sừng như cây nhỏ, một khối liền: vẽ viền của mọi nhánh trước, rồi mới tô ruột, nên không có nét ngăn ở chạc
+    canh = [cong(P) for P in (
+        [(122, 350, 21), (146, 286, 18), (172, 222, 14), (184, 160, 10), (176, 96, 3)],       # thân
+        [(152, 272, 13), (198, 258, 11), (240, 232, 8), (258, 192, 3)],                       # nhánh ngoài thấp
+        [(178, 196, 10), (212, 172, 8), (228, 132, 3)],                                       # nhánh ngoài cao
+        [(164, 238, 10), (134, 206, 8), (124, 164, 3)])]                                      # nhánh trong
+    vien, ruot = (''.join(f'<path d="{t.dai(C, 1, -1)}" {net}/>' for C in canh) for net in
+                  ('fill="#17191F" stroke="#17191F" stroke-width="19" stroke-linejoin="round"', 'fill="#FFE27A"'))
+    s, n = re.subn(r'<path d="M92 335L142 362[^>]*/>', vien + ruot, s)
+    assert n == 2
     s = dat(8, 0, 1.24, s.replace('#17191F" stroke-width', '#3A2410" stroke-width'))
     return dot2.quang(s, '#FFD24A', ((34, .16), (18, .26))) + s
 
 
-THIEN_VANG = {'#4F7DAE': '#E2A32B', '#3E6893': '#B87A1C', '#EFE3C2': '#FFF6DA', '#F0E3BC': '#FFF3CC', '#CBB98A': '#D0A24C', '#E2B24A': '#FFFFFF', '#F2D27A': '#4FA6DE', '#F0C24A': '#4CC38E'}
+THIEN_VANG = {'#4F7DAE': '#E2A32B', '#3E6893': '#B87A1C', '#EFE3C2': '#FFF6DA', '#F0E3BC': '#FFF3CC', '#CBB98A': '#D0A24C', '#E2B24A': '#FFFFFF', '#F2D27A': '#B87A1C', '#F0C24A': '#4CC38E'}      # sừng giữa cùng màu gai lưng (user 2026-12-25)
 THIEN_LAM = {'#4F7DAE': '#7FB6E6', '#3E6893': '#4F86C6', '#EFE3C2': '#E9EEF4', '#F0E3BC': '#F4FAFF', '#CBB98A': '#A9C8E4', '#E2B24A': '#FFFFFF', '#F2D27A': '#F2D272', '#F0C24A': '#F2C14A'}
 RAU_DUOI = ((46, 638), (68, 642, 86, 672, 114, 694), (146, 718, 200, 724, 203, 694), (204, 676, 182, 674, 183, 689), (184, 698, 194, 698, 193, 691))      # cặp râu thứ hai, ngắn hơn, mọc hai bên cằm
 
@@ -436,20 +439,10 @@ def thien_long(mau=THIEN_VANG, vay='#B87A1C', mong='#8A5A16', net='#3A2410'):
 
 
 def xich_hoa():
-    """930-931: giao vảy đỏ quanh mình phun hồng diễm, mắt loé lục quang, nanh trắng, hai trảo."""
-    def ve():
-        b = But('xh', '#2C1012', NET)
-        C = cong([(66, -286, 2), (120, -262, 12), (150, -206, 22), (134, -144, 31), (72, -108, 37), (4, -84, 41), (-54, -44, 40), (-34, -28, 38), (60, -28, 34), (112, -28, 30)])
-        # thân uốn chữ S: đuôi vút lên phải, khúc dưới nằm trên đất
-        D = cong([(162, -300, 2), (188, -246, 13), (170, -186, 24), (112, -150, 33), (40, -126, 38), (-6, -84, 40), (26, -36, 36), (110, -32, 24), (168, -26, 8)][:6])
-        nen = b.p('M-104-70C-50-50 54-50 104-74C142-70 146-16 110-6C50 8-54 8-108-6C-146-16-142-72-104-70Z', t.MUC) + ''.join(b.n_(f'M{x - 9} {y}Q{x} {y + 10} {x + 9} {y}', 2.8, t.VAN) for y, X in ((-40, (-108, -72, -36, 0, 36, 72, 108)), (-22, (-90, -54, -18, 18, 54, 90))) for x in X)
-        lua = b.p('M156-282C132-300 132-330 150-350C152-336 160-330 168-326C166-344 176-358 190-366C188-348 206-336 204-310C200-286 178-272 156-282Z', '#FF9A3C') + b.p('M164-290C152-302 156-318 166-324C170-314 184-312 184-300C182-290 172-286 164-290Z', '#FFD36B', 0)
-        s = t.gai(b, D[:-6], 1, .5) + t.than_giao(b, D[:-3]) + lua
-        co = cong([(12, -30, 40), (-4, -104, 40), (-26, -166, 37), (-30, -214, 34)])
-        s += t.gai(b, co, 1, .45, .9) + b.p(t.dai(co, 1, -1), t.MUC, 0) + b.p(t.dai(co, .6, -.6), t.BUNG, 0) + ''.join(b.n_(f'M{x - r * .56:.0f} {y:.0f}Q{x:.0f} {y + 9:.0f} {x + r * .56:.0f} {y:.0f}', 3, t.VAN) for x, y, r, a in deu(co, .5)[1:]) + b.n_(t.L(t.ong(co, 1)), NET) + b.n_(t.L(t.ong(co, -1)), NET)
-        tay = lambda g: f'<g transform="translate({-12 + g * 34},-138) scale({g},1)">' + b.p('M-14-10C10-26 34-12 44 14C64 12 82 28 78 48C74 66 46 68 36 50C32 42 32 36 26 30C6 28-14 16-14-10Z', t.MUC) + '</g>'
-        return bong(140) + s + nen + tay(1) + tay(-1) + dat(-34, -252, 1, t.dau_giao(b))
-    return nhuom(ve, MUC='#CE3B32', MUC2='#8E2226', MUC3='#5E1418', BUNG='#F6C08A', VAN='#E98A5C', LUC='#49C46C', TRAN='#FFB547').replace('#666D7E', '#5A2A2C')
+    """930-931: giao vảy đỏ quanh mình phun hồng diễm, mắt loé lục quang, nanh trắng. Dáng giao chung user chốt 2026-12-25 (không chân, dù truyện có nhắc hai trảo)."""
+    import dot2      # nạp trong hàm vì dot2 viết sau
+    s = dot2.giao_('#FFC08A', MUC='#DE4A2C', MUC2='#A62C1E', MUC3='#6E1A16', BUNG='#FFD79A', VAN='#F0924E', LUC='#49C46C').replace('#666D7E', '#6E1A16').replace('#A6ABBE', '#C8583C')
+    return dot2.G.dat(-17, 0, .92, dot2.aura_khoi(s, dot2.CUM_GIAO, dot2.DAI_GIAO, '#FF8A2E') + s)
 
 
 def tam_thu():
@@ -464,7 +457,7 @@ def tam_thu():
             q = t.gai(b, co, 1, .45, .9) + t.gai(b, co, -1, .45, .9) + b.p(t.dai(co, 1, -1), t.MUC, 0) + b.p(t.dai(co, .6, -.6), t.BUNG, 0)
             q += ''.join(b.n_(f'M{u - w * .5:.0f} {v:.0f}Q{u:.0f} {v + 7:.0f} {u + w * .5:.0f} {v:.0f}', 3, t.VAN) for u, v, w, a in deu(co, .55)[2:]) + b.n_(t.L(t.ong(co, 1)), NET) + b.n_(t.L(t.ong(co, -1)), NET)
             bk = But('tt', '#0E0D14', NET / k)
-            return q + dat(x, y, k, t.dau_giao(bk), r)
+            return q + dat(x, y, k, t.dau_giao(bk, sung_giua=True), r)
         s += co_dau([(-24, -78, 28), (-78, -112, 27), (-118, -156, 25), (-126, -200, 23)], -122, -222, .68, -8) + co_dau([(34, -78, 28), (84, -112, 27), (118, -156, 25), (126, -200, 23)], 122, -222, .68, 8)
         s += co_dau([(4, -74, 34), (6, -130, 33), (0, -190, 31), (0, -236, 29)], 0, -270, .8, 0)
         s += b.p('M-84-122C-40-104 50-104 92-122C124-122 130-72 100-62C50-44-50-44-98-62C-124-74-116-122-84-122Z', t.MUC) + b.p('M-120-74C-60-52 60-52 120-74C158-72 162-16 124-6C60 8-60 8-124-6C-162-16-158-72-120-74Z', t.MUC)
