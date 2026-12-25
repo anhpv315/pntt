@@ -93,7 +93,7 @@ DOT_SAU = {
     'x00109': ('Song thủ vụ', 'Song thủ vụ', 244),
     'x00110': ('Ngân giáp giác mãng', 'Ngân giáp giác mãng', 171),
     'x00111': ('Huyết Tuyến Giao', 'Huyết Tuyến Giao', 173),
-    'x00114': ('Bọ ngựa', 'Kim Bối Yêu Lang', 340),
+    'x00114': ('Kim Bối Yêu Lang', 'Kim Bối Yêu Lang', 340),
     'x00116': ('Yêu thi (Cực Âm)', 'Yêu thi (Cực Âm)', 401),
     'x00118': ('Quỷ Dạ Xoa', 'Quỷ Dạ Xoa', 430),
     'x00119': ('Thiết Hỏa Kiến', 'Thiết Hỏa Kiến', 449),

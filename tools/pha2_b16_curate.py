@@ -196,7 +196,7 @@ def fix_looks(con, rows):
 
 def va(con, s, ro):
     """Sửa lẻ, chạy lại được: bo_nhac [id, [seq]] (lần nhắc của vật khác) · ten [id, tên] · them_ten [id, tên]
-    · bo_chu [id, chủ] · bo_moc [id, at_seq, type] · loai_moc [id, at_seq, type cũ, type mới] · mo_ta [id, lời] · bo_transform [id, seq]."""
+    · bo_chu [id, chủ] · bo_moc [id, at_seq, type] · loai_moc [id, at_seq, type cũ, type mới] · mo_ta [id, lời] · bo_transform [id, seq] · ckind [id, nhóm]."""
     out = {}
     for k, rows in s.items():
         n = 0
@@ -227,6 +227,8 @@ def va(con, s, ro):
                 n += con.execute('UPDATE life_events SET type=? WHERE subj_id=? AND at_seq=? AND type=?', (a[2], i, a[0], a[1])).rowcount
             elif k == 'mo_ta':
                 n += con.execute('UPDATE entities SET description=? WHERE id=? AND description<>?', (a[0], i, a[0])).rowcount
+            elif k == 'ckind':  # nhóm linh thú ghi sai ở bảng phân loại
+                n += con.execute('UPDATE entity_class SET ckind=?, note=NULL WHERE entity_id=? AND ckind<>?', (a[0], i, a[0])).rowcount
             elif k == 'bo_transform':
                 n += con.execute('DELETE FROM transforms WHERE subj_id=? AND seq=?', (i, a[0])).rowcount
             else:
