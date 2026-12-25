@@ -14,6 +14,8 @@ Bảng: `dot4-4-01.png` (`python3 -B dot4.py 4-01`). Câu gốc và chi tiết t
 
 **Vòng 2 (user 2026-12-25):** aura lửa thành một ngọn lửa lớn màu nhạt phía sau bao thân (`aura_ngon()`): Hỏa Long trùng, và cả Nanh Mã cho cùng luật; chín đuôi dị thú mọc liền từ đuôi gốc.
 
+**Vòng 3 (user 2026-12-26):** Thử Liệt bỏ cổ, hai đầu bên hạ thấp gắn vào thân; dị thú đầu cá bỏ chóp đuôi cũ (cắt đuôi gốc, chín đuôi mảnh mọc từ chỗ cắt).
+
 | # | Mã | Tên | Dáng | Truyện tả | Tự chọn / phân vân | Duyệt |
 |---|---|---|---|---|---|---|
 | 1 | x00308 | Hỏa Long trùng | khung 24 tằm | không tả (446-447) | đỏ lửa, đôi sừng rồng thay râu tằm, không lửa | sửa vòng 1, chờ |

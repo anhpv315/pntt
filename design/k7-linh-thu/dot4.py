@@ -255,7 +255,7 @@ def thu_liet():
     xoe = lambda g, k: f'<g transform="rotate({g} 122 -166) translate(122,-166) scale({k}) translate(-122,166)">{bong_}</g>'
     duoi = ''.join(xoe(g, k) for g, k in ((86, .95), (62, 1), (40, 1.04), (18, 1.08)))      # xòe sang phải, không bị đầu phải che
     s = than[:than.index('<path d="M-40,-128')] + duoi + than[than.index('<path d="M-40,-128'):]
-    s += xoe(-6, 1.08) + G.dat(-84, -170, .66, dau, -18) + G.dat(84, -170, .66, dau, 18) + G.dat(0, -190, .86, giua) + '</g>'
+    s += xoe(-6, 1.08) + G.dat(-86, -136, .66, dau, -16) + G.dat(86, -136, .66, dau, 16) + G.dat(0, -190, .86, giua) + '</g>'
     return d.T(s, .96)
 
 
@@ -298,13 +298,14 @@ def di_thu_dau_ca():
     duoi = ''
     # chín đuôi mảnh mọc ra từ bên trong đuôi gốc (gốc nằm trong đuôi, đoạn (184,-102) bề ngang ~20), vẽ đè lên rồi phủ mảng màu thân không viền che chỗ nối
     for k, (g, L, h) in enumerate(((-84, 150, 1), (-74, 158, -1), (-94, 140, 1), (-66, 146, 1), (-80, 166, -1), (-60, 132, -1), (-90, 154, -1), (-70, 144, 1), (-86, 134, -1))):
-        x0, y0 = 177 + k * 1.8, -88
+        x0, y0 = 176.5 + k * 1.9, -86
         ux, uy = math.cos(math.radians(g)), math.sin(math.radians(g))
         q = lambda a_, b_: (x0 + L * (a_ * ux - b_ * h * uy), y0 + L * (a_ * uy + b_ * h * ux))
         duoi += thuon((x0, y0), [(*q(.2, -.06), *q(.38, .07), *q(.56, .04)), (*q(.74, .01), *q(.88, -.06), *q(.97, -.04)),
                                  (*q(1.02, -.01), *q(1.0, .035), *q(.965, .015))], 9, '#F6CC52', 2.6, .2)
     noi = p('M176,-84 C175,-96 177,-110 182,-118 C186,-112 192,-100 193,-86Z', '#F0BE3A', 0)
-    s = s.rstrip() + duoi + noi
+    # bỏ chóp đuôi cũ: cắt phần đuôi gốc phía trên y -94 (vùng x 150-300 chỉ có đuôi), chín đuôi mảnh mọc ra từ chỗ cắt (user 2026-12-26)
+    s = '<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z M150 -94H300V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi + noi
     duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
 
