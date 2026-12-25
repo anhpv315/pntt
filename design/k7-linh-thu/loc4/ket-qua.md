@@ -1,0 +1,1023 @@
+# Kết quả lọc đợt 4 (G-143)
+
+999 mục; thiếu/sai loại: 0
+
+## VE (740)
+
+- x00238 **quái ưng hai đầu** (seq 118): quái ưng hai đầu to lớn từ trời hạ xuống, chở người | Hình: ưng khổng lồ hai đầu, bề ngoài kinh khủng
+- x00239 **Tam vĩ miêu** (seq 127): râu yêu thú Tam vĩ miêu nằm trong đồ trao đổi, nhắc tên | Hình: mèo ba đuôi, râu dài
+- x00240 **Kim Tình Viên** (seq 136): lông yêu thú cấp hai Kim Tình Viên làm bút kim trúc | Hình: khỉ cấp hai, lông vàng
+- x00241 **Cật kim thử** (seq 138): người da đen lấy ra con chuột màu bạc, yêu thú bậc một | Hình: chuột nhỏ màu bạc
+- x00242 **Hàn băng thiềm** (seq 177): đám yêu thú Hàn băng thiềm ở Ô Long đàm, bị Khu thú phấn khống chế | Hình: cóc/thiềm thừ lớn màu lam
+- x00243 **bươm bướm cảnh giới** (seq 178): Linh thú sơn thả bươm bướm đổi màu theo cảnh làm vật cảnh giới | Hình: bướm đổi màu theo cảnh vật
+- x00244 **rắn xanh cánh thịt tím** (seq 181): râu quai nón thả từ túi ra rắn xanh biếc có đôi cánh thịt | Hình: rắn xanh biếc, đôi cánh thịt tím
+- x00245 **Xuyên sơn giáp** (seq 181): đối phương thả ra dã thú giống Xuyên sơn giáp | Hình: thú giống tê tê, vảy giáp
+- x00246 **Hỏa lang ba mắt** (seq 188): ba tu sĩ đấu với một hỏa lang ba mắt phun hỏa cầu | Hình: sói lửa ba mắt
+- x00247 **Hỏa diễm thử** (seq 191): yêu thú nhất cấp ở sơn mạch, chỉ nhắc tên | Hình: chuột lửa
+- x00248 **Truy phong thỏ** (seq 191): yêu thú nhất cấp ở sơn mạch, chỉ nhắc tên | Hình: thỏ chạy nhanh như gió
+- x00249 **Kim quang mãng** (seq 191): yêu thú đỉnh cấp ở sơn mạch, chỉ nhắc tên | Hình: mãng xà ánh vàng
+- x00250 **Băng hỏa lang** (seq 191): yêu thú sơn mạch, chỉ nhắc tên | Hình: sói băng và lửa
+- x00251 **Thôi sơn thú** (seq 193): heo rừng to màu rám nắng chặn đường Hàn Lập, yêu thú cấp thấp | Hình: heo rừng cao hơn một trượng, da rám nắng
+- x00252 **Phi linh khổng tước** (seq 193): yêu thú trung giai Phi Linh khổng tước đụng độ Hàn Lập | Hình: khổng tước, lông vũ tự tách truy kích
+- x00253 **con rết bảo vệ Tử hầu hoa** (seq 194): rết độc trùng canh giữ Tử hầu hoa trên thạch bích | Hình: rết dài hơn trượng, da đen bóng, xúc tu dài
+- x00254 **Chích giác lộc** (seq 195): quái lộc độc giác đỏ lửa nằm chết trong vũng máu | Hình: hươu độc giác đỏ lửa
+- x00255 **Bích thủy ngạc** (seq 197): yêu thú đỉnh cấp ở đầm nước xanh, Yểm Nguyệt tông giết | Hình: cá sấu đầm nước xanh biếc
+- x00256 **Thiết tí viên** (seq 197): hai yêu thú hạ cấp Thiết tí viên xuất hiện ở cấm địa | Hình: vượn tay sắt
+- x00257 **cự lang đỏ** (seq 197): con cự lang nằm chết trên đất bên cạnh trận đấu | Hình: sói khổng lồ màu đỏ
+- x00258 **bạch điêu của cô gái áo lục Linh Thú sơn** (seq 197): con bạch điêu đi cùng cô gái Linh Thú sơn, bị đe dọa | Hình: điêu nhỏ màu trắng
+- x00259 **Hắc lân mãng** (seq 201): yêu thú bậc một ẩn trong đầm lầy, bùn cuộn thành cột (thực là Mặc Giao) | Hình: mãng đen vảy, ở đầm lầy
+- x00260 **Song đồng thử** (seq 216): yêu thú cấp một bậc trung Kỳ lân các cho thuê tìm động phủ | Hình: chuột vàng, mắt to ngũ sắc
+- x00112 **Hỏa Nha** (seq 219): con hỏa nha nhà họ Từ ngẫu nhiên có được, phun yêu hỏa | Hình: quạ lửa, phun yêu hỏa
+- x00261 **khôi lỗi hổ khổng lồ** (seq 226): khôi lỗi thú hổ cao năm sáu trượng bước ra từ rừng | Hình: hổ khôi lỗi khổng lồ, người cưỡi ở đầu
+- x00262 **Hắc Ti Cổ** (seq 227): cổ trùng cắn cổ tay để lại hai lỗ máu, máu đen | Hình: cổ trùng đen, độc
+- x00263 **Phong khiếu ưng** (seq 252): tu sĩ Linh thú sơn mang trứng Phong khiếu ưng ra trao đổi | Hình: ưng ma thú bậc một
+- x00265 **cơ quan thú thằn lằn** (seq 261): quái vật vàng dài hơn trượng phóng từ cát, khôi lỗi thằn lằn Hàn Lập chế | Hình: thằn lằn vàng cơ quan dài hơn trượng
+- x00266 **cự hổ khôi lỗi** (seq 261): khôi lỗi thú cự hổ trên cấp ba của Hoàng Long, bị đánh thành tro | Hình: hổ khôi lỗi khổng lồ
+- x00113 **Phi thiên ngô công** (seq 262): tu sĩ Linh thú sơn ném áo da thả hai con phi thiên ngô công | Hình: rết sọc vàng đen, cánh xanh
+- x00267 **Huyết tri thù** (seq 265): nhện điên cuồng thân chuyển đỏ máu, răng nhọn, chém người | Hình: nhện thân trong suốt chuyển đỏ máu, răng nhọn
+- x00269 **Huyết tri chu** (seq 304): con nhện máu từng bị Già Thiên chung vây khốn, nhắc lại | Hình: nhện máu hung ác
+- x00272 **Toàn tâm trùng** (seq 333): Hàn Lập gieo con Toàn tâm trùng vào người kẻ khác, ký sinh | Hình: trùng nhỏ như sợi lông
+- x00276 **thú xa quái thú nửa trâu nửa dê** (seq 364): quái thú kéo thú xa chở Hàn Lập, hai con kéo mỗi xe | Hình: quái thú nửa trâu nửa dê kéo xe
+- x00277 **Bạch tri trù** (seq 369): kỳ trùng Hàn Lập dạy dỗ theo Dục Trùng tâm đắc | Hình: kỳ trùng màu trắng
+- x00278 **Cự Đường Lang** (seq 372): yêu thú cấp bốn từng suýt giết Hàn Lập, nhắc lại | Hình: bọ ngựa khổng lồ
+- x00280 **Hải Viên** (seq 379): yêu thú cấp thấp 'giống viên hầu', biết Thủy Tiến Thuật, bắt cá | Hình: yêu thú giống viên hầu, trí bằng trẻ 7-8 tuổi, lặn biển bắt cá
+- x00281 **Huyết bạch tri thù** (seq 379): hai con nhện Hàn Lập nuôi, 'lớn hơn cái đầu', thăng hai giai | Hình: nhện linh thú máu-ngọc, to hơn đầu người
+- x00282 **Kim Bối Đao Lang** (seq 381): kỳ trùng Hàn Lập từng định nuôi, có trứng | Hình: kỳ trùng, lưng vàng (theo tên)
+- x00286 **Bích lân ngư yêu** (seq 388): thi thể quái ngư 2-3 trượng, bị Hác tiền bối giết | Hình: quái ngư lớn 2-3 trượng, vảy xám, đầu dài như rắn, bụng có cặp trảo lớn
+- x00287 **Thiên mục yêu** (seq 390): yêu thú cấp năm 'như hải đảm' phồng, nhiều con ngươi xanh bắn quang đỏ | Hình: tròn phồng như nhím biển, mấy chục con ngươi xanh, bắn quang đỏ, tiếng rống như trâu
+- x00288 **Kê quan giao** (seq 390): 'lục cấp yêu thú hiếm thấy' bị Nghê Thường Thảo dụ tới | Hình: giao long mào gà (theo tên), yêu thú cấp sáu
+- x00289 **Kim Thiền** (seq 398): 'đàn Kim Thiền (ve sầu) theo dõi' sào huyệt tà tu | Hình: ve sầu vàng, đi thành đàn
+- x00290 **thanh sắc cự hầu** (seq 401): hơn trăm khôi lỗi khỉ xanh bay ra từ túi trữ vật của Hàn Lập | Hình: khôi lỗi khỉ xanh cao hai trượng, bắn thanh quang từ mười ngón tay
+- x00291 **Thập Bát Thiên Đô Thi** (seq 402): mười tám luyện thi của Cực Âm tổ sư tấn công nhóm Tử Linh | Hình: yêu thi thiết giáp, mười tám cỗ
+- x00292 **Sí Ác** (seq 411): hỏa linh 'vĩnh sinh bất diệt' ở Tam dương chi địa, hóa vô số hỏa xà có cánh | Hình: rắn lửa có cánh bay lượn phun lửa
+- x00293 **Yêu Quan Xà** (seq 417): 'Yêu Quan Xà' bị Hàn Lập chế trụ, mào luyện thành Thất Hà Liên | Hình: rắn đen, mào dài ba bốn thước trên đầu
+- x00294 **Chi Dương điểu** (seq 418): linh điểu thật trong bức họa, 'chim yến bằng lửa to bằng nắm tay' | Hình: chim lửa như yến, toàn thân bốc lửa chói mắt
+- x00296 **hắc trùng giống dế mèn** (seq 422): 'con hắc trùng giống như dế mèn' bay ra từ khúc xương, nhập Huyền Cốt | Hình: trùng đen giống dế mèn, kêu to
+- x00297 **Hỏa mãng dị chủng** (seq 427): Ô mỗ mang 'hai con hỏa mãng dị chủng', đạo hạnh thấp | Hình: mãng đỏ lửa (theo tên)
+- x00298 **Kim Ti tàm** (seq 427): kỳ trùng Vạn Pháp môn đi tìm, chỉ được nhắc tên | Hình: tằm tơ vàng (theo tên)
+- x00299 **Vĩ Ngô** (seq 430): bảy tám yêu quỷ hình giống nhau, đầu có sừng, mười ngón sắc nhọn | Hình: quỷ vật đầu có sừng, mười ngón tay sắc nhọn, ảnh xám
+- x00300 **yêu hổ ba đầu** (seq 431): hổ yêu ba đầu thân hình khổng lồ phun hắc vụ, cầm cự kiếm | Hình: hổ ba đầu khổng lồ, tay lông lá, phun hắc vụ
+- x00301 **Vĩ Ngô quỷ** (seq 431): quỷ vật trong quỷ vụ, cùng loài Vĩ Ngô | Hình: quỷ có sừng, móng nhọn
+- x00302 **Câu Hồn Phi Linh** (seq 434): 'cả một đoàn Câu Hồn Phi Linh' trong quỷ vụ Hàn Lập phải thoát | Hình: quỷ linh bay thành đàn
+- x00303 **Linh Cầm Thử Hổ** (seq 435): Huyền Cốt 'đuổi theo một con Linh Cầm Thử Hổ bay một mạch rất xa' | Hình: con vật biết bay, chuột-hổ-chim (theo tên)
+- x00304 **Xạ Lan Thú** (seq 437): linh thú tu sĩ nuôi, phân dùng làm mồi nhử bản thể | Hình: linh thú sừng đỏ tỏa hương an thần
+- x00307 **Băng Tuyết thiềm** (seq 444): Man Hồ Tử 'giết được một con Băng Tuyết thiềm', lấy nội đan | Hình: cóc băng tuyết (theo tên)
+- x00308 **Hỏa Long trùng** (seq 446): Bặc Tự 'bỏ số tiền lớn mua một con Hỏa Long trùng' để đoạt Hư Thiên đỉnh | Hình: trùng lửa như rồng (theo tên)
+- x00309 **Viêm Linh thú** (seq 447): yêu linh hỏa trong Dung Nham lộ dây dưa Hàn Lập | Hình: thú lửa sống trong dung nham
+- x00310 **Hồng Ly thú** (seq 448): linh thú hình hồ ly đỏ bay xuống chân núi thăm dò sa mạc | Hình: hồ ly đỏ, nhanh nhẹn, khứu giác thính
+- x00311 **Thiên Tinh Kiến** (seq 449): linh trùng kiến cánh xếp hạng chín, tu sĩ Kết đan cũng né | Hình: kiến có cánh
+- x00312 **Ngân quang thử** (seq 452): đầy thi thể 'ngân giác tiểu thú' bị phi châm xanh đâm | Hình: chuột bạc có sừng bạc, phóng điện
+- x00313 **khôi lỗi lang thủ** (seq 462): khôi lỗi Lang thủ tầng một mê cung, Man Hồ Tử đập nát | Hình: khôi lỗi đầu sói, màu vàng/bạc
+- x00314 **khôi lỗi xà vệ** (seq 463): khôi lỗi tầng hai, hai đầu rắn đỏ | Hình: hai đầu rắn đỏ, bốn tay cầm giáo xanh và roi đen
+- x00315 **Thiên Đô Thi** (seq 466): Cực Âm 'phái hai con Thiên Đô Thi tiềm phục ở lối vào' | Hình: yêu thi thiết giáp
+- x00316 **Hoả Mãng** (seq 467): hai cự mãng ăn dược hoàn, đuôi cắm đất thành dây cắn Hư Thiên đỉnh | Hình: mãng đỏ như lửa dài bốn năm trượng, vòng hoa văn dưới đầu
+- x00317 **báo ba mắt** (seq 469): linh thú biến dị có năng lực hóa thạch, mắt thứ ba | Hình: báo đốm lớn gấp mấy lần báo thường, mắt thứ ba ở trán
+- x00318 **Hoá thạch thú** (seq 468): 'con khỉ màu lam' bay ra từ tảng đá, bám tay Vạn Thiên Minh | Hình: khỉ màu lam, nhanh như chớp, ẩn trong đá
+- x00320 **Thiên Đô yêu thi** (seq 474): yêu thi mạnh hơn Kết Đan trung kỳ trong cuộc tranh Bổ Thiên đan | Hình: yêu thi thiết giáp
+- x00321 **Lôi Kình** (seq 475): Man Hồ Tử 'giết qua một con Lôi Kình yêu thú', lấy Hấp Lôi thạch trong cơ thể | Hình: Yêu thú lôi thuộc tính; truyện không tả hình
+- x00322 **yêu thi Tri Thù** (seq 477): Huyền Cốt luyện thi Huyết Ngọc Tri Thù, 'lảo đảo đứng lên', hoạt động riêng | Hình: Nhện Huyết Ngọc Tri Thù hóa xác, lục quang, yếu hơn lúc sống
+- x00034 **Ngân Lang** (seq 486): khí linh chân chính của Ngọc Như ý, 'ngân sắc cự lang' tồn tại riêng, bướng bỉnh | Hình: Sói bạc cự lang, mắt tinh anh như người
+- x00324 **Yếm Não** (seq 498): linh thú của tu sĩ họ Kiền, 'nhỏ như con mèo con, tai dài như tai thỏ' | Hình: Nhỏ như mèo con, tai dài như thỏ, mắt xanh lục
+- x00325 **Tử Vân Ưng** (seq 500): trứng yêu thú Tử Vân Ưng bán đấu giá, lớn lên là yêu thú cấp bốn | Hình: Chim ưng thổ thuộc tính, thân cứng như sắt, lợi trảo
+- x00326 **Mã Não thú** (seq 502): Hàn Lập hỏi mua sừng Mã Não thú; chỉ nhắc tên, vẫn là sinh vật | Hình: Sừng dài xoắn ốc trong suốt, lam quang
+- x00327 **Thôn Hải Ngư** (seq 503): cá 'yêu thú bậc một sống thành đàn', phun sương trắng bao đảo | Hình: Cá to bằng ngón tay, không vảy, đầy gai xương bạc
+- x00328 **Ngân Dực Điểu** (seq 503): 'yêu thú cấp bốn' Hàn Lập đuổi theo vào màn sương trắng | Hình: Chim cánh bạc (suy từ tên)
+- x00064 **cự quy** (seq 506): cự quy yêu thú độ lôi kiếp, bị lôi điện đánh, tồn tại riêng | Hình: Rùa khổng lồ gần ngàn trượng, mai đen, đầu như giao long xanh, đuôi bạc
+- x00330 **Ô Long** (seq 509): yêu thú Ô Long cấp sáu bảy bị Nghê Thường Thảo dụ tới, suýt hại Hàn Lập | Hình: Truyện không tả hình
+- x00331 **Cự hà** (seq 509): cự hà bị Ngũ Hành Hoàn trói, Hàn Lập giết lấy nội đan, hai càng | Hình: Tôm xanh cao ba bốn trượng, sáu mắt, hai càng lớn
+- x00333 **Giáp trùng ba màu** (seq 511): Hàn Lập thả từ ba túi linh thú, 'giáp trùng ba màu tuôn ra ngập trời' | Hình: Giáp trùng ba màu, đàn dày đặc
+- x00334 **Ưng Diên Thú** (seq 516): 'lũ ác điểu' Ưng Diên Thú bay vòng tấn công, bị ánh sáng bạc xuyên thủng | Hình: Quái điểu lam dài một trượng, mào đỏ, mỏ nhọn móng sắc, cánh phát thanh quang
+- x00336 **Bàn Lê Dẫn** (seq 522): quái nhân mang 'quả trứng yêu thú Bàn Lê Dẫn cấp năm' ra trao đổi | Hình: Trứng màu vàng nhỏ; thú cấp năm
+- x00337 **Ngọa Hổ Sa** (seq 522): viên yêu đan Ngọa Hổ Sa, yêu thú cấp sáu; nhắc tên vẫn là sinh vật | Hình: Cá mập (suy từ tên), cấp sáu
+- x00338 **Hỏa Hải thú** (seq 522): một tấm da Hỏa Hải thú được bày bán; nhắc tên sinh vật | Hình: Thú biển hỏa (suy từ tên)
+- x00339 **Huyền quy** (seq 531): Quy yêu nói thân thể Huyền quy luyện đến thông linh 'như kim cương bất hoại' | Hình: Rùa đen, thân kim cương bất hoại
+- x00340 **Toan Nghê Thú** (seq 532): tu sĩ giết một Toan Nghê Thú cấp bảy, vương tộc Vạn trượng hải | Hình: Yêu thú vương tộc, truyện không tả hình
+- x00342 **quái điểu sáu mắt bốn cánh** (seq 555): ba đầu quái điểu xanh kéo thú xa, 'sáu mắt bốn cánh', bay cực nhanh | Hình: Quái điểu xanh, sáu mắt bốn cánh, dữ tợn
+- x00344 **Giảo Tranh Thú** (seq 567): âm thú tấn công thôn, 'bốn mắt đỏ', cầm cây gỗ lớn | Hình: Cự viên xám cao vài chục trượng, bốn mắt đỏ, cánh khổng lồ, cầm cây gỗ
+- x00345 **Tranh Giảo Thú** (seq 570): âm thú tới thôn, bị ghim chết, có nội đan; cùng loài Giảo Tranh Thú | Hình: Âm thú khổng lồ bốn mắt đỏ, cầm bổng, lông cứng như mũi nhọn
+- x00346 **La Ma thú** (seq 569): ma thú 'trong truyền thuyết' đáy biển thôn phệ nhật nguyệt; chỉ giả thuyết, vẫn là loài | Hình: Ma thú khổng lồ ẩn đáy biển
+- x00347 **Bích Thiềm Thú** (seq 576): âm thú hạ tầng bị thôn dân săn làm thức ăn | Hình: Như con cóc phóng to, xanh biếc, nhiều bướu, không độc
+- x00348 **cực âm thú** (seq 578): 'âm thú cường đại Cực âm thú' sống quanh Bạo Phong Sơn | Hình: Âm thú cường đại; truyện không tả hình
+- x00350 **Hinh Nha Thú** (seq 581): Hàn Lập chém đôi hải thú, 'quả nhiên là Hinh Nha Thú', mùi cay thơm | Hình: Hải thú dài ba bốn trượng, lân giáp xanh, mắt lớn, sừng xương gấp khúc dưới tai
+- x00354 **Yêu hồ** (seq 608): khí linh Ngân Nguyệt chiếm thân thể Yêu hồ, yêu thú cấp một | Hình: Hồ yêu thú cấp thấp; truyện không tả hình
+- x00355 **Dị chủng thanh quang điêu** (seq 610): quái điểu Lạc Vân Tông, yêu thú cấp năm, chở đông tu sĩ, đổi lớn nhỏ | Hình: Chim điêu khổng lồ, lông thanh quang, đổi lớn nhỏ
+- x00356 **Thiết Bối thánh thú** (seq 632): thánh thú trấn tộc Phó Gia, cất trong Túi linh thú, tam thúc điều khiển | Hình: Truyện không tả hình
+- x00357 **khôi lỗi cự vượn** (seq 637): khôi lỗi cự vượn canh động khẩu, bắn cột sáng từ mười ngón tay, bị tu sĩ vây công | Hình: Khôi lỗi hình vượn lớn, mười ngón bắn cột sáng
+- x00358 **bạch điểu của Hạm Vân Chi** (seq 645): Hạm Vân Chi 'cưỡi trên linh cầm trắng noãn' phi hành | Hình: Linh cầm trắng noãn to lớn, cưỡi được
+- x01265 **Lục Dực Sương Công** (seq 646): nữ tu thả phi thiên ngô công, kỳ trùng Lục Dực Sương Công, phun băng sương | Hình: Rết bay dài một thước, đen, lưng hai cánh trắng, phun băng sương
+- x00359 **Thiết Tê Thú** (seq 648): linh thú tổ truyền Phó Gia bị Hàn Lập giam trong quang tráo, bị điện hồ đánh ngã | Hình: Giống thanh ngưu, lưng có lân giáp
+- x00361 **con tê thú** (seq 650): linh thú gia tộc, con tê thú hung ác biết sợ Hàn Lập | Hình: con tê thú, linh thú gia tộc, vẻ hung ác
+- x00362 **Thanh Lân Phi giáp** (seq 653): thú kéo xe Nam Lũng Hầu, 'đầu một sừng không khác gì Kỳ Lân' | Hình: thú đầu một sừng như kỳ lân, vảy xanh, kéo xe
+- x00363 **phượng hoàng của Nam Lũng Hầu** (seq 653): 'hỏa vũ tung bay, lông ánh vàng, phượng hoàng to lớn' kéo xe | Hình: phượng hoàng to, lông lửa ánh vàng
+- x00364 **Âm minh yêu thú** (seq 663): loại yêu thú sinh Hồn Thạch trong cơ thể, chỉ nhắc tên | Hình: yêu thú, trong cơ thể sinh Hồn Thạch
+- x00365 **Tu Di Trùng** (seq 669): 'thượng cổ kỳ trùng', ấu trùng xé không gian ẩn náu | Hình: ấu trùng dài sáu trượng, bốn cánh bạc, nanh sắc
+- x00367 **thổ long (Câu linh thú)** (seq 687): hai rồng đất đá sống động, điều khiển bởi đạn hoàn, là khôi lỗi thú 'Câu linh thú' | Hình: rồng đất đá dài vài chục trượng, đạn hoàn vàng trên trán
+- x00368 **đàn tam sắc phi trùng** (seq 699): 'một đàn tam sắc phi trùng bay xuống' tụ thành thuẫn ba màu | Hình: đàn phi trùng ba màu, kêu bén nhọn, tụ thành thuẫn
+- x00369 **man hoang cự thú** (seq 700): 'man hoang cự thú' Mộ Lan pháp sĩ dùng, 'vài con lợi hại dị thường' | Hình: cự thú hoang dã khổng lồ
+- x00370 **Thiết Sí Điêu** (seq 704): 'thất cấp yêu thú Thiết Sí Điêu' bị giết lấy nội đan | Hình: chim điêu cánh sắt, yêu thú thất cấp
+- x00372 **song vĩ phỉ thúy xà** (seq 714): ngọc giản 'hóa thành tiểu xà xanh' cắn người, 'linh xà' nuôi trăm năm | Hình: rắn nhỏ xanh biếc hai đuôi, nọc độc mạnh
+- x00373 **Xuyên Sơn Giác Bàn** (seq 715): 'linh thú Xuyên Sơn Giác Bàn màu đen' bay ra từ Túi linh thú | Hình: linh thú màu đen, húc đầu
+- x00374 **cự tê chiến thú** (seq 717): 'cự thú rám nắng dài hai mươi trượng', như cự tê phóng đại | Hình: giống cự tê khổng lồ rám nắng, một sừng, chiến giáp đen, đạp mây
+- x00375 **Cự Tê Thú** (seq 718): cự tê thú sừng xanh, mắt xanh bị kích đỏ, phun nhũ băng | Hình: cự tê giáp đen, sừng xanh, mắt xanh hóa đỏ
+- x00376 **tứ nhĩ kim viên** (seq 718): khí linh 'giống yêu thú thật sự tồn tại', vượn bốn tai ôm đoản côn | Hình: vượn vàng bốn tai lông mao, cao năm sáu trượng, xấu xí hung ác
+- x00379 **chim nhỏ màu đỏ** (seq 720): 'chim nhỏ màu đỏ' linh thú truyền tin trong túi của Phụng Thác | Hình: chim nhỏ màu đỏ
+- x00380 **Băng Tuyết tằm** (seq 732): 'đôi nhộng tằm bán trong suốt', kỳ trùng cuối Kỳ trùng bảng | Hình: đôi nhộng tằm bán trong suốt, tỏa bạch khí
+- x00381 **Thanh Vương tằm** (seq 732): tên thật đôi nhộng Băng Tuyết tằm, 'cực phẩm Thanh Vương tằm' | Hình: nhộng tằm bán trong suốt, tỏa bạch khí
+- x00383 **cự thú của Âm La Tông** (seq 737): 'hơn mười đầu cự thú' Phòng tông chủ giao cho Mộ Lan | Hình: cự thú khổng lồ
+- x00385 **trấn tông tam thú** (seq 738): 'Ngự Linh Tông đem trấn tông tam thú mang đến' chiến trường | Hình: ba thú: long mã thú, song đầu yêu sư, bọ cạp đỏ
+- x00386 **long mã thú** (seq 739): 'đầu sinh long giác, thân phi giáp lân' trong ba thú đầu đàn | Hình: đầu sinh long giác, thân giáp lân, bạch quang lập lòe
+- x00387 **song đầu yêu sư** (seq 739): 'miệng phun tinh phong, lục mao song đầu yêu sư' | Hình: sư hai đầu lông xanh lục, phun tinh phong
+- x00388 **bọ cạp đỏ khổng lồ** (seq 739): 'bọ cạp toàn thân đỏ đậm dài năm sáu trượng' nọc đen | Hình: bọ cạp đỏ đậm dài năm sáu trượng, nọc đen sau lưng
+- x00389 **hoang dã cự thú** (seq 739): 'hoang dã cự thú phi giáp' mười mấy con, vết thương lành nhanh | Hình: cự thú to như núi nhỏ, mặc chiến giáp
+- x00390 **Tứ Đồng Linh Hồ** (seq 739): 'Tứ Đồng Linh Hồ yêu khu có thần thông ẩn nặc' Ngân Nguyệt dùng | Hình: hồ ly bốn mắt, yêu khu
+- x00392 **đồng giáp thi** (seq 740): luyện thi bọc đồng giáp của Âm La Tông, thi binh mấy ngàn | Hình: xác luyện bọc giáp đồng
+- x00395 **Phệ Kim Trùng biến dị tam sắc** (seq 746): khôi lỗi phân giải thành đám 'tam sắc phi trùng', biến dị Phệ Kim Trùng | Hình: phi trùng ba màu, giống Phệ Kim Trùng, tụ thành thuẫn
+- x00396 **Ngưu giác quỷ đầu** (seq 755): khô lâu đầu lớn nhất có sừng trâu, thủ lĩnh quỷ đầu, hóa ác quỷ | Hình: đầu lâu lớn hai sừng trâu, ngũ quan như người, mắt lục quang
+- x00397 **khô lâu quỷ đầu (từ Quỷ la phiên)** (seq 754): hơn trăm 'khô lâu đầu' phun quỷ hỏa bay ra từ Quỷ la phiên | Hình: đầu lâu to nhiều mắt, quỷ hỏa bích lục, phun khói xanh
+- x00399 **độc nga** (seq 766): đàn độc nga do tu sĩ Ngự Linh Tông khu sử, phun độc phấn | Hình: bướm đêm to bằng bàn tay, hàng trăm con, phun độc phấn năm màu
+- x00400 **Khôi Lỗi Quy** (seq 768): Hàn Lập luyện hơn ba mươi khối Khôi Lỗi Quy, là khôi lỗi thú riêng | Hình: khôi lỗi hình rùa
+- x00401 **Khôi Lỗi Hổ yêu** (seq 768): khôi lỗi luyện từ yêu hồn hổ yêu, tồn tại riêng | Hình: khôi lỗi hình hổ yêu
+- x00402 **linh cầm trắng** (seq 770): linh cầm trắng như tuyết, nữ tử áo lục ngồi trên | Hình: linh cầm trắng như tuyết, to đủ cho người cưỡi
+- x00403 **Bích hổ cổ thú** (seq 780): cổ thú bích hổ bị đệ tử Quỷ Linh Môn bắt, là sinh vật thật | Hình: cổ thú dạng tắc kè lớn ở thung lũng băng tuyết
+- x00404 **Phi Thiên Tử Vân hạt** (seq 782): kỳ trùng Tử Vân hạt, hạng 14 Kỳ Trùng bảng | Hình: bò cạp tím đen có cánh, dài hơn trượng
+- x00405 **Khôi lỗi bạch lang** (seq 783): khôi lỗi bạch lang dụ Hỏa Thiềm thú, thú riêng | Hình: khôi lỗi hình sói trắng, nhanh
+- x00406 **Khôi lỗi thú cự quy** (seq 784): khôi lỗi thú cự quy, mai băng trùy, tồn tại riêng | Hình: sáu khôi lỗi rùa cao ba trượng, mai mọc băng trùy
+- x00407 **Tử Vân Hạt** (seq 789): Tử Vân Hạt là kỳ trùng có sào huyệt, chỉ nhắc qua sào huyệt | Hình: bò cạp tím đen có cánh (Tử Vân hạt)
+- x00408 **biên bức bạc** (seq 790): biên bức bạc nuôi trong túi linh thú, dẫn đường | Hình: đám dơi lớn ánh bạc
+- x00409 **ô sí điêu** (seq 792): ô sí điêu mượn dò đường, hoảng loạn khi vào nội cốc | Hình: linh cầm ngũ cấp
+- x00410 **phi thử của Tử Linh** (seq 793): phi thử Tử Linh dùng truy tung, mất khống chế | Hình: phi thử lông bạc
+- x00411 **cổ thú vô danh ở hồ ốc đảo** (seq 799): cổ thú thủ hộ Linh Chúc quả dưới hồ, bị Hàn Lập giết | Hình: dài sáu bảy trượng, thân như đống thịt đen nhiều lỗ, một mắt, hắc bạch nhị khí
+- x00413 **yêu vật hai đầu bốn tay bị phong ấn** (seq 803): yêu vật hai đầu bốn tay nằm trong thủy tinh, ma khí dày đặc | Hình: cao hơn 30 trượng, hai đầu bốn tay, một sừng, thân đen vảy lập lòe, răng nanh
+- x00414 **Phá Hồn xà** (seq 804): Phá Hồn xà là rắn nhỏ có sừng, sinh vật riêng | Hình: tiểu xà đen, đầu nhọn sừng trắng, không vảy, ánh xanh đen
+- x00415 **Khôi Lỗi hồ yêu đầu hổ** (seq 808): mười mấy khôi lỗi hồ yêu đầu hổ vây Nam Lũng Hầu | Hình: khôi lỗi cao hai trượng, đầu hổ mình người, mười trảo nhọn
+- x00416 **hồ yêu Khôi Lỗi** (seq 810): khôi lỗi hồ yêu của Hàn Lập bị Ma hồn diệt, thú riêng | Hình: khôi lỗi hồ yêu, bạch quang
+- x00418 **ác quỷ Khôi Lỗi** (seq 811): hai ác quỷ khôi lỗi của Thiên Tinh chân nhân, tồn tại riêng | Hình: khôi lỗi ác quỷ, xanh nhạt và đỏ đậm
+- x00419 **Ma điệp** (seq 814): Ma điệp là loài bướm ma, chỉ nhắc tên, vẽ theo suy luận | Hình: bướm ma của Thánh giới
+- x00420 **Phệ Kim Trùng tam sắc** (seq 815): Phệ Kim Trùng ẩn trong tiêm trùy thi ma, thành đàn tấn công Ma Hồn | Hình: trùng vân ba màu, Phệ Kim Trùng
+- x00421 **hỏa hồ** (seq 816): hỏa hồ của lão giả Nguyên Anh, bị Ma hồn giết | Hình: cáo lửa trân quý
+- x00423 **hai ác quỷ khôi lỗi** (seq 816): hai ác quỷ khôi lỗi phun âm khí, bị Ma hồn chém nát | Hình: khôi lỗi ác quỷ xanh nhạt và đỏ đậm, phun âm khí
+- x00425 **yêu ma bị diệt trong Trụy Ma cốc** (seq 824): yêu ma từ nội Trụy Ma cốc bị quần tu diệt sát | Hình: yêu ma thả ra từ nội cốc
+- x00426 **Hỏa Anh thú** (seq 832): Hỏa Anh thú chỉ nhắc là trứng ấu rao bán ở phường thị | Hình: yêu thú ấu, trứng rao bán
+- x00428 **Hàn tuyết ngô công** (seq 851): Hàn tuyết ngô công bay xuống vai Hàn Lập, hiện nguyên hình ngô công | Hình: hai con rết trắng, linh trùng
+- x00429 **Thánh thú** (seq 856): Thánh thú chỉ nhắc, phân thân được gọi về lục soát Hàn Lập | Hình: thánh thú (chỉ nhắc tên)
+- x00430 **Thiết Đề Thú** (seq 857): hai con Thiết Đề Thú tấn công đoàn xe rồi bị Đột Ngột tiên sư giết | Hình: thú cấp thấp, mắt không tròng
+- x00431 **cự bức** (seq 858): cự bức dùng làm vật cưỡi của Cửu Tiên cung | Hình: con dơi lớn cỡ vài trượng
+- x00432 **Thanh Phong Ngưu** (seq 860): Thanh Phong Ngưu yêu thú thất cấp bị trói trên tế đàn huyết tế | Hình: dã ngưu thất cấp đỉnh bậc, to như trái núi nhỏ
+- x00433 **băng giáp mãng** (seq 860): băng giáp mãng yêu thú thất cấp bị trói trên tế đàn | Hình: cự mãng trắng thất cấp đỉnh bậc
+- x00434 **ngưu giao long** (seq 861): ngưu giao long là vật cưỡi của Thiên Lan thánh nữ | Hình: yêu thú thân đỏ đậm dài 3-4 trượng
+- x00437 **Thiết Giác tê** (seq 895): Thiết Giác tê chỉ nhắc: linh giác bị trộm khỏi Minh Kiếm tông | Hình: tê giác có linh giác sắt
+- x00438 **Hạo Dương điểu nhỏ** (seq 896): Hạo Dương điểu nhỏ của Nhạc Dương cung bị Nghê Thường thảo hấp dẫn | Hình: linh cầm cấp bảy dài một trượng, đuôi hơn nửa, giống khổng tước đỏ rực
+- x00439 **Hạo Dương điểu lớn** (seq 896): Hạo Dương điểu lớn do nữ tu tóc trắng giữ ở bí điện Nam Thiên phong | Hình: linh cầm cấp tám, to hơn con nhỏ
+- x00440 **nhện đen** (seq 897): Nhện đen trưởng thành bị tu sĩ che mặt đè giữ (mô tả DB), sinh vật thật | Hình: nhện màu đen, trưởng thành
+- x00441 **Hắc Huyết tri chu** (seq 899): Tu sĩ che mặt bắt 'một con Hắc Huyết tri chu' bỏ túi linh thú | Hình: nhện yêu thú
+- x00442 **Nhuyễn trùng thú** (seq 911): Linh thú trên đầu lão giả, khám phá ảo thuật, bị chém | Hình: giống sên phóng to, cỡ nắm tay, xanh biếc, râu xúc giác dài nhỏ, chậm chạp
+- x00443 **lam giao bát cấp** (seq 928): 'con lam giao bát cấp' xuất hiện trong đàn ác giao, đánh Nguyên Anh | Hình: giao long màu lam, bát cấp
+- x00444 **ác giao thất cấp** (seq 928): đàn ác giao ít nhất thất cấp ở Lâm Giang phủ tập kích tu sĩ | Hình: ác giao, ẩn núp hải đảo, lặn biển
+- x00445 **xích hỏa giao thất cấp** (seq 930): 'thất cấp xích hỏa giao' trong đàn giao, chỉ được nhắc; vẫn là sinh vật | Hình: giao vảy đỏ, phun hồng diễm
+- x00446 **biến dị Thiết Vĩ Hạt** (seq 938): 'cự hạt vỏ đen nhánh', yêu thú cấp hai, Hàn Lập bắt tặng Vương nữ tử | Hình: bò cạp lớn vỏ đen nhánh, càng đuôi có độc
+- x00447 **Thiết Vĩ Hạt** (seq 938): độc hạt 'thiết vĩ' ở Song Hạt Sơn, bò cạp thật | Hình: bò cạp vỏ đen nhánh, đuôi độc
+- x00448 **Hồng Tuyến Hạt** (seq 938): loại 'hồng tuyến' trong hai loại độc hạt Song Hạt Sơn | Hình: bò cạp độc, vằn đỏ (suy từ tên)
+- x00138 **quỷ vương** (seq 941): lời đồn 'con Quỷ vương cực kỳ lợi hại' trong Âm Dương Quật, quỷ vật chỉ nhắc tên
+- x00449 **linh miết** (seq 942): đại hán họ Nguyên thả 'cự đại linh miết (con baba)' làm thú cưỡi | Hình: ba ba cự đại, bay trong cuồng phong
+- x00451 **luyện thi** (seq 945): nhận ra tiếng 'luyện thi... quỷ vật cấp cao' trong huyệt động | Hình: xác chết luyện thành quỷ vật
+- x00452 **Nghiệt viên** (seq 946): quỷ vật 'thân rắn mặt vượn' cầm cốt mâu, ăn não người | Hình: thân rắn mặt vượn, tay dài, vảy đen, mắt đỏ ngầu, cầm cốt mâu
+- x00453 **hoàng mãng** (seq 947): linh mãng từ túi linh thú hoàng bào tu sĩ, bị hút khô chết | Hình: mãng xà vàng dài mấy trượng, miệng đỏ, đuôi cứng như roi thép
+- x00455 **Bích Tình Linh Viên** (seq 951): linh thú cắn nuốt quỷ vật, chỉ nhắc tên nhưng là loài thật | Hình: vượn linh
+- x00458 **ngô công ngàn chân** (seq 958): linh thú đạo cô Diệp gia, rết ngàn chân thổ độn chở tu sĩ | Hình: rết dài hơn mười trượng, phun lục khí, hào quang vàng nhạt
+- x00459 **hổ phong** (seq 970): 'đầu hổ phong (ong bắp cày)' Diệp gia thả vào trận | Hình: ong bắp cày đầu hổ, vàng vằn, kim châm đuôi dài ba tấc
+- x00460 **hấp huyết bức** (seq 970): 'hai con hấp huyết bức (dơi hút máu)' thả vào trận | Hình: dơi hút máu màu đỏ, thân cực cứng
+- x00461 **thạch linh** (seq 970): tinh hồn yêu thú nhốt trong thạch tượng, hoạt động như khôi lỗi thú | Hình: tượng đá xanh có ký hiệu pháp trận, chứa hồn yêu thú
+- x00462 **huyền nham quy** (seq 971): bản thể xú phụ nhân 'yêu đan huyền nham quy cấp mười' | Hình: rùa đá núi (huyền nham quy), hóa người phụ nữ
+- x00463 **yêu vật hóa đại thụ** (seq 971): yêu vật không tên hóa gốc cây 'hai con mắt xanh biếc' rồi chui xuống đất | Hình: gốc đại thụ có hai mắt xanh biếc, quanh thân lục quang
+- x00464 **cự vật** (seq 972): 'cự vật' khổng lồ bị cấm phù và xiềng xích máu trói trong Côn Ngô sơn | Hình: khổng lồ như núi nhỏ, dán cấm phù, xiềng xích đen rỉ máu
+- x00465 **ác quỷ tóc đỏ** (seq 975): 'bảy tám con ác quỷ tóc đỏ lõa thể' phun âm khí, màng trảo đen | Hình: quỷ tóc đỏ lõa thể, mặt hung tợn, màng trảo đen nhánh
+- x00466 **Ô ảnh xà** (seq 975): 'yêu xà trốn vào cái bóng' đánh lén, phun cát ám ảnh | Hình: rắn yêu ẩn trong bóng, phun cát
+- x00467 **thanh đồng sư** (seq 976): hai 'thanh đồng cự sư' khôi lỗi thú cắn xé ngũ ma tử | Hình: sư tử đồng đen cao gần một trượng, thanh quang chói mắt, phun quang trụ
+- x00468 **quái xà bốn chân của Lâm Ngân Bình** (seq 976): linh thú Lâm Ngân Bình phóng ra từ túi linh thú, bị ép nát | Hình: rắn bốn chân, lân phiến thô dày, đôi nhục sí trên lưng
+- x00469 **Nguyên Sát thánh tổ hóa thân** (seq 976): 'linh giới yêu lang do phần hồn phụ thân', bị phong ấn tầng tám | Hình: sói hai đầu cao trăm trượng, đầu ngân bạch, đầu đen có sừng tím
+- x00470 **Ngân Nguyệt lang yêu** (seq 977): 'lang thủ màu bạc' ngủ say, nguyên thần Ngân Nguyệt lang yêu bị phong ấn | Hình: sói hai đầu, một đầu bạc một đầu đen, phong ấn
+- x00471 **Mộc Khôi** (seq 980): yêu vật 'bao phủ các tấm vỏ cây như cây biết đi', mắt lục | Hình: dáng người đủ đầu tay chân phủ vỏ cây, mắt lục
+- x00472 **ác quỷ trong Âm La Phiên** (seq 986): ác quỷ nhảy ra từ phiên kỳ, cầm Thác Thiên xoa, bị Tam diễm diệt | Hình: quỷ cao hơn trượng, chiến giáp đen, cầm Thác Thiên xoa lục hỏa
+- x00473 **Yêu hồ bốn đuôi** (seq 996): Ngân Nguyệt ký gửi trong 'yêu hồ bốn đuôi' trong túi linh thú Hàn Lập | Hình: hồ nhỏ trắng, bốn đuôi
+- x00476 **Cẩm Mạt Ngân Tằm** (seq 1007): tằm linh thú của Lâm Ngân Bình phun ngân ti chống Sát Hồn Ti | Hình: tằm phun ngân ti (sợi bạc)
+- x00481 **tuyết vượn** (seq 1037): tuyết vượn canh cổng băng thành Tiểu Cực cung, yêu thú cấp bốn năm | Hình: vượn sống ở cực hàn, cao lớn, yêu khí cấp bốn cấp năm
+- x00482 **Kim Phong Ly thú** (seq 1039): Tiểu thú như mèo lớn, lông vàng phát kim quang ẩn trên cây | Hình: Thú như mèo lớn, lông vàng kim quang, mắt hoàng quang
+- x00483 **Băng Nanh thú** (seq 1043): Yêu thú lớn vài trượng trong sào huyệt Tuyết Hống thú | Hình: Giống Tuyết Hống thú, lông bạc, to gấp đôi
+- x00484 **Hàn mị** (seq 1052): Vài con yêu thú thân trong suốt như sữa đi trong tuyết | Hình: Thân trong suốt như sữa, mắt đỏ hai bên đầu
+- x00485 **Thương bối thanh lang** (seq 1057): Yêu thú thật hóa thân lão ông cùng Xa lão yêu đánh Tiểu Cực Cung | Hình: Sói lưng xanh (suy từ tên)
+- x00486 **Phong Ly thú** (seq 1066): Đôi thú nuôi của Hàn Ly thượng nhân, sinh vật riêng | Hình: Thú ly (đôi), suy từ Kim Phong Ly thú
+- x00487 **thử linh thú** (seq 1066): Linh thú của Hôi bào tăng nhân, giống chuột to bằng nắm tay | Hình: Giống chuột to bằng nắm tay
+- x00488 **băng thú** (seq 1070): Đám băng điêu huyền băng sống lại tấn công, bị hỏa nha thiêu | Hình: Tượng thú huyền băng trong suốt như tuyết
+- x00489 **yêu thú hai sừng mặt ngựa** (seq 1070): Yêu thú đuổi ba nữ tu, bị bóng xanh đánh thủng ngực | Hình: Hai sừng, mặt ngựa, đứng hai chân, cầm xoa xanh nhạt, bờm đen
+- x00491 **quái trùng nửa rết nửa bọ cạp** (seq 1072): Quái trùng bị Tử La Cực Hỏa đóng băng, ngưng từ hoàng vụ Tam Nhãn | Hình: Nửa rết nửa bọ cạp, vàng nhạt, to bằng ngón chân cái
+- x00492 **yêu vật băng hàn** (seq 1076): Yêu vật có băng sí, phủ Bạch mông hàn diễm, đánh ba tu sĩ Tiểu Cực Cung | Hình: Trắng nõn, dài hơn mười trượng, có cánh băng
+- x00493 **Tứ Sí Ngô Công** (seq 1078): Hai con rết trắng bốn cánh tiến hóa từ Lục Dực Sương Công | Hình: Rết trắng nõn bốn cánh, dài chừng một trượng
+- x00494 **Bạch Lộ Ngư Yêu** (seq 1092): Yêu ngư hải ngoại, nội đan luyện đan giải độc | Hình: Cá yêu (truyện không tả)
+- x00496 **La Miên** (seq 1097): Ma vật bán linh bán ma chỉ được nhắc đến, xé không gian | Hình: Ma vật bán linh bán ma
+- x00497 **Âm Sát huyết thi** (seq 1103): Ma thi luyện từ thi thể, hai huyết thi đi theo lão đầu bạc | Hình: Mặt tái nhợt, áo bào trắng
+- x00498 **đô thi** (seq 1105): Mười tám đô thi Cực Âm luyện mấy trăm năm, bị Băng Diễm đóng băng | Hình: Thi thể ma hóa, hắc âm khí
+- x00499 **đô thi của Cực Âm** (seq 1105): Đô thi Cực Âm thả ra khi lão ma liều mạng, trùng cảnh với x00498 | Hình: Thi thể ma hóa, hắc âm khí
+- x00500 **Quỷ Cưu** (seq 1118): Quái ô hơn trượng hiện từ hắc khí quanh thân, mắt xanh biếc | Hình: Chim hơn trượng, hắc khí quấn thân, mắt xanh biếc, mào đỏ như máu
+- x00501 **quái điểu hóa linh thảo** (seq 1129): Quái điểu bọc hồng quang kêu oa oa, bị bắt hóa linh thảo tím | Hình: Chim hơn trượng bọc hồng quang, hóa thảo tím
+- x00502 **Thử Liệt thú** (seq 1136): Hung thú ba mắt Linh Giới, tử địch chân long | Hình: Ba đầu, năm đuôi, đầu giữa một mắt
+- x00503 **Tam Mục Yêu Thú** (seq 1136): Yêu thú ba mắt bị Hàn Lập giết, mang huyết mạch Thử Liệt | Hình: Yêu thú ba mắt, mắt chưa sinh hoàn toàn
+- x00504 **lạn nhục yêu thú** (seq 1136): Yêu thú bị giết ở hồ Trụy Ma Cốc, để lại yêu đan hắc bạch | Hình: Hình dáng cổ quái
+- x00505 **Độc Giác Khâu** (seq 1148): Cự thú như giun dài hơn mười trượng, đầu có kim giác | Hình: Giun lớn vàng sẫm, nhiều khối thịt, sừng vàng trên đầu
+- x00506 **Xích Ngỗ Đại Linh điểu** (seq 1160): Linh điểu bị Bát Linh Xích giam rồi bị Hàn Lập chém đôi | Hình: Trắng như tuyết, mắt xanh ngọc, mỏ đỏ, móng đen bóng
+- x00507 **giao long kéo xe (Lục Giao)** (seq 1160): Bốn yêu thú giao long dài mấy trượng kéo xe Tinh Cung | Hình: Giao long xanh biếc dài mấy trượng
+- x00508 **Song giác ma vật** (seq 1160): Luyện thi nhập ma ảnh thành ma vật sừng dê, thần thông Nguyên Anh | Hình: Vảy hình đồng tiền, sừng dê, đuôi xanh
+- x00509 **ma vật bốn mắt** (seq 1160): Luyện thi nhập ma ảnh thành ma vật, hai mắt mở xanh biếc | Hình: Đỏ máu, tay chân như bạc, đầu tam giác, bốn mắt
+- x00510 **Ô Hắc Song Thủ Quái Mãng** (seq 1160): Quái mãng hai đầu thông linh với Lục Đạo, phun khói độc | Hình: Mãng đen hai đầu dài khoảng ba trượng
+- x00511 **ô giáp thi vương** (seq 1175): Tam thi ô giáp luyện từ đồng giáp thi bị ma diễm vây | Hình: Thi giáp đen, thân cứng như kim cương, vũ khí giáo/thương/lang nha bổng
+- x00512 **Thương Viên** (seq 1188): Yêu hồn vượn bành trướng hơn mười trượng, bị Đề Hồn Thú nuốt | Hình: Vượn hắc quang, lớn hơn mười trượng
+- x00513 **hỏa sát linh** (seq 1190): Quang đoàn đỏ biến hình hổ sói yêu cầm, bị Thái Âm Hoả Điểu mổ | Hình: Quang đoàn đỏ biến hình hổ, sói, yêu cầm, hỏa quỷ
+- x00514 **hoả vượn** (seq 1190): Yêu thú hỏa theo bầy trong Hỏa Ngục | Hình: Vượn dài cả trượng, đầu đồng tay sắt, hỏa thuộc tính
+- x00515 **Thái Dương Tinh Hoả** (seq 1191): Linh hỏa có linh tính trong dung nham, hóa Ngân Sí Tiểu Mã | Hình: Ngựa nhỏ trắng noãn cao vài tấc, cánh bạc
+- x00516 **Tật Phong Mãng** (seq 1200): Mãng yêu thú chỉ nhắc, cần Hóa Giao Hoàn để thành giao | Hình: Mãng (truyện không tả)
+- x00517 **Bích Linh Xà** (seq 1200): Rắn linh chỉ nhắc, cần Hóa Giao Hoàn | Hình: Rắn xanh biếc (suy từ tên)
+- x00518 **Lôi Kình Thú** (seq 1200): Yêu thú quý hiếm bị hai tu sĩ đuổi ba ngày đêm, yêu đan phối dược | Hình: Thú lôi (truyện không tả)
+- x00519 **Hắc Sắc quái điểu đầu ưng** (seq 1208): Hơn hai mươi điểm đen bay vòng, ăn thịt đồng loại bị thương | Hình: Chim đen đầu ưng cỡ bốn năm thước, cánh thịt đen, lợi trảo
+- x00520 **Thanh sắc Cự lang** (seq 1208): Quái thú làm thú cưỡi cho kỵ sĩ, sói giáp dày | Hình: Sói xanh cao hai trượng, sừng đen trên đầu, mang giáp dày
+- x00521 **Xích Linh tước** (seq 1212): Chim nhỏ hồng do thám, báo tin bằng tiếng hót, thú sai khiến | Hình: Chim nhỏ màu hồng
+- x00522 **hổ thú đỏ** (seq 1212): hổ thú lông đỏ như máu nhốt lồng bạc, phục khi lệnh bài hiện huyết quang | Hình: thân hổ, da lông đỏ tươi như máu, mắt hung quang
+- x00524 **Hỏa Lang Thú** (seq 1215): Hỏa Lang Thú ngủ trên thảo nguyên trước thú triều, nhắc tên loài | Hình: lang thú (hỏa lang)
+- x00525 **cự quy kéo Quy Xa** (seq 1216): cự quy kéo Quy Xa, thú kéo xe của xa đội có trong sự kiện | Hình: rùa khổng lồ kéo xe
+- x00526 **Thanh Lang thú** (seq 1221): Thanh Lang thú vạn con vây thành, "toàn thân xanh nhạt, song mục bích lục" | Hình: lang xanh nhạt, mắt bích lục, răng nanh
+- x00527 **Xích Mãng thú** (seq 1221): Xích Mãng thú là một trong ba đàn thú tấn công An Viễn Thành | Hình: mãng xà đỏ, dài hơn trượng
+- x00529 **Ngân Lang thú** (seq 1221): Ngân Lang thú hiếm, bằng mười Thanh Lang, được nhắc và mô tả sức mạnh | Hình: lang bạc, to mạnh hơn Thanh Lang
+- x00530 **Hồng Lang** (seq 1221): Hồng Lang là loài lang thú mạnh hơn Thanh Lang, chỉ nhắc tên | Hình: lang lông đỏ
+- x00531 **Hoàng Lang** (seq 1221): Hoàng Lang là loài lang thú mạnh hơn Thanh Lang, chỉ nhắc tên | Hình: lang lông vàng
+- x00532 **Thanh Lang** (seq 1222): Thanh Lang, ngàn con có một con biến dị to gấp đôi mắt xanh biếc | Hình: lang xanh, biến dị to gấp đôi, mắt xanh biếc
+- x00533 **Xích Mãng** (seq 1222): Xích Mãng dài hơn trượng "biển thú hồng sắc", không độc | Hình: mãng xà đỏ dài hơn trượng, không độc
+- x00534 **phi mãng biến dị** (seq 1222): Xích Mãng biến dị mọc cánh bay ngắn, có độc | Hình: mãng xà đỏ có đôi cánh
+- x00535 **xà yêu đầu người thân rắn** (seq 1222): "đầu người thân rắn, hai cánh tay cầm cốt mâu", từng đánh Hàn Lập | Hình: đầu người thân rắn, hai tay cầm cốt mâu
+- x00536 **biến dị cự mãng** (seq 1222): Xích Mãng biến dị "thân cao quá mười trượng", sống dai | Hình: mãng xà đỏ khổng lồ dài trên mười trượng
+- x00537 **Lục Vụ Yêu Cầm** (seq 1223): Hàn Lập đón một kích của Lục Vụ Yêu Cầm, yêu cầm có thật | Hình: chim yêu cầm (lục vụ)
+- x00538 **hai đầu yêu cầm** (seq 1224): hai đầu yêu cầm truy sát Triệu thành chủ, "toàn thân lam quang lóng lánh" | Hình: yêu cầm to lớn, hai đầu, thân ánh lam
+- x00539 **Xà Yêu** (seq 1227): hai con Xà Yêu bắn cốt mâu, thuộc hạ cung trang thiếu phụ, bị Hàn Lập giết | Hình: yêu xà đầu người thân ngựa, bắn cốt mâu
+- x00541 **Tam Đầu Quái Xà** (seq 1227): Tam Đầu Quái Xà "ba đầu va" vào Hàn Lập, bị vặn đứt đầu | Hình: rắn ba đầu tam giác, thân đen nhánh không vảy
+- x00542 **Chiến thú hình hươu** (seq 1229): trung niên nhân cưỡi chiến thú tựa con hươu rời Ngu Dương Thành | Hình: chiến thú hình hươu
+- x00543 **Phi Hạt** (seq 1230): Phi Hạt bò cạp bay hai cánh kết đám vân vụ ngũ sắc | Hình: bò cạp hai cánh, vân vụ ngũ sắc, phun độc
+- x00544 **Hạt Vương** (seq 1230): Hạt Vương dài mười trượng do hàng vạn tiểu hạt ngưng tụ, bị đóng băng vỡ | Hình: bò cạp khổng lồ, đuôi cao gần mười trượng, lục mang
+- x00546 **Bán Yêu Nhân** (seq 1231): Bán Yêu Nhân là giống loài nửa yêu, chủng tộc dị loại ở vùng giáp ranh | Hình: nửa người nửa yêu
+- x00547 **lão nha thú** (seq 1232): tu sĩ khoe lão nha thú bị chém đứt hai móng trước, có yêu thú thật được nhắc | Hình: quạ yêu thú già, có móng trước
+- x00548 **Hai thú giữ cửa Khung Vũ Cát** (seq 1233): hai quái thú đỏ hồng dáng thằn lằn buộc trước cửa Khung Vũ Cát | Hình: thằn lằn đỏ hồng
+- x00549 **cự hùng một sừng** (seq 1235): quái thú cự hùng một sừng bị Địa Giao Cân chém đôi | Hình: gấu cao hai trượng, một sừng trên đầu
+- x00550 **yêu hầu ba đầu** (seq 1235): yêu hầu lông hồng ba đầu trên cây, cấp Kết Đan, bị Hàn Lập giết | Hình: khỉ yêu lông hồng, ba đầu
+- x00551 **Viên hầu** (seq 1235): hơn hai mươi viên hầu xanh nanh dài nằm chết, Hàn Lập giết | Hình: khỉ lông xanh, nanh dài khoảng hai tấc
+- x00552 **tiểu thú** (seq 1237): tiểu thú giống báo gấm nhỏ, vuốt xuyên thương ảnh, tốc độ kinh người | Hình: giống báo gấm nhỏ, móng vuốt sắc, rất nhanh
+- x00553 **quái xà** (seq 1237): quái xà dài hơn ba mươi trượng, phun độc vụ, bị thủy tiễn giết | Hình: rắn đỏ có mào, dài hơn ba mươi trượng
+- x00554 **Xà Vương** (seq 1237): Xà Vương to hơn đồng loại, bị Thiết Nhận bẻ răng ngắt đầu | Hình: quái xà to hơn hẳn đồng loại
+- x00555 **Phi Lang** (seq 1238): phi lang bay vụt, phun phong nhận, bị Hàn Lập giết sạch | Hình: sói có cánh bay, phun phong nhận
+- x00556 **mộc điểu khôi lỗi** (seq 1241): khôi lỗi mộc điểu của Linh tộc "đám lục sắc mộc điểu" bắn lông vũ | Hình: chim gỗ màu xanh lục, bắn lông như mộc tiễn
+- x00557 **thạch cự nhân khôi lỗi** (seq 1241): khôi lỗi thạch cự nhân cao sáu bảy trượng của Linh tộc | Hình: người khổng lồ bằng đá cao sáu bảy trượng
+- x00558 **Độc Nhãn Cự Nhân** (seq 1245): Độc Nhãn Cự Nhân thượng cổ ngủ say trong Hỗn Độn cốc, có thật | Hình: người khổng lồ một mắt cao mấy trăm trượng
+- x00559 **Cự Nhân** (seq 1247): Cự Nhân độc nhãn dùng Thạch Bổng, bị Hoàng Lương Linh Quân giết | Hình: người khổng lồ một mắt, cầm Thạch Bổng
+- x00560 **Song Diện Cự Nhân** (seq 1247): Song Diện Cự Nhân ở Man Hoang, chỉ được nhắc từng bị giết, vẫn là sinh vật | Hình: người khổng lồ hai mặt
+- x00561 **Huyền Diễm Nga** (seq 1247): Huyền Diễm Nga phi nga lớn hơn trượng, mắt bích lục, phun sương thất sắc | Hình: bướm đêm lớn hơn trượng, mắt bích lục
+- x00563 **Hỏa Linh** (seq 1249): hai hỏa trụ tụ thành 'ngân sắc hỏa điểu' tự vỗ cánh tấn công, linh hỏa có ý thức | Hình: chim lửa màu bạc, thanh nhã, vỗ cánh bắn hỏa cầu
+- x00568 **Yêu thú Đầu đồng Tay sắt** (seq 1261): yêu thú có tên, chỉ nhắc để so sức Hàn Lập | Hình: yêu thú đầu đồng tay sắt
+- x00570 **Khuê Trùng** (seq 1268): quái trùng dưới bùn, thân nhiều mảnh như rết, dài cả trượng, sống bầy | Hình: quái trùng thân nhiều đốt như rết, dài trượng, phun khói độc
+- x00571 **Ngân Đầu Thú** (seq 1268): 'cổ thú gọi là Ngân Đầu Thú' ẩn trong rừng, bị chém tự phân liệt | Hình: cổ thú đầu bạc, chậm chạp, phân liệt thân thể
+- x00572 **cổ thú ngụy trang Thúy trúc** (seq 1268): thú khổng lồ giả bãi đá, nhục tu hóa Thúy trúc, bị thiêu | Hình: thú tròn phủ vảy đen, hơn chục nhục tu dài trượng trên lưng, không thấy miệng mũi
+- x00573 **cự thú trong suốt** (seq 1269): dị thú thủy ngụy trang thủy đàm, miệng trong suốt đầy băng nhận, bị Hàn Lập trấn áp | Hình: thú trong suốt, mắt ngân sắc, miệng dài mấy trượng răng như băng nhận
+- x00574 **Man Thú** (seq 1270): Man Thú được Man thú nhân thuần hóa, bắt giao Dị Linh Đường | Hình: cự thú trong suốt thủy tính
+- x00576 **Ngọc Cốt Nhân Ma** (seq 1282): ma vật bị giam, thoát cấm chế làm không gian sụp đổ | Hình: ma vật cốt trảo trắng như ngọc, dáng người
+- x00577 **thiết phong** (seq 1286): khôi lỗi ong hóa từ hắc viên châu, 'to cỡ nắm tay, đen tuyền' | Hình: ong sắt đen to cỡ nắm tay, hồ quang quanh mình, cánh vỗ vù vù
+- x00578 **ảnh khôi lỗi** (seq 1286): khôi lỗi xám do Lục Ảnh điều khiển, đuổi đánh Hắc Thiết Vệ | Hình: khôi lỗi bóng xám
+- x00579 **Lục Ảnh** (seq 1288): cao giai Ảnh Tộc, chủng tộc dị loại, bị bắt thành viên cầu xanh trong ngọc hạp | Hình: bóng đen Ảnh Tộc; bị phong thành viên cầu lục sắc
+- x00580 **Cổ thú quái điểu** (seq 1295): đàn cả trăm quái điểu to hơn trượng, bốn cánh, đầu sơn dương | Hình: chim to hơn trượng, bốn cánh, thân như dơi, đầu sơn dương, sừng cong, nanh nhọn
+- x00581 **Bách Mục Cự Nhân** (seq 1295): chỉ nhắc tên: gặp Bách Mục Cự Nhân thì không địch nổi | Hình: cự nhân nhiều mắt
+- x00582 **Lôi Quy** (seq 1296): Man Hoang Cổ Thú khổng lồ sinh từ thiên lôi, rống như trâu, thu nạp lôi điện | Hình: rùa khổng lồ, thân quấn lôi điện xanh lam
+- x00583 **Tham Linh Cự Quy** (seq 1296): chỉ nhắc: cự quy ở Huyền Vũ Cảnh, lớn hơn Lôi Quy | Hình: rùa khổng lồ
+- x00584 **Cốt Phượng** (seq 1297): khôi lỗi từ di hài Thải Phượng, cuồng trướng cao hơn trăm trượng | Hình: khung xương chim phượng sặc sỡ, phóng to hơn trăm trượng
+- x00585 **Tiểu trùng xích hồng** (seq 1297): vô số tiểu trùng xích hồng tạo quái phong, suýt nuốt Linh Vân Chu | Hình: đàn trùng nhỏ đỏ, tụ thành cơn gió
+- x00586 **khôi lỗi người đầu rồng** (seq 1300): khôi lỗi bạc bị lưỡi Thằn lằn xuyên hạch tâm | Hình: khôi lỗi màu bạc, mình người đầu rồng
+- x00590 **Hỏa Ngạc** (seq 1302): chỉ nhắc: cá sấu lửa cấp chân linh từng đại chiến Thiên Phượng | Hình: cá sấu lửa chân linh
+- x00591 **ác giao** (seq 1302): ác giao cấp ngoài Luyện Hư, giao vương Hợp Thể ở Giao Uyên, chỉ nhắc | Hình: giao long hung ác
+- x00592 **quái thú song đầu rắn thân ếch** (seq 1304): quái thú hơn mười trượng là thành nhỏ ngụy tạo, cưỡi của lão đạo, nuốt người | Hình: hai đầu rắn thân ếch, dài hơn mười trượng, bốn mắt đỏ, lưỡi rắn dài
+- x00594 **quái thú của Ảnh tộc** (seq 1305): hắc khí hộ thể là quái thú hai đầu rắn thân ếch, hai lưỡi đánh bay cự sơn | Hình: hai đầu rắn thân ếch, bốn mắt đỏ, lưỡi dài
+- x00595 **quái điểu đầu có bướu thịt** (seq 1307): đàn quái điểu tiên hạc to lớn lao vào Hàn Lập, bị lôi quang giết | Hình: chim lớn như tiên hạc, đầu có bướu thịt, đầu màu vàng
+- x00596 **cự viên lục mao** (seq 1308): hai cự viên xanh biếc dài mười trượng, khiêng đồng xiên tuần tra | Hình: vượn khổng lồ lông xanh dài, ba mắt đen, khiêng đồng xiên
+- x00597 **trường mao thú** (seq 1309): tám con trường mao thú lông hỏa hồng cầm lang nha bổng vây Hàn Lập | Hình: thú như cự viên, lông dài, ba mắt, bản đỏ lửa cầm lang nha bổng
+- x00598 **phong giao** (seq 1310): đám phong giao ở Nhất Tuyến Thiên, chỉ nhắc, khiến nhóm phải phân tán | Hình: giao long hệ phong
+- x00599 **cự tàm trong suốt** (seq 1310): yêu trùng dài ba bốn thước như cự tàm, cánh ve, bắn quang ti phá ngọc giản | Hình: trùng như tằm to trong suốt, cánh ve, dài ba bốn thước
+- x00601 **kim mao mộc viên** (seq 1312): mộc viên lông vàng ròng khiêng ô hắc cự phủ đuổi Lũng Đông | Hình: vượn gỗ lông vàng ròng, khiêng búa đen lớn, quanh thân ngũ sắc hà quang
+- x00602 **Mộc La Thụ** (seq 1314): cây Mộc Tộc đặt mép Hắc Diệp Sâm Lâm để giám thị, phát hiện người | Hình: cây Mộc Tộc giám thị
+- x00605 **Vô tướng quỷ vương** (seq 1319): quỷ vương Lũng gia nuôi ngàn năm, không mắt, hấp thu âm khí hồi phục thân | Hình: quỷ vương cao mười trượng, không mắt, chiến giáp, đôi cốt chùy, âm khí đen
+- x00607 **ác quỷ đỏ đậm** (seq 1320): bảy ác quỷ Lũng gia khu sử, bị Đề Hồn thú diệt, có thực thể | Hình: ác quỷ màu đỏ đậm
+- x00609 **man ngư cự thú** (seq 1327): cự thú sống trong hồ lớn, ngang hóa thần, bị Hàn Lập giết | Hình: cự thú dạng cá sống dưới hồ lớn
+- x00610 **bích nhãn chân thiềm** (seq 1328): cổ thú cóc trong sào huyệt, hai con trưởng thành, linh huyết quý | Hình: cóc cổ thú mắt xanh biếc
+- x00611 **bạch sắc quái điểu** (seq 1329): đàn quái điểu trắng bị kinh hồng quang hà diệt, tấn công thử | Hình: phi cầm trắng, móng vuốt xanh lục sắc bén
+- x00612 **Huyền Qua Thú** (seq 1330): trùng thú canh gác, tông môn thuần hóa, phát tiếng như trống | Hình: trùng thú dài hai trượng như nhộng lớn, da dày
+- x00613 **Cổ Minh Thú** (seq 1330): tên khác của Huyền Qua Thú, 'cũng là một loại trùng thú' | Hình: trùng thú như nhộng lớn, da dày thịt béo
+- x00614 **Chân Thiềm Thú** (seq 1330): thú trong sào huyệt cự sơn, linh huyết chia cho tu sĩ | Hình: cóc cổ thú mắt xanh, có ấu thú
+- x00615 **cổ thú dị tộc** (seq 1332): đàn cổ thú dị tộc có cánh cưỡi, bảo hộ 'tổ ong' | Hình: thú ba đầu hai cánh, đầu rồng đuôi quạ; phi xà cánh điện quang
+- x00616 **ngũ thủ cầu giao** (seq 1335): linh thú năm đầu của Tiêu, từ ngọc thuyền hóa thành quái giao, có tinh hồn | Hình: giao dài hơn mười trượng, năm đầu năm màu khác nhau
+- x00617 **Chuế Man** (seq 1334): linh thú chỉ được nhắc, thực ảnh nhận ra cùng Thiên Phượng
+- x00619 **quái điểu xích hồng** (seq 1338): hơn trăm con chim đỏ bị yêu vật mực hút vào miệng | Hình: chim màu đỏ, mỏ dài, móng sắc, bắt cá trên biển
+- x00620 **yêu vật nửa người nửa mực** (seq 1338): yêu vật dài mười trượng, tay cầm cốt xoa, nuốt quái điểu | Hình: nửa thân trên nam tử da ngăm, mặt dữ tợn, cầm cốt xoa; nửa dưới là mực
+- x00621 **cự vượn lông trắng** (seq 1339): bầy vượn cao hai trượng đánh nhau với bầy hung thú | Hình: vượn lông trắng cao hai trượng, cầm mộc côn
+- x00622 **hung thú đầu trâu mình sư tử** (seq 1339): bầy hung thú giao chiến với cự vượn giữa khe núi | Hình: đầu trâu thân sư tử, răng sắc, da dày
+- x00624 **Châm Thiềm thú** (seq 1339): Hàn Lập có thi thể gồm ấu thiềm, lấy tinh huyết bạc | Hình: cóc, tinh huyết trắng bạc
+- x00625 **Tam thủ thanh hoa cự mãng** (seq 1340): mãng ba đầu yêu thú cấp 6-7 trong đám yêu vật vây động phủ | Hình: mãng ba đầu, một to hai nhỏ, vằn xanh
+- x00626 **hải long thú** (seq 1341): hải long thú mới hóa hình bị yêu thuê đánh động phủ | Hình: hải long thú đã hóa hình
+- x00627 **ngư yêu bụng sinh tứ chi** (seq 1341): yêu cấp sáu bị ngũ sắc quang phá hộ thể xám | Hình: đầu cá mặt người, bụng sinh tứ chi
+- x00628 **lê thú** (seq 1347): thú chạy ra từ địa uyên, được cho đã giết Côn Bằng thánh chủ, chỉ nhắc tên
+- x00631 **linh phong** (seq 1348): ong độc vàng từ hồ lô đỏ của Thiên Minh dò tìm người | Hình: ong độc màu vàng lớn vài tấc
+- x00634 **Hào mang thú** (seq 1361): hung thú Phi Linh tộc, đặt lên cột đồng làm mồi cho Lôi thú | Hình: thú nhỏ có cánh trắng, đầy gai dài mấy tấc như nhím
+- x00635 **Xích hống cầm** (seq 1369): xích hống cầm cao giai của Thiên Minh bị Hàn Lập chém giết | Hình: cầm điểu màu đỏ
+- x00637 **Âm Chu phong** (seq 1376): yêu phong hàng vạn do uế khí ngưng tụ, tấn công vật phát sáng | Hình: to bằng ngón tay, nửa trước như nhện, nửa sau có độc châm, cánh hoa văn vàng
+- x00638 **hắc cự linh hoa** (seq 1377): cự linh hoa đen to như núi, giữa tâm hoa có ghế bạc, linh thảo như sinh vật | Hình: hoa đen khổng lồ như núi, ghế bạc giữa tâm hoa
+- x00639 **Kim Nha Thú** (seq 1379): thú bị nhóm Ngao Thanh truy đuổi về cửa tầng hai | Hình: bóng đen dưới Phi Linh tộc đuổi; răng vàng (theo tên)
+- x00640 **Hắc Uyên Phi Nghĩ** (seq 1379): kiến bay làm sào huyệt hơn mười vạn con ở tầng một địa uyên | Hình: kiến bay màu đen
+- x00641 **Bát Diện Thú** (seq 1380): bị nữ tử tầng ba mắng phế vật, chỉ nhắc tên
+- x00642 **băng sát yêu vật** (seq 1383): yêu vật cấp thấp ẩn dưới băng, bị tiếng rống dọa chạy ra làm mồi | Hình: yêu vật cấp thấp ẩn dưới băng đen
+- x00643 **hắc tê yêu** (seq 1383): yêu vật giống trâu cao vài chục trượng, bị Chúc Âm Tử giết | Hình: giống trâu, cao vài chục trượng, da cứng, màu đen
+- x00644 **Kim Minh Nga** (seq 1384): phi nga kim bị kim mang đánh trúng, nga phấn quỷ dị | Hình: phi nga màu vàng kim
+- x00645 **băng tri chu** (seq 1386): đàn nhện băng sát bị Tần Hiểu đánh trúng bằng lục quang | Hình: nhện phun tơ, loài lớn mọc cánh bay
+- x00646 **tích dịch khôi lỗi** (seq 1386): Mộc khôi lỗi như thằn lằn thật lớn, há miệng phun lục quang | Hình: Khôi lỗi gỗ hình thằn lằn lớn, phun lục quang
+- x00647 **băng viên** (seq 1387): vượn băng yêu vật ở Băng Nguyên, mô tả DB nêu vượn cầm côn | Hình: Vượn băng cao lớn cầm côn mộc thạch, máu bạc
+- x00648 **Bích Mộc Yêu** (seq 1387): yêu vật nửa người nửa lộc, đầu xanh như cự mộc có lá và hoa | Hình: Nửa trên người nửa dưới lộc, đầu xanh như cự mộc, cầm đôi cự chùy
+- x00649 **tứ sí phi xà** (seq 1389): loài yêu vật tên tứ sí phi xà được Chước nhắc khi tìm huyết thực | Hình: Rắn bay bốn cánh
+- x00650 **hắc sắc độc hạt** (seq 1390): bọ cạp đen không cánh nhưng búng người lên không, đánh nhau với Phi Linh Tộc | Hình: Bọ cạp đen, búng người lên không, phun độc dịch
+- x00651 **phi nghĩ** (seq 1391): kiến bay ánh bạc dùng để lục soát theo mô tả DB | Hình: Kiến bay ánh bạc
+- x00652 **kim sắc tiểu xà** (seq 1391): rắn nhỏ vàng từ ngọc hạp của Lôi Lan chui đất lục soát | Hình: Rắn nhỏ màu vàng
+- x00653 **chương ngư** (seq 1392): yêu bạch tuộc canh thủy đàm, giao chiến với ba người rồi bị Hàn Lập giết | Hình: Bạch tuộc yêu nâu, mắt xanh biếc, xúc tu cao mười trượng
+- x00655 **kim trùng** (seq 1393): linh trùng Hàn Lập có, chỉ được nhắc khi tính thắng huyết giao | Hình: Linh trùng màu vàng
+- x00656 **yêu viên canh cửa** (seq 1395): mấy viên hầu thấp bé thân dưới là hắc sắc cự linh hoa canh cửa điện | Hình: Khỉ vượn thấp bé, nửa dưới là hoa lớn màu đen cắm đất
+- x00657 **huyền quỷ** (seq 1396): quỷ vật luyện từ âm khí, Quỷ Bà và Lam luyện chế | Hình: Quỷ vật luyện từ âm khí
+- x00658 **ngân giáp quỷ vương** (seq 1398): quỷ vật Lam định luyện từ hồn phách Hàn Lập, chỉ được nhắc | Hình: Quỷ vương mặc giáp bạc
+- x00659 **Độn Quy Thú** (seq 1402): cự thú dài mười trượng từ dung nham lên, thân giáp xác như quy, có xúc tu | Hình: Dài mười trượng, giáp xác như rùa, nhiều đầu, xúc tu, sừng đỏ tươi trên trán
+- x00660 **Linh Thị** (seq 1403): bán khôi lỗi luyện từ linh thể, bóng người rót rượu có hình dạng riêng | Hình: Bóng người mờ như linh mà không phải linh
+- x00661 **Phong Hỏa Thú** (seq 1405): cổ thú có da bóng loáng được Hàn Lập xem, thích ngủ ao đầm âm hàn | Hình: Cổ thú da bạc bóng loáng
+- x00662 **Đại Âm Giáp Quỷ Vương** (seq 1410): quỷ vương Quỷ Bà luyện chế, có thể là tám bóng đen mặc chiến giáp | Hình: Tám bóng đen cao mười trượng mặc chiến giáp
+- x00663 **Kinh Không Ma** (seq 1412): quái vật là ngân sắc đầu lâu, trán vệt xanh, miệng rộng răng sắc | Hình: Đầu lâu bạc khổng lồ, trán vệt xanh, miệng rộng, tay mọc từ hai tai
+- x00664 **Minh Hà quái ngư** (seq 1415): đàn cá dài nhỏ như kim châm, biến thành tơ bạc tấn công | Hình: Cá dài nhỏ như kim châm, hóa tơ bạc
+- x00666 **Âm giáp Quỷ Vương** (seq 1414): tám bóng đen của mỹ phụ đầu bạc, quỷ vật đứng sau lưng ả | Hình: Tám bóng đen mặc giáp
+- x00667 **Minh Hà chi linh** (seq 1415): duy nhất ở Minh Hà chi thủy, bị Lục Túc chém hai nửa | Hình: Quả cầu thịt không mặt, miệng lớn, 7-8 xúc tu
+- x00668 **khô lâu bạch cốt** (seq 1416): khô lâu che kín trời đất ở cánh đồng bạch cốt, mắt hồng quang | Hình: Bộ xương trắng, mắt hồng quang
+- x00669 **dơi máu** (seq 1416): đàn dơi đỏ máu tự ráp lại sau khi chết, hút máu (DB) | Hình: Dơi đỏ máu, một số thân dơi mặt người
+- x00670 **cự nhân ba đầu** (seq 1416): cự nhân thối rữa dùng thú cốt giao đấu khôi lỗi (DB) | Hình: Cự nhân thối rữa ba đầu, dùng thú cốt
+- x00671 **cự thi độc nhãn** (seq 1416): cự thi cầm lang nha bổng dài hơn mười trượng bị đè bẹp | Hình: Cự thi một mắt lông xanh cầm Lang Nha Bổng
+- x00672 **lệ quỷ thống lĩnh** (seq 1416): hơn ba mươi lệ quỷ ngang Luyện Hư thả quỷ vụ chia cắt đội ngũ | Hình: Lệ quỷ, thả quỷ vụ
+- x00673 **huyết hồng khô lâu** (seq 1417): khô lâu máu phun huyết tuyến, chết hóa chất lỏng tụ thành quỷ vật | Hình: Khô lâu đỏ máu
+- x00674 **bạch ảnh** (seq 1418): bóng trắng bị kiếm quang chém không thương tổn, cười nữ, phân thân liên tục | Hình: Bóng trắng, cười như nữ
+- x00675 **quái thú đầu giao thân sư tử** (seq 1419): quái thú kéo chiến xa của quân khôi lỗi, mặc chiến giáp | Hình: Đầu giao, thân sư tử, mặc chiến giáp
+- x00676 **tám quỷ vương âm giáp** (seq 1419): tám quỷ vương dẫn quỷ binh, hóa cự quỷ hắc giáp sừng cong | Hình: Quỷ cao lớn giáp đen, sừng cong
+- x00677 **tê ngưu** (seq 1420): tọa kỵ của ba khôi lỗi võ tướng, cả người đỏ như máu | Hình: Tê giác đỏ như máu, phun quang cầu xanh
+- x00680 **quỷ binh tinh nhuệ** (seq 1424): năm trăm quỷ binh hắc giáp của mỹ phụ, cất trong túi da đen | Hình: Quỷ binh cao lớn giáp đen
+- x00681 **khung xương quỷ vật cao vài trượng** (seq 1424): quỷ vật khung xương lớn đứng trước cửa động Khương tiền bối | Hình: Khung xương cao vài trượng
+- x00685 **bảy khôi lỗi kim chúc** (seq 1435): bảy khôi lỗi kim chúc hình phi linh nhân, linh trùng, giun, kiến, khắp phù văn | Hình: Khôi lỗi kim chúc hình người, trùng, giun, kiến khắp phù văn
+- x00686 **tám âm giáp quỷ vương** (seq 1435): tám quỷ vương hắc giáp hóa tám khô lâu trên quái chùy | Hình: Quỷ vương giáp đen, hóa khô lâu
+- x00687 **quỷ binh âm giáp** (seq 1437): túi da phun âm khí, hơn trăm âm giáp quỷ binh hiện ra | Hình: quỷ binh cao lớn dị thường, võ trang đao kiếm, mặc âm giáp
+- x00688 **quỷ vật mình người mặt ngựa** (seq 1437): quỷ vật cấp cao nói chuyện với khôi lỗi, cầm song đao đánh quỷ binh | Hình: mình người mặt ngựa, cầm đôi trường đao
+- x00689 **tám quỷ vương** (seq 1442): tám gã quỷ vương đứng quanh mỹ phụ, phất tay áo ra lệnh | Hình: tám quỷ vương hình người dữ tợn đứng quanh mỹ phụ
+- x01259 **quỷ vương (mỹ phụ đầu bạc)** (seq 1443): tám quỷ vương của mỹ phụ, nhập thể thành chiến giáp | Hình: quỷ vương hình người, nhập thể hóa chiến giáp, âm khí
+- x00690 **linh trùng giáp trùng kim sắc** (seq 1449): Hàn Lập phóng giáp trùng bay vào động khẩu dò xét | Hình: giáp trùng sắc vàng kim, to bằng nắm tay
+- x00691 **Thánh trùng** (seq 1456): Thánh Sào phóng quái trùng, bị chém giết | Hình: trùng giống rết có cánh, móc đuôi, dài ba bốn thước
+- x00692 **Hạo thú** (seq 1457): Hàn Lập nhận ra gã Luyện Hư đầu sừng trâu là Hạo thú, chủng tộc dị loại | Hình: đầu có cặp sừng trâu trắng, mặt xanh lét
+- x00693 **tiểu thú đầu trâu** (seq 1461): tiểu thú đầu trâu bàn với cự mãng, kim viên về giải nô ngân | Hình: yêu thú nhỏ đầu trâu
+- x00694 **kim viên** (seq 1461): kim viên là một trong tam yêu bàn chuyện cùng cự mãng | Hình: yêu viên lông vàng
+- x00696 **đại trư yêu** (seq 1462): đại trư yêu đứng trong sảnh cùng ba yêu thú khác | Hình: yêu heo lớn
+- x00699 **bạch cốt quái điểu chín đầu** (seq 1466): cốt điểu mấy trăm trượng lao ra từ vụ hải nhìn chằm chằm hai dị tộc | Hình: cốt điểu trắng khổng lồ chín đầu, mấy trăm trượng, âm khí đen
+- x00700 **cốt điểu chín đầu** (seq 1467): minh thi cốt điểu bị hai dị tộc cùng Hàn Lập quan sát giao chiến | Hình: cốt điểu chín đầu khổng lồ, hôi khí thôn phệ băng
+- x00703 **linh điểu trắng mắt hồng** (seq 1474): xà nữ lấy từ áo da ra linh điểu truyền tin cho đại tế ti | Hình: linh điểu cỡ nắm tay giống anh vũ, lông trắng, mắt hồng
+- x00704 **thằn lằn** (seq 1475): thằn lằn kéo xe đen chở Hàn Lập, xà nữ cưỡi | Hình: thằn lằn lớn kéo xe, nhảy xa hai mươi trượng
+- x00705 **Song Đầu Viêm Giao** (seq 1476): nội đan Song Đầu Viêm Giao dùng luyện Liệt Dương Thần Đan, chỉ nhắc tên | Hình: giao thú hai đầu thuộc hỏa
+- x00707 **Ô Giáp thú** (seq 1480): cự ngưu mặc hắc lân giáp chở nhiều bành Ô La nhân áp sát tường thành | Hình: cự ngưu cao bảy tám trượng, mặc hắc lân giáp, lưng nhiều bành to
+- x00708 **thằn lằn cưỡi của xà nhân** (seq 1480): đội xà nhân cưỡi thằn lằn lên tường thành trong hình ảnh tinh cầu | Hình: thằn lằn lớn cho xà nhân cưỡi
+- x00710 **cự thú phá truyền tống trận** (seq 1485): cự thú từ hải vực khác phá truyền tống trận, chỉ được nhắc đến | Hình: cự thú khổng lồ từ hải vực khác
+- x00711 **Hải Thú biến dị** (seq 1486): hải thú nuốt Không Vân tinh, chủng loại chưa rõ, đuổi giết không được | Hình: thú giống cự kình dưới đáy biển
+- x00712 **Ngân quang sa** (seq 1488): đầu linh thú của Ngân Sa cư sĩ cùng chủ chống quái vật rồi chết | Hình: linh thú của Ngân Sa cư sĩ
+- x00713 **quái thú đầu trâu** (seq 1490): thú dài ba bốn trượng thân xanh, đầu giống trâu, khô lâu thả từ ấn ra | Hình: thân xanh dài ba bốn trượng, đầu trâu, dùng lôi độn
+- x00714 **Ngân Quang Sa thú** (seq 1491): ngân quang thú của Ngân Sa cư sĩ truy tung hải thú, đã vẫn lạc | Hình: linh thú truy tung của Ngân Sa cư sĩ
+- x00715 **cự kình hải thú** (seq 1492): Hàn Lập tìm giết cự kình hải thú thủy độn giảo hoạt | Hình: cá voi to có vảy, sừng vàng, xúc tua, đầu như rồng
+- x00716 **quái ngư một sừng** (seq 1492): quái ngư một sừng đen thui nổi lên theo sóng lớn tấn công Hàn Lập | Hình: quái ngư đen thui một sừng, miệng đầy răng
+- x00717 **Huyết diễm tôm** (seq 1492): Hàn Lập thấy Huyết diễm tôm dưới đáy biển cùng cự kình | Hình: tôm khổng lồ dài hai trăm trượng, màu huyết hồng
+- x00181 **Kim Giao** (seq 1496): đàn giao long hai cánh ngũ sắc bay ra truy đuổi, toàn thân kim quang | Hình: giao long dài hơn mười trượng, thân kim quang, đôi cánh ngũ sắc
+- x00720 **Cự ưng** (seq 1500): cự ưng truy binh Giác Xi quanh Lục Quang Thành | Hình: cự ưng
+- x00721 **Bích hổ** (seq 1501): gã tộc Tâm Mị cưỡi linh thú giống bích hổ, kẹp chặt hai chân | Hình: linh thú giống bích hổ vài trượng, hà quang vàng
+- x00722 **song đầu cự ưng** (seq 1508): nhiều song đầu cự ưng vây quanh ngân đảo cùng giáp sĩ Giác Xi | Hình: chim ưng hai đầu trắng như tuyết
+- x00723 **khôi lỗi thân ngựa đầu giao** (seq 1508): hai khôi lỗi thân ngựa đầu giao bên cạnh dị tộc nhân, khôi lỗi thú | Hình: thân ngựa đầu giao, hai cánh, thân phát thanh quang
+- x00724 **khôi lỗi quái sư** (seq 1509): khôi lỗi sư tử bảy đầu bị giáp sĩ lưới bắt sau khi ngừng hoạt động | Hình: sư tử bảy đầu, hồng quang trên thân
+- x00725 **báo tử** (seq 1509): Hàn Lập phất tay áo thả báo tử quang mang vàng đen | Hình: báo lân thú, quang mang vàng đen, móng vuốt sắc
+- x00726 **tiểu hầu** (seq 1509): Hàn Lập thả tiểu hầu cùng báo tử từ tay áo | Hình: khỉ nhỏ, hắc mang ngoài thân
+- x00727 **cự ưng hai đầu** (seq 1510): Cự ưng giáp sĩ cưỡi, bị hà quang dính trúng rớt xuống, là thú thật | Hình: Cự ưng hai đầu, giáp sĩ Giác Xi tộc cưỡi
+- x00729 **Hiếu Hình thú** (seq 1513): Linh thú tuyệt tích ở linh giới, nội đan luyện Uẩn Niệm châu; nhắc tên vẫn vẽ
+- x00730 **khôi lỗi thú cự quy ba đầu** (seq 1514): Khôi lỗi thú hơn trăm trượng của Giác Xi tộc, bắn thứ từ mai | Hình: Rùa khổng lồ ba đầu, khôi lỗi, mai bắn vật
+- x00731 **khôi lỗi đầu hổ thân vượn** (seq 1514): Khôi lỗi thú hình thú sừng vàng phun kim quang trụ | Hình: Đầu hổ thân vượn, sừng vàng, khôi lỗi
+- x00732 **khôi lỗi phi nghĩ pha lê** (seq 1514): Khôi lỗi thú như kiến bay trắng phun lục vụ | Hình: Kiến bay màu trắng pha lê, phun sương lục
+- x00086 **Thiên Ngoại Ma Đầu** (seq 1519): Ma vật gần chân linh tự sinh chiến giáp, loài ma đầu | Hình: Ma vật tự sinh ma giáp, gần chân linh
+- x00733 **Ma Yên Điều** (seq 1520): Ma thú Tiêm Tiêm thuần phục, quái điểu hóa từ hắc vụ | Hình: Quái điểu đen, miệng đỏ rực, mắt vàng
+- x00734 **thánh giai ma thú vô danh** (seq 1520): Thánh giai ma thú ngủ say gần Ma Kim, là sinh vật thật chưa rõ tên
+- x00735 **kim sắc cự sư** (seq 1526): Hai sư tử vàng bốn cánh kéo thú xa Vạn Cổ Tộc | Hình: Sư tử vàng khổng lồ bốn cánh
+- x00737 **kim sí cự nhân** (seq 1531): Đám kim sí cự nhân suýt giết kẻ tranh vật, chủng dị loại | Hình: Người khổng lồ cánh vàng
+- x00739 **Nhân Diện Giao** (seq 1539): Một trong bát đại kỳ thú dưới Chân linh, loài thú thật | Hình: Giao mặt người
+- x00740 **Đề Hồ** (seq 1539): Linh thú của Hàn Lập, được nhắc cùng Báo Lân thú
+- x00741 **phi mã khôi lỗi** (seq 1542): Bốn phi mã khôi lỗi kéo Địa U chiến xa | Hình: Ngựa đen một sừng có cánh, bọc chiến giáp
+- x00742 **Kỳ lân Chân linh** (seq 1545): Chân linh dáng tiểu thú xanh, là sinh vật thật | Hình: Tiểu thú xanh có vảy, hai sừng, răng nanh
+- x00743 **Kỳ ảnh** (seq 1545): Hư ảnh Kỳ lân cộng sinh Tiêm Tiêm, có ý thức riêng, nói chuyện | Hình: Kỳ lân xanh to cỡ nắm tay, thân hư ảnh
+- x00744 **ma nha** (seq 1551): Quạ ma đê giai bị Đa nhãn ma sai sử | Hình: Quạ đen, mỏ đỏ lửa, mắt vàng
+- x00745 **Tam đầu hoan** (seq 1551): Ma thú cầm đầu đàn ma nha, chỉ nhắc tên
+- x00746 **chuột bay** (seq 1552): Ma thú đê giai giống sóc | Hình: Giống sóc, cánh dơi sau lưng, răng nanh
+- x00747 **Thiếu chủ (ma thú)** (seq 1552): Ma thú con của lão già, bị chém đầu | Hình: Thân dưới mãng xà xanh, nửa trên thằn lằn, hai tay một lớn một nhỏ
+- x00748 **Cự thủ (ma thú)** (seq 1553): Ma thú đầu to phun hoàng hà nuốt người | Hình: Đầu to chiếm gần hết thân, xám trắng, cao vài tầng lầu
+- x00749 **quái trùng của Việt Tông** (seq 1554): Trùng cảm ứng yêu ma cấp cao trong mười dặm | Hình: Trùng mập như tằm, ngân điểm, đỉnh đầu mặt quỷ
+- x00750 **ma cầm cầm đầu** (seq 1555): Ma cầm Luyện Hư hậu kỳ mang huyết mạch Kim Ô | Hình: Chim mặt nữ bốn mắt, lông trắng như tuyết
+- x00751 **Kim Ô** (seq 1556): Chân linh Kim Ô, loài thật chỉ nhắc huyết mạch
+- x00752 **con vẹt huyết hồng** (seq 1558): Vẹt do thám do đại hán điều khiển rồi tự bạo; thú thật có tác dụng | Hình: Vẹt lớn toàn thân huyết hồng
+- x00753 **hắc sắc độc giác quái điểu** (seq 1558): Bầy quái điểu giết hai Hóa Thần và đoạt pháp bàn | Hình: Chim đen một sừng, đầu đàn dài hơn một trượng, mắt xanh biếc
+- x00754 **ma thú gấu chó** (seq 1558): Hai ma thú giao đấu hai Hóa Thần kỳ rồi chết | Hình: Cao mấy trượng, bốn tay vung trảo mang, dáng gấu chó
+- x00755 **ma thú dạng báo** (seq 1558): Năm ma thú tấn công quầng sáng vàng trên đỉnh núi | Hình: Dáng báo
+- x00756 **con dơi kim văn** (seq 1558): Dơi báo giờ hành động cho Cự Thử, có vai trò | Hình: Dơi lớn dài vài thước đầy kim văn
+- x00188 **Kỳ Lân hư ảnh** (seq 1559): Hư ảnh Kỳ Lân của Tiêm Tiêm bay ra và nói chuyện, có ý thức riêng | Hình: Kỳ Lân to bằng nắm tay, hư ảnh
+- x00757 **thánh giai ma thú trong hang** (seq 1559): Ma thú thánh giai ngủ say trong hang trước Chân linh chi huyệt
+- x00759 **Kim Giáp Trùng** (seq 1561): Dạng Phệ Kim Trùng bay ra từ cục xám trắng vào thông đạo ma khí | Hình: Trùng giáp vàng, dạng Phệ Kim Trùng
+- x00760 **Linh thú trong tàn nhận** (seq 1562): Vật giống giao giống phượng phát linh áp lớn | Hình: Giao phượng hai đôi cánh lớn nhỏ, vảy tím, sừng vàng ở mũi
+- x00761 **Bát túc nguyên thú** (seq 1563): Dị thú làm vật dẫn, chỉ nhắc tên
+- x00762 **Bất tử điểu** (seq 1563): Loài chim có linh huyết mở Chân linh chi huyệt, chỉ nhắc tên
+- x00765 **quái vật hắc quang** (seq 1571): Quái vật xuất hiện khi núi lở, hơn mười xúc tu | Hình: Dài hơn nghìn trượng, thân hắc quang lôi điện, mặt trắng một trượng, hơn mười xúc tu
+- x00767 **Huyệt linh** (seq 1572): Linh thể trong Chân linh chi huyệt, tự có ý thức, bị Ma quân phụ thân | Hình: Linh thể hóa Mặc kỳ lân, hắc bào nhân
+- x00770 **ma thú chuồn chuồn** (seq 1578): Ma thú giống chuồn chuồn đỏ sẫm cầm pháp bàn báo tin | Hình: Ma thú to, dáng chuồn chuồn đỏ sẫm
+- x00772 **Anh Đường** (seq 1581): Ma ưng đen hóa hoàng bào nhân, bị Hàn Lập móc ma hạch | Hình: Ma ưng đen, hóa hoàng bào nhân cầm cốt mâu, thuẫn tròn vàng
+- x00773 **thanh phong** (seq 1579): Ma phong cấp Luyện Hư, bị kiếm ảnh chém làm đôi | Hình: Ong (phong) khổng lồ màu xanh, ma phong
+- x00774 **ma thú sói đầu mãng xà** (seq 1580): Ma thú thân sói, cổ có thêm đầu mãng xà, nói chuyện | Hình: Thân sói, cổ có một đầu mãng xà
+- x00775 **Uyên mãng** (seq 1580): Mãng thú tu vi hàng đầu trong đám ma thú, cười lạnh | Hình: Ma thú dạng mãng xà
+- x00776 **ma thú lợn rừng** (seq 1580): Ma thú nhìn như lợn rừng khù khờ nhưng tâm cơ sâu | Hình: Giống lợn rừng, tai dài
+- x00777 **lưu ly tiểu thú** (seq 1580): Tiểu thú thân trong suốt như ngũ sắc lưu ly, mở miệng bàn kế | Hình: Tiểu thú thân trong suốt như ngũ sắc lưu ly
+- x00778 **ma thú vịt một sừng** (seq 1582): Ma thú giống vịt, trên đầu một sừng, nhặt mảnh sừng Ngũ Khấp | Hình: Dáng vịt, một sừng trên đầu
+- x00779 **ma thú hổ** (seq 1582): Ma thú giống hổ trong nhóm năm con lo Ngũ Khấp chết | Hình: Dáng hổ
+- x00782 **ma thú ngọc lưu ly** (seq 1589): Ma thú dẫn đàn ma thú mai phục ở lối vào, chỉ được nhắc | Hình: Ma thú thân ngọc lưu ly
+- x00783 **Hắc Uyên ngạc** (seq 1590): Tọa kỵ của Minh La, vừa tiến giai thánh giai, sau xưng Hắc ngạc | Hình: Cá sấu đen
+- x00786 **ma thú giống heo rừng** (seq 1591): Cao giai ma thú tự trách vô dụng khi để Hàn Lập thoát | Hình: Giống heo rừng
+- x00788 **Thông linh khôi lỗi bạch xà** (seq 1594): Oa oa (khôi lỗi) hóa bạch xà trắng dài hơn thước từ bóng trắng bên hông | Hình: Rắn trắng dài hơn một thước, khôi lỗi thông linh
+- x00790 **Thánh giai ma viên** (seq 1599): Ma viên Thánh giai đã chết, ma hạch được luyện hóa, chỉ nhắc đến | Hình: Vượn ma Thánh giai
+- x00791 **Vân thú** (seq 1600): Bản mạng Vân thú của Vân tộc, vừa linh thú vừa hóa thân | Hình: Thú hình mây của Vân tộc
+- x00792 **Man hoang viêm điệp** (seq 1601): Bướm lửa sống trong nham thạch, để lại linh trứng hồng | Hình: Bướm lửa, trứng ánh hồng
+- x00793 **cự lang có cánh** (seq 1607): Sói lớn có cánh làm vật cưỡi của Hoa đạo hữu | Hình: Sói lớn có cánh
+- x00795 **bạch tuộc đen đầu người (hải thú tiểu đảo)** (seq 1610): Hải thú chiếm đảo, thân to như núi, đầu giống nam tử, nhiều xúc tu | Hình: Bạch tuộc đen khổng lồ, đầu người dữ, hai tay cầm thương, nhiều xúc tu
+- x00796 **Trấn Hải Viên** (seq 1613): Thượng cổ mãnh thú, cự viên phủ lông một sừng, xé giao long | Hình: Cự viên phủ lông, một sừng trên đầu
+- x00797 **cự điểu tử sắc** (seq 1613): Quái điểu tử sắc hót vang, to bằng Trấn Hải Viên, gọi hung cầm | Hình: Đại điểu màu tím, thể hình khổng lồ
+- x00798 **linh cầm Vạn Cầm Lĩnh** (seq 1614): Mấy vạn linh cầm trú ở Vạn Cầm Lĩnh cùng ba hung cầm | Hình: Đàn linh cầm
+- x00799 **quái kình sáu mắt** (seq 1615): Quái kình trên hồ có sáu mắt vàng, giao tiếp bằng tiếng hống | Hình: Cá kình khổng lồ, sáu mắt vàng
+- x00800 **quỷ thụ** (seq 1615): Đại thụ trên mười trượng hiện mặt ác quỷ, phun dịch xanh, bị lửa đốt | Hình: Cây cao hơn mười trượng, thân có mặt ác quỷ
+- x00801 **quái thú giống sư tử** (seq 1615): Mấy quái thú hình sư tử đuổi theo ba dị tộc Thiên Vân | Hình: Dáng sư tử
+- x00802 **Thanh Dạ mãng** (seq 1616): Cự mãng lân phiến xanh, lưỡi tím, sống về đêm, nội đan bổ ám thú | Hình: Mãng xà lớn vảy xanh, lưỡi tím
+- x00803 **Tam nhãn ám thú** (seq 1617): Ám thú cao giai có mắt thứ ba, mắt xám, tuần tra ban ngày | Hình: Ám thú có ba mắt, mắt xám
+- x00804 **ngọc thử** (seq 1618): Chuột ngọc trắng dài hơn trượng hóa từ ngọc bội, giúp Liễu Thúy Nhi ẩn thân | Hình: Chuột ngọc màu trắng dài hơn một trượng
+- x00805 **ngân nhãn ám thú** (seq 1620): Tam nhãn ám thú mắt ngân quang, thê thiếp của Ám thú vương | Hình: Ám thú ba mắt, mắt ánh bạc
+- x00806 **ngân mục ám thú** (seq 1621): Ám thú có mắt thứ ba phóng ngân quang, tạo phân thân, dung hợp | Hình: Ám thú ba mắt, mắt thứ ba ánh bạc
+- x00807 **cự thú hai đầu** (seq 1622): Do hai ngân mục ám thú dung hợp, cao hai mươi trượng, bị núi đè chết | Hình: Thú khổng lồ hai đầu, cao hai mươi trượng
+- x00808 **cự thú bốn đầu** (seq 1622): Do bốn ngân mục ám thú dung hợp, khí tức thánh giai, thành thú bốn mắt kỳ lân | Hình: Thú khổng lồ bốn đầu, bốn năm chục trượng
+- x00809 **Tam mục ám thú** (seq 1624): Ám thú ba mắt có nội đan ngân châu, bị Hàn Lập quét chết | Hình: Thú ba mắt, cự thú, nội đan ngân châu
+- x00810 **Cửu Mục Thánh Kình** (seq 1626): thú của Hải Vương Tộc, nam tử 'thả Cửu Mục Thánh Kình ra' | Hình: Thánh kình chín mắt
+- x00811 **quái điểu phong nhận** (seq 1627): đàn quái điểu phun phong nhận, bị ba người trảm sát | Hình: Chim lạ, miệng phun phong nhận, bay đàn
+- x00812 **quái thú ngựa-cá** (seq 1627): quái vật 'giống ngựa không phải ngựa, giống cá không phải cá' ở hồ | Hình: Giống ngựa lai cá, to như núi nhỏ, phun cột nước
+- x00813 **ngân trùng triều** (seq 1628): ngân triều là hung trùng ngân sắc thôn phệ dị thú | Hình: Trùng bay màu bạc, thành đàn như thủy triều
+- x00814 **quái điệp lục** (seq 1627): 'quái điệp cỡ nắm tay, cả người chớp lục phấn' | Hình: Bướm cỡ nắm tay, phấn lục, dữ tợn, bay thành đám mây
+- x00815 **Hoá Huyết Điệp** (seq 1628): Hung điệp lục, thiên địch ngân trùng, độc phong | Hình: Bướm lục, bay thành lục vân, vỗ cánh phát độc phong
+- x00816 **ngân sắc phi trùng** (seq 1628): ngân sắc phi trùng thân cứng, hợp thành cự trùng thuấn di | Hình: Trùng bay màu bạc, thân cứng, răng xé bảo vật, hợp cự trùng
+- x00817 **dị thú (đàn thú trong Nghiễm Hàn Giới)** (seq 1628): hơn trăm dị thú linh trí cao chạy trốn, bị hung trùng nuốt | Hình: Đàn dị thú nhiều loài, linh trí cao
+- x00819 **ngưu thú (quái thú hình trâu) của Hắc Nho Tộc** (seq 1629): quái thú hình trâu giáp xanh kéo chiến xa, phun hỏa diễm | Hình: Hình trâu, giáp xanh, mắt đỏ như máu, mũi phun khói nóng
+- x00821 **tiểu thú mang sí tiểu điêu của Liễu Thuý Nhi** (seq 1631): linh thú nuôi của Liễu Thuý Nhi, thả đi giám thị | Hình: Tiểu thú như điêu nhỏ có cánh, ngũ sắc quang mang, độn tốc quỷ dị
+- x00826 **rắn mối sáu chân của Thục Thử** (seq 1659): thú cưỡi của kim giác thanh niên, rắn mối sáu chân bị Hàn Lập đánh | Hình: Giống rắn mối, vàng sẫm, sáu chân, hai đôi cánh thịt, dài hơn mười trượng
+- x00827 **ốc sên truy tung** (seq 1659): quái trùng 'giống ốc sên' nuốt đan đỏ khóa mục tiêu | Hình: Ốc sên vỏ sáng long lanh, hai xúc tu, hồng quang khi kích hoạt
+- x00828 **tiểu bạch xà** (seq 1659): 'con tiểu bạch xà' nhập vào độn quang Hàn Lập | Hình: Rắn trắng nhỏ
+- x00829 **tiểu điểu ngũ sắc** (seq 1659): linh thú tiểu điểu ngũ sắc nhập vào cơ thể Liễu Thuý Nhi | Hình: Chim nhỏ ngũ sắc linh quang
+- x00830 **dị thú đầu trư thân lam** (seq 1664): dị thú trên mười trượng đuổi Ám thú vương, 'quái thú đầu trư' | Hình: Dài trên mười trượng, đầu trắng như tuyết, thân xanh lam, đầu heo
+- x00831 **Phá hư linh xà** (seq 1673): kim mãng do Nhung Tộc đại hán nuôi, xuyên phá hư không | Hình: Kim mãng hai cánh, thân rắn rỏi
+- x00832 **quái thú sáu cánh** (seq 1676): quái thú sáu cánh truy sát Ám thú vương, tham yêu đan | Hình: Quái thú sáu cánh, đồng tử xanh biếc, bạch quang
+- x00834 **Đường Lang** (seq 1679): sáu quái thú Đường Lang kéo phi xa bạc | Hình: Bọ ngựa khổng lồ có cánh
+- x00835 **Cự Lang khôi lỗi thú** (seq 1687): hai Cự Lang khôi lỗi thú có cánh kéo phi xa xanh | Hình: Khôi lỗi hình sói, lưng mọc cặp cánh
+- x00838 **Lê Hống** (seq 1697): chân linh ba đầu, hình khắc trên ngọc bài nhưng là loài chân linh | Hình: Thân tuấn mã vảy đỏ, ba đầu: một sừng, hổ đen, sư tử lam
+- x00839 **mười hai dị thú trong mật thất** (seq 1699): mười hai dị thú khổng lồ khô quắt dưới kén, 'đầu cá mình giao long' | Hình: Dị thú nhiều hình: hai đầu sáu mắt bốn cánh, đầu cá mình giao long kim quang chín đuôi
+- x00840 **Huyết Sắc Độc Phong** (seq 1716): bầy ba bốn trăm Huyết Phong của Thạch Luân hóa huyết vân | Hình: Ong đỏ máu, bay thành đoàn huyết vân
+- x00842 **quái thú đầu trâu thân hổ** (seq 1717): vật cưỡi của hơn trăm giáp sĩ Nguyên Anh trong xa giá | Hình: Đầu trâu thân hổ
+- x00843 **Khổng Tước trắng** (seq 1717): tám Khổng Tước kéo thú xa Thánh Hoàng | Hình: Khổng tước trắng như tuyết, lớn hơn mười trượng
+- x00844 **Hắc Phượng Tộc** (seq 1718): chủng tộc yêu tộc dị loại của Hắc Phượng Vương, vẽ hình đại diện tộc | Hình: Phượng đen
+- x00845 **Lam sắc cự lang** (seq 1727): hơn ngàn cốt giáp vệ sĩ cưỡi 'lam sắc cự lang' lượn trên thành | Hình: Sói khổng lồ màu lam
+- x01260 **Kim Giao (Thiên Nguyên Thánh Hoàng) / Kim Giao** (seq 1728): thú cưỡi Thánh Hoàng, 'chân dẫm nhẹ vào Kim Giao' | Hình: Giao long ánh vàng, sừng bạc dài hơn mười trượng
+- x00846 **Lam sắc Phi lang** (seq 1732): Lôi Vệ cưỡi Lam sắc Phi lang tuần tra | Hình: Sói bay màu lam
+- x00847 **Hỏa trùng** (seq 1734): hỏa trùng sống trong dung nham Hắc phượng tộc, nhả Tinh Viêm Ti | Hình: Sâu lửa sống trong dung nham
+- x00848 **Phụ Tâm Ti** (seq 1738): yêu trùng hiếm chui vào cơ thể, nhả nhiệt độc giờ Ngọ | Hình: Sợi tơ đen, khi luyện thành thì trong suốt vô ảnh; trứng to cỡ đũa
+- x00849 **Kim Tí Viên** (seq 1740): Hàn Lập đeo "tấm da Kim Tí Viên" hóa trang, mọc lông vàng | Hình: yêu viên lông vàng
+- x00850 **Kim Cương Yêu Viên** (seq 1743): tộc yêu viên có Cửu Anh chân hỏa, hiện thân Kim mao Cự viên | Hình: vượn khổng lồ lông vàng, ngân hỏa quanh thân
+- x00852 **Giao Mãng cự thú** (seq 1748): cự thú to như núi nhỏ trong hắc sương, "giống Giao Mãng" | Hình: cự thú dáng giao mãng, to như núi nhỏ
+- x00853 **Huyết Diễm Ưng** (seq 1753): cổ thú man hoang, trứng được đem đổi, cánh trưởng thành hơn mười trượng | Hình: chim ưng cổ thú cánh hơn mười trượng, sắc đỏ máu
+- x00856 **Tuyết Bạch Ngô Công** (seq 1759): bản thể rết trắng sáu cánh ve, hóa thành bạch y thanh niên | Hình: rết trắng dài năm sáu trượng, sáu cánh ve trong suốt, mắt đỏ
+- x00857 **Vạn Linh** (seq 1763): quái thú tám đầu hiện ra từ quang cầu Vạn Linh Đài | Hình: tám đầu, thân sư đầu giao, mờ như hư ảnh
+- x00858 **Hàn Đàm Ma Chu** (seq 1773): yêu thú có Độc Đan dùng luyện Vạn Độc Hỗn Nguyên Thân, chỉ nhắc tên | Hình: nhện ma (chu), yêu đan hắc lục
+- x00859 **Phệ Kim Trùng biến dị** (seq 1774): Phệ Kim Trùng tiến giai nhờ Thất Thải Đan, "bọ cánh cứng dữ tợn" | Hình: bọ cánh cứng to bằng nắm tay, cánh vằn ngũ sắc
+- x00860 **Cự tằm** (seq 1775): cổ thú Cự tằm dài hơn trăm trượng dưới cát bị kiếm khí chém | Hình: tằm khổng lồ dài hơn trăm trượng, máu xanh lục
+- x00861 **ưng khổng lồ hai đầu màu bạc** (seq 1775): ưng hai đầu màu bạc kéo chiến xa đồng cổ chở Hàn Lập | Hình: ưng khổng lồ hai đầu, màu bạc
+- x00863 **Thiên Bằng chân linh** (seq 1777): Chân linh truyền thuyết Thiên Bằng tộc tôn sùng, chỉ nhắc tên | Hình: chim bằng chân linh
+- x00864 **Độc Phong** (seq 1781): "Độc Phong (ong độc)" ở Lan Độc đầm lầy, bị Hàn Lập chém sạch | Hình: ong độc
+- x00865 **yêu cầm đen giống quạ** (seq 1782): bầy yêu cầm đen "giống một loài quạ lớn" bị ba người chém | Hình: yêu cầm toàn thân đen, dáng quạ lớn
+- x00866 **Lôi Vân Ưng** (seq 1783): dị thú Man Hoang chỉ nhắc: khí tức Hàn Lập "giống Lôi Vân Ưng" | Hình: ưng lôi vân
+- x00869 **Quái Cầm hai đầu** (seq 1788): "Cự cầm hai đầu" Đại Thừa kỳ bị Đề Hồn giết, sinh vật có thật | Hình: cự cầm hai đầu tám cánh
+- x00871 **ngư yêu** (seq 1791): vô số ngư yêu lớn có pháp lực trong hồ xanh biếc, không dám nổi lên | Hình: cá yêu thân hình cực lớn
+- x00872 **bọ cánh cứng của Hư Linh** (seq 1793): quái vật dài hơn trăm trượng, Hư Linh đứng trên đầu, phun tơ trắng | Hình: bọ cánh cứng đen tuyền dài hơn trăm trượng, phun tơ trắng
+- x00873 **Vạn khôn trùng** (seq 1794): Hư Linh nêu "trứng của Vạn khôn trùng" làm vật đổi, chỉ nhắc tên | Hình: trùng (không tả)
+- x00874 **Phệ kim trùng của Hư Linh** (seq 1797): Phệ kim trùng thành thục Hư Linh nuôi, Hàn Lập cũng có mười mấy con | Hình: giáp trùng kim sắc to bằng nắm tay, như vàng ròng
+- x00875 **Tử điện trùng** (seq 1797): linh trùng Hư Linh bắn ra, "lôi điện tử sắc lập lòe" | Hình: linh trùng ẩn lôi điện tím
+- x00876 **Địa giao trùng** (seq 1797): linh trùng thứ hai Hư Linh bắn ra, đầu như Giao long thu nhỏ | Hình: linh trùng màu lục, đầu như giao long thu nhỏ
+- x00877 **Kim cương trùng** (seq 1797): Hư Linh giới thiệu "loại mang đốm vàng", cứng rắn linh bảo không tổn | Hình: linh trùng đốm vàng, thân cứng
+- x00878 **Sát Tàm** (seq 1797): "ngũ sắc hào quang bao phủ", cắn nuốt sát khí, gần như bất tử | Hình: linh trùng tằm, hào quang ngũ sắc
+- x00879 **Huyết Đường Lang** (seq 1797): gọi Quỷ lang, sống thành đàn, cắn nuốt cả Giao long | Hình: bọ ngựa (đường lang) sắc huyết
+- x00880 **song đầu cự nhân** (seq 1803): cổ thú Man Hoang cao trăm trượng, cầm hắc bổng, bị rết đóng băng giết | Hình: cự nhân hai đầu cao trăm trượng, tóc vàng rối, cầm đại bổng đen
+- x00881 **hai con cự mãng đỏ sẫm** (seq 1803): hai cự mãng đỏ sẫm phun hồng vụ độc, bị rết đóng băng giết | Hình: hai cự mãng đỏ sẫm, lớn hơn 300 trượng, nhỏ 70-80 trượng, lưỡi tím đỏ
+- x00882 **Cự đại Ngô Công** (seq 1803): bản thể rết trắng sáu cánh của bạch y thanh niên, hóa hơn trăm trượng | Hình: rết trắng như tạc từ băng, sáu cánh, mắt đỏ tươi
+- x00883 **Ma Dơi** (seq 1871): vô số Ma Dơi dài hơn trượng từ ma chướng ra, một sừng đen | Hình: dơi ma dài hơn trượng, lông đỏ tươi như máu, một sừng đen trên đầu
+- x00884 **Huyết Ma Dơi (Ngũ Bức)** (seq 1872): năm Huyết Ma Dơi tuân lệnh Bức Liệt, cánh dài hơn mười trượng | Hình: dơi ma khổng lồ, cánh dài hơn mười trượng
+- x00885 **Lôi Ngưu** (seq 1872): Lôi Ngưu nhất tộc theo Mông Man, cự ngưu hàng nghìn con | Hình: cự ngưu xanh, hoa văn bạc, mắt đỏ
+- x00886 **Huyết Bức** (seq 1873): đàn Huyết Bức hơn mười đội mỗi đội trên vạn con của Bức Liệt | Hình: dơi ma lông đỏ máu, huyết quang quanh thân
+- x00887 **Tam Nhãn Ma Mãng** (seq 1873): đàn mãng xà đen, "trên trán một con mắt màu đỏ tươi" | Hình: mãng xà đen, mắt đỏ giữa trán, dài 20-100 trượng
+- x00888 **bổn mạng thần mãng của Vệ huynh** (seq 1873): Ma mãng lớn nhất hơn 300 trượng, mọc hai sừng đỏ và cánh xanh | Hình: ma mãng đen khổng lồ, hai sừng đỏ như máu, cánh xanh, mắt đỏ giữa trán
+- x00889 **Quái trùng bọ ngựa tím (thú cưỡi của Hồn Châu)** (seq 1873): quái trùng hai trượng giống bọ ngựa, Hồn Châu đứng trên người | Hình: bọ ngựa dài hơn hai trượng, gai tua tím, răng nanh, chân trước như lưỡi dao
+- x00890 **Thạch Ma** (seq 1874): Ma vật 'da thịt xám trắng... bốn cánh tay', cao hơn mười trượng, cả ngàn con | Hình: Ma vật da xám trắng như đá, hình người, bốn tay, cao hơn mười trượng
+- x00891 **quỷ ảnh** (seq 1874): Đàn quỷ ảnh bay ra từ tháp, dán vào tường khắc pháp trận; sinh vật riêng | Hình: Bóng mờ vô hình bị hắc khí bao phủ, lướt như gió
+- x00892 **ma vật đầu rắn thân ngựa** (seq 1874): Đám ma vật bị tăng đạo đánh chết ngoài thành; là loài ma vật | Hình: Ma vật đầu rắn thân ngựa
+- x00893 **Sói u âm** (seq 1874): Bầy sói u âm mười vạn con, yêu thú cấp thấp trong quân Yêu tộc | Hình: Cự lang thân dài mấy trượng, mắt xanh biếc u quang
+- x00894 **Ma sư lam** (seq 1874): Đàn ma sư màu lam nhạt vạn con, phun hỏa cầu, nhũ băng | Hình: Sư màu lam nhạt, đầu có sừng ngắn đen, phun hỏa cầu
+- x00895 **Bạch ưng** (seq 1874): Mấy ngàn ưng khổng lồ màu trắng đánh nhau trên không, quấn ngân hồ lôi | Hình: Ưng khổng lồ màu trắng, cương trảo, quấn ngân hồ
+- x00896 **Song đầu phi xà** (seq 1874): Đám song đầu phi xà phun nọc độc, tranh đấu trên không | Hình: Rắn bay hai đầu, phun nọc độc
+- x00897 **Thú khổng lồ xanh dưới đáy biển** (seq 1875): Con thú cao vạn trượng nổi từ đáy biển, hút nuốt hàng nghìn ma thú | Hình: Thú xanh vạn trượng phủ rong biển và đá vụn, mắt đục, miệng khổng lồ
+- x00898 **Oa Ngưu** (seq 1876): Hai con Oa Ngưu bạch sắc siêu đại nằm giữa đám ma thú | Hình: Ốc sên/ngưu trắng siêu đại như ngọn núi
+- x00899 **Ma Xà** (seq 1876): Một con Ma Xà tử sắc ba đầu siêu đại trong năm ma thú | Hình: Rắn tím ba đầu, thân to như núi
+- x00900 **Song Đầu Ma Tích** (seq 1876): Cốc trưởng lão gọi tên 'Song Đầu Ma Tích (Thằn lằn hai đầu)', đàn lớn | Hình: Thằn lằn hai đầu cỡ trâu nhỏ
+- x00901 **Độc Dịch Ma Trùng** (seq 1877): Ma trùng phun độc dịch ăn mòn tường thành, đàn lớn | Hình: Giống tằm lớn xanh biếc, thân mập, to gấp đôi Song Đầu Ma Tích
+- x00902 **cự hạc đen** (seq 1882): Hắc quang từ bên hông lão già bay ra hóa 'cự hạc đen thui' làm tọa kỵ | Hình: Hạc đen thân dài chừng mười trượng, biến thành bốn cánh đen
+- x00909 **ma thú tê giác** (seq 1893): Siêu cấp ma thú tê giác cao trăm trượng, độc giác đen, quang mạc vàng | Hình: Tê giác đen khổng lồ cao hơn trăm trượng, độc giác tối đen trên mũi
+- x00912 **quái vật bị phong ấn** (seq 1898): Quái vật có chút linh trí bị phong ấn trong Cửu Dương Cương Nhật đại trận, sinh vật thật
+- x00914 **ma tê** (seq 1905): Ma tê cự hình bảy tám mươi con, siêu cấp ma thú thống lĩnh | Hình: Ma thú giống tê giác khổng lồ
+- x00915 **bọ ngựa cự hình** (seq 1905): Bọ ngựa cự hình hơn hai trăm con, siêu cấp ma thú | Hình: Ma thú giống bọ ngựa khổng lồ
+- x00916 **tiên diễm cự điểu** (seq 1905): Cự điểu lông ngũ sắc hơn ba mươi con, siêu cấp ma thú | Hình: Quái điểu khổng lồ lông ngũ sắc
+- x00917 **nhân diện tử giao** (seq 1905): 'thân giao mặt người', chỉ ba con, siêu cấp ma thú | Hình: Đầu mặt nam tử hoang dã dữ dằn, thân giao tím đậm khổng lồ phủ vảy
+- x00918 **cự mãng hai đầu** (seq 1905): Nữ tử Ma tộc 'đạp trên một con cự mãng hai đầu' làm tọa kỵ | Hình: Mãng khổng lồ hai đầu
+- x00919 **Ma tộc mắt xanh lục bào** (seq 1905): Ma tộc tinh nhuệ hai ba vạn tên theo mô tả DB, chủng tộc dị loại | Hình: Ma tộc cao bốn năm trượng, tay sắc nhọn, áo lục bào, mắt xanh trên trán
+- x00920 **Hỏa Phong** (seq 1906): Hồ lô của Lâm Loan phun ra những sợi Hỏa Phong cỡ ngón tay, đàn ong thật | Hình: Ong lửa cỡ ngón tay, hóa thành đoàn Hỏa Vân
+- x00923 **Hoả Phong Vương** (seq 1909): Ba con ong rất lớn bay ra từ ba hồ lô, mỗi con phun một loại hỏa diễm | Hình: Ong rất lớn phun hỏa diễm ba loại khác nhau
+- x00924 **cự lang cánh điện** (seq 1910): Hai cự lang từ túi da đen bắn ra, bị Hợp Tức thú đập nổ; ma thú thật | Hình: Cự lang có ngân sắc điện hồ bao quanh, cánh điện bạc dài ba bốn trượng
+- x00925 **tử văn linh trùng** (seq 1911): Mười hai con tử văn linh trùng bay ra từ linh thú hoàn của Hàn Lập | Hình: Linh trùng có vằn tím
+- x00932 **Ma tộc huyết sắc bất tử** (seq 1915): đội quân Ma tộc 'thân mình lờ mờ huyết sắc', bị nát vẫn hồi phục: chủng tộc dị loại | Hình: Ma tộc thân huyết sắc lờ mờ, phun huyết quang trụ, bất tử hồi phục
+- x00938 **bạo viêm điểu** (seq 1934): ba hỏa điểu huyết mạch hỏa phượng, tăng nhân thả ra làm linh thú đối phó thạch linh | Hình: Chim lửa rực hơn mười trượng, có chút huyết mạch hỏa phượng
+- x00939 **bọ cạp xanh lam có cánh** (seq 1934): linh thú Hắc Vũ thượng nhân nuôi trong hồ lô tím, 'bốn con linh thú' | Hình: Bọ cạp xanh lam trong suốt hơn một thước, lưng có đôi cánh chim
+- x00942 **hỏa cầm** (seq 1936): ba hỏa cầm đỏ đậm tăng nhân thả ra phun hỏa trụ, cùng nhóm bạo viêm điểu | Hình: Chim lửa đỏ đậm, phun hỏa trụ, có tiếng phượng hót
+- x00943 **phi hạt xanh lam** (seq 1936): linh trùng phi hạt xanh lam không bị ảo thuật, đuôi bắn độc lam quang | Hình: Bọ cạp xanh lam thủy tinh, đuôi câu bắn độc
+- x00952 **tử sắc cự sư** (seq 1950): sư tử Luyện Hư ở Man Hoang bị Hàn Lập chém, lấy yêu đan | Hình: Sư tử lớn màu tím, yêu thú Luyện Hư hậu kỳ
+- x00953 **ma viên Hợp Thể Kỳ** (seq 1952): ma viên Hợp Thể ở Ma Kim sơn mạch, bị giết đoạt tàn nhận (chỉ nhắc tên)
+- x00956 **tê ngưu ma thú** (seq 1959): hơn mười tê ngưu ma thú mắt đỏ phun quang trụ trắng xông ra từ cứ điểm | Hình: Ma thú giống tê ngưu, mắt đỏ, miệng phun quang trụ trắng, siêu cấp ma thú
+- x00957 **mộc nhân khổng lồ** (seq 1959): hơn trăm mộc nhân cao mười trượng của Mộc tộc, tay hóa cự chùy, đánh Ma tộc | Hình: Cự nhân gỗ cao hơn mười trượng, tay hóa cự chùy, thân cứng cỏi
+- x00958 **lam sắc phi xà** (seq 1960): hai phi xà lam bắn từ trên xuống ở hạp cốc, Hàn Lập bóp chết | Hình: Rắn bay xanh lam trong suốt, đầu tam giác, mào gà đen, rất độc
+- x00959 **ma vật thân người đầu ngựa** (seq 1960): trung giai ma vật có linh trí, tranh giành con mồi, Hàn Lập sưu hồn | Hình: Thân người đầu ngựa, cao hơn mười trượng, khoác da thú, cầm mộc côn
+- x00960 **ma thú hình cọp răng kiếm** (seq 1960): ma thú đen giống cọp răng kiếm bị ma vật tranh đoạt, sau bị thiêu thành tro | Hình: Ma thú màu đen, hình thái giống cọp răng kiếm
+- x00968 **ma cầm mặt mỹ nữ** (seq 1989): ma cầm mặt mỹ nữ giao đấu nam tử hắc bào bằng âm ba chói tai | Hình: Ma cầm toàn thân xanh biếc, mặt mỹ nữ, lưng sinh bốn cánh, phát âm ba chói tai
+- x00969 **thi khôi lỗi** (seq 1989): hàng trăm thi khôi lỗi do tu sĩ thả ra, bị đánh vỡ vẫn hồi phục | Hình: Khôi lỗi mặt trắng bệch, mắt xanh biếc, mười ngón sắc nhọn, phóng lục quang
+- x00975 **khôi lỗi đen mặt xanh nanh vàng** (seq 1993): khôi lỗi do Ma tộc triệu hoán, có thân thể riêng, khắc phù trận | Hình: khôi lỗi toàn thân đen, khắc kim ngân phù trận, mặt xanh nanh vàng, tứ chi dài, mắt huyết quang, sau đầu thêm mặt tím nhạt
+- x00978 **ma thú có cánh giống cá mập** (seq 2008): ma thú cưỡi của vệ sĩ Ma tộc, phun thanh quang thành màn bảo vệ | Hình: ma thú có cánh dáng giống cá mập, bay nhanh, phun thanh quang
+- x00979 **yêu trùng** (seq 2008): các loại yêu trùng ẩn hiện trong hắc khí, bao vây đám vệ sĩ
+- x00980 **cổ thú Hợp thể kỳ** (seq 2008): cổ thú Hợp thể kỳ bị đánh chết lấy tinh huyết, chỉ nhắc tên
+- x00982 **Huyễn Khiếu ma phong** (seq 2012): ong ma nổi danh ở Huyễn Khiếu sa mạc, mối uy hiếp duy nhất | Hình: ong ma ở sa mạc
+- x00983 **ma thú một sừng có lân phiến** (seq 2015): đàn ma thú có lân phiến, đầu mọc một sừng, bị kiếm quang chém | Hình: ma thú đen thui, có lân phiến, đầu mọc một sừng
+- x00984 **ma thú yêu lang** (seq 2016): thú triều toàn ma thú yêu lang một màu, vô cùng vô tận | Hình: ma thú dạng sói, một màu
+- x00985 **Thú Vương** (seq 2016): Thú Vương điều khiển thú triều, nằm bất động đã chết | Hình: ma thú đen thui, đầu mọc hai sừng năm màu, trên người đầy cục máu
+- x00986 **Ngân Cảnh Thú** (seq 2017): cao giai ma thú mười mấy con, bị lôi điện đánh, gọi tên Ngân Cảnh Thú | Hình: ma thú màu bạc, thân cứng hơn pháp bảo
+- x00987 **lục thú** (seq 2016): đám lục thú dẫn ma thú thường bao vây, dựng lông bắn lục mang | Hình: ma thú biến dị màu bích lục, lông sau lưng dựng bắn lục mang
+- x00988 **ngân thú** (seq 2018): đám ngân thú chạy trốn bị kim quang pháp tướng Hàn Lập hòa tan | Hình: thú màu bạc
+- x00989 **Hạo Lang Thú Vương** (seq 2018): Thú Vương thú triều Hạo Lang, hai Ma tộc đến giết
+- x00990 **Thiết Nha Thú** (seq 2018): ma thú đáng sợ ở thảo nguyên Ma giới, số lượng mấy ngàn vạn | Hình: ma thú thảo nguyên, nanh sắt
+- x00991 **Băng Bào thú** (seq 2024): ma thú hiếm, chỉ nhắc tên qua tinh hạch bán đấu giá
+- x00992 **Thông Huyền Dược Linh** (seq 2027): loài dược linh tiến giai, nguồn Dược Linh Chi Cốt (như Khúc Nhi), chủng dị loại
+- x00993 **Ma thú sơn dương hai đầu** (seq 2028): ma thú sơn dương hai sừng làm tọa kỵ ma vệ, có hai đầu lay động | Hình: ma thú sơn dương hai đầu hai sừng, phun hồ quang lam
+- x00994 **Hắc Cốt Ma Trùng** (seq 2030): ma trùng đen to ngón cái, hoa văn trắng hình khô lâu trên lưng | Hình: ma trùng to ngón cái, đen như mực, lưng hoa văn trắng hình khô lâu
+- x00995 **Hấp Ma Nghĩ** (seq 2033): ma trùng tụ thành Nghĩ hải, hình đũa màu tím | Hình: ma kiến tím hình chiếc đũa, hút linh lực ma khí
+- x00996 **Cự Nghĩ biến dị** (seq 2035): hơn trăm Cự Nghĩ gần trượng xuất hiện từ Nghĩ Hải, có cánh | Hình: ma kiến xanh ngắt lớn gần trượng, cánh trong suốt, răng nanh, phun dịch tím
+- x00997 **Quái điểu cưu diện lông đỏ** (seq 2035): bầy cưu diện quái điểu đuổi theo Hàn Lập, mười mấy con bị chém | Hình: chim mặt cú lông đỏ thẫm
+- x00999 **quái ngư lam mang** (seq 2036): hàng vạn quái ngư lam bắn lên từ biển tập kích Hàn Lập | Hình: cá xanh nhỏ cỡ ngón cái, không vảy, đầu dài nhọn như đao
+- x01000 **ma thú mặc giáp thú** (seq 2036): ma thú cổ quái nằm trên cỏ trong thạch động, bị chém hai nửa | Hình: ma thú mặc giáp
+- x01001 **Huyết Tuyến dơi ma** (seq 2038): bầy dơi ma bị Hàn Lập đánh chết nhiều, phun lục diễm | Hình: dơi hai cánh đỏ như máu, to nửa trượng, ma văn đen, da dày
+- x01002 **muỗi hút máu** (seq 2037): đàn muỗi hút máu lớn gấp trăm lần tập kích, bị Phệ Linh Thiên Hỏa đốt | Hình: muỗi hút máu lớn gấp trăm lần thường
+- x01003 **cự bức đầu lĩnh** (seq 2038): thủ lĩnh bầy dơi dùng Huyết Ảnh độn chạy thoát | Hình: dơi ma cực lớn, đầu có cặp sừng tím nhạt, phóng hồ quang bạc
+- x01004 **Kim Hi Thử** (seq 2039): ma thú chuột đã chết, nội đan hiếm, Bạch gia Trữ gia tranh | Hình: chuột lớn hơn mười trượng, lông ánh vàng
+- x01005 **Dạ Yểm Sư** (seq 2039): linh thú hộ tộc Trữ gia, sư tử ma hai đầu phun phong nhận | Hình: sư tử ma hai đầu, đen nhánh, cao năm sáu trượng
+- x01007 **cự lang song đầu** (seq 2045): vật cưỡi của Hổ Sát vệ, mười sáu con phủ giáp đen | Hình: sói lớn hai đầu, phủ giáp đen
+- x01008 **độc giác mã** (seq 2045): bốn con độc giác mã kéo thú xa của Bạch gia, không phải ngựa thường | Hình: ngựa một sừng
+- x01009 **bò cạp ma** (seq 2049): đàn bò cạp xanh bao vây phun độc xanh từ đuôi ở sa mạc | Hình: bò cạp xanh ngắt lớn một thước, đuôi cong phun độc xanh
+- x01010 **Sa Kim mãng** (seq 2049): cự mãng Luyện Hư hậu kỳ bị Bạch Giao đánh chết | Hình: trăn vàng dài năm sáu mươi trượng, miệng rộng như chậu máu
+- x01011 **Lạc Hồn Phong** (seq 2050): một trong Tam Thiên Ma Hại của Huyễn Khiếu sa mạc, chỉ nhắc tên | Hình: ong ma sa mạc
+- x01013 **Huyễn Khiếu Ma Lang** (seq 2050): Ma lang Luyện Hư đi bầy bảy tám con trong sa mạc | Hình: Sói ma đi bầy, chạy nhanh như gió trong sa mạc
+- x01014 **ma thú Ma Tôn hậu kỳ trong mạch khoáng** (seq 2054): Ma thú trong hồ dung nham bị ba người vây đánh, bao lục diễm | Hình: Ma thú to hai mươi trượng, bao lục diễm
+- x01015 **Huyết La Phong** (seq 2052): Đàn cự phong đỏ như máu hiện ra từ áo da, ma trùng của Bạch Nham | Hình: Ong ma đỏ như máu, mỗi con lớn bằng bàn tay, hai cánh vỗ không ngừng
+- x01016 **ma thú đầu lộc** (seq 2054): Ma thú trong hồ dung nham tồn tại riêng, bị đánh trọng thương bỏ chạy | Hình: Đầu nai, mình trâu, chân sư tử, sừng tím, bao lục diễm
+- x01017 **ma linh** (seq 2055): Quái vật bạch quang vô hình nhập xác Bạch Vân Hinh, có ý thức liên thủ ma thú | Hình: Bạch quang mờ ảo vô hình, mọc đầu mờ trên thi thể
+- x01018 **Lục Túc Ma Tích** (seq 2057): Đại hán hứa tặng 'một con Lục Túc Ma Tích' làm thù lao, là ma thú cưỡi | Hình: Ma tích sáu chân
+- x01019 **kiến chúa** (seq 2061): Kiến chúa trong kiến triều, Huy hiền đệ đụng phải rồi trúng kịch độc | Hình: Kiến chúa đầu đàn, tiết kịch độc
+- x01020 **Nhiếp Hồn thú** (seq 2062): Đám Nhiếp Hồn thú ở man hoang hút mất hơn nửa pháp lực của Lâm lão tổ | Hình: Thú đi bầy, hút pháp lực
+- x01021 **Nhiếp Hồn thú biến dị** (seq 2062): Con biến dị Hợp Thể kỳ ngụy trang giữa đàn rồi đánh lén Lâm lão tổ | Hình: Giống hệt Nhiếp Hồn thú thường, ẩn trong đàn
+- x01022 **Sa Ảnh thú** (seq 2065): Con thú Hợp Thể hậu kỳ bám theo nhiều năm đánh lén, bị Hàn Lập giết | Hình: Ma thú am hiểu ẩn nặc, xuất quỷ nhập thần
+- x01024 **Truy Ảnh Trùng** (seq 2068): Đạo sĩ búng ngón tay bắn điểm lục quang là Truy Ảnh Trùng đi theo dõi | Hình: Linh trùng nhỏ bằng hạt đậu, xanh biếc, thân lúc sáng lúc mờ
+- x01025 **Tam Thủ Thanh Xà** (seq 2073): Con rắn ba đầu trên vai phụ nhân, đong đưa ba đầu khúc khích | Hình: Rắn xanh ba đầu cao hơn một xích, sừng xanh/vàng/lam
+- x01026 **Tam Thủ Cự Mãng** (seq 2073): Cự mãng ba đầu phun hàn khí đấu Hàn Lập, là dạng phóng to của rắn thật | Hình: Mãng ba đầu to lớn, phun hàn khí có tam sắc phù văn
+- x01027 **Ma cầm trắng** (seq 2073): Ma cầm bắn ra từ cặp viên hoàn, tự chiến đấu cùng nam tử ma tộc | Hình: Chim trắng như tuyết, giống cự ưng, trán có yêu mục xanh biếc
+- x01028 **Hải thú kéo thuyền (cá voi)** (seq 2075): Đám hải thú dáng cá voi kéo hắc lục cự thuyền, nhận linh quyết đổi hướng | Hình: Hải thú dáng cá voi, kéo cự thuyền đen xanh
+- x01030 **cự lang khôi lỗi** (seq 2077): Hàn Lập tung ra cự lang xanh biếc là ma tinh khôi lỗi đê giai | Hình: Sói lớn toàn thân xanh biếc, có ban văn sọc vằn
+- x01031 **tam thủ hắc giao** (seq 2078): Thủy tổ tung ra giao ba đầu rồi đứng trên thân nó bay đi | Hình: Giao long đen ba đầu dài hơn trăm trượng, mắt đỏ, móng đỏ máu, bốn chân, phun hắc diễm
+- x01034 **Thất Túc Chân Ô** (seq 2093): Chân Linh có danh, yêu đan làm chủ dược trong ngọc giản; chỉ nhắc tên | Hình: Chân Linh dạng ô (quạ), bảy chân
+- x01035 **khôi lỗi Thanh Lang** (seq 2095): Khôi lỗi sói xanh cao hơn trượng tung ra gắn phân niệm Hàn Lập dò hồ | Hình: Khôi lỗi sói xanh cao hơn một trượng, sống động
+- x01045 **Thanh viên khôi lỗi** (seq 2123): Hơn mười khôi lỗi vượn xanh đào Dị Ma kim bằng tia sáng trắng | Hình: Khôi lỗi vượn xanh cao hơn trượng, mười ngón phóng tia trắng
+- x01047 **rùa lam** (seq 2066): Rùa khổng lồ Lam Bộc Thánh Tổ cưỡi, theo mô tả DB (đoạn trích không có tên) | Hình: Rùa lam khổng lồ phình to như núi, phun khí trắng như dây
+- x01049 **Nhiếp Linh Điêu** (seq 2133): Chim nhỏ Lam Bộc Thánh Tổ thu lại, đánh hơi nhận ra khí tức người | Hình: Chim nhỏ trắng như tuyết
+- x01050 **Thông linh thánh thụ** (seq 2137): Cây Mộc tộc cung phụng, được gọi ra giúp đại trưởng lão thoát thân; chỉ nhắc đến | Hình: Cây thánh to lớn của Mộc tộc
+- x01052 **Tinh Tượng Thú** (seq 2139): Ma vật Nguyên Sát nuôi, có ma thạch bản mạng, hóa trăm ngàn thân | Hình: Ma thú trong suốt, thần thông băng lạnh
+- x01067 **Hậu Tuyển Trùng Vương** (seq 2174): Hơn mười con giáp trùng to lớn giữa đàn Phệ Kim Trùng, hậu tuyển trùng vương | Hình: Giáp trùng to lớn màu tím trong đàn Kim trùng to cỡ nắm tay, có cánh
+- x01070 **bọ cánh cứng vàng sọc tím (ba con)** (seq 2181): Ba con bọ cánh cứng thật Hàn Lập thả ra, thu vào tay áo | Hình: Bọ cánh cứng màu vàng, thân phủ sọc vằn tím, dữ tợn, to bằng vòng tròn lớn
+- x01071 **bán trùng vương** (seq 2183): Ba con phệ kim trùng sống sót, to hơn vô số lần, ngang Hợp thể hậu kỳ | Hình: Linh trùng màu vàng thân to dị thường, hung tợn, trên lưng vằn tím sậm hình tia sét, có cánh
+- x01072 **Thất Thủ Kiêu** (seq 2184): Phi Cầm Chân Linh hung ác bị Phàn Bào Tử bóp nát hai đầu | Hình: Hung cầm nhiều đầu (bảy đầu), linh trí không cao
+- x01073 **Huyết Cổ Trùng** (seq 2200): Quái trùng đỏ tươi nhiều vòi, hòa tan trong máu, rút ra từ thiếu nữ áo trắng | Hình: Trùng giống ốc sên màu đỏ tươi, đầu có bảy tám vòi, thân vô hình hòa trong máu
+- x01074 **quái trùng hai đầu** (seq 2205): Quái trùng xám gần một trượng bị Hàn Lập bắt rồi sưu hồn | Hình: Quái trùng màu xám dài gần một trượng, hai đầu, hai cánh
+- x01075 **Minh Trùng đỏ rực** (seq 2209): Loại Minh Trùng toàn thân đỏ quanh Thủy Ấn, chỉ được nhắc qua mô tả DB | Hình: Minh Trùng toàn thân đỏ, dài chưa đến một thước
+- x01076 **bạch giao** (seq 2210): Bốn con bạch giao 'phun mây nhả khói' kéo thú xa ngọc của đôi nam nữ | Hình: Giao trắng, bốn con kéo thú xa trắng như ngọc
+- x01077 **rối vượn khổng lồ** (seq 2210): Hàn Lập 'thả ra vài con rối vượn khổng lồ' canh động phủ: khôi lỗi thú | Hình: Rối hình vượn khổng lồ
+- x01079 **Minh Trùng cao cấp** (seq 2215): Đám côn trùng xanh biếc lớn hơn mười trượng phun cột sáng xuyên Ma tộc | Hình: Côn trùng xanh biếc to hơn mười trượng, chân trước như gọng kìm, miệng đầy răng nhọn
+- x01080 **côn trùng xanh biếc khổng lồ** (seq 2215): Côn trùng xanh biếc hơn mười trượng, Hàn Lập cho là không phải Minh Trùng thật | Hình: Côn trùng xanh biếc hơn mười trượng, chân trước gọng kìm, răng nhọn
+- x01081 **Nhân Diện Trùng** (seq 2219): Con trùng 'há miệng phun làn khí xám trắng', cầm cặp côn đấu Tà Liên | Hình: Trùng giáp bóng, cổ nhỏ dài mang mặt đàn ông xấu xí, tóc xanh, chân ba ngón, cầm côn
+- x01082 **xác Minh Trùng mặt người trong hố sâu** (seq 2218): Xác côn trùng cháy đen trong hố sâu bị kiếm quang Hàn Lập chém hai nửa | Hình: Xác trùng giáp bóng, cổ nhỏ dài, đầu mặt đàn ông xấu xí tóc xanh bù xù, chân da thịt trắng ba ngón
+- x01083 **Nhân Diện Trùng đầu đàn màu lam** (seq 2219): 'Con Nhân Diện Trùng màu lam đứng ở giữa' cầm cặp côn, to nhất trong năm con | Hình: Nhân Diện Trùng giáp lam nhạt, mặt người, cầm cặp côn
+- x01085 **trùng mặt người** (seq 2222): Hai con trùng mặt người đen thui mai phục đường hầm, bị Hàn Lập chém ngang hông | Hình: Trùng toàn thân đen thui, mặt người
+- x01086 **cái xác của Minh Trùng Mẫu** (seq 2224): Xác lột của Minh Trùng Mẫu hơn mười vạn năm trước, hóa tinh thạch đen sau đòn hợp lực | Hình: Xác sâu khổng lồ trắng như ngọc
+- x01088 **con sâu trong suốt nhiều mắt** (seq 2228): Con sâu to như trâu thân trong suốt, nhiều mắt, thủ phạm gây Sát Lôi | Hình: Sâu to như trâu, dài mấy chục trượng, thân trong suốt như nước ngưng, đầy mắt, hai xúc tua dài
+- x01090 **Phó Thốn Điệu** (seq 2228): Chỉ nhắc 'thân thể con Phó Thốn Điệu ở ngoài cửa', khí tức kém xa hài cốt Minh Trùng Mẫu
+- x01091 **hài cốt Minh Trùng Mẫu** (seq 2228): Hài cốt sâu chúa 'cái cằm dày trắng muốt', cười quạc quạc, chống hai chân trước đứng dậy | Hình: Xác sâu trắng như ngọc dài vạn trượng, cằm dày trắng, hai chân trước, sau thành sâu ba đầu bốn cánh
+- x01094 **Con rối hình vượn** (seq 2241): Con rối hình vượn cao hai trượng đứng đầu thuyền điều khiển: khôi lỗi thú | Hình: Rối hình vượn cao hai trượng
+- x01095 **Băng Giác Hùng** (seq 2242): Thú nhỏ ma giới có sừng trên trán bắn điện lam, Ngân Nguyệt xoa đầu | Hình: Thú nhỏ trắng như gấu, sừng lam ở trán, tai dài, bốn chân
+- x01096 **Con rối Ma tinh** (seq 2244): con rối hình người cao mấy chục trượng, mắt tinh thạch đỏ | Hình: Khôi lỗi người cao mấy chục trượng, giáp đen, lưỡi hái trong suốt, lửa đỏ bao thân, mắt tinh thạch đỏ
+- x01097 **sư tử lửa** (seq 2249): đàn cổ thú tu vi Hóa Thần bị thanh niên áo trắng giết | Hình: Cổ thú giống sư tử, toàn thân cháy lửa
+- x01098 **sư tử cổ thú** (seq 2250): bầy sư tử cháy rực bị Lục Dực đóng băng, máu chứa khí liệt dương | Hình: Sư tử cổ thú toàn thân cháy rừng rực
+- x01100 **con trăn xanh của Hoa Thạch** (seq 2252): trăn xanh lớn làm vật cưỡi của Hoa Thạch | Hình: Trăn xanh lớn
+- x01101 **loài ong độc Mật Vân** (seq 2253): ong nhỏ rất độc sinh từ màn khí độc rừng Mật Vân | Hình: Ong nhỏ rất độc, sinh từ khí độc lục nhạt
+- x01102 **Huyền Thừ thú** (seq 2255): tiểu thú da dày thịt béo quấy rối ở vực nước, 'Huyền Thừ thú quấy rối' | Hình: Thú nhỏ giống rùa mà không phải rùa, giống cóc, giáp gai đen vàng
+- x01104 **khỉ lông trắng** (seq 2258): khỉ nhỏ dâng trà ở Tử Khí Đường, có hành động | Hình: Khỉ cao nửa thước, trắng như tuyết, mắt đỏ
+- x01105 **Huyết Diễm Lục Thủ Thù** (seq 2260): chân linh thượng cổ, huyết thống của Huyết Nhiên (tộc dị loại) | Hình: Nhện chân linh sáu tay, lửa máu
+- x01106 **Hắc Giáp Thiên Long Thù** (seq 2260): chân linh thượng cổ, huyết thống của Hắc Lân (tộc dị loại) | Hình: Nhện chân linh giáp đen
+- x01107 **Thiên Mục Ta Thù** (seq 2260): loài có huyết thống nơi Thạch Tâm, tộc thù dị loại | Hình: Nhện nhiều mắt
+- x01108 **Tu La chu** (seq 2262): nhện Tu La, mục tiêu tìm kiếm, lấy Quang Âm Ti từ tinh hạch | Hình: Nhện Tu La
+- x01109 **quái vật bò tót ong** (seq 2265): quái vật nửa trùng nửa thú cực độc bị Hàn Lập giết, thi thể sinh quái trùng | Hình: Nửa trùng nửa thú dài mấy trăm trượng, thân hình quái dị
+- x01110 **dơi đầu đàn** (seq 2265): dơi khổng lồ ba mắt bị Hàn Lập diệt, để lại da thú vàng | Hình: Dơi khổng lồ, mắt thứ ba đỏ như máu trên trán, hoa văn vàng
+- x01111 **bầy dơi đỏ** (seq 2265): biển dơi đỏ máu to bằng đầu người trước mặt Hàn Lập | Hình: Dơi đỏ máu to bằng đầu người, đông như biển
+- x01112 **Ngân Cương chu** (seq 2265): tinh hồn nhện làm khí linh Bàn ti phiên, hư ảnh nhện hai đầu bạc | Hình: Nhện hai đầu màu bạc nhạt
+- x01113 **quái thú đầu hổ đuôi bọ cạp** (seq 2265): quái thú bị Mạc Giản Ly chém đôi, dị thú Tu La giới | Hình: Đầu hổ, đuôi bọ cạp
+- x01114 **nhện gai xanh** (seq 2203): bốn nhện bằng đầu người bị Huyết Nhiên giết (không thấy trong đoạn trích) | Hình: Nhện bằng đầu người, gai xanh
+- x01115 **Không Ngư** (seq 2267): tộc thượng cổ nửa người nửa cá bốn tay, dùng Dục Hỏa thuật, nhảy vào dung nham | Hình: Nửa người nửa cá, bốn tay
+- x01116 **quái thú giống người gấu** (seq 2266): quái thú lông trắng chết già trong hang, để lại sợi tơ thời gian | Hình: Giống người gấu, lông trắng
+- x01117 **quái cầm** (seq 2267): bảy tám quái cầm lớn hơn mười trượng bay đón cô gái | Hình: Chim lớn hơn mười trượng
+- x01118 **quái cầm Hợp Thể đỏ rực** (seq 2268): quái cầm cấp Hợp Thể đậu cây canh gác trong dãy núi | Hình: Chim đỏ như lửa, to như trâu
+- x01119 **quái cầm Hợp Thể xám tro** (seq 2268): quái cầm Hợp Thể canh gác dãy núi, bướu thịt trên đầu | Hình: Chim lông cứng xám tro, bướu thịt trên đầu
+- x01120 **rùa khổng lồ** (seq 2270): rùa to như đảo, huyết mạch Huyền Vũ, bị Hàn Lập chém thành thịt vụn | Hình: Rùa to như hòn đảo, rêu xanh
+- x01121 **rắn đen hai đầu** (seq 2270): rắn lớn giao chiến với rùa, bị cầu vồng chém bảy tám đoạn | Hình: Rắn đen hai đầu
+- x01124 **Phi Hổ** (seq 2274): hổ trắng Hợp Thể kỳ đi cùng Mạc Giản Ly | Hình: Hổ trắng như tuyết
+- x01125 **Ma Tinh Khôi Lỗi** (seq 2274): khôi lỗi Hợp Thể kỳ hung hãn Hàn Lập tặng Mạc Giản Ly cuốn Tu La Thù | Hình: Khôi lỗi hung hãn, lấy từ Ma Giới
+- x01126 **quỷ phong** (seq 2275): ong ma hình mặt quỷ, ngàn con, tái tạo được | Hình: Ong ma có hình mặt quỷ
+- x01258 **Bạch Hổ (Mạc Giản Ly) / Bạch Hổ** (seq 2276): cách gọi khác của Phi Hổ, hổ trắng đi cùng Hỏa Phượng | Hình: Hổ trắng như tuyết
+- x01135 **Không Ngư Tộc** (seq 2281): Chủng tộc dị loại, khí tức giống Tu La Thù; nhắc là Không Ngư Tộc | Hình: nửa người nửa cá
+- x01138 **hai linh sủng của Mạc Giản Ly** (seq 2285): 'hai đầu linh sủ(ng)' của Mạc Giản Ly bị Tu La Thù đánh trọng thương
+- x01141 **Nhện cực lớn** (seq 2286): Hai Tu La Thù hiện nguyên hình bản thể là Nhện cực lớn | Hình: nhện khổng lồ, bản thể Tu La Thù
+- x01142 **Nhện nhỏ của Tộc mẫu** (seq 2288): Tộc Mẫu vỗ đỉnh đầu, 'một con Nhện nhỏ' ánh lục nhạt bay ra | Hình: nhện nhỏ màu ngọc bích dài hơn thước, mắt lửa tím
+- x01144 **quái thú giống lang** (seq 2291): 'tàn thi của quái thú giống lang mà không phải lang' bên hồ dung nham | Hình: quái thú giống sói nhưng không phải sói
+- x01147 **Chân Linh Huyền Vũ** (seq 2296): Chân Linh Thượng Cổ Huyền Vũ, da thô thịt dày, là loài thật dù Hàn Lập biến thân | Hình: rùa rắn Huyền Vũ, da dày phòng ngự mạnh
+- x01148 **Không Ngư Tộc nhân** (seq 2296): Tộc Trưởng Không Ngư Tộc cùng tộc nhân (Lam Dược), tộc dị loại nửa người nửa cá | Hình: nửa người nửa cá
+- x01149 **thú đầu bò thân ngựa** (seq 2299): Đàn hơn ngàn quái thú đầu bò thân ngựa lao trên thảo nguyên bị Tam Toàn nuốt | Hình: đầu bò thân ngựa, đàn đông
+- x01150 **quái điểu chín đầu** (seq 2300): Việt Long hiện dạng thật quái điểu khổng lồ trên hồ Phi Linh Tộc | Hình: chim chín đầu, thân dài nghìn trượng, lông ngũ sắc
+- x01151 **Minh Trùng Chi Mẫu** (seq 2300): 'Minh Trùng Chi Mẫu' bị Hàn Lập chém ở Ma Giới, chỉ nhắc, là trùng mẫu
+- x01156 **Hóa Huyết Luyện Xà** (seq 2310): Rắn nhỏ do Tam Toàn thả cắn Hàn Lập tiêm Huyết Độc, bị bóp nát đầu | Hình: rắn nhỏ màu hồng thẫm
+- x01158 **ưng khổng lồ** (seq 2315): Vệ sĩ Dị Hùng Tộc cưỡi các 'con ưng khổng lồ' tuần tra | Hình: ưng đen to lớn
+- x01159 **Tam Vĩ Mỵ Hồ** (seq 2319): Chủng yêu hồ, phụ nhân có 'ba cái đuôi màu phấn hồng' phía sau | Hình: yêu hồ ba đuôi phấn hồng
+- x01160 **Hoàng Kim Lôi Sư** (seq 2320): Thành thú Lôi Minh đại lục, bình linh huyết Hoàng Kim Lôi Sư bán đấu giá (chỉ nhắc) | Hình: sư tử vàng, lôi tím
+- x01162 **Hoàng Tuyền Quỷ Vương** (seq 2330): Quỷ Vương chân chính của Hoàng Tuyền, tám ác quỷ chỉ giống (chỉ nhắc)
+- x01163 **khôi lỗi sói** (seq 2334): Mấy con khôi lỗi sói kéo phi xa đen của Hàn Lập | Hình: khôi lỗi hình sói kéo xe
+- x01165 **Nghiệt Long** (seq 2341): Vô Cấu lão tổ từng gặp một con Nghiệt Long, chỉ nhắc
+- x01168 **quỷ đầu** (seq 2344): Ma đầu mặt xanh nanh vàng hóa từ cự hoa, chạy thục mạng khi bị lôi giao | Hình: đầu ma mặt xanh nanh vàng
+- x01169 **khôi lỗi cát vàng** (seq 2344): Khôi lỗi đất vàng cầm đao kiếm cung nỏ, giết mãi lại thêm trong cát vàng | Hình: khôi lỗi cát vàng cầm binh khí
+- x01170 **cự viên hai đầu** (seq 2345): Quái thú cự viên hai đầu cao trăm trượng bị đại hán cẩm y chém làm hai | Hình: vượn khổng lồ hai đầu cao trăm trượng
+- x01171 **ba cự trùng** (seq 2345): Rết lam quang điện, bọ cạp hắc khí, cự mãng đầu dẹp trong đầm lầy | Hình: rết lớn điện lam, bọ cạp hắc khí, mãng đầu dẹp
+- x01172 **Huyết Mang Xà** (seq 2346): quái xà huyết sắc cắn vai Kim Đồng, bị bắt nuốt, 'Huyết Mang Xà bảy tấc' | Hình: rắn máu đỏ, dài bảy tấc, một trong thập đại độc trùng
+- x01173 **khôi lỗi cáo đỏ năm đuôi** (seq 2348): tượng người đầu hồ ly 'biến thành con khôi lỗi cáo đỏ năm đuôi' | Hình: khôi lỗi cáo đỏ năm đuôi, quét đuôi ra màn sáng đỏ thẫm
+- x01174 **con rết khổng lồ** (seq 2349): lão giả ngồi khoanh chân trên con rết khổng lồ, linh trùng tọa kỵ | Hình: rết khổng lồ làm tọa kỵ
+- x01175 **bọ cạp đen** (seq 2349): lão giả ngồi trên đầu bọ cạp đen, linh trùng tọa kỵ | Hình: bọ cạp đen khổng lồ làm tọa kỵ
+- x01176 **Cự Nhân băng** (seq 2349): hơn mười Cự Nhân lam to như núi, tái tạo thân bằng băng tuyết | Hình: cự nhân màu lam to như núi nhỏ, giáp và vũ khí bằng băng tuyết
+- x01178 **Thôn Cốt Điệp** (seq 2349): bướm quái hơn vạn con, đuổi theo ba lão già, bị tro hóa | Hình: bướm nhỏ bằng ngón cái, thân xương trắng như ngọc, lửa xanh chớp động
+- x01179 **Huyết Linh** (seq 2349): đầu lâu đẫm máu bay ra từ cột trụ, 'máu cường giả biến thành Huyết Linh' | Hình: đầu lâu đầy máu, phình thành bánh xe khổng lồ, khí đen
+- x01183 **quái thú đầu hươu thân người** (seq 2353): quái thú cầm dao bạc triệu từ tượng, tồn tại chém một kích rồi lơ lửng | Hình: thân người đầu hươu, lân giáp đen, cầm dao khổng lồ màu bạc
+- x01187 **Huyết Sát Thi** (seq 2354): hài cốt Thiên Vu 'Huyết Sát Thi biến', đứng dậy mắt chớp lửa xanh | Hình: bộ xương khổng lồ buộc xích huyết sắc, hai mắt lửa xanh, phun huyết hà
+- x01189 **Vô Trần Cổ** (seq 2358): phi trùng trong suốt dài nửa tấc gỡ từ tóc Vạn Hoa phu nhân | Hình: phi trùng gần như trong suốt, dài nửa tấc
+- x01192 **chim gáy màu huyết sắc** (seq 2363): vài chục chim gáy huyết sắc khổng lồ bay ra từ linh thú hoàn | Hình: chim gáy khổng lồ màu huyết sắc
+- x01193 **sương công** (seq 2365): nguyên hình Lục Dực Sương Công, linh thú Chân Linh băng | Hình: trắng tuyết, ba cặp cánh, thêm cánh thứ tư
+- x01194 **Chồn lớn màu bạc có hai cánh thịt** (seq 2369): tiểu thú Văn Tâm Phượng hóa chồn lớn bạc, chở nàng bay | Hình: chồn lớn màu bạc, hai cánh thịt sau lưng
+- x01197 **năm quỷ yêu màu vàng** (seq 2370): năm âm ma luyện từ Nguyên Anh, tóc tím mặt xanh nanh nhọn | Hình: tóc tím xõa ngang vai, mặt xanh nanh nhọn, mười ngón sắc, huyết diễm bao quanh, màu vàng
+- x01198 **năm quỷ yêu** (seq 2371): năm quỷ yêu hóa đầu lâu vàng nhập vào cự nhân Hung Tư Vương | Hình: tóc tím, mặt xanh nanh nhọn, hóa đầu lâu vàng
+- x01200 **con chồn** (seq 2373): chồn con có cánh hóa ngàn trượng, hồ quang bạc, nuốt thằn lằn | Hình: chồn có hai cánh, hồ quang màu bạc lượn quanh
+- x01201 **thằn lằn hai đầu** (seq 2373): thằn lằn khổng lồ hai đầu đỏ sẫm phun lửa đỏ hắc khí, bị chồn ăn | Hình: thằn lằn khổng lồ hai đầu, đỏ sẫm, lửa đỏ và hắc khí trong miệng
+- x01203 **Huyết Thiềm** (seq 2379): con cóc lớn đỏ như máu bị Cự Nhân bóp, thiêu thành tro | Hình: cóc lớn đỏ như máu
+- x01205 **hải mã Trấn Hải Cung** (seq 2380): Hải Mã lớn gấp trăm lần, trưởng lão Trấn Hải Cung, nói tiếng người | Hình: ngựa biển lớn gấp trăm lần thường, nửa người bị vòng ánh vàng khóa
+- x01206 **rùa lớn xanh biếc** (seq 2380): hải thú rùa lớn xanh biếc, mai thủng chảy máu xanh | Hình: rùa lớn màu xanh biếc, mai thủng lỗ chảy máu xanh
+- x01207 **bạch tuộc khổng lồ** (seq 2380): hải thú bạch tuộc to như ngọn núi, xúc tu cháy đen | Hình: bạch tuộc màu xanh đậm to như núi, nhiều xúc tu
+- x01208 **Giao Long màu bạc** (seq 2380): hình thái thật của Đồ Giảo, Nhân Diện Giao, bị ba hải thú vây công | Hình: giao long vảy bạc, mất đuôi và một chân trước, ngân hà quay quanh
+- x01211 **con rùa khổng lồ** (seq 2382): nam tử râu dài đứng trên 'con rùa khổng lồ dưới chân' cùng đại quân Hải Thú | Hình: rùa khổng lồ dùng làm vật cưỡi
+- x01212 **Cổ Thụ Tổ Linh** (seq 2383): Lục Linh Tộc triệu hoán, 'gần giống Chân Linh', uy năng Đại Thừa; sinh linh cây cổ thụ | Hình: tổ linh cổ thụ khổng lồ
+- x01213 **Tuyết Tùng thú** (seq 2386): thú của thiếu phụ, 'đuôi lông xù to đùng', kêu chít chít, ăn đan mở linh trí | Hình: sóc trắng như tuyết, đuôi xù to, cao hơn một thước
+- x01214 **Chân Linh Bách Đầu Trùng** (seq 2387): Thượng Cổ Chân Linh giao chiến với La Hầu, là sinh vật có thật | Hình: Chân Linh dạng trùng nhiều đầu
+- x01215 **cự trùng giống bọ ngựa** (seq 2388): hàng vạn con cự trùng bị lưới vàng của Hàn Lập thiêu, là đàn sinh vật thật | Hình: cự trùng giống bọ ngựa, đàn đông; thủ lĩnh mặt người cánh ve
+- x01216 **Chân Long Thiên Phượng** (seq 2389): nhắc 'Thượng Cổ Chân Linh như Chân Long, Thiên Phượng' làm ví dụ; chỉ nhắc tên loài | Hình: rồng và phượng Chân Linh
+- x01217 **Ngũ Thải Thiên Phượng** (seq 2390): Chân linh mà Băng Phượng là hậu duệ; chỉ nhắc tên loài | Hình: phượng năm màu
+- x01218 **Thái Tước** (seq 2391): Thượng cổ Chân linh Giác Xi tộc cung phụng, được triệu hồi cùng Đề Long | Hình: chim tước Chân Linh
+- x01219 **Lục Dực ngô công** (seq 2392): bản thể thật của Lục Dực 'hiện ra bản thể là một đầu Lục Dực...'; loài rết có thật | Hình: rết lớn sáu cánh
+- x01220 **Cự Tước màu xám** (seq 2393): Chân Linh chim Tước, 'hai cánh khổng lồ màu xám', nói chuyện với Lộc huynh | Hình: chim tước xám khổng lồ hơn mười trượng
+- x01224 **ác quỷ Hợp thể kỳ** (seq 2399): hai cờ trắng 'lao ra hàng trăm ác quỷ' cấp Hợp thể, quỷ vật có thật | Hình: ác quỷ đàn, từ cờ trắng bay ra
+- x01225 **Thổ Quy** (seq 2402): con Thổ Quy bị Ngân Cương Tử đánh chết lấy yêu đan; yêu thú thật | Hình: rùa vàng sáu bảy chục trượng, có sừng
+- x01227 **Hắc Nghê** (seq 2407): bốn con Chân linh Hắc Nghê hiện trên đài, gầm như hổ, được Minh Tôn triệu | Hình: đầu rồng mình sư, dài vài chục trượng, màu đen
+- x01230 **Hỏa Tu Thú** (seq 2411): Hỏa thánh thú Tiên giới là con rối không thần trí Mã Lương mang theo, bị Hiên Cửu Linh giết | Hình: quái giao/thú lửa khổng lồ trong biển lửa
+- x01231 **Hắc Nghê Thú** (seq 2411): đàn Hắc Nghê khế ước với Minh Tôn, chiến đấu cùng tu sĩ Đại Thừa | Hình: đầu rồng mình sư, màu đen
+- x01237 **Bình Linh** (seq 2427): linh thể Chưởng Thiên Bình đã thông linh, Hàn Lập đi Ma giới tìm; có ý thức riêng | Hình: bình nhỏ màu vàng nhạt có đôi mắt đen
+- x01238 **Giao Long Ngũ Trảo** (seq 2429): Điền Phi Nhi hiện hình thật 'một con Giao Long' của Chân Long tộc | Hình: giao long ngũ trảo
+- x01239 **Nanh Mã** (seq 2430): bốn đầu quái thú kéo Phi Xa, linh thú sinh sản ở Long Đảo | Hình: nửa ngựa nửa rồng, bốn vó, sừng rồng, vảy đỏ thẫm như bao lửa
+- x01240 **Long Mã** (seq 2430): loại Long Mã ở nơi khác, kém Nanh Mã, được Điền Phi Nhi so sánh | Hình: ngựa rồng, giống Nanh Mã kém thuần
+- x01243 **kim sắc cự kình** (seq 2433): đầu cự kình vàng dài ngàn trượng nằm giữa ba người, hấp hối, có đạo bài trong người | Hình: cá voi vàng dài ngàn trượng
+- x01244 **ma lang song thủ** (seq 2434): đội vệ sĩ Ma tộc có 'song thủ ma lang' kéo xe đen | Hình: sói hai tay kéo xe đen
+- x01245 **quái điểu đen sì** (seq 2438): thiếu nữ chân trần áo đen đứng trên đầu 'con quái điểu', vật cưỡi thật | Hình: chim quái đen sì, to đủ chở người
+
+## PHEP (169)
+
+- x00264 **khô lâu đầu đen** (seq 258): khô lâu xuất hiện trong Huyết Vân do Vương Thiền thi pháp, phun hắc khí
+- x00273 **khổng tước hồng (hào quang)** (seq 356): sáo ngọc Điền công tử biến âm thanh, hào quang thành khổng tước
+- x00295 **quái mãng hắc khí** (seq 418): mãng do hắc khí hóa thành từ cột đá, Tiêu Sá điều khiển
+- x00323 **băng long ngũ trảo** (seq 479): lam hỏa diễm của Huyền Cốt 'hóa thành' băng long, chỉ hiện lúc thi pháp
+- x00341 **huyết hạc** (seq 546): Diệu Hạc xoay thân, hạc đỏ 'lan tỏa ra từ trên người lão' từ tinh huyết và áo
+- x00343 **hư ảnh Lục Cực Chân Ma** (seq 559): Ôn Thiên Nhân nói 'chỉ là sáu ảo ảnh', phía sau lưng huyễn hóa
+- x00353 **tiểu lang màu vàng** (seq 600): bạch hồ 'phân xuất ra' tiểu lang vàng để thổ độn, hóa thân khí linh
+- x00360 **chim lửa tím** (seq 649): Hàn Lập thổi khói xanh cuốn sương hoa, lam diễm 'hóa thành' chim lửa tím nhỏ
+- x00129 **Bạch Hổ** (seq 681): hổ trắng hư ảnh hiện từ Ngọc như ý, tu sĩ họ Vưu khống chế phun cột sáng
+- x00371 **hỏa mãng/hỏa giao của Quật Diệu** (seq 711): DB: Thiên Địa Hỏa Linh ngưng hóa từ hỏa mãng thành hỏa giao, hình hỏa do Quật Diệu thi thuật
+- x00377 **hỏa xà** (seq 718): hỏa xà bay trên đầu Quật Diệu lúc bắt pháp quyết, hình hỏa do thuật
+- x00382 **Hư linh thú** (seq 737): thú do pháp sĩ 'gọi về' bằng linh thuật để hút công kích, hóa thành nhờ thúc dục
+- x00393 **quang ảnh màu xanh** (seq 741): hóa thân thuần mộc linh khí của Điền Chung, chém tụ lại
+- x00394 **thạch nhân khổng lồ** (seq 745): 'hư linh thú' do Đại Thượng Sư hợp lực ngưng tụ, như Khôi Lỗi
+- x00068 **Ngân giao (Thất long thung)** (seq 752): bảy giao long bạc hiện trên bảy quang trụ do hắc bào thanh niên phát pháp quyết
+- x00417 **Tử La Thiên Hỏa** (seq 810): linh hỏa tím Hàn Lập luyện hóa, chỉ hiện hình hỏa điểu khi thi pháp
+- x00422 **tử sắc hỏa điểu** (seq 816): tử sắc hỏa điểu là Tử La Thiên Hỏa hóa hình chim lúc thi pháp
+- x00427 **Hỏa Điểu lam sắc** (seq 834): lam diễm của Hàn Lập hóa chim lửa/cầu lửa khi đấu pháp
+- x01251 **hỏa mãng (phù lục của Hàn Lập)** (seq 869): rắn lửa do Hàn Lập hóa từ hỏa cầu phù lục để siết pháp khí
+- x00435 **hai hóa thân lục sắc của thi vương** (seq 878): hai thi hóa thân hóa lục quang do thi vương phóng ra từ thạch quan
+- x00454 **Âm Minh Nga** (seq 948): hắc tinh 'mượn âm khí huyễn hóa' thành bướm, chạm đất biến mất
+- x00456 **Thi Sát phân thân (ba cỗ)** (seq 952): 'ba cỗ Thi Sát phân thân' của Ngân Sí Dạ Xoa, hóa thân tạo ra
+- x00479 **kim sắc hỏa thú** (seq 1024): lệnh tiễn tam giác đỏ của Hướng Chi Lễ 'biến ảo thành' hỏa thú
+- x00480 **phân thần yêu thú cấp tám** (seq 1036): phân thần ký thân trong nữ tu, bị Hàn Lập tóm ra diệt, không phải thể riêng
+- x00540 **hắc diễm linh cầm** (seq 1226): "hắc sắc hỏa diễm hóa thành quái điểu", rồi hóa lại lửa, nhập thủ trạc
+- x00562 **thú đầu ưng thân ngựa** (seq 1247): Lục Sắc Tiểu Kiếm "hoá thành" thú đầu ưng thân ngựa, hóa thân của pháp bảo
+- x00564 **Phỉ thúy Giao long** (seq 1258): phân thân của sư phụ hiện từ đỉnh đầu Hán tử, 'chỉ phái phân thân tới'
+- x00575 **Cổ Mãng** (seq 1274): tinh hồn ba Cổ Mãng luyện Độc Mãng Lệnh, hiện hình khi thi pháp vào lệnh bài
+- x00587 **tử hắc Cự Ưng** (seq 1300): một trong hai yêu 'lăn một vòng hóa thành' Cự Ưng, dạng biến thân | Hình: chim ưng tím đen lớn hơn trượng
+- x00589 **chim ưng nhỏ hóa thân** (seq 1302): hóa thân hư ảnh từ đầu Bạch mi thanh niên, 'sờ đầu, hư ảnh chợt lóe' rồi chui lại
+- x00593 **quái thú vây bủa** (seq 1306): vô số quái thú lão đạo triệu ra, xác thành hắc vụ, ngờ ảo ảnh
+- x00600 **lục sắc hỏa điểu** (seq 1311): hỏa điểu xanh bắn từ gốc cổ thụ rồi hóa lục mang nhập thân Diệp Dĩnh
+- x00604 **đầu quỷ huyết quang** (seq 1318): huyết quang từ túi tu sĩ 'hóa thành một đầu quỷ' khi bị đánh
+- x00629 **chim lớn hai đầu** (seq 1347): Xích Dung tộc 'làm phép biến hình' thành đại điểu, là dạng biến thân
+- x00630 **cự cầm hai đầu** (seq 1348): một người Xích Dung tộc hóa hình thành cầm hai đầu, dạng biến thân
+- x00633 **sơn nhạc cư viên** (seq 1359): đồ án kim viên hiện trên pháp tương của Kinh chập thập nhị biến
+- x00636 **Bạch điểu (biến thân của Lôi Lan)** (seq 1371): Lôi Lan dùng thuật biến thân hóa bạch điểu, dạng biến thân người
+- x00678 **Phù Du trùng ảnh** (seq 1422): ảo ảnh ruồi khổng lồ do thiên phù, chỉ hai ba thành uy năng
+- x00679 **quái trùng đen** (seq 1423): hình thái của Lục Túc: quái vật đen mực, râu dài, sáu chi như đao
+- x00684 **hai khôi lỗi kim giáp (Nguyên Giáp)** (seq 1432): hai bóng kim giáp hiện từ Nguyên Giáp Phù, là phù triện
+- x00695 **bốn hư ảnh chân linh** (seq 1461): bốn hư ảnh hiện ra khi Hàn Lập kháp quyết, hòa vào pháp tướng
+- x00697 **thanh sắc đại bàng (thanh bằng)** (seq 1463): hư ảnh thanh bằng hiện sau lưng Hàn Lập khi quát khẽ thi pháp
+- x00698 **trùng ảnh nô ngân** (seq 1463): trùng ảnh là dấu nô ngân trong trán thú, bị thanh bằng mổ nuốt
+- x00702 **phi nga** (seq 1471): ngũ sắc quang điểm hình phi nga hiện quanh Hàn Lập khi quả hóa kiếm
+- x00709 **hư ảnh rết mặt người** (seq 1483): sương mù trên đầu ngân đồng Ô La nhân hiện hư ảnh rết, phun ngân quang
+- x00728 **vụ giao (hắc giao)** (seq 1512): hắc kỳ trong tay hóa thành vụ giao phóng lên không, do thi pháp
+- x00186 **ma phong** (seq 1554): Gió ma đen kịt xoáy lốc là hiện tượng ma khí, không phải sinh vật
+- x00763 **Khôi lỗi giáp sĩ (Giáp Nguyên Phù)** (seq 1565): Hai giáp sĩ ánh vàng biến từ Giáp Nguyên Phù, dạng người do phù hóa
+- x00190 **giao long đỏ** (seq 1571): Hình thái biến thân của nam tử họ Khuê
+- x00766 **Kỳ lân xanh** (seq 1571): Hư ảnh kỳ lân xanh từ cơn lốc trong thân quái vật, hiện rồi hóa gió
+- x00768 **Kỳ lân Pháp tướng** (seq 1573): Kỳ lân xanh là pháp tướng/hư ảnh Tiêm Tiêm hợp thần niệm kỳ lân
+- x00769 **Huyết liên** (seq 1575): Xiềng xích hoa sen huyết sắc do Đề Hồn thi triển trói hắc khí
+- x00780 **thanh sắc đại bằng** (seq 1582): Hình thái hóa thân của Hàn Lập, cánh lôi quang xanh trắng
+- x00781 **hoàng sắc phong long** (seq 1584): Rồng gió vàng sinh ra từ cổ đỉnh do dị tộc phun tinh khí
+- x00818 **ngân ảnh nhân diện trùng** (seq 1629): hư ảnh bắn ra khi ngân trùng tự bạo, bị hàn diễm trói rồi cắt nát
+- x00820 **điện giao màu xanh** (seq 1630): quang hồ do Lôi bằng khôi lỗi phun ra 'hóa thành' điện giao
+- x00824 **kim sắc hoả điểu** (seq 1650): hoả diễm vàng huyễn hóa từ Hư Linh Đan, bị hàn diễm ép về thành đan
+- x00836 **tử sắc cự giao** (seq 1693): điện xà trong Ngũ Sắc Linh Vân 'hóa thành' cự giao, bị cự viên vặn gãy
+- x00837 **phân thần của thiên ngoại ma đầu** (seq 1694): đoàn hắc khí mặt quỷ là phân thần xâm nhiễu tâm thần, tan thành hắc khí
+- x00841 **hắc hổ hư ảnh** (seq 1715): hắc quang lóe, 'hư ảnh trông tựa hắc hổ' từ pháp khí chặn tên băng
+- x00862 **Thanh Bằng** (seq 1777): Hàn Lập biến thân Thiên Bằng, nói tiếng người, rồi hóa lại người
+- x00867 **quái thú nửa người nửa chim** (seq 1783): hư ảnh "mơ hồ" trong lôi quang trên đầu Hàn Lập, giáng lôi hồ rồi tan
+- x00868 **Linh khu Chi Tiên** (seq 1784): thân thể Chi tiên Hàn Lập tu luyện, hiện hình "Hàn Lập" da bích lục; phân thân
+- x00903 **Hỏa Điểu đỏ sậm** (seq 1882): Hàn Lập bắn hỏa cầu 'hóa thành hỏa điểu đỏ sậm' thiêu tàn thi rồi tan
+- x00904 **ác quỷ trên cánh quỷ môn** (seq 1887): Hai ác quỷ lộ nửa thân từ quỷ đầu trên cánh Thiên Quỷ Môn, là phần của ma khí kéo cửa
+- x00905 **hài cốt ma nữ** (seq 1887): Mười ba Ma phiên 'hóa thành' hài cốt rồi thành ma nữ, là hình hóa từ pháp bảo
+- x00907 **Mẫu Ma** (seq 1890): Lam tôn giả hợp thể mười ba tử ma, 'biến thân thành Mẫu Ma chi thể'
+- x00921 **ngân hồ** (seq 1907): Hàn Lập 'hóa thành một đạo ngân hồ nhập vào hư không', dạng độn thuật
+- x00922 **ma vượn bốn tay** (seq 1908): Bảy tám ma vượn bốn tay 'do hồng nhạt vụ khí biến ảo thành'
+- x00931 **cự cáp lục bích** (seq 1915): 'hư ảnh một con cự cáp (bò cạp)' hiện sau lưng nữ tử, phun quang hà
+- x00933 **Côn Bằng biến thân** (seq 1919): 'biến thân Côn Bằng' bốn cánh của Hàn Lập: dạng biến thân thi pháp
+- x00934 **Huyết tàm** (seq 1924): quyền đầu máu do biển máu ngưng tụ hóa thành huyết tàm có cánh, bị chém lại hồi phục
+- x00935 **hôi sắc cự mãng** (seq 1926): rắn xám do cự thương của Ma ảnh biến hóa, giao đấu Phạm Thánh kim thân
+- x00936 **ma cầm hư ảnh** (seq 1931): hai Ma tộc 'niệm thần chú' hiện hư ảnh ma cầm, hóa ma khí
+- x00937 **bạch giao long hư ảnh** (seq 1931): lão giả phun máu vào đại ấn trắng, giao long hiện lên trong lôi quang
+- x00940 **lôi giao** (seq 1935): hơn mười lôi giao ẩn hiện trong điện xà mây lôi kiếp của thạch linh, nổ tan thành tia điện
+- x00941 **Kim thiền thất nhãn** (seq 1936): cự vật giống thiềm thừ bảy mắt do thạch linh huyễn hóa trước tăng nhân, ảo thuật
+- x00944 **hỏa thiềm** (seq 1936): yêu diễm hoàng sắc 'biến ảo thành' hỏa thiềm, bị bóp nổ lại thành hỏa diễm
+- x00945 **ma vật ba đầu sáu tay giáp đen** (seq 1939): nữ tử đánh pháp ấn, ma ảnh hiện sau lưng rồi biến mất khi nàng vung tay
+- x00947 **quạ đen** (seq 1946): hắc khí và tơ máu của ma vân Nguyên Sát hóa thành hơn vạn quạ đen
+- x00948 **ma tướng ba đầu sáu tay** (seq 1946): hắc quang sau lưng Nguyên Sát vặn vẹo hóa ma tướng, thi pháp dựng trận
+- x00949 **quạ đen của Nguyên Sát** (seq 1947): đàn quạ do mây đen ma vân của Nguyên Sát biến thành để dò tìm
+- x00950 **hắc mãng** (seq 1947): đệ nhị Nguyên Anh xoa tay, hai cỗ ma khí 'huyễn hóa' thành hắc mãng
+- x00951 **thanh long kiếm quang** (seq 1947): vô số kiếm quang của Hàn Lập tạo thành thanh long, rồi tản lại thành kiếm quang
+- x00961 **hai điện mãng vàng kim** (seq 1973): điện hồ Ích Tà Thần Lôi ngưng tụ hóa hai điện mãng rồi chui vào cự kiếm
+- x00962 **hư ảnh Ngũ trảo thanh long** (seq 1974): cột sáng từ thiên linh cái Thanh Long thượng nhân 'biến ảo thành hư ảnh' ngũ trảo thanh long
+- x00963 **hắc giao** (seq 1980): đàn hắc giao hiện trong thiên kiếp, nổ tung hóa đá tảng
+- x00965 **kim mao cự vượn** (seq 1981): Hàn Lập thi Kinh Chập quyết 'hóa thân' kim mao cự vượn, biến ba đầu sáu tay
+- x00966 **Mị Ảnh** (seq 1982): năm bóng cao ba trượng do quang điểm tà khí của tâm ma ngưng tụ, 'ma vật do tà khí ngưng'
+- x00970 **hỏa giao xanh biếc** (seq 1991): lửa lục quanh lang nha bổng 'ngưng tụ' thành tám hỏa giao khi họ Hung thi pháp
+- x00971 **khô lâu đỏ như máu** (seq 1992): Huyết Quang hóa thân đưa tay ra sau đầu, khô lâu 5-6 trượng hiện ra rồi hóa hư ảnh
+- x00972 **hỏa điểu thất sắc** (seq 1992): hỏa điểu bay ra từ quạt Thất Diễm phiến, một thước thành mười trượng
+- x00973 **ngũ thải phượng** (seq 1993): cùng cự viên, cự bằng vô thần như khôi lỗi, là hóa thân Chân linh của Hàn Lập (x00976)
+- x00974 **ngân sắc cự bằng** (seq 1993): cự bằng bạc vô thần như khôi lỗi, hóa thân Chân linh Hàn Lập biến ra
+- x00976 **Chân linh hoá thân** (seq 1995): Hàn Lập mượn Chân linh chi lực biến ảo thân thể thành hóa thân
+- x00977 **chim khổng lồ màu xanh** (seq 2001): quang đoàn xanh phụ nhân búng ngón tay hóa thành mười chim
+- x01261 **Kỳ Lân hư ảnh** (seq 2032): hồ lô vàng huyễn hóa hư ảnh Kỳ Lân phun hỏa diễm, là thần thông
+- x00998 **Giao Long hắc khí** (seq 2035): ma khí ba huynh đệ Nam Cung huyễn hóa thành Giao Long đen
+- x01006 **ma mãng** (seq 2039): hai phi đao đen thúc dục ma diễm biến ảo thành hai ma mãng
+- x00103 **Kim Long** (seq 2082): Kim long bay ra từ đỉnh đầu Lũng lão tổ như thủ đoạn bảo mệnh, tiêu tán sau một kích
+- x01033 **Cửu Đầu Ma Thiềm** (seq 2087): Pháp tướng ma ảnh hiện sau lưng Nguyên Yểm khi thi pháp
+- x01036 **Chi Tiên linh khu** (seq 2096): Bóng người xanh nhạt giống Hàn Lập hiện ra khi thi pháp, Ma Anh nhập điều khiển
+- x01040 **Đại bàng hai đôi cánh kim ngân** (seq 2102): Hàn Lập biến thân thành đại bàng bốn cánh để độn đi
+- x01042 **Huyết Quang Kinh Long** (seq 2108): Thiên Khấp hóa thân thành huyết quang hình long khi chạy trốn
+- x01043 **ma sư** (seq 2108): Thiên Khấp huyễn hóa thành hư ảnh sư tử ma huyết hồng cao trăm trượng
+- x01048 **ma thú lửa đen** (seq 2131): Ma diễm trên người thiếu nữ ngưng đọng hóa thành thú đen hai sừng
+- x01051 **Tám bóng người băng của Nguyên Sát** (seq 2138): Tám bóng người băng mặt giống Nguyên Sát hiện ra từ thần thông, vỡ thành điểm sáng khi ma vật chết
+- x01053 **Bản mạng ma tướng của Nguyên Sát** (seq 2139): Bóng ảnh sói lam hiện ra do thi pháp, tỏa áp lực Đại Thừa
+- x01054 **sói trắng bạc** (seq 2150): Hai bóng sói cắn xé là hình ảnh do Nguyên Sát và Ngao Khiếu lão tổ đấu pháp hóa ra
+- x01055 **sói ma đen** (seq 2152): Nguyên Sát thúc phép thuật biến thành hình ảnh sói ma đấu Ngao Khiếu lão tổ
+- x01058 **quái vật thân sói hai đầu vượn** (seq 2155): Khí đen bốn Ma tộc hóa thành, 'hóa thành đoàn hào quang đỏ rực' lao tấn công
+- x01060 **đàn quạ hồng** (seq 2159): Quầng sáng từ hồ lô bạc 'biến ảo thành đàn quạ màu hồng'
+- x01061 **ảo ảnh con trùng đỏ** (seq 2160): Hào quang đỏ sau lưng lão Ma tộc 'biến thành ảo ảnh con côn trùng đỏ'
+- x01062 **hỏa giao trắng** (seq 2161): Ngọn lửa trắng từ bình ngọc 'hóa thành ba con hỏa giao' khi lão niệm chú
+- x01063 **cự viên vàng** (seq 2161): Hàn Lập 'biến thành cự viên màu vàng', dạng biến thân
+- x01065 **chim ưng lông vàng** (seq 2163): Ông lão tóc vàng 'lộn người hóa thành con chim ưng lông vàng', dạng biến thân
+- x01066 **năm ảo ảnh Cự Viên, Thải Phượng, Ngân Bằng, Kim Long, Khổng Tước** (seq 2163): Hào quang 'hóa thành năm loại ảo ảnh' rồi nhập vào nguyên anh
+- x01068 **pháp tướng sói bạc** (seq 2178): Ngân Nguyệt 'thả ra một pháp tướng sói bạc', ảo ảnh con sói
+- x01087 **Sát Lôi** (seq 2227): Tia chớp xám trắng do con sâu phóng ra 'như con vật sống' tự phân thân bám đuổi, vẫn là lôi điện
+- x01089 **rắn chín đầu** (seq 2229): Bà lão áo đen hóa sương máu nhập vào ảo ảnh rắn chín đầu rồi hóa thực thể, dạng biến thân
+- x01092 **ảo ảnh quái thú Vạn Thú Bài** (seq 2228): Vạn Thú Bài hóa cánh cửa ngọc, 'muôn vàn ảo ảnh quái thú' tràn ra, tự phát nổ
+- x01256 **Kim Long (ảo ảnh của Hàn Lập) / Kim Long** (seq 2235): Sau lưng con vượn hiện ảo ảnh Kim Long, Thải Phượng rồi nhập vào thân
+- x01099 **con rết trắng sáu cánh** (seq 2250): mô tả DB: ảo ảnh Lục Dực hiện ra để chở bay, không tồn tại riêng
+- x01103 **Tượng Phật bốn tay** (seq 2256): pháp tướng của Linh Dẫn, hình hiện ra khi thi pháp
+- x01122 **ong vàng** (seq 2208): mô tả DB: bầy ong là hóa thân của Vạn Phong, không phải loài riêng
+- x00228 **tám ác quỷ** (seq 2275): tám đứa trẻ trong huyết quang Huyết Nhiên bấm pháp quyết hóa ác quỷ
+- x01127 **Trăn đen** (seq 2275): hơn mười trăn do Tu La Thù Tộc Mẫu tạo ra từ tóc, thuật hóa hình
+- x01129 **hư ảnh con Nhện** (seq 2276): bốn người ngưng ánh sáng xanh từ đỉnh đầu 'biến ảo thành hình dáng con Nhện'
+- x01130 **hư ảnh quái thú đầu rồng thân phượng** (seq 2276): hóa từ Phù Lục đen Mạc Giản Ly ném ra
+- x01131 **giáp sĩ bạc** (seq 2276): mười tám giáp sĩ hiện ra từ Linh văn quyển trục bạc
+- x01132 **Tử Kim Cự Viên** (seq 2441): Hàn Lập biến thành vượn khổng lồ, dạng hóa thân của nhân vật
+- x01137 **mặt quỷ trong Khiên Hồn Phiên** (seq 2284): Mặt quỷ hiện từ quạt Khiên Hồn Phiên khi phóng to hút Nguyên Anh
+- x01140 **Bạch Hổ hư ảnh** (seq 2286): Hư ảnh Bạch Hổ hiện từ trận kỳ trắng khi thi pháp
+- x01145 **mãnh thú đầu sư tử mình kỳ lân** (seq 2293): Hàn Lập bấm quyết, linh quang tụ lại thành mãnh thú rồi tan vì pháp lực bị áp chế
+- x01146 **hóa thân khổng tước** (seq 2295): Cổ đăng gọi ra hóa thân khổng tước, tia tinh hồn hóa thực thể do bảo vật
+- x00230 **rắn lửa / Rắn Lửa** (seq 2304): Việt Long hét 'Đốt', Linh Diễm xám trắng biến ảo thành Rắn Lửa
+- x01152 **Khôi Lỗi Giáp Sĩ màu xanh** (seq 2304): 108 trụ đồng xanh do Việt Long thúc giục biến thành khôi lỗi giáp sĩ
+- x01153 **Cự Giao màu xanh** (seq 2306): Kiếm Quang của Thanh Nguyên Tử xoay tròn hiện ra Cự Giao
+- x01154 **Tiểu Nhân áo xanh** (seq 2306): Thanh Nguyên Tử vỗ đỉnh đầu, Tiểu Nhân (nguyên thần) bay ra
+- x01155 **Khôi Lỗi hóa thân của Bất Diệt Thiên Tôn** (seq 2309): Khôi Lỗi thế thân đứng cạnh Hoàng Nguyên Tử, hóa điểm đen khi đánh lén
+- x01157 **cự viên ba đầu sáu tay** (seq 2312): Hình thái Niết Bàn Tam biến thân của Hàn Lập
+- x01161 **cự mãng đen** (seq 2330): Hoa Thạch lão tổ run vai, đạo hắc khí bắn ra hóa thành cự mãng
+- x01263 **tám ác quỷ (Bích Ảnh)** (seq 2330): Bích Ảnh biến ảo từ khí tức quỷ vật thành tám ác quỷ
+- x01167 **lôi giao long** (seq 2344): Hàn Lập chà tay, kim hồ Tịch Tà thần lôi hóa lôi long dài mấy trăm trượng
+- x01177 **băng tước** (seq 2349): bông tuyết ngưng tụ hóa mấy ngàn con băng tước trong cấm chế
+- x01180 **phi xà vảy bạc** (seq 2350): tóc bạc lão già rạn nứt hóa phi xà khi đập chiêng đồng
+- x01181 **ma vật tám tay** (seq 2350): do lão họ Dư thi khu linh đại pháp, vỡ ra lộ lão Ngô bên trong
+- x01188 **Điện Xà** (seq 2356): hồ quang điện trên thân Hàn Lập ngưng tụ hóa con Điện Xà
+- x01191 **Hỏa Nhân** (seq 2362): bóng xanh sau lưng nữ tử hóa Hỏa Nhân qua Thế Linh Đại Pháp
+- x01195 **Hắc Long** (seq 2370): hắc khí từ Lang Nha Bổng của Hung Tư Vương hóa thành, bị kiếm liên chém tan
+- x01196 **Kim Mao Cự Viên ba đầu sáu tay** (seq 2370): Hàn Lập biến hóa thành Kim Mao Cự Viên, dạng biến thân
+- x01262 **giao long đỏ** (seq 2374): mười mấy giao long từ biển máu, bị coi 'chỉ là vật biến ảo', bị lưới sét diệt
+- x01202 **con rết tuyết trắng tám cánh** (seq 2378): con rết xoay một vòng biến thành thanh niên: dạng độn thuật của Lục Dực
+- x01204 **Cự Nhân màu vàng** (seq 2379): hình thái biến thân của Mã Lương cao ngàn trượng
+- x01222 **Thần Ma ký phụ** (seq 2397): mặt quỷ đỏ sậm hiện trên tinh cầu rồi 'phanh' nổ tung, là ảnh hiện do thuật
+- x01223 **Ngũ Trảo Cốt Long** (seq 2399): cỗ xe xương trắng 'hóa thành Ngũ Trảo' cốt long nhờ pháp lực lão giả
+- x01264 **rắn lửa (Giáp Đồn tộc) / rắn lửa** (seq 2399): luồng lửa đỏ từ trường thương ảo ảnh tiểu nhân 'hóa thành' đầu rắn lửa
+- x01226 **huyết long ngũ trảo** (seq 2406): tám con huyết long hiện trong mây máu do Mã Lương dùng Huyết Ấn tạo
+- x01228 **huyết linh khổng lồ** (seq 2407): mây máu 'biến hóa thành bốn người khổng lồ' do Mã Lương chắp tay bấm niệm
+- x01232 **huyết long và huyết giao** (seq 2412): tám giao long và bốn khổng lồ từ mây máu của Mã Lương, vỡ tung thành mưa máu
+- x01233 **giáp sĩ vàng** (seq 2417): núi lửa vàng kim nổ 'hóa thành mười mấy tên giáp sĩ' thuộc thuật Mã Lương
+- x01234 **Ngũ Trảo Huyết Long** (seq 2419): tám dòng sông máu từ Huyết Ấn 'biến thành tám đầu Ngũ Trảo' huyết long
+- x01235 **Thiên long, Chân phượng, Thanh loan** (seq 2419): mấy đoàn ánh sáng bay ra khi Hàn Lập biến thân rồi hóa hư ảnh pháp tướng
+- x01249 **Thanh Long (seq 2419) / Thanh Long** (seq 2419): kiếm quang xanh trong kiếm trận ngưng thành 'một con Thanh long' do Hàn Lập thi pháp
+- x01241 **Ma thần ba đầu sáu tay** (seq 2432): pháp tướng Hàn Lập hiện sau khi dậm chân, kim quang lóe lên
+- x01242 **cự tượng trắng (pháp tướng của Thiên Tượng Tôn Giả)** (seq 2433): bạch quang 'hóa thành' cự tượng ngàn trượng, là pháp tướng Thiên Tượng Tôn Giả
+- x01246 **con chim khổng lồ màu bạc** (seq 2439): bay ra từ đóa sen xanh khổng lồ khi Thiên kiếp, hóa ngàn trượng đóng băng; hình do thuật
+- x01247 **Lôi Long** (seq 2439): 'hư ảnh Lôi Long' tím vàng trong mây ngũ sắc do lôi kiếp hóa hiện
+- x01248 **Thần Ma ba đầu sáu tay** (seq 2439): Hàn Lập hét dài rồi hóa Thần Ma ba đầu sáu tay chống lôi kiếp, hình thái biến thân
+
+## PHAP_KHI (11)
+
+- x00268 **Ô long đoạt** (seq 265): cặp pháp khí hắc quang của Hàn Lập hình ô long, đối phó yêu thú
+- x00384 **giao hồn cấp tám** (seq 737): hồn giao làm vật liệu luyện Hàng Linh Phù, mất nửa hồn lực
+- x00391 **Phê Linh Tượng Thú** (seq 740): pho tượng thú, tu sĩ dùng linh phù nhập linh điều khiển
+- x00412 **tượng đá kỳ lân** (seq 801): tượng đá kỳ lân trên cột đá tế đàn, rót linh lực mới hóa đỏ, là vật
+- x00475 **khôi lỗi hình người** (seq 1001): khôi lỗi bạc hình người Hàn Lập lấy từ túi trữ vật, là vật không phải thú
+- x00490 **nhân hình khôi lỗi** (seq 1071): Khôi lỗi hình người của Hàn Lập, là món đồ chế tạo, không phải thú
+- x00608 **mộc điểu** (seq 1322): chim gỗ Diệp Sở thả ra cho hai nữ cưỡi, là vật chế tạo/pháp khí
+- x00794 **long tượng (tượng rồng) trên Nghiễm Hàn Nghi** (seq 1608): Pho tượng rồng trên Nghiễm Hàn Nghi, là vật khắc không phải rồng sống
+- x01078 **giáp sĩ rối** (seq 2210): Hơn vạn rối giáp sĩ Thổ Kiền thần vệ khuôn mặt vô cảm, là rối người đặc chế, không phải thú
+- x01185 **tượng chim Ưng xanh** (seq 2353): 'pho tượng chim Ưng khổng lồ màu xanh' cạnh tượng Thiên Đỉnh
+- x01186 **tượng linh thú bọ ngựa bạc** (seq 2353): 'pho tượng linh thú hình bọ ngựa màu bạc' cạnh tượng Thiên Đỉnh
+
+## CHUNG (23)
+
+- x00283 **hai loại kỳ trùng nuôi trong mật thất Tiểu Hoàn Đảo** (seq 381): 'hai loại kỳ trùng bài danh trong bách bảng' không nêu tên loài
+- x00284 **đám kỳ trùng của Hàn Lập (trừ Huyết ngọc tri thù)** (seq 386): 'đông đảo các loại trùng khác' gom lại nuôi, không chỉ loài cụ thể
+- x00332 **Yêu thú cấp năm** (seq 509): 'ba bốn yêu thú cấp năm tìm đến', gọi chung theo cấp, không rõ loài
+- x00335 **yêu thú cấp ba, bốn truy sát Hoàng Minh Lễ** (seq 520): 'năm yêu thú cấp ba, bốn' truy đuổi Hoàng Minh Lễ, không nêu loài
+- x00349 **âm thú phi hành** (seq 580): 'hơn một ngàn các loại âm thú' bay trên trời, gọi chung nhiều loài
+- x00457 **ba quái vật không biết tên** (seq 957): 'ba quái vật không biết tên' bị truyền tống, không chỉ loài cụ thể
+- x00528 **Phi Cầm thú** (seq 1221): "đàn Phi Cầm thú" gọi chung đàn chim thú, không rõ loài cụ thể
+- x00545 **Man Hoang Cổ Thú** (seq 1231): "Man Hoang Cổ Thú" chỉ nhắc chung cùng Yêu Thú ở vùng giáp ranh
+- x00736 **cổ thú Nghiễm Hàn Giới** (seq 1527): Gọi chung các cổ thú cường đại, không chỉ loài cụ thể
+- x00851 **yêu thú kỳ quái trong Hắc Vực** (seq 1747): "loại yêu thú kỳ quái" số đông ẩn trong hắc khí, không tả loài
+- x00910 **đệ giai ma thú** (seq 1893): 'các loại hình đệ giai ma thú' - tên gọi chung, không chỉ một loài
+- x00911 **siêu cấp ma thú** (seq 1894): 'đám siêu cấp ma thú' - tên chung cho nhiều loài ma thú khổng lồ
+- x00955 **ma thú Ma tộc** (seq 1958): 'bổ sung vô số ma thú Ma tộc' từ thông đạo Ma giới, tên gọi chung
+- x00981 **thú biển Ma giới** (seq 2012): gọi chung thú biển Ma giới (đàn hơn vạn con, loài đạt Ma tôn), không loài cụ thể
+- x01023 **Tam đại Ma Hại** (seq 2065): Cách gọi chung ba mối nguy sa mạc (Lạc Hồn Phong, Yên Sa, Ma Lang)
+- x01032 **Ngụy Tiên Khôi Lỗi** (seq 2082): Loại khôi lỗi người luyện thử nghiệm, Chỉ Thủy là một cỗ; không phải một loài thú cụ thể
+- x01044 **trung giai ma thú bị khống chế** (seq 2119): Cách gọi chung ma thú trung giai bị khống chế, chỉ nhắc đến
+- x01084 **loại côn trùng thứ hai mạnh hơn** (seq 2221): Chỉ là suy đoán 'loại côn trùng khác lợi hại hơn' từ binh khí bị bóp nát, chưa chỉ loài cụ thể
+- x01123 **linh sủng của Dịch lão giả** (seq 2273): vài linh sủng gọi chung, chỉ được nhắc đến, không rõ loài
+- x01133 **Linh Sủng của Mạc Giản Ly** (seq 2280): hai linh sủng gọi chung cùng Mạc Giản Ly đấu Tu La Thù
+- x01164 **khôi lỗi Hợp Thể** (seq 2334): 'hai con khôi lỗi Hợp Thể' chỉ cấp tu vi, không tả loài hay hình
+- x01209 **Hoang thú** (seq 2380): 'Hoang thú trên đất liền' chỉ chung thú đất liền, không một loài
+- x01210 **đại quân Hải Thú** (seq 2382): đạo quân hải thú nhiều vô số do nam tử râu dài chỉ huy, không một loài
+
+## THUONG (0)
+
+
+## NHAN_VAT (4)
+
+- x00271 **Huyết thị** (seq 321): hai gã Huyết thị Hắc Sát giáo là tu sĩ người, bị hỏa điểu luyện hóa
+- x00654 **huyết quỷ khôi lỗi** (seq 1392): không phải thú: khôi lỗi người của huyết lão quái đã bị diệt trước đó, chỉ nhắc lại
+- x00683 **cao giai yêu vật canh ngoài (ba kẻ)** (seq 1428): ba yêu vật hóa hình người canh ngoài quang mạc, nhóm cụ thể bị Ngũ Long Trát chém
+- x01064 **Linh Khu** (seq 2162): Thân thể xanh biếc do Khúc Nhi điều khiển, là một nhân vật/hóa thân cụ thể
+
+## PHAN_VAN (52)
+
+- x00279 **Lôi Vân Hạc** (seq 377): Chỉ nhắc 'tốc độ Lôi Vân Hạc' so pháp bảo; có thể là chim hạc VE hoặc pháp bảo PHAP_KHI
+- x00285 **trứng Kim Bối Đao Lang** (seq 386): 'hơn mười quả trứng' cho Phệ Kim Trùng ăn: trứng của VE hay vật liệu/mồi, chưa rõ
+- x00319 **hoả lang hai đầu** (seq 470): sói lửa do cổ bảo Hư Thiên đỉnh hóa hình, có linh tính, sau thành Ngọc như ý: VE hoặc PHEP
+- x00366 **bạch vũ linh hạc** (seq 670): bạch hạc 'xuất hiện trong tay' rồi thổi linh khí: có thể linh thú cưỡi (VE) hoặc vật triệu hóa (PHEP)
+- x00378 **Bạch điêu (tuyết điêu)** (seq 718): mảnh vải trắng pháp bảo hóa điêu, có khí linh, thu về: VE (khí linh) hoặc PHEP/PHAP_KHI
+- x00398 **đầu lâu tóc xanh** (seq 765): người tóc xanh chôn đất chỉ lộ đầu, bồi dưỡng thần thức: ma vật (VE) hoặc người (NHAN_VAT)
+- x00478 **thánh thú phân thân** (seq 1010): 'thánh thú phân thân' bị Hàn Lập lấy đi: chưa rõ con vật sống (VE) hay vật/phân thân (PHEP/PHAP_KHI)
+- x00495 **Quỷ vụ** (seq 1096): Sương đen như vật sống có tiếng thú rống: VE (sinh vật) hay hiện tượng/PHEP
+- x00566 **Hắc sắc cự lang** (seq 1260): ngân vụ từ phù lê huyễn hóa sói đen, rồi thành hắc vụ; có thể PHEP hoặc VE (ma vật)
+- x00569 **Chủ hồn của Thiên Hồn Linh** (seq 1262): hồn Linh thú Hóa Thần tế luyện làm Chủ hồn, hiện hư ảnh Hắc Linh; VE hoặc PHAP_KHI/PHEP
+- x00588 **Đằng Vân Giao** (seq 1301): chỉ nhắc là kỳ vật luyện Đằng Long Đan; có thể là giao vật (VE) hoặc dược liệu (PHAP_KHI)
+- x00603 **xích phát hồng quỷ** (seq 1317): quỷ đầu từ tu sĩ Lũng gia hiện ác quỷ tóc đỏ cao năm sáu trượng; VE (ma vật) hoặc PHEP
+- x00606 **huyết phượng** (seq 1320): huyết ảnh hiện trong quang diễm do thi pháp; có thể là PHEP hoặc VE, chưa rõ
+- x01252 **hỏa mãng (Hỏa long châu)** (seq 1348): Hỏa long châu hóa mãng có cấm chế: vừa pháp bảo/PHAP_KHI vừa dạng hóa hình PHEP
+- x00632 **Côn Bằng Thánh linh** (seq 1352): thánh hồn Côn Bằng bị phong ấn, chỉ hiện hư ảnh khi cộng hưởng: PHEP hoặc VE
+- x00665 **kim chúc khôi lỗi** (seq 1413): khôi lỗi kim chúc hóa thiết cầm quang nhận: có thể VE (khôi lỗi) hoặc PHAP_KHI; truyện không rõ dạng thú
+- x00718 **khôi lỗi thần tượng** (seq 1495): thần tượng bốn mắt bốn tay là khôi lỗi hình người chứa truyền tống trận; khôi lỗi hay PHAP_KHI
+- x00719 **Khôi lỗi kim giáp (Giáp Nguyên)** (seq 1498): kim giáp khôi lỗi chui từ đất chém hư ảnh; khôi lỗi hình người, hay PHAP_KHI
+- x00785 **biến hoá ma tiêu** (seq 1590): Chỉ nhắc 'vật cùng loại Chi tiên', không rõ sinh vật hay vật liệu/pháp khí
+- x00787 **tiểu hầu hắc hồng** (seq 1593): Hình viên hầu ngưng từ chân huyết (chất lỏng hắc hồng), có thể VE hoặc PHEP
+- x00823 **bạch thỏ** (seq 1644): hình dạng cũ của Khúc nhi (đã hóa người): vừa là thú vừa là nhân vật; VE hoặc NHAN_VAT
+- x00825 **chín giáp sĩ khôi lỗi** (seq 1652): khôi lỗi nhân hình ngân giáp như tượng, không phải thú: VE khôi lỗi hay không vẽ
+- x00833 **thập nhị Vân thành chi vệ khôi lỗi** (seq 1678): khôi lỗi khổng lồ vạn trượng toàn thân trắng, không rõ hình thú: VE khôi lỗi hay không
+- x00854 **Kim Ô chân hỏa quạ lửa** (seq 1753): ba đạo chân hỏa trong bình hóa quạ lửa; PHEP (lửa hóa hình) hoặc VE (linh hỏa Chân Linh)
+- x00870 **Con mắt ngũ sắc** (seq 1789): quang cầu hình mắt, vật tiên giới bắt Đề Hồn; VE (thực thể) hoặc PHEP (dị tượng)
+- x00908 **Vạn Trượng Ma Kỵ** (seq 1893): Kỵ sĩ Ma tộc cộng sinh với ma thú, hơn mười vạn; có thể là VE (hình đại diện tộc/kỵ binh) hoặc NHAN_VAT (nhóm người)
+- x00913 **kim sắc khôi lỗi** (seq 1904): Ba mươi khôi lỗi vàng cao trăm trượng, tay không; không rõ hình thú, có thể PHAP_KHI hoặc VE (khôi lỗi người)
+- x00927 **khôi lỗi ngân sắc** (seq 1912): Khôi lỗi bạc canh tầng tháp; không tả hình thú, có thể PHAP_KHI hoặc VE
+- x00928 **khôi lỗi kim sắc** (seq 1912): Khôi lỗi vàng tầng 4-6; không tả hình thú, có thể PHAP_KHI hoặc VE
+- x00929 **khôi lỗi lưu ly** (seq 1913): Hai khôi lỗi bảy màu Hợp Thể, không linh tính; có thể PHAP_KHI hoặc VE
+- x00930 **khôi lỗi trong suốt Hợp Thể** (seq 1913): Khôi lỗi pha lê cầm cự kiếm; không phải thú, có thể PHAP_KHI hoặc VE
+- x00946 **huyết quang tinh vệ** (seq 1944): cận vệ của Huyết Quang bị linh trùng giết; chưa rõ thú/ma binh (VE) hay người tu ma công (NHAN_VAT)
+- x00954 **hai thạch nhân** (seq 1954): Thạch Ma Điện 'một ra thành hai' hai thạch nhân gầm nhẹ; chưa rõ sinh vật thật (VE) hay điện hóa hình (PHEP)
+- x00964 **hoả điểu bạc** (seq 1980): ngân diễm từ đỉnh tháp hóa hỏa điểu ngân vũ hút thiên hỏa; chưa rõ linh hỏa sống (VE) hay phép (PHEP)
+- x01012 **Yên Sa** (seq 2050): Một trong Tam Ma Hại ngang Lạc Hồn Phong; chưa rõ là sinh vật hay bão cát (VE hoặc hiện tượng)
+- x01041 **cá sấu nhỏ** (seq 2107): Dạng thu nhỏ vài tấc của Hắc Ngạc khi hôn mê; VE nếu tính riêng, hoặc gộp vào Hắc Ngạc
+- x01056 **hổ vàng ba đầu** (seq 2150): Hổ vàng ba đầu đấu vượn sói đỏ giữa trận; có thể là bản thể Thánh Tổ/Đại Thừa (VE hoặc NHAN_VAT)
+- x01057 **quái vật vượn sói đỏ** (seq 2150): Quái vật đỏ lòm nửa vượn nửa sói, nghi bản thể Thánh Tổ Ma tộc (VE hoặc NHAN_VAT)
+- x01059 **ba bộ xương cốt** (seq 2159): Ba bộ xương ngọc lấy từ túi da của Ma tộc, cầm khiên xương: khôi lỗi cốt (VE) hoặc pháp khí
+- x01093 **con côn trùng móng vuốt lớn** (seq 2229): Côn trùng trăm trượng giáp gai xanh bị Hàn Lập nhổ đầu; DB nói thân mô phỏng: VE hoặc PHEP
+- x01128 **Nhện xanh** (seq 2213): không có đoạn trích; nhện khổng lồ ẩn hư không: có thể VE (loài) hoặc PHEP (hóa hình Tộc Mẫu)
+- x01134 **quái vật đầu sói thân gấu** (seq 2281): Ngưng tụ từ sóng huyết cùng Anh Nhi (PHEP) nhưng có tu vi Hợp Thể trung kỳ riêng (VE)
+- x01136 **quái vật đầu sói** (seq 2284): Quái huyết do Anh Nhi thi pháp, bị nổ tung nhập Khiên Hồn Phiên: PHEP hay VE
+- x01139 **Cự Ưng đen** (seq 2286): Yêu tộc Tu La Thù lăn một vòng biến thành Cự Ưng: biến thân (PHEP) hay bản thể (VE)
+- x01143 **chim ưng khổng lồ** (seq 2290): Tộc mẫu đứng trên lưng chim ưng: thú cưỡi thật (VE) hoặc Tu La Thù biến thân (PHEP)
+- x01257 **Kim Long (linh huyết)** (seq 2324): Ngũ trảo kim long trong bình là linh huyết biến hình: PHAP_KHI (vật liệu) hay PHEP
+- x01182 **bộ xương thú Hợp Thể** (seq 2352): chỉ là bộ xương cổ ở căn phòng: có thể VE (loài giống ngạc/giao long) hoặc đạo cụ cảnh
+- x01184 **khôi lỗi huyết giáp** (seq 2353): bốn khôi lỗi mặc huyết giáp nằm im; khôi lỗi nhân hình, không rõ có tính là thú để VE
+- x01190 **Hàn Vũ Huyền Quy** (seq 2360): DB nói hư ảnh nhưng chương tả rùa băng phun khí lạnh vá tường: VE hoặc PHEP
+- x01199 **nguyên thần thứ hai của Hung Tư Vương** (seq 2371): quái vật khỉ một sừng luyện từ di hài, tự bạo vào mũi cự nhân: VE hoặc PHEP/nguyên thần
+- x01221 **tiểu thú đầu hươu (chủ hồn của Dương Lộc)** (seq 2394): chủ hồn Dương Lộc phun ra trong chùm sáng xanh nhạt: có thể VE (thú nhỏ) hoặc PHEP (hồn thể)
+- x01229 **băng phượng trong suốt** (seq 2410): Băng Phượng niệm chú, hào quang lạnh 'hóa thành' con băng phượng: hình thật (VE) hoặc biến thân (PHEP)
