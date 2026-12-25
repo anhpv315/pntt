@@ -310,15 +310,15 @@ def ma_dau():
 
 # ---------- khôi lỗi ----------
 def tu_huyet():
-    """1411: khôi lỗi rất lớn, thân ánh hôi bạch, luyện chế thô sơ, lộ cả kim loại, sáu con mắt đỏ; 1423: tay cầm búa lớn. Nền đồng sỉn ngả tím theo tên; chấm neon theo mẫu khôi lỗi, mắt giữ đỏ theo truyện."""
-    b = dict(sam='#37202C', dam='#5F3A48', vua='#7F5560', sang='#A07F80', vien='#B79C6A')
+    """1411: khôi lỗi rất lớn, thân ánh hôi bạch, luyện chế thô sơ, lộ cả kim loại, sáu con mắt đỏ; 1423: tay cầm búa lớn. User 2026-12-25: kim loại xám trắng theo truyện (không ngả tím theo tên); chấm neon theo mẫu khôi lỗi, mắt đỏ theo truyện."""
+    b = dict(sam='#3A3D42', dam='#7E838A', vua='#A9ADB2', sang='#CBCDCE', vien='#E8E9E6')
     mat_ = ''.join(G.e(x, y, a, a * .86, '#FF2E2E', 4) + G.e(x, y, a * .4, a * .4, '#FFD9C8', 0) for x, y, a in ((31, 22, 14), (45, -8, 11), (30, -34, 9)))
     m = d.doi_(mat_) + G.n_('M-30,60 L30,60 M-20,52 L-20,68 M-7,52 L-7,68 M7,52 L7,68 M20,52 L20,68', 5)
-    va = G.p('M-92,-14 L-56,-22 L-52,30 L-84,38Z', '#B9BCC2', 4.4) + ''.join(G.e(x, y, 3.6, 3.6, b['sam'], 0) for x, y in ((-82, -6), (-64, -10), (-62, 22), (-78, 28)))
+    va = G.p('M-92,-14 L-56,-22 L-52,30 L-84,38Z', '#90959C', 4.4) + ''.join(G.e(x, y, 3.6, 3.6, b['sam'], 0) for x, y in ((-82, -6), (-64, -10), (-62, 22), (-78, 28)))
     dinh = G.p('M-76,-56 L-46,-92 L46,-92 L76,-56 L60,-46 L-60,-46Z', b['vua'], d.VD) + ''.join(G.e(x, -70, 4.4, 4.4, b['vien'], 2.6) for x in (-44, 0, 44))
     bua = G.p('M-5,72 L-5,-118 L5,-118 L5,72Z', '#5A4030', 3.6) + G.p('M4,-116 C30,-124 48,-140 58,-154 C74,-118 74,-80 58,-46 C48,-60 30,-74 4,-80Z', '#B9BCC2', 3.6) + G.n_('M50,-138 C61,-112 61,-86 50,-62', 3, '#83878F') + G.p('M-20,-114 L10,-120 L10,-76 L-20,-82Z', b['vua'], 3.6)
     s = d.nguoi(b['sang'], b['sang'], b['vua'], b['dam'], d.dau_nguoi(b['sang'], va + m + dinh, tai=False), b['vua'], b['dam'], cam=G.dat(84, -66, .92, bua, 16), nam=16, to_tay=1.12)
-    va2 = G.p('M-42,-138 L-20,-134 L-22,-108 L-44,-110Z', '#B9BCC2', 3) + ''.join(G.e(x, y, 2, 2, b['sam'], 0) for x, y in ((-37, -132), (-25, -129), (-39, -114), (-27, -112)))
+    va2 = G.p('M-42,-138 L-20,-134 L-22,-108 L-44,-110Z', '#90959C', 3) + ''.join(G.e(x, y, 2, 2, b['sam'], 0) for x, y in ((-37, -132), (-25, -129), (-39, -114), (-27, -112)))
     s = d.khop_nguoi(s, b)
     s = G.truoc(s, '<g transform="translate(0,-222)', va2)
     return d.quang(s, '#D6D8DE') + s

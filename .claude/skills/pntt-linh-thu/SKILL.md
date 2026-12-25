@@ -44,6 +44,9 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 
 **Con hệ lôi khác:** chưa có mẫu sét chung (user: kiểu 7 không dành cho tất cả). Gặp con hệ lôi thì đưa phương án cho user chọn.
 
+### Bóng đất (user 2026-12-25)
+Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác định) KHÔNG có bóng đất, và phải nâng cách mặt đất; "cao lên" là tăng khoảng cách với đất, không kéo dài hình. "Bỏ bóng" = xóa bóng. Con đứng đất giữ bóng như cũ.
+
 ### Cổ thú: hoa văn cổ để nhận diện (user, 2026-12-25)
 Áp cho MỌI con truyện gọi là "cổ thú", vẽ mới hay sửa. Dùng `hoa_van_co.py` (`import hoa_van_co as HV`), không vẽ hoa văn kiểu khác.
 - **Hình** (theo ba ảnh mẫu của user): móc xoáy `HV.moc()` đuôi nhọn uốn chữ S, thân dày dần, đầu cuộn xoắn ốc; xoáy ba nhánh `HV.ba_nhanh()`. Hai bên đối xứng thì bọc `HV.doi()`.

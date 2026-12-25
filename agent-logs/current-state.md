@@ -6,9 +6,9 @@ updated: 2026-12-25
 branch: web-wiki
 task: Xếp lại mục linh thú và vẽ phần còn thiếu
 state: IN_PROGRESS
-stopped_at: Đợt bù góp ý lần 4: eo Già Luân, bỏ bóng 3 con lơ lửng, Linh tộc thêm phụ kiện; chờ duyệt; còn hỏi màu tử huyết khôi lỗi
-next: User duyệt dot-bu, rồi đặt mốc chương và xuất web 64 con đợt 2, 3 cùng 19 mục bù
-blocker: Chờ user: duyệt dot-bu; bản mới Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138)
+stopped_at: User đã duyệt đợt bù (dot-bu-1, dot-bu-2; tử huyết khôi lỗi màu xám trắng); chưa lên web
+next: Đặt mốc chương rồi xuất web tại máy 64 con đợt 2, 3 cùng 19 mục bù và hình bóng không xác định
+blocker: Chờ user: bản mới Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138); push/deploy
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
