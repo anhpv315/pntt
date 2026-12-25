@@ -289,7 +289,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Rùa viễn cổ khổng lồ, trên lưng cả tòa thành
 - **Vẽ và lý do:** Rùa xanh rêu; toà thành kiểu thành lâu mái cong thay lâu đài kiểu Tây
 - **Cần soi:** Kiểu thành tự chọn
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: cho nhỏ tòa thành lại, giảm chiều cao tường thành; đã sửa (`thanh(k=.8, thap=16)`), chờ xem lại
 
 ### 3-10. Thạch Nguyên Quy
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)

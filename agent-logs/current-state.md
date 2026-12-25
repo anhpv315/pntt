@@ -17,7 +17,7 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
 - Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
 - Lô 2-3, 2-4, 2-5 đã áp góp ý và đối chiếu chương gốc, user xem cả ba lô một lượt
-- Chờ user chốt: giữ hay bỏ Địa Giao; mây hồng Hỏa Thiềm; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
+- Chờ user chốt: màu và số móng Thiên Long; mây hồng Hỏa Thiềm; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
 - Chưa xuất web (G-133)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
