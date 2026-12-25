@@ -739,10 +739,10 @@ def phi_xa():
 
 
 def tran_ung(da, f):
-    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
+    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. Vuốt thấp nhất là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25). Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
     ngon = 'M0,0 L-15,7 M0,0 L-3,16 M0,0 L11,13'
-    v = lambda x, y, k: G.p(f'M{x + 2},{y - 7} C{x - 17 * k:.1f},{y - 9} {x - 27 * k:.1f},{y + 6} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 13} {x - 10 * k:.1f},{y + 7} {x + 2},{y + 6}Z', f, 2.6)
-    return n_(ngon, 18.5, '#17191F'), n_(ngon, 12.5, da) + v(9, 15, .8) + v(-6, 18, .92) + v(-18, 7, 1.08)
+    v = lambda x, y, k: G.p(f'M{x + 2},{y - 6} C{x - 17 * k:.1f},{y - 8} {x - 27 * k:.1f},{y + 5} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 12 * k:.1f} {x - 10 * k:.1f},{y + 6} {x + 2},{y + 5}Z', f, 2.6)
+    return n_(ngon, 18.5, '#17191F'), n_(ngon, 12.5, da) + v(-18, 7, .88) + v(-6, 17, .8) + v(9, 16, .74)
 
 
 def vuot_giao(s, f, truoc=30, sau=8, k=1.35):
