@@ -94,38 +94,55 @@ def minh_loi(kieu='A'):
 
 # ---------- Toan Lang Thú ----------
 def toan_lang():
-    """1208:103 cự lang màu xanh, một sừng dài đen nhánh dựng đứng trên đỉnh đầu, giáp dày từ eo lưng đến tứ chi, cao chừng hai trượng, dữ tợn."""
+    """1208:103 cự lang màu xanh, một sừng dài đen nhánh dựng đứng trên đỉnh đầu, giáp dày từ eo lưng đến tứ chi, cao chừng hai trượng, dữ tợn.
+    User 2026-12-25: giáp kín toàn thân, chỉ chừa mặt, râu, bàn chân và đuôi; sừng ngắn hơn chút."""
     than, toi, yem = '#3E93A0', '#285F6B', '#CDE7E4'
     thep, ria, sam = '#8D97A5', '#C6CED8', '#5C6674'
     s = soi_nen(than, toi, yem, '#E8D24A')
     dt = G.duong(s, THAN)
-    # giáp lưng: hai tấm xếp chồng từ eo tới mông, tấm đùi liền xuống ống chân sau; viền sáng, đinh tán
-    def tam(ten, duong_, dai=13):
-        return G.cat(ten, duong_, f'<path d="{duong_}" fill="{thep}" stroke="{ria}" stroke-width="{dai}"/>')
-    g = tam('tam-lung', 'M70,-200 C60,-150 62,-100 72,-40 L190,-30 L190,-210Z')
-    g += G.n_('M98,-176 C89,-146 89,-110 95,-56', 3.4, sam)
-    g += tam('tam-dui', 'M112,-64 C100,-92 104,-124 130,-134 C146,-138 164,-130 180,-118 L180,-30 L108,-30Z')
-    g += G.n_('M108,-52 Q132,-44 156,-54', 3.4, sam)
-    g += ''.join(G.e(x, y, 3, 3, sam, 0) for x, y in ((84, -146), (82, -120), (84, -92), (128, -110), (124, -88), (144, -112)))
-    # ống giáp hai chân trước
-    def ong(x, i):
-        return tam(f'tam-ong{i}', f'M{x - 40},-46 Q{x},-38 {x + 40},-46 L{x + 40},-17 Q{x},-11 {x - 40},-17Z', 11) + G.e(x, -28, 2.8, 2.8, sam, 0)
-    s = G.sau(s, THAN, G.cat('giap-toanlang', dt, g + ong(-41.5, 0) + ong(41.5, 1)))
-    # chân sau phía xa
+
+    def tam(ten, duong_, dai=11, f=thep, r=ria):      # tấm giáp có nẹp viền phẳng ôm mép
+        return G.cat(f'tl-{ten}', duong_, f'<path d="{duong_}" fill="{f}" stroke="{r}" stroke-width="{dai}"/>')
+
+    def dinh(*q):
+        return ''.join(G.e(x, y, 2.6, 2.6, sam, 0) for x, y in q)
+
+    def vong_co(x, y, w, f=thep, r=ria):      # vành cổ chân: dày, nhô ra khỏi chân, mép dưới sát bàn chân
+        d_ = f'M{x - w},{y - 11} Q{x},{y - 6} {x + w},{y - 11} Q{x + w + 4},{y - 5} {x + w + 1},{y + 1} Q{x},{y + 6} {x - w - 1},{y + 1} Q{x - w - 4},{y - 5} {x - w},{y - 11}Z'
+        return G.p(d_, r, 3.4)
+    doi = lambda a: a + G.lat(a)
+    # nền thép, rồi các phiến sườn xếp chồng: phiến trước đè phiến sau
+    g = f'<path d="{dt}" fill="{thep}"/>'
+    for n, x in enumerate((134, 112, 90)):
+        g += tam(f'suon{n}', f'M-90,-210 L{x - 6},-210 C{x + 3},-150 {x + 2},-100 {x - 8},-30 L{x - 8},20 L-90,20Z')
+    # đùi sau: tấm đùi tròn đè lên ống chân
+    g += G.p('M114.5,-76 L176,-76 L176,-20 L114.5,-20Z', thep, 0) + G.n_('M112,-46 Q132,-39 152,-46', 3.2, sam)
+    g += tam('dui', 'M108,-62 C98,-90 102,-124 130,-135 C148,-140 168,-132 184,-118 L184,-64 C160,-52 130,-50 108,-62Z')
+    g += dinh((122, -80), (122, -104), (138, -119))
+    # giáp ngực có gân giữa, tấm bụng dưới, hai tấm vai phủ đầu chân trước
+    g += tam('nguc', 'M-60,-130 L60,-130 C58,-92 40,-66 0,-55 C-40,-66 -58,-92 -60,-130Z') + G.n_('M0,-100 L0,-61', 3.2, sam)
+    # ống chân trước: hai đốt chồng nhau
+    chan = G.n_('M16,-31 Q42,-24 68,-31', 3.2, sam)
+    vai = tam('vai', 'M36,-128 C24,-108 18,-78 22,-58 C36,-46 56,-46 74,-58 C82,-84 80,-112 70,-128Z')
+    g += doi(chan + vai + dinh((36, -66), (56, -66)))
+    # bàn chân để lộ lông, dưới vành cổ chân
+    g += doi(G.p('M10,-16 L80,-16 L80,4 L10,4Z', than, 0)) + G.p('M112,-32 L156,-32 L156,-10 L112,-10Z', than, 0)
+    s = G.sau(s, THAN, G.cat('giap-toanlang', dt, g) + doi(vong_co(41.5, -18, 20)) + vong_co(131.8, -33, 18.5))
+    # chân sau phía xa: cùng giáp, sắc tối hơn
     xa = G.duong(s, 'M90,-92')
-    s = G.sau(s, 'M90,-92', G.cat('giap-toanlang-xa', xa, G.p('M80,-100 L130,-100 L130,-42 Q106,-37 80,-42Z', sam, 3.4)))
-    # nếp đùi của khung nằm dưới tấm giáp đùi
-    s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi) + G.n_('M118,-169 C126,-163 134,-163 141,-166', 3.6))      # mép giáp ôm gốc đuôi
+    s = G.sau(s, 'M90,-92', G.cat('giap-toanlang-xa', xa, G.p('M80,-100 L130,-100 L130,-40 L80,-40Z', sam, 0)) + vong_co(106.5, -41, 16.5, r='#8D97A5'))
+    # nếp đùi của khung nằm dưới tấm giáp đùi; mép giáp ôm gốc đuôi
+    s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi) + G.n_('M118,-169 C126,-163 134,-163 141,-166', 3.6))
     s = G.bo(s, SAU_THAN)
     s = d.lang(s, than, yem)
-    sung = G.p('M-14,-212 C-14,-252 -8,-292 2,-330 C11,-292 15,-252 14,-212 C8,-204 -8,-204 -14,-212Z', '#23262E') + G.n_('M-8,-236 Q1,-231 9,-239 M-6,-262 Q2,-258 8,-265 M-3,-288 Q2,-285 6,-290', 2.6, '#5A6070')
+    sung = G.p('M-14,-212 C-14,-244 -8,-276 2,-306 C11,-276 15,-244 14,-212 C8,-204 -8,-204 -14,-212Z', '#23262E') + G.n_('M-8,-233 Q1,-228 9,-236 M-6,-255 Q2,-251 8,-258 M-2,-276 Q2,-273 6,-278', 2.6, '#5A6070')
     return d.T(tren_dau(s, sung), 1.08)
 
 
 # ---------- Ám thú vương ----------
 def am_vuong():
     """1619:81, 1664:11, 1676:55 kim sắc cự lang, lông vàng, cả người kim quang chói mắt, hai mắt đen như mực. Lớn hơn ám thú thường."""
-    than, toi, yem = '#F0B92C', '#B47A1A', '#FFEDB0'
+    than, toi, yem = '#DE8F36', '#9A581C', '#FBE2B4'      # vàng cam, vàng bò (user 2026-12-25)
     s = soi_nen(than, toi, yem, '#1B1D22', '#4A3312', .01)
     s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
     s = d.T(d.lang(s, than, yem), 1.08)
