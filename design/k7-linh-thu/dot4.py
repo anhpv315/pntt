@@ -1,6 +1,8 @@
 """Đợt 4 linh thú (B9) theo ke-hoach-dot4.md. Số trong docstring là seq chương gốc (file data/chapters/NNNN.txt); "tự chọn" là chi tiết truyện không tả.
   python3 -B dot4.py [lô...]                     -> dot4-<lô>.png
   python3 -B dot4.py soi <thư mục> <lô> [số...]  -> chụp riêng từng con gấp đôi"""
+import math
+import random
 import re
 import sys
 
@@ -38,6 +40,44 @@ def thuon_d(goc, doan, day, ngon=.12):
         tren.append((x + (yb - ya) / L * r, y - (xb - xa) / L * r))
         duoi.append((x - (yb - ya) / L * r, y + (xb - xa) / L * r))
     return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z'
+
+
+def thuon_pts(pts, day, ngon=.25):
+    """d của dải thuôn dần chạy theo đường gấp khúc pts (nhiều điểm dày, nên mượt); day: bề ngang ở gốc."""
+    n = len(pts) - 1
+    tren, duoi = [], []
+    for i, (x, y) in enumerate(pts):
+        (xa, ya), (xb, yb) = pts[max(i - 1, 0)], pts[min(i + 1, n)]
+        L = ((xb - xa) ** 2 + (yb - ya) ** 2) ** .5 or 1
+        r = day / 2 * (1 - (1 - ngon) * i / n)
+        tren.append((x + (yb - ya) / L * r, y - (xb - xa) / L * r))
+        duoi.append((x - (yb - ya) / L * r, y + (xb - xa) / L * r))
+    return 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in tren + duoi[::-1]) + 'Z'
+
+
+def sosi(x0, y0, L, a0, dau, rng, uon=26, bien=11):
+    """Một sợi đuôi cong vặn tự nhiên: hướng a0 (độ, -90 là thẳng lên), dài L, dau = -1 chếch/cuộn sang trái, +1 sang phải. Hướng đổi theo sóng sin ngẫu nhiên (biên độ bien, tần số và pha random) cộng đà chếch dần uon độ; ba mươi phần trăm cuối cuộn xoắn ốc thu dần. Trả về d."""
+    f1, f2 = rng.uniform(.7, 1.4), rng.uniform(1.6, 2.6)
+    p1, p2 = rng.uniform(0, 6.28), rng.uniform(0, 6.28)
+    b1, b2 = bien * rng.uniform(.7, 1.1), bien * rng.uniform(.25, .5)
+    n, m = 46, 26
+    pts, x, y = [(x0, y0)], x0, y0
+    ds = L / n
+    for k in range(1, n + 1):
+        t = k / n
+        a = a0 + dau * uon * t * t + b1 * math.sin(6.283 * f1 * t + p1) * min(1, t * 3) + b2 * math.sin(6.283 * f2 * t + p2) * min(1, t * 3)
+        x += ds * math.cos(math.radians(a))
+        y += ds * math.sin(math.radians(a))
+        pts.append((x, y))
+    w = [.6 + .8 * k / m for k in range(m)]
+    tong = sum(w)
+    quay = rng.uniform(290, 340)
+    for k in range(m):
+        a += dau * quay * w[k] / tong
+        x += (L / 100) * 1.9 * (1 - .72 * k / m) * math.cos(math.radians(a))
+        y += (L / 100) * 1.9 * (1 - .72 * k / m) * math.sin(math.radians(a))
+        pts.append((x, y))
+    return thuon_pts(pts, 7.4, .3)
 
 
 def lien_khoi(ds, mau, net, vien='#17191F'):
@@ -312,27 +352,15 @@ def di_thu_dau_ca():
     khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 175.6,-103 176.4,-105 '
             'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
     soi = []
-    huong = lambda g: (math.cos(math.radians(g)), math.sin(math.radians(g)))
-    def soi_(x0, g0, L, uon, y0=-104):
-        """Một sợi: gốc (x0, -104), hướng lúc tách g0, dài L, uon: độ chếch hướng chạy chính so với gần thẳng đứng."""
-        g1 = -84 + (g0 + 84) * uon
-        (ax, ay), (bx, by) = huong(g0), huong(g1)
-        P1 = (x0 + .22 * L * ax, y0 + .22 * L * ay)
-        P2 = (P1[0] + .45 * L * bx, P1[1] + .45 * L * by)
-        P3 = (P2[0] + .3 * L * math.cos(math.radians(g1 - 28)), P2[1] + .3 * L * math.sin(math.radians(g1 - 28)))
-        c = L / 120      # cỡ ngọn cuộn theo độ dài sợi
-        cuon = [(P3[0] - 10 * c, P3[1] - 8 * c, P3[0] - 20 * c, P3[1] + 2 * c, P3[0] - 14 * c, P3[1] + 10 * c), (P3[0] - 9 * c, P3[1] + 15 * c, P3[0] - 4 * c, P3[1] + 9 * c, P3[0] - 7 * c, P3[1] + 5 * c)]
-        return thuon_d((x0, y0), [(x0 + .12 * L * ax, y0 + .12 * L * ay, P1[0] - .1 * L * bx, P1[1] - .1 * L * by, *P1),
-                                  (P1[0] + .2 * L * bx, P1[1] + .2 * L * by, P2[0] - .15 * L * bx, P2[1] - .15 * L * by, *P2),
-                                  (P2[0] + .15 * L * bx, P2[1] + .15 * L * by, P3[0] + 6, P3[1] + 10, *P3)] + cuon, 7.4, .25)
-    # sáu sợi sau chung gốc với ba sợi trước, xòe nhẹ hai bên, vẽ trước nên ba sợi trước đè lên (user 2026-12-26)
-    guong = lambda d: re.sub(r'(-?\d+\.\d)( -?\d+\.\d)', lambda m: f'{372 - float(m[1]):.1f}{m[2]}', d)      # lật qua trục đuôi x = 186
-    for x0, g0, L in ((182, -111, 84), (184, -104, 98), (186, -98, 110)):      # ba sợi trái xòe ra, ba sợi phải là bản lật; ngọn cuộn ra ngoài
-        d_ = soi_(x0, g0, L, .7)
-        soi += [d_, guong(d_)]
-    truoc = [soi_(180.2 + i * 4.85, -91 + i * 6, L, .3, -98) for i, L in enumerate((60, 72, 84))]      # ba sợi trước: sát nhau, chùm hẹp bằng bề ngang đuôi; sợi phải dài nhất để ngọn cuộn sang trái không đè sợi bên
+    rng = random.Random(20261226)      # ngẫu nhiên nhưng cố định, để vẽ lại ra đúng hình cũ
+    # sáu sợi sau: gốc gọn, chếch dần ra hai bên theo đà cong, dài hơn ba sợi trước một chút để lộ ra (user 2026-12-26)
+    for x0, a0, L, dau in ((182, -100, 104, -1), (184, -95, 124, -1), (186, -92, 112, -1), (186, -88, 110, 1), (188, -85, 126, 1), (190, -80, 100, 1)):
+        soi.append(sosi(x0, -104, L, a0, dau, rng, 34, 7))
+    # ba sợi trước: gốc giữ nguyên, sát nhau, cùng cuộn sang trái; độ dài lệch nhau
+    truoc = [sosi(180.2 + i * 4.85, -98, L, -91 + i * 6, -1, rng, 16, 5) for i, L in enumerate((78, 96, 86))]
     bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
-    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + bung + '<clipPath id="dtc-truoc"><path d="M-400 -105L400 -105V-600H-400Z"/></clipPath><g clip-path="url(#dtc-truoc)">' + lien_khoi(truoc, '#F0BE3A', 3) + '</g></g>'
+    mieng = f'<clipPath id="dtc-mieng"><rect x="150" y="-107" width="80" height="22"/></clipPath><g clip-path="url(#dtc-mieng)"><path d="{khuc}" fill="#F0BE3A"/></g>'      # che gốc ba sợi trước bằng chính hình khúc đuôi (nét kết thúc, không cắt clip)
+    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + lien_khoi(truoc, '#F0BE3A', 3) + mieng + bung + '</g>'
     s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
     duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
