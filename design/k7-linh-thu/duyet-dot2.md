@@ -246,7 +246,7 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · băng
 - **Bối cảnh:** Nhân giới, seq 465, 470, linh thú của Phong Bà Tử, Vạn Thiên Minh dùng
 - **Truyện tả:** Tiểu giao màu trắng lớn chừng mấy trượng, phun bạch quang hàn khí
-- **Vẽ và lý do:** Giao trắng, vảy lam nhạt, mắt lam băng. Theo góp ý user: luồng hàn khí phà ra trước miệng, có vài tinh thể băng (`han_khi()`)
+- **Vẽ và lý do:** Giao trắng, vảy lam nhạt, mắt lam băng. Theo góp ý user: luồng hàn khí trắng sương, mờ, phà ra trước miệng, có ba tinh thể băng nhỏ (`han_khi()`); không dùng xanh nước biển
 - **Cần soi:** Màu mắt tự chọn
 - **Duyệt:** User góp ý 2026-12-25: thêm hơi băng trước miệng; đã sửa, chờ xem lại
 
