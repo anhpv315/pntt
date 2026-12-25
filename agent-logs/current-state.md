@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: lọc đợt 4 (G-143) trước khi vẽ
 state: IN_PROGRESS
-stopped_at: Lọc đợt 4: xong gói 01-09, đang chạy 10-17
+stopped_at: Lọc đợt 4: xong 17/25 gói, đang chạy 18-25
 next: Chạy nốt gói chưa có kq-NN.json theo loc4/prompt.md, rồi loc4_goi.py --gop, trình user danh sách ẩn
 blocker: -
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
