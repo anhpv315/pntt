@@ -780,7 +780,8 @@ def vuot_giao(s, f, truoc=30, sau=48, k=1):
         chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C{dui} {ong_}C{sau_goi}-10 24 14 12C24-2 12-26-4-24Z"', m[1])
         chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26{noi}"', chan_)
         assert n2 == n3 == 1
-        return dat(-101, 34, k, duoi, goc) + got + chan_ + thit + dat(-101, 34, k, tren, goc)
+        yy = 29 if la_sau else 34      # chân sau: móng lui lên, mép dưới móng dưới cùng liền với lòng bàn chân (user 2026-12-25)
+        return dat(-101, yy, k, duoi, goc) + got + chan_ + thit + dat(-101, yy, k, tren, goc)
     s, n = re.subn(ba, thay, s)
     assert n == 4
     return s
