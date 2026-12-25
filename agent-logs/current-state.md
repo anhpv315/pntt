@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Linh thú: sửa trùng vương, Kim Đồng, rồng
+task: Linh thú: lọc đợt 4 (G-143) trước khi vẽ
 state: PAUSED
-stopped_at: Đã cân cỡ hình linh thú trong ô (CO_WEB) và ẩn 7 động vật thường; tại máy, chưa deploy
-next: User xem so-co-web.png rồi deploy; lọc hình thái phép đợt 4 (G-143); màu Mặc Giao (G-129)
-blocker: Chờ user: git push; màu Mặc Giao (G-129); cách vẽ đợt 4
+stopped_at: Đã deploy Mặc Giao thân trắng, cỡ hình mới, ẩn 7 động vật thường (DB máy chủ + curate hidden)
+next: Lọc đợt 4: đọc chương gốc, loại hình thái phép, biến thân, pháp khí khỏi loc-dot4.md (G-143)
+blocker: -
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-25 — Mặc Giao thân trắng và deploy (phương án A)
+- dot2.mac_giao_trang() theo chương 203; x00014.svg; G-129 đóng sau deploy
+- Máy Mac: DB cũ để ở data/pntt.db.mac-1223; DB máy chủ trước khi sửa: data/pntt.db.server-1225; áp curate hidden (150 -> 157), 5 lệnh curate khác không đổi
+- Deploy từ Mac cần PNTT_KEY=~/.ssh/thuyengiay_ed25519, shim sha256sum (shasum -a 256) và google-chrome cho xuat_linh_thu.py (G-144)
 
 ### 🚧 2026-12-25 — Xếp lại mục linh thú theo luật mới của user
 - Đã ẩn thêm 45 mục khỏi danh sách linh thú trong DB tại máy (23 nhân vật đã có hình, 14 hình thái phép, 8 tên chung); còn hiện 1.138 mục. DB trên máy chủ chưa đổi

@@ -2,8 +2,7 @@
 
 ## Đang mở
 
-- **G-144** 🔴 🔓 Máy Mac (Anhs-MacBook-Pro) lệch môi trường: `data/pntt.db` cũ (2026-12-23, chưa áp curate.json: x00114 còn tên "Bọ ngựa", chưa ẩn 7 động vật thường và 45 mục), không có lệnh `google-chrome`; `.venv` thiếu Pillow (đã cài 2026-12-25). `deploy/deploy.sh` không có `--no-db` sẽ chép DB cũ này đè lên máy chủ. `tools/xuat_linh_thu.py` dừng ở bước kiểm DB; x00014 xuất riêng bằng script tạm.
-- **G-129** 🟠 🟡 Màu Mặc Giao: user chốt theo truyện (read_order 203: thân trắng như tuyết không vảy, một sừng đen). Hàm `dot2.mac_giao_trang()`, đã xuất web/static/linhthu/x00014.svg 2026-12-25; chờ deploy.
+- **G-144** 🟠 🔓 Máy Mac (Anhs-MacBook-Pro) thiếu môi trường: không có `sha256sum`, `google-chrome` (cần shim trong PATH), key SSH là `~/.ssh/thuyengiay_ed25519` (đặt `PNTT_KEY`). DB đã thay bằng bản máy chủ 2026-12-25 + curate hidden; luôn kiểm `data/pntt.db` mới nhất trước khi deploy vì `deploy.sh` chép đè DB khác máy chủ. Đề xuất: thêm shim/tự dò vào `deploy.sh`, `xuat_linh_thu.py`.
 - **G-130** ⚪ 🔓 `transforms` của Lục Dực Sương Công (x00004) ghi "sáu cánh" ở mốc 1157; chương gốc 1157-1158 mới bốn cánh, sáu cánh từ 1230-1231. Mốc hình đã đặt đúng 1230, dữ liệu dòng đời chưa sửa.
 - **G-131** ⚪ 🔓 Toan Lang Thú (x00148) trong DB không có mô tả ngoại hình; chương gốc 1208 tả rõ: cự lang màu xanh, sừng dài đen nhánh, giáp dày từ eo lưng đến tứ chi. Hình đã vẽ theo truyện, dữ liệu chưa bổ sung.
 
@@ -195,6 +194,7 @@
 
 ## Đã đóng
 
+- **G-129** ✅ Mặc Giao thân trắng không vảy, sừng đen theo chương 203 (`dot2.mac_giao_trang()`), đã deploy 2026-12-25.
 - **G-142** ✅ x00114 Kim Bối Yêu Lang lộ tên, cái chết sớm 4 chương (hiện từ 336, tên và cái chết ở 340): user chấp nhận, không sửa (2026-12-25).
 - **G-141** ✅ Mốc hiện hình 83 hình đợt 2, 3, bù lấy theo docstring: user chấp nhận, không đối chiếu lại (2026-12-25).
 - **G-139** ✅ Khôi lỗi thú x00012 đã dùng hình gộp `khoi_loi_thu_gop()` qua `DOT_SAU` (`khôi lỗi thú (đại diện)`), x00012.svg đã có; kiểm 2026-12-25.
