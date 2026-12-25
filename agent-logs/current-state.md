@@ -6,14 +6,14 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Đã sửa Toan Lang Thú (giáp kín), Ám thú vương (vàng bò), Mặc kỳ lân (mắt hổ phách), chờ user xem lại; web vẫn dùng bản cũ
+stopped_at: Đã sửa Minh Lôi Thú (hai tia sét nhỏ mỗi chân), Toan Lang, Ám thú vương, Mặc kỳ lân; chờ user xem lại; web vẫn dùng bản cũ
 next: Sửa theo góp ý; duyệt xong thì thay hàm trong tools/xuat_linh_thu.py rồi xuất web
-blocker: Chờ user: duyệt 5 con, chọn sét A/B (G-136); sửa DB x00114, x00186 (G-138)
+blocker: Chờ user: duyệt 5 con, màu hoa văn Báo Lân Thú; sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-25 — Vẽ lại 5 con linh thú đợt 1
-- design/k7-linh-thu/dot1_lai.py -> dot1-lai.png, set-minh-loi.png; bảng duyệt: duyet-dot1-lai.md
+- design/k7-linh-thu/dot1_lai.py -> dot1-lai.png; bảng duyệt: duyet-dot1-lai.md
 - Bản cũ trong dot1.py, bao_lan_b.py giữ nguyên cho tới khi user duyệt
 - Câu hỏi: hoa văn Báo Lân Thú giữ nâu nhạt (user chốt 24/12) hay đen tuyền theo truyện 1690
 

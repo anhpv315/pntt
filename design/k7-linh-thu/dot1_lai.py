@@ -1,6 +1,6 @@
 """Vẽ lại 5 con đợt 1 theo mẫu user đã chốt ở đợt 2 (G-135): lang() cho Minh Lôi Thú, Toan Lang Thú, Ám thú vương; lan() cho Mặc kỳ lân, Báo Lân Thú.
 Số trong docstring là seq chương gốc. Bản cũ vẫn ở dot1.py, bao_lan_b.py cho tới khi user duyệt.
-  python3 -B dot1_lai.py                 -> dot1-lai.svg/png (5 con) + set-minh-loi.svg/png (2 phương án sét)
+  python3 -B dot1_lai.py                 -> dot1-lai.svg/png (5 con)
   python3 -B dot1_lai.py soi <thư mục>   -> chụp riêng từng con gấp đôi"""
 import math
 import re
@@ -34,43 +34,24 @@ def tren_dau(s, x):
 SET, SET_VIEN = '#F6F9FF', '#4F74C8'
 
 
-def tia(diem, w=6, vien=2.4):
-    """Một tia hồ quang bạc thon nhọn hai đầu."""
-    tr, ph, n = [], [], len(diem) - 1
-    for i, (x, y) in enumerate(diem):
-        (x0, y0), (x1, y1) = diem[max(i - 1, 0)], diem[min(i + 1, n)]
-        dai = math.hypot(x1 - x0, y1 - y0)
-        r = 0 if i in (0, n) else w / 2
-        nx, ny = -(y1 - y0) / dai * r, (x1 - x0) / dai * r
-        tr.append(f'{x + nx:.1f},{y + ny:.1f}')
-        ph.append(f'{x - nx:.1f},{y - ny:.1f}')
-    v = 'M' + ' L'.join(tr + ph[-2:0:-1]) + 'Z'
-    return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="{vien * 2}" stroke-linejoin="round" paint-order="stroke"/>'
+def tia_nho(x, y, goc, k=1, g=1):
+    """Tia sét nhỏ: gốc (x,y) đè nhẹ lên chân, tỏa ra theo góc goc (0 = sang phải, dương = hất lên)."""
+    c, n = math.cos(math.radians(goc)), math.sin(math.radians(goc))
+    q = [(0, 1), (20, -6.5), (19, -1.5), (38, -2), (16, 7), (17, 2)]      # một khối liền, nhọn hai đầu, gấp khúc ở giữa
+    v = 'M' + ' L'.join(f'{x + (a * c + b * g * n) * k:.1f},{y + (b * g * c - a * n) * k:.1f}' for a, b in q) + 'Z'
+    return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="2.6" stroke-linejoin="round"/>'
 
 
-# chân: (tâm x, đáy y, nửa bề ngang)
-CHAN = ((-42.5, 0, 26), (42.5, 0, 26), (132, -18, 23))
-TIA_XA = [(76, -50), (90, -42), (93, -50), (104, -43), (107, -50), (122, -42)]      # chân sau phía xa: một sợi ngắn, chân gần che đầu phải
+# mỗi chân hai tia (user 2026-12-25): so le cao thấp để hai chân cạnh nhau không chạm tia. (x gốc, y gốc, góc, cỡ, chiều gấp)
+TIA_TRUOC = ((-59, -36, 146, 1, -1), (-26, -13, 24, .85, 1),
+             (25, -36, 152, .75, -1), (58, -12, 10, .85, 1),
+             (146, -50, 38, 1, 1), (142, -29, 6, .85, -1))
+TIA_XA = ((101, -45, 160, .75, -1), (100, -33, 190, .7, 1))
 
 
-def set_a(x, y, w, i):
-    """A: một vòng hồ quang quấn chéo quanh chân, hai đầu vòng ra sau; thêm một sợi mảnh ngắn. Mỗi chân nghiêng một kiểu."""
-    g = 1 if i % 2 else -1
-    cao = (0, 5, 2)[i % 3]
-    q = [(x - g * (w + 10), y - 19 - cao), (x - g * (w - 5), y - 14 - cao), (x - g * (w - 14), y - 24 - cao), (x + g * 3, y - 19 - cao), (x + g * 7, y - 31 - cao), (x + g * (w - 6), y - 28 - cao), (x + g * (w + 11), y - 43 - cao)]
-    m = [(x + g * (w + 6), y - 11 - cao), (x + g * (w - 7), y - 14 - cao), (x + g * (w - 10), y - 9 - cao), (x + g * 2, y - 8 - cao)]
-    return tia(q, 5.6, 2) + tia(m, 3, 1.6)
-
-
-def set_b(x, y, w, i):
-    """B: một tia sét leo dọc chân, từ bàn chân lên."""
-    g = 1 if i % 2 else -1
-    q = [(x + g * 15, y - 5), (x - g * 7, y - 20), (x + g * 6, y - 23), (x - g * 12, y - 40), (x + g * 1, y - 42), (x - g * 6, y - 60)]
-    return tia(q, 7, 2)
-
-
-def minh_loi(kieu='A'):
-    """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh."""
+def minh_loi():
+    """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh.
+    User 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, đè nhẹ lên chân cũng được."""
     than, toi, yem = '#6C7894', '#47506A', '#C9D1E0'
     s = soi_nen(than, toi, yem, '#F5C22F')
     s = s.replace(G.duong(s, THAN), THAN_THO)      # tứ chi thô to
@@ -81,10 +62,9 @@ def minh_loi(kieu='A'):
             q = f'M{x - 11},{y} C{x - 11},{y + 14} {x + 11},{y + 14} {x + 11},{y}'
             mang += G.p(q + f' L{x + 11},{y - 16} L{x - 11},{y - 16}Z', toi, 0)
             v += q + ' '
-    s = G.sau(s, THAN, G.cat(f'vay-minhloi{kieu}', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
-    ve = {'A': set_a, 'B': set_b}[kieu]
-    tren = ''.join(ve(*c, i) for i, c in enumerate(CHAN))
-    s = G.truoc(s, '<path d="' + THAN, tia(TIA_XA, 4.6, 2))      # sau thân, trước chân xa
+    s = G.sau(s, THAN, G.cat('vay-minhloi', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
+    tren = ''.join(tia_nho(*q) for q in TIA_TRUOC)
+    tren = ''.join(tia_nho(*q) for q in TIA_XA) + tren
     s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
     s = G.truoc(s, d.DAU01, tren)
     s = d.lang(s, than, yem)
@@ -191,11 +171,9 @@ def bao_lan():
 
 
 DS = [('Minh Lôi Thú', minh_loi), ('Toan Lang Thú', toan_lang), ('Ám thú vương', am_vuong), ('Mặc kỳ lân', mac_lan), ('Báo Lân Thú', bao_lan)]
-SET_DS = [(f'{k}. {n}', lambda k=k: minh_loi(k)) for k, n in (('A', 'Vòng quấn quanh chân'), ('B', 'Tia leo dọc chân'))]
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['soi']:
-        G.soi(sys.argv[2], DS + SET_DS[1:])
+        G.soi(sys.argv[2], DS)
         sys.exit()
     G.bang(d.t.D, 'dot1-lai', DS, 3)
-    G.bang(d.t.D, 'set-minh-loi', SET_DS, 3)
