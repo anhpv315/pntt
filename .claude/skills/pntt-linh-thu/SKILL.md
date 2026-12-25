@@ -40,6 +40,8 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 
 **Sét quấn chân** (user chốt cho Minh Lôi Thú 2026-12-25, kiểu 7; user nói rõ KHÔNG dùng chung cho mọi con hệ lôi): `set_nhanh()` và `SET_CHAN` trong `dot1_lai.py`. Một tia lớn quấn chéo quanh chân, đầu tia thò ra hai bên, rẽ 1–2 nhánh nhỏ liền khối, thêm một sợi mảnh sát bàn chân. Ruột trắng bạc, viền xanh. Đặt thấp, mỗi chân một dáng, chân khuất không có sét. User đã bỏ các kiểu tia nhỏ rời quanh chân (vụn khi thu nhỏ).
 
+**Dáng tia chớp** (bài học Lôi Bằng 2026-12-25): cạnh thẳng, góc gắt không bo tròn (miter), bề dày đều, chỉ nhọn ở hai đầu mút, có đoạn gập ngược ngắn kiểu chữ Z. User đã chê: nhánh đối nhau (chữ thập), nhánh dài bằng thân (binh khí), thân phình có nhánh cong (củ sâm), tia đâm vào thân con vật. Hàm thử: `thu_loi_bang.py`.
+
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
 
 ### Cổ thú: hoa văn cổ để nhận diện (user, 2026-12-25)
