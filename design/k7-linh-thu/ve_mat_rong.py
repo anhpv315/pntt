@@ -1,4 +1,4 @@
-"""Ba phương án viền mặt cho khung 11 (rồng), thử trên Giao Long trắng. User chốt phương án 3 ngày 2026-12-25 (dùng trong dot2.rong()). Chỉ thay viền mặt; sừng, bờm, ngọc trán, mắt, mày, mũi, miệng, nanh, râu giữ nguyên.
+"""Ba phương án viền mặt cho khung 11 (rồng), thử trên rồng trắng. User chốt phương án 3 ngày 2026-12-25 (dùng trong dot2.rong()). Chỉ thay viền mặt; sừng, bờm, ngọc trán, mắt, mày, mũi, miệng, nanh, râu giữ nguyên.
 Chạy: python3 -B ve_mat_rong.py -> mat-rong.svg / .png"""
 import pathlib
 import sys
@@ -24,8 +24,12 @@ MAT = {
 }
 
 
+# Bảng màu trắng bạc lúc user duyệt mẫu (khi đó còn là Giao Long trắng; con đó nay vẽ dáng giao)
+TRANG = {'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0'}
+
+
 def con(d):
-    s = D.giao_long_trang()
+    s = D.T(D.rong(TRANG))
     assert s.count(D.MAT_RONG) == 1
     return s.replace(D.MAT_RONG, d)
 

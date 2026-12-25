@@ -682,11 +682,11 @@ def giao_(vay, **mau):
     return giao(**mau).replace('#6A768E', vay)
 
 
-def aura_khoi(s, cum, dai, mau='#C22638'):
+def aura_khoi(s, cum, dai, mau='#C22638', dam=1):
     """Aura khói mờ ôm dáng, mép nhòe (khói nên được làm mờ, khác lửa): bóng phồng, cụm khói dính vào mép thân, dải khói uốn chữ S thuôn dần lên trên. cum = (x, y, bán kính); dai = (x, y, cỡ, góc), x < 0 thì lật."""
     dk = 'M-24,16 C-34,-14 6,-24 -8,-54 C-15,-72 -4,-90 12,-104 C6,-84 20,-74 19,-52 C18,-26 8,-16 26,16Z'
     kq = ''
-    for phong, k, mo, nhoe in ((30, 1, .2, 8), (12, .72, .2, 6)):
+    for phong, k, mo, nhoe in ((30, 1, .2 * dam, 8), (12, .72, .2 * dam, 6)):
         l = ''.join(G.e(x, y, r * k, r * k, mau, 0) for x, y, r in cum)
         l += ''.join(G.dat(x, y, c * k, p(dk, mau, 0) if x >= 0 else G.lat(p(dk, mau, 0)), g) for x, y, c, g in dai)
         kq += (f'<filter id="nhoe{phong}" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="{nhoe}"/></filter><g opacity="{mo}" filter="url(#nhoe{phong})">{quang(s, mau, ((phong, 1),))}<g>{l}</g></g>'
@@ -866,9 +866,28 @@ def rong(mau, mong='#93A1B5', may=False):
     return G.to(s, mau)
 
 
+def cuon_ba():
+    """Dáng giao cuộn chung (khung 10) thêm khoanh thứ ba ở dưới cho con giao thân rất dài; chạy trong D1.nhuom như t.giao_cuon."""
+    b = t.But('d', '#17191F', t.NET)
+    duoi = t.cong([(80, -36, 27), (150, -34, 25), (202, -56, 19), (216, -104, 11), (198, -150, 1)])
+    s = t.gai(b, duoi[:-12], 1, .5) + t.than_giao(b, duoi)
+    vay = lambda y, X: ''.join(b.n_(f'M{x - 8} {y}Q{x} {y + 9} {x + 8} {y}', 2.8, '#6A768E') for x in X)
+    tren = t.giao_cuon()
+    tren = tren[len(t.bong(150)):]                                              # bỏ bóng, bóng vẽ lại theo khoanh dưới
+    cu = t.cong([(60, -28, 27), (124, -26, 24), (172, -52, 18), (184, -102, 10), (166, -144, 1)])
+    bo = t.gai(b, cu[:-12], 1, .5) + t.than_giao(b, cu)
+    assert tren.startswith(bo)                                                  # bỏ đuôi cũ, đuôi mọc từ khoanh dưới
+    s += t.dat(0, -60, 1, tren[len(bo):])
+    s += b.p('M-150-84C-76-60 76-60 150-84C196-82 202-16 154-6C76 9-76 9-154-6C-202-16-196-82-150-84Z', t.MUC) + vay(-46, range(-153, 160, 34)) + vay(-25, range(-136, 140, 34))
+    return t.bong(184) + s
+
+
 def giao_long_trang():
-    """2242:105: giao long màu trắng dài đến mấy chục trượng. Hình mẫu rồng, bỏ mây; bờm, bụng cùng tông trắng bạc."""
-    return T(rong({'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0'}))
+    """2242:105: giao long màu trắng dài đến mấy chục trượng; đánh nhau trong đám khí trắng xóa. User 2026-12-25: dùng dáng giao chung, không dùng dáng rồng. Thân ba khoanh cho dài, khí trắng mờ ôm quanh; sừng, mắt tự chọn; không vẽ vết thương."""
+    s = D1.nhuom(cuon_ba, MUC='#FAFBFD', MUC2='#CDD4DE', MUC3='#A7B1BF', BUNG='#E6EBF2', VAN='#B4BECC', BOM='#CDD4DE', LUC='#F2B93A').replace('#6A768E', '#BCC6D3').replace('#666D7E', '#BAC6D6').replace('#A6ABBE', '#8390A5')
+    cum = ((-104, -250, 28), (106, -250, 28), (-70, -180, 26), (-118, -160, 28), (-158, -112, 28), (-190, -50, 28), (104, -178, 28), (142, -138, 26), (176, -96, 26), (222, -70, 26), (212, -30, 26))
+    dai = ((-54, -352, .9, -8), (56, -350, .8, 10), (-104, -306, .8, -18), (108, -306, .7, 20), (-120, -168, 1, -10), (-172, -104, .95, -22), (120, -168, .95, 8), (222, -120, .8, 12))
+    return G.dat(-10, 0, .83, aura_khoi(s, cum, dai, '#FFFFFF', 1.9) + s)
 
 
 # Khung 12 rùa: mai 'M-112,-50' đỉnh y -200; vân mai 'M-30,-180' và 'M48,-146'; viền mai 'M-112,-62'; đầu trong nhóm translate(0,-78) scale(1.36), đỉnh đầu y -141.
@@ -1400,7 +1419,7 @@ LO = {'5': [('thi lang', thi_lang), ('khôi lỗi cự viên', khoi_loi_vien), (
 
 # Cỡ: con truyện tả to hơn bình thường thì tăng nhẹ (user chốt 2026-12-25); 1.08 = to, 1.13 = khổng lồ (trăm trượng, mang thành...)
 TO = {**dict.fromkeys(('Hỏa Lân thú', 'cự lang', 'ám thú', 'Hàn Thủy Tê', 'mộc viên thú', 'Song thủ vụ', 'viên thứu', 'Song đầu ưng', 'Bọ ngựa', 'cự quy Linh giới', 'cự linh hoa'), 1.08),
-      **dict.fromkeys(('Từ Quang Thú', 'quái điểu hai đầu', 'Tham Linh', 'Thạch Nguyên Quy', 'Huyền Vũ', 'cự giải'), 1.13), 'Cự Tích Dịch': 1.16, **dict.fromkeys(('thi lang', 'Thiên Quỷ', 'Cự thử'), 1.06), 'Thượng Cổ Cự Nhân': 1.13, 'Giao Long trắng': 1.28, 'Ngân giáp giác mãng': 1.03}
+      **dict.fromkeys(('Từ Quang Thú', 'quái điểu hai đầu', 'Tham Linh', 'Thạch Nguyên Quy', 'Huyền Vũ', 'cự giải'), 1.13), 'Cự Tích Dịch': 1.16, **dict.fromkeys(('thi lang', 'Thiên Quỷ', 'Cự thử'), 1.06), 'Thượng Cổ Cự Nhân': 1.13, 'Ngân giáp giác mãng': 1.03}
 
 
 def phong(f, k):
