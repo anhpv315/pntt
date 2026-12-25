@@ -327,9 +327,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · hỏa (Thiên Lân Yêu Hỏa)
 - **Bối cảnh:** Trụy Ma Cốc, seq 784 (ch.706), sống vạn năm
 - **Truyện tả:** Như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; khi hít thở trên thân hiện đám mây màu hồng
-- **Vẽ và lý do:** Cóc đỏ, mắt xanh lục, mây hồng hai bên thân; hoa văn cổ vàng ở bốn chân và một cặp dáng ria mép ngay dưới lỗ mũi (dấu cổ thú, `hoa_van_co.py`), thay đốm vàng của khung. Bản cũ sai: mắt vàng, lửa trên lưng
+- **Vẽ và lý do:** Cóc đỏ, mắt xanh lục, mây hồng hai bên thân; hoa văn cổ vàng nhỏ ở bốn chân, nghiêng xuôi theo chiều chân; một cặp dáng ria mép, đầu cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên (dấu cổ thú, `hoa_van_co.py`), thay đốm vàng của khung. Bản cũ sai: mắt vàng, lửa trên lưng
 - **Cần soi:** Mây hồng giữ hay bỏ
-- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: mọi con là "cổ thú" phải có hoa văn cổ để nhận diện, theo ba ảnh mẫu; rồi: thêm hoa văn ở bốn chân, chỗ lỗ mũi vẽ gần giống ria mép, còn lại bỏ; rồi: cuộn vào hai lỗ mũi, đuôi vuốt sang hai bên, hoa văn chân bé lại và nghiêng xuôi theo chân; đã sửa, chờ xem lại
 
 ## Lô 2-4: Giáp xác, trùng, hoa, cá (11 con)
 
