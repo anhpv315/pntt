@@ -6,9 +6,9 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Minh Lôi Thú đã chốt (sét kiểu 7); còn chờ user duyệt Toan Lang, Ám thú vương, Mặc kỳ lân, Báo Lân; web vẫn dùng bản cũ
-next: Sửa theo góp ý; duyệt xong thì thay hàm trong tools/xuat_linh_thu.py rồi xuất web
-blocker: Chờ user: duyệt 4 con còn lại, màu hoa văn Báo Lân Thú; sửa DB x00114, x00186 (G-138)
+stopped_at: 5 con đợt 1 đã duyệt và xuất vào web/static/linhthu tại máy, chưa deploy; Lôi Bằng có 2 bản sét thử (thu-loi-bang.png)
+next: Theo lựa chọn sét Lôi Bằng của user; đặt mốc chương rồi xuất web 64 con đợt 2
+blocker: Chờ user: chọn sét Lôi Bằng (G-136); sửa DB x00114, x00186 (G-138); hình Mặc Giao (G-129)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 

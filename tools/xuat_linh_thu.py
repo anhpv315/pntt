@@ -20,12 +20,13 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'web/static/linhthu'
 sys.path.insert(0, str(ROOT / 'design/k7-linh-thu'))
 import dot1 as d1  # noqa: E402
+import dot1_lai as dl  # noqa: E402
 import linh_thu as lt  # noqa: E402
 
 HINH = {
     'x00001': ('Phệ Kim Trùng', lt.phe_kim_trung, 863),         # con thành thục, vàng kim, lần đầu lộ diện (của người Đột Ngột)
     'x00002': ('Đề Hồn Thú', lt.de_hon, 608),                   # lông đổi từ trắng bạc sang đen
-    'x00003': ('Báo Lân Thú', lt.bao_lan, 1690),                # có sừng bạc
+    'x00003': ('Báo Lân Thú', dl.bao_lan, 1690),                # có sừng bạc
     'x00004': ('Lục Dực Sương Công', lt.suong_cong, 1230),      # đủ sáu cánh; ở 1157 mới có bốn
     'x00006': ('Phệ Linh Hỏa Điểu', lt.hoa_dieu, 1343),
     'x00014': ('Mặc Giao', lt.mac_giao, 203),                   # hoá giao, mọc sừng
@@ -41,8 +42,8 @@ HINH = {
     'x00021': ('Thổ Giáp Long', d1.tho_giap, 898),
     'x00023': ('Chân Long', d1.chan_long, 1315),                # đầu rồng vàng, sừng như cây nhỏ
     'x00025': ('Linh Tê Khổng Tước', d1.linh_te, 972),
-    'x00026': ('Minh Lôi Thú', d1.minh_loi, 1427),
-    'x00027': ('Ám thú vương', d1.am_thu, 1619),
+    'x00026': ('Minh Lôi Thú', dl.minh_loi, 1427),
+    'x00027': ('Ám thú vương', dl.am_vuong, 1619),
     'x00028': ('Bát Túc Ma Tích', d1.bat_tuc, 1986),            # ở 1950 mới chỉ nhắc tên
     'x00030': ('Vân sí điểu', d1.van_si, 40),
     'x00032': ('Anh Lý Thú', d1.anh_ly, 375),
@@ -59,7 +60,7 @@ HINH = {
     'x00063': ('Huyễn Diễm Nga', d1.huyen_diem, 504),
     'x00065': ('Lưu Ly thú', d1.luu_ly, 510),
     'x00073': ('Du Thiên Côn Bằng', d1.du_thien, 1120),
-    'x00078': ('Mặc kỳ lân', d1.mac_ky_lan, 1560),
+    'x00078': ('Mặc kỳ lân', dl.mac_lan, 1560),
     'x00081': ('Kim Tủy Tinh Trùng', d1.tinh_trung, 1341),
     'x00093': ('Tử Văn Phệ Kim Trùng', d1.tu_van, 1801),
     'x00097': ('Hợp Tức thú', d1.hop_tuc, 1846),
@@ -68,7 +69,7 @@ HINH = {
     'x00104': ('Thiên Long', d1.thien_long, 2076),              # hư ảnh; trước đó chỉ nhắc tên
     'x00106': ('Ngụy Phệ Kim Trùng Vương', d1.nguy_vuong, 2140),
     'x00107': ('Xa Khấp Tử', d1.xa_khap, 2209),
-    'x00148': ('Toan Lang Thú', d1.toan_lang, 1209),
+    'x00148': ('Toan Lang Thú', dl.toan_lang, 1209),
     'x00217': ('Tam Thủ Ma Giao', d1.tam_thu, 2041),            # hắc giao ba đầu hiện thân
 }
 CO = 440

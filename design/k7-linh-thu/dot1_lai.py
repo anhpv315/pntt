@@ -54,10 +54,10 @@ def dai_set(diem, w, goc_day=False):
     return 'M' + ' L'.join(a + b[::-1]) + 'Z'
 
 
-def set_nhanh(than_, nhanh, soi, w=6.4):
+def set_nhanh(than_, nhanh, soi, w=6.4, ruot=SET, vien=SET_VIEN):
     """Tia lớn quấn chéo quanh chân có nhánh rẽ, thêm một sợi mảnh. Viền vẽ trước, ruột vẽ sau để nhánh liền khối với tia."""
     v = [dai_set(than_, w)] + [dai_set(q, 4.6, True) for q in nhanh] + [dai_set(soi, 3.2)]
-    return ''.join(f'<path d="{q}" fill="{SET_VIEN}" stroke="{SET_VIEN}" stroke-width="4.4" stroke-linejoin="round"/>' for q in v) + ''.join(f'<path d="{q}" fill="{SET}"/>' for q in v)
+    return ''.join(f'<path d="{q}" fill="{vien}" stroke="{vien}" stroke-width="4.4" stroke-linejoin="round"/>' for q in v) + ''.join(f'<path d="{q}" fill="{ruot}"/>' for q in v)
 
 
 # user 2026-12-25: kiểu 1 (quấn chéo), tia lớn rẽ nhánh một chút; mỗi chân một dáng; chân khuất không có sét

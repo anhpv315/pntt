@@ -11,7 +11,7 @@ Mọi file ở `design/k7-linh-thu/`:
 - `mau-user/khung-roi/NN-*.svg`: 21 khung user vẽ/duyệt; `khung.py`: bảng 25 khung (09 rắn, 10 giao cuộn, 24 tằm, 25 cá vẽ bằng mã: `K.ran(M(...))`, `t.giao_cuon` + `dot1.nhuom`, `K.tam`, `K.ca`).
 - `ghep.py`: công cụ ghép: `doc` (lấy khung), `to` (đổi màu fill + stroke), `bo` (bỏ bộ phận theo mốc d), `sau`/`truoc` (chèn quanh một phần tử), `duong` (lấy d để cắt), `cat` (hoa văn cắt theo đường bao), `lua`, `bang` (bảng PNG), `soi` (chụp riêng từng con gấp đôi).
 - `dot1.py` (đợt 1, khung cũ), `dot2.py` (đợt 2, 3); `ra-soat-dot2.md`: phiếu và lỗi đã gặp.
-- Web: `tools/xuat_linh_thu.py` (bảng `HINH`, cần mốc hiện hình chống lộ truyện; cần Pillow, máy hiện chưa có).
+- Web: `tools/xuat_linh_thu.py` (bảng `HINH`, cần mốc hiện hình chống lộ truyện).
 
 ## Bài học (2026-12-25, user chê "làm rất ẩu")
 Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai đặt rời sau lưng, lửa/bọt/cánh/mắt bay lơ lửng, vũ khí đứng cạnh tay, đầu hổ mình ưng vẽ thành mèo dán cánh, mô tả chương gốc không đọc (mộc viên thú lông trắng cầm gậy vàng mà vẽ nâu cắm lá). Mọi bước dưới đây để tránh lặp lại.
@@ -38,7 +38,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 | **Mọi con "thi"** (thi lang, luyện thi, yêu thi, cương thi; user 2026-12-25) | `vet_khau(x, y, k, r, màu)` | Bắt buộc có vết khâu: MỘT đường cong dài + 3 gạch vuông góc, không vẽ hai đường cong kép. User đã chốt: vết NHỎ (dài khoảng 1/5 bề ngang mặt), nằm chéo ở trán bên phải hình, màu tối hơn da; k = .6 trên khung 01, .8–.88 trên `dau_nguoi()`. Đội mũ kín thì đặt trên mũ |
 | Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
 
-**Sét quấn chân** (user chốt cho Minh Lôi Thú 2026-12-25, kiểu 7; chưa hỏi có dùng chung cho hệ lôi không): `set_nhanh()` và `SET_CHAN` trong `dot1_lai.py`. Một tia lớn quấn chéo quanh chân, đầu tia thò ra hai bên, rẽ 1–2 nhánh nhỏ liền khối, thêm một sợi mảnh sát bàn chân. Ruột trắng bạc, viền xanh. Đặt thấp, mỗi chân một dáng, chân khuất không có sét. User đã bỏ các kiểu tia nhỏ rời quanh chân (vụn khi thu nhỏ).
+**Sét quấn chân** (user chốt cho Minh Lôi Thú 2026-12-25, kiểu 7; user nói rõ KHÔNG dùng chung cho mọi con hệ lôi): `set_nhanh()` và `SET_CHAN` trong `dot1_lai.py`. Một tia lớn quấn chéo quanh chân, đầu tia thò ra hai bên, rẽ 1–2 nhánh nhỏ liền khối, thêm một sợi mảnh sát bàn chân. Ruột trắng bạc, viền xanh. Đặt thấp, mỗi chân một dáng, chân khuất không có sét. User đã bỏ các kiểu tia nhỏ rời quanh chân (vụn khi thu nhỏ).
 
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
 
@@ -219,4 +219,4 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 
 ## Giới hạn hiện tại
 - Khung dáng người (quỷ thi, khôi lỗi người, cự nhân): dùng `nguoi()`, `dau_nguoi()` trong `dot2.py`, mặt theo khung nhân vật k6; user đã duyệt cả lô 2-5 vẽ bằng khung này (2026-12-25).
-- Máy chưa có Pillow: `tools/xuat_linh_thu.py` không chạy được cho tới khi cài.
+- `tools/xuat_linh_thu.py` chạy bằng `.venv/bin/python` (đã có Pillow). Chạy xong xem `git status`: hình ngoài phạm vi bị đổi theo thì trả lại bản cũ, hỏi user trước (Mặc Giao, Chân Long, Thiên Long đang như vậy).
