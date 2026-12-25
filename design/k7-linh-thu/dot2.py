@@ -739,12 +739,12 @@ def phi_xa():
 
 
 def tran_ung(da, f, vuot=((-14, 5, 11), (-6, 12.5, 0), (4, 14.5, -11)), nguoc=False):
-    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. vuot: (x, y, góc xoay quanh gốc) của ba vuốt; vuốt cuối là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25); nguoc=True đảo thứ tự lớp. Trả về (viền ngón vẽ dưới chân, phần vẽ đè lên chân)."""
+    """Bàn chân chim ưng (ngón rẽ từ cổ chân, đầu ngón là vuốt liềm lớn như vuot_liem ở lô 2-2), gốc (0,0) ở cổ chân, hướng xuống; cả ba vuốt móc cùng chiều về phía trái, không xòe. vuot: (x, y, góc xoay quanh gốc) của ba vuốt; vuốt cuối là vuốt ngoài cùng, vẽ sau cùng để nằm trên (user 2026-12-25); nguoc=True đảo thứ tự lớp. Trả về (viền ngón, thịt ngón, ba vuốt)."""
     lech = ((3, 1), (3, -1.5), (2, -3.5))      # đầu ngón so với gốc vuốt
     ngon = ' '.join(f'M0,0 L{x + a:g},{y + b:g}' for (x, y, _), (a, b) in zip(vuot, lech))
     v = lambda x, y, k: G.p(f'M{x + 2},{y - 6} C{x - 17 * k:.1f},{y - 8} {x - 27 * k:.1f},{y + 5} {x - 19 * k:.1f},{y + 24 * k:.1f} C{x - 17 * k:.1f},{y + 12 * k:.1f} {x - 10 * k:.1f},{y + 6} {x + 2},{y + 5}Z', f, 3.4)
     xoe = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">{v(x, y, k)}</g>'      # gốc vuốt giữ nguyên, chỉ mũi hơi giãn ra (user 2026-12-25)
-    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + ''.join([xoe(x, y, k, g) for (x, y, g), k in zip(vuot, (.84, .77, .72))][::-1 if nguoc else 1])
+    return n_(ngon, 21, '#17191F'), n_(ngon, 12, da), ''.join([xoe(x, y, k, g) for (x, y, g), k in zip(vuot, (.84, .77, .72))][::-1 if nguoc else 1])
 
 
 # Chân sau: vuốt trên giữ như chân trước, thứ tự lớp đảo lại (vuốt dưới cùng nằm ngoài cùng); gốc vuốt giữa, vuốt dưới dồn sát lại, cách đều; góc xoay bù để mũi vẫn xòe (user 2026-12-25)
@@ -758,7 +758,7 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
 
     def thay(m):
         goc, da, la_sau = next(chan)
-        duoi, tren = tran_ung(da, f, VUOT_SAU, nguoc=True) if la_sau else tran_ung(da, f)
+        bo_phan = tran_ung(da, f, VUOT_SAU, nguoc=True) if la_sau else tran_ung(da, f)
         # cổ chân to ra, mặt dưới gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót cho tự nhiên; khấc lùi về phía thân để gót to (user 2026-12-25)
         # cẳng chân thon lại từ cổ chân, bàn chân giữ nguyên cỡ (user 2026-12-25)
         ong_ = '-57 11C-67 18-80 21.5-92 23C-96 23.5-99 24-101 26L-102 43C-102 47-99 48.6-93 47.6C-79 46-64 42-50 35'
@@ -775,7 +775,7 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
             ong_ = f'{q[0]}C{q[1]} {q[2]} {q[3]}C{q[4]} {q[5]} {q[6]}L{q[7]}C{q[8]} {q[9]} {q[10]}C{q[11]} {q[12]} {q[13]}'
             lat = f'<g transform="matrix({a_:.4f} {b_:.4f} {b_:.4f} {-a_:.4f} {e_:.2f} {f_:.2f})">'
             got += n_('M-93 46L-97 48L-103 49', 20, '#17191F')      # nối gót với ngón cho mu bàn chân liền một đường
-            thit += n_('M-93 45.5L-97 47.5L-103 48.5', 12, da)
+            thit += n_('M-93 45.5L-97 47.5L-103 48.5L-107.5 39L-107 33', 12, da)      # mép trước bàn chân tròn đều, không khấc
             got, thit = lat + got + '</g>', lat + thit + '</g>'
         dui, sau_goi = ('-26-20-44-4', '-42 33.2') if la_sau else ('-26-20-45-5', '-32 27')
         dui_v, sau_v = ('-36-10-45 1', '-43 33.4') if la_sau else ('-38-8-47 1', '-41 31')
@@ -783,10 +783,10 @@ def vuot_giao(s, f, truoc=30, sau=10, k=1, co_sau=.92):
         chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C{dui} {ong_}C{sau_goi}-10 24 14 12C24-2 12-26-4-24Z"', m[1])
         chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26{noi}"', chan_)
         assert n2 == n3 == 1
-        duoi, tren = (dat(-103.5 if la_sau else -101, 37.5 if la_sau else 34, k * (co_sau if la_sau else 1), x, goc) for x in (duoi, tren))
+        vien, ngon, vuot = (dat(-103.5 if la_sau else -101, 37.5 if la_sau else 34, k * (co_sau if la_sau else 1), x, goc) for x in bo_phan)
         if la_sau:      # chân sau dùng đúng bộ móng chân trước, lật theo bàn chân (user 2026-12-25)
-            duoi, tren = lat + duoi + '</g>', lat + tren + '</g>'
-        return duoi + got + chan_ + thit + tren
+            return lat + vuot + vien + '</g>' + got + chan_ + thit + lat + ngon + '</g>'      # bàn chân đè lên, che gốc móng (user 2026-12-25)
+        return vien + got + chan_ + thit + ngon + vuot
     s, n = re.subn(ba, thay, s)
     assert n == 4
     return s
