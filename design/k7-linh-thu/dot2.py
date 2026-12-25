@@ -980,9 +980,9 @@ def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4', tron=False, vang=F
     d = 'M' + 'L'.join(f'{a_:.1f},{b_:.1f} ' for a_, b_ in ben(1) + ben(-1)[::-1]) + ('A{0:.1f},{1:.1f} 0 0 0 {2:.1f},{3:.1f}Z'.format(R_[0], R_[0], *ben(1)[0]) if tron else 'Z')
     s = G.p(d, f, 3.2) + ''.join(G.e(P[i][0] + cong_ * N[i][0] * R_[i] * .35, P[i][1] + cong_ * N[i][1] * R_[i] * .35, R_[i] * .36, R_[i] * .36, g, 0) for i in range(5, 20, 3))
     if vang:
-        b_ = R_[0] + 2.6
-        d = f'M{-b_ + 1:.1f},-7 L{-b_:.1f},0 A{b_:.1f},{b_:.1f} 0 0 0 {b_:.1f},0 L{b_ - 1:.1f},-7'
-        s = G.n_(d, 9, HV.VIEN_CO) + G.n_(d, 5.4, HV.VANG_CO) + G.n_(d.replace('-7', '-5'), 1.2, HV.VANG_SANG) + s
+        b_ = R_[0] + 2.6          # vòng khép kín quanh gốc, đoạn trên khuất sau vòi (không để hở thành chữ U)
+        d = f'M0,{-b_:.1f} A{b_:.1f},{b_:.1f} 0 1 0 .1,{-b_:.1f}Z'
+        s = G.n_(d, 9, HV.VIEN_CO) + G.n_(d, 5.4, HV.VANG_CO) + G.n_(d, 1.2, HV.VANG_SANG) + s
     return G.dat(x, y, 1, s, r)
 
 
@@ -996,13 +996,13 @@ def thach_nguyen():
     sau = ''.join(voi(*tren_mai(g), d, c, w=7.4) for g, d, c in ((-69, 74, -1), (67, 66, 1), (-41, 82, -1), (38, 90, 1), (2, 86, 1)))
     def truoc(g, d, c, lui):
         return voi(*mat_mai(g, lui), d, c, tron=True, vang=True)          # user 2026-12-25: chân xúc tu viền vàng
-    tr = ''.join(truoc(*q) for q in ((-83, 92, -1, .88), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
+    tr = ''.join(truoc(*q) for q in ((-82, 92, -1, .85), (81, 99, 1, .86), (-54, 124, -1, .82), (52, 113, 1, .84), (-22, 134, -1, .8), (20, 146, 1, .78)))
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
     # user 2026-12-25: dải sóng cổ mạ vàng làm viền chân mai, cỡ vừa bề dày viền, cắt theo đúng hình viền mai
     # viền đứt một đoạn trống ở giữa, dưới cằm: vẽ nửa phải từ x = HO rồi lật
-    HO = 25
+    HO = 37
     mep = lambda giua: [(x, y) for x, y in ((112 * (u ** 3 - (1 - u) ** 3) + 240 * (u * u * (1 - u) - u * (1 - u) ** 2), -(giua[0] * (u ** 3 + (1 - u) ** 3) + 3 * giua[1] * u * (1 - u))) for u in (i / 60 for i in range(30, 61))) if x > HO + 3]
     noi = lambda ds: ' L'.join(f'{x:.1f},{y:.1f}' for x, y in ds)
     dv = f'M{HO},-45 L{noi(mep((62, 42)))} C120,-54 120,-42 112,-36 L{noi(mep((36, 18))[::-1])} Q{HO},-23 {HO},-28Z'
