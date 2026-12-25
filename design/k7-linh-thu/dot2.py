@@ -996,18 +996,25 @@ def thach_nguyen():
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
-    # sóng cách điệu mạ vàng: thân sóng vàng, rãnh xoáy song song, vệt sáng trên lưng sóng
-    ngon = 'M-24,15 C-20,-5 -7,-22 11,-21 C26,-20 33,-5 27,7 C21,17 7,14 6,3 C5,-4 13,-9 18,-3 C18,-11 7,-13 1,-6 C-6,3 0,13 15,17 Z'
-    ranh = 'M-16,13 C-13,-2 -2,-15 11,-15 C21,-14 26,-4 22,4 C18,11 10,9 11,3 M-8,13 C-8,4 -5,-3 0,-8'
-    song = ''
-    for x, k in ((102, .9), (70, 1.08), (36, 1.16)):      # ngọn sóng gối nhau, đổ ra hai bên; vẽ từ ngoài vào
+    # user 2026-12-25: viền là dải hoa văn chữ S nằm ngang, cuộn hai đầu, móc liên tục vào nhau, mạ vàng
+    c, R = 12.5, 9.5
+    nua = []
+    for i in range(1, 17):          # từ giữa chữ S lên đỉnh vòng xoáy bên phải
+        u = i / 16
+        nua.append((3 * (1 - u) ** 2 * u * c * .6 + 3 * (1 - u) * u * u * c * .35 + u ** 3 * c, -3 * (1 - u) * u * u * R - u ** 3 * R))
+    for i in range(1, 41):          # xoáy vào trong
+        u = i / 40
+        g, r = -math.pi / 2 + u * 2.35 * math.pi, R * (1 - .66 * u)
+        nua.append((c + r * math.cos(g), r * math.sin(g)))
+    diem = [(-x, -y) for x, y in nua[::-1]] + [(0, 0)] + nua
+    d = 'M' + ' L'.join(f'{x:.1f},{y:.1f}' for x, y in diem)
+    mot = G.n_(d, 8.6, '#4A2A12') + G.n_(d, 4.8, '#E8B33C') + G.n_(d, 1.3, '#FBE08A')
+    day_ = ''
+    for i in (-2.5, -1.5, -.5, .5, 1.5, 2.5):
+        x = i * 38.5
         u = x / 116
-        y = -39 - 13 * u * u
-        hinh = G.p(ngon, '#E8B33C', 3.4) + G.n_(ranh, 2.2, '#8A5A16') + G.n_('M-19,6 C-14,-8 -4,-18 9,-18', 2.4, '#FBE08A')
-        song += G.dat(x, round(y, 1), k, hinh, round(-math.degrees(math.atan(26 * u / 116)), 1))
-    de = G.p('M-112,-46 C-80,-28 80,-28 112,-46 C121,-44 120,-38 112,-34 C80,-16 -80,-16 -112,-34 C-120,-38 -121,-44 -112,-46Z', '#E8B33C', 3.6)
-    cham = G.n_('M-100,-36 C-68,-22 68,-22 100,-36', 2.4, '#FBE08A') + G.n_('M-100,-30 C-68,-17 68,-17 100,-30', 2.2, '#8A5A16')
-    s = s.replace(vien, HV.doi(song) + de + cham)
+        day_ += G.dat(round(x, 1), round(-35 - 14 * u * u, 1), .98 if abs(i) < 2 else .9, mot, round(-math.degrees(math.atan(28 * u / 116)), 1))
+    s = s.replace(vien, vien.replace('#BFE0E6', '#173A47') + day_)
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 

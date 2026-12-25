@@ -45,7 +45,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - **Màu**: vàng cổ, viền nâu mảnh, vệt sáng dọc lưng móc. Ảnh mẫu còn có bản lục, trắng xanh; đổi bằng `f`, `sang`, `vien` khi thân đã vàng.
 - **Chỗ đặt**: trán, má, đùi, tay, cánh, mai. Vài hoa văn lớn chạy theo chiều cơ thể, không rải đều. Nằm gọn trong bộ phận: không đè mắt, lông mày, viền thân; chi tiết truyện tả (đốm đồng tiền) giữ nguyên. Đốm, ngấn của khung mà truyện không tả thì bỏ để hoa văn rõ.
 - **Hỏa Thiềm** (user chỉnh): chỉ bốn chân (mỗi chân một móc nối một móc nhỏ, cỡ nhỏ, nghiêng xuôi theo chiều chân) và một cặp dáng ria mép: đầu cuộn ôm vào lỗ mũi, đuôi vuốt sang hai bên; bỏ ở trán, má.
-- **Thạch Nguyên Quy** (user chỉnh): không dán hoa văn; chính viền mai cuộn thành sóng cách điệu kiểu cổ, mạ vàng. Hoạ tiết cổ có thể nằm ở đường nét của bộ phận, không nhất thiết là mảng vàng dán lên da.
+- **Thạch Nguyên Quy** (user chỉnh): không dán hoa văn; viền mai là dải hoa văn chữ S nằm ngang, cuộn hai đầu, móc liên tục vào nhau, mạ vàng trên nền sẫm (user gọi là "sóng hoạ tiết cổ"). Hoạ tiết cổ có thể nằm ở đường nét của bộ phận, không nhất thiết là mảng vàng dán lên da.
 - **Con nào là cổ thú**: tìm chữ "cổ thú" trong chương có con đó. Đã áp: Hỏa Thiềm (706, 784), Thạch Nguyên Quy (1688), Cự Tích Dịch (1298, 1300), Hắc Huyết Nghĩ (1328). Seq 1338 định nghĩa cổ thú là thú sinh trưởng ở Linh Giới; chưa áp rộng như vậy, chờ user chốt.
 
 ### Khôi lỗi: màu áp dụng cho MỌI khôi lỗi (user 2026-12-25, kèm ảnh mẫu khôi lỗi giáp đồng)
