@@ -1040,18 +1040,46 @@ def cu_quy():
     return T(G.truoc(s, VIEN_MAI, dat(0, 5, 1, xe + be)))
 
 
+# Màu khôi lỗi nói chung (user 2026-12-25, theo ảnh mẫu): kim loại sỉn vàng đồng, điểm nhấn xanh cyan neon ở mắt, khớp, lõi
+DONG = dict(sam='#43351C', dam='#70592A', vua='#8E7438', sang='#A88B4B', vien='#C0A15C')
+NEON, NEON_SANG = '#25E6DC', '#D9FFFB'
+
+
+def cham_neon(x, y, r=4):
+    """Chấm cyan neon có quầng sáng, dùng cho khớp, đinh, lõi của khôi lỗi."""
+    return G.e(x, y, r * 2.1, r * 2.1, NEON, 0).replace('/>', ' fill-opacity=".28"/>') + G.e(x, y, r, r, NEON, 2) + G.e(x, y, r * .42, r * .42, NEON_SANG, 0)
+
+
+def quang_tru(x, y, dai, goc, w0=9, w1=25):
+    """Quang trụ lam phun từ miệng (x, y) sang trái: chùm sáng nở dần, lõi trắng, tan ở cuối."""
+    lop = lambda k, m, o: f'<path d="M0,{-w0 * k} L{-dai},{-w1 * k} L{-dai},{w1 * k} L0,{w0 * k} Z" fill="url(#{m})" opacity="{o}"/>'
+    mau = lambda i, c: f'<linearGradient id="{i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{-dai}" y2="0"><stop offset="0" stop-color="{c}"/><stop offset=".6" stop-color="{c}" stop-opacity=".85"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient>'
+    nhoe = '<filter id="qt-nhoe" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>'
+    return dat(x, y, 1, mau('qt-lam', '#3E9BFF') + mau('qt-nhat', '#8FD3FF') + mau('qt-trang', '#FFFFFF') + nhoe + f'<g filter="url(#qt-nhoe)">{lop(1.35, "qt-lam", .75)}</g>' + lop(.8, 'qt-nhat', .95) + lop(.36, 'qt-trang', 1), goc)
+
+
 def quy_khoi_loi():
-    """784:107-109: rùa lớn cao ba trượng, linh quang lấp lóe; trên mai mọc băng trùy dài sắc nhọn tỏa hàn khí; 814-816: phun quang trụ lam. Kim loại lam, đinh tán, khớp nối, mắt sáng lam."""
-    s = rua_({'#8DAF8C': '#9AB0C4', '#7C9A78': '#6E8CA8', '#587A5E': '#4E6A86', '#D9E6C6': '#C8D4E0', '#E3B23C': '#5AD0FF'})
-    dinh = ''.join(G.e(x, y, 4, 4, '#DDE6EE', 2) for x, y in ((-30, -180), (30, -180), (48, -146), (-48, -146), (30, -112), (-30, -112), (88, -150), (-88, -150), (106, -82), (-106, -82)))
-    dinh += ''.join(G.e(x, -56 + abs(x) * .04, 3.4, 3.4, '#6E8CA8', 1.8) for x in (-90, -54, -18, 18, 54, 90))
-    s = G.truoc(s, DAU_RUA, dinh)
-    trui = lambda x, y, r, h: G.dat(x, y, 1, G.p(f'M-10,8 L0,{-h} L10,8Z', '#D6F2FF', 3.2) + G.p(f'M1,6 L0,{-h + 10} L8,6Z', '#8CCFF0', 0), r)
-    s = G.truoc(s, '<path d="' + MAI, ''.join(trui(*tren_mai(g), h) for g, h in ((-84, 36), (84, 36), (-56, 46), (56, 46), (-28, 54), (28, 54), (0, 62))))
-    s = cat2(s, 'M44,-50', 'khop-quy', G.n_('M40,-16 L110,-16', 3, '#4E6A86'))
+    """784:107-109: rùa lớn cao ba trượng, linh quang toàn thân lấp lóe; trên mai mọc băng trùy dài sắc nhọn tỏa hàn khí; 814, 816: há miệng phun lam sắc quang trụ.
+    User 2026-12-25: kim loại vàng đồng sỉn, mắt và chấm cyan neon, miệng phun quang lam, aura xanh nhạt, gai xếp trước sau mai như vòi Thạch Nguyên Quy."""
+    s = rua_({'#8DAF8C': DONG['sang'], '#7C9A78': DONG['vua'], '#587A5E': DONG['dam'], '#D9E6C6': DONG['vien'], '#E3B23C': NEON})
+    s = s.replace('rx="2.6" ry="10" fill="#2A2E33"', f'rx="5" ry="6.4" fill="{NEON_SANG}"').replace('<ellipse cx="25.6" cy="-9" rx="3" ry="3.8" fill="#fff"', '<ellipse cx="29" cy="-4" rx="0" ry="0" fill="#fff"')
+    s = re.sub(r'<path d="M-24,28 C-10,35 10,35 24,28"[^>]*/>', G.p('M-19,24 C-10,20 10,20 19,24 C19,36 10,39 0,39 C-10,39 -19,36 -19,24Z', '#1E3A5C', 3.2) + G.e(0, 30, 11, 5.6, '#BFEBFF', 0), s)
+    bang = lambda x, y, r, h, w: G.dat(x, y, 1, G.p(f'M{-w},6 L0,{-h} L{w},6Z', '#D6F2FF', 3) + G.p(f'M{w * .1:.1f},4 L0,{-h + 10} L{w * .8:.1f},4Z', '#8CCFF0', 0), r)
+    sau = ''.join(bang(*tren_mai(g), h, 8) for g, h in ((-69, 38), (67, 33), (-41, 42), (38, 46), (2, 44)))
+    def truoc(g, h, lui):
+        x, y, r = tren_mai(g)
+        x, y = x * lui, -60 + (y + 60) * lui
+        return bang(x, y, r, h, 9.5) + G.dat(x, y, 1, G.p('M-14,2 C-14,-3 14,-3 14,2 C14,12 -14,12 -14,2Z', DONG['vien'], 3), r)          # đế đồng tròn ôm gốc băng trùy
+    tr = ''.join(truoc(*q) for q in ((-83, 58, .88), (81, 63, .86), (-54, 74, .82), (52, 67, .84), (-22, 80, .8), (20, 88, .78)))
+    khop = ''.join(cham_neon(x, y) for x, y in ((88, -150), (-88, -150), (48, -146), (-48, -146)))
+    vien = ''.join(cham_neon(x, -50 + 14 * (1 - (x / 112) ** 2), 3.2) for x in (-98, -78, 78, 98))
+    s = G.truoc(s, '<path d="' + MAI, sau)
+    s = G.truoc(s, VIEN_MAI, khop + tr)
+    s = G.truoc(s, DAU_RUA, vien)
+    s = cat2(s, 'M44,-50', 'khop-quy', G.n_('M40,-22 L110,-22', 3, DONG['sam']) + G.e(80, -14, 3.6, 3.6, NEON, 1.8))
     dd = G.duong(s, 'M-48,-2 C-50,-34')
-    s = G.sau(s, 'M-48,-2 C-50,-34', G.cat('tam-dau-quy', dd, G.n_('M-34,-46 C-40,-20 -40,10 -30,40 M34,-46 C40,-20 40,10 30,40', 2.6, '#4E6A86') + ''.join(G.e(q, -30, 2.6, 2.6, '#DDE6EE', 1.6) for q in (-40, 40))))
-    return T(s)
+    s = G.sau(s, 'M-48,-2 C-50,-34', G.cat('tam-dau-quy', dd, G.n_('M-34,-46 C-42,-20 -42,10 -32,40 M34,-46 C42,-20 42,10 32,40', 2.6, DONG['sam']) + G.p('M-9,-50 L9,-50 L6,-28 L0,-22 L-6,-28Z', DONG['vien'], 2.6) + G.e(0, -36, 3.4, 3.4, NEON, 1.6)))
+    return T(aura_khoi(s, (), (), '#9FEBF2', 1.7) + s + quang_tru(-6, -41, 178, 1))
 
 
 def thiem_co():

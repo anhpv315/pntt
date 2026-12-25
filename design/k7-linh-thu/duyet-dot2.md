@@ -318,10 +318,10 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 ### 3-13. cự quy khôi lỗi
 - **Tộc · hệ:** Khôi lỗi (Nhân) · băng và quang lam
 - **Bối cảnh:** Nhân giới, seq 784, 812–816, khôi lỗi của Hàn Lập
-- **Truyện tả:** Cao ba trượng, linh quang lấp lóe; trên mai hiện băng trùy dài sắc nhọn; phun quang trụ lam
-- **Vẽ và lý do:** Kim loại lam, đinh tán, khớp nối, mắt sáng lam; bảy băng trùy mọc trên mai
-- **Cần soi:** Chất liệu kim loại tự chọn
-- **Duyệt:** 
+- **Truyện tả:** Cao ba trượng, linh quang lấp lóe; trên mai hiện băng trùy dài sắc nhọn; há miệng phun quang trụ lam (seq 814, 816)
+- **Vẽ và lý do:** Theo ảnh mẫu khôi lỗi của user: kim loại vàng đồng sỉn (`DONG`), mắt và chấm cyan neon ở khớp, viền mai, chân (`cham_neon()`); miệng phun quang trụ lam (`quang_tru()`); aura xanh nhạt; 11 băng trùy, sáu chiếc trước mai có đế đồng tròn, năm chiếc sau mai ngắn hơn
+- **Cần soi:** Truyện không tả chất liệu
+- **Duyệt:** User góp ý 2026-12-25: màu kim loại sỉn, vàng đồng, điểm cyan neon ở mắt và chấm; miệng phun quang lam; aura xanh nhạt; gai bố trí như xúc tu Thạch Nguyên Quy; đã sửa, chờ xem lại
 
 ### 3-14. Hỏa Thiềm cổ thú
 - **Tộc · hệ:** Yêu · hỏa (Thiên Lân Yêu Hỏa)
