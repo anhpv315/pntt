@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: Linh thú đợt 4: đã lọc, chờ deploy rồi vẽ 757 con
+task: Linh thú đợt 4: vẽ 757 con theo 51 lô (ke-hoach-dot4.md)
 state: PAUSED
-stopped_at: Đã ẩn 241 mục đợt 4 trong curate.json + DB tại máy (tổng hidden 398); loc-dot4.md còn 758 mục (757 chưa vẽ)
-next: Deploy DB khi user cho phép; vẽ đợt 4 theo lô bằng skill pntt-linh-thu, dùng cột hinh trong loc4/kq-*.json
-blocker: Chờ user cho deploy
+stopped_at: Đã lập kế hoạch đợt 4: 51 lô theo dáng (dot4.json, ke-hoach-dot4.md); chưa vẽ lô nào; DB ẩn 241 mục chưa deploy
+next: Phiên mới: vẽ lô 4-01 theo skill pntt-linh-thu (tra chương, phiếu, ghép khung, soi), gửi user duyệt
+blocker: Chờ user: cho deploy DB (ẩn 241 mục)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
 

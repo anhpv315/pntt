@@ -12,7 +12,7 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - [ ] B7. Đợt 3 (khôi lỗi, quỷ/thi từ 2 lô): như B5
 - [ ] B8. Hình các giai đoạn tiến hóa (~10–15)
 - [ ] B7b. Đã vẽ (`dot_bu.py`, `dot-bu-1.png`, `dot-bu-2.png`), ⏸ chờ user duyệt, chưa xuất web. Vẽ bù 19 mục (mục "Đợt bù" trong `danh-sach.md`): con truyện không tả hình, đại diện các tộc, và 5 mục từng xếp nhầm
-- [ ] B9. Đợt 4 (1 lô): lọc sơ ở `loc-dot4.md`; đọc chương, vẽ mọi con suy ra được hình; không suy ra được gì thì dùng hình bóng không xác định
+- [ ] B9. Đợt 4: lọc xong (G-143, `loc4/`), user chốt vẽ hết 757 con; kế hoạch 51 lô ở `ke-hoach-dot4.md` (sinh từ `lap_dot4.py`, dáng đoán theo từ khóa, sửa `SUA` khi đọc chương)
 
 ## Phạm vi mục linh thú (user chốt 2026-12-25)
 - Đã có hình ở mục nhân vật: là nhân vật, không xếp vào linh thú. Hình thái phép, hư ảnh: không phải linh thú. Tên gọi chung: tạm ẩn. Cả ba ẩn bằng `hidden` trong `data/audit/curate.json`.
