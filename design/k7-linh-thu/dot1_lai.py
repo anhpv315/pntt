@@ -56,7 +56,7 @@ def dai_set(diem, w, goc_day=False):
 
 def set_nhanh(than_, nhanh, soi, w=6.4, ruot=SET, vien=SET_VIEN):
     """Tia lớn quấn chéo quanh chân có nhánh rẽ, thêm một sợi mảnh. Viền vẽ trước, ruột vẽ sau để nhánh liền khối với tia."""
-    v = [dai_set(than_, w)] + [dai_set(q, 4.6, True) for q in nhanh] + [dai_set(soi, 3.2)]
+    v = [dai_set(than_, w)] + [dai_set(q, 4.6, True) for q in nhanh] + ([dai_set(soi, 3.2)] if soi else [])
     return ''.join(f'<path d="{q}" fill="{vien}" stroke="{vien}" stroke-width="4.4" stroke-linejoin="round"/>' for q in v) + ''.join(f'<path d="{q}" fill="{ruot}"/>' for q in v)
 
 
