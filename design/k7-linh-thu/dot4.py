@@ -77,6 +77,12 @@ def sosi(x0, y0, L, a0, dau, rng, uon=26, bien=11):
     return thuon_pts(pts, 7.4, .14)
 
 
+def sm(t, a, b):
+    """Chuyển mượt 0 -> 1 khi t đi từ a tới b."""
+    u = min(1, max(0, (t - a) / (b - a)))
+    return u * u * (3 - 2 * u)
+
+
 def lien_khoi(ds, mau, net, vien='#17191F'):
     """Vẽ nhiều mảnh thành MỘT khối liền: kẻ viền mọi mảnh trước (nét dày gấp đôi), rồi tô ruột mọi mảnh đè lên; chỗ chồng nhau không còn nét ngăn."""
     return ''.join(f'<path d="{d}" fill="none" stroke="{vien}" stroke-width="{2 * net}" stroke-linejoin="round"/>' for d in ds) + ''.join(f'<path d="{d}" fill="{mau}"/>' for d in ds)
@@ -311,6 +317,8 @@ def cu_kinh():
     Khung 25 cá màu cá voi xám lam (tự chọn), bỏ vây lưng trên đầu; vảy chồng phủ nửa trên đầu. User 2026-12-25: đuôi cá voi nằm ngang liền thân; sừng vàng thấy chân tròn, hơi nghiêng về trước; đôi vây hai bên thành đôi xúc tua cuộn ngọn; không râu."""
     TH, BU, DA = '#5E7F96', '#DDE6EA', '#3E5A70'
     s = K.ca(K.M(TH, BU, DA, mat='#D8E84A'))
+    # mép bụng sáng: chạy từ đuôi dọc thân xuống, tới dưới cằm thì uốn ngược lại (vòng chữ U quay về phía đuôi) rồi mới cắt mép dưới thân: đầu mảng bụng tròn hướng về mặt; không cắt ngang mặt (user 2026-12-26)
+    s = s.replace('M-170-112C-110-88-40-86 14-92C52-97 90-116 124-150L124-30H-170Z', 'M124,-150 C96,-125 50,-102 0,-95 C-40,-90 -85,-91 -110,-89 C-134,-87 -138,-70 -122,-64 C-110,-60 -98,-58 -88,-44 L124,-30Z')
     s = G.bo(s, 'M-66-228C-50-282', 'M-24-240C-14-264', 'M146-216C140-262', 'M160-226C160-250', 'M-146-110C-176', 'M8-134C42-140', 'M24-120C38-114')
     T = re.search(r'd="(M[^"]*C-128-56-166-96-166-148[^"]*)"', s)[1]
     # đuôi cá voi: hai thùy nằm ngang, vuông góc với cuống đuôi; chèn trước thân để thân che gốc, cùng màu thân nên liền một khối
@@ -348,30 +356,50 @@ def di_thu_dau_ca():
     # mép khúc bám đúng mép đuôi gốc (lấy từ t.ong của đường đuôi), thu vào 1 để viền lien_khoi (nằm ngoài mép) trùng viền đuôi gốc (nằm giữa mép)
     khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 175.6,-103 176.4,-105 '
             'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
-    # theo ảnh mẫu của user (2026-12-26): chóp đuôi phình thành núm nhỏ, chín xúc tu tỏa nan quạt rộng từ núm; gốc to, thuôn tới ngọn tròn mảnh;
-    # mỗi sợi một hướng, độ cong và hướng uốn ngọn riêng; năm sợi trước nhạt đè lên bốn sợi sau sẫm xen giữa
-    C0 = (186, -112)      # tâm núm chóp đuôi
-    num = 'M175,-112 A11,11 0 1,0 197,-112 A11,11 0 1,0 175,-112Z'
-
-    def xt(goc, L, s, b, s2, h, day):
-        """Một xúc tu tỏa từ núm theo hướng goc (độ, -90 thẳng lên): thân uốn chữ S nhẹ (s, b), ngọn uốn (s2, h độ) tăng dần về cuối."""
-        n, pts = 80, []
-        x, y = C0[0] + 4 * math.cos(math.radians(goc)), C0[1] + 4 * math.sin(math.radians(goc))
-        pts.append((x, y))
+    # user 2026-12-26: đuôi thuôn liền tới chóp nhỏ, chín xúc tu MẢNH xòe nhẹ thành ngôi sao nhỏ về phía xa thân;
+    # mọi đường là cong liền mịn (đổi hướng từ từ qua nhiều bước nhỏ), chiều uốn và chiều móc ngọn xen kẽ giữa các sợi; một màu, một viền liền
+    def duong(x, y, goc, L, f, n=140, thu=0):
+        """Đường cong liền: đi từ (x, y) theo hướng goc + f(t) độ, dài L; thu: bước ngắn dần ở cuối (móc ngọn chặt hơn)."""
+        pts = [(x, y)]
         for k in range(1, n + 1):
             t = k / n
-            a = goc + s * b * math.cos(math.pi * t) + s2 * h * t ** 3
-            x += L / n * math.cos(math.radians(a))
-            y += L / n * math.sin(math.radians(a))
+            a_ = math.radians(goc + f(t))
+            buoc = L / n * (1 - thu * sm(t, .6, 1))
+            x += buoc * math.cos(a_)
+            y += buoc * math.sin(a_)
             pts.append((x, y))
-        return thuon_pts(pts, day, .1)
-    sau_ = [xt(*q, 8) for q in ((-142, 100, 1, 12, -1, 110), (-108, 106, -1, 14, -1, 60), (-72, 104, 1, 14, 1, 90), (-35, 98, -1, 12, 1, 120))]
-    truoc = [xt(*q, 9) for q in ((-158, 80, 1, 12, -1, 130), (-125, 94, -1, 14, -1, 100), (-90, 98, 1, 14, 1, 70), (-55, 92, 1, 12, 1, 130), (-15, 84, -1, 14, 1, 140))]
+        return pts
+
+    def tron(x, y, r):
+        return f'M{x - r:.2f},{y:.2f} A{r:.2f},{r:.2f} 0 1,0 {x + r:.2f},{y:.2f} A{r:.2f},{r:.2f} 0 1,0 {x - r:.2f},{y:.2f}Z'
+
+    # khúc đuôi: bắt đầu trùng đường giữa và bề ngang đuôi gốc (t.ong của đường đuôi, y -72 tới -84), rồi thuôn tiếp bằng đường cong liền, hơi uốn ra ngoài
+    than_ = [(181.2, -72.2), (182.1, -76.0), (182.8, -79.9), (183.4, -83.7)] + duong(183.4, -83.7, -81, 30, lambda t: 22 * t * t, 60)[1:]
+    khuc_ = thuon_pts(than_, 29.6, .56)
+    xc, yc = than_[-1]
+    chop = tron(xc, yc, 29.6 * .56 / 2)      # chóp đuôi tròn
+    # chín xúc tu: (hướng, dài, dáng 'S' hay 'C', chiều uốn, độ uốn, chiều móc ngọn, độ móc), chiều xen kẽ có chủ ý
+    # chín xúc tu (hướng, dài, lệch pha chữ S, chiều móc ngọn, độ móc): chữ S biên độ ~40 độ như ảnh mẫu, các sợi uốn gần cùng nhịp để không cắt nhau;
+    # dài ngắn xen kẽ, chiều móc ngọn xen kẽ (user 2026-12-26)
+    # như ảnh mẫu: mỗi sợi hai nhịp: thân cong rộng MỘT chiều (~45 độ, 2/3 chiều dài) rồi ngọn móc NGƯỢC chiều thân -> chữ S; chiều cong mỗi sợi khác nhau
+    # (hướng, dài, chiều cong thân, độ cong thân, độ móc ngọn); sợi được phép chồng nhau
+    XT = [(-160, 70, 1, 40, 140), (-136, 92, -1, 45, 150), (-112, 78, 1, 50, 160), (-88, 100, -1, 42, 140), (-64, 82, 1, 48, 150),
+          (-40, 96, -1, 40, 160), (-16, 76, 1, 45, 140), (8, 88, -1, 50, 150), (32, 64, 1, 42, 150)]
+    soi = []
+    for goc, L, sb, A, H in XT:
+        f_ = lambda t, sb=sb, A=A, H=H: sb * A * sm(t, 0, .65) - sb * H * sm(t, .62, 1) ** 1.3
+        p_ = duong(xc + 3 * math.cos(math.radians(goc)), yc + 3 * math.sin(math.radians(goc)), goc, L, f_, 160, .35)
+        soi.append((thuon_pts(p_, 6.2, .36), tron(*p_[-1], 6.2 * .36 / 2)))
+    # mỗi sợi vẽ riêng có viền, xếp lớp xen kẽ (sợi chẵn sau, sợi lẻ trước); đuôi + chóp vẽ trước, rồi phủ lại chóp (không viền) lên gốc các sợi
+    mot = lambda a_, b_: f'<path d="{a_}" fill="none" stroke="#17191F" stroke-width="6" stroke-linejoin="round"/><path d="{b_}" fill="none" stroke="#17191F" stroke-width="6"/><path d="{a_}" fill="#F0BE3A"/><path d="{b_}" fill="#F0BE3A"/>'
+    sau_lop = lien_khoi([khuc_, chop], '#F0BE3A', 3) + ''.join(mot(*soi[i]) for i in range(0, 9, 2)) + ''.join(mot(*soi[i]) for i in range(1, 9, 2))
+    giua_lop = f'<path d="{chop}" fill="#F0BE3A"/>'
+    truoc_lop = ''
     bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
-    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi(sau_, '#D09A1E', 3) + lien_khoi([khuc, num] + truoc, '#F0BE3A', 3) + bung + '</g>'
+    duoi = '<clipPath id="dtc-tren"><path clip-rule="evenodd" d="M-400 -600H700V400H-400Z M150 -84.9L205 -82.7V400H150Z"/></clipPath><g clip-path="url(#dtc-tren)">' + sau_lop + giua_lop + truoc_lop + bung + '</g>'
     s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
     duoi = ''
-    return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
+    return G.dat(-36, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))).replace('x="-300" y="-480" width="600"', 'x="-400" y="-480" width="800"') + duoi + s)      # quầng không bị cắt ở mép phải
 
 
 DS = [('Hỏa Long trùng', hoa_long_trung), ('thổ long', tho_long), ('long mã thú', long_ma_thu), ('ngưu giao long', ngu_giao), ('Thử Liệt thú', thu_liet),

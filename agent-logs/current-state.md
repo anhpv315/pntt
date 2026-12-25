@@ -2,18 +2,22 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-25
+updated: 2026-12-26
 branch: web-wiki
 task: Linh thú đợt 4: vẽ 757 con theo 51 lô (ke-hoach-dot4.md)
-state: IN_PROGRESS
-stopped_at: Lô 4-01 đã vẽ (dot4-4-01.png, 17 ô cho 19 mục), chờ user duyệt; trấn tông tam thú để sau
-next: Sửa lô 4-01 theo góp ý user, rồi vẽ lô 4-02 (rắn, giao)
-blocker: Chờ user: cho deploy DB (ẩn 241 mục)
-changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
+state: PAUSED
+stopped_at: Lô 4-01 sửa 5 vòng theo góp ý; user để tạm (chưa hài lòng đuôi dị thú đầu cá, mép bụng cự kình); chưa commit
+next: Chờ user: commit lô 4-01 hoặc góp ý tiếp; sau đó vẽ lô 4-02 (rắn, giao)
+blocker: Chờ user: commit lô 4-01; deploy DB (ẩn 241 mục)
+changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-01.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-25 — 2026-12-25 — Đợt 4 linh thú: lô 4-01 rồng
+### 🚧 2026-12-26 — Đợt 4 linh thú: lô 4-01 rồng (để tạm, chưa commit vòng sửa cuối)
 - design/k7-linh-thu/dot4.py -> dot4-4-01.png; phiếu và phân vân ở duyet-dot4-01.md
+- Đã commit tới 6485e9b; các vòng sau (đuôi dị thú theo ảnh mẫu, mép bụng cự kình) CHƯA commit: user dặn không tự commit/push
+- User duyệt phần lớn; để tạm: đuôi dị thú đầu cá (chóp đuôi thuôn, 9 xúc tu mảnh xòe ngôi sao, thân cong một chiều + móc ngọn ngược), mép bụng cự kình (uốn ngược dưới cằm)
+- Trấn tông tam thú (x00385) để sau, chờ song đầu yêu sư (4-48) và bọ cạp đỏ (4-11)
+- Bài học đã ghi vào SKILL.md pntt-linh-thu (aura lửa một ngọn lớn, liền khối kẻ viền trước tô sau, đuôi xúc tu, gộp so le chéo)
 - Mẫu mới chờ chốt: đầu rồng mẫu trên thân khung 01 (dau_rong, thu_dau_rong), dải thuôn thuon()
 
 ### ✅ 2026-12-25 — Lọc đợt 4 linh thú (G-143)

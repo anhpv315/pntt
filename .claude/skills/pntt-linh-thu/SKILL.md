@@ -242,7 +242,7 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 - [ ] Tự hỏi: con vật thật/đúng truyện có vậy không?
 
 ### 5. Commit, gửi user
-- Mỗi lô xong: commit + push ngay (user không kiểm được máy nhà).
+- KHÔNG tự commit, push (user nhắc 2026-12-26): chỉ commit, push khi user yêu cầu.
 - Gửi đường dẫn PNG, nêu chi tiết tự thêm, con thiếu mô tả (cần ảnh phim), chỗ phân vân.
 - Góp ý một con: chỉ sửa con đó. Thử phương án: file riêng, không ghi đè bản chốt.
 - Ghi lỗi mới gặp vào mục "Bài học" ở trên nếu là lỗi kiểu mới.

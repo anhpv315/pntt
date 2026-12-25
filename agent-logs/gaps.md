@@ -192,6 +192,10 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-143** 🟠 🟡 Lọc đợt 4 xong 2026-12-25: 999 mục -> vẽ 758 (757 chưa có hình; x00186 ma phong đã vẽ, giữ dù worker xếp phép), ẩn 241 (phép 192, pháp khí 8, chung 25, nhân vật 5, trùng hình 11). User chốt: khôi lỗi hình người vẽ; nhân vật đã có hình thì ẩn. Đã ghi `hidden` vào curate.json (tổng 398) và DB tại máy; chờ deploy. Chi tiết: `design/k7-linh-thu/loc4/ket-qua.md`, `sua-tay.json`.
 
+### G-145 🟠 🔓 Lô 4-01 linh thú: user để tạm, chưa hài lòng
+- Đuôi dị thú đầu cá (x00839) và mép bụng cự kình (x00715) sửa nhiều vòng vẫn chưa đạt; user "để tạm" 2026-12-26.
+- Vòng sửa sau 6485e9b chưa commit. Trấn tông tam thú (x00385) chưa vẽ.
+
 ## Đã đóng
 
 - **G-129** ✅ Mặc Giao thân trắng không vảy, sừng đen theo chương 203 (`dot2.mac_giao_trang()`), đã deploy 2026-12-25.
