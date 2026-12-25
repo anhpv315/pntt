@@ -6,15 +6,16 @@ updated: 2026-12-25
 branch: web-wiki
 task: Xếp lại mục linh thú và vẽ phần còn thiếu
 state: IN_PROGRESS
-stopped_at: Đã ẩn 45 mục không phải linh thú (DB tại máy), lọc sơ đợt 4; chưa vẽ bù, chưa deploy, chưa push
-next: Vẽ bù 19 mục (B7b) và hình bóng không xác định; sau đó xuất web 64 con đợt 2, 3
-blocker: Chờ user: Mặc Giao, Chân Long, Thiên Long có lên web bản mới không (G-129); sửa DB x00114, x00186 (G-138)
+stopped_at: Đã vẽ 19 mục bù và hình bóng không xác định (dot-bu-1/2.png), chờ duyệt; chưa xuất web, chưa push
+next: User duyệt dot-bu, rồi đặt mốc chương và xuất web 64 con đợt 2, 3 cùng 19 mục bù
+blocker: Chờ user: duyệt dot-bu; bản mới Mặc Giao, Chân Long, Thiên Long (G-129); sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
 ### 🚧 2026-12-25 — Xếp lại mục linh thú theo luật mới của user
 - Đã ẩn thêm 45 mục khỏi danh sách linh thú trong DB tại máy (23 nhân vật đã có hình, 14 hình thái phép, 8 tên chung); còn hiện 1.138 mục. DB trên máy chủ chưa đổi
-- Còn: vẽ bù 19 mục (B7b), hình bóng không xác định, đọc chương lọc đợt 4 (B9, `loc-dot4.md`)
+- Đã vẽ 19 mục bù và hình bóng không xác định: `design/k7-linh-thu/dot_bu.py` -> dot-bu-1.png, dot-bu-2.png; câu gốc và chi tiết tự chọn ghi ở docstring từng hàm; chờ duyệt
+- Còn: gắn hình bóng vào web, đọc chương lọc đợt 4 (B9, `loc-dot4.md`)
 
 ### ✅ 2026-12-25 — Vẽ lại 5 con linh thú đợt 1
 - design/k7-linh-thu/dot1_lai.py -> dot1-lai.png; user duyệt cả 5 con (duyet-dot1-lai.md), đã xuất vào web/static/linhthu, chưa deploy

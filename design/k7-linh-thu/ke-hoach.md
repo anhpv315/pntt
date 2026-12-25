@@ -11,7 +11,7 @@ User chốt 2026-12-24: làm hết, lần lượt từng bước. Danh sách: `d
 - [ ] B6. Đợt 2 (2 lô): như B5
 - [ ] B7. Đợt 3 (khôi lỗi, quỷ/thi từ 2 lô): như B5
 - [ ] B8. Hình các giai đoạn tiến hóa (~10–15)
-- [ ] B7b. Vẽ bù 19 mục (mục "Đợt bù" trong `danh-sach.md`): con truyện không tả hình, đại diện các tộc, và 5 mục từng xếp nhầm
+- [ ] B7b. Đã vẽ (`dot_bu.py`, `dot-bu-1.png`, `dot-bu-2.png`), ⏸ chờ user duyệt, chưa xuất web. Vẽ bù 19 mục (mục "Đợt bù" trong `danh-sach.md`): con truyện không tả hình, đại diện các tộc, và 5 mục từng xếp nhầm
 - [ ] B9. Đợt 4 (1 lô): lọc sơ ở `loc-dot4.md`; đọc chương, vẽ mọi con suy ra được hình; không suy ra được gì thì dùng hình bóng không xác định
 
 ## Phạm vi mục linh thú (user chốt 2026-12-25)
