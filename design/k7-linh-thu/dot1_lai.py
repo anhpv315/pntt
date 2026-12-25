@@ -49,7 +49,13 @@ TIA_CHAN = ((-58, -14, 142, .95, -1), (-38, -11, 74, .7, 1),       # trái: mộ
             (131, -31, 98, .68, 1), (146, -30, 48, 1, -1))         # sau: một tia dựng thẳng, một tia hất chéo về phía đuôi
 
 
-def minh_loi():
+# bản nhiều sét: bốn tia mỗi chân, to nhỏ xen kẽ (đang chờ user chọn)
+TIA_NHIEU = TIA_CHAN + ((-61, -42, 112, .7, 1), (-24, -20, 38, .75, -1), (-45, -36, 82, .55, -1),
+                        (24, -5, 166, .62, 1), (44, -14, 80, .75, 1), (61, -28, 34, .85, -1),
+                        (117, -24, 150, .6, 1), (149, -24, 4, .75, 1), (150, -58, 62, .6, 1))
+
+
+def minh_loi(cac_tia=TIA_CHAN):
     """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh.
     User 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, thấp, bám theo bàn chân; chân khuất không cần sét."""
     than, toi, yem = '#6C7894', '#47506A', '#C9D1E0'
@@ -63,7 +69,7 @@ def minh_loi():
             mang += G.p(q + f' L{x + 11},{y - 16} L{x - 11},{y - 16}Z', toi, 0)
             v += q + ' '
     s = G.sau(s, THAN, G.cat('vay-minhloi', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
-    tren = ''.join(tia_nho(*q) for q in TIA_CHAN)
+    tren = ''.join(tia_nho(*q) for q in cac_tia)
     s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
     s = G.truoc(s, d.DAU01, tren)
     s = d.lang(s, than, yem)

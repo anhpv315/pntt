@@ -6,7 +6,7 @@ updated: 2026-12-25
 branch: web-wiki
 task: Vẽ lại 5 con linh thú đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Đã sửa Minh Lôi Thú (hai tia sét nhỏ mỗi chân), Toan Lang, Ám thú vương, Mặc kỳ lân; chờ user xem lại; web vẫn dùng bản cũ
+stopped_at: Minh Lôi Thú: chờ user chọn trong 6 bản sét (so-set-minh-loi.png); 4 con kia chờ xem lại; web vẫn dùng bản cũ
 next: Sửa theo góp ý; duyệt xong thì thay hàm trong tools/xuat_linh_thu.py rồi xuất web
 blocker: Chờ user: duyệt 5 con, màu hoa văn Báo Lân Thú; sửa DB x00114, x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
