@@ -1092,12 +1092,14 @@ def quy_khoi_loi():
 
 def thiem_co():
     """784:19-21, 113: như cóc khổng lồ, da toàn thân đỏ như lửa, đôi mắt xanh lục; mỗi khi hít thở trên thân hiện một đám mây màu hồng. Mây toả hai bên thân, gốc khuất sau lưng.
-    Cổ thú (user 2026-12-25): hoa văn cổ vàng ở trán, má, tay, đùi, thay các đốm vàng của khung."""
+    Cổ thú (user 2026-12-25): hoa văn cổ vàng ở bốn chân và dáng ria mép dưới lỗ mũi, thay các đốm vàng của khung."""
     s = re.sub(r'<ellipse [^>]*fill="#F6A53C"[^>]*/>', '', G.doc('13'))
-    dui = HV.moc(100, -34, -8, .98, 32, -5, 10)
+    # user 2026-12-25: hoa văn ở bốn chân, và một cặp dáng ria mép chỗ lỗ mũi; trán, má bỏ
+    dui = HV.moc(105, -58, 168, .62, 24, -4, 10) + HV.moc(101, -31, -10, 1.05, 34, -6, 10)
     s = s.replace('stroke-width="3.6" /><path d="M78,-6 C92', 'stroke-width="3.6" />' + dui + '<path d="M78,-6 C92')
-    tran = HV.moc(44, -157, -66, .8, 26, 5, 10, lat=True) + HV.moc(18, -159, 0, 1.12, 34, 3, 11, lat=True)      # móc nhỏ mọc từ dưới móc lớn
-    s += HV.doi(tran + HV.ba_nhanh(76, -147, .6, 50) + HV.moc(54, -27, -12, .84, 30, 2, 10))
+    ria = HV.moc(52, -132, -88, .95, 44, -6, 10.5, goc=.25, lat=True)
+    tay = HV.moc(60, -48, 172, .5, 24, -4, 10) + HV.moc(54, -25, -12, .92, 31, 0, 10)
+    s += HV.doi(ria + tay)
     m = ((-172, -28, 20), (-146, -58, 27), (-112, -84, 30), (-128, -22, 24), (-112, -48, 28), (112, -48, 28), (172, -26, 19), (150, -52, 25), (118, -84, 32), (128, -22, 24), (154, -88, 18))
     may = ''.join(G.e(x, y, r, r, '#F6A9BC', 3.6) for x, y, r in m) + ''.join(G.e(x, y, r - 1.8, r - 1.8, '#F6A9BC', 0) for x, y, r in m)
     may += G.n_('M-160,-62 C-156,-74 -140,-74 -136,-62 M-180,-26 C-178,-36 -166,-36 -162,-26 M134,-50 C138,-62 154,-62 158,-50 M160,-22 C162,-32 174,-32 176,-22', 3, '#DE7F98')
