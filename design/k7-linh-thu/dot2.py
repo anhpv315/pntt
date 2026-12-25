@@ -918,14 +918,18 @@ def mai_cong(y, w, h, f):
     return G.p(f'M{-w},{y - 5} C{-w * .72:.0f},{y - 3} {-w * .58:.0f},{y - h * .5:.0f} {-w * .46:.0f},{y - h} L{w * .46:.0f},{y - h} C{w * .58:.0f},{y - h * .5:.0f} {w * .72:.0f},{y - 3} {w},{y - 5} C{w * .8:.0f},{y + 5} {-w * .8:.0f},{y + 5} {-w},{y - 5}Z', f, 3.2)
 
 
-def thanh(c, mai, cua='#2A2420', k=1, thap=0):
-    """Toà thành kiểu thành lâu trên đỉnh mai: tường có lỗ châu mai, cổng vòm, lầu hai tầng mái cong, hai vọng lâu. Chèn TRƯỚC mai để mai che chân thành. k: cỡ cả tòa (thu quanh đỉnh mai); thap: hạ chiều cao tường."""
+def thanh(c, mai, cua='#2A2420', k=1, thap=0, chan=None):
+    """Toà thành kiểu thành lâu trên đỉnh mai: tường có lỗ châu mai, cổng vòm, lầu hai tầng mái cong, hai vọng lâu. Chèn TRƯỚC mai để mai che chân thành. k: cỡ cả tòa (thu quanh đỉnh mai); thap: hạ chiều cao tường. chan: thành đứng TRƯỚC mai (chèn trước viền mai), chân tường ở y = chan, mép chân cong theo mai, cổng sát chân tường."""
     s = ''.join(G.p(f'M{q * 58 - 12},-222 L{q * 58 - 12},-246 L{q * 58 + 12},-246 L{q * 58 + 12},-222Z', c, 3.2) + f'<g transform="translate({q * 58},0)">{mai_cong(-246, 21, 15, mai)}</g>' for q in (-1, 1))
     s += G.p('M-20,-222 L-20,-250 L20,-250 L20,-222Z', c, 3.2) + G.p('M-13,-262 L-13,-280 L13,-280 L13,-262Z', c, 3.2)
     s += mai_cong(-248, 38, 18, mai) + mai_cong(-278, 27, 18, mai)
     s = f'<g transform="translate(0,{thap})">{s}</g>' if thap else s
     tuong = 'M-76,-146 L-76,-234 L-64,-234 L-64,-226 L-50,-226 L-50,-234 L-36,-234 L-36,-226 L-22,-226 L-22,-234 L-8,-234 L-8,-226 L8,-226 L8,-234 L22,-234 L22,-226 L36,-226 L36,-234 L50,-234 L50,-226 L64,-226 L64,-234 L76,-234 L76,-146Z'
     s += G.p(re.sub(r'-(234|226)\b', lambda m: str(thap - int(m[1])), tuong), c, 3.4)
+    if chan is not None:
+        d = re.sub(r'-(234|226)\b', lambda m: str(thap - int(m[1])), tuong).replace('M-76,-146', 'M-76,-172').replace('L76,-146Z', 'L76,-172 Q0,-162 -76,-172Z')
+        s = s[:s.rindex('<path ')] + G.p(d, c, 3.4) + G.p('M-11,-168.5 L-11,-183 C-11,-198 11,-198 11,-183 L11,-168.5 Q0,-167 -11,-168.5Z', cua, 0)
+        return f'<g transform="translate(0,{chan + 172 * k:g}) scale({k})">{s}</g>'
     h, r = 1 - thap / 40, 11 - thap / 7          # cổng thấp và hẹp theo tường
     s += G.p(f'M{-r:g},-184 L{-r:g},{-184 - 19 * h:g} C{-r:g},{-184 - 19 * h - 1.2 * r:g} {r:g},{-184 - 19 * h - 1.2 * r:g} {r:g},{-184 - 19 * h:g} L{r:g},-184Z', cua, 0)
     return f'<g transform="translate(0,{-200 + 185 * k:g}) scale({k})">{s}</g>'
@@ -945,7 +949,7 @@ def ly_quy():
 def tham_linh():
     """1218: viễn cổ cự quy, trên lưng là cả toà cự thành (Huyền Vũ Thành) chậm rãi di động trên biển."""
     s = rua_({'#8DAF8C': '#6F8A72', '#7C9A78': '#4F6A56', '#587A5E': '#34503C'})
-    return T(G.truoc(s, '<path d="' + MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=16)))
+    return T(G.truoc(s, VIEN_MAI, thanh('#B5AA94', '#5A6A7A', k=.8, thap=16, chan=-173)))          # user 2026-12-25: thành nhỏ, tường thấp, đứng trước mai
 
 
 def voi(x, y, r, dai, cong_, w=8.5, f='#9A78C8', g='#E6D6F4'):
