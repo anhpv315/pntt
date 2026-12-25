@@ -19,7 +19,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Mắt/chi tiết thêm vào đầu: chèn ở cuối nhóm đầu, không chèn trước mõm (mắt khung vẽ sau mõm sẽ đè mất).
 - Số chương ở phiếu là read_order, file `data/chapters/NNNN.txt` là seq: tìm file bằng `grep -l "<tên>" data/chapters/*.txt`.
 
-## Kinh nghiệm từ góp ý duyệt đợt 2 (user, 2026-12-25; lô 2-1 đến 2-4 đã duyệt)
+## Kinh nghiệm từ góp ý duyệt đợt 2 (user, 2026-12-25; cả đợt 2, lô 2-1 đến 2-5, đã duyệt)
 Đọc hết mục này trước khi vẽ hoặc sửa. Đặc tả và trạng thái duyệt từng con: `duyet-dot2.md`.
 
 ### Mẫu đã chốt, dùng lại hàm trong `dot2.py`, không vẽ lại từ đầu
@@ -35,6 +35,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 | Râu rồng (khung 11), user chốt 2026-12-25 | `rau_rong(s, màu)` | Không vẽ râu bằng nét đen mảnh trên bờm (lẫn vào viền bờm): râu có thân sáng màu và viền, mảnh (không to, dày), thuôn hai đầu, đi giữa hai chóp bờm, dáng gần như râu gốc của khung: chếch xuống từ gốc, võng sâu xuống rồi mới cuộn lên, vòng cuộn nằm ngoài mép bờm |
 | Mặt người trên thân thú | `nhan_dien()` | Lấy khung mặt của bộ nhân vật (`design/k6-nhan-vat/ve_nhan_vat.py`, hàm `head`, kiểu mắt trong `mat_rieng`): cằm tròn, mắt người có mí. Không tự vẽ cằm nhọn, không dùng mắt tròn của thú |
 | **Khôi lỗi**, **vật trên mai quy** (user hướng dẫn 2026-12-25) | xem hai mục riêng bên dưới | Bắt buộc cho mọi con cùng loại, cả khi vẽ mới lẫn khi sửa |
+| **Mọi con "thi"** (thi lang, luyện thi, yêu thi, cương thi; user 2026-12-25) | `vet_khau(x, y, k, r, màu)` | Bắt buộc có vết khâu: MỘT đường cong dài + 3 gạch vuông góc, không vẽ hai đường cong kép. User đã chốt: vết NHỎ (dài khoảng 1/5 bề ngang mặt), nằm chéo ở trán bên phải hình, màu tối hơn da; k = .6 trên khung 01, .8–.88 trên `dau_nguoi()`. Đội mũ kín thì đặt trên mũ |
 | Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
 
 **Chưa phải mẫu:** tia sét ở `loi_bang()` user chỉ để tạm. Không chép sang con hệ lôi khác; gặp con hệ lôi thì đưa phương án cho user chọn.
@@ -57,7 +58,10 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - **Chất máy**: đường khớp, tấm ghép, đinh tán; không lông, không nếp da.
 - **Aura** (nếu có): xanh nhạt, mép nhòe, `aura_khoi(s, (), (), '#9FEBF2', 1.7)`.
 - **Phun quang** (nếu truyện tả): `quang_tru()`, miệng há, chùm sáng PHẢ XUỐNG DƯỚI (`goc=-90`), loang thành vũng sáng trước mặt; không bắn ngang vì che thân. Màu quang theo truyện.
-- Truyện tả rõ chất liệu hoặc màu khác (thanh đồng, huyết, bạc...) thì theo truyện, nhưng vẫn giữ độ sỉn và điểm neon hợp màu.
+- Truyện tả màu khác (thanh, huyết...): nền vẫn theo vàng đồng sỉn của mẫu, chỉ NGẢ NHẸ theo màu truyện (user 2026-12-25). Bảng có sẵn: `XANH_DONG` (ngả rêu), `HUYET` (ngả đồng đỏ). Mắt: `mat_neon()` cho khung 01, 04; `mat_neon_nguoi()` và `khop_nguoi()` cho dáng người. Khôi lỗi vượn: đầu là vỏ kim loại, bỏ viền lông. Khôi lỗi rắn: `khoi_loi_mang()`, thân ghép đốt.
+- Một mục có nhiều dáng (khôi lỗi thú: trâu, rắn): vẽ riêng từng dáng, nhưng HÌNH ĐẠI DIỆN phải gộp đủ các dáng vào một ảnh, từng con nhỏ lại (user 2026-12-25). Mẫu: `khoi_loi_thu_gop()`; khi xuất web, x00012 dùng hàm này.
+- Pháp bàn: `phap_ban()` (đĩa đồng, bát giác tám quẻ, linh châu sáng); không vẽ vạch giờ, kim vì trông như đồng hồ. Đĩa quay vào trong: nằm phía trong bàn tay, trước bụng, mặt nghiêng về phía mặt người cầm, có bề dày; tay nắm vành ngoài, không che giữa đĩa. Mẫu: `cu_thu()`.
+- Người cầm đao (`dao_dai()`): lưỡi quay ra ngoài, sống đao phía người; bàn tay nắm cán có nét ngón nằm ngang so với đao, quay vào trong (`nguoi(..., nam=16)`). Vũ khí cán dài cũng chĩa ra ngoài, không ngả vào người. Thương, giáo dựng trước người thì đè lên giáp, đầu và lửa, chỉ bàn tay cầm che cán: `nguoi(..., cam_truoc=True)`, mẫu `am_giap()` (user 2026-12-25). Sừng trên trán: chân tròn, nằm hẳn trên mặt trán, không cắt phẳng ở mép đầu. Cánh sau lưng dáng người: hai gốc gần nhau, hơi chếch lên.
 
 ### Quy: gai, xúc tu, vật thể trên mai (user 2026-12-25)
 **Gai, xúc tu, sừng mọc trên mai.** Hình mẫu: `thach_nguyen()`, `quy_khoi_loi()`.
@@ -103,11 +107,13 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 ### Khói, hơi thở, aura (user chốt ở lô 2-3)
 - Khói mờ, mép nhòe, không kẻ nét đậm trong làn khói (Hỏa Thiềm: ba lần vẽ nét đều bị chê, chốt bản không nét). Khói thay cho mây đặc có viền.
 - Con nhìn thẳng thì hơi thở phả thẳng về phía người xem, đối xứng, gốc đúng ở mũi hoặc miệng theo lời user.
+- **Aura lửa quanh dáng người** (user chốt ở Tử Mẫu Chân Ma, `tu_mau()`): MỘT ngọn lửa lớn, mờ, mép nhòe, không viền, nằm phía sau người; không rải lưỡi lửa bám theo tóc, tay, chân. Lửa phun hay lửa bọc đầu cũng mờ, không viền (`phun_lua()`, `am_giap()`; ở Âm giáp lửa nằm trước đầu lâu).
 - Aura chọn theo hệ: lửa có lưỡi lửa bám mép thân, khói thì nhòe, băng và khôi lỗi là quầng nhạt. Bỏ bớt vật bên cạnh thân thì kiểm lại lưỡi lửa có bị rời thân không.
 
 ### Góc nhìn, trùng, cá (user chốt ở lô 2-4)
 - **Mặt nhìn thẳng thì thân không nằm ngang**: thân phải chéo, ngắn lại, ngực rộng ở trước, thon nhanh về đuôi ở xa. Hai cánh, hai vây xòe hai bên, đối xứng qua đầu; vây phía gần nằm TRƯỚC bụng, lộ gốc bo tròn, phía xa nằm sau. Mẫu: `phi_hong()`.
 - Con nhìn nghiêng: hai sừng gần trùng nhau, chỉ lệch chút. Mẫu: `tich_dich()`.
+- Thú bốn chân khung 01 có cánh: cánh mọc từ giữa lưng, xòe hai bên; cánh phải (phía gần) nằm TRƯỚC thân và đuôi, cánh trái sau thân. Mẫu: `xuong_no()` (user 2026-12-25). Góp ý về lớp trước sau thì chỉ đổi lớp, không dời hay đổi dáng.
 - Cánh thò ra sau đầu dễ trông như cái tai: phải đủ to. Đuôi cá vẽ đối xứng quanh trục thân đuôi.
 - Bọ mở cánh: hai mai phồng sát nhau, cánh trong nhạt màu ở sau, chân ngoài cùng ra sau, ngàm quặp về trước. Mẫu: `tam_sac()`.
 - "Màu san hô" là màu, không phải hình dáng san hô. "Răng" của kiến là hai càng ngàm to.
@@ -122,6 +128,9 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Mở ảnh phóng to VÀ bảng nhỏ. Sửa một chỗ xong nhìn lại cả con: cằm có bị bè, hai đầu có chạm nhau, bộ phận khác có đổi màu theo không.
 
 ### Khi user góp ý
+- Trước khi sửa, tách góp ý thành: con nào, bộ phận nào, đổi gì (lớp trước sau, vị trí, hướng, cỡ, màu hay dáng). Chỉ đổi đúng loại đó. Chưa rõ con nào hoặc đổi gì thì hỏi một câu, không đoán rồi sửa chồng nhiều vòng (cánh Xương Nô: user chỉ nói sai lớp mà bị đổi cả chỗ lẫn dáng).
+- User bảo "đưa về trước" thì trả đúng bản đó, không kèm chỉnh sửa nào khác. Lưu bản sao hàm trước mỗi lần đổi dáng lớn.
+- User chốt quy tắc cho một loại (khôi lỗi, thi, cổ thú): rà ngay mọi con cùng loại ở các lô chưa duyệt, sửa trước khi đưa xem.
 - User nói sửa một chi tiết thì mọi thứ khác giữ y nguyên, kể cả khoảng cách, cỡ, dáng khói. Muốn đổi thêm để đạt yêu cầu thì hỏi trước (đã bị nhắc: bảo cuộn nhỏ lại mà tự giãn khoảng cách; bảo sửa nét hồng mà đổi cả làn khói).
 - Hoa văn, chi tiết khó: tách ra vẽ thử phóng to trên nền phẳng, chốt từng bước với user, xong mới đặt vào con vật. Sửa mù hai lần không đạt thì đưa 2–3 phương án cạnh nhau.
 - Chỉ sửa đúng chỗ được nói; phần user bảo "giữ nguyên" thì trả đúng đường nét cũ, không vẽ gần giống.
@@ -190,6 +199,12 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 - [ ] Hoa văn không tràn ra ngoài đường bao, không đè mắt, mặt?
 - [ ] Vật cầm nằm trong tay?
 - [ ] Màu khung cũ không sót (tay, bụng, chân stroke)?
+- [ ] Con "thi" có vết khâu `vet_khau()` chưa?
+- [ ] Khôi lỗi: nền vàng đồng sỉn, mắt và khớp neon cyan, màu truyện chỉ ngả nhẹ?
+- [ ] Vũ khí chĩa ra ngoài, lưỡi đao ra ngoài, nét ngón tay ngang cán và quay vào trong?
+- [ ] Lớp trước sau đúng chỗ mọc (cánh từ giữa lưng thì cánh gần che thân và đuôi)?
+- [ ] Lửa mờ, không viền; aura là một ngọn lớn sau người?
+- [ ] Xúc tu cuộn đầu, không giống lưỡi dài; đồ vật cổ không giống vật hiện đại (đồng hồ, bánh xe)?
 - [ ] Đúng mẫu đã chốt nếu là lân, lang, ưng, mặt người? Không nét, mảng nào chồng lên nhau?
 - [ ] Che tên vẫn đoán được loài; đặt cạnh con cùng khung không lẫn?
 - [ ] Tự hỏi: con vật thật/đúng truyện có vậy không?
@@ -201,5 +216,5 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 - Ghi lỗi mới gặp vào mục "Bài học" ở trên nếu là lỗi kiểu mới.
 
 ## Giới hạn hiện tại
-- Khung dáng người (quỷ thi, khôi lỗi người, cự nhân): đang dùng tạm `nguoi()`, `dau_nguoi()` trong `dot2.py`, mặt theo khung nhân vật k6; user chưa chốt (G-132).
+- Khung dáng người (quỷ thi, khôi lỗi người, cự nhân): dùng `nguoi()`, `dau_nguoi()` trong `dot2.py`, mặt theo khung nhân vật k6; user đã duyệt cả lô 2-5 vẽ bằng khung này (2026-12-25).
 - Máy chưa có Pillow: `tools/xuat_linh_thu.py` không chạy được cho tới khi cài.

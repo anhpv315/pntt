@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-25
 branch: web-wiki
-task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
+task: Duyệt linh thú đợt 2 (xong), tiếp theo vẽ lại 5 con đợt 1 theo mẫu lân, lang
 state: IN_PROGRESS
-stopped_at: Lô 2-1 đến 2-4 đã duyệt xong (50 con); chưa bắt đầu góp ý lô 2-5
-next: Đổi màu khôi lỗi lô 2-5 theo quy tắc, user góp ý lô 2-5; rồi vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
-blocker: Chờ user: khung dáng người (G-132), sửa DB x00114 và x00186 (G-138)
+stopped_at: Đợt 2 đã duyệt đủ 64 con (lô 2-1 đến 2-5); chưa vẽ lại 5 con đợt 1, chưa xuất web
+next: Vẽ lại Minh Lôi Thú, Toan Lang Thú, Ám thú vương theo lang(); Mặc kỳ lân, Báo Lân Thú theo lan() (G-135)
+blocker: Chờ user: sửa DB x00114 và x00186 (G-138), mẫu sét (G-136)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
@@ -16,12 +16,12 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
 - Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
-- Lô 2-1 đến 2-4 đã duyệt (50 con). Lô 2-5 (14 con) đã áp quy tắc chung và đối chiếu chương gốc, chờ user xem
+- Đợt 2 đã duyệt đủ 64 con (lô 2-1 đến 2-5)
 - Hoa văn cổ thú: hoa_van_co.py, đã áp 4 con, user đã duyệt cả 4
-- Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; sửa DB x00186 ma phong thành gió, tách đàn trùng 1579–1581 (G-138); sửa DB x00114 thành Kim Bối Yêu Lang (lộ tên sớm: xuất hiện 336, gọi tên 340); hai chân dài của cự linh hoa (seq 1377, hình không vẽ); khung dáng người tạm (G-132)
+- Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; sửa DB x00186 ma phong thành gió, tách đàn trùng 1579–1581 (G-138); sửa DB x00114 thành Kim Bối Yêu Lang (lộ tên sớm: xuất hiện 336, gọi tên 340); hai chân dài của cự linh hoa (seq 1377, hình không vẽ)
 - Chưa xuất web (G-133)
 - Đề xuất chờ user trả lời: x00114 chỉ hiện tên Kim Bối Yêu Lang từ chương 340; sửa x00186 thành gió; cự linh hoa giữ hình không chân; push nhánh web-wiki (hơn 100 commit chưa lên GitHub)
-- Điểm bắt đầu phiên sau: đổi màu khôi lỗi lô 2-5 theo mục "Khôi lỗi" trong skill, xuất `python3 -B dot2.py 5`, đưa dot2-5.png cho user góp ý
+- Điểm bắt đầu phiên sau: vẽ lại 5 con đợt 1 (G-135): Minh Lôi Thú, Toan Lang Thú, Ám thú vương theo `lang()`; Mặc kỳ lân, Báo Lân Thú theo `lan()`. Minh Lôi Thú cần đưa phương án sét cho user chọn (G-136)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
 - 48 con ghép đúng logic hình thể: bộ phận mọc từ thân, hoa văn cắt theo đường bao, vật cầm trong tay, không chi tiết lơ lửng

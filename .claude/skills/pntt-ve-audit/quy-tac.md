@@ -70,6 +70,13 @@ Mỗi mục: quy tắc → cách kiểm (máy hoặc mắt) → ví dụ đã g�
 23. **Nhiều giai đoạn hoặc nhiều thân**: vẽ giai đoạn/thân user chốt; mặc định ưu tiên bản thể và giai đoạn trưởng thành có mô tả rõ nhất, không vẽ hoá thân tạm (Bích Ảnh vẽ lão già áo xanh lục (ch. 2332), không vẽ lão tăng áo tro; Mặc Thải Hoàn vẽ thiếu phụ, không vẽ bé gái).
 24. **Danh hiệu dùng chung**: một danh hiệu có thể chỉ nhiều người (vd "Hợp Hoan lão ma" là danh hiệu đại trưởng lão Hợp Hoan Tông). Phải xác định đúng người trong cảnh trước khi lấy câu tả.
 
+## K. Điểm cần rà rút từ duyệt linh thú lô 2-5 (2026-12-25)
+User chốt các điểm này trên hình linh thú, chưa nói áp cho nhân vật. Khi audit chỉ gắn cờ, đưa vào bảng chờ chốt (mục 20), không tự sửa hình.
+25. **Nhân vật là "thi"** (luyện thi, cương thi, thi vương): có vết khâu nhỏ ở trán không (một đường cong dài, 3 gạch vuông góc)?
+26. **Người cầm vũ khí**: lưỡi đao và đầu vũ khí cán dài chĩa ra ngoài; nét ngón tay nằm ngang cán, quay vào trong.
+27. **Lửa, aura lửa**: mờ, không viền; aura là một ngọn lớn phía sau người, không rải bám theo tay chân.
+28. **Đồ vật cổ** (pháp bàn...): nhìn thu nhỏ có bị giống vật hiện đại như đồng hồ không?
+
 ## H. Công cụ
 - `render.sh` cần Chrome (`google-chrome` không có trên máy: dùng `/Applications/Google Chrome.app/...`); `giong.py` cần numpy, pillow.
 - Ảnh cao quá ~16.000 px Chrome chụp ra trắng: bảng gộp chụp nửa cỡ.
