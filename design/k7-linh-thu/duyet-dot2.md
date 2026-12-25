@@ -230,9 +230,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Nhân giới, seq 171, Trúc Cơ trung kỳ, linh thú của Lý sư tổ, chở người bay
 - **Truyện tả:** Rắn cực lớn dài hơn hai mươi trượng, vằn bạc lấp lánh, trên đỉnh đầu một cái sừng lớn màu đen, dữ tợn
-- **Vẽ và lý do:** Rắn xám bạc, vằn bạc sáng hình lưỡi liềm, một sừng đen lớn cong mọc từ trán
+- **Vẽ và lý do:** Rắn xám bạc, một sừng đen lớn cong mọc từ trán. Theo góp ý user: vằn bạc là sao bốn cạnh lấp lánh to nhỏ xen kẽ trên thân và đuôi (`sao4()`)
 - **Cần soi:** Màu mắt vàng tự chọn; đuôi sát mép nên cỡ chỉ tăng 1.03
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: thay chi tiết vảy bằng sao bốn cạnh; đã sửa, chờ xem lại
 
 ### 3-3. Huyết Tuyến Giao
 - **Tộc · hệ:** Yêu · không nêu

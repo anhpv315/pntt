@@ -663,10 +663,18 @@ def hoa_mang():
     return G.dat(-19, 0, .92, aura_lua(s, AURA_RAN) + s + lua_cuon(36, -138, 21))
 
 
+def sao4(x, y, r, f='#FFFFFF'):
+    """Sao bốn cạnh lấp lánh: bốn mũi nhọn, cạnh lõm, cao hơn rộng một chút."""
+    w, c = r * .8, r * .13
+    return p(f'M{x} {y - r:.1f}Q{x + c:.1f} {y - c:.1f} {x + w:.1f} {y}Q{x + c:.1f} {y + c:.1f} {x} {y + r:.1f}Q{x - c:.1f} {y + c:.1f} {x - w:.1f} {y}Q{x - c:.1f} {y - c:.1f} {x} {y - r:.1f}Z', f, 0)
+
+
 def ngan_giap():
-    """171:53-55: rắn cực lớn dài hơn hai mươi trượng, vằn bạc lấp lánh, trên đỉnh đầu một cái sừng lớn màu đen, dữ tợn."""
-    s = thoi(ran('#A9B5C3', '#EEF2F6', '#7C8998', '#E8D24A', v='#F6F9FC'), '#F6F9FC',
-             lambda x, y: p(f'M{x - 8} {y - 21}Q{x + 20} {y} {x - 8} {y + 21}Q{x + 2} {y} {x - 8} {y - 21}Z', '#F6F9FC', 0)).replace('<path d="M0-62L9-46L0-30L-9-46Z"', '<path opacity="0" d="M0-62L9-46L0-30L-9-46Z"')
+    """171:53-55: rắn cực lớn dài hơn hai mươi trượng, vằn bạc lấp lánh, trên đỉnh đầu một cái sừng lớn màu đen, dữ tợn. Vằn bạc là sao bốn cạnh lấp lánh (user góp ý 2026-12-25)."""
+    s = thoi(ran('#A9B5C3', '#EEF2F6', '#7C8998', '#E8D24A', v='#F6F9FC'), '#F6F9FC', lambda x, y: '').replace('<path d="M0-62L9-46L0-30L-9-46Z"', '<path opacity="0" d="M0-62L9-46L0-30L-9-46Z"')
+    to_ = ((-72, -88, 15), (-24, -79, 15), (28, -80, 14), (76, -88, 17), (-112, -40, 17), (-60, -26, 15), (-6, -24, 18), (50, -28, 15), (106, -36, 18), (184, -72, 12))
+    nho = ((-94, -78, 7), (-48, -90, 7), (2, -86, 7), (54, -72, 8), (98, -76, 6), (-132, -24, 6), (-86, -18, 8), (-84, -46, 6), (-34, -36, 7), (24, -34, 8), (24, -12, 6), (78, -20, 7), (78, -44, 6), (128, -20, 7), (182, -108, 7), (160, -40, 7))
+    s += ''.join(sao4(*q) for q in to_ + nho)
     return s + p('M-20 -296C-20 -322 -10 -346 14 -366C10 -342 20 -322 20 -296Q0 -286 -20 -296Z', '#23262E', 3.6) + n_('M-15 -314Q0 -306 16 -314M-9 -332Q2 -326 12 -332', 2.8, '#5E6675')
 
 
