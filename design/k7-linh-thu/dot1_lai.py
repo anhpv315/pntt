@@ -42,16 +42,15 @@ def tia_nho(x, y, goc, k=1, g=1):
     return f'<path d="{v}" fill="{SET}" stroke="{SET_VIEN}" stroke-width="2.6" stroke-linejoin="round"/>'
 
 
-# mỗi chân hai tia (user 2026-12-25): so le cao thấp để hai chân cạnh nhau không chạm tia. (x gốc, y gốc, góc, cỡ, chiều gấp)
-TIA_TRUOC = ((-59, -36, 146, 1, -1), (-26, -13, 24, .85, 1),
-             (25, -36, 152, .75, -1), (58, -12, 10, .85, 1),
-             (146, -50, 38, 1, 1), (142, -29, 6, .85, -1))
-TIA_XA = ((101, -45, 160, .75, -1), (100, -33, 190, .7, 1))
+# mỗi chân hai tia, thấp, bám hai bên bàn chân; chân khuất phía sau không có sét (user 2026-12-25). (x gốc, y gốc, góc, cỡ, chiều gấp)
+TIA_CHAN = ((-57, -9, 160, .85, -1), (-27, -15, 14, .72, 1),
+            (27, -6, 172, .72, -1), (57, -9, 20, .85, 1),
+            (120, -25, 166, .72, -1), (144, -27, 20, .85, 1))
 
 
 def minh_loi():
     """1427:121 giống sói lớn, lưng trải vảy, một sừng bạc, mắt vàng óng, tứ chi thô to có hồ quang bạc quấn quanh.
-    User 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, đè nhẹ lên chân cũng được."""
+    User 2026-12-25: mỗi chân hai tia sét nhỏ tỏa ra, thấp, bám theo bàn chân; chân khuất không cần sét."""
     than, toi, yem = '#6C7894', '#47506A', '#C9D1E0'
     s = soi_nen(than, toi, yem, '#F5C22F')
     s = s.replace(G.duong(s, THAN), THAN_THO)      # tứ chi thô to
@@ -63,8 +62,7 @@ def minh_loi():
             mang += G.p(q + f' L{x + 11},{y - 16} L{x - 11},{y - 16}Z', toi, 0)
             v += q + ' '
     s = G.sau(s, THAN, G.cat('vay-minhloi', G.duong(s, THAN), mang + G.n_(v, 2.6, '#A9B6D2')))
-    tren = ''.join(tia_nho(*q) for q in TIA_TRUOC)
-    tren = ''.join(tia_nho(*q) for q in TIA_XA) + tren
+    tren = ''.join(tia_nho(*q) for q in TIA_CHAN)
     s = G.sau(s, SAU_THAN, d.duoi_bong(than, toi))
     s = G.truoc(s, d.DAU01, tren)
     s = d.lang(s, than, yem)
