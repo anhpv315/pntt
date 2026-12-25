@@ -222,9 +222,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Không xếp tộc · hỏa
 - **Bối cảnh:** Nhân giới, seq 467 (ch.442, 472), hai con linh thú của Cực Âm
 - **Truyện tả:** Cự mãng dài 4–5 trượng, toàn thân lân phiến đỏ như lửa; dưới đầu bảy tấc có một vòng hoa văn quái dị hình tròn; mắt loé hồng quang như có lửa cháy bên trong
-- **Vẽ và lý do:** Rắn đỏ lửa phủ vảy, vòng hoa văn tròn ở cổ, mắt đỏ có lửa cam trong tròng. Bản cũ sai: mắt vàng, vằn lửa tự thêm
-- **Cần soi:** Hình bên trong vòng hoa văn tự chọn (truyện chỉ nói quái dị)
-- **Duyệt:** 
+- **Vẽ và lý do:** Rắn đỏ lửa phủ vảy, mắt đỏ có lửa cam trong tròng. Theo góp ý user: vòng hoa văn ở cổ là lửa cuộn tròn (`lua_cuon()`), aura lửa nhạt ôm quanh thân (`aura_lua()`)
+- **Cần soi:** Thân thu còn 0.92 để chừa chỗ cho aura
+- **Duyệt:** User góp ý 2026-12-25: vòng cũ trông như bánh xe; đã sửa, chờ xem lại
 
 ### 3-2. Ngân giáp giác mãng
 - **Tộc · hệ:** Yêu · không nêu

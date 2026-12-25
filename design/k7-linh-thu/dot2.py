@@ -629,14 +629,38 @@ def thoi(s, mau, ve):
     return re.sub(r'<path d="M(-?\d+) (-?\d+)L-?\d+ -?\d+L-?\d+ -?\d+L-?\d+ -?\d+Z" fill="' + mau + r'"[^>]*/>', lambda m: ve(int(m[1]), int(m[2]) + 9), s)
 
 
+def lua_cuon(x, y, r, f='#C4260F', g='#FFC247'):
+    """Hoa văn lửa cuộn tròn: sáu lưỡi lửa cùng cuốn một chiều quanh tâm, giữa là vòng xoáy (user góp ý hỏa mãng: không vẽ vòng có nan, trông như bánh xe)."""
+    q = lambda b, a: f'{b * r * math.cos(math.radians(a)):.1f},{b * r * math.sin(math.radians(a)):.1f}'
+    d = f'M{q(.56, 0)} '
+    for a in range(0, 360, 72):         # mỗi lưỡi: lưng cong phình ra rồi móc nhọn theo chiều xoáy
+        d += f'C{q(.8, a + 2)} {q(1.12, a + 34)} {q(1.12, a + 92)} C{q(.92, a + 66)} {q(.74, a + 58)} {q(.56, a + 72)} '
+    xoay = 'M' + ' L'.join(q(.04 + .42 * t / 40, 160 + t * 12) for t in range(41))
+    return G.dat(x, y, 1, p(d + 'Z', f, 0) + n_(xoay, r * .15, g))
+
+
+AURA_RAN = ((0, -318, 1.05, 0), (-46, -308, 1, -10), (46, -308, 1, 10), (-78, -276, .9, -20), (78, -276, .9, 20), (-88, -232, .7, -28), (88, -232, .7, 28),
+            (-72, -120, .8, -6), (-112, -112, .95, -16), (-148, -70, .85, -26), (104, -118, .8, 10), (138, -86, .7, 6), (174, -138, .75, 0), (200, -92, .75, 20), (-160, -30, .6, -36), (200, -48, .6, 32))
+
+
+def aura_lua(s, cho, mau=('#FF9A5C', '#FFC98A')):
+    """Aura lửa nhạt ôm dáng: bóng phồng của con vật cộng các lưỡi lửa mọc ra từ mép, mỗi lớp một màu trong mờ nên không thấy chỗ chồng. cho = (x, y, cỡ, góc)."""
+    luoi = 'M-17,12 C-24,-8 -20,-24 -8,-38 C-6,-28 -1,-27 1,-36 C4,-46 3,-56 -2,-66 C14,-56 24,-34 21,-14 C20,-2 18,6 15,12Z'
+    kq = ''
+    for m, phong, k, mo in ((mau[0], 30, 1, .34), (mau[1], 15, .66, .6)):
+        l = ''.join(G.dat(x, y, c * k, p(luoi, m, 0) if x >= 0 else G.lat(p(luoi, m, 0)), r) for x, y, c, r in cho)
+        kq += f'<g opacity="{mo}">{quang(s, m, ((phong, 1),))}<g>{l}</g></g>'.replace('id="quang-', f'id="aura{phong}-').replace('url(#quang-', f'url(#aura{phong}-')
+    return kq
+
+
 def hoa_mang():
     """467:71-73: cự mãng đỏ như lửa dài bốn năm trượng, toàn thân lân phiến đỏ như lửa, dưới đầu bảy tấc có một vòng hoa văn quái dị hình tròn, mắt loé hồng quang như có lửa cháy bên trong."""
     s = thoi(ran('#D23E26', '#F3A56A', '#7A1E14', '#F22A14', v='#8E2214'), '#8E2214',
              lambda x, y: n_(f'M{x - 9} {y - 9}Q{x} {y + 1} {x + 9} {y - 9}M{x + 10} {y + 9}Q{x + 19} {y + 19} {x + 28} {y + 9}', 3, '#8E2214') if x < (114 if y > -60 else 76) else n_(f'M{x - 9} {y - 9}Q{x} {y + 1} {x + 9} {y - 9}', 3, '#8E2214'))
     lua_mat = ''.join(e(q, -4, 9, 13, '#FF9A2E', 0) for q in (-41, 41))      # lửa cháy trong tròng, dưới con ngươi
     s = re.sub(r'(<ellipse cx="-39)', lambda m: lua_mat + m[1], s, count=1)
-    vong = e(29, -141, 14, 14, '#8E2214', 0) + e(29, -141, 9.5, 9.5, '#F3A56A', 0) + n_('M29 -150V-132M20 -141H38', 3, '#8E2214') + e(29, -141, 3.6, 3.6, '#8E2214', 0)
-    return s + vong
+    s = re.sub(r'<path [^>]*stroke="#7A1E14"[^>]*/>', '', s)      # bỏ vạch bụng ở cổ, nhường chỗ cho hoa văn
+    return G.dat(-19, 0, .92, aura_lua(s, AURA_RAN) + s + lua_cuon(36, -138, 21))
 
 
 def ngan_giap():
