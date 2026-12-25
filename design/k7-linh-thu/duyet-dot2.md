@@ -295,9 +295,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)
 - **Bối cảnh:** Linh giới, seq 1685–1686, bị Hàn Lập giết lấy nội đan
 - **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
-- **Vẽ và lý do:** Chân thành vây bơi; viền mai là dải sóng cuộn kiểu cổ (dấu cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
+- **Vẽ và lý do:** Chân thành vây bơi; viền mai là dải sóng cách điệu kiểu cổ mạ vàng (dấu cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
 - **Cần soi:** Màu tím của vòi tự chọn
-- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; rồi: sóng cách điệu bằng hoạ tiết cổ, mạ vàng; đã sửa, chờ xem lại
 
 ### 3-11. Huyền Vũ
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu

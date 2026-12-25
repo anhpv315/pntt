@@ -996,15 +996,18 @@ def thach_nguyen():
     s = G.truoc(G.truoc(s, '<path d="' + MAI, sau), VIEN_MAI, tr)
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
-    ngon = ('M-22,14 C-18,-4 -6,-19 10,-18 C23,-17 30,-4 24,6 C19,14 7,12 6,3 C5,-3 12,-7 16,-2 C16,-9 6,-11 1,-5 C-6,3 0,12 14,16 Z')
-    net = 'M-14,10 C-11,-1 -3,-11 8,-13'
+    # sóng cách điệu mạ vàng: thân sóng vàng, rãnh xoáy song song, vệt sáng trên lưng sóng
+    ngon = 'M-24,15 C-20,-5 -7,-22 11,-21 C26,-20 33,-5 27,7 C21,17 7,14 6,3 C5,-4 13,-9 18,-3 C18,-11 7,-13 1,-6 C-6,3 0,13 15,17 Z'
+    ranh = 'M-16,13 C-13,-2 -2,-15 11,-15 C21,-14 26,-4 22,4 C18,11 10,9 11,3 M-8,13 C-8,4 -5,-3 0,-8'
     song = ''
-    for x, k in ((106, .82), (78, .95), (48, 1.02), (18, 1.0)):      # ngọn sóng gối nhau, đổ ra hai bên; vẽ từ ngoài vào
+    for x, k in ((102, .9), (70, 1.08), (36, 1.16)):      # ngọn sóng gối nhau, đổ ra hai bên; vẽ từ ngoài vào
         u = x / 116
-        y = -38 - 13 * u * u
-        song += G.dat(x, round(y, 1), k * 1.08, G.p(ngon, '#BFE0E6', 3.4) + G.n_(net, 2.6, '#FFFFFF'), round(-math.degrees(math.atan(26 * u / 116)), 1))
-    de = G.p('M-112,-46 C-80,-28 80,-28 112,-46 C121,-44 120,-38 112,-34 C80,-16 -80,-16 -112,-34 C-120,-38 -121,-44 -112,-46Z', '#BFE0E6', 3.6)
-    s = s.replace(vien, HV.doi(song) + de + G.n_('M-100,-32 C-68,-19 68,-19 100,-32', 2.6, '#7FB4C0'))
+        y = -39 - 13 * u * u
+        hinh = G.p(ngon, '#E8B33C', 3.4) + G.n_(ranh, 2.2, '#8A5A16') + G.n_('M-19,6 C-14,-8 -4,-18 9,-18', 2.4, '#FBE08A')
+        song += G.dat(x, round(y, 1), k, hinh, round(-math.degrees(math.atan(26 * u / 116)), 1))
+    de = G.p('M-112,-46 C-80,-28 80,-28 112,-46 C121,-44 120,-38 112,-34 C80,-16 -80,-16 -112,-34 C-120,-38 -121,-44 -112,-46Z', '#E8B33C', 3.6)
+    cham = G.n_('M-100,-36 C-68,-22 68,-22 100,-36', 2.4, '#FBE08A') + G.n_('M-100,-30 C-68,-17 68,-17 100,-30', 2.2, '#8A5A16')
+    s = s.replace(vien, HV.doi(song) + de + cham)
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
