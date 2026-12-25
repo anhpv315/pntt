@@ -1103,12 +1103,12 @@ def thiem_co():
     s += HV.doi(ria + chan(55, -26, .66, -7))
     # user 2026-12-25: hơi thở hồng phả thẳng ra phía trước (không kiềng), aura lửa đỏ mờ
     cho = ((-62, -190, 1, -34), (0, -204, 1.15, 0), (62, -190, 1, 34), (-102, -156, .95, -52), (102, -156, .95, 52), (-90, -112, .9, -44), (90, -112, .9, 44), (-106, -70, .85, -52), (106, -70, .85, 52), (-112, -34, .75, -66), (112, -34, .75, 66))
-    # nhìn thẳng nên luồng hơi đi về phía người xem: hẹp ở miệng, nở đều hai bên khi xuống gần
-    hoi = ((0, -101, 7), (-7, -90, 10), (7, -89, 10), (0, -76, 15), (-17, -64, 16), (17, -63, 16), (0, -52, 21), (-30, -40, 19), (30, -39, 19), (-12, -28, 22), (14, -26, 22), (-42, -20, 15), (42, -19, 15))
-    ve = lambda k, m: ''.join(G.e(x, y, r * k, r * k, m, 0) for x, y, r in hoi)
+    # user 2026-12-25: hơi thở phụt từ hai lỗ mũi, mỗi bên một luồng ngắn, nở dần và chếch nhẹ ra ngoài
+    hoi = ((15, -135, 4), (19, -127, 6), (24, -117, 8.5), (30, -106, 11), (37, -94, 13), (27, -91, 9), (47, -88, 9))
+    ve = lambda k, m: ''.join(G.e(q * x, y, r * k, r * k, m, 0) for q in (-1, 1) for x, y, r in hoi)
     nhoe = lambda i, d, o, nd: f'<filter id="{i}" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="{d}"/></filter><g opacity="{o}" filter="url(#{i})">{nd}</g>'
-    cuon = 'M-4,-94 C-6,-74 -22,-66 -24,-50 C-26,-36 -40,-34 -42,-44 M4,-92 C8,-72 24,-64 24,-46 C26,-32 40,-30 42,-40 M0,-80 C-2,-60 6,-44 0,-28'
-    khoi = nhoe('tho1', 7, .55, ve(1.12, '#F29BB4')) + nhoe('tho2', 6, .7, ve(.78, '#FFD3DF')) + G.n_(cuon, 2.6, '#DE7F98') + ''.join(sao4(x, y, r, '#FFFFFF') for x, y, r in ((-22, -36, 7), (26, -56, 6), (8, -20, 5)))
+    cuon = HV.doi(G.n_('M19,-128 C21,-120 27,-116 28,-109 M32,-103 C35,-96 42,-95 44,-99', 2.4, '#DE6F8E'))
+    khoi = nhoe('tho1', 4.5, .6, ve(1.15, '#F29BB4')) + nhoe('tho2', 3.5, .8, ve(.8, '#FFD3DF')) + cuon
     return T(aura_lua(s, cho, ('#E8392A', '#FF7A55')) + s + khoi)
 
 
