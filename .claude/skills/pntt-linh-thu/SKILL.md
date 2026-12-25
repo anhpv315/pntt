@@ -29,7 +29,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 | Lang, sói, khuyển | `lang()` | Mõm dài, đầu và cằm gọn, lông gai theo viền mặt xuống cằm, nửa dưới mặt và chóp đuôi cùng màu yếm, mõm không viền, dải sống mũi hẹp không dính mắt |
 | Ưng | `dau_ung()` | Mày lá dày xếch, nối gốc mỏ, đè phần trên của mắt; mỏ trên vàng có lỗ mũi, nửa dưới đen; cằm thuôn trơn; mỗi bên ba chóp lông ngang đuôi mày, hất lên |
 | Vuốt sắc của chim | `vuot_liem(màu)` | Song thủ vụ đen, Song đầu ưng bạc kim |
-| Móng giao long, rồng (khung 11) | `vuot_giao(s, màu)` | Thay cả bàn chân bằng trảo ưng (ngón và vuốt liềm lớn), không chỉ đổi móng; vuốt móc cùng chiều, không xòe, vuốt thấp nhất nằm trên cùng (không bị vuốt giữa che), ba vuốt nhỏ và sát nhau; mặt dưới chân gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót, khấc lùi về phía thân để gót đủ to (không thắt sâu, cũng không phẳng lì); chân trước chếch về trước, chân sau quặp nhẹ về sau |
+| Móng giao long, rồng (khung 11) | `vuot_giao(s, màu)` | Thay cả bàn chân bằng trảo ưng (ngón và vuốt liềm lớn), không chỉ đổi móng; vuốt móc cùng chiều, gốc sát nhau, mũi chỉ giãn nhẹ, vuốt thấp nhất nằm trên cùng (không bị vuốt giữa che), ba vuốt nhỏ và sát nhau; mặt dưới chân gần phẳng từ thân tới bàn chân, chỉ khấc nhẹ trước gót, khấc lùi về phía thân để gót đủ to (không thắt sâu, cũng không phẳng lì); chân trước chếch về trước, chân sau quặp nhẹ về sau |
 | Mặt người trên thân thú | `nhan_dien()` | Lấy khung mặt của bộ nhân vật (`design/k6-nhan-vat/ve_nhan_vat.py`, hàm `head`, kiểu mắt trong `mat_rieng`): cằm tròn, mắt người có mí. Không tự vẽ cằm nhọn, không dùng mắt tròn của thú |
 | Hào quang | `quang(s, màu)` | Ôm sát dáng, không phải bầu tròn |
 
