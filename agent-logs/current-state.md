@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: lọc đợt 4 (G-143) trước khi vẽ
-state: IN_PROGRESS
-stopped_at: Lọc đợt 4: xong 17/25 gói, đang chạy 18-25
-next: Chạy nốt gói chưa có kq-NN.json theo loc4/prompt.md, rồi loc4_goi.py --gop, trình user danh sách ẩn
-blocker: -
+state: PAUSED
+stopped_at: Lọc đợt 4 xong: vẽ 738, ẩn 244, phân vân 17 (loc4/ket-qua.md); chưa ghi curate.json
+next: User chốt 17 mục phân vân + duyệt danh sách ẩn -> ghi hidden vào curate.json, chạy b16 hidden
+blocker: Chờ user: khôi lỗi hình người có vẽ không; 5 mục phân vân khác
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
 

@@ -190,7 +190,7 @@
   - c00302 Diệp Sở lẫn thiếu chủ áo bào trắng; c00041 "Diệp Tiên tử" s2340 (áo xanh biếc) chưa chắc là Diệp Dĩnh.
   - c01757 gộp hai hắc sam lão giả (s975), không có gì phân biệt nên để chung; c02119 là hư ảnh từ phù triện, không phải người.
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
-- **G-143** 🟠 🔓 Đợt 4 linh thú còn lẫn hình thái phép, hư ảnh, dạng biến thân (vd x00780 đại bàng của Hàn Lập, x01195 Hắc Long do pháp bảo hóa ra): theo luật phạm vi phải ẩn, chưa lọc. Động vật thường đã lọc và ẩn 7 con (2026-12-25).
+- **G-143** 🟠 🔓 Đợt 4 linh thú lẫn hình thái phép, pháp khí, tên chung, trùng hình (vd x00780 đại bàng của Hàn Lập, x01195 Hắc Long do pháp bảo hóa ra). 2026-12-25: worker Sonnet phân loại đủ 999 mục + rà tay (`loc4/sua-tay.json`) -> `design/k7-linh-thu/loc4/ket-qua.md`: vẽ 738, ẩn 244 (phép 192, pháp khí 11, chung 25, nhân vật 6, trùng hình 10), phân vân 17 chờ user. Chưa ghi vào curate.json.
 
 ## Đã đóng
 

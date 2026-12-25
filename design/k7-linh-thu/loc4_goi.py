@@ -1,7 +1,7 @@
 """G-143: đóng gói 999 mục đợt 4 cho worker phân loại (vẽ / phép / pháp khí / tên chung / thường / phân vân).
 
   .venv/bin/python -B design/k7-linh-thu/loc4_goi.py [--per 40]   -> loc4/goi-NN.md (đầu vào), worker ghi loc4/kq-NN.json
-  .venv/bin/python -B design/k7-linh-thu/loc4_goi.py --gop         -> kiểm đủ mục, gộp thành loc4/ket-qua.md
+  .venv/bin/python -B design/k7-linh-thu/loc4_goi.py --gop         -> kiểm đủ mục, áp loc4/sua-tay.json (rà tay), gộp thành loc4/ket-qua.md
 
 Mỗi mục: tên + tên khác, read_order đầu, mô tả DB, tối đa 3 đoạn trích (±400 ký tự) quanh tên (không thấy nguyên tên thì quanh cụm hai chữ của tên) trong 3 chương từ mốc đầu.
 Cùng truy vấn với loc_dot4.py (creature, chỉ 1 lô, chưa ẩn, không generic).
@@ -15,7 +15,7 @@ from pathlib import Path
 D = Path(__file__).parent
 OUT = D / 'loc4'
 DB = D.parents[1] / 'data/pntt.db'
-LOAI = ('VE', 'PHEP', 'PHAP_KHI', 'CHUNG', 'THUONG', 'NHAN_VAT', 'PHAN_VAN')
+LOAI = ('VE', 'PHEP', 'PHAP_KHI', 'CHUNG', 'THUONG', 'NHAN_VAT', 'TRUNG', 'PHAN_VAN')
 
 
 def muc(db):
@@ -67,6 +67,7 @@ def goi(per):
 
 def gop():
     tong, thieu, nhom = 0, [], {k: [] for k in LOAI}
+    sua = {k: v for k, v in json.loads((OUT / 'sua-tay.json').read_text(encoding='utf8')).items() if not k.startswith('_')} if (OUT / 'sua-tay.json').exists() else {}
     for g in sorted(OUT.glob('goi-*.md')):
         ids = re.findall(r'^## (\S+) \|', g.read_text(encoding='utf8'), re.M)
         f = OUT / g.name.replace('goi-', 'kq-').replace('.md', '.json')
@@ -77,6 +78,8 @@ def gop():
             if not r or r.get('loai') not in LOAI:
                 thieu.append(f'{g.name}:{i}')
                 continue
+            if i in sua:
+                r = dict(r, loai=sua[i][0], ly_do=f'{sua[i][1]} (rà tay; worker: {r["loai"]})')
             nhom[r['loai']].append(r)
     md = ['# Kết quả lọc đợt 4 (G-143)', '', f'{tong} mục; thiếu/sai loại: {len(thieu)}', '']
     for k, v in nhom.items():
