@@ -348,16 +348,27 @@ def di_thu_dau_ca():
     # mép khúc bám đúng mép đuôi gốc (lấy từ t.ong của đường đuôi), thu vào 1 để viền lien_khoi (nằm ngoài mép) trùng viền đuôi gốc (nằm giữa mép)
     khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 175.6,-103 176.4,-105 '
             'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
-    soi = []
-    rng = random.Random(20261226)      # ngẫu nhiên nhưng cố định, để vẽ lại ra đúng hình cũ
-    # sáu sợi sau: gốc gọn, chếch dần ra hai bên theo đà cong, dài hơn ba sợi trước một chút để lộ ra (user 2026-12-26)
-    for x0, a0, L, dau in ((182, -100, 140, -1), (184, -95, 166, -1), (186, -92, 150, -1), (186, -88, 146, 1), (188, -85, 170, 1), (190, -80, 134, 1)):
-        soi.append(sosi(x0, -104, L, a0, dau, rng, 30, 15))
-    # ba sợi trước: gốc giữ nguyên, sát nhau, cùng cuộn sang trái; độ dài lệch nhau
-    truoc = [sosi(180.2 + i * 4.85, -98, L, -91 + i * 6, dau, rng, 14, 12) for i, (L, dau) in enumerate(((108, -1), (130, -1), (118, 1)))]
+    # theo ảnh mẫu của user (2026-12-26): chóp đuôi phình thành núm nhỏ, chín xúc tu tỏa nan quạt rộng từ núm; gốc to, thuôn tới ngọn tròn mảnh;
+    # mỗi sợi một hướng, độ cong và hướng uốn ngọn riêng; năm sợi trước nhạt đè lên bốn sợi sau sẫm xen giữa
+    C0 = (186, -112)      # tâm núm chóp đuôi
+    num = 'M175,-112 A11,11 0 1,0 197,-112 A11,11 0 1,0 175,-112Z'
+
+    def xt(goc, L, s, b, s2, h, day):
+        """Một xúc tu tỏa từ núm theo hướng goc (độ, -90 thẳng lên): thân uốn chữ S nhẹ (s, b), ngọn uốn (s2, h độ) tăng dần về cuối."""
+        n, pts = 80, []
+        x, y = C0[0] + 4 * math.cos(math.radians(goc)), C0[1] + 4 * math.sin(math.radians(goc))
+        pts.append((x, y))
+        for k in range(1, n + 1):
+            t = k / n
+            a = goc + s * b * math.cos(math.pi * t) + s2 * h * t ** 3
+            x += L / n * math.cos(math.radians(a))
+            y += L / n * math.sin(math.radians(a))
+            pts.append((x, y))
+        return thuon_pts(pts, day, .1)
+    sau_ = [xt(*q, 8) for q in ((-142, 100, 1, 12, -1, 110), (-108, 106, -1, 14, -1, 60), (-72, 104, 1, 14, 1, 90), (-35, 98, -1, 12, 1, 120))]
+    truoc = [xt(*q, 9) for q in ((-158, 80, 1, 12, -1, 130), (-125, 94, -1, 14, -1, 100), (-90, 98, 1, 14, 1, 70), (-55, 92, 1, 12, 1, 130), (-15, 84, -1, 14, 1, 140))]
     bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
-    mieng = f'<clipPath id="dtc-mieng"><rect x="150" y="-107" width="80" height="22"/></clipPath><g clip-path="url(#dtc-mieng)"><path d="{khuc}" fill="#F0BE3A"/></g>'      # che gốc ba sợi trước bằng chính hình khúc đuôi (nét kết thúc, không cắt clip)
-    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + lien_khoi(truoc, '#F0BE3A', 3) + mieng + bung + '</g>'
+    duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi(sau_, '#D09A1E', 3) + lien_khoi([khuc, num] + truoc, '#F0BE3A', 3) + bung + '</g>'
     s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
     duoi = ''
     return G.dat(-30, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))) + duoi + s)
