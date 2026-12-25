@@ -339,33 +339,33 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · độc (suy: bọ cạp)
 - **Bối cảnh:** Nhân giới, ch.1062, hạng 29 bảng linh trùng, ấu trùng nuôi trong bảo kính
 - **Truyện tả:** Hai đuôi, bốn cánh, văn mặt người trên lưng (seq 1062:67-75)
-- **Vẽ và lý do:** Thân xanh biếc, hai đuôi đen, mắt vàng, bốn cánh trong; văn mặt người trên trán
+- **Vẽ và lý do:** Thân nâu đất ngả xám (user chọn 2026-12-25, truyện tả xanh biếc), hai đuôi đen nâng cao, chếch lên, cánh che trước đuôi, hai càng quay xuống (user 2026-12-25); mắt vàng, bốn cánh trong; văn mặt người trên trán
 - **Cần soi:** Văn mặt người nhỏ, ở bảng thu nhỏ khó thấy
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: đuôi nâng cao chếch lên, cánh che lên đuôi, càng quay xuống, cánh trên hạ sát thân, màu nâu đất ngả xám; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-2. Cự Tích Dịch
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Linh giới, ch.1297, cỡ Luyện Hư, nghi phá Linh Vân Chu
 - **Truyện tả:** Bích lục, đốm đen như đồng tiền, hai sừng đỏ san hô, lưỡi dài trong suốt (seq 1297:97)
-- **Vẽ và lý do:** Đủ từng chi tiết; lưỡi cuộn gọn trước mõm, tăng cỡ nhẹ (1.16); hoa văn cổ ở má, hai đùi (cổ thú biến dị, seq 1298, 1300)
+- **Vẽ và lý do:** Đủ từng chi tiết; lưỡi cuộn gọn trước mõm, tăng cỡ nhẹ (1.16); hoa văn cổ ở mũi, hai đùi (cổ thú biến dị, seq 1298, 1300)
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: hoa văn cổ ở chân bé lại; sừng dáng bình thường, chỉ màu đỏ san hô; rồi: hoa văn chân thấp xuống, hoa văn mặt dời về vị trí tai, sừng chưa tự nhiên, xin 3 phương án, hai sừng gần trùng nhau vì nhìn ngang; đã vẽ A, B, C ở tich-dich-sung.png, sừng thấp xuống, hoa văn ở tai chuyển sang mũi; rồi: chọn sừng C; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-3. cự giải
 - **Tộc · hệ:** Yêu · không nêu (phun bọt tinh khí)
 - **Bối cảnh:** Linh giới, ch.1472, bị xà nhân giết
 - **Truyện tả:** Cao hơn mười trượng, thanh quang như mặc chiến giáp xanh, giáp có gai nhọn, hai càng lớn, mắt xanh (seq 1472:115-119)
-- **Vẽ và lý do:** Đủ tám chân, gai trên mép mai, càng nối liền tay
+- **Vẽ và lý do:** Dải giáp xanh chạy ngang có gai, đinh tán, khoét hở miệng và cằm, khoét nhẹ dưới mắt; da hở, càng, chân nâu cam đất (user 2026-12-25); đủ tám chân, gai trên mép mai, càng nối liền tay
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: mặc giáp xanh, hở miệng và dưới mắt, phần còn lại màu tự nhiên; rồi: giáp là một dải ngang, hở cả cằm, mép trên khoét nhẹ dưới mắt (user: "chuẩn rồi"); rồi: hai càng lớn lên một chút; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
-### 4-4. Bọ ngựa
+### 4-4. Kim Bối Yêu Lang (DB: Bọ ngựa, x00114)
 - **Tộc · hệ:** Yêu · không nêu
-- **Bối cảnh:** Nhân giới, ch.337-340, "Kim bối yêu lang" hạng 73, bị Hàn Lập giết
+- **Bối cảnh:** Nhân giới, ch.337-340, ngọc giản ghi "Kim bối yêu lang" hạng 73 (seq 340:111), bị Hàn Lập giết; user đổi tên 2026-12-25
 - **Truyện tả:** Xám đen, mắt lục, cánh xám dài, chi trước như khảm đao (seq 337:33-61)
 - **Vẽ và lý do:** Chi trước là lưỡi đao thép lớn, cánh xám khép dọc bụng
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-5. Thiết Hỏa Kiến
 - **Tộc · hệ:** Không xếp tộc · hỏa/kim (suy từ nơi sống)
@@ -373,55 +373,55 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Truyện tả:** Kiến bay thành đàn, sống nơi nóng có quặng đồng sắt, chưa thành hắc kim
 - **Vẽ và lý do:** Màu đồng đỏ sắt (suy từ nơi sống), hai đôi cánh
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: cánh to hơn một chút, nằm lớp sau cùng; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-6. Tam Sắc Phệ Kim Trùng
 - **Tộc · hệ:** Không xếp tộc · kim (suy từ tên)
 - **Bối cảnh:** Nhân giới, ch.671-718, trùng của Hàn Lập
 - **Truyện tả:** Dữ tợn, mắt hung quang, đàn ánh vàng
-- **Vẽ và lý do:** Mai ba dải bạc, vàng, đồng. Ba màu là tự chọn
-- **Cần soi:** Bạn chốt ba màu; nên thống nhất với Phệ Kim Trùng đợt 1
-- **Duyệt:** 
+- **Vẽ và lý do:** Mai loang ba màu đan vào nhau, vàng chủ đạo, xen bạc và xám (user chốt màu 2026-12-25), năm sống múi nổi viền sáng, chót sau nhọn; mặt vàng trơn, mắt đỏ đặc, ngàm lưỡi dao, chân vàng vuốt đen, không râu, không mảng vai (theo ảnh mẫu user gửi)
+- **Cần soi:** Nên thống nhất với Phệ Kim Trùng đợt 1
+- **Duyệt:** User góp ý 2026-12-25: mai loang ba màu xám, bạc, vàng; bỏ phần vai; không kẻ ngang mà kẻ múi cau từ trước ra sau; rồi: gửi ảnh mẫu (trạng thái biến dị sau khi ăn Thiết Hỏa Kiến); rồi: ba vệt loang đan vào nhau, vàng chủ đạo, mặt màu vàng; rồi: gửi ảnh mẫu mở cánh, thử vẽ cánh to, cánh nhỏ theo dáng đó; đã vẽ thử ở tam-sac-canh.png (tam_sac(True)), user chọn mở cánh; rồi: hai cánh to sát nhau, không lộ góc vuông, thân dưới gọn, chân ra trước, cánh trong hồng nhạt, cánh ngoài giữ màu; rồi: chân ngoài cùng ra phía sau, cánh to nghiêng thêm một chút, hai răng ngàm chĩa về trước, múi cánh không bị tối; đã sửa, **đã duyệt 2026-12-25**
 
 ### 4-7. Hắc Huyết Nghĩ
 - **Tộc · hệ:** Không xếp tộc · không nêu
 - **Bối cảnh:** Linh giới, ch.1328, đàn hơn trăm con, bát cấp
 - **Truyện tả:** Kiến máu đen dài một thước, có cánh xanh (seq 1329:125-127)
-- **Vẽ và lý do:** Thân xám đen, một đôi cánh lục lớn, răng nanh, mắt độc; hoa văn cổ trên cánh và bụng (cổ thú, seq 1328)
+- **Vẽ và lý do:** Thân xám đen, một đôi cánh lục lớn, hai càng ngàm bọc mũi vàng xỉn (không răng trắng), mắt độc; hoa văn cổ trên cánh và hai bên bụng (cổ thú, seq 1328)
 - **Cần soi:** Bỏ bụng đỏ máu của bản trước vì truyện không tả
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: hoa văn cánh đổi thành ba nhánh nhỏ như ở bụng, thêm hoa văn hai bên bụng, màu vàng xỉn, răng bọc viền vàng; rồi: bỏ hoa văn giữa bụng, hai hoa văn bên chạy dọc đường cong thân, răng vàng xỉn ở mé ngoài kéo xuống mũi; rồi: hoa văn hông ngắn, áp sát viền; "răng" là hai càng ngàm to bên dưới, bọc mũi nhọn, đường cắt chéo; rồi: đường cắt cong, nghiêng từ ngoài vào trong, hoa văn hông phải thấy rõ vòng xoắn; rồi: đường cắt cong chiều ngược lại, hoa văn hông xoắn hai đầu như dấu ngã, bên to bên bé; rồi: đẩy hoa văn hông lên cao hơn; rồi: bỏ răng trắng, hoa văn cánh ra xa người, thêm đường kẻ ở bụng; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-8. ma phong
 - **Tộc · hệ:** Ma · không nêu
 - **Bối cảnh:** Linh giới, ch.1554, cản đường ba người hai ngày
-- **Truyện tả:** Chỉ nhắc "ma phong"; đọc quanh các chỗ này thì nhiều khả năng là GIÓ ma, không phải ong (seq 1554:61, 1577-1582)
-- **Vẽ và lý do:** Giữ nguyên hình ong đen tím
-- **Cần soi:** User quyết: bỏ con này hay giữ (G-138)
-- **Duyệt:** 
+- **Truyện tả:** Chỉ nhắc "ma phong"; đọc quanh các chỗ này thì là GIÓ ma (seq 1554:61, 1582:61); seq 1587:47 tả ma phong màu đen xoay tròn thành cơn lốc cuồng bạo
+- **Vẽ và lý do:** Cơn lốc xám đen, đỉnh tan vào mây tối, khí u ám nhoè quanh thân, bụi dưới chân; không mặt, không phải linh thú
+- **Cần soi:** DB còn ghi "Đàn ong ma" (G-138)
+- **Duyệt:** User góp ý 2026-12-25: là cơn gió lốc xám đen kèm không khí u ám, không phải linh thú; rồi: lùn hơn, thêm aura bầu trời u ám rộng hơn; rồi: thử miệng lốc nằm trước và thấp hơn mây, user bảo quay lại bản trước; đã trả về, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-9. đàn ong đỏ
 - **Tộc · hệ:** Ma · huyết (bắn tia máu)
 - **Bối cảnh:** Linh giới, ch.2095
 - **Truyện tả:** Ong đỏ tươi to bằng ngón tay, tanh nồng, bay thành mây (seq 2158:75-77)
-- **Vẽ và lý do:** Không đổi: ong đỏ, kim đuôi đỏ máu
+- **Vẽ và lý do:** Một con lớn phía trước, ba con nhỏ phía sau, khói đỏ mờ bao quanh; kim đuôi đỏ máu
 - **Cần soi:** Nét còn hiền
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: vẽ thêm vài con phía sau, aura khói đỏ xung quanh; rồi: chỉ cần ba con, nhỏ lại, ở phía sau; rồi: ba con xa hơn, bé hơn, con chính còn 3/4; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-10. cự linh hoa
 - **Tộc · hệ:** Yêu · không nêu (ảo hóa)
 - **Bối cảnh:** Linh giới, ch.1377, huyễn hóa thành ốc đảo, mật làm thuốc
 - **Truyện tả:** Hoa khổng lồ cánh xám bạc, tâm đỏ máu, hai chân dài
-- **Vẽ và lý do:** Không mặt, chân mọc từ đài hoa
+- **Vẽ và lý do:** Một đóa hoa nở rộng nhìn chếch theo ảnh mẫu user gửi: cánh xám bạc mép lượn nhiều lớp, gân đỏ, cánh trước cuộn lên, nhụy và tâm đỏ máu; bỏ hai chân
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: gửi ảnh mẫu, chỉ cần vẽ một đóa hoa tâm đỏ máu; rồi: phần đỏ quanh nhụy lùi xuống một chút; rồi: user ngờ chi tiết hai chân dài không phải tả hoa này, đã đọc lại seq 1377:51, văn bản gán hai chân cho thân dưới của chính quái vật hoa, chờ user kết luận (hình không vẽ chân); đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ### 4-11. Phi Hồng Ngư
 - **Tộc · hệ:** Yêu · không nêu
 - **Bối cảnh:** Linh giới, ch.1664, sống đàn, đã tuyệt diệt, nội đan làm Thất Thải đan
 - **Truyện tả:** Dài nửa thước, bích lục, lưng hai cánh, đầu như độc xà, bụng có đôi móng trong suốt (seq 1664:61)
-- **Vẽ và lý do:** Đầu độc xà lấy từ khung rắn, má bạnh; đôi cánh mọc từ lưng; móng trong mờ dưới bụng
+- **Vẽ và lý do:** Thân vẽ lại một đường liền (lưng không gù, bụng ngực mượt), nằm chéo, ngắn lại theo góc nhìn từ phía trước, hai vây nhọn mọc dưới bụng; đầu độc xà lấy từ khung rắn, má bạnh; đầu nâng cao, thấy cổ; đôi cánh mọc từ lưng, một trước một sau thân; không vẽ móng vuốt (user bỏ, dù truyện tả đôi móng trong suốt)
 - **Cần soi:** -
-- **Duyệt:** 
+- **Duyệt:** User góp ý 2026-12-25: lưng hơi gù, bụng và ngực nét gấp không mượt, hai vây như bị rời; rồi: bỏ hai móng vuốt, hai vây lùi xuống bụng và sắc nhọn hơn, đuôi cá phải thẳng trục với thân đuôi; rồi: đầu rắn nâng cao hơn, cổ dài ra một chút, cánh gắn cao lên, một cánh trước một cánh sau thân; rồi: mặt nhìn thẳng mà thân nằm ngang là sai góc, thân phải chéo và ngắn lại; rồi: cánh trái xòe sang trái, ngược với cánh phải, đuôi to hơn; rồi: vây phải nằm trước bụng, hai cánh đối xứng, cánh trái dịch sang phải hai lần, hai cánh to 1,2 lần, bỏ lưỡi; đã sửa, **đã duyệt 2026-12-25** (user chốt cả lô)
 
 ## Lô 2-5: Khôi lỗi, quỷ thi, dáng người (14 con)
 

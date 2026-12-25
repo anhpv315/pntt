@@ -72,11 +72,11 @@ Lưu ý: số chương trong phiếu là read_order; file chương là seq (lệ
 | Song vĩ nhân diện hạt | 1062: lưng có văn mặt người, bốn cánh, hai đuôi; ấu trùng | một đuôi, cánh dán trên đuôi | hai đuôi, bốn cánh từ lưng, mặt người trên lưng |
 | Cự Tích Dịch | 1297: bích lục, đốm đen như đồng tiền, hai sừng đỏ như san hô, lưỡi dài trong suốt | sừng lệch | sừng mọc trên đầu |
 | cự giải | 1472: hai càng lớn, con ngươi xanh, giáp xanh có gai, tám chân | bọt lơ lửng | bỏ bọt, mắt xanh |
-| Bọ ngựa | 337: xám đen, mắt lục, cánh xám dài vài thước, chi trước như khảm đao | mắt cam | mắt lục, cánh từ lưng |
+| Kim Bối Yêu Lang (Bọ ngựa) | 337: xám đen, mắt lục, cánh xám dài vài thước, chi trước như khảm đao | mắt cam | mắt lục, cánh từ lưng |
 | Thiết Hỏa Kiến | 449: kiến cánh bay đàn, chưa thành hắc kim, sống nơi nóng có quặng đồng sắt | lửa bay trên râu | kiến đồng đỏ sắt, cánh từ lưng |
 | Tam Sắc Phệ Kim Trùng | 671-718: trùng ba sắc, đàn ánh vàng, dữ tợn | vạch màu đè mắt | mai chia ba màu |
 | Hắc Huyết Nghĩ | 1328: kiến máu đen, dài một thước, cánh xanh | cánh bị che | cánh xanh từ lưng |
-| ma phong | 1554: chỉ nhắc đàn ong ma | – | giữ |
+| ma phong | 1554:61, 1587:47: gió ma màu đen, xoáy thành cơn lốc (không phải ong) | hình ong | cơn lốc xám đen, khí u ám (user chốt 2026-12-25) |
 | đàn ong đỏ | DB 2095: ong đỏ to bằng ngón tay, bắn tia máu | vạch đỏ lơ lửng | bỏ vạch, kim đuôi đỏ máu |
 | cự linh hoa | 1377: cánh hoa to xám bạc, nhụy, tâm đỏ máu, hai chân dài | mặt người trên nhụy | nhụy đỏ không mặt, chân mọc từ đài hoa |
 | Phi Hồng Ngư | 1664: nửa thước, bích lục, lưng hai cánh, đầu như độc xà, bụng đôi móng trong suốt | hồng, cánh như nơ, thiếu đầu rắn và móng | vẽ lại dáng riêng |

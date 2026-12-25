@@ -19,7 +19,7 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Mắt/chi tiết thêm vào đầu: chèn ở cuối nhóm đầu, không chèn trước mõm (mắt khung vẽ sau mõm sẽ đè mất).
 - Số chương ở phiếu là read_order, file `data/chapters/NNNN.txt` là seq: tìm file bằng `grep -l "<tên>" data/chapters/*.txt`.
 
-## Kinh nghiệm từ góp ý duyệt đợt 2 (user, 2026-12-25; lô 2-1 và 2-2 đã duyệt)
+## Kinh nghiệm từ góp ý duyệt đợt 2 (user, 2026-12-25; lô 2-1 đến 2-4 đã duyệt)
 Đọc hết mục này trước khi vẽ hoặc sửa. Đặc tả và trạng thái duyệt từng con: `duyet-dot2.md`.
 
 ### Mẫu đã chốt, dùng lại hàm trong `dot2.py`, không vẽ lại từ đầu
@@ -104,6 +104,15 @@ Bản đầu đợt 2 đổi màu khung rồi dán chi tiết: đầu thứ hai 
 - Khói mờ, mép nhòe, không kẻ nét đậm trong làn khói (Hỏa Thiềm: ba lần vẽ nét đều bị chê, chốt bản không nét). Khói thay cho mây đặc có viền.
 - Con nhìn thẳng thì hơi thở phả thẳng về phía người xem, đối xứng, gốc đúng ở mũi hoặc miệng theo lời user.
 - Aura chọn theo hệ: lửa có lưỡi lửa bám mép thân, khói thì nhòe, băng và khôi lỗi là quầng nhạt. Bỏ bớt vật bên cạnh thân thì kiểm lại lưỡi lửa có bị rời thân không.
+
+### Góc nhìn, trùng, cá (user chốt ở lô 2-4)
+- **Mặt nhìn thẳng thì thân không nằm ngang**: thân phải chéo, ngắn lại, ngực rộng ở trước, thon nhanh về đuôi ở xa. Hai cánh, hai vây xòe hai bên, đối xứng qua đầu; vây phía gần nằm TRƯỚC bụng, lộ gốc bo tròn, phía xa nằm sau. Mẫu: `phi_hong()`.
+- Con nhìn nghiêng: hai sừng gần trùng nhau, chỉ lệch chút. Mẫu: `tich_dich()`.
+- Cánh thò ra sau đầu dễ trông như cái tai: phải đủ to. Đuôi cá vẽ đối xứng quanh trục thân đuôi.
+- Bọ mở cánh: hai mai phồng sát nhau, cánh trong nhạt màu ở sau, chân ngoài cùng ra sau, ngàm quặp về trước. Mẫu: `tam_sac()`.
+- "Màu san hô" là màu, không phải hình dáng san hô. "Răng" của kiến là hai càng ngàm to.
+- Tên có thể không phải con vật (ma phong là gió lốc): tra chương trước khi vẽ.
+- Hoa văn cổ: Cự Tích Dịch ở mũi và phần dưới hai đùi; Hắc Huyết Nghĩ ba nhánh nhỏ trên cánh, chữ S sát viền hông.
 
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).

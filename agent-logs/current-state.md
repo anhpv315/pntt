@@ -6,9 +6,9 @@ updated: 2026-12-25
 branch: web-wiki
 task: User duyệt từng con linh thú đợt 2 (lô 2-1 đến 2-5), sửa theo góp ý
 state: IN_PROGRESS
-stopped_at: Lô 2-1, 2-2, 2-3 đã duyệt xong; chưa bắt đầu góp ý lô 2-4
-next: Góp ý lô 2-4, 2-5; đổi màu khôi lỗi lô 2-5 theo quy tắc; rồi vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
-blocker: Chờ user góp ý lô 2-4; các câu cần chốt ở mục chi tiết
+stopped_at: Lô 2-1 đến 2-4 đã duyệt xong (50 con); chưa bắt đầu góp ý lô 2-5
+next: Đổi màu khôi lỗi lô 2-5 theo quy tắc, user góp ý lô 2-5; rồi vẽ lại 5 con đợt 1 theo mẫu lân, lang (G-135)
+blocker: Chờ user: khung dáng người (G-132), sửa DB x00114 và x00186 (G-138)
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 <!-- STATUS:END -->
 
@@ -16,9 +16,9 @@ changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot2-3.md
 - Đặc tả và trạng thái duyệt từng con: design/k7-linh-thu/duyet-dot2.md (64 con)
 - Mẫu user đã chốt, có hàm trong dot2.py: lan(), lang(), dau_ung(); kinh nghiệm góp ý ghi trong SKILL.md pntt-linh-thu và memory
 - Lôi Bằng điểu: tia sét chỉ để tạm, không lấy làm mẫu (G-136)
-- Lô 2-1, 2-2, 2-3 đã duyệt. Lô 2-4, 2-5 đã áp quy tắc chung và đối chiếu chương gốc, chờ user xem
-- Hoa văn cổ thú: hoa_van_co.py, đã áp 4 con (2 con thuộc lô 2-4, đặt trước khi user chỉnh vị trí)
-- Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; ma phong (G-138); ba màu Tam Sắc Phệ Kim Trùng; khung dáng người tạm (G-132)
+- Lô 2-1 đến 2-4 đã duyệt (50 con). Lô 2-5 (14 con) đã áp quy tắc chung và đối chiếu chương gốc, chờ user xem
+- Hoa văn cổ thú: hoa_van_co.py, đã áp 4 con, user đã duyệt cả 4
+- Chờ user chốt: màu và số móng Thiên Long; Hỏa Thiềm đợt 1 trên web có thay bằng hình mới không; hoa văn cổ chỉ cho con gọi đích danh "cổ thú" hay mọi thú Linh Giới; sửa DB x00186 ma phong thành gió, tách đàn trùng 1579–1581 (G-138); sửa DB x00114 thành Kim Bối Yêu Lang (lộ tên sớm: xuất hiện 336, gọi tên 340); hai chân dài của cự linh hoa (seq 1377, hình không vẽ); khung dáng người tạm (G-132)
 - Chưa xuất web (G-133)
 
 ### ✅ 2026-12-25 — Vẽ lại linh thú đợt 2 lô 1–4
