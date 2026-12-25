@@ -1,4 +1,5 @@
 """Thử áp sét kiểu 7 (Minh Lôi Thú) lên hai cánh Lôi Bằng điểu, chỉ để user tham khảo; bản chính vẫn là dot2.loi_bang() -> thu-loi-bang.svg/png."""
+import math
 import re
 import sys
 
@@ -14,6 +15,16 @@ TIA = (([(157, -226), (136, -198), (144, -190), (113, -160), (120, -151), (88, -
        ([(-82, -194), (-99, -168), (-91, -163), (-115, -138), (-106, -131), (-127, -107), (-120, -102), (-139, -80)],
         [[(-99, -168), (-115, -173), (-119, -166), (-139, -174)], [(-106, -131), (-96, -117), (-89, -120), (-77, -100)]],
         [(-134, -226), (-141, -211), (-134, -209), (-143, -192)]))
+
+
+def doi_tia(q, goc, dx, dy, tam=(-110, -137)):
+    """Xoay tia lớn và nhánh quanh tâm (goc dương = đầu trên ngả sang trái) rồi dời; sợi mảnh giữ nguyên."""
+    c, n = math.cos(math.radians(goc)), math.sin(math.radians(goc))
+    f = lambda ds: [(tam[0] + (x - tam[0]) * c + (y - tam[1]) * n + dx, tam[1] - (x - tam[0]) * n + (y - tam[1]) * c + dy) for x, y in ds]
+    return f(q[0]), [f(b) for b in q[1]], q[2]
+
+
+TIA = (TIA[0], doi_tia(TIA[1], 13, -9, -4))      # user 2026-12-25: cánh trái xoay một chút, lùi ra ngoài
 
 
 def thu(ruot, vien):
