@@ -295,9 +295,9 @@ Cách duyệt: ghi ở dòng **Duyệt** (ok / sửa gì / bỏ), hoặc nhắn 
 - **Tộc · hệ:** Yêu · không nêu (cột sáng lam)
 - **Bối cảnh:** Linh giới, seq 1685–1686, bị Hàn Lập giết lấy nội đan
 - **Truyện tả:** Như rùa biển thật lớn, trên lưng hơn mười xúc tu như vòi bạch tuộc; phun cột sáng lam
-- **Vẽ và lý do:** Chân thành vây bơi; viền chân mai là dải sóng cổ mạ vàng (`HV.dai_song()`), hai bên đổ ra ngoài, cắt gọn theo hình viền mai (dấu cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
+- **Vẽ và lý do:** Chân thành vây bơi; viền chân mai là dải sóng cổ mạ vàng (`HV.dai_song()`), hai bên đổ ra ngoài, cắt gọn theo hình viền mai, khuất sau đầu; hoa văn cổ ở mũi, đầu cuộn ôm lỗ mũi (dấu cổ thú, seq 1688); 11 vòi bạch tuộc thon dần, có giác mút, mọc từ sống mai
 - **Cần soi:** Màu tím của vòi tự chọn
-- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; rồi: sóng cách điệu bằng hoạ tiết cổ, mạ vàng; rồi: hình chữ S cuộn hai đầu nằm ngang, móc liên tục thành dải viền; rồi user chỉnh từng bước trên bản thử và chốt dải sóng (nghiêng 30 độ, xếp sát, đầu to đè đầu nhỏ, tô vàng kín khoảng trống liền đường viền chân); đã thay vào mai; rồi: cho bé lại, cắt theo viền mai; đã sửa, chờ xem lại
+- **Duyệt:** User góp ý 2026-12-25: vòi có cái trước mai, có cái sau mai đan xen, cái trước mai hiện chân tròn (sáu vòi trước, năm vòi sau); aura sáng màu lam nhạt; rồi: vòi sau phải ngắn hơn vòi trước, chênh không nhiều và không đều; rồi: xoá hoa văn cổ, viền mai đổi thành sóng cuộn cổ; rồi: sóng cách điệu bằng hoạ tiết cổ, mạ vàng; rồi: hình chữ S cuộn hai đầu nằm ngang, móc liên tục thành dải viền; rồi user chỉnh từng bước trên bản thử và chốt dải sóng (nghiêng 30 độ, xếp sát, đầu to đè đầu nhỏ, tô vàng kín khoảng trống liền đường viền chân); đã thay vào mai; rồi: cho bé lại, cắt theo viền mai; rồi: xoá phần dưới cổ, thêm hoa văn ở mũi; đã sửa, chờ xem lại
 
 ### 3-11. Huyền Vũ
 - **Tộc · hệ:** Chưa có mục trong DB · không nêu

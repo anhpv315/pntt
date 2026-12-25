@@ -997,9 +997,12 @@ def thach_nguyen():
     # cổ thú (user 2026-12-25): bỏ hoa văn trên trán, mai, vây; chính viền mai là dải sóng cuộn kiểu cổ
     vien = re.search(r'<path d="' + re.escape(VIEN_MAI[9:]) + r'[^>]*/>', s)[0]
     # user 2026-12-25: dải sóng cổ mạ vàng làm viền chân mai, cỡ vừa bề dày viền, cắt theo đúng hình viền mai
-    dv = G.duong(vien, VIEN_MAI[9:])
-    song = HV.dai_song(lambda x: -24.6 - 13.5 * (x / 112) ** 2, 114, .56, 7, x_mut=130)
+    # mép dưới viền nâng lên ở giữa để khuất hẳn sau đầu, không lòi ra dưới cổ
+    dv = 'M-112,-62 C-80,-42 80,-42 112,-62 C120,-54 120,-42 112,-36 C80,-25 -80,-25 -112,-36 C-120,-42 -120,-54 -112,-62Z'
+    song = HV.dai_song(lambda x: -29.8 - 8.3 * (x / 112) ** 2, 114, .56, 7, x_mut=130)
     s = s.replace(vien, G.cat('vien-song', dv, G.p(dv, '#1F4A5A', 0) + song))
+    # hoa văn mũi: đầu cuộn ôm lỗ mũi, đuôi vuốt sang hai bên (như Hỏa Thiềm)
+    s += HV.doi(HV.moc(12, -55, 90, .62, 56, -8, 10, 8.4, 1.1) + G.e(12, -55, 2.4, 2.9, VIEN, 0))
     return T(aura_khoi(s, (), (), '#96D4FF', 2) + s)          # user 2026-12-25: aura sáng lam nhạt
 
 
