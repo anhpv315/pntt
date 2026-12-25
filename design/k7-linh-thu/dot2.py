@@ -745,7 +745,8 @@ def tran_ung(da, f, sau=False):
     xoe = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">{v(x, y, k)}</g>'      # gốc vuốt giữ nguyên, chỉ mũi hơi giãn ra (user 2026-12-25)
     if sau:      # chân sau: vuốt chĩa xuống rồi cong mũi về phía sau (user 2026-12-25)
         cong_ = lambda x, y, k, g: f'<g transform="rotate({g} {x} {y})">' + G.p(f'M{x + 5.5},{y - 3} C{x + 7},{y + 12 * k:.1f} {x - 1},{y + 25 * k:.1f} {x - 17 * k:.1f},{y + 25 * k:.1f} C{x - 8 * k:.1f},{y + 19 * k:.1f} {x - 5.5},{y + 11 * k:.1f} {x - 5.5},{y - 1}Z', f, 3.4) + '</g>'
-        return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + cong_(-14, 8, .84, 6) + cong_(-4.5, 13, .8, 0) + cong_(5, 13.5, .76, -6)
+        ngon = 'M0,0 L-9,6.5 M0,0 L-3,11 M0,0 L4,11.5'
+        return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + cong_(-10.5, 9.5, .84, 6) + cong_(-3.8, 12.8, .8, 0) + cong_(2.8, 13.8, .76, -6)      # gốc ba vuốt sát nhau, chồng lên nhau nhiều hơn (user 2026-12-25)
     return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14, 5, .84, 11) + xoe(-6, 12.5, .77, 0) + xoe(4, 14.5, .72, -11)
 
 
@@ -775,8 +776,9 @@ def vuot_giao(s, f, truoc=30, sau=48, k=1):
             got, thit = lat + got + '</g>', lat + thit + '</g>'
         dui, sau_goi = ('-26-20-44-4', '-42 33.2') if la_sau else ('-26-20-45-5', '-32 27')
         dui_v, sau_v = ('-36-10-45 1', '-43 33.4') if la_sau else ('-38-8-47 1', '-41 31')
+        noi = 'C-17 23.5-8 18 0 12' if la_sau and da == '#3E6893' else ''      # chân sau xa: kéo nét dưới vào khuất sau thân, không để hở (user 2026-12-25)
         chan_, n2 = re.subn(r'd="M-4-24[^"]*"', f'd="M-4-24C{dui} {ong_}C{sau_goi}-10 24 14 12C24-2 12-26-4-24Z"', m[1])
-        chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26"', chan_)
+        chan_, n3 = re.subn(r'd="M-26-17[^"]*"', f'd="M-26-15C{dui_v} {ong_}C{sau_v}-33 28-25 26{noi}"', chan_)
         assert n2 == n3 == 1
         return dat(-101, 34, k, duoi, goc) + got + chan_ + thit + dat(-101, 34, k, tren, goc)
     s, n = re.subn(ba, thay, s)
