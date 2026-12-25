@@ -56,28 +56,25 @@ def thuon_pts(pts, day, ngon=.25):
 
 
 def sosi(x0, y0, L, a0, dau, rng, uon=26, bien=11):
-    """Một sợi đuôi cong vặn tự nhiên: hướng a0 (độ, -90 là thẳng lên), dài L, dau = -1 chếch/cuộn sang trái, +1 sang phải. Hướng đổi theo sóng sin ngẫu nhiên (biên độ bien, tần số và pha random) cộng đà chếch dần uon độ; ba mươi phần trăm cuối cuộn xoắn ốc thu dần. Trả về d."""
-    f1, f2 = rng.uniform(.7, 1.4), rng.uniform(1.6, 2.6)
-    p1, p2 = rng.uniform(0, 6.28), rng.uniform(0, 6.28)
-    b1, b2 = bien * rng.uniform(.7, 1.1), bien * rng.uniform(.25, .5)
-    n, m = 46, 26
-    pts, x, y = [(x0, y0)], x0, y0
+    """Một sợi đuôi dáng xúc tu (user 2026-12-26): gốc (x0, y0) hướng a0 (độ, -90 thẳng lên) giữ nguyên; thân là MỘT đường cong liền mềm
+    (đà chếch dần uon độ về phía dau, một nhịp uốn chậm biên độ bien, tần số và pha ngẫu nhiên), độ cong tăng liên tục về ngọn thành vòng cuộn lỏng;
+    thuôn dần từ gốc tới ngọn rất mảnh. dau = -1 chếch/cuộn sang trái, +1 sang phải. Trả về d."""
+    f1, p1 = rng.uniform(1.35, 1.6), rng.uniform(-.25, .25)    # cả chùm uốn cùng nhịp chữ S, mỗi sợi lệch nhẹ: chảy xuôi, không bắt chéo
+    b1 = bien * rng.uniform(.8, 1.15)
+    chieu = dau                                                  # ngọn cuộn ra ngoài
+    cuon = rng.uniform(230, 280)
+    n = 90
     ds = L / n
+    pts, x, y = [(x0, y0)], x0, y0
     for k in range(1, n + 1):
         t = k / n
-        a = a0 + dau * uon * t * t + b1 * math.sin(6.283 * f1 * t + p1) * min(1, t * 3) + b2 * math.sin(6.283 * f2 * t + p2) * min(1, t * 3)
-        x += ds * math.cos(math.radians(a))
-        y += ds * math.sin(math.radians(a))
+        a = (a0 + dau * uon * t ** 1.6 + b1 * math.sin(math.pi * f1 * t + p1) * min(1, t * 2.5)
+             + chieu * cuon * max(0, (t - .68) / .32) ** 1.7)
+        buoc = ds * (1 - .6 * max(0, (t - .68) / .32))      # bước ngắn dần ở ngọn: vòng cuộn thu nhỏ tự nhiên
+        x += buoc * math.cos(math.radians(a))
+        y += buoc * math.sin(math.radians(a))
         pts.append((x, y))
-    w = [.6 + .8 * k / m for k in range(m)]
-    tong = sum(w)
-    quay = rng.uniform(290, 340)
-    for k in range(m):
-        a += dau * quay * w[k] / tong
-        x += (L / 100) * 1.9 * (1 - .72 * k / m) * math.cos(math.radians(a))
-        y += (L / 100) * 1.9 * (1 - .72 * k / m) * math.sin(math.radians(a))
-        pts.append((x, y))
-    return thuon_pts(pts, 7.4, .3)
+    return thuon_pts(pts, 7.4, .14)
 
 
 def lien_khoi(ds, mau, net, vien='#17191F'):
@@ -354,10 +351,10 @@ def di_thu_dau_ca():
     soi = []
     rng = random.Random(20261226)      # ngẫu nhiên nhưng cố định, để vẽ lại ra đúng hình cũ
     # sáu sợi sau: gốc gọn, chếch dần ra hai bên theo đà cong, dài hơn ba sợi trước một chút để lộ ra (user 2026-12-26)
-    for x0, a0, L, dau in ((182, -100, 104, -1), (184, -95, 124, -1), (186, -92, 112, -1), (186, -88, 110, 1), (188, -85, 126, 1), (190, -80, 100, 1)):
-        soi.append(sosi(x0, -104, L, a0, dau, rng, 34, 7))
+    for x0, a0, L, dau in ((182, -100, 140, -1), (184, -95, 166, -1), (186, -92, 150, -1), (186, -88, 146, 1), (188, -85, 170, 1), (190, -80, 134, 1)):
+        soi.append(sosi(x0, -104, L, a0, dau, rng, 30, 15))
     # ba sợi trước: gốc giữ nguyên, sát nhau, cùng cuộn sang trái; độ dài lệch nhau
-    truoc = [sosi(180.2 + i * 4.85, -98, L, -91 + i * 6, -1, rng, 16, 5) for i, L in enumerate((78, 96, 86))]
+    truoc = [sosi(180.2 + i * 4.85, -98, L, -91 + i * 6, dau, rng, 14, 12) for i, (L, dau) in enumerate(((108, -1), (130, -1), (118, 1)))]
     bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
     mieng = f'<clipPath id="dtc-mieng"><rect x="150" y="-107" width="80" height="22"/></clipPath><g clip-path="url(#dtc-mieng)"><path d="{khuc}" fill="#F0BE3A"/></g>'      # che gốc ba sợi trước bằng chính hình khúc đuôi (nét kết thúc, không cắt clip)
     duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + lien_khoi(truoc, '#F0BE3A', 3) + mieng + bung + '</g>'

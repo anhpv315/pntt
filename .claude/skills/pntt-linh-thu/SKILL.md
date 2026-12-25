@@ -144,6 +144,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Vây cá trên đầu: gốc giữa đầu, nằm phía trước mặt (đè lên đầu).
 - **Aura lửa cho MỌI con (thú, trùng, người)**: một ngọn lửa lớn màu nhạt phía sau bao lấy cả thân, mép nhòe, không viền: `dot4.aura_ngon(id, x, y, kx, ky)`. Không dùng `d.aura_lua()` rải từng lưỡi lửa quanh mép (user chê "rất phèn"). Ngọn cao nhất nằm sau đầu (lật kx âm nếu đầu bên trái).
 - **Một đuôi tõe thành nhiều sợi** (mẫu `dot4.di_thu_dau_ca()`, user 2026-12-26 sau 5 lần sửa): vẽ khúc đuôi nối + mọi sợi thành MỘT khối bằng `dot4.lien_khoi()` (kẻ viền mọi mảnh trước, nét chỉ stroke không tô ruột, rồi tô ruột mọi mảnh đè lên): chỉ một viền bao ngoài, chỗ tõe không có nét ngăn. Cắt chóp đuôi gốc bằng clipPath; mép khúc nối bám đúng tọa độ mép đuôi gốc (`t.ong`), thu vào nửa độ dày viền để hai viền trùng; vùng clip của khối chồng 1–2 đơn vị qua đường cắt. Các sợi vừa ra khỏi đuôi đã tách rồi chạy gần song song, không bắt chéo, không xòe quạt. Không ghép sợi rời vào đuôi (phủ mảng, giấu gốc sau chóp đều sai).
+- Sợi dáng xúc tu (`dot4.sosi()`): một đường cong liền, các sợi cùng chùm uốn cùng nhịp (lệch nhẹ) để không bắt chéo, thuôn dần tới ngọn mảnh, chỉ khoảng 30% cuối cuộn lỏng; không dùng gợn sóng vụn, không cuộn xoắn ốc chiếm nửa sợi (thành móc gậy, dương xỉ).
 - Muốn nhiều bộ phận liền khối (sừng nhánh, đuôi tõe, gạc): luôn dùng cách kẻ viền trước, tô ruột sau, không ghép mảnh có viền riêng.
 - Nhiều đầu trên thú bốn chân: đầu gắn thẳng vào vai, thấp, không vẽ cổ (user 2026-12-26).
 
