@@ -795,11 +795,11 @@ def vuot_giao(s, f, truoc=30, sau=0, k=1, co_sau=.92):
 
 
 RAU_CU = '<path d="M80 584C120 572 146 594 164 610C190 630 224 622 216 600C212 592 202 594 202 602" fill="none" stroke="#17191F" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />'
-RAU_RONG = ((76, 588), (112, 568, 160, 570, 206, 582), (254, 595, 298, 612, 296, 648), (294, 676, 258, 676, 258, 652), (258, 636, 278, 634, 278, 648))      # đường giữa râu, toạ độ đầu khung 11; đi giữa hai chóp bờm
+RAU_RONG = ((78, 586), (114, 568, 154, 574, 194, 584), (244, 597, 316, 612, 318, 572), (318, 550, 289, 551, 291, 572), (293, 584, 306, 582, 305, 573))      # đường giữa râu, toạ độ đầu khung 11; đi giữa hai chóp bờm
 
 
-def rau_rong(s, mau='#EFE3C2', duong=RAU_RONG, day=10, vien=5):
-    """Râu rồng khung 11: thân sáng màu có viền, mảnh, thuôn hai đầu, cong xuống rồi cuộn vào trong ở ngoài mép bờm để không lẫn vào viền bờm (user 2026-12-25)."""
+def rau_rong(s, mau='#EFE3C2', duong=RAU_RONG, day=6.5, vien=3.6):
+    """Râu rồng khung 11: thân sáng màu có viền, mảnh, thuôn hai đầu, dáng gần như râu cũ: võng nhẹ xuống rồi cuộn lên ở ngoài mép bờm, để không lẫn vào viền bờm (user 2026-12-25)."""
     assert s.count(RAU_CU) == 2
     x0, y0 = duong[0]
     diem = []
