@@ -749,7 +749,7 @@ def tran_ung(da, f, sau=False):
     return n_(ngon, 21, '#17191F'), n_(ngon, 12, da) + xoe(-14, 5, .84, 11) + xoe(-6, 12.5, .77, 0) + xoe(4, 14.5, .72, -11)
 
 
-def vuot_giao(s, f, truoc=30, sau=32, k=1):
+def vuot_giao(s, f, truoc=30, sau=48, k=1):
     """Đổi móng bẹt của khung 11 thành nguyên bàn chân ưng (user 2026-12-25). Chân trước nghiêng truoc độ về phía trước, chân sau vuốt chĩa xuống, mũi cong về phía sau, rồi xoay sau độ cho vuốt hướng ra đằng sau (chỉ đổi góc, giữ chiều cong)."""
     chan = iter(((truoc + 16, '#3E6893', False), (sau + 14, '#3E6893', True), (truoc + 14, '#4F7DAE', False), (sau + 16, '#4F7DAE', True)))      # trước xa, sau xa, trước gần, sau gần; cộng bù góc xoay của chân
     ba = r'(?:<path d="M-96 (?:23|30|37)\.5Q[^>]*/>\s*){3}(<path d="M-4-24[^>]*/>\s*<path d="M-26-17[^>]*/>)'
