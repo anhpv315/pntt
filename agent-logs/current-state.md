@@ -5,9 +5,9 @@ project: pntt
 updated: 2026-12-25
 branch: web-wiki
 task: Linh thú: lọc đợt 4 (G-143) trước khi vẽ
-state: PAUSED
-stopped_at: Đã deploy Mặc Giao thân trắng, cỡ hình mới, ẩn 7 động vật thường (DB máy chủ + curate hidden)
-next: Lọc đợt 4: đọc chương gốc, loại hình thái phép, biến thân, pháp khí khỏi loc-dot4.md (G-143)
+state: IN_PROGRESS
+stopped_at: Lọc đợt 4: 25 gói ở design/k7-linh-thu/loc4/, đang chạy worker gói 01-08
+next: Chạy nốt gói chưa có kq-NN.json theo loc4/prompt.md, rồi loc4_goi.py --gop, trình user danh sách ẩn
 blocker: -
 changelog: agent-logs/changelogs/2026-12-25-linh-thu-dot-bu-va-web.md
 <!-- STATUS:END -->
