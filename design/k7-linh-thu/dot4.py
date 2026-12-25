@@ -313,10 +313,10 @@ def di_thu_dau_ca():
             'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
     soi = []
     huong = lambda g: (math.cos(math.radians(g)), math.sin(math.radians(g)))
-    for i, L in enumerate((72, 86, 72)):      # user 2026-12-26: phần tõe nhỏ lại, chỉ hiện ba sợi
-        g0 = -110 + i * 26         # hướng lúc tách: vừa ra khỏi đuôi đã rời nhau
+    for i, L in enumerate((60, 72, 84)):      # user 2026-12-26: ba sợi sát nhau, chùm hẹp bằng bề ngang đuôi, không thắt cổ chai; sợi phải dài nhất để ngọn cuộn sang trái không đè sợi bên
+        g0 = -91 + i * 6           # gần song song
         g1 = -84 + (g0 + 84) * .3  # rồi chạy gần song song theo hướng chung, bó gọn, không xòe quạt
-        x0, y0 = 179 + i * 6, -104
+        x0, y0 = 180.2 + i * 4.85, -104
         (ax, ay), (bx, by) = huong(g0), huong(g1)
         P1 = (x0 + .22 * L * ax, y0 + .22 * L * ay)
         P2 = (P1[0] + .45 * L * bx, P1[1] + .45 * L * by)
@@ -325,7 +325,7 @@ def di_thu_dau_ca():
         cuon = [(P3[0] - 10 * c, P3[1] - 8 * c, P3[0] - 20 * c, P3[1] + 2 * c, P3[0] - 14 * c, P3[1] + 10 * c), (P3[0] - 9 * c, P3[1] + 15 * c, P3[0] - 4 * c, P3[1] + 9 * c, P3[0] - 7 * c, P3[1] + 5 * c)]
         soi.append(thuon_d((x0, y0), [(x0 + .12 * L * ax, y0 + .12 * L * ay, P1[0] - .1 * L * bx, P1[1] - .1 * L * by, *P1),
                                       (P1[0] + .2 * L * bx, P1[1] + .2 * L * by, P2[0] - .15 * L * bx, P2[1] - .15 * L * by, *P2),
-                                      (P2[0] + .15 * L * bx, P2[1] + .15 * L * by, P3[0] + 6, P3[1] + 10, *P3)] + cuon, 6.5, .25))
+                                      (P2[0] + .15 * L * bx, P2[1] + .15 * L * by, P3[0] + 6, P3[1] + 10, *P3)] + cuon, 7.4, .25))
     bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
     duoi = '<clipPath id="dtc-tren"><path d="M-400 -106.3L400 -74.3V-600H-400Z"/></clipPath><g clip-path="url(#dtc-tren)">' + lien_khoi([khuc] + soi, '#F0BE3A', 3) + bung + '</g>'
     s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
