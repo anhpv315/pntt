@@ -738,9 +738,22 @@ def phi_xa():
     return canh_ret() + s + dat(0, -196, 1, dat(0, 203, 1, han_khi()), -5)
 
 
+def vuot_giao(s, f):
+    """Đổi móng bẹt của khung 11 thành trảo ưng (user 2026-12-25): ba vuốt cong nhọn cùng chiều, không xòe. Chân trước (hai chân hướng trái) vuốt chếch về trước, chân sau (hai chân lật) quặp nhẹ về sau."""
+    v = lambda y, x1, y1, c: f'M-92 {y - 6}Q{x1 + c} {y - 9} {x1} {y1}Q{x1 + c + 15} {y + 9} -92 {y + 6}Z'      # gốc y, mũi (x1, y1), c = độ quặp (nhỏ là quặp hơn)
+    truoc = ((24, -150, 45, 24), (35, -142, 61, 18), (44, -125, 72, 12))
+    sau = ((24, -142, 58, -5), (35, -129, 71, -3), (44, -113, 78, 0))
+    dem = iter((truoc, sau, truoc, sau))      # thứ tự chân trong khung: trước xa, sau xa, trước gần, sau gần
+    ba = r'(?:<path d="M-96 (?:23|30|37)\.5Q[^>]*/>\s*){3}'
+    s, n = re.subn(ba, lambda m: ''.join(p(v(*q), f, 3.8) for q in next(dem)), s)
+    assert n == 4
+    return s
+
+
 def giao_long_trang():
     """2242:105: giao long màu trắng dài đến mấy chục trượng. Khung rồng bay, bỏ mây; bờm, bụng cùng tông trắng bạc."""
     s = re.sub(r'<g transform="translate\((?:128,-8|-122,-4)\)[^>]*><path[^>]*/><path[^>]*/></g>', '', G.doc('11'))
+    s = vuot_giao(s, '#C3CCD8')
     return T(G.to(s, {'#4F7DAE': '#F4F6FA', '#3E6893': '#B8C2D0', '#EFE3C2': '#DCE7F1', '#F0E3BC': '#DCE7F1', '#CBB98A': '#A3B5C8', '#E2B24A': '#AFC1D6', '#F2D27A': '#8FBBE0', '#F0C24A': '#F0C24A'}))
 
 
