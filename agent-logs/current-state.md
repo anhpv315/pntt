@@ -4,13 +4,22 @@
 project: pntt
 updated: 2026-12-26
 branch: web-wiki
-task: Linh thú đợt 4: vẽ 757 con theo 51 lô (ke-hoach-dot4.md)
-state: PAUSED
-stopped_at: Lô 4-01 sửa 5 vòng theo góp ý; user để tạm (chưa hài lòng đuôi dị thú đầu cá, mép bụng cự kình); chưa commit
-next: Chờ user: commit lô 4-01 hoặc góp ý tiếp; sau đó vẽ lô 4-02 (rắn, giao)
-blocker: Chờ user: commit lô 4-01; deploy DB (ẩn 241 mục)
+task: Linh thú đợt 4 lô 4-01 (rồng, 17 ô) đã duyệt
+state: DONE
+stopped_at: Lô 4-01 xong, user duyệt, đã commit; lô kế: 4-02 (rắn, giao); deploy DB ẩn 241 mục do user
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-01.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-26 — Lô 4-01 linh thú hoàn tất
+- dot4.py: cu_kinh_mau, di_thu_mau bọc to_cu_kinh.py, to_di_thu.py
+- Trấn tông tam thú x00385 để sau (G-145)
+
+### 🚧 2026-12-26 — Lô 4-01: dị thú đầu cá + cự kình tô trên SVG user (chưa commit)
+- to_di_thu.py: tô mau-user/rong_ran_net_den.svg -> di-thu-dau-ca-mau.svg/png; đã chốt đường bụng đuôi (A,B,C), xóa 2 gai cuối, vẽ lại 2 gai nhỏ dần
+- to_cu_kinh.py: tô mau-user/ky_lan_bien_net_den.svg -> cu-kinh-mau.svg/png, mặt cự kình cũ thay mặt dễ thương, xúc tu phải bịt đầu hở
+- Bài học: nhờ user gửi SVG/ảnh mẫu sớm; giữ nét đen user; user nói 'đúng rồi' thì dừng; đo tâm nét đen trước khi đặt điểm
 
 ### 🚧 2026-12-26 — Đợt 4 linh thú: lô 4-01 rồng (để tạm, chưa commit vòng sửa cuối)
 - design/k7-linh-thu/dot4.py -> dot4-4-01.png; phiếu và phân vân ở duyet-dot4-01.md

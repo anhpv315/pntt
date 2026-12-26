@@ -339,6 +339,25 @@ def cu_kinh():
     return G.dat(-6, 0, .88, s + noi + goc + gan + phu + G.dat(-82, -234, 1, sung, -12))
 
 
+def giao_duoi(P):
+    """Như t.giao_cuon nhưng đuôi đi theo các điểm P (x, y, bán kính): gai lưng, dải bụng, vạch bụng, viền của đuôi liền một mạch, không cắt vá.
+    Viền đuôi bỏ cạnh đầu (đầu đuôi để hở cho gắn bộ phận khác). Dùng trong D1.nhuom như t.giao_cuon."""
+    b = t.But('d', '#17191F', t.NET)
+    duoi = t.cong(P)
+    s = t.gai(b, duoi[:-12], 1, .5) + t.than_giao(b, duoi)
+    vien_kin = t.dai(duoi, 1, -1)
+    moc_ = f'd="{vien_kin}" fill="none"'
+    assert s.count(moc_) == 1, s.count(moc_)
+    s = s.replace(moc_, f'd="{t.L(t.ong(duoi, 1))} {t.L(t.ong(duoi, -1))}" fill="none"')      # chỉ hai mép, không kẻ cạnh đầu đuôi
+    co = t.cong([(34, -70, 40), (40, -120, 40), (16, -168, 37), (0, -214, 34)])
+    s += t.gai(b, co, 1, .45, .9) + t.gai(b, co, -1, .45, .9)
+    s += b.p(t.dai(co, 1, -1), t.MUC, 0) + b.p(t.dai(co, .6, -.6), t.BUNG, 0) + ''.join(b.n_(f'M{x - r * .56:.0f} {y:.0f}Q{x:.0f} {y + 9:.0f} {x + r * .56:.0f} {y:.0f}', 3, t.VAN) for x, y, r, a in t.deu(co, .5)[2:]) + b.n_(t.L(t.ong(co, 1))) + b.n_(t.L(t.ong(co, -1)))
+    vay = lambda y, X: ''.join(b.n_(f'M{x - 8} {y}Q{x} {y + 9} {x + 8} {y}', 2.8, '#6A768E') for x in X)
+    s += b.p('M-84-122C-40-104 50-104 92-122C124-122 130-72 100-62C50-44-50-44-98-62C-124-74-116-122-84-122Z', t.MUC) + vay(-94, (-84, -50, -16, 18, 52, 86)) + vay(-78, (-67, -33, 1, 35, 69))
+    s += b.p('M-120-74C-60-52 60-52 120-74C158-72 162-16 124-6C60 8-60 8-124-6C-162-16-158-72-120-74Z', t.MUC) + vay(-42, (-122, -88, -54, -20, 14, 48, 82, 116)) + vay(-24, (-105, -71, -37, -3, 31, 65, 99))
+    return t.bong(150) + s + t.dat(0, -254, 1.06, t.dau_giao(b, sung_giua=True)), duoi
+
+
 def di_thu_dau_ca():
     """1699: dưới kén có mười hai dị thú khổng lồ khô quắt: "có con có hai đầu, sáu mắt, bốn cánh, ba trảo, thậm chí trong đó còn có một con đầu cá mình giao long, toàn thân kim quang chói mắt thế nhưng lại có tới chín cái đuôi mảnh khảnh, bộ dáng xinh đẹp cực kỳ".
     Hình đại diện: con đầu cá mình giao long (con duy nhất tả đủ). Thân giao cuộn vàng kim, quầng kim quang; đầu bỏ sừng, tai, nanh, râu; miệng cá chu; vây cá mọc giữa đầu phía trước.
@@ -350,60 +369,110 @@ def di_thu_dau_ca():
     mieng = G.dat(0, ngoai_dau(600), 1, p('M-14,-4 C-14,-12 14,-12 14,-4 C14,6 -14,6 -14,-4Z', '#F2A08A', 3) + n_('M-10,-3 L10,-3', 2.4))
     s = s.rstrip() + G.dat(0, ngoai_dau(372), 1, vay_ca) + mieng      # vây gốc giữa trán, nằm trên mặt
     import math
-    # MỘT cái đuôi tõe ra chín sợi mảnh, liền khối (user 2026-12-26): cắt chóp đuôi gốc theo đường L; khúc đuôi thuôn tiếp từ chỗ cắt lên chỗ tõe,
-    # chín sợi mọc từ đầu khúc, xếp theo thứ tự, cùng uốn nhẹ, ngọn cuộn; khúc + chín sợi vẽ bằng lien_khoi() nên chỉ có một đường viền bao ngoài.
+    # cắt chóp đuôi gốc theo đường L_CAT; khúc cổ thuôn tiếp từ chỗ cắt; chùm xúc tu (file user) gắn vào đầu khúc cổ (user 2026-12-26)
     L_CAT = 'M150 -86L300 -80'
-    # mép khúc bám đúng mép đuôi gốc (lấy từ t.ong của đường đuôi), thu vào 1 để viền lien_khoi (nằm ngoài mép) trùng viền đuôi gốc (nằm giữa mép)
-    khuc = ('M166.5,-68 L167.9,-75.8 L169.2,-78.9 L170.4,-82.1 L171.5,-85.4 L172.4,-88.7 L173.3,-92 L174,-95.2 C174.8,-100 175.6,-103 176.4,-105 '
-            'C181,-108 189,-108 193.6,-104.5 C193.7,-102 193.4,-102 193.8,-98.9 L194.4,-94.9 L194.9,-90.8 L195.2,-86.5 L195.3,-82.1 L195.3,-77.7 L195,-73.1 L194.5,-68.5Z')
-    # user 2026-12-26: đuôi thuôn liền tới chóp nhỏ, chín xúc tu MẢNH xòe nhẹ thành ngôi sao nhỏ về phía xa thân;
-    # mọi đường là cong liền mịn (đổi hướng từ từ qua nhiều bước nhỏ), chiều uốn và chiều móc ngọn xen kẽ giữa các sợi; một màu, một viền liền
+
     def duong(x, y, goc, L, f, n=140, thu=0):
-        """Đường cong liền: đi từ (x, y) theo hướng goc + f(t) độ, dài L; thu: bước ngắn dần ở cuối (móc ngọn chặt hơn)."""
+        """Đường cong liền: đi từ (x, y) theo hướng goc + f(t) độ, dài L; thu: bước ngắn dần ở cuối."""
         pts = [(x, y)]
         for k in range(1, n + 1):
-            t = k / n
-            a_ = math.radians(goc + f(t))
-            buoc = L / n * (1 - thu * sm(t, .6, 1))
+            t_ = k / n
+            a_ = math.radians(goc + f(t_))
+            buoc = L / n * (1 - thu * sm(t_, .6, 1))
             x += buoc * math.cos(a_)
             y += buoc * math.sin(a_)
             pts.append((x, y))
         return pts
 
-    def tron(x, y, r):
-        return f'M{x - r:.2f},{y:.2f} A{r:.2f},{r:.2f} 0 1,0 {x + r:.2f},{y:.2f} A{r:.2f},{r:.2f} 0 1,0 {x - r:.2f},{y:.2f}Z'
-
-    # khúc đuôi: bắt đầu trùng đường giữa và bề ngang đuôi gốc (t.ong của đường đuôi, y -72 tới -84), rồi thuôn tiếp bằng đường cong liền, hơi uốn ra ngoài
-    than_ = [(181.2, -72.2), (182.1, -76.0), (182.8, -79.9), (183.4, -83.7)] + duong(183.4, -83.7, -81, 30, lambda t: 22 * t * t, 60)[1:]
-    khuc_ = thuon_pts(than_, 29.6, .56)
+    # khúc cổ: bắt đầu trùng đường giữa và bề ngang đuôi gốc (t.ong của đường đuôi, y -72 tới -84), rồi thuôn tiếp bằng đường cong liền, hơi uốn ra ngoài
+    than_ = [(181.2, -72.2), (182.1, -76.0), (182.8, -79.9), (183.4, -83.7)] + duong(183.4, -83.7, -81, 30, lambda t_: 22 * t_ * t_, 60)[1:]
+    # chia lại điểm đều theo chiều dài: độ thon đi đúng nhịp đuôi gốc (thuon_pts thon theo số thứ tự điểm)
+    dai_ = [0]
+    for (x1_, y1_), (x2_, y2_) in zip(than_, than_[1:]):
+        dai_.append(dai_[-1] + math.hypot(x2_ - x1_, y2_ - y1_))
+    deu_, j_ = [], 0
+    for k_ in range(81):
+        L_ = dai_[-1] * k_ / 80
+        while dai_[j_ + 1] < L_ and j_ < len(dai_) - 2:
+            j_ += 1
+        u_ = (L_ - dai_[j_]) / ((dai_[j_ + 1] - dai_[j_]) or 1)
+        deu_.append((than_[j_][0] + (than_[j_ + 1][0] - than_[j_][0]) * u_, than_[j_][1] + (than_[j_ + 1][1] - than_[j_][1]) * u_))
+    than_ = deu_
+    NUA_CUOI = 8.7      # nửa bề ngang cuối khúc cổ (tới tâm viền); chùm xúc tu gắn theo
+    # mép khúc cổ = tâm viền, viền dày 4 kẻ giữa mép như đuôi gốc: tại y -72 nửa ngang 14.8 trùng đuôi gốc, thon đều tới NUA_CUOI
+    khuc_ = thuon_pts(than_, 29.6, 2 * NUA_CUOI / 29.6)
     xc, yc = than_[-1]
-    chop = tron(xc, yc, 29.6 * .56 / 2)      # chóp đuôi tròn
-    # chín xúc tu: (hướng, dài, dáng 'S' hay 'C', chiều uốn, độ uốn, chiều móc ngọn, độ móc), chiều xen kẽ có chủ ý
-    # chín xúc tu (hướng, dài, lệch pha chữ S, chiều móc ngọn, độ móc): chữ S biên độ ~40 độ như ảnh mẫu, các sợi uốn gần cùng nhịp để không cắt nhau;
-    # dài ngắn xen kẽ, chiều móc ngọn xen kẽ (user 2026-12-26)
-    # như ảnh mẫu: mỗi sợi hai nhịp: thân cong rộng MỘT chiều (~45 độ, 2/3 chiều dài) rồi ngọn móc NGƯỢC chiều thân -> chữ S; chiều cong mỗi sợi khác nhau
-    # (hướng, dài, chiều cong thân, độ cong thân, độ móc ngọn); sợi được phép chồng nhau
-    XT = [(-160, 70, 1, 40, 140), (-136, 92, -1, 45, 150), (-112, 78, 1, 50, 160), (-88, 100, -1, 42, 140), (-64, 82, 1, 48, 150),
-          (-40, 96, -1, 40, 160), (-16, 76, 1, 45, 140), (8, 88, -1, 50, 150), (32, 64, 1, 42, 150)]
-    soi = []
-    for goc, L, sb, A, H in XT:
-        f_ = lambda t, sb=sb, A=A, H=H: sb * A * sm(t, 0, .65) - sb * H * sm(t, .62, 1) ** 1.3
-        p_ = duong(xc + 3 * math.cos(math.radians(goc)), yc + 3 * math.sin(math.radians(goc)), goc, L, f_, 160, .35)
-        soi.append((thuon_pts(p_, 6.2, .36), tron(*p_[-1], 6.2 * .36 / 2)))
-    # mỗi sợi vẽ riêng có viền, xếp lớp xen kẽ (sợi chẵn sau, sợi lẻ trước); đuôi + chóp vẽ trước, rồi phủ lại chóp (không viền) lên gốc các sợi
-    mot = lambda a_, b_: f'<path d="{a_}" fill="none" stroke="#17191F" stroke-width="6" stroke-linejoin="round"/><path d="{b_}" fill="none" stroke="#17191F" stroke-width="6"/><path d="{a_}" fill="#F0BE3A"/><path d="{b_}" fill="#F0BE3A"/>'
-    sau_lop = lien_khoi([khuc_, chop], '#F0BE3A', 3) + ''.join(mot(*soi[i]) for i in range(0, 9, 2)) + ''.join(mot(*soi[i]) for i in range(1, 9, 2))
-    giua_lop = f'<path d="{chop}" fill="#F0BE3A"/>'
-    truoc_lop = ''
-    bung = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
-    duoi = '<clipPath id="dtc-tren"><path clip-rule="evenodd" d="M-400 -600H700V400H-400Z M150 -84.9L205 -82.7V400H150Z"/></clipPath><g clip-path="url(#dtc-tren)">' + sau_lop + giua_lop + truoc_lop + bung + '</g>'
+    # chùm đuôi chín xúc tu lấy NGUYÊN từ file user vẽ (mau-user/ran_net_den.svg, cắt tới cổ đuôi), chỉ xoay + thu nhỏ + dời (phép đồng dạng)
+    # sao cho tâm hai vệt viền đen ở cổ đuôi trùng hai đường viền ở cuối khúc cổ
+    nguon = (t.D / 'mau-user' / 'ran_net_den.svg').read_text(encoding='utf8')
+    d_muc = re.search(r' d="([^"]*)"', nguon).group(1)
+    manh = ['M' + x_ for x_ in d_muc.split('M')[1:]]
+    khung_bao = lambda s_: (lambda n: (max(n[0::2]) - min(n[0::2])) * (max(n[1::2]) - min(n[1::2])))([float(v) for v in re.findall(r'-?\d+\.?\d*', s_)])
+    bao_ngoai = max(manh, key=khung_bao)                       # đường bao ngoài cả con: dùng làm mảng tô
+    CAT_DUOI = 'M612,380 L612,566 C626,588 640,601 655.8,612.0 L900,648.9 L900,380Z'      # cắt vuông góc trục cổ đuôi (0.15, -0.989), lùi 1.5 qua tâm hai vệt viền để nét chồng lên nét khúc cổ
+    A_, B_ = complex(704.87, 617.93), complex(751.39, 624.96)    # tâm vệt viền trái, phải trên đường cắt (đo lặp trên file tới khi hội tụ)
+    g_ = math.radians(-81 + 22)                                  # hướng cuối khúc cổ
+    r_ = NUA_CUOI                                                # tâm viền ở cuối khúc cổ
+    huong_ = complex(math.cos(g_), math.sin(g_))
+    trai_ = huong_ * complex(0, -1)                              # bên trái khi đi dọc đuôi về phía chóp
+    E_ = complex(xc, yc)
+    A2, B2 = E_ + trai_ * r_, E_ - trai_ * r_
+    a_ = (A2 - B2) / (A_ - B_)
+    b_ = A2 - a_ * A_
+    mt = f'matrix({a_.real:.5f} {a_.imag:.5f} {-a_.imag:.5f} {a_.real:.5f} {b_.real:.3f} {b_.imag:.3f})'
+    nhom = lambda nd: f'<g transform="{mt}"><g clip-path="url(#dtc-nguon)">{nd}</g></g>'
+    # lớp ở chỗ nối: tô chùm -> tô khúc cổ -> viền khúc cổ (chỉ hai mép, giữa mép, dày 4) -> nét chùm (chồng 1.5 qua đường nối): đen đè đen, vàng đè vàng
+    dd_ = re.findall(r'(-?[\d.]+) (-?[\d.]+)', khuc_)
+    nn_ = len(dd_) // 2
+    mep = lambda q_: 'M' + ' L'.join(f'{x_} {y_}' for x_, y_ in q_)
+    hai_mep = f'<path d="{mep(dd_[:nn_])} {mep(dd_[nn_:][::-1])}" fill="none" stroke="#17191F" stroke-width="4" stroke-linejoin="round" data-kq="1"/>'      # data-kq: không tính vào quầng sáng
+    to_duoi = f'<g transform="{mt}"><clipPath id="dtc-nguon"><path d="{CAT_DUOI}"/></clipPath></g>' + nhom(f'<path d="{bao_ngoai}" fill="#F0BE3A"/>')
+    net_duoi = nhom(f'<path d="{d_muc}" fill="#17191F" fill-rule="evenodd" stroke="#17191F" stroke-width="{4 / abs(a_) - 6.2:.2f}" stroke-linejoin="round"/>')      # nét gốc ~6.2 đơn vị file; thêm cho tổng đúng 4 sau thu nhỏ, dáng giữ nguyên
+    BUNG_ = '<path d="M186.2,-68 L186.2,-78 C187.2,-88 188.6,-96 191,-101 C193,-99 194.6,-93 195.2,-86 L195.3,-77.7 L194.5,-68.5Z" fill="#FFF0B8"/>'
+    # hai gai nối tiếp dải gai đuôi gốc dọc mép trái khúc cổ (user 2026-12-26), cùng hàm t.gai, nằm dưới lớp tô khúc cổ
+    tong_ = sum(math.hypot(b2[0] - a2[0], b2[1] - a2[1]) for a2, b2 in zip(than_, than_[1:]))
+    C_gai, s_ = [], 0
+    for i_, (x_, y_) in enumerate(than_):
+        if i_:
+            s_ += math.hypot(x_ - than_[i_ - 1][0], y_ - than_[i_ - 1][1])
+        xa_, ya_ = than_[max(i_ - 1, 0)]; xb_, yb_ = than_[min(i_ + 1, len(than_) - 1)]
+        if -108 < y_ < -80:
+            C_gai.append((x_, y_, 14.8 - (14.8 - NUA_CUOI) * s_ / tong_, math.atan2(yb_ - ya_, xb_ - xa_)))
+    gai_them = D1.nhuom(lambda: t.gai(t.But('d', '#17191F', t.NET), C_gai, 1, .5), MUC2='#D09A1E')
+    sau_lop = to_duoi + gai_them + f'<path d="{khuc_}" fill="#F0BE3A"/>' + BUNG_ + hai_mep + net_duoi      # bụng vẽ trước nét viền: nét không bị đè mỏng
+    quang_them = f'<path d="{khuc_}" fill="#F0BE3A" stroke="#17191F" stroke-width="4" stroke-linejoin="round"/>'      # chỉ dùng tính quầng sáng cho khúc cổ
+    duoi = '<clipPath id="dtc-tren"><path d="M-400 -600L700 -600L700 -79.5L205 -80.2L150 -82.4L-400 -82.4Z"/></clipPath><g clip-path="url(#dtc-tren)">' + sau_lop + '</g>'
+    # che vạch mờ 1 px ở chỗ cắt đuôi gốc (user 2026-12-26): hai dải mảnh cùng màu nằm hẳn trong lòng đuôi (vàng ở thân, kem ở dải bụng), không chạm nét đen
+    dai_ = lambda x1_, x2_: f'M{x1_},{-82.4 + (x1_ - 150) * .04 - .9:.2f} L{x2_},{-82.4 + (x2_ - 150) * .04 - .9:.2f} L{x2_},{-82.4 + (x2_ - 150) * .04 + .9:.2f} L{x1_},{-82.4 + (x1_ - 150) * .04 + .9:.2f}Z'
+    duoi += f'<path d="{dai_(177.0, 187.0)}" fill="#F0BE3A"/><path d="{dai_(186.9, 193.0)}" fill="#FFF0B8"/>'
+
     s = f'<clipPath id="dtc-cat"><path clip-rule="evenodd" d="M-400 -600H400V400H-400Z {L_CAT}V-300H150Z"/></clipPath>' + f'<g clip-path="url(#dtc-cat)">{s}</g>' + duoi
     duoi = ''
-    return G.dat(-36, 0, .88, d.quang(duoi + s, '#FFD84A', ((34, .18), (18, .3))).replace('x="-300" y="-480" width="600"', 'x="-400" y="-480" width="800"') + duoi + s)      # quầng không bị cắt ở mép phải
+    return G.dat(-36, 0, .88, d.quang(re.sub(r'<path [^>]*data-kq="1"[^>]*/>', '', duoi + s) + quang_them, '#FFD84A', ((34, .18), (18, .3))).replace('x="-300" y="-480" width="600"', 'x="-400" y="-480" width="800"') + duoi + s)      # quầng không bị cắt ở mép phải
+
+
+def _doi_id(x, tt):
+    x = re.sub(r'\bid="([^"]+)"', lambda g: f'id="{tt}{g[1]}"', x)
+    return re.sub(r'url\(#([^)]+)\)', lambda g: f'url(#{tt}{g[1]})', x)
+
+
+def cu_kinh_mau():
+    """Cự kình: hình user vẽ nét đen, tô màu ở to_cu_kinh.py (đã chốt 2026-12-26); thu .38 đặt chân thân chạm đất, thêm bóng đất."""
+    import to_cu_kinh as T
+    x = '<defs><clipPath id="cv2"><rect x="0" y="0" width="1024" height="400"/></clipPath></defs>' + T.ve() + f'<path fill="{T.NET}" fill-rule="evenodd" d="{T.d_ink}"/>'
+    return '<ellipse cx="0" cy="-6" rx="150" ry="12" fill="#808080" opacity=".28"/>' + f'<g transform="translate(-199.5,-298) scale(.38)">{_doi_id(x, "ck-")}</g>'
+
+
+def di_thu_mau():
+    """Dị thú đầu cá: hình user vẽ nét đen, tô màu ở to_di_thu.py (đã chốt 2026-12-26); thu .34, bóng đất có sẵn trong hình."""
+    import to_di_thu as T
+    x = ('<defs><filter id="nhoe" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter></defs>'
+         f'{T.ve()}{T.gai_moi()}<path fill="{T.NET}" fill-rule="evenodd" d="{T.d_all}"/>{T.khe()}')
+    return f'<g transform="translate(-244,-376) scale(.34)">{_doi_id(x, "dt-")}</g>'
 
 
 DS = [('Hỏa Long trùng', hoa_long_trung), ('thổ long', tho_long), ('long mã thú', long_ma_thu), ('ngưu giao long', ngu_giao), ('Thử Liệt thú', thu_liet),
-      ('Lục Giao (kéo xe)', luc_giao), ('hải long thú', hai_long), ('cự kình hải thú', cu_kinh), ('dị thú đầu cá', di_thu_dau_ca), ('Hắc Giáp Thiên Long Thù', thien_long_thu),
+      ('Lục Giao (kéo xe)', luc_giao), ('hải long thú', hai_long), ('cự kình hải thú', cu_kinh_mau), ('dị thú đầu cá', di_thu_mau), ('Hắc Giáp Thiên Long Thù', thien_long_thu),
       ('Nghiệt Long', nghiet_long), ('Giao Long màu bạc', giao_bac), ('Chân Long, Thiên Phượng', chan_long_thien_phuong), ('Hắc Nghê', hac_nghe),
       ('Giao Long Ngũ Trảo', giao_ngu_trao), ('Nanh Mã', nanh_ma), ('Long Mã', long_ma)]
 LO = {'4-01': DS}
