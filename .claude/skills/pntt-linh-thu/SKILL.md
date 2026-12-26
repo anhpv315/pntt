@@ -149,6 +149,13 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Muốn nhiều bộ phận liền khối (sừng nhánh, đuôi tõe, gạc): luôn dùng cách kẻ viền trước, tô ruột sau, không ghép mảnh có viền riêng.
 - Nhiều đầu trên thú bốn chân: đầu gắn thẳng vào vai, thấp, không vẽ cổ (user 2026-12-26).
 
+### Bài học lô 4-02 (2026-12-26)
+- Phiếu chỉ có dòng DB thì PHẢI mở chương (tìm tên trong `data/chapters/` bằng Python, đọc ±300 ký tự): vòng 1 sai 6/14 con vì vẽ theo DB (xà vệ có lân giáp đen + giáo ngắn + roi móc câu; mào Yêu Quan Xà là nụ sen Thất Hà Liên; Sí Ác là hỏa xà do quang hóa thành; rắn cánh tím là một cặp).
+- Trước khi vẽ, đối chiếu tên và chương với `HINH` trong `tools/xuat_linh_thu.py`: cùng con (cùng chương, "thực ra là X", chủ nhân giống nhau) thì đề xuất ẩn TRUNG, không vẽ lại.
+- Cánh trên rắn khung 09: `dot4.gan_canh()` đặt gốc cánh trong cổ, chèn sau đuôi trước cổ (`chen_sau_duoi`); không đặt sau khoanh (cánh lơ lửng).
+- Mào gà nhìn thẳng: dựng đứng, hẹp, các thùy xếp dọc; không vẽ ngang trán.
+- Thân đen trên khung rắn: viền xanh xám để các khoanh không dính thành một khối.
+
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
 - Phiếu ghi "không có mô tả" thì vẫn quét cả tên gọi chung (cự quy, cự mãng, phi xà) trong `data/chapters/` bằng script Python (grep kèm ngữ cảnh tiếng Việt bị lỗi độ phức tạp): lô 2-3 có 3 con vẽ sai mắt hoặc thiếu bộ phận vì tin phiếu (hỏa mãng, Hỏa Thiềm, cự quy Linh giới).

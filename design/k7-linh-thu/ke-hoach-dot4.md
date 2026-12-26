@@ -6,7 +6,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | Lô | Dáng | Số con | Trạng thái |
 |---|---|---|---|
 | 4-01 | rồng | 19 | chờ duyệt |
-| 4-02 | rắn, giao | 14 | chưa vẽ |
+| 4-02 | rắn, giao | 9 (ẩn 5) | vẽ lại vòng 2 |
 | 4-03 | rắn, giao | 15 | chưa vẽ |
 | 4-04 | rắn, giao | 15 | chưa vẽ |
 | 4-05 | rắn, giao | 14 | chưa vẽ |
@@ -79,20 +79,20 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x01239 **Nanh Mã** (ro 2368): nửa ngựa nửa rồng, bốn vó, sừng rồng, vảy đỏ thẫm như bao lửa
 - x01240 **Long Mã** (ro 2368): ngựa rồng, giống Nanh Mã kém thuần
 
-## Lô 4-02: rắn, giao (14)
+## Lô 4-02: rắn, giao (9; ẩn 5 ngày 2026-12-26)
 
 - x00244 **rắn xanh cánh thịt tím** (ro 181): rắn xanh biếc, đôi cánh thịt tím
 - x00249 **Kim quang mãng** (ro 191): mãng xà ánh vàng
-- x00259 **Hắc lân mãng** (ro 201): mãng đen vảy, ở đầm lầy
-- x00277 **Bạch tri trù** (ro 369): kỳ trùng màu trắng
+- ~~x00259 **Hắc lân mãng** (ro 201): mãng đen vảy, ở đầm lầy~~ ẩn (trùng hình/tên chung, G-146)
+- ~~x00277 **Bạch tri trù** (ro 369): kỳ trùng màu trắng~~ ẩn (trùng hình/tên chung, G-146)
 - x00288 **Kê quan giao** (ro 390): giao long mào gà (theo tên), yêu thú cấp sáu
 - x00292 **Sí Ác** (ro 411): rắn lửa có cánh bay lượn phun lửa
 - x00293 **Yêu Quan Xà** (ro 417): rắn đen, mào dài ba bốn thước trên đầu
-- x00297 **Hỏa mãng dị chủng** (ro 427): mãng đỏ lửa (theo tên)
+- ~~x00297 **Hỏa mãng dị chủng** (ro 427): mãng đỏ lửa (theo tên)~~ ẩn (trùng hình/tên chung, G-146)
 - x00314 **khôi lỗi xà vệ** (ro 463): hai đầu rắn đỏ, bốn tay cầm giáo xanh và roi đen
-- x00316 **Hoả Mãng** (ro 467): mãng đỏ như lửa dài bốn năm trượng, vòng hoa văn dưới đầu
+- ~~x00316 **Hoả Mãng** (ro 467): mãng đỏ như lửa dài bốn năm trượng, vòng hoa văn dưới đầu~~ ẩn (trùng hình/tên chung, G-146)
 - x00372 **song vĩ phỉ thúy xà** (ro 714): rắn nhỏ xanh biếc hai đuôi, nọc độc mạnh
-- x00383 **cự thú của Âm La Tông** (ro 737): cự thú khổng lồ
+- ~~x00383 **cự thú của Âm La Tông** (ro 737): cự thú khổng lồ~~ ẩn (trùng hình/tên chung, G-146)
 - x00402 **linh cầm trắng** (ro 770): linh cầm trắng như tuyết, to đủ cho người cưỡi
 - x00414 **Phá Hồn xà** (ro 804): tiểu xà đen, đầu nhọn sừng trắng, không vảy, ánh xanh đen
 

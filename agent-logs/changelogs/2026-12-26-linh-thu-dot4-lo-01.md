@@ -29,3 +29,14 @@ Vẽ lô 4-01 (19 mục rồng, giao, long mã) theo ke-hoach-dot4.md bằng ski
 - `to_cu_kinh.py` -> `cu-kinh-mau.svg/png`: thân kỳ lân biển, mặt cự kình cũ (mắt vàng chanh, mày, miệng nhỏ), vảy nửa đầu, xúc tu phải sẫm, bụng dưới gần đuôi cùng màu bụng.
 - Đã đưa 2 hình vào bảng `dot4-4-01` qua `cu_kinh_mau()`, `di_thu_mau()` trong `dot4.py` (bọc `ve()` của `to_*.py`, id có tiền tố); hàm cũ `cu_kinh`, `di_thu_dau_ca` còn trong file. User duyệt các ô còn lại, cho commit.
 
+
+## Lô 4-02 (rắn, giao, 14 ô): vòng 1 vẽ xong, chờ duyệt
+- `dot4.py`: `LO['4-02']`; hàm mới `ran_mau`, `tach_ran`, `ran_canh`, 13 con; tái dùng `D1.bach_tri` (Bạch tri trù), `DB.bong_khong_ro` (cự thú Âm La Tông, truyện không tả), `d.hoa_mang` viết lại với `aura_ngon` (Hoả Mãng).
+- Chỉ có tên, màu tự chọn: Kim quang mãng, Hắc lân mãng, Kê quan giao (vàng nâu, mào gà đỏ thay sừng giữa), Hỏa mãng dị chủng (không vòng hoa văn như Hoả Mãng).
+- khôi lỗi xà vệ: HUYET + neon, hai đầu rắn trên hai cổ từ vai, tay dưới giáo xanh, tay trên roi đen (cách chia 4 tay là suy đoán).
+
+## Lô 4-02 vòng 2 (sau rà soát, G-146)
+- Ẩn 5 mục (user ok): x00277, x00316, x00297, x00259 trùng hình đã có; x00383 tên chung. Ghi `loc4/sua-tay.json`, `data/audit/curate.json` (hidden 403), DB tại máy (`pha2_b16_curate.py hidden --write`), bỏ khỏi `dot4.json`, `ke-hoach-dot4.md`. Lô còn 9.
+- Vẽ lại theo câu gốc: rắn cánh tím thành cặp so le; Sí Ác thân lửa, cánh lửa nhòe; Yêu Quan Xà mào nụ sen Thất Hà Liên ba màu; xà vệ giáp vảy đen, giáo ngắn, nhuyễn tiên móc câu + khí xám trắng, cổ ngắn; song vĩ hai đuôi tõe một chóp (`lien_khoi`); Phá Hồn xà đầu mũi giáo, sừng nhỏ, không vảy, quầng xanh đen, lơ lửng.
+- Góp ý user: cánh phải gắn thân (`gan_canh()`: gốc cánh nằm trong cổ, chèn sau đuôi trước cổ); mào Kê quan giao dựng đứng.
+- Linh cầm trắng vẽ lại trên khung 06 user vẽ (`G.doc('06')` đổi màu trắng tuyết), bỏ bản vẽ bằng mã `K.chim_xoe` (user 2026-12-26).

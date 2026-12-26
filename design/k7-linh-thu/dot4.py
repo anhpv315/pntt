@@ -471,11 +471,173 @@ def di_thu_mau():
     return f'<g transform="translate(-244,-376) scale(.34)">{_doi_id(x, "dt-")}</g>'
 
 
+
+# ---------- lô 4-02: rắn, giao ----------
+DAU_RAN = '<g transform="translate(0,-252) rotate(0) scale(1)">'
+
+
+def tach_ran(s):
+    """Khung rắn K.ran: (thân + đuôi, đầu) để thay đầu hoặc chèn bộ phận giữa thân và đầu."""
+    i = s.index(DAU_RAN)
+    return s[:i], s[i:]
+
+
+def ran_mau(f, k, dm, mat, v=None, thoi=True):
+    """Khung rắn đổi màu; thoi=False bỏ đốm thoi trên khoanh."""
+    s = d.ran(f, k, dm, mat, v=v)
+    return s if thoi else d.thoi(s, v or dm, lambda x, y: '')
+
+
+def chen_sau_duoi(s, x):
+    """Chèn x ngay sau đuôi (phần tử đầu tiên sau bóng) của khung rắn: nằm sau cổ và các khoanh."""
+    i = s.index('<path', s.index('<path') + 1)      # path thứ 1 là đuôi; cổ bắt đầu từ path thứ 2
+    return s[:i] + x + s[i:]
+
+
+def canh_thit(mang, gan):
+    """Cánh màng thịt (không xương, không vuốt) xòe sang phải, gốc quanh (57,-124) như d.mot_canh."""
+    c = G.p('M40,-140 C64,-186 96,-222 134,-240 C158,-214 180,-172 186,-128 C170,-138 156,-138 146,-124 C136,-136 120,-134 112,-118 C100,-128 84,-124 74,-108Z', mang, 3.6)
+    return c + G.n_('M60,-128 C90,-170 112,-206 134,-236 M66,-120 C100,-150 128,-160 146,-126 M70,-114 C90,-126 104,-128 112,-120', 2.4, gan)
+
+
+def gan_canh(canh, k=.9, phai=(38, -150), trai=(14, -150)):
+    """Đặt đôi cánh với gốc nằm TRONG cổ rắn (cổ khung rắn quanh y -150 chạy từ x≈8 tới x≈46): gốc bị cổ che nên cánh liền thân (user 2026-12-26: cánh không được lơ lửng)."""
+    r = G.dat(phai[0] - 57 * k, phai[1] + 124 * k, k, canh)
+    l = G.lat(G.dat(-trai[0] - 57 * k, trai[1] + 124 * k, k, canh))
+    return l + r
+
+
+def ran_xanh_canh_tim():
+    """181: "một con rắn màu xanh biếc có một đôi cánh thịt màu tím. Cặp rắn này vừa hiện, liền lập tức "Oa oa" kêu". Một cặp: hai con so le chéo (con sau cao, lệch trái, nhỏ hơn); cánh màng thịt tím mọc từ hai bên cổ."""
+    mot = lambda: chen_sau_duoi(ran_mau('#2FB07A', '#D8F2DE', '#1A6E4C', '#F2E04A'), gan_canh(canh_thit('#9A5CC4', '#6A3A92'), .8))
+    return G.dat(-74, -70, .62, mot()) + G.dat(54, 0, .7, mot())
+
+
+def kim_quang_mang():
+    """191: "Kim quang mãng đỉnh cấp" (chỉ nhắc tên). Mãng vàng kim; vảy ánh vàng là vài sao lấp lánh thưa (user 2026-12-25: óng ánh thì thân một màu phẳng)."""
+    s = ran_mau('#E2B02E', '#FFEFB0', '#A87A12', '#E8461E', v='#C48E1C')
+    return s + ''.join(d.sao4(x, y, r, '#FFF6CC') for x, y, r in ((-70, -86, 9), (6, -78, 8), (72, -88, 9), (-114, -32, 8), (-40, -28, 10), (46, -26, 8), (110, -36, 9), (182, -76, 8)))
+
+
+def ke_quan_giao():
+    """390: yêu thú cấp sáu hiếm "Kê quan giao" (chỉ nhắc tên, mào gà theo tên). Giao chung vàng nâu, bụng kem; sừng giữa đổi thành mào gà đỏ DỰNG ĐỨNG trên đỉnh đầu (user 2026-12-26: mào dọc, không nằm ngang)."""
+    s = d.giao_('#B87A28', MUC='#D8A040', MUC2='#B87A28', MUC3='#8A5A1A', BUNG='#F6E6B8', VAN='#D6B070', LUC='#E8C23A')
+    s = re.sub(r'<path d="' + re.escape(SUNG_GIUA) + r'[^>]*/>', '', s)
+    y = ngoai_dau(392)
+    mao = p('M-11,4 C-15,-10 -15,-22 -12,-32 C-21,-38 -20,-52 -10,-54 C-13,-64 -4,-74 4,-66 C11,-74 22,-66 18,-54 C27,-50 26,-36 16,-31 C19,-18 16,-4 11,4Z', '#D8322A', 3.2)
+    mao += n_('M-4,-6 C-6,-22 -4,-36 -2,-50 M6,-8 C7,-20 8,-30 12,-40', 2.2, '#9C1E18') + e(0, 4, 13, 5, '#B8281F', 3)
+    return G.dat(-17, 0, .92, s.rstrip() + G.dat(0, y + 2, 1.15, mao))
+
+
+def si_ac():
+    """411: quang mang bảy màu trong màn sáng "hóa thành vô số hỏa xà có cánh, bay lượn khắp nơi, không ngừng phun ra những ngọn lửa"; hỏa hệ yêu linh, hỏa linh trời sinh.
+    Một con đại diện: thân rắn màu lửa (đỏ cam, bụng vàng), không đốm; đôi cánh là hai ngọn lửa mờ không viền mọc từ hai bên cổ; aura một ngọn lửa lớn; bay nên không bóng đất."""
+    s = ran_mau('#F2662B', '#FFD36A', '#C4300F', '#FFF3B0', v='#E04A1C', thoi=False)
+    s = re.sub(r'<ellipse[^>]*fill="#808080"[^>]*/>', '', s)
+    # cánh lửa: dáng cánh màng (canh_thit) tô màu lửa, mép nhòe nhẹ, không viền; gốc nằm trong cổ như cánh thịt
+    M = 'M40,-140 C64,-186 96,-222 134,-240 C158,-214 180,-172 186,-128 C170,-138 156,-138 146,-124 C136,-136 120,-134 112,-118 C100,-128 84,-124 74,-108Z'
+    lua = (G.p(M, '#FF7A2A', 0) + G.dat(72, -150, .7, G.dat(-72, 150, 1, G.p(M, '#FFB23A', 0))) + G.dat(84, -158, .42, G.dat(-84, 158, 1, G.p(M, '#FFE27A', 0))))
+    canh = f'<filter id="sia-cn" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.4"/></filter><g filter="url(#sia-cn)" opacity=".92">' + gan_canh(lua, 1.05) + '</g>'
+    s = chen_sau_duoi(s, canh)
+    return G.dat(0, -30, 1, aura_ngon('sia-nhoe', 6, -30, .92, .8) + s)
+
+
+def yeu_quan_xa():
+    """417: "một con quái xà màu đen có mào", thân dài ba bốn thước; "cái mào của nó được người khác đặc biệt luyện chế thành bộ dáng Thất Hà Liên".
+    415: Thất Hà Liên là một nụ sen chưa nở cỡ miệng bát, "tản mát ra hào quang ba màu đỏ, vàng, xanh". Mào = nụ sen trên đỉnh đầu (đài xanh, cánh đỏ, búp vàng), quầng sáng ba màu mờ."""
+    s = ran_mau('#34383F', '#585E6A', '#16181C', '#D8E04A', v='#454B56')
+    t_, dau = tach_ran(s)
+    hao = (f'<filter id="yqx-nhoe" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>'
+           f'<g filter="url(#yqx-nhoe)" opacity=".55">{e(0, -44, 52, 56, "#7FD06A", 0)}{e(0, -46, 40, 44, "#FF8A6A", 0)}{e(0, -48, 26, 30, "#FFE27A", 0)}</g>')
+    sen = p('M0,-6 C-26,-18 -32,-54 -4,-86 C-10,-56 -8,-30 0,-6Z', '#E0484A', 3) + G.lat(p('M0,-6 C-26,-18 -32,-54 -4,-86 C-10,-56 -8,-30 0,-6Z', '#E0484A', 3))
+    sen += p('M0,-4 C-16,-22 -16,-58 0,-90 C16,-58 16,-22 0,-4Z', '#F6C84A', 3) + n_('M0,-14 L0,-74', 2, '#E09A2A')
+    sen += p('M-26,2 C-30,-12 -22,-22 -10,-22 L0,-8 L10,-22 C22,-22 30,-12 26,2 Q0,10 -26,2Z', '#3F9A4A', 3)
+    return G.dat(0, 0, .88, t_ + dau + G.dat(0, -306, 1, hao + sen))
+
+
+def giao_ngan(can, luoi, x=84):
+    """Giáo ngắn cầm tay (tâm bàn tay (x,-66)): cán ngắn, mũi lá."""
+    return d.gay(x, -26, x, -168, 7, can) + G.p(f'M{x},-214 C{x + 13},-196 {x + 13},-180 {x + 6},-166 L{x - 6},-166 C{x - 13},-180 {x - 13},-196 {x},-214Z', luoi, 3.4) + G.n_(f'M{x},-204 L{x},-172', 2.2)
+
+
+def roi_moc(x, y):
+    """Nhuyễn tiên đen bóng đầy móc câu, tỏa khí xám trắng (463); gốc ở bàn tay (x, y), vung lên rồi cuộn."""
+    d_ = f'M{x},{y - 10} C{x + 20},{y - 40} {x + 30},{y - 74} {x + 16},{y - 98} C{x + 6},{y - 114} {x + 16},{y - 132} {x + 38},{y - 128}'
+    moc = ''.join(G.n_(f'M{a},{b_} l{dx},{dy} l{dx2},{dy2}', 2.6, '#17191F') for a, b_, dx, dy, dx2, dy2 in
+                  ((x + 13, y - 30, 7, -2, 1, 5), (x + 24, y - 56, 7, 0, 0, 5), (x + 25, y - 82, 7, 2, -1, 5), (x + 11, y - 106, -7, 0, 0, -5), (x + 24, y - 129, 2, -7, 5, 0)))
+    khi = f'<g opacity=".5" filter="url(#xv-khi)"><path d="{d_}" fill="none" stroke="#E2E2DA" stroke-width="18" stroke-linecap="round"/></g>'
+    return khi + G.n_(d_, 5.6, '#17191F') + G.n_(d_, 1.6, '#5A5E68') + moc
+
+
+def doi_n(b):
+    return d.doi_(d.cham_neon(68, -153, 3.8) + d.cham_neon(27, -32.5, 3)) + d.cham_neon(0, -127, 4.4)
+
+
+def xa_ve():
+    """463: "Không chỉ có hai cái đầu rắn màu đỏ, mà còn có bốn cánh tay, trên người bao trùm một phiến lân giáp đen thui. Hai cánh tay ở phía trước cầm hai ngọn giáo ngắn màu xanh,
+    hai tay phía sau cầm hai cây nhuyễn tiên đen thui bóng loáng, mặt trên đầy những móc câu sắc bén, tản ra khí tức xám trắng".
+    Khôi lỗi: tay chân đồng sỉn, giáp vảy đen, hai đầu rắn đỏ sỉn trên cổ ngắn ghép đốt (user 2026-12-26: cổ không dài), mắt và chấm neon; không lưỡi."""
+    D = d.DONG
+    r = d.ran('#A8432C', '#C98A5A', '#5A1E14', d.NEON, v='#6A2F20')
+    dau = r[r.index(DAU_RAN):]
+    dau = re.sub(r'<ellipse [^>]*rx="3.8" ry="3.8" fill="#FFF"[^>]*/>', '', dau).replace('rx="4.8" ry="12.0" fill="#17191F"', f'rx="5" ry="6.6" fill="{d.NEON_SANG}"')
+    dau = G.bo(dau, 'M-46 44Q0', 'M0 56V82')
+    cop = lambda x: G.dat(x, -192 + 252 * .36, .36, dau, 0)
+    co = ''.join(d.ong(f'M{q * 20},-158 C{q * 26},-170 {q * 32},-176 {q * 38},-182', 20, '#8A3A26') + G.n_(f'M{q * 14},-168 L{q * 30},-162 M{q * 22},-178 L{q * 38},-172', 2.6, '#3F1B14') for q in (-1, 1))
+    GIAP = 'M-46,-164 L-20,-164 Q0,-148 20,-164 L46,-164 C56,-142 56,-118 52,-98 Q0,-88 -52,-98 C-56,-118 -56,-142 -46,-164Z'
+    vay = ''.join(f'M{x - 8},{y} Q{x},{y + 8} {x + 8},{y} ' for i, y in enumerate(range(-150, -96, 10)) for x in range(-52 + (8 if i % 2 else 0), 60, 16))
+    giap = G.cat('xv-vay', GIAP, G.n_(vay, 2.2, '#4A505C'), 3.6) + d.cham_neon(0, -127, 4.4)
+    heads = giap + co + cop(-38) + cop(38)
+    tren = lambda: d.ong('M44,-152 C76,-166 104,-176 126,-176', 17, D['dam']) + G.e(130, -178, 12, 12, D['vua'], 3.6) + roi_moc(132, -180)
+    sau = '<filter id="xv-khi" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>' + tren() + G.lat(tren()) + G.lat(giao_ngan('#43351C', '#3F8FC8'))
+    s = d.nguoi(D['vua'], D['dam'], D['dam'], D['sam'], heads, '#2A2D33', '#14161A', cam=giao_ngan('#43351C', '#3F8FC8'), sau=sau, them=d.doi_(d.cham_neon(27, -32.5, 3)), ao='#2A2D33')
+    return s
+
+
+def song_vi_xa():
+    """714: "Song vĩ phỉ thúy xà", "tiểu xà", màu xanh biếc, nọc cực độc. Rắn nhỏ xanh phỉ thúy; HAI ĐUÔI tõe từ cùng một chóp đuôi, chạy gần song song (không mọc hai phía cuộn thân).
+    Hai đuôi vẽ liền khối bằng lien_khoi (kẻ viền trước, tô sau) để chỗ tõe không có nét ngăn."""
+    f = '#22B58A'
+    s = ran_mau(f, '#DDF6EA', '#12705A', '#F2E04A', v='#18866A')
+    c1 = K.cong([(60, -28, 27), (124, -26, 24), (172, -52, 18), (184, -102, 10), (166, -144, 1)])
+    c2 = K.cong([(60, -28, 27), (124, -26, 24), (168, -44, 18), (206, -62, 12), (226, -100, 6), (214, -136, 1)])
+    d1 = t.dai(c1, 1, -1)
+    m = re.search(r'<path d="' + re.escape(d1) + r'"[^>]*/>', s)
+    assert m, 'không thấy đuôi khung'
+    s = s[:m.start()] + lien_khoi([d1, t.dai(c2, 1, -1)], f, 3.6, '#22262C') + s[m.end():]
+    return G.dat(0, 0, .8, s)
+
+
+def pha_hon_xa():
+    """804: "một con tiểu xà quái dị, cả người đen thui, cái đầu vô cùng nhọn sắc, phía trên có một cái sừng nhỏ, trắng như tuyết, sắc bén tựa đao kiếm, trên người một cái vảy cũng không có, tỏa ra màu xanh đen"; bay giữa không trung.
+    Thân trơn một màu (bỏ đốm, dải bụng, vạch bụng), đầu hình mũi giáo, sừng nhỏ như lưỡi dao; quầng xanh đen ôm dáng; lơ lửng, không bóng đất."""
+    f = '#1C2632'
+    s = d.thoi(K.ran(K.M(f, f, f, v=f, mat='#BFE6F6', vien='#4A6A86')), f, lambda x, y: '')      # viền xanh xám để khoanh thân đen không dính thành khối
+    s = re.sub(r'<ellipse[^>]*fill="#808080"[^>]*/>', '', s)
+    t_, _ = tach_ran(s)
+    b = K.But('phx', '#4A6A86', K.NET)
+    nhon = 'M0,-124 C26,-80 72,-34 72,10 C72,50 40,72 0,76 C-40,72 -72,50 -72,10 C-72,-34 -26,-80 0,-124Z'
+    dau = b.p(nhon, f) + K.mat(b, '#BFE6F6', 1.0, 0, -4) + b.n_('M-28,46 Q0,58 28,46', 3.2) + b.e(-8, 22, 2.4, 3, '#0A0E14', 0) + b.e(8, 22, 2.4, 3, '#0A0E14', 0)
+    sung = p('M-6,-112 C-6,-126 -3,-138 2,-150 C6,-136 7,-124 6,-112 Q0,-108 -6,-112Z', '#FBFDFF', 3)
+    x = t_ + G.dat(0, -252, 1, dau + sung)
+    q = d.quang(x, '#183A52', ((22, .2), (11, .34))).replace('height="482"', 'height="600"')      # lơ lửng: không cắt quầng ở mặt đất
+    return G.dat(0, -34, .78, q + x)
+
+
+def linh_cam_trang():
+    """770: "một con linh cầm trắng như tuyết", có nữ tử ngồi trên, "nhanh như chớp bay đến", thu cánh lao xuống.
+    Khung 06 chim xòe cánh user vẽ (user 2026-12-26: vẽ theo mẫu khung, không dùng bản vẽ bằng mã K.chim_xoe): lông trắng tuyết, đuôi và lông cánh trong xám lam nhạt, bụng trắng, mắt hổ phách, mỏ chân vàng giữ màu khung; đang bay nên nâng lên, không bóng đất."""
+    s = G.to(G.doc('06'), {'#A9BBCD': '#F7F9FC', '#6F849B': '#C3CEDA', '#EDF2F7': '#FFFFFF'})
+    return G.dat(0, -30, 1, d.T(s))
+
+
 DS = [('Hỏa Long trùng', hoa_long_trung), ('thổ long', tho_long), ('long mã thú', long_ma_thu), ('ngưu giao long', ngu_giao), ('Thử Liệt thú', thu_liet),
       ('Lục Giao (kéo xe)', luc_giao), ('hải long thú', hai_long), ('cự kình hải thú', cu_kinh_mau), ('dị thú đầu cá', di_thu_mau), ('Hắc Giáp Thiên Long Thù', thien_long_thu),
       ('Nghiệt Long', nghiet_long), ('Giao Long màu bạc', giao_bac), ('Chân Long, Thiên Phượng', chan_long_thien_phuong), ('Hắc Nghê', hac_nghe),
       ('Giao Long Ngũ Trảo', giao_ngu_trao), ('Nanh Mã', nanh_ma), ('Long Mã', long_ma)]
-LO = {'4-01': DS}
+DS2 = [('rắn xanh cánh thịt tím', ran_xanh_canh_tim), ('Kim quang mãng', kim_quang_mang), ('Kê quan giao', ke_quan_giao), ('Sí Ác', si_ac), ('Yêu Quan Xà', yeu_quan_xa),
+       ('khôi lỗi xà vệ', xa_ve), ('song vĩ phỉ thúy xà', song_vi_xa), ('linh cầm trắng', linh_cam_trang), ('Phá Hồn xà', pha_hon_xa)]
+LO = {'4-01': DS, '4-02': DS2}
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['soi']:

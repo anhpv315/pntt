@@ -192,6 +192,11 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-143** 🟠 🟡 Lọc đợt 4 xong 2026-12-25: 999 mục -> vẽ 758 (757 chưa có hình; x00186 ma phong đã vẽ, giữ dù worker xếp phép), ẩn 241 (phép 192, pháp khí 8, chung 25, nhân vật 5, trùng hình 11). User chốt: khôi lỗi hình người vẽ; nhân vật đã có hình thì ẩn. Đã ghi `hidden` vào curate.json (tổng 398) và DB tại máy; chờ deploy. Chi tiết: `design/k7-linh-thu/loc4/ket-qua.md`, `sua-tay.json`.
 
+### G-146 🟠 🟡 Lô 4-02 vòng 1 vẽ khi chưa đọc chương gốc: sai mô tả + 4 mục trùng hình (đã ẩn 5, vẽ lại 6, user duyệt 2026-12-26; còn: deploy DB máy chủ)
+- Trùng hình đã có: x00277 = x00062 Bạch tri thù; x00316 và x00297 = x00050 hỏa mãng (Cực Âm, 427/467); x00259 = x00014 Mặc Giao (201-202). Lọc đợt 4 (G-143) bỏ sót. Chờ user chốt ẩn.
+- Sai câu gốc: khôi lỗi xà vệ (463: lân giáp đen, 2 giáo NGẮN tay trước, 2 nhuyễn tiên có móc câu tay sau, khí xám trắng); Yêu Quan Xà (mào luyện thành nụ sen Thất Hà Liên ba màu đỏ vàng xanh, 415); Sí Ác (hỏa xà có cánh do quang mang hóa thành, 411); rắn cánh tím là một CẶP (181); Phá Hồn xà sừng NHỎ, đầu rất nhọn, tỏa xanh đen (804).
+- Lỗi hình: song vĩ xà hai đuôi mọc hai phía cuộn thân (phải tõe từ một chóp đuôi). cự thú Âm La Tông là tên chung, không tả: nên ẩn.
+
 ### G-145 ⚪ 🔓 Lô 4-01 linh thú: user duyệt xong 2026-12-26 (2 hình SVG tô màu đã vào bảng); còn trấn tông tam thú x00385 chờ 4-11, 4-48
 - Đuôi dị thú đầu cá (x00839) và mép bụng cự kình (x00715) sửa nhiều vòng vẫn chưa đạt; user "để tạm" 2026-12-26.
 - Đã commit. Trấn tông tam thú (x00385) chưa vẽ.

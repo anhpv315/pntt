@@ -4,13 +4,17 @@
 project: pntt
 updated: 2026-12-26
 branch: web-wiki
-task: Linh thú đợt 4 lô 4-01 (rồng, 17 ô) đã duyệt
+task: Linh thú đợt 4: lô 4-02 (rắn, giao; 9 con sau khi ẩn 5)
 state: DONE
-stopped_at: Lô 4-01 xong, user duyệt, đã commit; lô kế: 4-02 (rắn, giao); deploy DB ẩn 241 mục do user
+stopped_at: Lô 4-02 user duyệt, đã commit; lô kế 4-03; deploy DB (ẩn 241+5) do user
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-01.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-26 — Lô 4-02 linh thú hoàn tất
+- 9 con trong dot4.py (LO['4-02']); ẩn 5 trùng hình/tên chung (G-146)
+- Bài học ghi SKILL.md: mở chương khi phiếu chỉ có DB, đối chiếu HINH, gan_canh, mào dọc
 
 ### ✅ 2026-12-26 — Lô 4-01 linh thú hoàn tất
 - dot4.py: cu_kinh_mau, di_thu_mau bọc to_cu_kinh.py, to_di_thu.py
