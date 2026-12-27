@@ -192,11 +192,14 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-143** 🟠 🟡 Lọc đợt 4 xong 2026-12-25: 999 mục -> vẽ 758 (757 chưa có hình; x00186 ma phong đã vẽ, giữ dù worker xếp phép), ẩn 241 (phép 192, pháp khí 8, chung 25, nhân vật 5, trùng hình 11). User chốt: khôi lỗi hình người vẽ; nhân vật đã có hình thì ẩn. Đã ghi `hidden` vào curate.json (tổng 398) và DB tại máy; chờ deploy. Chi tiết: `design/k7-linh-thu/loc4/ket-qua.md`, `sua-tay.json`.
 
-### G-147 🟠 🔓 Lô 4-03 đến 4-20 linh thú (210 con): 4-10 đến 4-15 user tạm duyệt, 4-16 đến 4-20 chờ duyệt
+### G-148 🟠 🔓 Âm thú bốn mắt x00124: câu gốc có cánh, hình đã duyệt không cánh
+- Ro 567 tả "một đôi cánh khổng lồ"; hình ở `dot_bu.py` user đã duyệt không vẽ cánh. Chờ user chốt có thêm cánh không, không tự sửa.
+
+### G-147 🟠 🔓 Lô 4-03 tới hết đợt 4 linh thú: 4-10 đến 4-15 user tạm duyệt, từ 4-16 chưa duyệt (user cho chạy nốt rồi audit một lần, 2026-12-27)
 - 2026-12-27: ba con đầu người (xà yêu 4-04, Nhân Diện Giao 4-06, nhân diện tử giao 4-07) đã đổi sang đầu nhân vật k6, chờ user xem lại.
 - Chỗ suy đoán của 4-16 đến 4-20: xem changelog 2026-12-26-linh-thu-dot4-lo-03-51.
-- Chờ user: duyệt 4-10 đến 4-15; xem lại 37 mục đã ẩn và các chỗ suy đoán (danh sách trong changelog lô 03-51); đổi đầu ba con mặt người theo `dau_k6()`.
-- DB tại máy đã ẩn 440 mục, máy chủ chưa deploy.
+- Chờ user: xem lại các mục đã ẩn và các chỗ suy đoán (danh sách trong changelog lô 03-51).
+- DB tại máy đang ẩn 479 mục, máy chủ chưa deploy.
 
 ### G-146 🟠 🟡 Lô 4-02 vòng 1 vẽ khi chưa đọc chương gốc: sai mô tả + 4 mục trùng hình (đã ẩn 5, vẽ lại 6, user duyệt 2026-12-26; còn: deploy DB máy chủ)
 - Trùng hình đã có: x00277 = x00062 Bạch tri thù; x00316 và x00297 = x00050 hỏa mãng (Cực Âm, 427/467); x00259 = x00014 Mặc Giao (201-202). Lọc đợt 4 (G-143) bỏ sót. Chờ user chốt ẩn.

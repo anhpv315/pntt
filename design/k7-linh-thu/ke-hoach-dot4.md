@@ -25,14 +25,14 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-18 | bọ, kiến, ong, bướm, trùng | 13 | chờ duyệt |
 | 4-19 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
 | 4-20 | bọ, kiến, ong, bướm, trùng | 14 | chờ duyệt |
-| 4-21 | chim | 14 | chưa vẽ |
-| 4-22 | chim | 15 | chưa vẽ |
-| 4-23 | chim | 14 | chưa vẽ |
-| 4-24 | chim | 15 | chưa vẽ |
-| 4-25 | chim | 15 | chưa vẽ |
-| 4-26 | chim | 14 | chưa vẽ |
-| 4-27 | chim | 15 | chưa vẽ |
-| 4-28 | chim | 15 | chưa vẽ |
+| 4-21 | chim | 10 | chờ duyệt |
+| 4-22 | chim | 13 | chờ duyệt |
+| 4-23 | chim | 13 | chờ duyệt |
+| 4-24 | chim | 13 | chờ duyệt |
+| 4-25 | chim | 8 | chờ duyệt |
+| 4-26 | chim | 12 | chờ duyệt |
+| 4-27 | chim | 12 | chờ duyệt |
+| 4-28 | chim | 12 | chờ duyệt |
 | 4-29 | vượn, khỉ, gấu | 13 | chưa vẽ |
 | 4-30 | vượn, khỉ, gấu | 13 | chưa vẽ |
 | 4-31 | vượn, khỉ, gấu | 13 | chưa vẽ |
@@ -425,20 +425,20 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 ## Lô 4-21: chim (14)
 
-- x00238 **quái ưng hai đầu** (ro 118): ưng khổng lồ hai đầu, bề ngoài kinh khủng
+- ~~x00238 **quái ưng hai đầu** (ro 118): ưng khổng lồ hai đầu, bề ngoài kinh khủng~~ ẩn: = x00109 Song thủ vụ (244: chính là Song thủ vụ, cùng đôi nam nữ)
 - x00252 **Phi linh khổng tước** (ro 193): khổng tước, lông vũ tự tách truy kích
 - x00258 **bạch điêu của cô gái áo lục Linh Thú sơn** (ro 197): điêu nhỏ màu trắng
 - x00112 **Hỏa Nha** (ro 219): quạ lửa, phun yêu hỏa
 - x00263 **Phong khiếu ưng** (ro 252): ưng ma thú bậc một
-- x00279 **Lôi Vân Hạc** (ro 377)
+- ~~x00279 **Lôi Vân Hạc** (ro 377)~~ ẩn: Lôi Vân Hạc là tu sĩ Lôi Vạn Hạc, không phải thú
 - x00294 **Chi Dương điểu** (ro 418): chim lửa như yến, toàn thân bốc lửa chói mắt
 - x00303 **Linh Cầm Thử Hổ** (ro 435): con vật biết bay, chuột-hổ-chim (theo tên)
 - x00325 **Tử Vân Ưng** (ro 500): Chim ưng thổ thuộc tính, thân cứng như sắt, lợi trảo
 - x00328 **Ngân Dực Điểu** (ro 503): Chim cánh bạc (suy từ tên)
 - x00334 **Ưng Diên Thú** (ro 516): Quái điểu lam dài một trượng, mào đỏ, mỏ nhọn móng sắc, cánh phát thanh quang
 - x00342 **quái điểu sáu mắt bốn cánh** (ro 555): Quái điểu xanh, sáu mắt bốn cánh, dữ tợn
-- x00344 **Giảo Tranh Thú** (ro 567): Cự viên xám cao vài chục trượng, bốn mắt đỏ, cánh khổng lồ, cầm cây gỗ
-- x00345 **Tranh Giảo Thú** (ro 568): Âm thú khổng lồ bốn mắt đỏ, cầm bổng, lông cứng như mũi nhọn
+- ~~x00344 **Giảo Tranh Thú** (ro 567): Cự viên xám cao vài chục trượng, bốn mắt đỏ, cánh khổng lồ, cầm cây gỗ~~ ẩn: = x00124 Âm thú (567-568 cùng một trận)
+- ~~x00345 **Tranh Giảo Thú** (ro 568): Âm thú khổng lồ bốn mắt đỏ, cầm bổng, lông cứng như mũi nhọn~~ ẩn: = x00124 Âm thú (567-568 cùng một trận)
 
 ## Lô 4-22: chim (15)
 
@@ -452,8 +452,8 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00408 **biên bức bạc** (ro 790): đám dơi lớn ánh bạc
 - x00409 **ô sí điêu** (ro 792): linh cầm ngũ cấp
 - x00431 **cự bức** (ro 858): con dơi lớn cỡ vài trượng
-- x00438 **Hạo Dương điểu nhỏ** (ro 896): linh cầm cấp bảy dài một trượng, đuôi hơn nửa, giống khổng tước đỏ rực
-- x00439 **Hạo Dương điểu lớn** (ro 896): linh cầm cấp tám, to hơn con nhỏ
+- ~~x00438 **Hạo Dương điểu nhỏ** (ro 896): linh cầm cấp bảy dài một trượng, đuôi hơn nửa, giống khổng tước đỏ rực~~ ẩn: = x00135 Hạo Dương Điểu (897-898)
+- ~~x00439 **Hạo Dương điểu lớn** (ro 896): linh cầm cấp tám, to hơn con nhỏ~~ ẩn: = x00135 Hạo Dương Điểu (con lớn chỉ được nhắc)
 - x00460 **hấp huyết bức** (ro 970): dơi hút máu màu đỏ, thân cực cứng
 - x00467 **thanh đồng sư** (ro 976): sư tử đồng đen cao gần một trượng, thanh quang chói mắt, phun quang trụ
 - x00487 **thử linh thú** (ro 1066): Giống chuột to bằng nắm tay
@@ -469,7 +469,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00521 **Xích Linh tước** (ro 1212): Chim nhỏ màu hồng
 - x00522 **hổ thú đỏ** (ro 1212): thân hổ, da lông đỏ tươi như máu, mắt hung quang
 - x00529 **Ngân Lang thú** (ro 1221): lang bạc, to mạnh hơn Thanh Lang
-- x00537 **Lục Vụ Yêu Cầm** (ro 1223): chim yêu cầm (lục vụ)
+- ~~x00537 **Lục Vụ Yêu Cầm** (ro 1223): chim yêu cầm (lục vụ)~~ ẩn: = x00152 Báo Cầm Thú (1222: yêu cầm trong lục vụ)
 - x00538 **hai đầu yêu cầm** (ro 1224): yêu cầm to lớn, hai đầu, thân ánh lam
 - x00547 **lão nha thú** (ro 1232): quạ yêu thú già, có móng trước
 - x00552 **tiểu thú** (ro 1237): giống báo gấm nhỏ, móng vuốt sắc, rất nhanh
@@ -477,13 +477,13 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 ## Lô 4-24: chim (15)
 
-- x00563 **Hỏa Linh** (ro 1249): chim lửa màu bạc, thanh nhã, vỗ cánh bắn hỏa cầu
+- ~~x00563 **Hỏa Linh** (ro 1249): chim lửa màu bạc, thanh nhã, vỗ cánh bắn hỏa cầu~~ ẩn: = x00006 Phệ Linh Hỏa Điểu (1249: Hỏa Linh hình ngân sắc hỏa điểu của Hàn Lập)
 - x00580 **Cổ thú quái điểu** (ro 1295): chim to hơn trượng, bốn cánh, thân như dơi, đầu sơn dương, sừng cong, nanh nhọn
 - x00584 **Cốt Phượng** (ro 1297): khung xương chim phượng sặc sỡ, phóng to hơn trăm trượng
 - x00595 **quái điểu đầu có bướu thịt** (ro 1307): chim lớn như tiên hạc, đầu có bướu thịt, đầu màu vàng
 - x00597 **trường mao thú** (ro 1308): thú như cự viên, lông dài, ba mắt, bản đỏ lửa cầm lang nha bổng
 - x00611 **bạch sắc quái điểu** (ro 1329): phi cầm trắng, móng vuốt xanh lục sắc bén
-- x00617 **Chuế Man** (ro 1334)
+- ~~x00617 **Chuế Man** (ro 1334)~~ ẩn: 1334: chỉ là hư ảnh thanh sắc đại điểu lôi điện sau lưng Hàn Lập (Lôi Bằng)
 - x00619 **quái điểu xích hồng** (ro 1338): chim màu đỏ, mỏ dài, móng sắc, bắt cá trên biển
 - x00628 **lê thú** (ro 1347)
 - x00635 **Xích hống cầm** (ro 1369): cầm điểu màu đỏ
@@ -496,18 +496,18 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-25: chim (15)
 
 - x00699 **bạch cốt quái điểu chín đầu (Cửu đầu cốt điểu)** (ro 1466): cốt điểu trắng khổng lồ chín đầu, mấy trăm trượng, âm khí đen
-- x00700 **cốt điểu chín đầu** (ro 1467): cốt điểu chín đầu khổng lồ, hôi khí thôn phệ băng
-- x00720 **Cự ưng** (ro 1500): cự ưng
-- x00722 **song đầu cự ưng** (ro 1508): chim ưng hai đầu trắng như tuyết
-- x00727 **cự ưng hai đầu** (ro 1510): Cự ưng hai đầu, giáp sĩ Giác Xi tộc cưỡi
-- x00744 **ma nha** (ro 1551): Quạ đen, mỏ đỏ lửa, mắt vàng
+- ~~x00700 **cốt điểu chín đầu** (ro 1467): cốt điểu chín đầu khổng lồ, hôi khí thôn phệ băng~~ ẩn: = x00699 bạch cốt quái điểu chín đầu
+- ~~x00720 **Cự ưng** (ro 1500): cự ưng~~ ẩn: = x00180 Song đầu ưng của Giác Xi tộc
+- ~~x00722 **song đầu cự ưng** (ro 1508): chim ưng hai đầu trắng như tuyết~~ ẩn: = x00180 Song đầu ưng
+- ~~x00727 **cự ưng hai đầu** (ro 1510): Cự ưng hai đầu, giáp sĩ Giác Xi tộc cưỡi~~ ẩn: = x00180 Song đầu ưng
+- ~~x00744 **ma nha** (ro 1551): Quạ đen, mỏ đỏ lửa, mắt vàng~~ ẩn: = x00189 Ma Yên Điểu (cùng tả: đen, mỏ đỏ lửa, mắt vàng)
 - x00745 **Tam đầu hoan** (ro 1551)
 - x00746 **chuột bay** (ro 1552): Giống sóc, cánh dơi sau lưng, răng nanh
-- x00750 **ma cầm cầm đầu** (ro 1555): Chim mặt nữ bốn mắt, lông trắng như tuyết
+- ~~x00750 **ma cầm cầm đầu** (ro 1555): Chim mặt nữ bốn mắt, lông trắng như tuyết~~ ẩn: = x00187 Nhân diện thứu (1555, con cầm đầu lông trắng)
 - x00751 **Kim Ô** (ro 1556)
 - x00753 **hắc sắc độc giác quái điểu** (ro 1558): Chim đen một sừng, đầu đàn dài hơn một trượng, mắt xanh biếc
 - x00756 **con dơi kim văn** (ro 1558): Dơi lớn dài vài thước đầy kim văn
-- x00188 **Kỳ Lân hư ảnh** (ro 1559): Kỳ Lân to bằng nắm tay, hư ảnh
+- ~~x00188 **Kỳ Lân hư ảnh** (ro 1559): Kỳ Lân to bằng nắm tay, hư ảnh~~ ẩn: 1559: hư ảnh Kỳ Lân bay từ người Tiêm Tiêm
 - x00761 **Bát túc nguyên thú** (ro 1563)
 - x00762 **Bất tử điểu** (ro 1563)
 
@@ -515,13 +515,13 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 - x00772 **Anh Đường** (ro 1579): Ma ưng đen, hóa hoàng bào nhân cầm cốt mâu, thuẫn tròn vàng
 - x00797 **cự điểu tử sắc** (ro 1613): Đại điểu màu tím, thể hình khổng lồ
-- x00798 **linh cầm Vạn Cầm Lĩnh** (ro 1614): Đàn linh cầm
+- ~~x00798 **linh cầm Vạn Cầm Lĩnh** (ro 1614): Đàn linh cầm~~ ẩn: gọi chung mấy vạn linh cầm ở Vạn Cầm Lĩnh
 - x00811 **quái điểu phong nhận** (ro 1627): Chim lạ, miệng phun phong nhận, bay đàn
 - x00821 **tiểu thú mang sí tiểu điêu của Liễu Thuý Nhi** (ro 1631): Tiểu thú như điêu nhỏ có cánh, ngũ sắc quang mang, độn tốc quỷ dị
 - x00829 **tiểu điểu ngũ sắc** (ro 1659): Chim nhỏ ngũ sắc linh quang
 - x00844 **Hắc Phượng Tộc** (ro 1718): Phượng đen
 - x00853 **Huyết Diễm Ưng** (ro 1753): chim ưng cổ thú cánh hơn mười trượng, sắc đỏ máu
-- x00861 **ưng khổng lồ hai đầu màu bạc** (ro 1775): ưng khổng lồ hai đầu, màu bạc
+- ~~x00861 **ưng khổng lồ hai đầu màu bạc** (ro 1775): ưng khổng lồ hai đầu, màu bạc~~ ẩn: = x00180 Song đầu ưng (1775: ưng hai đầu màu bạc kéo xa)
 - x00863 **Thiên Bằng chân linh** (ro 1777): chim bằng chân linh
 - x00865 **yêu cầm đen giống quạ** (ro 1782): yêu cầm toàn thân đen, dáng quạ lớn
 - x00866 **Lôi Vân Ưng** (ro 1783): ưng lôi vân
@@ -530,13 +530,13 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 ## Lô 4-27: chim (15)
 
-- x00884 **Huyết Ma Dơi (Ngũ Bức)** (ro 1809): dơi ma khổng lồ, cánh dài hơn mười trượng
-- x00886 **Huyết Bức** (ro 1810): dơi ma lông đỏ máu, huyết quang quanh thân
+- ~~x00884 **Huyết Ma Dơi (Ngũ Bức)** (ro 1809): dơi ma khổng lồ, cánh dài hơn mười trượng~~ ẩn: = x00883 Ma Dơi (năm con Huyết Ma Dơi lớn của Bức Liệt, 1809)
+- ~~x00886 **Huyết Bức** (ro 1810): dơi ma lông đỏ máu, huyết quang quanh thân~~ ẩn: = x00883 Ma Dơi (cùng trận 1808-1810, dơi lông đỏ máu của Bức Liệt)
 - x00895 **Bạch ưng** (ro 1811): Ưng khổng lồ màu trắng, cương trảo, quấn ngân hồ
 - x00902 **cự hạc đen** (ro 1819): Hạc đen thân dài chừng mười trượng, biến thành bốn cánh đen
 - x00916 **tiên diễm cự điểu** (ro 1842): Quái điểu khổng lồ lông ngũ sắc
 - x00938 **bạo viêm điểu** (ro 1871): Chim lửa rực hơn mười trượng, có chút huyết mạch hỏa phượng
-- x00942 **hỏa cầm** (ro 1873): Chim lửa đỏ đậm, phun hỏa trụ, có tiếng phượng hót
+- ~~x00942 **hỏa cầm** (ro 1873): Chim lửa đỏ đậm, phun hỏa trụ, có tiếng phượng hót~~ ẩn: = x00938 bạo viêm điểu (cùng ba con chim lửa của tăng nhân, 1871-1873)
 - x00968 **ma cầm mặt mỹ nữ** (ro 1926): Ma cầm toàn thân xanh biếc, mặt mỹ nữ, lưng sinh bốn cánh, phát âm ba chói tai
 - x00988 **ngân thú** (ro 1955): thú màu bạc
 - x00990 **Thiết Nha Thú** (ro 1955): ma thú thảo nguyên, nanh sắt
@@ -551,7 +551,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01072 **Thất Thủ Kiêu** (ro 2121): Hung cầm nhiều đầu (bảy đầu), linh trí không cao
 - x01110 **dơi đầu đàn** (ro 2203): Dơi khổng lồ, mắt thứ ba đỏ như máu trên trán, hoa văn vàng
 - x01111 **bầy dơi đỏ** (ro 2203): Dơi đỏ máu to bằng đầu người, đông như biển
-- x01117 **quái cầm** (ro 2205): Chim lớn hơn mười trượng
+- ~~x01117 **quái cầm** (ro 2205): Chim lớn hơn mười trượng~~ ẩn: tên chung bảy tám quái cầm ở 2205; hai con có tả là x01118, x01119
 - x01118 **quái cầm Hợp Thể đỏ rực** (ro 2206): Chim đỏ như lửa, to như trâu
 - x01119 **quái cầm Hợp Thể xám tro** (ro 2206): Chim lông cứng xám tro, bướu thịt trên đầu
 - x01150 **quái điểu chín đầu** (ro 2238): chim chín đầu, thân dài nghìn trượng, lông ngũ sắc
@@ -559,8 +559,8 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01183 **quái thú đầu hươu thân người** (ro 2291): thân người đầu hươu, lân giáp đen, cầm dao khổng lồ màu bạc
 - x01192 **chim gáy màu huyết sắc** (ro 2301): chim gáy khổng lồ màu huyết sắc
 - x01194 **Chồn lớn màu bạc có hai cánh thịt** (ro 2305): chồn lớn màu bạc, hai cánh thịt sau lưng
-- x01217 **Ngũ Thải Thiên Phượng** (ro 2328): phượng năm màu
-- x01218 **Thái Tước** (ro 2329): chim tước Chân Linh
+- ~~x01217 **Ngũ Thải Thiên Phượng** (ro 2328): phượng năm màu~~ ẩn: = x00007 Thiên Phượng (2328 gọi Ngũ Thải Thiên Phượng)
+- ~~x01218 **Thái Tước** (ro 2329): chim tước Chân Linh~~ ẩn: = x01220 Cự Tước màu xám (2329 triệu hồi ba Chân linh, 2331 hiện hình)
 - x01220 **Cự Tước màu xám** (ro 2331): chim tước xám khổng lồ hơn mười trượng
 - x01245 **quái điểu đen sì** (ro 2376): chim quái đen sì, to đủ chở người
 

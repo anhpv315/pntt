@@ -6,16 +6,16 @@ updated: 2026-12-27
 branch: web-wiki
 task: Linh thú đợt 4: vẽ lần lượt các lô tới hết (51 lô)
 state: IN_PROGRESS
-stopped_at: Xong đợt A (20/51 lô), user cho chạy nốt không dừng duyệt
-next: Đợt B chim lô 4-21 đến 4-28: đọc phieu4/<lô>.md, vẽ dot4_NN.py, soi, audit4.py, chot_lo.py; hết đợt ghi log + commit
+stopped_at: Xong đợt B (28/51 lô), audit máy đạt; từ 4-16 user chưa duyệt, sẽ audit một lần sau 51 lô
+next: Đợt C: lô 4-29 đến 4-31 (vượn, gấu); đọc phieu4, viết dot4_29.py, soi, audit4.py, chot_lo.py
 blocker: -
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-27 — Linh thú đợt 4: 20/51 lô, còn 31 lô 462 con (xong đợt A)
+### 🚧 2026-12-27 — Linh thú đợt 4: 28/51 lô, còn 23 lô 345 con (xong đợt A, B)
 - Công cụ: phieu4/, tra.py, bo4.py, an_muc.py, ghep_soi.py, chot_lo.py (cách dùng ở SKILL.md pntt-linh-thu)
-- Thứ tự A bọ, B chim, C vượn gấu, D thú, E dáng riêng, F dáng người; dừng duyệt sau mỗi đợt
-- Việc chờ user: G-147
+- Thứ tự A bọ, B chim, C vượn gấu, D thú, E dáng riêng, F dáng người; chạy liền không dừng duyệt, hết đợt tự log và commit; xong 51 lô thì audit (ke-hoach-audit.md), push và deploy hỏi user
+- Việc chờ user: G-147, G-148
 
 ### ✅ 2026-12-26 — Lô 4-02 linh thú hoàn tất
 - 9 con trong dot4.py (LO['4-02']); ẩn 5 trùng hình/tên chung (G-146)

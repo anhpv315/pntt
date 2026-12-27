@@ -180,7 +180,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 
 ### Cách chạy một lô đợt 4 (từ 4-03)
 1. Đọc `phieu4/<lô>.md`; thiếu câu tả thì `python3 -B tra.py <ro> 'từ khóa|...'` (số ro, không phải tên file). Mục trùng, tên chung: `an_muc.py`.
-2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi).
+2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi). Chim: `chim4.py` (`chim`, `phuong`, `cong`, `hac`, `hac_bay`, `dau_chim`, `luong_lua`). Dơi, thú đứng hai chân, đầu thú, bộ xương chim, cánh ngũ sắc, nhiều đầu chim, thú có cánh: `thu4.py` (`doi_bay`, `dung`, `dau_gau/ngua/de/hoan/chon/huou/cu`, `chim_xuong`, `chim_ngu`, `nhieu_dau_chim`, `thu_canh`); lô mới `from thu4 import *` là có hết.
 3. `ghep_soi.py <lô> <thư mục>` rồi mở một ảnh, rà từng con: đúng câu gốc, gốc bộ phận liền thân, không chạm mép ô, không khói rời thành cục; sửa rồi soi lại (user 2026-12-26: vẽ xong phải tự rà kỹ và sửa).
 4. `chot_lo.py <lô>`: render bảng, ghi kế hoạch và STATUS.
 
@@ -277,7 +277,8 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 - [ ] Tự hỏi: con vật thật/đúng truyện có vậy không?
 
 ### 5. Commit, gửi user
-- KHÔNG tự commit, push (user nhắc 2026-12-26): chỉ commit, push khi user yêu cầu.
+- KHÔNG tự commit, push (user nhắc 2026-12-26). Ngoại lệ (user 2026-12-27): chạy nốt đợt 4 và audit thì hết mỗi đợt tự ghi log, commit; push, deploy vẫn hỏi.
+- Trước khi chốt lô chạy `.venv/bin/python -B audit4.py 4-NN` (trong ngoặc kép ở docstring chỉ để câu trích nguyên văn).
 - Gửi đường dẫn PNG, nêu chi tiết tự thêm, con thiếu mô tả (cần ảnh phim), chỗ phân vân.
 - Góp ý một con: chỉ sửa con đó. Thử phương án: file riêng, không ghi đè bản chốt.
 - Ghi lỗi mới gặp vào mục "Bài học" ở trên nếu là lỗi kiểu mới.
