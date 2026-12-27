@@ -48,8 +48,8 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-41 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
 | 4-42 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
 | 4-43 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-44 | dáng riêng (cá, cây, hoa, mực...) | 18 | chưa vẽ |
-| 4-45 | dáng riêng (cá, cây, hoa, mực...) | 18 | chưa vẽ |
+| 4-44 | dáng riêng (cá, cây, hoa, mực...) | 18 | chờ duyệt |
+| 4-45 | dáng riêng (cá, cây, hoa, mực...) | 16 | chờ duyệt |
 | 4-46 | thú bốn chân | 15 | chờ duyệt |
 | 4-47 | thú bốn chân | 11 | chờ duyệt |
 | 4-48 | thú bốn chân | 13 | chờ duyệt |
@@ -66,7 +66,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - [x] B. Chim: 4-21 → 4-28 (117)
 - [x] C. Vượn, khỉ, gấu: 4-29 → 4-31 (39); gấu chưa có khung, dựng mẫu trước
 - [x] D. Thú bốn chân: 4-46 → 4-51 (93); xong 4-48 thì vẽ Trấn tông tam thú x00385 (G-145)
-- [ ] E. Dáng riêng: 4-44 → 4-45 (36)
+- [x] E. Dáng riêng: 4-44 → 4-45 (34 con vẽ, 2 ẩn)
 - [ ] F. Dáng người: 4-32 → 4-43 (177); đầu lấy từ nhân vật k6
 - [ ] Audit tầng 3 (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 455 mục
 
@@ -852,7 +852,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00795 **bạch tuộc đen đầu người (hải thú tiểu đảo)** (ro 1610): Bạch tuộc đen khổng lồ, đầu người dữ, hai tay cầm thương, nhiều xúc tu
 - x00799 **quái kình sáu mắt** (ro 1615): Cá kình khổng lồ, sáu mắt vàng
 - x00800 **quỷ thụ** (ro 1615): Cây cao hơn mười trượng, thân có mặt ác quỷ
-- x00806 **ngân mục ám thú** (ro 1621): Ám thú ba mắt, mắt thứ ba ánh bạc
+- ~~x00806 **ngân mục ám thú** (ro 1621): Ám thú ba mắt, mắt thứ ba ánh bạc~~ ẩn: Ngân sắc Tam nhãn ám thú x00197 (ngân mục ám thú, cùng bầy)
 - x00812 **quái thú ngựa-cá** (ro 1627): Giống ngựa lai cá, to như núi nhỏ, phun cột nước
 - x00827 **ốc sên truy tung** (ro 1659): Ốc sên vỏ sáng long lanh, hai xúc tu, hồng quang khi kích hoạt
 - x00871 **ngư yêu** (ro 1791): cá yêu thân hình cực lớn
@@ -862,7 +862,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01028 **Hải thú kéo thuyền (cá voi)** (ro 2012): Hải thú dáng cá voi, kéo cự thuyền đen xanh
 - x01050 **Thông linh thánh thụ** (ro 2074): Cây thánh to lớn của Mộc tộc
 - x01115 **Không Ngư** (ro 2204): Nửa người nửa cá, bốn tay
-- x01135 **Không Ngư Tộc** (ro 2219): nửa người nửa cá
+- ~~x01135 **Không Ngư Tộc** (ro 2219): nửa người nửa cá~~ ẩn: Không Ngư x01115, cùng tộc
 - x01207 **bạch tuộc khổng lồ** (ro 2318): bạch tuộc màu xanh đậm to như núi, nhiều xúc tu
 - x01212 **Cổ Thụ Tổ Linh** (ro 2321): tổ linh cổ thụ khổng lồ
 - x01243 **kim sắc cự kình** (ro 2371): cá voi vàng dài ngàn trượng
