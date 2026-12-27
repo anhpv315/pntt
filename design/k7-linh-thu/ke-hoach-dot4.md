@@ -33,9 +33,9 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-26 | chim | 12 | chờ duyệt |
 | 4-27 | chim | 12 | chờ duyệt |
 | 4-28 | chim | 12 | chờ duyệt |
-| 4-29 | vượn, khỉ, gấu | 13 | chưa vẽ |
-| 4-30 | vượn, khỉ, gấu | 13 | chưa vẽ |
-| 4-31 | vượn, khỉ, gấu | 13 | chưa vẽ |
+| 4-29 | vượn, khỉ, gấu | 11 | chờ duyệt |
+| 4-30 | vượn, khỉ, gấu | 11 | chờ duyệt |
+| 4-31 | vượn, khỉ, gấu | 7 | chờ duyệt |
 | 4-32 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 14 | chưa vẽ |
 | 4-33 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
 | 4-34 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
@@ -63,8 +63,8 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 - [x] User tạm duyệt 4-10 đến 4-15 (2026-12-27); đổi đầu ba con mặt người (4-04, 4-06, 4-07) sang `bo4.dau_k6()`: xong
 - [x] A. Bọ, kiến, ong, bướm: 4-16 → 4-20 (60 con vẽ, 15 ẩn) ⏸ chờ user duyệt
-- [ ] B. Chim: 4-21 → 4-28 (117)
-- [ ] C. Vượn, khỉ, gấu: 4-29 → 4-31 (39); gấu chưa có khung, dựng mẫu trước
+- [x] B. Chim: 4-21 → 4-28 (117)
+- [x] C. Vượn, khỉ, gấu: 4-29 → 4-31 (39); gấu chưa có khung, dựng mẫu trước
 - [ ] D. Thú bốn chân: 4-46 → 4-51 (93); xong 4-48 thì vẽ Trấn tông tam thú x00385 (G-145)
 - [ ] E. Dáng riêng: 4-44 → 4-45 (36)
 - [ ] F. Dáng người: 4-32 → 4-43 (177); đầu lấy từ nhân vật k6
@@ -569,9 +569,9 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00240 **Kim Tình Viên** (ro 136): khỉ cấp hai, lông vàng
 - x00256 **Thiết tí viên** (ro 197): vượn tay sắt
 - x00280 **Hải Viên** (ro 379): yêu thú giống viên hầu, trí bằng trẻ 7-8 tuổi, lặn biển bắt cá
-- x00290 **thanh sắc cự hầu** (ro 401): khôi lỗi khỉ xanh cao hai trượng, bắn thanh quang từ mười ngón tay
+- ~~x00290 **thanh sắc cự hầu** (ro 401): khôi lỗi khỉ xanh cao hai trượng, bắn thanh quang từ mười ngón tay~~ ẩn: = x00018 khôi lỗi cự viên (cùng loại khôi lỗi vượn xanh của Hàn Lập, mười ngón bắn quang)
 - x00318 **Hoá thạch thú** (ro 468): khỉ màu lam, nhanh như chớp, ẩn trong đá
-- x00357 **khôi lỗi cự vượn** (ro 637): Khôi lỗi hình vượn lớn, mười ngón bắn cột sáng
+- ~~x00357 **khôi lỗi cự vượn** (ro 637): Khôi lỗi hình vượn lớn, mười ngón bắn cột sáng~~ ẩn: = x00018 khôi lỗi cự viên
 - x00362 **Thanh Lân Phi giáp** (ro 653): thú đầu một sừng như kỳ lân, vảy xanh, kéo xe
 - x00376 **tứ nhĩ kim viên** (ro 718): vượn vàng bốn tai lông mao, cao năm sáu trượng, xấu xí hung ác
 - x00452 **Nghiệt viên** (ro 946): thân rắn mặt vượn, tay dài, vảy đen, mắt đỏ ngầu, cầm cốt mâu
@@ -587,12 +587,12 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00550 **yêu hầu ba đầu** (ro 1235): khỉ yêu lông hồng, ba đầu
 - x00551 **Viên hầu** (ro 1235): khỉ lông xanh, nanh dài khoảng hai tấc
 - x00579 **Lục Ảnh** (ro 1288): bóng đen Ảnh Tộc; bị phong thành viên cầu lục sắc
-- x00596 **cự viên lục mao** (ro 1308): vượn khổng lồ lông xanh dài, ba mắt đen, khiêng đồng xiên
+- ~~x00596 **cự viên lục mao** (ro 1308): vượn khổng lồ lông xanh dài, ba mắt đen, khiêng đồng xiên~~ ẩn: = x00597 trường mao thú (1308: hai cự viên xanh biếc khiêng đồng xiên)
 - x00601 **kim mao mộc viên** (ro 1312): vượn gỗ lông vàng ròng, khiêng búa đen lớn, quanh thân ngũ sắc hà quang
 - x00647 **băng viên** (ro 1387): Vượn băng cao lớn cầm côn mộc thạch, máu bạc
 - x00656 **yêu viên canh cửa** (ro 1395): Khỉ vượn thấp bé, nửa dưới là hoa lớn màu đen cắm đất
 - x00694 **kim viên** (ro 1461): yêu viên lông vàng
-- x00726 **tiểu hầu** (ro 1509): khỉ nhỏ, hắc mang ngoài thân
+- ~~x00726 **tiểu hầu** (ro 1509): khỉ nhỏ, hắc mang ngoài thân~~ ẩn: = x00002 Đề Hồn Thú (1510: tiểu hầu đen hóa cự viên, mũi phun hà quang)
 - x00731 **khôi lỗi đầu hổ thân vượn** (ro 1514): Đầu hổ thân vượn, sừng vàng, khôi lỗi
 - x00754 **ma thú gấu chó** (ro 1558): Cao mấy trượng, bốn tay vung trảo mang, dáng gấu chó
 
@@ -600,14 +600,14 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 - x00790 **Thánh giai ma viên** (ro 1599): Vượn ma Thánh giai
 - x00796 **Trấn Hải Viên** (ro 1613): Cự viên phủ lông, một sừng trên đầu
-- x00849 **Kim Tí Viên** (ro 1740): yêu viên lông vàng
-- x00850 **Kim Cương Yêu Viên** (ro 1743): vượn khổng lồ lông vàng, ngân hỏa quanh thân
-- x00953 **ma viên Hợp Thể Kỳ** (ro 1889)
-- x01045 **Thanh viên khôi lỗi** (ro 2060): Khôi lỗi vượn xanh cao hơn trượng, mười ngón phóng tia trắng
+- ~~x00849 **Kim Tí Viên** (ro 1740): yêu viên lông vàng~~ ẩn: = x00008 Kim Mao Cự Viên (1740: Hàn Lập khoác da Kim Tí Viên)
+- ~~x00850 **Kim Cương Yêu Viên** (ro 1743): vượn khổng lồ lông vàng, ngân hỏa quanh thân~~ ẩn: = x00008 Kim Mao Cự Viên (1743: cự viên lông vàng hình dạng giống loài này)
+- ~~x00953 **ma viên Hợp Thể Kỳ** (ro 1889)~~ ẩn: = x00790 Thánh giai ma viên (cùng con ở Ma Kim sơn mạch bị Hàn Lập giết)
+- ~~x01045 **Thanh viên khôi lỗi** (ro 2060): Khôi lỗi vượn xanh cao hơn trượng, mười ngón phóng tia trắng~~ ẩn: = x00018 khôi lỗi cự viên (thanh viên khôi lỗi của Hàn Lập)
 - x01056 **hổ vàng ba đầu** (ro 2087)
 - x01057 **quái vật vượn sói đỏ** (ro 2087)
-- x01077 **rối vượn khổng lồ** (ro 2147): Rối hình vượn khổng lồ
-- x01094 **Con rối hình vượn** (ro 2179): Rối hình vượn cao hai trượng
+- ~~x01077 **rối vượn khổng lồ** (ro 2147): Rối hình vượn khổng lồ~~ ẩn: = x00018 khôi lỗi cự viên
+- ~~x01094 **Con rối hình vượn** (ro 2179): Rối hình vượn cao hai trượng~~ ẩn: = x00018 khôi lỗi cự viên
 - x01095 **Băng Giác Hùng** (ro 2180): Thú nhỏ trắng như gấu, sừng lam ở trán, tai dài, bốn chân
 - x01116 **quái thú giống người gấu** (ro 2204): Giống người gấu, lông trắng
 - x01170 **cự viên hai đầu** (ro 2283): vượn khổng lồ hai đầu cao trăm trượng

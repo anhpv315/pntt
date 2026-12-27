@@ -180,7 +180,7 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 
 ### Cách chạy một lô đợt 4 (từ 4-03)
 1. Đọc `phieu4/<lô>.md`; thiếu câu tả thì `python3 -B tra.py <ro> 'từ khóa|...'` (số ro, không phải tên file). Mục trùng, tên chung: `an_muc.py`.
-2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi). Chim: `chim4.py` (`chim`, `phuong`, `cong`, `hac`, `hac_bay`, `dau_chim`, `luong_lua`). Dơi, thú đứng hai chân, đầu thú, bộ xương chim, cánh ngũ sắc, nhiều đầu chim, thú có cánh: `thu4.py` (`doi_bay`, `dung`, `dau_gau/ngua/de/hoan/chon/huou/cu`, `chim_xuong`, `chim_ngu`, `nhieu_dau_chim`, `thu_canh`); lô mới `from thu4 import *` là có hết.
+2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi). Chim: `chim4.py` (`chim`, `phuong`, `cong`, `hac`, `hac_bay`, `dau_chim`, `luong_lua`). Dơi, thú đứng hai chân, đầu thú, bộ xương chim, cánh ngũ sắc, nhiều đầu chim, thú có cánh: `thu4.py` (`doi_bay`, `dung`, `dau_gau/ngua/de/hoan/chon/huou/cu`, `chim_xuong`, `chim_ngu`, `nhieu_dau_chim`, `thu_canh`, `vuon_dau`, `dau_vuon`, `long_xu` lông rủ); lô mới `from thu4 import *` là có hết.
 3. `ghep_soi.py <lô> <thư mục>` rồi mở một ảnh, rà từng con: đúng câu gốc, gốc bộ phận liền thân, không chạm mép ô, không khói rời thành cục; sửa rồi soi lại (user 2026-12-26: vẽ xong phải tự rà kỹ và sửa).
 4. `chot_lo.py <lô>`: render bảng, ghi kế hoạch và STATUS.
 

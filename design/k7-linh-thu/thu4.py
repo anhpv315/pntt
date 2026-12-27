@@ -206,3 +206,46 @@ def dau_huou(F, MOM, mat, GAC='#CDB489'):
     s += p('M0,-60 C34,-60 54,-42 52,-12 C50,14 34,28 28,48 C22,66 12,70 0,70 C-12,70 -22,66 -28,48 C-34,28 -50,14 -52,-12 C-54,-42 -34,-60 0,-60Z', F)
     s += p('M0,26 C18,26 28,36 25,50 C21,64 12,70 0,70 C-12,70 -21,64 -25,50 C-28,36 -18,26 0,26Z', MOM, 0)
     return s + d.doi_(e(29, -10, 11, 12, mat, 3) + e(28, -9, 5, 7.4, '#1A1C20', 0) + e(25, -14, 2.8, 3.2, '#FFFFFF', 0) + n_('M14,-26 L42,-32', 4.8)) + p('M-12,38 Q0,31 12,38 Q8,50 0,51 Q-8,50 -12,38Z', '#2A2326', 2) + n_('M0,51 V56 M-10,57 Q0,63 10,57', 3)
+
+
+def dau_vuon(long_, da, mom, mat, toc=None, nanh=0, giua=''):
+    """Đầu vượn khung 04 tách riêng, tâm (0,0) (cỡ gốc; đặt k .86 là bằng khung). nanh: dài nanh; giua: lớp chèn trên mặt, toạ độ tâm (0,0)."""
+    s = G.to(G.doc('04'), {'#53565F': long_, '#B3A299': da, '#CDBDB3': mom, '#7FD26A': mat, '#6B6F79': toc or long_})
+    i = s.index(DAU04) + len(DAU04)
+    h = s[i:s.rindex('</g>')]
+    if nanh:
+        h = G.bo(h, 'M-14,-125') + p('M-24,-130 Q0,-123 24,-130 Q18,-114 0,-114 Q-18,-114 -24,-130Z', '#3A1018', 3) + d.doi_(p(f'M10,-129 L14,{-129 + nanh} L19,-130Z', '#FFFFFF', 2.4))
+    return G.dat(0, 170, 1, h) + giua
+
+
+def vuon_dau(long_, da, bung, dau, *, y_dau=-212, cam='', sau='', them='', tay_sat=None, duoi=''):
+    """Thân vượn khung 04 với đầu (chuỗi đã đặt cỡ, tâm (0,0) tại y_dau). tay_sat: (màu, sáng) bọc cẳng tay và bàn tay kim loại."""
+    s = G.to(G.doc('04'), {'#53565F': long_, '#B3A299': da, '#757983': bung})
+    s = s[:s.index(DAU04)]
+    if cam:
+        s = G.truoc(s, '<path d="M76,-68', cam)
+    if tay_sat:
+        m, l = tay_sat
+        s += d.doi_(p('M78,-122 C90,-130 104,-126 109,-114 C112,-96 108,-78 101,-62 L75,-64 C80,-84 81,-102 78,-122Z', m) + n_('M80,-108 Q94,-104 109,-108 M79,-78 Q90,-74 104,-78', 3, '#2A2E33') + n_('M97,-118 C102,-104 101,-92 98,-84', 3.4, l)
+                    + p('M76,-68 C68,-56 72,-38 80,-34 C86,-30 92,-31 96,-35 C106,-42 108,-60 99,-68Z', m) + n_('M82,-36 L83,-46 M92,-34 L92,-45', 2.4, '#2A2E33'))
+    return d.T(sau + duoi + s + them + G.dat(0, y_dau, 1, dau))
+
+
+def duoi_khi(F, day=13):
+    """Đuôi khỉ mảnh, gốc sau hông phải, cong lên cuộn ngọn."""
+    return d.ong('M40,-62 C92,-40 128,-60 126,-104 C124,-134 98,-138 98,-118 C98,-106 110,-104 112,-112', day, F)
+
+
+def bong_dat(rx=96):
+    return e(0, 0, rx, 12, '#D8D1BF', 0)
+
+
+THAN04 = 'M-44,-172 C-76,-158 -72,-104 -62,-76 C-54,-52 -34,-42 0,-42 C34,-42 54,-52 62,-76 C72,-104 76,-158 44,-172Z'
+THAN04_XU = ('M-44,-172 C-76,-158 -76,-104 -68,-74 C-68,-60 -65,-48 -59,-38 C-54,-44 -51,-50 -49,-57 C-47,-44 -42,-34 -35,-25 C-29,-33 -26,-41 -25,-49 C-22,-38 -17,-29 -11,-22 C-5,-30 -1,-38 0,-46 '
+             'C2,-37 7,-29 13,-23 C19,-31 23,-40 25,-49 C28,-40 32,-32 38,-26 C44,-35 48,-45 49,-57 C52,-49 56,-43 61,-38 C66,-48 69,-60 68,-74 C76,-104 76,-158 44,-172Z')
+
+
+def long_xu(s):
+    """Lông dài rủ: thay viền thân khung 04 bằng viền có chùm lông ở mép dưới (một đường bao liền, không dán mảnh rời)."""
+    assert THAN04 in s
+    return s.replace(THAN04, THAN04_XU)

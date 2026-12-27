@@ -33,9 +33,8 @@ def hac_buou():
 def truong_mao():
     """1308-1309: chiến thú Mộc tộc, "hai cự viên màu xanh biếc thân dài mười trượng, phân biệt khiêng một cây đồng xiên thật lớn"; "con mắt thứ ba của chúng" tỏa quang; lông dài. Vượn lông lục dài, mắt thứ ba, đồng xiên."""
     s = vuon('#3E8E7A', '#A8B89A', '#CBD6BC', '#F2C23A', '#5FAF9A', cam=xoa('#B98A3E', '#8E6A32', 8, 1.16))
-    tua = d.doi_(''.join(p(f'M{x - 7},{y} C{x - 6},{y + 16} {x - 2},{y + 24} {x + 2},{y + 32} C{x + 7},{y + 20} {x + 8},{y + 10} {x + 8},{y}Z', '#3E8E7A', 3) for x, y in ((62, -96), (46, -58), (28, -50))))
     mat3 = G.dat(0, -258, 1, G.p('M-15,0 Q0,-15 15,0 Q0,13 -15,0Z', '#F0482E', 3.2) + e(0, -1, 3.4, 6, '#17191F', 0))
-    return s + tua + mat3
+    return long_xu(s) + mat3
 
 
 def bach_quai():

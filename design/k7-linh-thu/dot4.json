@@ -3178,15 +3178,6 @@
     "ly_do": "yêu thú cấp thấp 'giống viên hầu', biết Thủy Tiến Thuật, bắt cá"
    },
    {
-    "id": "x00290",
-    "ten": "thanh sắc cự hầu",
-    "ro": 401,
-    "seq": 401,
-    "dang": "vuon",
-    "hinh": "khôi lỗi khỉ xanh cao hai trượng, bắn thanh quang từ mười ngón tay",
-    "ly_do": "hơn trăm khôi lỗi khỉ xanh bay ra từ túi trữ vật của Hàn Lập"
-   },
-   {
     "id": "x00318",
     "ten": "Hoá thạch thú",
     "ro": 468,
@@ -3194,15 +3185,6 @@
     "dang": "vuon",
     "hinh": "khỉ màu lam, nhanh như chớp, ẩn trong đá",
     "ly_do": "'con khỉ màu lam' bay ra từ tảng đá, bám tay Vạn Thiên Minh"
-   },
-   {
-    "id": "x00357",
-    "ten": "khôi lỗi cự vượn",
-    "ro": 637,
-    "seq": 637,
-    "dang": "vuon",
-    "hinh": "Khôi lỗi hình vượn lớn, mười ngón bắn cột sáng",
-    "ly_do": "khôi lỗi cự vượn canh động khẩu, bắn cột sáng từ mười ngón tay, bị tu sĩ vây công"
    },
    {
     "id": "x00362",
@@ -3319,15 +3301,6 @@
     "ly_do": "cao giai Ảnh Tộc, chủng tộc dị loại, bị bắt thành viên cầu xanh trong ngọc hạp"
    },
    {
-    "id": "x00596",
-    "ten": "cự viên lục mao",
-    "ro": 1308,
-    "seq": 1308,
-    "dang": "vuon",
-    "hinh": "vượn khổng lồ lông xanh dài, ba mắt đen, khiêng đồng xiên",
-    "ly_do": "hai cự viên xanh biếc dài mười trượng, khiêng đồng xiên tuần tra"
-   },
-   {
     "id": "x00601",
     "ten": "kim mao mộc viên",
     "ro": 1312,
@@ -3362,15 +3335,6 @@
     "dang": "vuon",
     "hinh": "yêu viên lông vàng",
     "ly_do": "kim viên là một trong tam yêu bàn chuyện cùng cự mãng"
-   },
-   {
-    "id": "x00726",
-    "ten": "tiểu hầu",
-    "ro": 1509,
-    "seq": 1509,
-    "dang": "vuon",
-    "hinh": "khỉ nhỏ, hắc mang ngoài thân",
-    "ly_do": "Hàn Lập thả tiểu hầu cùng báo tử từ tay áo"
    },
    {
     "id": "x00731",
@@ -3415,42 +3379,6 @@
     "ly_do": "Thượng cổ mãnh thú, cự viên phủ lông một sừng, xé giao long"
    },
    {
-    "id": "x00849",
-    "ten": "Kim Tí Viên",
-    "ro": 1740,
-    "seq": 1740,
-    "dang": "vuon",
-    "hinh": "yêu viên lông vàng",
-    "ly_do": "Hàn Lập đeo \"tấm da Kim Tí Viên\" hóa trang, mọc lông vàng"
-   },
-   {
-    "id": "x00850",
-    "ten": "Kim Cương Yêu Viên",
-    "ro": 1743,
-    "seq": 1743,
-    "dang": "vuon",
-    "hinh": "vượn khổng lồ lông vàng, ngân hỏa quanh thân",
-    "ly_do": "tộc yêu viên có Cửu Anh chân hỏa, hiện thân Kim mao Cự viên"
-   },
-   {
-    "id": "x00953",
-    "ten": "ma viên Hợp Thể Kỳ",
-    "ro": 1889,
-    "seq": 1952,
-    "dang": "vuon",
-    "hinh": "",
-    "ly_do": "ma viên Hợp Thể ở Ma Kim sơn mạch, bị giết đoạt tàn nhận (chỉ nhắc tên)"
-   },
-   {
-    "id": "x01045",
-    "ten": "Thanh viên khôi lỗi",
-    "ro": 2060,
-    "seq": 2123,
-    "dang": "vuon",
-    "hinh": "Khôi lỗi vượn xanh cao hơn trượng, mười ngón phóng tia trắng",
-    "ly_do": "Hơn mười khôi lỗi vượn xanh đào Dị Ma kim bằng tia sáng trắng"
-   },
-   {
     "id": "x01056",
     "ten": "hổ vàng ba đầu",
     "ro": 2087,
@@ -3467,24 +3395,6 @@
     "dang": "vuon",
     "hinh": "",
     "ly_do": "Quái vật đỏ lòm nửa vượn nửa sói, nghi bản thể Thánh Tổ Ma tộc (VE hoặc NHAN_VAT)"
-   },
-   {
-    "id": "x01077",
-    "ten": "rối vượn khổng lồ",
-    "ro": 2147,
-    "seq": 2210,
-    "dang": "vuon",
-    "hinh": "Rối hình vượn khổng lồ",
-    "ly_do": "Hàn Lập 'thả ra vài con rối vượn khổng lồ' canh động phủ: khôi lỗi thú"
-   },
-   {
-    "id": "x01094",
-    "ten": "Con rối hình vượn",
-    "ro": 2179,
-    "seq": 2241,
-    "dang": "vuon",
-    "hinh": "Rối hình vượn cao hai trượng",
-    "ly_do": "Con rối hình vượn cao hai trượng đứng đầu thuyền điều khiển: khôi lỗi thú"
    },
    {
     "id": "x01095",
