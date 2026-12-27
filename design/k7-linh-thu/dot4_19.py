@@ -10,7 +10,7 @@ def _bo18(F, SANG, DM, mat, mom='#4A1A20'):
 
 
 def hac_cot():
-    """1967: Hắc Cốt Ma Trùng cỡ ngón cái, "đen như mực", hoa văn trắng hơn nửa lưng "hình khô lâu". Bọ đen, đầu lâu trắng trên mai."""
+    """1967: Hắc Cốt Ma Trùng cỡ ngón cái, "đen như mực", hoa văn trắng hơn nửa lưng tạo hình khô lâu. Bọ đen, đầu lâu trắng trên mai."""
     lau = p('M0,-210 C32,-210 50,-190 48,-164 C47,-150 36,-146 32,-136 L30,-118 L-30,-118 L-32,-136 C-36,-146 -47,-150 -48,-164 C-50,-190 -32,-210 0,-210Z', '#F2F0EA', 3) + d.doi_(G.p('M8,-168 C18,-180 36,-176 36,-162 C34,-150 14,-148 8,-168Z', '#1D1E25', 0)) + G.p('M0,-152 L-6,-140 L6,-140Z', '#1D1E25', 0) + n_('M-16,-134 V-122 M0,-134 V-122 M16,-134 V-122', 3, '#1D1E25')
     s = G.truoc(G.bo(_bo18('#2A2C35', '#454856', '#1D1E25', '#E8443A'), 'M-88,-104 C-86'), '<path d="M-84,-66', f'<g transform="translate(0,-60) scale(.9,.74)">{lau}</g>')
     return G.dat(0, -4, 1.28, d.T(sang_vien(s, '#7A8092')))
@@ -72,7 +72,7 @@ def kien_chua():
 
 
 def truy_anh():
-    """2005: Truy Ảnh Trùng "bằng hạt đậu", xanh biếc, thân khi sáng khi mờ. Bọ nhỏ tròn xanh biếc, hai bóng mờ dần kéo sau."""
+    """2005: Truy Ảnh Trùng bằng hạt đậu, xanh biếc, thân khi sáng khi mờ. Bọ nhỏ tròn xanh biếc, hai bóng mờ dần kéo sau."""
     con = lambda: bo_bong(d.T(_bo18('#2FAE9A', '#8EE6D2', '#1A6E62', '#F2D23A', '#123E38')))
     mo_ = lambda o, x: f'<g opacity="{o}">{x}</g>'
     return chop('ta', -20, -120, 130, 110, '#8EF0DA', .55, 18) + mo_(.2, G.dat(128, -196, .62, con())) + mo_(.42, G.dat(66, -120, .8, con())) + G.dat(-34, -24, 1.02, con())

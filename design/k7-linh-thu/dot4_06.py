@@ -15,7 +15,7 @@ def nhan_dien_giao():
 
 
 def tan_nhan_linh_thu():
-    """1562: vật bên trong tàn nhận tím "giống như giao mà không phải là giao, giống như phượng mà không phải là phượng", "có cái cánh thật lớn, thân hình cực giống giao long nhưng trên đôi cánh lại không có một sợi lông chim nào, mặt ngoài bị lớp vảy màu tím bao trùm", hai đôi cánh một lớn một nhỏ; DB: sừng vàng ở mũi."""
+    """1562: vật bên trong tàn nhận tím giống như giao mà không phải là giao, giống như phượng mà không phải là phượng, "có cái cánh thật lớn, thân hình cực giống giao long nhưng trên đôi cánh lại không có một sợi lông chim nào, mặt ngoài bị lớp vảy màu tím bao trùm", hai đôi cánh một lớn một nhỏ; DB: sừng vàng ở mũi."""
     s = d.giao_('#5A3A8A', MUC='#8A62C0', MUC2='#6E489E', MUC3='#4E3078', BUNG='#EFE4F8', VAN='#B79AD8', LUC='#F2C23A')
     s = re.sub(r'<path d="M0 446L32 410C27 352[^>]*/>', '', s)
     s = re.sub(r'<path d="M-(?:13 356Q0 364 13 356|9 306Q0 313 9 306)[^>]*/>', '', s)
@@ -56,7 +56,7 @@ def uyen_mang():
 
 
 def bach_xa_khoi_loi():
-    """1594: Thông linh khôi lỗi "Oa oa" hoá thành "một con bạch xà màu trắng dài hơn một thước, trôi nổi trước người hắn". Dáng khôi lỗi mãng (đốt ghép, neon) nền bạc trắng sỉn, nhỏ, lơ lửng."""
+    """1594: Thông linh khôi lỗi "Oa oa" hoá thành một con bạch xà màu trắng dài hơn một thước, trôi nổi trước người hắn. Dáng khôi lỗi mãng (đốt ghép, neon) nền bạc trắng sỉn, nhỏ, lơ lửng."""
     b = d.XANH_DONG
     s = d.khoi_loi_mang()
     for k, m in ((b['sang'], '#E9E7E0'), (b['vua'], '#D2D0C8'), (b['dam'], '#B4B2AA'), (b['sam'], '#7E7F80'), (b['vien'], '#C9B98E')):

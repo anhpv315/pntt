@@ -3,7 +3,7 @@ from bo4 import *
 
 
 def thanh_trung():
-    """1455: "quái trùng giống như con rết nhưng trên lưng lại có một đôi cánh, phần đuôi có một cái móc câu ... lớn độ ba bốn thước, vô cùng dữ tợn", do Thánh Sào của Phù Du Tộc sinh ra. Màu ngà tím (tự chọn)."""
+    """1455: quái trùng giống như con rết nhưng trên lưng lại có một đôi cánh, phần đuôi có một cái móc câu ... lớn độ ba bốn thước, vô cùng dữ tợn, do Thánh Sào của Phù Du Tộc sinh ra. Màu ngà tím (tự chọn)."""
     s = ret('#B79AC4', '#EADDF0', '#6E4C80', '#6E4C80', '#F2C22A', canh=('#F1EAF6',))
     # móc câu mọc từ đốt đuôi, uốn ngược về trước
     moc = thuon((110, -70), [(136, -84, 172, -112, 166, -150), (160, -184, 122, -186, 108, -160)], 22, '#6E4C80', ngon=.04) + n_('M128,-82 C146,-96 158,-118 157,-142', 3, '#B79AC4')
@@ -67,7 +67,7 @@ def viem_diep():
 
 
 def hoa_huyet_diep():
-    """1628 (cùng đàn 1627): lục điệp cỡ nắm tay, dữ tợn, đàn bay thành lục vân, vỗ cánh ra độc phong; "sau khi cắn nuốt ngân trùng thì ngoài thân hiện lên một vài chấm đỏ". Bướm lục chấm đỏ máu, răng nanh, mây lục mờ; hai con nhỏ phía sau."""
+    """1628 (cùng đàn 1627): lục điệp cỡ nắm tay, dữ tợn, đàn bay thành lục vân, vỗ cánh ra độc phong; sau khi cắn nuốt ngân trùng thì ngoài thân hiện lên một vài chấm đỏ. Bướm lục chấm đỏ máu, răng nanh, mây lục mờ; hai con nhỏ phía sau."""
     van = G.p('M36,-166 C56,-206 94,-236 134,-240 C140,-214 134,-186 112,-166 C84,-154 56,-156 36,-166Z', '#6FD05A', 0) + ''.join(e(x, y, r, r, '#D8202A', 0) for x, y, r in ((74, -186, 6), (100, -204, 9), (110, -178, 5), (62, -112, 6), (88, -100, 9), (102, -124, 5)))
     nanh = p('M-9,-160 L-6,-147 L-2,-160Z M2,-160 L6,-147 L9,-160Z', '#FFFFFF', 2)
     con = lambda: bo_bong(nga('#2E8E3E', '#BFE89A', '#154A22', '#E8242A', van=van, them=nanh))
@@ -78,7 +78,7 @@ def hoa_huyet_diep():
 
 
 def ngan_trung():
-    """1627-1628: "ngân sắc phi trùng", đàn thành ngân triều, thân cứng, "răng của chúng có thể dễ dàng xé rách bảo vật". Trùng bạc giáp trơn, miệng răng cưa, cánh trong; đàn phía sau lượn thành dòng."""
+    """1627-1628: "ngân sắc phi trùng", đàn thành ngân triều, thân cứng, răng của chúng có thể dễ dàng xé rách bảo vật. Trùng bạc giáp trơn, miệng răng cưa, cánh trong; đàn phía sau lượn thành dòng."""
     dan = ''.join(trung_nho('#C9D2DE', '#7E8CA0', '#F4F8FC', '#E03A3A', x, y, k, r) for x, y, k, r in ((-172, -300, .3, -20), (-124, -326, .34, -8), (-70, -340, .36, 6), (-14, -338, .34, -6), (42, -326, .36, 12), (98, -304, .34, 20), (146, -270, .32, 28), (174, -224, .28, 36), (-150, -254, .28, -28)))
     F, DM = '#CCD5E0', '#7E8CA0'
     canh = d.hai_canh(24, -140, 1.2, -34, '#F6FAFE', '#C8D8E8', .88) + d.hai_canh(26, -124, 1.0, 0, '#F6FAFE', '#C8D8E8', .88)

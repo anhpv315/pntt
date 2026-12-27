@@ -53,7 +53,7 @@ def am_chu_phong():
 
 
 def bang_tri_chu():
-    """1386: băng tri chu, mắt đỏ tươi, "toàn thân chúng nó phát ra ánh sáng đen", phun tơ; loài lớn "hắc mang lưu chuyển ... trên lưng hiện ra một đôi cánh". Nhện đen viền băng xanh, cánh trùng mờ, quầng đen."""
+    """1386: băng tri chu, mắt đỏ tươi, toàn thân chúng nó phát ra ánh sáng đen, phun tơ; loài lớn "hắc mang lưu chuyển ... trên lưng hiện ra một đôi cánh". Nhện đen viền băng xanh, cánh trùng mờ, quầng đen."""
     bung = n_('M-52,-196 C-30,-214 30,-214 52,-196 M-60,-170 C-34,-186 34,-186 60,-170', 3.4, '#8CC8E8') + ''.join(d.sao4(x, y, r, '#CFEFFC') for x, y, r in ((0, -206, 9), (-34, -182, 6), (34, -182, 6)))
     canh = d.hai_canh(24, -176, 1.3, -26, '#CFE4F0', '#8FB4CC', .8)
     s = sang_vien(nhen('#26282F', '#4A4F5C', '#F0282E', '#DDEBF2', bung=bung), '#7FA4BC')
@@ -62,7 +62,7 @@ def bang_tri_chu():
 
 
 def tich_dich_go():
-    """1386: mười mấy "mộc khôi lỗi ... phảng phất như thằn lằn thật lớn, chỉ há miệng phun ra từng đạo lục sắc quang trụ". Thằn lằn gỗ: vân gỗ, nẹp đồng, mắt và khớp neon, ánh lục mờ trong miệng."""
+    """1386: mười mấy mộc khôi lỗi ... phảng phất như thằn lằn thật lớn, chỉ há miệng phun ra từng đạo lục sắc quang trụ. Thằn lằn gỗ: vân gỗ, nẹp đồng, mắt và khớp neon, ánh lục mờ trong miệng."""
     s = G.to(G.doc('14'), {'#3F5732': '#6A4A2C', '#66864A': '#A87A4A', '#DCE3B0': '#CDA56E', '#F0B83A': d.NEON})
     s = G.bo(s, 'M-3.0,-6 C4.8')
     van = n_('M-34,-78 C-14,-84 10,-82 26,-86 M-30,-64 C0,-70 40,-68 66,-72 M56,-84 C72,-82 84,-78 96,-72 M96,-58 C110,-56 122,-54 134,-52', 2.6, '#7A5230') + n_('M2,-95 C-4,-78 -4,-58 2,-42 M86,-80 C80,-68 80,-56 86,-44', 5, '#2A2E33') + n_('M2,-95 C-4,-78 -4,-58 2,-42 M86,-80 C80,-68 80,-56 86,-44', 2.4, d.DONG['vien'])
@@ -86,7 +86,7 @@ def ma_chu_han_dam():
 
 
 def hat_lam():
-    """1871: "một con bọ cạp toàn thân màu xanh lam trong suốt, bất quá chỉ lớn hơn một thước nhỏ, nhưng trên lưng mọc mờ mờ một đôi cánh chim tinh xảo". Bán trong như thủy tinh, cánh lông vũ xanh nhạt."""
+    """1871: một con bọ cạp toàn thân màu xanh lam trong suốt, bất quá chỉ lớn hơn một thước nhỏ, nhưng trên lưng mọc mờ mờ một đôi cánh chim tinh xảo. Bán trong như thủy tinh, cánh lông vũ xanh nhạt."""
     cv = canh_vu(['#EAF8FF', '#D2EEFC', '#B4E0F8', '#96D0F2'], '#6FB4DC')
     canh = canh_o(cv, 34, -112, .9, goc=-6) + canh_o(cv, -34, -112, .9, True, -6)
     s = bo_cap('#5FBCF0', '#3A8CD0', '#E2F6FF', '#F2D23A', noc='#2E6EC8', canh=canh, lung=n_('M-42,-104 C-30,-118 -14,-124 0,-125', 5, '#FFFFFF'))

@@ -3,7 +3,7 @@ from bo4 import *
 
 
 def nhuyen_trung():
-    """911: "giống như con sên phóng to ra mấy lần, nhưng toàn thân một màu xanh biếc dị thường, chậm rãi lắc lắc cái râu xúc giác dài nhỏ"."""
+    """911: giống như con sên phóng to ra mấy lần, nhưng toàn thân một màu xanh biếc dị thường, chậm rãi lắc lắc cái râu xúc giác dài nhỏ."""
     rau = ''.join(n_(D_, 11, '#2A2E33') + n_(D_, 4.6, '#7FD0C0') + e(*c, 8, 8, '#BFF0E4') for D_, c in (('M-124,-142 C-132,-186 -160,-204 -166,-248', (-166, -250)), ('M-92,-150 C-86,-194 -62,-206 -60,-258', (-60, -260))))
     dom = ''.join(e(x, y, r, r * .7, '#1F8F88', 0) for x, y, r in ((-20, -66, 8), (18, -58, 10), (54, -52, 8), (88, -38, 7), (0, -44, 6), (116, -26, 5)))
     return BONG_DAT(150, 14) + G.dat(0, 0, 1.06, sen('nt', '#2FAEA6', '#A6E6DA', '#1F7F7A', '#F2D23A', rau, van=dom))
@@ -33,7 +33,7 @@ def khue_trung():
 
 
 def thiet_phong():
-    """1286: hắc viên châu hóa "thiết phong trên mình ngoằn ngoèo hồ quang ... to cỡ nắm tay, đen tuyền"; là khôi lỗi. Đồng sỉn ngả đen, tấm ghép đinh tán, mắt và khớp neon (quy tắc khôi lỗi); hồ quang dáng tia đã chốt."""
+    """1286: hắc viên châu hóa thiết phong trên mình ngoằn ngoèo hồ quang ... to cỡ nắm tay, đen tuyền; là khôi lỗi. Đồng sỉn ngả đen, tấm ghép đinh tán, mắt và khớp neon (quy tắc khôi lỗi); hồ quang dáng tia đã chốt."""
     F, S = '#5E5A4C', '#2E2D2A'
     dinh = ''.join(e(x, y, 3.2, 3.2, '#B8A878', 1.8) for x, y in ((-26, -24), (0, -24), (60, -14), (94, 8), (114, 40)))
     s = ong_ben('tp', F, S, '#B9BDB4', d.NEON, DM='#3A3934', GAN='#6E6A58', kim='#B8A878', kim_dai=34, them=dinh + d.cham_neon(-14, -4, 6) + d.cham_neon(84, 22, 5))

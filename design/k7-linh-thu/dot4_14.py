@@ -82,7 +82,7 @@ def sat_tam():
 
 def minh_trung_mat_nguoi():
     """2155: xác Minh Trùng "khá giống với những con Minh Trùng bình thường khác, ngoài cơ thể cũng được bao trùm bởi một tầng giáp bóng loáng ... phía trên cái cổ nhỏ dài của nó lại là một cái đầu có vẻ mặt của một gã đàn ông cực kỳ xấu xí ... một mớ tóc bù xù có màu xanh, nhìn như một đám cỏ dại".
-    "ở phần bụng có mười mấy cái chân ..., một số cái khá bén nhọn. Cả chân mọc đầy lông cứng màu đen ... phần còn lại của mấy cái chân này lại có da thịt trắng noãn ..., chia thành ba ngón, trong đó một ngón to, hai ngón còn lại nhỏ hơn". 2156: con sống cùng loại cũng mặt đàn ông xấu xí trên cổ nhỏ dài.
+    ở phần bụng có mười mấy cái chân ..., một số cái khá bén nhọn. Cả chân mọc đầy lông cứng màu đen ... phần còn lại của mấy cái chân này lại có da thịt trắng noãn ..., chia thành ba ngón, trong đó một ngón to, hai ngón còn lại nhỏ hơn. 2156: con sống cùng loại cũng mặt đàn ông xấu xí trên cổ nhỏ dài.
     Thân theo dáng minh_trung() đã duyệt (thân thon có đốt, cánh, hai càng lưỡi hái, chân nhọn), thêm lông cứng đen; đầu người lấy từ bộ nhân vật k6 (tóc xù, da lốm đốm), gắn thẳng vào thân.
     User 2026-12-27: bỏ các chân da thịt ba ngón, không vẽ cổ dài dù truyện có tả."""
     import math
@@ -134,5 +134,5 @@ def ret_toa_ky():
 
 
 DS = [('rết bảo vệ Tử hầu hoa', ret_tu_hau), ('Phi thiên ngô công', phi_thien_ngo_cong), ('Băng Tuyết tằm', bang_tuyet_tam), ('ngô công ngàn chân', ngo_cong_ngan_chan), ('Cẩm Mạt Ngân Tằm', ngan_tam),
-      ('cự tàm trong suốt', cu_tam_trong), ('Cự tằm sa mạc', cu_tam_sa_mac), ('Sát Tàm', sat_tam), ('Minh Trùng mặt người', minh_trung_mat_nguoi), ('sâu trong suốt nhiều mắt', sau_nhieu_mat),
+      ('cự tàm trong suốt', cu_tam_trong), ('Cự tằm sa mạc', cu_tam_sa_mac), ('Sát Tàm', sat_tam), ('sâu trong suốt nhiều mắt', sau_nhieu_mat),
       ('rết khổng lồ (tọa kỵ)', ret_toa_ky)]

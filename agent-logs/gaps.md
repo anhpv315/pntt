@@ -192,6 +192,9 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-143** 🟠 🟡 Lọc đợt 4 xong 2026-12-25: 999 mục -> vẽ 758 (757 chưa có hình; x00186 ma phong đã vẽ, giữ dù worker xếp phép), ẩn 241 (phép 192, pháp khí 8, chung 25, nhân vật 5, trùng hình 11). User chốt: khôi lỗi hình người vẽ; nhân vật đã có hình thì ẩn. Đã ghi `hidden` vào curate.json (tổng 398) và DB tại máy; chờ deploy. Chi tiết: `design/k7-linh-thu/loc4/ket-qua.md`, `sua-tay.json`.
 
+### G-149 ⚪ 🔓 Hình linh thú trên web: bóng đất bị viền sáng bọc thành mảng kem
+- `ruot()` trong `tools/xuat_linh_thu.py` chỉ tách được bóng nằm đầu chuỗi SVG; bóng nằm trong nhóm con (khung 01 và nhiều khung khác) bị bọc viền sáng, thấy rõ trên nền tối. Có ở cả hình cũ đang chạy lẫn hình đợt 4. Sửa thì đổi luôn hình user đã duyệt, chờ user chốt.
+
 ### G-148 🟠 🔓 Âm thú bốn mắt x00124: câu gốc có cánh, hình đã duyệt không cánh
 - Ro 567 tả "một đôi cánh khổng lồ"; hình ở `dot_bu.py` user đã duyệt không vẽ cánh. Chờ user chốt có thêm cánh không, không tự sửa.
 
@@ -200,7 +203,8 @@
 - Chỗ suy đoán của 4-16 đến 4-20: xem changelog 2026-12-26-linh-thu-dot4-lo-03-51.
 - Chờ user: xem lại các mục đã ẩn và các chỗ suy đoán (danh sách trong changelog lô 03-51).
 - 2026-12-28: vẽ xong 51/51 lô; suy đoán đợt F (4-32 đến 4-43) ở mục "Đợt F" của changelog.
-- DB tại máy đang ẩn 560 mục, máy chủ chưa deploy.
+- Audit xong 2026-12-28 (`design/k7-linh-thu/audit-dot4.md`); hình đã xuất vào `web/`, chưa deploy.
+- DB tại máy đang ẩn 562 mục, máy chủ chưa deploy.
 
 ### G-146 🟠 🟡 Lô 4-02 vòng 1 vẽ khi chưa đọc chương gốc: sai mô tả + 4 mục trùng hình (đã ẩn 5, vẽ lại 6, user duyệt 2026-12-26; còn: deploy DB máy chủ)
 - Trùng hình đã có: x00277 = x00062 Bạch tri thù; x00316 và x00297 = x00050 hỏa mãng (Cực Âm, 427/467); x00259 = x00014 Mặc Giao (201-202). Lọc đợt 4 (G-143) bỏ sót. Chờ user chốt ẩn.

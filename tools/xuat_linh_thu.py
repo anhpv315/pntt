@@ -12,6 +12,7 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -25,6 +26,8 @@ import dot2 as d2  # noqa: E402
 import dot_bu as bu  # noqa: E402
 import trung_moi as tm  # noqa: E402
 import linh_thu as lt  # noqa: E402
+import dot4 as d4  # noqa: E402
+import khung as K  # noqa: E402
 
 HINH = {
     'x00001': ('Phệ Kim Trùng', lt.phe_kim_trung, 863),         # con thành thục, vàng kim, lần đầu lộ diện (của người Đột Ngột)
@@ -162,6 +165,35 @@ DOT_SAU = {
     'x01255': ('Thiên Ngoại Ma Đầu (kiếp số)', 'Thiên Ngoại Ma Đầu', 2112),
 }
 HINH |= {i: (ten, VE[ve], moc) for i, (ten, ve, moc) in DOT_SAU.items()}
+
+
+# Đợt 4: 51 lô trong design/k7-linh-thu/dot4.json. Mốc = chương muộn nhất ghi trong docstring hàm vẽ (hình có đủ chi tiết từ chương đó);
+# MOC_4 đặt tay cho con mà docstring nhắc thêm chương không tả hình.
+MOC_4 = {'x00715': 1491, 'x00839': 1699, 'x00840': 1715, 'x00909': 1830, 'x01030': 2014, 'x01096': 2182}
+
+
+def moc_4(i, ro, doc):
+    if i in MOC_4:
+        return MOC_4[i]
+    doc = re.sub(r'20\d\d-\d\d-\d\d', '', doc or '')
+    return max([ro or 0] + [int(x) for x in re.findall(r'(?<![\dx.-])\d{2,4}(?![\d%])', doc) if (ro or 0) <= int(x) < 2500])
+
+
+def dot_4():
+    ra = {}
+    for lo in json.loads((ROOT / 'design/k7-linh-thu/dot4.json').read_text(encoding='utf8')):
+        ds = d4.lo_ds(lo['lo'])
+        if len(ds) != len(lo['con']):
+            sys.exit(f"{lo['lo']}: vẽ {len(ds)} con, danh sách {len(lo['con'])}")
+        for con, (_, ve) in zip(lo['con'], ds):
+            ra[con['id']] = (con['ten'], ve, moc_4(con['id'], con['ro'], ve.__doc__))
+    return ra
+
+
+D4 = dot_4()
+if set(D4) & set(HINH):
+    sys.exit(f'trùng id với đợt trước: {sorted(set(D4) & set(HINH))}')
+HINH |= D4
 CO = 440
 HAO = (f'<defs><filter id="hao" filterUnits="userSpaceOnUse" x="-{CO // 2 + 10}" y="-{CO + 10}" width="{CO + 20}" height="{CO + 60}" color-interpolation-filters="sRGB">'
        '<feMorphology in="SourceAlpha" operator="dilate" radius="7"/><feGaussianBlur stdDeviation="1" result="b"/>'
@@ -206,26 +238,28 @@ def ruot(s):
     return f'{HAO}{bong or ""}<g filter="url(#hao)">{than}</g>'
 
 
-def do(ds):
-    """{id: (tâm x, tâm y, cạnh dài)} của phần nhìn thấy, đo từ một ảnh chụp chung."""
+def do_nhom(ds, cot=6):
+    """Nhúng thẳng SVG vào một bảng (mỗi con một tiền tố id): Chrome trên máy Mac treo khi nạp nhiều <img> từ file."""
     M = 600                                             # ô đo rộng hơn khung để biết hình có tràn không
+    W, H = M * cot, M * -(-len(ds) // cot)
+    o = ''
+    for n, (i, s) in enumerate(ds.items()):
+        s = re.sub(r'(\bid="|url\(#|href="#)', rf'\g<1>{i}-', s)
+        o += f'<svg x="{n % cot * M}" y="{n // cot * M}" width="{M}" height="{M}" viewBox="-{M // 2} -{M - 100} {M} {M}">{s}</svg>'
     with tempfile.TemporaryDirectory() as t:
         t = Path(t)
-        o = ''
-        for n, (i, s) in enumerate(ds.items()):
-            (t / f'{i}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-{M // 2} -{M - 100} {M} {M}">{s}</svg>', encoding='utf8')
-            o += f'<img src="{i}.svg" width="{M}" height="{M}" style="position:absolute;left:0;top:{n * M}px">'
-        (t / 'a.html').write_text(f'<body style="margin:0;background:#0f0">{o}', encoding='utf8')
-        subprocess.run(['google-chrome', '--headless', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', f'--user-data-dir={t / "p"}', '--timeout=4000',
-                        f'--window-size={M},{M * len(ds)}', f'--screenshot={t / "a.png"}', f'file://{t / "a.html"}'], capture_output=True, timeout=60, check=True)
+        (t / 'a.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"><rect width="100%" height="100%" fill="#0f0"/>{o}</svg>', encoding='utf8')
+        subprocess.run([K.CHROME, '--headless', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--timeout=5000', f'--window-size={W},{H}',
+                        f'--screenshot={t / "a.png"}', f'file://{t / "a.svg"}'], capture_output=True, timeout=60, check=True)
         anh = Image.open(t / 'a.png').convert('RGB')
-        ra = {}
-        for n, i in enumerate(ds):
-            r, g, b = anh.crop((0, n * M, M, n * M + M)).split()
-            x0, y0, x1, y1 = Image.merge('RGB', (r, g.point(lambda v: 255 - v), b)).convert('L').point(lambda v: 255 if v > 24 else 0).getbbox()
-            if max(x1 - x0, y1 - y0) > CO:
-                sys.exit(f'{i} tràn khung {CO}: {x1 - x0}x{y1 - y0}')
-            ra[i] = ((x0 + x1) / 2 - M / 2, (y0 + y1) / 2 - (M - 100), max(x1 - x0, y1 - y0))
+    ra = {}
+    for n, i in enumerate(ds):
+        x, y = n % cot * M, n // cot * M
+        r, g, b = anh.crop((x, y, x + M, y + M)).split()
+        x0, y0, x1, y1 = Image.merge('RGB', (r, g.point(lambda v: 255 - v), b)).convert('L').point(lambda v: 255 if v > 24 else 0).getbbox()
+        if max(x1 - x0, y1 - y0) > CO:
+            print(f'{i} rộng hơn khung {CO}: {x1 - x0}x{y1 - y0}, tự thu nhỏ')
+        ra[i] = ((x0 + x1) / 2 - M / 2, (y0 + y1) / 2 - (M - 100), max(x1 - x0, y1 - y0))
     return ra
 
 
@@ -241,18 +275,31 @@ def main():
     if loi:
         sys.exit('\n'.join(loi))
     ds = {i: ruot(ve()) for i, (_, ve, _) in sorted(HINH.items())}
-    tam = do(ds)
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob('x*.svg'):
         if f.stem not in ds:
             f.unlink()
-    for i, s in ds.items():
-        x, y, canh = tam[i]
-        o = round(max(CO / CO_WEB.get(i, 1), canh + 4), 1) if i in CO_WEB else CO      # cạnh khung nhìn: rộng hơn thì hình nhỏ đi
-        s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x - o / 2:g} {y - o / 2:g} {o:g} {o:g}">{s}</svg>'
-        f = OUT / f'{i}.svg'
-        if not f.exists() or f.read_text(encoding='utf8') != s:      # giữ mtime khi hình không đổi (?v= dùng mtime)
-            f.write_text(s, encoding='utf8')
+    cu = {f.stem: f.read_text(encoding='utf8') for f in OUT.glob('x*.svg')}
+    # hình không đổi thì giữ file (mtime dùng cho ?v=), khỏi đo lại; sửa CO_WEB thì chạy với --tat-ca
+    ks = [i for i, s in ds.items() if '--tat-ca' in sys.argv or not cu.get(i, '').endswith(f'>{s}</svg>')]
+    print('đo và ghi', len(ks), 'hình', flush=True)
+
+    def ghi(nhom):
+        try:
+            kq = do_nhom({i: ds[i] for i in nhom})
+        except subprocess.TimeoutExpired:       # nhóm nhiều quầng mờ, hoặc Chrome treo: chia đôi làm lại
+            if len(nhom) == 1:
+                raise
+            ghi(nhom[:len(nhom) // 2]), ghi(nhom[len(nhom) // 2:])
+            return
+        for i, (x, y, canh) in kq.items():
+            o = round(max(CO / CO_WEB.get(i, 1), canh + 4), 1) if i in CO_WEB or canh > CO else CO      # cạnh khung nhìn: rộng hơn thì hình nhỏ đi
+            s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x - o / 2:g} {y - o / 2:g} {o:g} {o:g}">{ds[i]}</svg>'
+            if cu.get(i) != s:
+                (OUT / f'{i}.svg').write_text(s, encoding='utf8')
+        print('xong', nhom[0], '-', nhom[-1], flush=True)
+    with ThreadPoolExecutor(2) as ex:
+        list(ex.map(ghi, [ks[n:n + 12] for n in range(0, len(ks), 12)]))
     (ROOT / 'web/linh-thu.json').write_text(json.dumps({i: HINH[i][2] for i in ds}, separators=(',', ':')) + '\n', encoding='utf8')
     print(len(ds), 'hình;', sum(f.stat().st_size for f in OUT.glob('*.svg')) // 1024, 'KB')
 

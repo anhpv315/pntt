@@ -103,7 +103,7 @@ def huyet_mang_xa():
 
 
 def tuyet_tung():
-    """2324: "một con tùng thử (sóc) trắng như tuyết cao hơn một thước, hai chân trước đang giữ một mâm đựng đầy linh quả đặt trên đầu", "hai mắt đen nhánh linh động". Sóc ngồi thẳng, đuôi xù lớn cuộn sau lưng, mâm quả trên đầu."""
+    """2324: "một con tùng thử (sóc) trắng như tuyết cao hơn một thước, hai chân trước đang giữ một mâm đựng đầy linh quả đặt trên đầu", hai mắt đen nhánh linh động. Sóc ngồi thẳng, đuôi xù lớn cuộn sau lưng, mâm quả trên đầu."""
     W, X, DM = '#FBFCFE', '#E3EAF1', '#B9C6D3'
     duoi = p('M40,-20 C96,-10 150,-50 150,-118 C150,-178 118,-216 84,-212 C54,-208 50,-172 76,-168 C62,-150 58,-128 62,-104 C66,-72 56,-50 30,-44Z', X, 3.8) + n_('M66,-34 C104,-44 126,-78 124,-122 C122,-156 108,-180 90,-186 M56,-48 C84,-60 96,-88 94,-122', 3, DM)
     than = p('M-46,-6 C-66,-40 -62,-100 -34,-128 L34,-128 C62,-100 66,-40 46,-6 C20,6 -20,6 -46,-6Z', W, 3.8) + e(0, -58, 27, 42, X, 0)

@@ -59,7 +59,7 @@ def lo(k):
             loi.append(f'{t}: thiếu docstring'); continue
         ro = [int(x) for x in re.findall(r'\b(\d{2,4})\b', doc) if int(x) < 2500]
         nguon = ' '.join(chuong(r + i) for r in ro for i in (-1, 0, 1))
-        for q in re.findall(r'"([^"]{12,})"', doc):
+        for q in re.findall(r'"([^"]*)"', doc):        # bắt cặp ngoặc theo thứ tự, câu ngắn tự lọc ở dưới
             for manh in re.split(r'\.\.\.|…|\(|\)', q):
                 manh = chu(manh)
                 if len(manh) > 10 and manh not in nguon:

@@ -102,7 +102,7 @@ THAN11 = 'M-34.5 -202.1'      # đường thân khung 11 (trong nhóm scale .7)
 
 
 def tho_long():
-    """687: "hai con hoàng long hoàn toàn do thổ thạch hình thành, trông rất sống động"; "đạn hoàn nằm trên trán thổ long, sáng lên lập lờ, phát ra yêu dị hoàng mang".
+    """687: hai con hoàng long hoàn toàn do thổ thạch hình thành, trông rất sống động; đạn hoàn nằm trên trán thổ long, sáng lên lập lờ, phát ra yêu dị hoàng mang.
     Rồng mẫu màu vàng đất, thân có khe nứt như đá; ngọc trán thành đạn hoàn vàng sáng có quầng. Bờm nâu đất tự chọn. Không phải khôi lỗi kim loại: truyện tả làm bằng đất đá."""
     s = d.rong({'#4F7DAE': '#C9A04E', '#3E6893': '#9C7634', '#EFE3C2': '#E6D3A0', '#F0E3BC': '#E9D6A2', '#CBB98A': '#B08D52',
                 '#E2B24A': '#8A6638', '#F2D27A': '#FFE14A', '#F0C24A': '#F6C43A'}, '#7A5A2A')
@@ -133,7 +133,7 @@ def hai_long():
 
 
 def nghiet_long():
-    """2341: chỉ nhắc "một con Nghiệt Long" đánh trọng thương Vô Cấu lão tổ; không tả hình. Nghiệt = tà ác: rồng mẫu xám tím đen, bờm đỏ sẫm, mắt đỏ (tự chọn).
+    """2279: chỉ nhắc "một con Nghiệt Long" đánh trọng thương Vô Cấu lão tổ; không tả hình. Nghiệt = tà ác: rồng mẫu xám tím đen, bờm đỏ sẫm, mắt đỏ (tự chọn).
     Thân để xám tím thay vì đen tuyền để nét viền không chìm."""
     return d.rong({'#4F7DAE': '#4E4458', '#3E6893': '#372F40', '#EFE3C2': '#C9BCA8', '#F0E3BC': '#9C8E92', '#CBB98A': '#6E6068',
                    '#E2B24A': '#9A2430', '#F2D27A': '#C8323A', '#F0C24A': '#F0442E'}, '#8A8090')
@@ -150,7 +150,7 @@ def ngoai_dau(y):
 
 
 def ngu_giao():
-    """861: "yêu thú ngưu giao long, thân thể đỏ đậm ... chỉ có ba bốn trượng, nhưng toàn thân lại gắn vào trong một tầng ánh sáng xanh mênh mông, có chút mơ hồ không rõ".
+    """861: yêu thú ngưu giao long, thân thể đỏ đậm ... chỉ có ba bốn trượng, nhưng toàn thân lại gắn vào trong một tầng ánh sáng xanh mênh mông, có chút mơ hồ không rõ.
     Giao chung đỏ đậm, bỏ tai; "ngưu": thay sừng giữa bằng đôi sừng trâu nhỏ, gần nhau trên trán, chân sừng tròn nằm trước mặt trán (user 2026-12-25); ánh sáng xanh là khói xanh mờ ôm thân."""
     s = d.giao_('#5E1A14', MUC='#8E2A20', MUC2='#6E1E16', MUC3='#4A120C', BUNG='#E8C29A', VAN='#B8765A', LUC='#F2C23A')
     for moc in (SUNG_GIUA, 'M-13 356Q0 364 13 356', 'M134 378C160', 'M211 357C190'):
@@ -167,14 +167,14 @@ def luc_giao():
 
 
 def giao_bac():
-    """2380: "một con Giao Long màu bạc"; "vảy bạc trên cơ thể"; hình thật của Nhân Diện Giao. Giao chung bạc xám, bụng trắng, mắt vàng (tự chọn).
+    """2318: "một con Giao Long màu bạc"; "vảy bạc trên cơ thể"; hình thật của Nhân Diện Giao. Giao chung bạc xám, bụng trắng, mắt vàng (tự chọn).
     Vẽ lúc lành lặn: không vẽ chỗ mất đuôi, mất chân trước, mắt chảy máu, ngân hà (thần thông)."""
     s = d.giao_('#7E8A98', MUC='#B9C3CF', MUC2='#8E9AA8', MUC3='#6E7A88', BUNG='#F2F5F8', VAN='#A6B0BC', LUC='#F2C23A')
     return s.replace('#666D7E', '#E6EBF0').replace('#A6ABBE', '#9AA6B4')
 
 
 def giao_ngu_trao():
-    """2429: "một con Giao Long Ngũ Trảo lăng không hiện ra" rồi hóa nữ tử áo xanh, "trên đầu có một chiếc sừng ngắn" (Điền Phi Nhi, Chân Long tộc).
+    """2367: "một con Giao Long Ngũ Trảo lăng không hiện ra" rồi hóa nữ tử áo xanh, "trên đầu có một chiếc sừng ngắn" (Điền Phi Nhi, Chân Long tộc).
     Giao chung thân xanh lam theo màu áo, sừng giữa ngắn lại theo sừng ngắn của dạng người. Không chân như mọi con giao (tiền lệ Mặc Giao), dù tên có "ngũ trảo"."""
     s = d.giao_('#2C5E8E', MUC='#4A86C2', MUC2='#356AA0', MUC3='#244C76', BUNG='#E8F0F6', VAN='#9AB8D4', LUC='#F2C23A')
     s = s.replace('#666D7E', '#EDE3C6').replace('#A6ABBE', '#B9AC86')
@@ -184,7 +184,7 @@ def giao_ngu_trao():
 
 # ---------- ảnh gộp ----------
 def chan_long_thien_phuong():
-    """2389: chỉ nhắc "Thượng Cổ Chân Linh như Chân Long, Thiên Phượng" làm ví dụ. Gộp hai hình đã duyệt (dot1.chan_long, dot1.thien_phuong), mỗi con nhỏ lại, đặt so le chéo: rồng phía sau bên trái cao hơn, phượng phía trước bên phải thấp hơn (user 2026-12-25)."""
+    """2327: chỉ nhắc "Thượng Cổ Chân Linh như Chân Long, Thiên Phượng" làm ví dụ. Gộp hai hình đã duyệt (dot1.chan_long, dot1.thien_phuong), mỗi con nhỏ lại, đặt so le chéo: rồng phía sau bên trái cao hơn, phượng phía trước bên phải thấp hơn (user 2026-12-25)."""
     return G.dat(-74, -150, .56, D1.chan_long()) + G.dat(84, 0, .58, D1.thien_phuong())
 
 
@@ -200,7 +200,7 @@ def hoa_long_trung():
 
 
 def thien_long_thu():
-    """2260: chỉ nhắc "chân linh thời thượng cổ ... Hắc Giáp Thiên Long Thù" (huyết thống của Hắc Lân). Theo tên: nhện (khung 15) giáp đen.
+    """2198: chỉ nhắc "chân linh thời thượng cổ ... Hắc Giáp Thiên Long Thù" (huyết thống của Hắc Lân). Theo tên: nhện (khung 15) giáp đen.
     Thân xám đen có tấm giáp ghép, chân xám đen, mắt đỏ; "Thiên Long" nên thêm đôi sừng rồng vàng nhỏ trên đầu (tự chọn). Bỏ sợi tơ treo của khung."""
     s = G.to(G.doc('15'), {'#FAFAF8': '#4A505C', '#DEE0E3': '#2E323A', '#C3C7CC': '#2E323A', '#35B377': '#E8402E', '#FFF6E4': '#E6E0D2'})
     s = G.bo(s, 'M0,-335 L0,-190')
@@ -267,7 +267,7 @@ def long_ma_thu():
 
 
 def nanh_ma(thuan=True):
-    """2430: kéo Phi Xa "là bốn đầu quái thú, từ thân sinh ra bốn vó, trên đầu mọc ra Long Giác, toàn thân là Lân Phiến màu đỏ thẫm, phảng phất như là bị một tầng hỏa diễm bao phủ lập lòe bên ngoài, đúng là bộ dáng nửa ngựa nửa rồng"; khi thúc thì "trong miệng mọc ra vài cái răng nanh thô to, hai mắt cũng thoáng cái biến thành màu vàng ròng".
+    """2368: kéo Phi Xa "là bốn đầu quái thú, từ thân sinh ra bốn vó, trên đầu mọc ra Long Giác, toàn thân là Lân Phiến màu đỏ thẫm, phảng phất như là bị một tầng hỏa diễm bao phủ lập lòe bên ngoài, đúng là bộ dáng nửa ngựa nửa rồng"; khi thúc thì "trong miệng mọc ra vài cái răng nanh thô to, hai mắt cũng thoáng cái biến thành màu vàng ròng".
     Thân khung 01, móng guốc, vảy đỏ thẫm, đầu rồng mẫu bờm đỏ cam; một ngọn lửa lớn màu nhạt phía sau bao lấy thân (user 2026-12-25); răng nanh to, mắt vàng ròng (dạng khi thúc, để nhận ra tên Nanh Mã)."""
     than, _ = tach01({'#F0B72F': '#A82A22', '#B9822A': '#7A1C16', '#FFE08A': '#E07A4A'})
     dau = dau_rong(MA_RONG('#A82A22', '#7A1C16', '#E8A07A', '#E0562A', '#F2D69A', '#FFC21A', '#FFB02E'), '#5A2A1E')
@@ -278,7 +278,7 @@ def nanh_ma(thuan=True):
 
 
 def long_ma():
-    """2430: Hàn Lập "từng chứng kiến một ít gọi là Long Mã", kém thần tuấn hơn Nanh Mã; Nanh Mã ra ngoài Long Đảo thì huyết mạch nhạt dần, "so với Long Mã ở các địa phương khác cũng chẳng khác nhau là mấy".
+    """2368: Hàn Lập từng chứng kiến một ít gọi là Long Mã, kém thần tuấn hơn Nanh Mã; Nanh Mã ra ngoài Long Đảo thì huyết mạch nhạt dần, "so với Long Mã ở các địa phương khác cũng chẳng khác nhau là mấy".
     Không tả riêng: cùng dáng Nanh Mã (thân ngựa, móng guốc, đầu rồng, vảy) nhưng kém thuần: thân nâu đỏ sẫm, bờm nâu, không lửa, không nanh to (tự chọn)."""
     than, _ = tach01({'#F0B72F': '#8E5A3A', '#B9822A': '#64402A', '#FFE08A': '#D8B48A'})
     dau = dau_rong(MA_RONG('#8E5A3A', '#64402A', '#E0C49E', '#5A3A26', '#E6D4AE', '#F0C24A', '#D8A04A'), '#4A3020')
@@ -286,7 +286,7 @@ def long_ma():
 
 
 def hac_nghe():
-    """2407: "Bốn con thú này giống hệt nhau, thân chúng dài vài chục trượng, đầu rồng mình sư", "vươn cổ gầm vang như hổ"; Hắc = đen. 2411-2416 hóa thanh niên giáp đen, phun cầu lửa đen.
+    """2345: "Bốn con thú này giống hệt nhau, thân chúng dài vài chục trượng, đầu rồng mình sư", "vươn cổ gầm vang như hổ"; Hắc = đen. 2349-2354 hóa thanh niên giáp đen, phun cầu lửa đen.
     Thân sư tử khung 01 (vuốt, đuôi có chỏm lông) + đầu rồng mẫu; bờm sư phủ cổ nối với bờm rồng; xám đen để nét không chìm, mắt vàng tự chọn. Dùng chung cho Hắc Nghê và Hắc Nghê Thú (cùng loài, cùng bốn con)."""
     than, _ = tach01({'#F0B72F': '#5A5F6B', '#B9822A': '#41454E', '#FFE08A': '#8A8F9A'})
     dau = dau_rong(MA_RONG('#5A5F6B', '#41454E', '#9A9EA8', '#3A3D46', '#D8D0BC', '#F2B42A', '#E04A3A'), '#C8C0AC')

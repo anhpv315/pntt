@@ -48,7 +48,7 @@ def hoang_mang():
 
 
 def o_anh_xa():
-    """975: "ám ảnh phún sa của con Ô ảnh xà", yêu xà trốn được vào trong bóng. Rắn đen tím, nửa dưới tan vào vũng bóng tối trên đất (thay bóng đất), mắt trắng lạnh (tự chọn)."""
+    """975: ám ảnh phún sa của con Ô ảnh xà, yêu xà trốn được vào trong bóng. Rắn đen tím, nửa dưới tan vào vũng bóng tối trên đất (thay bóng đất), mắt trắng lạnh (tự chọn)."""
     s = bo_bong(d.thoi(K.ran(K.M('#2C2836', '#454055', '#1B1824', v='#2C2836', mat='#E8E4F6', vien='#0F0D16')), '#2C2836', lambda x, y: ''))
     vung = e(0, -6, 176, 22, '#17141F', 0)
     phu = 'M-172,-2 C-150,-40 -110,-22 -70,-30 C-30,-16 20,-38 60,-24 C100,-34 140,-20 184,-6 C160,18 -150,18 -172,-2Z'
@@ -122,7 +122,7 @@ def song_thu_mang():
 
 
 def thai_duong_hoa():
-    """1191: "một con ngựa nhỏ toàn thân trắng noãn, chỉ cao khoảng vài tấc, trên lưng có một đôi tiểu sí ngân quang bao phủ"; linh hỏa. Dáng ngựa am_chi_ma, bờm bạc; đôi cánh nhỏ mọc giữa lưng, quầng bạc quanh cánh."""
+    """1191: một con ngựa nhỏ toàn thân trắng noãn, chỉ cao khoảng vài tấc, trên lưng có một đôi tiểu sí ngân quang bao phủ; linh hỏa. Dáng ngựa am_chi_ma, bờm bạc; đôi cánh nhỏ mọc giữa lưng, quầng bạc quanh cánh."""
     s = bo_bong(D1.am_chi_ma()).replace('#BFE0D2', '#D5DCE6').replace('#D5E3DC', '#E2E6EE').replace('#2FB08C', '#E8A02E').replace('#8FA9A0', '#A3ADBB').replace('#F3DDD6', '#EEF1F6')
     lg = 'M0,0 C6,-30 26,-62 62,-82 C66,-70 64,-60 58,-52 C68,-54 74,-52 78,-48 C74,-38 66,-32 56,-28 C64,-28 70,-24 72,-20 C60,-6 32,8 8,12 C0,10 -2,6 0,0Z'
     c = p(lg, '#E9EEF5', 3.4) + n_('M16,-14 C28,-34 40,-50 54,-60 M22,-6 C36,-20 50,-32 64,-40 M24,2 C38,-6 50,-14 60,-20', 2.4, '#A9B6C8')

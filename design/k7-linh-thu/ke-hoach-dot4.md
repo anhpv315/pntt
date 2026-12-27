@@ -5,7 +5,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 | Lô | Dáng | Số con | Trạng thái |
 |---|---|---|---|
-| 4-01 | rồng | 18 | đã duyệt |
+| 4-01 | rồng | 17 | đã duyệt |
 | 4-02 | rắn, giao | 9 (ẩn 5) | đã duyệt |
 | 4-03 | rắn, giao | 13 | chờ duyệt |
 | 4-04 | rắn, giao | 13 | chờ duyệt |
@@ -18,7 +18,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-11 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 9 | đã duyệt |
 | 4-12 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 11 | đã duyệt |
 | 4-13 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 11 | đã duyệt |
-| 4-14 | rết, tằm, sâu, đỉa | 11 | đã duyệt |
+| 4-14 | rết, tằm, sâu, đỉa | 10 | chờ duyệt |
 | 4-15 | bọ, kiến, ong, bướm, trùng | 9 | đã duyệt |
 | 4-16 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
 | 4-17 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
@@ -68,7 +68,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - [x] D. Thú bốn chân: 4-46 → 4-51 (93); xong 4-48 thì vẽ Trấn tông tam thú x00385 (G-145)
 - [x] E. Dáng riêng: 4-44 → 4-45 (34 con vẽ, 2 ẩn)
 - [x] F. Dáng người: 4-32 → 4-43 (xong 2026-12-28); đầu lấy từ nhân vật k6
-- [ ] Audit tầng 3 (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 560 mục
+- [x] Audit tầng 3 (xong 2026-12-28, `audit-dot4.md`; đã xuất web, chưa deploy) (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 562 mục
 
 ## Lô 4-01: rồng (19)
 
@@ -87,7 +87,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01208 **Giao Long màu bạc** (ro 2318): giao long vảy bạc, mất đuôi và một chân trước, ngân hà quay quanh
 - x01216 **Chân Long Thiên Phượng** (ro 2327): rồng và phượng Chân Linh
 - x01227 **Hắc Nghê** (ro 2345): đầu rồng mình sư, dài vài chục trượng, màu đen
-- x01231 **Hắc Nghê Thú** (ro 2349): đầu rồng mình sư, màu đen
+- ~~x01231 **Hắc Nghê Thú** (ro 2349): đầu rồng mình sư, màu đen~~ ẩn: x01227 Hắc Nghê, cùng bốn con (2345-2354), đã vẽ một hình ở 4-01
 - x01238 **Giao Long Ngũ Trảo** (ro 2367): giao long ngũ trảo
 - x01239 **Nanh Mã** (ro 2368): nửa ngựa nửa rồng, bốn vó, sừng rồng, vảy đỏ thẫm như bao lửa
 - x01240 **Long Mã** (ro 2368): ngựa rồng, giống Nanh Mã kém thuần
@@ -312,7 +312,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00860 **Cự tằm** (ro 1775): tằm khổng lồ dài hơn trăm trượng, máu xanh lục
 - x00878 **Sát Tàm** (ro 1797): linh trùng tằm, hào quang ngũ sắc
 - ~~x00882 **Cự đại Ngô Công** (ro 1803): rết trắng như tạc từ băng, sáu cánh, mắt đỏ tươi~~ ẩn: bản thể Lục Dực (bạch y thanh niên) = x00004
-- x01082 **xác Minh Trùng mặt người trong hố sâu** (ro 2155): Xác trùng giáp bóng, cổ nhỏ dài, đầu mặt đàn ông xấu xí tóc xanh bù xù, chân da thịt trắng ba ngón
+- ~~x01082 **xác Minh Trùng mặt người trong hố sâu** (ro 2155): Xác trùng giáp bóng, cổ nhỏ dài, đầu mặt đàn ông xấu xí tóc xanh bù xù, chân da thịt trắng ba ngón~~ ẩn: x01081 Nhân Diện Trùng (4-20), cái xác cùng loài (2156: rất giống với nhau)
 - x01088 **con sâu trong suốt nhiều mắt** (ro 2165): Sâu to như trâu, dài mấy chục trượng, thân trong suốt như nước ngưng, đầy mắt, hai xúc tua dài
 - x01174 **con rết khổng lồ** (ro 2287): rết khổng lồ làm tọa kỵ
 
