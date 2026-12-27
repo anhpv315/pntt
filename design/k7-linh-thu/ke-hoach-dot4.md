@@ -5,26 +5,26 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 | Lô | Dáng | Số con | Trạng thái |
 |---|---|---|---|
-| 4-01 | rồng | 19 | chờ duyệt |
-| 4-02 | rắn, giao | 9 (ẩn 5) | vẽ lại vòng 2 |
-| 4-03 | rắn, giao | 15 | chưa vẽ |
-| 4-04 | rắn, giao | 15 | chưa vẽ |
-| 4-05 | rắn, giao | 14 | chưa vẽ |
-| 4-06 | rắn, giao | 15 | chưa vẽ |
-| 4-07 | rắn, giao | 15 | chưa vẽ |
-| 4-08 | rắn, giao | 15 | chưa vẽ |
-| 4-09 | rùa | 18 | chưa vẽ |
-| 4-10 | cóc, ếch | 7 | chưa vẽ |
-| 4-11 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 13 | chưa vẽ |
-| 4-12 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 13 | chưa vẽ |
-| 4-13 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 14 | chưa vẽ |
-| 4-14 | rết, tằm, sâu, đỉa | 17 | chưa vẽ |
-| 4-15 | bọ, kiến, ong, bướm, trùng | 14 | chưa vẽ |
-| 4-16 | bọ, kiến, ong, bướm, trùng | 15 | chưa vẽ |
-| 4-17 | bọ, kiến, ong, bướm, trùng | 15 | chưa vẽ |
-| 4-18 | bọ, kiến, ong, bướm, trùng | 15 | chưa vẽ |
-| 4-19 | bọ, kiến, ong, bướm, trùng | 15 | chưa vẽ |
-| 4-20 | bọ, kiến, ong, bướm, trùng | 15 | chưa vẽ |
+| 4-01 | rồng | 19 | đã duyệt |
+| 4-02 | rắn, giao | 9 (ẩn 5) | đã duyệt |
+| 4-03 | rắn, giao | 13 | chờ duyệt |
+| 4-04 | rắn, giao | 13 | chờ duyệt |
+| 4-05 | rắn, giao | 14 | chờ duyệt |
+| 4-06 | rắn, giao | 13 | chờ duyệt |
+| 4-07 | rắn, giao | 15 | chờ duyệt |
+| 4-08 | rắn, giao | 12 | chờ duyệt |
+| 4-09 | rùa | 14 | chờ duyệt |
+| 4-10 | cóc, ếch | 5 | đã duyệt |
+| 4-11 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 9 | đã duyệt |
+| 4-12 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 11 | đã duyệt |
+| 4-13 | nhện, cua, bọ cạp, thằn lằn, cá sấu | 11 | đã duyệt |
+| 4-14 | rết, tằm, sâu, đỉa | 11 | đã duyệt |
+| 4-15 | bọ, kiến, ong, bướm, trùng | 9 | đã duyệt |
+| 4-16 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
+| 4-17 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
+| 4-18 | bọ, kiến, ong, bướm, trùng | 13 | chờ duyệt |
+| 4-19 | bọ, kiến, ong, bướm, trùng | 11 | chờ duyệt |
+| 4-20 | bọ, kiến, ong, bướm, trùng | 14 | chờ duyệt |
 | 4-21 | chim | 14 | chưa vẽ |
 | 4-22 | chim | 15 | chưa vẽ |
 | 4-23 | chim | 14 | chưa vẽ |
@@ -51,11 +51,24 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-44 | dáng riêng (cá, cây, hoa, mực...) | 18 | chưa vẽ |
 | 4-45 | dáng riêng (cá, cây, hoa, mực...) | 18 | chưa vẽ |
 | 4-46 | thú bốn chân | 15 | chưa vẽ |
-| 4-47 | thú bốn chân | 16 | chưa vẽ |
-| 4-48 | thú bốn chân | 16 | chưa vẽ |
+| 4-47 | thú bốn chân | 15 | chưa vẽ |
+| 4-48 | thú bốn chân | 15 | chưa vẽ |
 | 4-49 | thú bốn chân | 16 | chưa vẽ |
 | 4-50 | thú bốn chân | 16 | chưa vẽ |
 | 4-51 | thú bốn chân | 16 | chưa vẽ |
+
+## Thứ tự vẽ phần còn lại (2026-12-27; 36 lô, 537 con)
+
+User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đợt; hết mỗi đợt tự ghi log, gaps và commit (không push). Audit theo `ke-hoach-audit.md`. Phiên dài thì nối bằng phiên mới từ `next` của STATUS. Cách chạy một lô: SKILL.md, mục "Cách chạy một lô đợt 4".
+
+- [x] User tạm duyệt 4-10 đến 4-15 (2026-12-27); đổi đầu ba con mặt người (4-04, 4-06, 4-07) sang `bo4.dau_k6()`: xong
+- [x] A. Bọ, kiến, ong, bướm: 4-16 → 4-20 (60 con vẽ, 15 ẩn) ⏸ chờ user duyệt
+- [ ] B. Chim: 4-21 → 4-28 (117)
+- [ ] C. Vượn, khỉ, gấu: 4-29 → 4-31 (39); gấu chưa có khung, dựng mẫu trước
+- [ ] D. Thú bốn chân: 4-46 → 4-51 (93); xong 4-48 thì vẽ Trấn tông tam thú x00385 (G-145)
+- [ ] E. Dáng riêng: 4-44 → 4-45 (36)
+- [ ] F. Dáng người: 4-32 → 4-43 (177); đầu lấy từ nhân vật k6
+- [ ] Audit tầng 3 (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 455 mục
 
 ## Lô 4-01: rồng (19)
 
@@ -101,11 +114,11 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00433 **băng giáp mãng** (ro 860): cự mãng trắng thất cấp đỉnh bậc
 - x00443 **lam giao bát cấp** (ro 928): giao long màu lam, bát cấp
 - x00444 **ác giao thất cấp** (ro 928): ác giao, ẩn núp hải đảo, lặn biển
-- x00445 **xích hỏa giao thất cấp** (ro 930): giao vảy đỏ, phun hồng diễm
+- ~~x00445 **xích hỏa giao thất cấp** (ro 930): giao vảy đỏ, phun hồng diễm~~ ẩn: xích hỏa giao = x00041 Xích Hỏa Giao đã vẽ
 - x00453 **hoàng mãng** (ro 947): mãng xà vàng dài mấy trượng, miệng đỏ, đuôi cứng như roi thép
 - x00466 **Ô ảnh xà** (ro 975): rắn yêu ẩn trong bóng, phun cát
 - x00468 **quái xà bốn chân của Lâm Ngân Bình** (ro 976): rắn bốn chân, lân phiến thô dày, đôi nhục sí trên lưng
-- x00473 **Yêu hồ bốn đuôi** (ro 996): hồ nhỏ trắng, bốn đuôi
+- ~~x00473 **Yêu hồ bốn đuôi** (ro 996): hồ nhỏ trắng, bốn đuôi~~ ẩn: thân bạch hồ Ngân Nguyệt ký gửi = hình x00037 (hồ 596)
 - x00483 **Băng Nanh thú** (ro 1043): Giống Tuyết Hống thú, lông bạc, to gấp đôi
 - x00492 **yêu vật băng hàn** (ro 1076): Trắng nõn, dài hơn mười trượng, có cánh băng
 - x00505 **Độc Giác Khâu** (ro 1148): Giun lớn vàng sẫm, nhiều khối thịt, sừng vàng trên đầu
@@ -116,12 +129,12 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 ## Lô 4-04: rắn, giao (15)
 
-- x00527 **Xích Mãng thú** (ro 1221): mãng xà đỏ, dài hơn trượng
+- ~~x00527 **Xích Mãng thú** (ro 1221): mãng xà đỏ, dài hơn trượng~~ ẩn: Xích Mãng thú = Xích Mãng x00533 cùng loài, cùng chương
 - x00533 **Xích Mãng** (ro 1222): mãng xà đỏ dài hơn trượng, không độc
 - x00534 **phi mãng biến dị** (ro 1222): mãng xà đỏ có đôi cánh
 - x00535 **xà yêu đầu người thân rắn** (ro 1222): đầu người thân rắn, hai tay cầm cốt mâu
 - x00536 **biến dị cự mãng** (ro 1222): mãng xà đỏ khổng lồ dài trên mười trượng
-- x00539 **Xà Yêu** (ro 1225): yêu xà đầu người thân ngựa, bắn cốt mâu
+- ~~x00539 **Xà Yêu** (ro 1225): yêu xà đầu người thân ngựa, bắn cốt mâu~~ ẩn: Xà Yêu đầu người = x00535 (cùng con từng tập kích xa đội)
 - x00541 **Tam Đầu Quái Xà** (ro 1227): rắn ba đầu tam giác, thân đen nhánh không vảy
 - x00553 **quái xà** (ro 1237): rắn đỏ có mào, dài hơn ba mươi trượng
 - x00554 **Xà Vương** (ro 1237): quái xà to hơn hẳn đồng loại
@@ -155,13 +168,13 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00760 **Linh thú trong tàn nhận** (ro 1562): Giao phượng hai đôi cánh lớn nhỏ, vảy tím, sừng vàng ở mũi
 - x00765 **quái vật hắc quang** (ro 1571): Dài hơn nghìn trượng, thân hắc quang lôi điện, mặt trắng một trượng, hơn mười xúc tu
 - x00774 **ma thú sói đầu mãng xà** (ro 1580): Thân sói, cổ có một đầu mãng xà
-- x00775 **Uyên mãng** (ro 1580): Ma thú dạng mãng xà
+- ~~x00775 **Uyên mãng** (ro 1580): Ma thú dạng mãng xà~~ ẩn: Uyên mãng = ma thú sói đầu mãng x00774 (1580)
 - x00788 **Thông linh khôi lỗi bạch xà** (ro 1594): Rắn trắng dài hơn một thước, khôi lỗi thông linh
 - x00802 **Thanh Dạ mãng** (ro 1616): Mãng xà lớn vảy xanh, lưỡi tím
 - x00804 **ngọc thử** (ro 1618): Chuột ngọc màu trắng dài hơn một trượng
 - x00810 **Cửu Mục Thánh Kình** (ro 1626): Thánh kình chín mắt
 - x00826 **rắn mối sáu chân của Thục Thử** (ro 1659): Giống rắn mối, vàng sẫm, sáu chân, hai đôi cánh thịt, dài hơn mười trượng
-- x00828 **tiểu bạch xà** (ro 1659): Rắn trắng nhỏ
+- ~~x00828 **tiểu bạch xà** (ro 1659): Rắn trắng nhỏ~~ ẩn: tiểu bạch xà của Hàn Lập = Thông linh khôi lỗi bạch xà x00788
 - x00830 **dị thú đầu trư thân lam** (ro 1664): Dài trên mười trượng, đầu trắng như tuyết, thân xanh lam, đầu heo
 - x00831 **Phá hư linh xà** (ro 1673): Kim mãng hai cánh, thân rắn rỏi
 - x00843 **Khổng Tước trắng** (ro 1717): Khổng tước trắng như tuyết, lớn hơn mười trượng
@@ -187,16 +200,16 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 ## Lô 4-08: rắn, giao (15)
 
-- x01026 **Tam Thủ Cự Mãng** (ro 2010): Mãng ba đầu to lớn, phun hàn khí có tam sắc phù văn
+- ~~x01026 **Tam Thủ Cự Mãng** (ro 2010): Mãng ba đầu to lớn, phun hàn khí có tam sắc phù văn~~ ẩn: Tam Thủ Cự Mãng = dạng lớn của Tam Thủ Thanh Xà x01025 (2010)
 - x01027 **Ma cầm trắng** (ro 2010): Chim trắng như tuyết, giống cự ưng, trán có yêu mục xanh biếc
-- x01031 **tam thủ hắc giao** (ro 2015): Giao long đen ba đầu dài hơn trăm trượng, mắt đỏ, móng đỏ máu, bốn chân, phun hắc diễm
+- ~~x01031 **tam thủ hắc giao** (ro 2015): Giao long đen ba đầu dài hơn trăm trượng, mắt đỏ, móng đỏ máu, bốn chân, phun hắc diễm~~ ẩn: tam thủ hắc giao của Nguyên Yểm = x00217 Tam Thủ Ma Giao đã vẽ
 - x01076 **bạch giao** (ro 2147): Giao trắng, bốn con kéo thú xa trắng như ngọc
 - x01097 **sư tử lửa** (ro 2187): Cổ thú giống sư tử, toàn thân cháy lửa
 - x01100 **con trăn xanh của Hoa Thạch** (ro 2190): Trăn xanh lớn
 - x01104 **khỉ lông trắng** (ro 2196): Khỉ cao nửa thước, trắng như tuyết, mắt đỏ
 - x01121 **rắn đen hai đầu** (ro 2208): Rắn đen hai đầu
 - x01124 **Phi Hổ** (ro 2212): Hổ trắng như tuyết
-- x01258 **Bạch Hổ (Mạc Giản Ly)** (ro 2214): Hổ trắng như tuyết
+- ~~x01258 **Bạch Hổ (Mạc Giản Ly)** (ro 2214): Hổ trắng như tuyết~~ ẩn: Bạch Hổ của Mạc Giản Ly = Phi Hổ x01124
 - x01147 **Chân Linh Huyền Vũ** (ro 2234): rùa rắn Huyền Vũ, da dày phòng ngự mạnh
 - x01156 **Hóa Huyết Luyện Xà** (ro 2248): rắn nhỏ màu hồng thẫm
 - x01172 **Huyết Mang Xà** (ro 2284): rắn máu đỏ, dài bảy tấc, một trong thập đại độc trùng
@@ -207,13 +220,13 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 - x00064 **cự quy** (ro 506): Rùa khổng lồ gần ngàn trượng, mai đen, đầu như giao long xanh, đuôi bạc
 - x00339 **Huyền quy** (ro 531): Rùa đen, thân kim cương bất hoại
-- x00400 **Khôi Lỗi Quy** (ro 768): khôi lỗi hình rùa
-- x00406 **Khôi lỗi thú cự quy** (ro 784): sáu khôi lỗi rùa cao ba trượng, mai mọc băng trùy
+- ~~x00400 **Khôi Lỗi Quy** (ro 768): khôi lỗi hình rùa~~ ẩn: Khôi Lỗi Quy của Hàn Lập = x00134 cự quy khôi lỗi
+- ~~x00406 **Khôi lỗi thú cự quy** (ro 784): sáu khôi lỗi rùa cao ba trượng, mai mọc băng trùy~~ ẩn: Khôi lỗi thú cự quy (784) = x00134 cự quy khôi lỗi
 - x00449 **linh miết** (ro 942): ba ba cự đại, bay trong cuồng phong
 - x00462 **huyền nham quy** (ro 971): rùa đá núi (huyền nham quy), hóa người phụ nữ
-- x00525 **cự quy kéo Quy Xa** (ro 1216): rùa khổng lồ kéo xe
+- ~~x00525 **cự quy kéo Quy Xa** (ro 1216): rùa khổng lồ kéo xe~~ ẩn: cự quy kéo Quy Xa của Thiên Đông Thương Hào = x01253
 - x00582 **Lôi Quy** (ro 1296): rùa khổng lồ, thân quấn lôi điện xanh lam
-- x00583 **Tham Linh Cự Quy** (ro 1296): rùa khổng lồ
+- ~~x00583 **Tham Linh Cự Quy** (ro 1296): rùa khổng lồ~~ ẩn: Tham Linh Cự Quy = x00150 Tham Linh
 - x00659 **Độn Quy Thú** (ro 1402): Dài mười trượng, giáp xác như rùa, nhiều đầu, xúc tu, sừng đỏ tươi trên trán
 - x00730 **khôi lỗi thú cự quy ba đầu** (ro 1514): Rùa khổng lồ ba đầu, khôi lỗi, mai bắn vật
 - x01047 **rùa lam** (ro 2066): Rùa lam khổng lồ phình to như núi, phun khí trắng như dây
@@ -230,8 +243,8 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00307 **Băng Tuyết thiềm** (ro 444): cóc băng tuyết (theo tên)
 - x00347 **Bích Thiềm Thú** (ro 576): Như con cóc phóng to, xanh biếc, nhiều bướu, không độc
 - x00610 **bích nhãn chân thiềm** (ro 1328): cóc cổ thú mắt xanh biếc
-- x00614 **Chân Thiềm Thú** (ro 1330): cóc cổ thú mắt xanh, có ấu thú
-- x00624 **Châm Thiềm thú** (ro 1339): cóc, tinh huyết trắng bạc
+- ~~x00614 **Chân Thiềm Thú** (ro 1330): cóc cổ thú mắt xanh, có ấu thú~~ ẩn: Chân Thiềm Thú = x00610 bích nhãn chân thiềm
+- ~~x00624 **Châm Thiềm thú** (ro 1339): cóc, tinh huyết trắng bạc~~ ẩn: Châm Thiềm thú (thi thể chín con) = x00610
 - x01203 **Huyết Thiềm** (ro 2317): cóc lớn đỏ như máu
 
 ## Lô 4-11: nhện, cua, bọ cạp, thằn lằn, cá sấu (13)
@@ -239,12 +252,12 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00255 **Bích thủy ngạc** (ro 197): cá sấu đầm nước xanh biếc
 - x00265 **cơ quan thú thằn lằn** (ro 261): thằn lằn vàng cơ quan dài hơn trượng
 - x00267 **Huyết tri thù** (ro 265): nhện thân trong suốt chuyển đỏ máu, răng nhọn
-- x00269 **Huyết tri chu** (ro 304): nhện máu hung ác
-- x00281 **Huyết bạch tri thù** (ro 379): nhện linh thú máu-ngọc, to hơn đầu người
+- ~~x00269 **Huyết tri chu** (ro 304): nhện máu hung ác~~ ẩn: Huyết tri chu (nhắc lại) = x00267 Huyết tri thù
+- ~~x00281 **Huyết bạch tri thù** (ro 379): nhện linh thú máu-ngọc, to hơn đầu người~~ ẩn: Huyết bạch tri thù của Hàn Lập = x00016 Huyết Ngọc Tri Chu
 - x00388 **bọ cạp đỏ khổng lồ** (ro 739): bọ cạp đỏ đậm dài năm sáu trượng, nọc đen sau lưng
 - x00404 **Phi Thiên Tử Vân hạt** (ro 782): bò cạp tím đen có cánh, dài hơn trượng
-- x00407 **Tử Vân Hạt** (ro 789): bò cạp tím đen có cánh (Tử Vân hạt)
-- x00440 **nhện đen** (ro 897): nhện màu đen, trưởng thành
+- ~~x00407 **Tử Vân Hạt** (ro 789): bò cạp tím đen có cánh (Tử Vân hạt)~~ ẩn: Tử Vân Hạt = x00404 Phi Thiên Tử Vân hạt
+- ~~x00440 **nhện đen** (ro 897): nhện màu đen, trưởng thành~~ ẩn: nhện đen của tu sĩ che mặt = x00441 Hắc Huyết tri chu
 - x00441 **Hắc Huyết tri chu** (ro 899): nhện yêu thú
 - x00446 **biến dị Thiết Vĩ Hạt** (ro 938): bò cạp lớn vỏ đen nhánh, càng đuôi có độc
 - x00447 **Thiết Vĩ Hạt** (ro 938): bò cạp vỏ đen nhánh, đuôi độc
@@ -261,22 +274,22 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00645 **băng tri chu** (ro 1386): nhện phun tơ, loài lớn mọc cánh bay
 - x00646 **tích dịch khôi lỗi** (ro 1386): Khôi lỗi gỗ hình thằn lằn lớn, phun lục quang
 - x00650 **hắc sắc độc hạt** (ro 1390): Bọ cạp đen, búng người lên không, phun độc dịch
-- x00704 **thằn lằn** (ro 1475): thằn lằn lớn kéo xe, nhảy xa hai mươi trượng
+- ~~x00704 **thằn lằn** (ro 1475): thằn lằn lớn kéo xe, nhảy xa hai mươi trượng~~ ẩn: thằn lằn kéo xe Hỏa Dương Tộc = x00708
 - x00858 **Hàn Đàm Ma Chu** (ro 1773): nhện ma (chu), yêu đan hắc lục
 - x00939 **bọ cạp xanh lam có cánh** (ro 1871): Bọ cạp xanh lam trong suốt hơn một thước, lưng có đôi cánh chim
-- x00943 **phi hạt xanh lam** (ro 1873): Bọ cạp xanh lam thủy tinh, đuôi câu bắn độc
+- ~~x00943 **phi hạt xanh lam** (ro 1873): Bọ cạp xanh lam thủy tinh, đuôi câu bắn độc~~ ẩn: phi hạt xanh lam của Hắc Vũ thượng nhân = x00939
 
 ## Lô 4-13: nhện, cua, bọ cạp, thằn lằn, cá sấu (14)
 
 - x00991 **Băng Bào thú** (ro 1961)
 - x01105 **Huyết Diễm Lục Thủ Thù** (ro 2198): Nhện chân linh sáu tay, lửa máu
 - x01107 **Thiên Mục Ta Thù** (ro 2198): Nhện nhiều mắt
-- x01108 **Tu La chu** (ro 2200): Nhện Tu La
+- ~~x01108 **Tu La chu** (ro 2200): Nhện Tu La~~ ẩn: Tu La chu = x00225 Tu La Thù
 - x01112 **Ngân Cương chu** (ro 2203): Nhện hai đầu màu bạc nhạt
 - x01113 **quái thú đầu hổ đuôi bọ cạp** (ro 2203): Đầu hổ, đuôi bọ cạp
 - x01114 **nhện gai xanh** (ro 2203): Nhện bằng đầu người, gai xanh
-- x01138 **hai linh sủng của Mạc Giản Ly** (ro 2223)
-- x01141 **Nhện cực lớn** (ro 2224): nhện khổng lồ, bản thể Tu La Thù
+- ~~x01138 **hai linh sủng của Mạc Giản Ly** (ro 2223)~~ ẩn: hai linh sủng Mạc Giản Ly = Phi Hổ x01124 và Hỏa Điểu
+- ~~x01141 **Nhện cực lớn** (ro 2224): nhện khổng lồ, bản thể Tu La Thù~~ ẩn: nguyên hình Tu La Thù = x00225
 - x01142 **Nhện nhỏ của Tộc mẫu** (ro 2226): nhện nhỏ màu ngọc bích dài hơn thước, mắt lửa tím
 - x01144 **quái thú giống lang** (ro 2229): quái thú giống sói nhưng không phải sói
 - x01175 **bọ cạp đen** (ro 2287): bọ cạp đen khổng lồ làm tọa kỵ
@@ -287,18 +300,18 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 - x00253 **con rết bảo vệ Tử hầu hoa** (ro 194): rết dài hơn trượng, da đen bóng, xúc tu dài
 - x00113 **Phi thiên ngô công** (ro 262): rết sọc vàng đen, cánh xanh
-- x00298 **Kim Ti tàm** (ro 427): tằm tơ vàng (theo tên)
+- ~~x00298 **Kim Ti tàm** (ro 427): tằm tơ vàng (theo tên)~~ ẩn: Kim Ti tàm (nhắc tên) = x00019 Kim Ti Tằm
 - x00380 **Băng Tuyết tằm** (ro 732): đôi nhộng tằm bán trong suốt, tỏa bạch khí
-- x00381 **Thanh Vương tằm** (ro 732): nhộng tằm bán trong suốt, tỏa bạch khí
-- x00428 **Hàn tuyết ngô công** (ro 851): hai con rết trắng, linh trùng
+- ~~x00381 **Thanh Vương tằm** (ro 732): nhộng tằm bán trong suốt, tỏa bạch khí~~ ẩn: Thanh Vương tằm = tên thật của Băng Tuyết tằm x00380
+- ~~x00428 **Hàn tuyết ngô công** (ro 851): hai con rết trắng, linh trùng~~ ẩn: Hàn tuyết ngô công cải tên = Lục Dực Sương Công x00004
 - x00458 **ngô công ngàn chân** (ro 958): rết dài hơn mười trượng, phun lục khí, hào quang vàng nhạt
 - x00476 **Cẩm Mạt Ngân Tằm** (ro 1007): tằm phun ngân ti (sợi bạc)
-- x00493 **Tứ Sí Ngô Công** (ro 1078): Rết trắng nõn bốn cánh, dài chừng một trượng
+- ~~x00493 **Tứ Sí Ngô Công** (ro 1078): Rết trắng nõn bốn cánh, dài chừng một trượng~~ ẩn: Tứ Sí Ngô Công = Lục Dực Sương Công x00004 lúc bốn cánh
 - x00599 **cự tàm trong suốt** (ro 1310): trùng như tằm to trong suốt, cánh ve, dài ba bốn thước
-- x00856 **Tuyết Bạch Ngô Công** (ro 1759): rết trắng dài năm sáu trượng, sáu cánh ve trong suốt, mắt đỏ
+- ~~x00856 **Tuyết Bạch Ngô Công** (ro 1759): rết trắng dài năm sáu trượng, sáu cánh ve trong suốt, mắt đỏ~~ ẩn: hư ảnh rết trắng sáu cánh = Lục Dực Sương Công x00004
 - x00860 **Cự tằm** (ro 1775): tằm khổng lồ dài hơn trăm trượng, máu xanh lục
 - x00878 **Sát Tàm** (ro 1797): linh trùng tằm, hào quang ngũ sắc
-- x00882 **Cự đại Ngô Công** (ro 1803): rết trắng như tạc từ băng, sáu cánh, mắt đỏ tươi
+- ~~x00882 **Cự đại Ngô Công** (ro 1803): rết trắng như tạc từ băng, sáu cánh, mắt đỏ tươi~~ ẩn: bản thể Lục Dực (bạch y thanh niên) = x00004
 - x01082 **xác Minh Trùng mặt người trong hố sâu** (ro 2155): Xác trùng giáp bóng, cổ nhỏ dài, đầu mặt đàn ông xấu xí tóc xanh bù xù, chân da thịt trắng ba ngón
 - x01088 **con sâu trong suốt nhiều mắt** (ro 2165): Sâu to như trâu, dài mấy chục trượng, thân trong suốt như nước ngưng, đầy mắt, hai xúc tua dài
 - x01174 **con rết khổng lồ** (ro 2287): rết khổng lồ làm tọa kỵ
@@ -308,21 +321,21 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00243 **bươm bướm cảnh giới** (ro 178): bướm đổi màu theo cảnh vật
 - x00262 **Hắc Ti Cổ** (ro 227): cổ trùng đen, độc
 - x00272 **Toàn tâm trùng** (ro 333): trùng nhỏ như sợi lông
-- x00278 **Cự Đường Lang** (ro 372): bọ ngựa khổng lồ
-- x00282 **Kim Bối Đao Lang** (ro 381): kỳ trùng, lưng vàng (theo tên)
+- ~~x00278 **Cự Đường Lang** (ro 372): bọ ngựa khổng lồ~~ ẩn: Cự Đường Lang (nhắc lại) = Kim Bối Yêu Lang x00114
+- ~~x00282 **Kim Bối Đao Lang** (ro 381): kỳ trùng, lưng vàng (theo tên)~~ ẩn: Kim Bối Đao Lang = Kim Bối Yêu Lang x00114
 - x00289 **Kim Thiền** (ro 398): ve sầu vàng, đi thành đàn
 - x00296 **hắc trùng giống dế mèn** (ro 422): trùng đen giống dế mèn, kêu to
 - x00311 **Thiên Tinh Kiến** (ro 449): kiến có cánh
-- x00333 **Giáp trùng ba màu** (ro 511): Giáp trùng ba màu, đàn dày đặc
+- ~~x00333 **Giáp trùng ba màu** (ro 511): Giáp trùng ba màu, đàn dày đặc~~ ẩn: Giáp trùng ba màu của Hàn Lập = Tam Sắc Phệ Kim Trùng đã vẽ
 - x00365 **Tu Di Trùng** (ro 669): ấu trùng dài sáu trượng, bốn cánh bạc, nanh sắc
-- x00368 **đàn tam sắc phi trùng** (ro 699): đàn phi trùng ba màu, kêu bén nhọn, tụ thành thuẫn
-- x00395 **Phệ Kim Trùng biến dị tam sắc** (ro 746): phi trùng ba màu, giống Phệ Kim Trùng, tụ thành thuẫn
+- ~~x00368 **đàn tam sắc phi trùng** (ro 699): đàn phi trùng ba màu, kêu bén nhọn, tụ thành thuẫn~~ ẩn: tam sắc phi trùng = Tam Sắc Phệ Kim Trùng đã vẽ
+- ~~x00395 **Phệ Kim Trùng biến dị tam sắc** (ro 746): phi trùng ba màu, giống Phệ Kim Trùng, tụ thành thuẫn~~ ẩn: = Tam Sắc Phệ Kim Trùng đã vẽ
 - x00399 **độc nga** (ro 766): bướm đêm to bằng bàn tay, hàng trăm con, phun độc phấn năm màu
 - x00419 **Ma điệp** (ro 814): bướm ma của Thánh giới
 
 ## Lô 4-16: bọ, kiến, ong, bướm, trùng (15)
 
-- x00420 **Phệ Kim Trùng tam sắc** (ro 815): trùng vân ba màu, Phệ Kim Trùng
+- ~~x00420 **Phệ Kim Trùng tam sắc** (ro 815): trùng vân ba màu, Phệ Kim Trùng~~ ẩn: = x00128 Tam Sắc Phệ Kim Trùng (815 gọi đích danh tam sắc Phệ Kim trùng)
 - x00442 **Nhuyễn trùng thú** (ro 911): giống sên phóng to, cỡ nắm tay, xanh biếc, râu xúc giác dài nhỏ, chậm chạp
 - x00459 **hổ phong** (ro 970): ong bắp cày đầu hổ, vàng vằn, kim châm đuôi dài ba tấc
 - x00561 **Huyền Diễm Nga** (ro 1247): bướm đêm lớn hơn trượng, mắt bích lục
@@ -330,13 +343,13 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00577 **thiết phong** (ro 1286): ong sắt đen to cỡ nắm tay, hồ quang quanh mình, cánh vỗ vù vù
 - x00585 **Tiểu trùng xích hồng** (ro 1297): đàn trùng nhỏ đỏ, tụ thành cơn gió
 - x00612 **Huyền Qua Thú** (ro 1330): trùng thú dài hai trượng như nhộng lớn, da dày
-- x00613 **Cổ Minh Thú** (ro 1330): trùng thú như nhộng lớn, da dày thịt béo
+- ~~x00613 **Cổ Minh Thú** (ro 1330): trùng thú như nhộng lớn, da dày thịt béo~~ ẩn: = x00612 Huyền Qua Thú (1330: tên gọi khác)
 - x00631 **linh phong** (ro 1348): ong độc màu vàng lớn vài tấc
 - x00640 **Hắc Uyên Phi Nghĩ** (ro 1379): kiến bay màu đen
 - x00644 **Kim Minh Nga** (ro 1384): phi nga màu vàng kim
 - x00651 **phi nghĩ** (ro 1391): Kiến bay ánh bạc
-- x00655 **kim trùng** (ro 1393): Linh trùng màu vàng
-- x00690 **linh trùng giáp trùng kim sắc** (ro 1449): giáp trùng sắc vàng kim, to bằng nắm tay
+- ~~x00655 **kim trùng** (ro 1393): Linh trùng màu vàng~~ ẩn: = x00001 Phệ Kim Trùng của Hàn Lập
+- ~~x00690 **linh trùng giáp trùng kim sắc** (ro 1449): giáp trùng sắc vàng kim, to bằng nắm tay~~ ẩn: = x00001 Phệ Kim Trùng của Hàn Lập
 
 ## Lô 4-17: bọ, kiến, ong, bướm, trùng (15)
 
@@ -344,14 +357,14 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00712 **Ngân quang sa** (ro 1488): linh thú của Ngân Sa cư sĩ
 - x00732 **khôi lỗi phi nghĩ pha lê** (ro 1514): Kiến bay màu trắng pha lê, phun sương lục
 - x00749 **quái trùng của Việt Tông** (ro 1554): Trùng mập như tằm, ngân điểm, đỉnh đầu mặt quỷ
-- x00759 **Kim Giáp Trùng** (ro 1561): Trùng giáp vàng, dạng Phệ Kim Trùng
+- ~~x00759 **Kim Giáp Trùng** (ro 1561): Trùng giáp vàng, dạng Phệ Kim Trùng~~ ẩn: = x00001 Phệ Kim Trùng của Hàn Lập
 - x00773 **thanh phong** (ro 1579): Ong (phong) khổng lồ màu xanh, ma phong
 - x00792 **Man hoang viêm điệp** (ro 1601): Bướm lửa, trứng ánh hồng
-- x00813 **ngân trùng triều** (ro 1627): Trùng bay màu bạc, thành đàn như thủy triều
-- x00814 **quái điệp lục** (ro 1627): Bướm cỡ nắm tay, phấn lục, dữ tợn, bay thành đám mây
+- ~~x00813 **ngân trùng triều** (ro 1627): Trùng bay màu bạc, thành đàn như thủy triều~~ ẩn: = x00816 ngân sắc phi trùng
+- ~~x00814 **quái điệp lục** (ro 1627): Bướm cỡ nắm tay, phấn lục, dữ tợn, bay thành đám mây~~ ẩn: = x00815 Hoá Huyết Điệp
 - x00815 **Hoá Huyết Điệp** (ro 1628): Bướm lục, bay thành lục vân, vỗ cánh phát độc phong
 - x00816 **ngân sắc phi trùng** (ro 1628): Trùng bay màu bạc, thân cứng, răng xé bảo vật, hợp cự trùng
-- x00817 **dị thú (đàn thú trong Nghiễm Hàn Giới)** (ro 1628): Đàn dị thú nhiều loài, linh trí cao
+- ~~x00817 **dị thú (đàn thú trong Nghiễm Hàn Giới)** (ro 1628): Đàn dị thú nhiều loài, linh trí cao~~ ẩn: đàn dị thú nhiều loài, không tả hình
 - x00834 **Đường Lang** (ro 1679): Bọ ngựa khổng lồ có cánh
 - x00840 **Huyết Sắc Độc Phong** (ro 1715): Ong đỏ máu, bay thành đoàn huyết vân
 - x00847 **Hỏa trùng** (ro 1734): Sâu lửa sống trong dung nham
@@ -363,7 +376,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00864 **Độc Phong** (ro 1781): ong độc
 - x00872 **bọ cánh cứng của Hư Linh** (ro 1793): bọ cánh cứng đen tuyền dài hơn trăm trượng, phun tơ trắng
 - x00873 **Vạn khôn trùng** (ro 1794): trùng (không tả)
-- x00874 **Phệ kim trùng của Hư Linh** (ro 1797): giáp trùng kim sắc to bằng nắm tay, như vàng ròng
+- ~~x00874 **Phệ kim trùng của Hư Linh** (ro 1797): giáp trùng kim sắc to bằng nắm tay, như vàng ròng~~ ẩn: = x00001, 1797: đàn thành thục thể này là của Hàn Lập, không phải của Hư Linh
 - x00875 **Tử điện trùng** (ro 1797): linh trùng ẩn lôi điện tím
 - x00877 **Kim cương trùng** (ro 1797): linh trùng đốm vàng, thân cứng
 - x00879 **Huyết Đường Lang** (ro 1797): bọ ngựa (đường lang) sắc huyết
@@ -372,11 +385,11 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00915 **bọ ngựa cự hình** (ro 1842): Ma thú giống bọ ngựa khổng lồ
 - x00920 **Hỏa Phong** (ro 1843): Ong lửa cỡ ngón tay, hóa thành đoàn Hỏa Vân
 - x00923 **Hoả Phong Vương** (ro 1846): Ong rất lớn phun hỏa diễm ba loại khác nhau
-- x00925 **tử văn linh trùng** (ro 1848): Linh trùng có vằn tím
+- ~~x00925 **tử văn linh trùng** (ro 1848): Linh trùng có vằn tím~~ ẩn: = x00093 Tử Văn Phệ Kim Trùng
 
 ## Lô 4-19: bọ, kiến, ong, bướm, trùng (15)
 
-- x00979 **yêu trùng** (ro 1945)
+- ~~x00979 **yêu trùng** (ro 1945)~~ ẩn: các loại yêu trùng trong hắc khí, không tả hình
 - x00994 **Hắc Cốt Ma Trùng** (ro 1967): ma trùng to ngón cái, đen như mực, lưng hoa văn trắng hình khô lâu
 - x00995 **Hấp Ma Nghĩ** (ro 1970): ma kiến tím hình chiếc đũa, hút linh lực ma khí
 - x00996 **Cự Nghĩ biến dị** (ro 1972): ma kiến xanh ngắt lớn gần trượng, cánh trong suốt, răng nanh, phun dịch tím
@@ -386,16 +399,16 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x01019 **kiến chúa** (ro 1998): Kiến chúa đầu đàn, tiết kịch độc
 - x01024 **Truy Ảnh Trùng** (ro 2005): Linh trùng nhỏ bằng hạt đậu, xanh biếc, thân lúc sáng lúc mờ
 - x01067 **Hậu Tuyển Trùng Vương** (ro 2111): Giáp trùng to lớn màu tím trong đàn Kim trùng to cỡ nắm tay, có cánh
-- x01070 **bọ cánh cứng vàng sọc tím (ba con)** (ro 2118): Bọ cánh cứng màu vàng, thân phủ sọc vằn tím, dữ tợn, to bằng vòng tròn lớn
-- x01071 **bán trùng vương** (ro 2120): Linh trùng màu vàng thân to dị thường, hung tợn, trên lưng vằn tím sậm hình tia sét, có cánh
+- ~~x01070 **bọ cánh cứng vàng sọc tím (ba con)** (ro 2118): Bọ cánh cứng màu vàng, thân phủ sọc vằn tím, dữ tợn, to bằng vòng tròn lớn~~ ẩn: = x00106 Ngụy Phệ Kim Trùng Vương (ba con)
+- ~~x01071 **bán trùng vương** (ro 2120): Linh trùng màu vàng thân to dị thường, hung tợn, trên lưng vằn tím sậm hình tia sét, có cánh~~ ẩn: = x00106 Ngụy Phệ Kim Trùng Vương (ba con)
 - x01073 **Huyết Cổ Trùng** (ro 2137): Trùng giống ốc sên màu đỏ tươi, đầu có bảy tám vòi, thân vô hình hòa trong máu
 - x01074 **quái trùng hai đầu** (ro 2142): Quái trùng màu xám dài gần một trượng, hai đầu, hai cánh
-- x01075 **Minh Trùng đỏ rực** (ro 2146): Minh Trùng toàn thân đỏ, dài chưa đến một thước
+- ~~x01075 **Minh Trùng đỏ rực** (ro 2146): Minh Trùng toàn thân đỏ, dài chưa đến một thước~~ ẩn: = x00223 minh trùng tự bạo (cùng câu tả 2146)
 
 ## Lô 4-20: bọ, kiến, ong, bướm, trùng (15)
 
 - x01079 **Minh Trùng cao cấp** (ro 2152): Côn trùng xanh biếc to hơn mười trượng, chân trước như gọng kìm, miệng đầy răng nhọn
-- x01080 **côn trùng xanh biếc khổng lồ** (ro 2152): Côn trùng xanh biếc hơn mười trượng, chân trước gọng kìm, răng nhọn
+- ~~x01080 **côn trùng xanh biếc khổng lồ** (ro 2152): Côn trùng xanh biếc hơn mười trượng, chân trước gọng kìm, răng nhọn~~ ẩn: = x01079 (cùng đàn 2152)
 - x01081 **Nhân Diện Trùng** (ro 2155): Trùng giáp bóng, cổ nhỏ dài mang mặt đàn ông xấu xí, tóc xanh, chân ba ngón, cầm côn
 - x01083 **Nhân Diện Trùng đầu đàn màu lam** (ro 2156): Nhân Diện Trùng giáp lam nhạt, mặt người, cầm cặp côn
 - x01085 **trùng mặt người** (ro 2159): Trùng toàn thân đen thui, mặt người
@@ -883,7 +896,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 - x00336 **Bàn Lê Dẫn** (ro 522): Trứng màu vàng nhỏ; thú cấp năm
 - x00338 **Hỏa Hải thú** (ro 522): Thú biển hỏa (suy từ tên)
 - x00348 **cực âm thú** (ro 578): Âm thú cường đại; truyện không tả hình
-- x00354 **Yêu hồ** (ro 608): Hồ yêu thú cấp thấp; truyện không tả hình
+- ~~x00354 **Yêu hồ** (ro 608): Hồ yêu thú cấp thấp; truyện không tả hình~~ ẩn: thân bạch hồ Ngân Nguyệt chiếm = hình x00037 (hồ 596)
 - x00359 **Thiết Tê Thú** (ro 648): Giống thanh ngưu, lưng có lân giáp
 - x00364 **Âm minh yêu thú** (ro 663): yêu thú, trong cơ thể sinh Hồn Thạch
 - x00369 **man hoang cự thú** (ro 700): cự thú hoang dã khổng lồ
@@ -895,7 +908,7 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 
 - x00387 **song đầu yêu sư** (ro 739): sư hai đầu lông xanh lục, phun tinh phong
 - x00389 **hoang dã cự thú** (ro 739): cự thú to như núi nhỏ, mặc chiến giáp
-- x00390 **Tứ Đồng Linh Hồ** (ro 739): hồ ly bốn mắt, yêu khu
+- ~~x00390 **Tứ Đồng Linh Hồ** (ro 739): hồ ly bốn mắt, yêu khu~~ ẩn: yêu khu Ngân Nguyệt dùng = hình x00037 (hồ 596)
 - x00410 **phi thử của Tử Linh** (ro 793): phi thử lông bạc
 - x00426 **Hỏa Anh thú** (ro 832): yêu thú ấu, trứng rao bán
 - x00429 **Thánh thú** (ro 856): thánh thú (chỉ nhắc tên)

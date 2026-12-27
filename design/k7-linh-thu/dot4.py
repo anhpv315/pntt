@@ -639,9 +639,15 @@ DS2 = [('rắn xanh cánh thịt tím', ran_xanh_canh_tim), ('Kim quang mãng', 
        ('khôi lỗi xà vệ', xa_ve), ('song vĩ phỉ thúy xà', song_vi_xa), ('linh cầm trắng', linh_cam_trang), ('Phá Hồn xà', pha_hon_xa)]
 LO = {'4-01': DS, '4-02': DS2}
 
+def lo_ds(k):
+    """Danh sách hình của lô k: lô 4-01, 4-02 ở file này; từ 4-03 mỗi lô một file dot4_NN.py có biến DS."""
+    import importlib
+    return LO[k] if k in LO else importlib.import_module('dot4_' + k.split('-')[1]).DS
+
+
 if __name__ == '__main__':
     if sys.argv[1:2] == ['soi']:
-        G.soi(sys.argv[2], LO[sys.argv[3]], [int(x) for x in sys.argv[4:]] or None)
+        G.soi(sys.argv[2], lo_ds(sys.argv[3]), [int(x) for x in sys.argv[4:]] or None)
     else:
         for k in sys.argv[1:] or LO:
-            G.bang(t.D, f'dot4-{k}', LO[k], 5)
+            G.bang(t.D, f'dot4-{k}', lo_ds(k), 5)

@@ -295,15 +295,6 @@
     "ly_do": "đàn ác giao ít nhất thất cấp ở Lâm Giang phủ tập kích tu sĩ"
    },
    {
-    "id": "x00445",
-    "ten": "xích hỏa giao thất cấp",
-    "ro": 930,
-    "seq": 930,
-    "dang": "ran",
-    "hinh": "giao vảy đỏ, phun hồng diễm",
-    "ly_do": "'thất cấp xích hỏa giao' trong đàn giao, chỉ được nhắc; vẫn là sinh vật"
-   },
-   {
     "id": "x00453",
     "ten": "hoàng mãng",
     "ro": 947,
@@ -329,15 +320,6 @@
     "dang": "ran",
     "hinh": "rắn bốn chân, lân phiến thô dày, đôi nhục sí trên lưng",
     "ly_do": "linh thú Lâm Ngân Bình phóng ra từ túi linh thú, bị ép nát"
-   },
-   {
-    "id": "x00473",
-    "ten": "Yêu hồ bốn đuôi",
-    "ro": 996,
-    "seq": 996,
-    "dang": "ran",
-    "hinh": "hồ nhỏ trắng, bốn đuôi",
-    "ly_do": "Ngân Nguyệt ký gửi trong 'yêu hồ bốn đuôi' trong túi linh thú Hàn Lập"
    },
    {
     "id": "x00483",
@@ -409,15 +391,6 @@
   "dang": "ran",
   "con": [
    {
-    "id": "x00527",
-    "ten": "Xích Mãng thú",
-    "ro": 1221,
-    "seq": 1221,
-    "dang": "ran",
-    "hinh": "mãng xà đỏ, dài hơn trượng",
-    "ly_do": "Xích Mãng thú là một trong ba đàn thú tấn công An Viễn Thành"
-   },
-   {
     "id": "x00533",
     "ten": "Xích Mãng",
     "ro": 1222,
@@ -452,15 +425,6 @@
     "dang": "ran",
     "hinh": "mãng xà đỏ khổng lồ dài trên mười trượng",
     "ly_do": "Xích Mãng biến dị \"thân cao quá mười trượng\", sống dai"
-   },
-   {
-    "id": "x00539",
-    "ten": "Xà Yêu",
-    "ro": 1225,
-    "seq": 1227,
-    "dang": "ran",
-    "hinh": "yêu xà đầu người thân ngựa, bắn cốt mâu",
-    "ly_do": "hai con Xà Yêu bắn cốt mâu, thuộc hạ cung trang thiếu phụ, bị Hàn Lập giết"
    },
    {
     "id": "x00541",
@@ -718,15 +682,6 @@
     "ly_do": "Ma thú thân sói, cổ có thêm đầu mãng xà, nói chuyện"
    },
    {
-    "id": "x00775",
-    "ten": "Uyên mãng",
-    "ro": 1580,
-    "seq": 1580,
-    "dang": "ran",
-    "hinh": "Ma thú dạng mãng xà",
-    "ly_do": "Mãng thú tu vi hàng đầu trong đám ma thú, cười lạnh"
-   },
-   {
     "id": "x00788",
     "ten": "Thông linh khôi lỗi bạch xà",
     "ro": 1594,
@@ -770,15 +725,6 @@
     "dang": "ran",
     "hinh": "Giống rắn mối, vàng sẫm, sáu chân, hai đôi cánh thịt, dài hơn mười trượng",
     "ly_do": "thú cưỡi của kim giác thanh niên, rắn mối sáu chân bị Hàn Lập đánh"
-   },
-   {
-    "id": "x00828",
-    "ten": "tiểu bạch xà",
-    "ro": 1659,
-    "seq": 1659,
-    "dang": "ran",
-    "hinh": "Rắn trắng nhỏ",
-    "ly_do": "'con tiểu bạch xà' nhập vào độn quang Hàn Lập"
    },
    {
     "id": "x00830",
@@ -964,15 +910,6 @@
   "dang": "ran",
   "con": [
    {
-    "id": "x01026",
-    "ten": "Tam Thủ Cự Mãng",
-    "ro": 2010,
-    "seq": 2073,
-    "dang": "ran",
-    "hinh": "Mãng ba đầu to lớn, phun hàn khí có tam sắc phù văn",
-    "ly_do": "Cự mãng ba đầu phun hàn khí đấu Hàn Lập, là dạng phóng to của rắn thật"
-   },
-   {
     "id": "x01027",
     "ten": "Ma cầm trắng",
     "ro": 2010,
@@ -980,15 +917,6 @@
     "dang": "ran",
     "hinh": "Chim trắng như tuyết, giống cự ưng, trán có yêu mục xanh biếc",
     "ly_do": "Ma cầm bắn ra từ cặp viên hoàn, tự chiến đấu cùng nam tử ma tộc"
-   },
-   {
-    "id": "x01031",
-    "ten": "tam thủ hắc giao",
-    "ro": 2015,
-    "seq": 2078,
-    "dang": "ran",
-    "hinh": "Giao long đen ba đầu dài hơn trăm trượng, mắt đỏ, móng đỏ máu, bốn chân, phun hắc diễm",
-    "ly_do": "Thủy tổ tung ra giao ba đầu rồi đứng trên thân nó bay đi"
    },
    {
     "id": "x01076",
@@ -1043,15 +971,6 @@
     "dang": "ran",
     "hinh": "Hổ trắng như tuyết",
     "ly_do": "hổ trắng Hợp Thể kỳ đi cùng Mạc Giản Ly"
-   },
-   {
-    "id": "x01258",
-    "ten": "Bạch Hổ (Mạc Giản Ly)",
-    "ro": 2214,
-    "seq": 2276,
-    "dang": "ran",
-    "hinh": "Hổ trắng như tuyết",
-    "ly_do": "cách gọi khác của Phi Hổ, hổ trắng đi cùng Hỏa Phượng"
    },
    {
     "id": "x01147",
@@ -1123,24 +1042,6 @@
     "ly_do": "Quy yêu nói thân thể Huyền quy luyện đến thông linh 'như kim cương bất hoại'"
    },
    {
-    "id": "x00400",
-    "ten": "Khôi Lỗi Quy",
-    "ro": 768,
-    "seq": 768,
-    "dang": "rua",
-    "hinh": "khôi lỗi hình rùa",
-    "ly_do": "Hàn Lập luyện hơn ba mươi khối Khôi Lỗi Quy, là khôi lỗi thú riêng"
-   },
-   {
-    "id": "x00406",
-    "ten": "Khôi lỗi thú cự quy",
-    "ro": 784,
-    "seq": 784,
-    "dang": "rua",
-    "hinh": "sáu khôi lỗi rùa cao ba trượng, mai mọc băng trùy",
-    "ly_do": "khôi lỗi thú cự quy, mai băng trùy, tồn tại riêng"
-   },
-   {
     "id": "x00449",
     "ten": "linh miết",
     "ro": 942,
@@ -1159,15 +1060,6 @@
     "ly_do": "bản thể xú phụ nhân 'yêu đan huyền nham quy cấp mười'"
    },
    {
-    "id": "x00525",
-    "ten": "cự quy kéo Quy Xa",
-    "ro": 1216,
-    "seq": 1216,
-    "dang": "rua",
-    "hinh": "rùa khổng lồ kéo xe",
-    "ly_do": "cự quy kéo Quy Xa, thú kéo xe của xa đội có trong sự kiện"
-   },
-   {
     "id": "x00582",
     "ten": "Lôi Quy",
     "ro": 1296,
@@ -1175,15 +1067,6 @@
     "dang": "rua",
     "hinh": "rùa khổng lồ, thân quấn lôi điện xanh lam",
     "ly_do": "Man Hoang Cổ Thú khổng lồ sinh từ thiên lôi, rống như trâu, thu nạp lôi điện"
-   },
-   {
-    "id": "x00583",
-    "ten": "Tham Linh Cự Quy",
-    "ro": 1296,
-    "seq": 1296,
-    "dang": "rua",
-    "hinh": "rùa khổng lồ",
-    "ly_do": "chỉ nhắc: cự quy ở Huyền Vũ Cảnh, lớn hơn Lôi Quy"
    },
    {
     "id": "x00659",
@@ -1309,24 +1192,6 @@
     "ly_do": "cổ thú cóc trong sào huyệt, hai con trưởng thành, linh huyết quý"
    },
    {
-    "id": "x00614",
-    "ten": "Chân Thiềm Thú",
-    "ro": 1330,
-    "seq": 1330,
-    "dang": "coc",
-    "hinh": "cóc cổ thú mắt xanh, có ấu thú",
-    "ly_do": "thú trong sào huyệt cự sơn, linh huyết chia cho tu sĩ"
-   },
-   {
-    "id": "x00624",
-    "ten": "Châm Thiềm thú",
-    "ro": 1339,
-    "seq": 1339,
-    "dang": "coc",
-    "hinh": "cóc, tinh huyết trắng bạc",
-    "ly_do": "Hàn Lập có thi thể gồm ấu thiềm, lấy tinh huyết bạc"
-   },
-   {
     "id": "x01203",
     "ten": "Huyết Thiềm",
     "ro": 2317,
@@ -1369,24 +1234,6 @@
     "ly_do": "nhện điên cuồng thân chuyển đỏ máu, răng nhọn, chém người"
    },
    {
-    "id": "x00269",
-    "ten": "Huyết tri chu",
-    "ro": 304,
-    "seq": 304,
-    "dang": "nhen",
-    "hinh": "nhện máu hung ác",
-    "ly_do": "con nhện máu từng bị Già Thiên chung vây khốn, nhắc lại"
-   },
-   {
-    "id": "x00281",
-    "ten": "Huyết bạch tri thù",
-    "ro": 379,
-    "seq": 379,
-    "dang": "nhen",
-    "hinh": "nhện linh thú máu-ngọc, to hơn đầu người",
-    "ly_do": "hai con nhện Hàn Lập nuôi, 'lớn hơn cái đầu', thăng hai giai"
-   },
-   {
     "id": "x00388",
     "ten": "bọ cạp đỏ khổng lồ",
     "ro": 739,
@@ -1403,24 +1250,6 @@
     "dang": "nhen",
     "hinh": "bò cạp tím đen có cánh, dài hơn trượng",
     "ly_do": "kỳ trùng Tử Vân hạt, hạng 14 Kỳ Trùng bảng"
-   },
-   {
-    "id": "x00407",
-    "ten": "Tử Vân Hạt",
-    "ro": 789,
-    "seq": 789,
-    "dang": "nhen",
-    "hinh": "bò cạp tím đen có cánh (Tử Vân hạt)",
-    "ly_do": "Tử Vân Hạt là kỳ trùng có sào huyệt, chỉ nhắc qua sào huyệt"
-   },
-   {
-    "id": "x00440",
-    "ten": "nhện đen",
-    "ro": 897,
-    "seq": 897,
-    "dang": "nhen",
-    "hinh": "nhện màu đen, trưởng thành",
-    "ly_do": "Nhện đen trưởng thành bị tu sĩ che mặt đè giữ (mô tả DB), sinh vật thật"
    },
    {
     "id": "x00441",
@@ -1546,15 +1375,6 @@
     "ly_do": "bọ cạp đen không cánh nhưng búng người lên không, đánh nhau với Phi Linh Tộc"
    },
    {
-    "id": "x00704",
-    "ten": "thằn lằn",
-    "ro": 1475,
-    "seq": 1475,
-    "dang": "nhen",
-    "hinh": "thằn lằn lớn kéo xe, nhảy xa hai mươi trượng",
-    "ly_do": "thằn lằn kéo xe đen chở Hàn Lập, xà nữ cưỡi"
-   },
-   {
     "id": "x00858",
     "ten": "Hàn Đàm Ma Chu",
     "ro": 1773,
@@ -1571,15 +1391,6 @@
     "dang": "nhen",
     "hinh": "Bọ cạp xanh lam trong suốt hơn một thước, lưng có đôi cánh chim",
     "ly_do": "linh thú Hắc Vũ thượng nhân nuôi trong hồ lô tím, 'bốn con linh thú'"
-   },
-   {
-    "id": "x00943",
-    "ten": "phi hạt xanh lam",
-    "ro": 1873,
-    "seq": 1936,
-    "dang": "nhen",
-    "hinh": "Bọ cạp xanh lam thủy tinh, đuôi câu bắn độc",
-    "ly_do": "linh trùng phi hạt xanh lam không bị ảo thuật, đuôi bắn độc lam quang"
    }
   ]
  },
@@ -1615,15 +1426,6 @@
     "ly_do": "loài có huyết thống nơi Thạch Tâm, tộc thù dị loại"
    },
    {
-    "id": "x01108",
-    "ten": "Tu La chu",
-    "ro": 2200,
-    "seq": 2262,
-    "dang": "nhen",
-    "hinh": "Nhện Tu La",
-    "ly_do": "nhện Tu La, mục tiêu tìm kiếm, lấy Quang Âm Ti từ tinh hạch"
-   },
-   {
     "id": "x01112",
     "ten": "Ngân Cương chu",
     "ro": 2203,
@@ -1649,24 +1451,6 @@
     "dang": "nhen",
     "hinh": "Nhện bằng đầu người, gai xanh",
     "ly_do": "bốn nhện bằng đầu người bị Huyết Nhiên giết (không thấy trong đoạn trích)"
-   },
-   {
-    "id": "x01138",
-    "ten": "hai linh sủng của Mạc Giản Ly",
-    "ro": 2223,
-    "seq": 2285,
-    "dang": "nhen",
-    "hinh": "",
-    "ly_do": "'hai đầu linh sủ(ng)' của Mạc Giản Ly bị Tu La Thù đánh trọng thương"
-   },
-   {
-    "id": "x01141",
-    "ten": "Nhện cực lớn",
-    "ro": 2224,
-    "seq": 2286,
-    "dang": "nhen",
-    "hinh": "nhện khổng lồ, bản thể Tu La Thù",
-    "ly_do": "Hai Tu La Thù hiện nguyên hình bản thể là Nhện cực lớn"
    },
    {
     "id": "x01142",
@@ -1738,15 +1522,6 @@
     "ly_do": "tu sĩ Linh thú sơn ném áo da thả hai con phi thiên ngô công"
    },
    {
-    "id": "x00298",
-    "ten": "Kim Ti tàm",
-    "ro": 427,
-    "seq": 427,
-    "dang": "sau",
-    "hinh": "tằm tơ vàng (theo tên)",
-    "ly_do": "kỳ trùng Vạn Pháp môn đi tìm, chỉ được nhắc tên"
-   },
-   {
     "id": "x00380",
     "ten": "Băng Tuyết tằm",
     "ro": 732,
@@ -1754,24 +1529,6 @@
     "dang": "sau",
     "hinh": "đôi nhộng tằm bán trong suốt, tỏa bạch khí",
     "ly_do": "'đôi nhộng tằm bán trong suốt', kỳ trùng cuối Kỳ trùng bảng"
-   },
-   {
-    "id": "x00381",
-    "ten": "Thanh Vương tằm",
-    "ro": 732,
-    "seq": 732,
-    "dang": "sau",
-    "hinh": "nhộng tằm bán trong suốt, tỏa bạch khí",
-    "ly_do": "tên thật đôi nhộng Băng Tuyết tằm, 'cực phẩm Thanh Vương tằm'"
-   },
-   {
-    "id": "x00428",
-    "ten": "Hàn tuyết ngô công",
-    "ro": 851,
-    "seq": 851,
-    "dang": "sau",
-    "hinh": "hai con rết trắng, linh trùng",
-    "ly_do": "Hàn tuyết ngô công bay xuống vai Hàn Lập, hiện nguyên hình ngô công"
    },
    {
     "id": "x00458",
@@ -1792,15 +1549,6 @@
     "ly_do": "tằm linh thú của Lâm Ngân Bình phun ngân ti chống Sát Hồn Ti"
    },
    {
-    "id": "x00493",
-    "ten": "Tứ Sí Ngô Công",
-    "ro": 1078,
-    "seq": 1078,
-    "dang": "sau",
-    "hinh": "Rết trắng nõn bốn cánh, dài chừng một trượng",
-    "ly_do": "Hai con rết trắng bốn cánh tiến hóa từ Lục Dực Sương Công"
-   },
-   {
     "id": "x00599",
     "ten": "cự tàm trong suốt",
     "ro": 1310,
@@ -1808,15 +1556,6 @@
     "dang": "sau",
     "hinh": "trùng như tằm to trong suốt, cánh ve, dài ba bốn thước",
     "ly_do": "yêu trùng dài ba bốn thước như cự tàm, cánh ve, bắn quang ti phá ngọc giản"
-   },
-   {
-    "id": "x00856",
-    "ten": "Tuyết Bạch Ngô Công",
-    "ro": 1759,
-    "seq": 1759,
-    "dang": "sau",
-    "hinh": "rết trắng dài năm sáu trượng, sáu cánh ve trong suốt, mắt đỏ",
-    "ly_do": "bản thể rết trắng sáu cánh ve, hóa thành bạch y thanh niên"
    },
    {
     "id": "x00860",
@@ -1835,15 +1574,6 @@
     "dang": "sau",
     "hinh": "linh trùng tằm, hào quang ngũ sắc",
     "ly_do": "\"ngũ sắc hào quang bao phủ\", cắn nuốt sát khí, gần như bất tử"
-   },
-   {
-    "id": "x00882",
-    "ten": "Cự đại Ngô Công",
-    "ro": 1803,
-    "seq": 1803,
-    "dang": "sau",
-    "hinh": "rết trắng như tạc từ băng, sáu cánh, mắt đỏ tươi",
-    "ly_do": "bản thể rết trắng sáu cánh của bạch y thanh niên, hóa hơn trăm trượng"
    },
    {
     "id": "x01082",
@@ -1906,24 +1636,6 @@
     "ly_do": "Hàn Lập gieo con Toàn tâm trùng vào người kẻ khác, ký sinh"
    },
    {
-    "id": "x00278",
-    "ten": "Cự Đường Lang",
-    "ro": 372,
-    "seq": 372,
-    "dang": "bo",
-    "hinh": "bọ ngựa khổng lồ",
-    "ly_do": "yêu thú cấp bốn từng suýt giết Hàn Lập, nhắc lại"
-   },
-   {
-    "id": "x00282",
-    "ten": "Kim Bối Đao Lang",
-    "ro": 381,
-    "seq": 381,
-    "dang": "bo",
-    "hinh": "kỳ trùng, lưng vàng (theo tên)",
-    "ly_do": "kỳ trùng Hàn Lập từng định nuôi, có trứng"
-   },
-   {
     "id": "x00289",
     "ten": "Kim Thiền",
     "ro": 398,
@@ -1951,15 +1663,6 @@
     "ly_do": "linh trùng kiến cánh xếp hạng chín, tu sĩ Kết đan cũng né"
    },
    {
-    "id": "x00333",
-    "ten": "Giáp trùng ba màu",
-    "ro": 511,
-    "seq": 511,
-    "dang": "bo",
-    "hinh": "Giáp trùng ba màu, đàn dày đặc",
-    "ly_do": "Hàn Lập thả từ ba túi linh thú, 'giáp trùng ba màu tuôn ra ngập trời'"
-   },
-   {
     "id": "x00365",
     "ten": "Tu Di Trùng",
     "ro": 669,
@@ -1967,24 +1670,6 @@
     "dang": "bo",
     "hinh": "ấu trùng dài sáu trượng, bốn cánh bạc, nanh sắc",
     "ly_do": "'thượng cổ kỳ trùng', ấu trùng xé không gian ẩn náu"
-   },
-   {
-    "id": "x00368",
-    "ten": "đàn tam sắc phi trùng",
-    "ro": 699,
-    "seq": 699,
-    "dang": "bo",
-    "hinh": "đàn phi trùng ba màu, kêu bén nhọn, tụ thành thuẫn",
-    "ly_do": "'một đàn tam sắc phi trùng bay xuống' tụ thành thuẫn ba màu"
-   },
-   {
-    "id": "x00395",
-    "ten": "Phệ Kim Trùng biến dị tam sắc",
-    "ro": 746,
-    "seq": 746,
-    "dang": "bo",
-    "hinh": "phi trùng ba màu, giống Phệ Kim Trùng, tụ thành thuẫn",
-    "ly_do": "khôi lỗi phân giải thành đám 'tam sắc phi trùng', biến dị Phệ Kim Trùng"
    },
    {
     "id": "x00399",
@@ -2010,15 +1695,6 @@
   "lo": "4-16",
   "dang": "bo",
   "con": [
-   {
-    "id": "x00420",
-    "ten": "Phệ Kim Trùng tam sắc",
-    "ro": 815,
-    "seq": 815,
-    "dang": "bo",
-    "hinh": "trùng vân ba màu, Phệ Kim Trùng",
-    "ly_do": "Phệ Kim Trùng ẩn trong tiêm trùy thi ma, thành đàn tấn công Ma Hồn"
-   },
    {
     "id": "x00442",
     "ten": "Nhuyễn trùng thú",
@@ -2083,15 +1759,6 @@
     "ly_do": "trùng thú canh gác, tông môn thuần hóa, phát tiếng như trống"
    },
    {
-    "id": "x00613",
-    "ten": "Cổ Minh Thú",
-    "ro": 1330,
-    "seq": 1330,
-    "dang": "bo",
-    "hinh": "trùng thú như nhộng lớn, da dày thịt béo",
-    "ly_do": "tên khác của Huyền Qua Thú, 'cũng là một loại trùng thú'"
-   },
-   {
     "id": "x00631",
     "ten": "linh phong",
     "ro": 1348,
@@ -2126,24 +1793,6 @@
     "dang": "bo",
     "hinh": "Kiến bay ánh bạc",
     "ly_do": "kiến bay ánh bạc dùng để lục soát theo mô tả DB"
-   },
-   {
-    "id": "x00655",
-    "ten": "kim trùng",
-    "ro": 1393,
-    "seq": 1393,
-    "dang": "bo",
-    "hinh": "Linh trùng màu vàng",
-    "ly_do": "linh trùng Hàn Lập có, chỉ được nhắc khi tính thắng huyết giao"
-   },
-   {
-    "id": "x00690",
-    "ten": "linh trùng giáp trùng kim sắc",
-    "ro": 1449,
-    "seq": 1449,
-    "dang": "bo",
-    "hinh": "giáp trùng sắc vàng kim, to bằng nắm tay",
-    "ly_do": "Hàn Lập phóng giáp trùng bay vào động khẩu dò xét"
    }
   ]
  },
@@ -2188,15 +1837,6 @@
     "ly_do": "Trùng cảm ứng yêu ma cấp cao trong mười dặm"
    },
    {
-    "id": "x00759",
-    "ten": "Kim Giáp Trùng",
-    "ro": 1561,
-    "seq": 1561,
-    "dang": "bo",
-    "hinh": "Trùng giáp vàng, dạng Phệ Kim Trùng",
-    "ly_do": "Dạng Phệ Kim Trùng bay ra từ cục xám trắng vào thông đạo ma khí"
-   },
-   {
     "id": "x00773",
     "ten": "thanh phong",
     "ro": 1579,
@@ -2215,24 +1855,6 @@
     "ly_do": "Bướm lửa sống trong nham thạch, để lại linh trứng hồng"
    },
    {
-    "id": "x00813",
-    "ten": "ngân trùng triều",
-    "ro": 1627,
-    "seq": 1628,
-    "dang": "bo",
-    "hinh": "Trùng bay màu bạc, thành đàn như thủy triều",
-    "ly_do": "ngân triều là hung trùng ngân sắc thôn phệ dị thú"
-   },
-   {
-    "id": "x00814",
-    "ten": "quái điệp lục",
-    "ro": 1627,
-    "seq": 1627,
-    "dang": "bo",
-    "hinh": "Bướm cỡ nắm tay, phấn lục, dữ tợn, bay thành đám mây",
-    "ly_do": "'quái điệp cỡ nắm tay, cả người chớp lục phấn'"
-   },
-   {
     "id": "x00815",
     "ten": "Hoá Huyết Điệp",
     "ro": 1628,
@@ -2249,15 +1871,6 @@
     "dang": "bo",
     "hinh": "Trùng bay màu bạc, thân cứng, răng xé bảo vật, hợp cự trùng",
     "ly_do": "ngân sắc phi trùng thân cứng, hợp thành cự trùng thuấn di"
-   },
-   {
-    "id": "x00817",
-    "ten": "dị thú (đàn thú trong Nghiễm Hàn Giới)",
-    "ro": 1628,
-    "seq": 1628,
-    "dang": "bo",
-    "hinh": "Đàn dị thú nhiều loài, linh trí cao",
-    "ly_do": "hơn trăm dị thú linh trí cao chạy trốn, bị hung trùng nuốt"
    },
    {
     "id": "x00834",
@@ -2338,15 +1951,6 @@
     "ly_do": "Hư Linh nêu \"trứng của Vạn khôn trùng\" làm vật đổi, chỉ nhắc tên"
    },
    {
-    "id": "x00874",
-    "ten": "Phệ kim trùng của Hư Linh",
-    "ro": 1797,
-    "seq": 1797,
-    "dang": "bo",
-    "hinh": "giáp trùng kim sắc to bằng nắm tay, như vàng ròng",
-    "ly_do": "Phệ kim trùng thành thục Hư Linh nuôi, Hàn Lập cũng có mười mấy con"
-   },
-   {
     "id": "x00875",
     "ten": "Tử điện trùng",
     "ro": 1797,
@@ -2417,15 +2021,6 @@
     "dang": "bo",
     "hinh": "Ong rất lớn phun hỏa diễm ba loại khác nhau",
     "ly_do": "Ba con ong rất lớn bay ra từ ba hồ lô, mỗi con phun một loại hỏa diễm"
-   },
-   {
-    "id": "x00925",
-    "ten": "tử văn linh trùng",
-    "ro": 1848,
-    "seq": 1911,
-    "dang": "bo",
-    "hinh": "Linh trùng có vằn tím",
-    "ly_do": "Mười hai con tử văn linh trùng bay ra từ linh thú hoàn của Hàn Lập"
    }
   ]
  },
@@ -2433,15 +2028,6 @@
   "lo": "4-19",
   "dang": "bo",
   "con": [
-   {
-    "id": "x00979",
-    "ten": "yêu trùng",
-    "ro": 1945,
-    "seq": 2008,
-    "dang": "bo",
-    "hinh": "",
-    "ly_do": "các loại yêu trùng ẩn hiện trong hắc khí, bao vây đám vệ sĩ"
-   },
    {
     "id": "x00994",
     "ten": "Hắc Cốt Ma Trùng",
@@ -2524,24 +2110,6 @@
     "ly_do": "Hơn mười con giáp trùng to lớn giữa đàn Phệ Kim Trùng, hậu tuyển trùng vương"
    },
    {
-    "id": "x01070",
-    "ten": "bọ cánh cứng vàng sọc tím (ba con)",
-    "ro": 2118,
-    "seq": 2181,
-    "dang": "bo",
-    "hinh": "Bọ cánh cứng màu vàng, thân phủ sọc vằn tím, dữ tợn, to bằng vòng tròn lớn",
-    "ly_do": "Ba con bọ cánh cứng thật Hàn Lập thả ra, thu vào tay áo"
-   },
-   {
-    "id": "x01071",
-    "ten": "bán trùng vương",
-    "ro": 2120,
-    "seq": 2183,
-    "dang": "bo",
-    "hinh": "Linh trùng màu vàng thân to dị thường, hung tợn, trên lưng vằn tím sậm hình tia sét, có cánh",
-    "ly_do": "Ba con phệ kim trùng sống sót, to hơn vô số lần, ngang Hợp thể hậu kỳ"
-   },
-   {
     "id": "x01073",
     "ten": "Huyết Cổ Trùng",
     "ro": 2137,
@@ -2558,15 +2126,6 @@
     "dang": "bo",
     "hinh": "Quái trùng màu xám dài gần một trượng, hai đầu, hai cánh",
     "ly_do": "Quái trùng xám gần một trượng bị Hàn Lập bắt rồi sưu hồn"
-   },
-   {
-    "id": "x01075",
-    "ten": "Minh Trùng đỏ rực",
-    "ro": 2146,
-    "seq": 2209,
-    "dang": "bo",
-    "hinh": "Minh Trùng toàn thân đỏ, dài chưa đến một thước",
-    "ly_do": "Loại Minh Trùng toàn thân đỏ quanh Thủy Ấn, chỉ được nhắc qua mô tả DB"
    }
   ]
  },
@@ -2582,15 +2141,6 @@
     "dang": "bo",
     "hinh": "Côn trùng xanh biếc to hơn mười trượng, chân trước như gọng kìm, miệng đầy răng nhọn",
     "ly_do": "Đám côn trùng xanh biếc lớn hơn mười trượng phun cột sáng xuyên Ma tộc"
-   },
-   {
-    "id": "x01080",
-    "ten": "côn trùng xanh biếc khổng lồ",
-    "ro": 2152,
-    "seq": 2215,
-    "dang": "bo",
-    "hinh": "Côn trùng xanh biếc hơn mười trượng, chân trước gọng kìm, răng nhọn",
-    "ly_do": "Côn trùng xanh biếc hơn mười trượng, Hàn Lập cho là không phải Minh Trùng thật"
    },
    {
     "id": "x01081",
@@ -6409,15 +5959,6 @@
     "ly_do": "'âm thú cường đại Cực âm thú' sống quanh Bạo Phong Sơn"
    },
    {
-    "id": "x00354",
-    "ten": "Yêu hồ",
-    "ro": 608,
-    "seq": 608,
-    "dang": "thu",
-    "hinh": "Hồ yêu thú cấp thấp; truyện không tả hình",
-    "ly_do": "khí linh Ngân Nguyệt chiếm thân thể Yêu hồ, yêu thú cấp một"
-   },
-   {
     "id": "x00359",
     "ten": "Thiết Tê Thú",
     "ro": 648,
@@ -6494,15 +6035,6 @@
     "dang": "thu",
     "hinh": "cự thú to như núi nhỏ, mặc chiến giáp",
     "ly_do": "'hoang dã cự thú phi giáp' mười mấy con, vết thương lành nhanh"
-   },
-   {
-    "id": "x00390",
-    "ten": "Tứ Đồng Linh Hồ",
-    "ro": 739,
-    "seq": 739,
-    "dang": "thu",
-    "hinh": "hồ ly bốn mắt, yêu khu",
-    "ly_do": "'Tứ Đồng Linh Hồ yêu khu có thần thông ẩn nặc' Ngân Nguyệt dùng"
    },
    {
     "id": "x00410",

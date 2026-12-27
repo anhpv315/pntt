@@ -2,15 +2,20 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-26
+updated: 2026-12-27
 branch: web-wiki
-task: Linh thú đợt 4: lô 4-02 (rắn, giao; 9 con sau khi ẩn 5)
-state: DONE
-stopped_at: Lô 4-02 user duyệt, đã commit; lô kế 4-03; deploy DB (ẩn 241+5) do user
-next: -
+task: Linh thú đợt 4: vẽ lần lượt các lô tới hết (51 lô)
+state: IN_PROGRESS
+stopped_at: Xong đợt A (20/51 lô), user cho chạy nốt không dừng duyệt
+next: Đợt B chim lô 4-21 đến 4-28: đọc phieu4/<lô>.md, vẽ dot4_NN.py, soi, audit4.py, chot_lo.py; hết đợt ghi log + commit
 blocker: -
-changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-01.md
+changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-27 — Linh thú đợt 4: 20/51 lô, còn 31 lô 462 con (xong đợt A)
+- Công cụ: phieu4/, tra.py, bo4.py, an_muc.py, ghep_soi.py, chot_lo.py (cách dùng ở SKILL.md pntt-linh-thu)
+- Thứ tự A bọ, B chim, C vượn gấu, D thú, E dáng riêng, F dáng người; dừng duyệt sau mỗi đợt
+- Việc chờ user: G-147
 
 ### ✅ 2026-12-26 — Lô 4-02 linh thú hoàn tất
 - 9 con trong dot4.py (LO['4-02']); ẩn 5 trùng hình/tên chung (G-146)

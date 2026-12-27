@@ -156,6 +156,34 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Mào gà nhìn thẳng: dựng đứng, hẹp, các thùy xếp dọc; không vẽ ngang trán.
 - Thân đen trên khung rắn: viền xanh xám để các khoanh không dính thành một khối.
 
+### Góp ý lô 4-03 đến 4-08 (user 2026-12-27)
+- Thú nhìn thẳng có cánh lông vũ: hai cánh BẰNG NHAU, đối xứng qua đầu (mẫu `phi_ho()`); không để cánh xa bị đầu che còn một mẩu. Con nằm ngang (`ran_chan()`): cánh xa cùng chiều với cánh gần, lệch ra trước. Cánh trên lưng ngựa phải đủ to.
+- Hai đầu trên thân thú, ếch: gắn đầu thẳng vào thân, không vẽ cổ.
+- Gió: `bo4.gio_quanh()` dải lụa thon hai đầu lượn quanh thân, nửa xa sau thân, nửa gần trước thân; không dùng luồng cuộn móc `gio()`.
+- Rắn vẽ theo khung 09 cuộn; không tự dựng thân uốn sóng. Đàn nhiều con: vẽ hai con so le, không thêm con đang chui đất.
+- Râu: `bo4.dai_thon()` thuôn nhọn hai đầu mọc từ mép; không chấm tròn ở gốc. Đồ bưng thì cầm ở tay, không đội đầu (khỉ dâng trà).
+
+### Góp ý lô 4-09 (user 2026-12-27)
+- Không tự thêm vật trên lưng, trên mai (bệ, mảng đất): truyện không tả thì bỏ, nhìn như đội mũ.
+- Đếm chi: thêm vây, xúc tu, cánh thay chân thì phải bỏ chân của khung; thêm đuôi mới thì bỏ đuôi khung (`M96,-40` ở khung 12). Đuôi to có gốc dày, có vảy, nằm sau chân.
+- Mặt nước `nuoc()`: không viền kín (trông như cái thuyền), mép nước cắt qua vành mai hoặc bụng để con vật thật sự ngâm trong nước.
+- Tra HẾT chương có con đó, không dừng ở câu tả đầu: Độn Quy Thú câu đầu không nói số đầu, mấy đoạn sau mới ghi "ba cái đầu lâu", "đuôi thô to".
+
+### Góp ý lô 4-13 đến 4-15 (user 2026-12-27)
+- Hai đầu nhìn nghiêng: đầu thứ hai chếch nhẹ lên sau đầu thứ nhất, gần đè lên nhau, không vẽ cổ riêng (`than_lan_hai_dau()`).
+- Trùng, rắn mảnh: đầu là phần phình của chính đường bao thân, không gắn hình tròn vào ngọn (`toan_tam_trung()`).
+- Thú, trùng có đầu người: lấy nguyên đầu từ nhân vật k6 đã vẽ bằng `bo4.dau_k6(tên, x, y, r, toc=..., da=..., phu=...)`, gắn thẳng vào thân, không vẽ cổ dài, không tự vẽ mặt riêng, không thêm tay người (user chốt ở `minh_trung_mat_nguoi()`, kể cả khi truyện tả cổ dài và chân da thịt). Con "khá giống" một con đã duyệt thì dựng trên dáng con đó.
+
+### Côn trùng (lô 4-16 đến 4-20, 2026-12-27, chờ user duyệt)
+- Dùng hàm cuối `bo4.py`: `ong_chinh`, `ong_ben`, `muoi`, `sen`, `ngua`, `canh_ve`, `trung_nho` (đàn), `chop` (quầng sáng); Nhân Diện Trùng: `dot4_20._nhan_dien`.
+- Lỗi hay gặp: con nhỏ trong đàn bị cánh, râu con chính che; cánh ong nghiêng cao, dễ chạm mép trên; tia sét phải nằm trên thân.
+
+### Cách chạy một lô đợt 4 (từ 4-03)
+1. Đọc `phieu4/<lô>.md`; thiếu câu tả thì `python3 -B tra.py <ro> 'từ khóa|...'` (số ro, không phải tên file). Mục trùng, tên chung: `an_muc.py`.
+2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi).
+3. `ghep_soi.py <lô> <thư mục>` rồi mở một ảnh, rà từng con: đúng câu gốc, gốc bộ phận liền thân, không chạm mép ô, không khói rời thành cục; sửa rồi soi lại (user 2026-12-26: vẽ xong phải tự rà kỹ và sửa).
+4. `chot_lo.py <lô>`: render bảng, ghi kế hoạch và STATUS.
+
 ### Trước khi đưa user xem
 - Đối chiếu từng màu, từng bộ phận với CÂU GỐC trong chương, không chỉ với docstring hay DB. Câu tả hay nằm ở lần xuất hiện đầu, không phải chương ghi trong phiếu (Ma Yên Điểu: phiếu ghi ch.1559, câu tả ở ch.1520, nên bản đầu vẽ sai mắt và mỏ).
 - Phiếu ghi "không có mô tả" thì vẫn quét cả tên gọi chung (cự quy, cự mãng, phi xà) trong `data/chapters/` bằng script Python (grep kèm ngữ cảnh tiếng Việt bị lỗi độ phức tạp): lô 2-3 có 3 con vẽ sai mắt hoặc thiếu bộ phận vì tin phiếu (hỏa mãng, Hỏa Thiềm, cự quy Linh giới).
