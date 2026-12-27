@@ -199,7 +199,8 @@
 - 2026-12-27: ba con đầu người (xà yêu 4-04, Nhân Diện Giao 4-06, nhân diện tử giao 4-07) đã đổi sang đầu nhân vật k6, chờ user xem lại.
 - Chỗ suy đoán của 4-16 đến 4-20: xem changelog 2026-12-26-linh-thu-dot4-lo-03-51.
 - Chờ user: xem lại các mục đã ẩn và các chỗ suy đoán (danh sách trong changelog lô 03-51).
-- DB tại máy đang ẩn 510 mục, máy chủ chưa deploy.
+- 2026-12-28: vẽ xong 51/51 lô; suy đoán đợt F (4-32 đến 4-43) ở mục "Đợt F" của changelog.
+- DB tại máy đang ẩn 560 mục, máy chủ chưa deploy.
 
 ### G-146 🟠 🟡 Lô 4-02 vòng 1 vẽ khi chưa đọc chương gốc: sai mô tả + 4 mục trùng hình (đã ẩn 5, vẽ lại 6, user duyệt 2026-12-26; còn: deploy DB máy chủ)
 - Trùng hình đã có: x00277 = x00062 Bạch tri thù; x00316 và x00297 = x00050 hỏa mãng (Cực Âm, 427/467); x00259 = x00014 Mặc Giao (201-202). Lọc đợt 4 (G-143) bỏ sót. Chờ user chốt ẩn.

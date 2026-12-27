@@ -36,18 +36,18 @@ Trạng thái lô ghi ở cột cuối (chưa vẽ / đang vẽ / chờ duyệt 
 | 4-29 | vượn, khỉ, gấu | 11 | chờ duyệt |
 | 4-30 | vượn, khỉ, gấu | 11 | chờ duyệt |
 | 4-31 | vượn, khỉ, gấu | 7 | chờ duyệt |
-| 4-32 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 14 | chưa vẽ |
-| 4-33 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-34 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-35 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-36 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 14 | chưa vẽ |
-| 4-37 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-38 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-39 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-40 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 14 | chưa vẽ |
-| 4-41 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-42 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
-| 4-43 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 15 | chưa vẽ |
+| 4-32 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 9 | chờ duyệt |
+| 4-33 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 8 | chờ duyệt |
+| 4-34 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 8 | chờ duyệt |
+| 4-35 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 11 | chờ duyệt |
+| 4-36 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 9 | chờ duyệt |
+| 4-37 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 10 | chờ duyệt |
+| 4-38 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 10 | chờ duyệt |
+| 4-39 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 13 | chờ duyệt |
+| 4-40 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 11 | chờ duyệt |
+| 4-41 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 14 | chờ duyệt |
+| 4-42 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 13 | chờ duyệt |
+| 4-43 | dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) | 11 | chờ duyệt |
 | 4-44 | dáng riêng (cá, cây, hoa, mực...) | 18 | chờ duyệt |
 | 4-45 | dáng riêng (cá, cây, hoa, mực...) | 16 | chờ duyệt |
 | 4-46 | thú bốn chân | 15 | chờ duyệt |
@@ -67,8 +67,8 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - [x] C. Vượn, khỉ, gấu: 4-29 → 4-31 (39); gấu chưa có khung, dựng mẫu trước
 - [x] D. Thú bốn chân: 4-46 → 4-51 (93); xong 4-48 thì vẽ Trấn tông tam thú x00385 (G-145)
 - [x] E. Dáng riêng: 4-44 → 4-45 (34 con vẽ, 2 ẩn)
-- [ ] F. Dáng người: 4-32 → 4-43 (177); đầu lấy từ nhân vật k6
-- [ ] Audit tầng 3 (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 455 mục
+- [x] F. Dáng người: 4-32 → 4-43 (xong 2026-12-28); đầu lấy từ nhân vật k6
+- [ ] Audit tầng 3 (`ke-hoach-audit.md`), rà chéo cả đợt (con na ná, cỡ trong ô) → xuất web (`tools/xuat_linh_thu.py`, mốc hiện hình) → deploy (user cho phép), kèm DB ẩn 560 mục
 
 ## Lô 4-01: rồng (19)
 
@@ -615,15 +615,15 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-32: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (14)
 
 - x00261 **khôi lỗi hổ khổng lồ** (ro 226): hổ khôi lỗi khổng lồ, người cưỡi ở đầu
-- x00266 **cự hổ khôi lỗi** (ro 261): hổ khôi lỗi khổng lồ
-- x00291 **Thập Bát Thiên Đô Thi** (ro 402): yêu thi thiết giáp, mười tám cỗ
+- ~~x00266 **cự hổ khôi lỗi** (ro 261): hổ khôi lỗi khổng lồ~~ ẩn: khôi lỗi hổ khổng lồ x00261, cùng chủ Hoàng Long
+- ~~x00291 **Thập Bát Thiên Đô Thi** (ro 402): yêu thi thiết giáp, mười tám cỗ~~ ẩn: Yêu thi (Cực Âm) x00116
 - x00299 **Vĩ Ngô** (ro 430): quỷ vật đầu có sừng, mười ngón tay sắc nhọn, ảnh xám
 - x00300 **yêu hổ ba đầu** (ro 431): hổ ba đầu khổng lồ, tay lông lá, phun hắc vụ
-- x00301 **Vĩ Ngô quỷ** (ro 431): quỷ có sừng, móng nhọn
+- ~~x00301 **Vĩ Ngô quỷ** (ro 431): quỷ có sừng, móng nhọn~~ ẩn: Vĩ Ngô x00299
 - x00302 **Câu Hồn Phi Linh** (ro 434): quỷ linh bay thành đàn
 - x00313 **khôi lỗi lang thủ** (ro 462): khôi lỗi đầu sói, màu vàng/bạc
-- x00315 **Thiên Đô Thi** (ro 466): yêu thi thiết giáp
-- x00320 **Thiên Đô yêu thi** (ro 474): yêu thi thiết giáp
+- ~~x00315 **Thiên Đô Thi** (ro 466): yêu thi thiết giáp~~ ẩn: Yêu thi (Cực Âm) x00116
+- ~~x00320 **Thiên Đô yêu thi** (ro 474): yêu thi thiết giáp~~ ẩn: Yêu thi (Cực Âm) x00116
 - x00322 **yêu thi Tri Thù** (ro 477): Nhện Huyết Ngọc Tri Thù hóa xác, lục quang, yếu hơn lúc sống
 - x00340 **Toan Nghê Thú** (ro 532): Yêu thú vương tộc, truyện không tả hình
 - x00346 **La Ma thú** (ro 569): Ma thú khổng lồ ẩn đáy biển
@@ -632,36 +632,36 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-33: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
 - x00361 **con tê thú** (ro 650): con tê thú, linh thú gia tộc, vẻ hung ác
-- x00392 **đồng giáp thi** (ro 740): xác luyện bọc giáp đồng
+- ~~x00392 **đồng giáp thi** (ro 740): xác luyện bọc giáp đồng~~ ẩn: đồng giáp luyện thi x00067
 - x00396 **Ngưu giác quỷ đầu** (ro 754): đầu lâu lớn hai sừng trâu, ngũ quan như người, mắt lục quang
 - x00397 **khô lâu quỷ đầu (từ Quỷ la phiên)** (ro 754): đầu lâu to nhiều mắt, quỷ hỏa bích lục, phun khói xanh
-- x00401 **Khôi Lỗi Hổ yêu** (ro 768): khôi lỗi hình hổ yêu
+- ~~x00401 **Khôi Lỗi Hổ yêu** (ro 768): khôi lỗi hình hổ yêu~~ ẩn: Khôi Lỗi đầu hổ mình người x00415
 - x00403 **Bích hổ cổ thú** (ro 780): cổ thú dạng tắc kè lớn ở thung lũng băng tuyết
 - x00405 **Khôi lỗi bạch lang** (ro 783): khôi lỗi hình sói trắng, nhanh
 - x00413 **yêu vật hai đầu bốn tay bị phong ấn** (ro 803): cao hơn 30 trượng, hai đầu bốn tay, một sừng, thân đen vảy lập lòe, răng nanh
 - x00415 **Khôi Lỗi hồ yêu đầu hổ** (ro 808): khôi lỗi cao hai trượng, đầu hổ mình người, mười trảo nhọn
-- x00416 **hồ yêu Khôi Lỗi** (ro 810): khôi lỗi hồ yêu, bạch quang
-- x00418 **ác quỷ Khôi Lỗi** (ro 811): khôi lỗi ác quỷ, xanh nhạt và đỏ đậm
+- ~~x00416 **hồ yêu Khôi Lỗi** (ro 810): khôi lỗi hồ yêu, bạch quang~~ ẩn: Khôi Lỗi đầu hổ mình người x00415
+- ~~x00418 **ác quỷ Khôi Lỗi** (ro 811): khôi lỗi ác quỷ, xanh nhạt và đỏ đậm~~ ẩn: Khôi lỗi ác quỷ x00132
 - x00421 **hỏa hồ** (ro 816): cáo lửa trân quý
-- x00423 **hai ác quỷ khôi lỗi** (ro 816): khôi lỗi ác quỷ xanh nhạt và đỏ đậm, phun âm khí
-- x00425 **yêu ma bị diệt trong Trụy Ma cốc** (ro 824): yêu ma thả ra từ nội cốc
-- x00138 **quỷ vương** (ro 941)
+- ~~x00423 **hai ác quỷ khôi lỗi** (ro 816): khôi lỗi ác quỷ xanh nhạt và đỏ đậm, phun âm khí~~ ẩn: Khôi lỗi ác quỷ x00132
+- ~~x00425 **yêu ma bị diệt trong Trụy Ma cốc** (ro 824): yêu ma thả ra từ nội cốc~~ ẩn: truyện chỉ gọi yêu ma, không tả hình
+- ~~x00138 **quỷ vương** (ro 941)~~ ẩn: ác quỷ tóc đỏ x00465 là phân thân của Quỷ Vương này (ro 975)
 
 ## Lô 4-34: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
-- x00451 **luyện thi** (ro 945): xác chết luyện thành quỷ vật
+- ~~x00451 **luyện thi** (ro 945): xác chết luyện thành quỷ vật~~ ẩn: tên chung của luyện thi
 - x00465 **ác quỷ tóc đỏ** (ro 975): quỷ tóc đỏ lõa thể, mặt hung tợn, màng trảo đen nhánh
 - x00470 **Ngân Nguyệt lang yêu** (ro 977): sói hai đầu, một đầu bạc một đầu đen, phong ấn
 - x00472 **ác quỷ trong Âm La Phiên** (ro 986): quỷ cao hơn trượng, chiến giáp đen, cầm Thác Thiên xoa lục hỏa
-- x00475 **khôi lỗi hình người** (ro 1001)
-- x00486 **Phong Ly thú** (ro 1066): Thú ly (đôi), suy từ Kim Phong Ly thú
+- ~~x00475 **khôi lỗi hình người** (ro 1001)~~ ẩn: nhân hình khôi lỗi x00490
+- ~~x00486 **Phong Ly thú** (ro 1066): Thú ly (đôi), suy từ Kim Phong Ly thú~~ ẩn: Kim Phong Ly thú x00482 (đôi thú của Hàn Ly thượng nhân)
 - x00490 **nhân hình khôi lỗi** (ro 1071)
-- x00496 **La Miên** (ro 1097): Ma vật bán linh bán ma
+- ~~x00496 **La Miên** (ro 1097): Ma vật bán linh bán ma~~ ẩn: La Miên Thú x00074
 - x00497 **Âm Sát huyết thi** (ro 1103): Mặt tái nhợt, áo bào trắng
-- x00498 **đô thi** (ro 1105): Thi thể ma hóa, hắc âm khí
-- x00499 **đô thi của Cực Âm** (ro 1105): Thi thể ma hóa, hắc âm khí
+- ~~x00498 **đô thi** (ro 1105): Thi thể ma hóa, hắc âm khí~~ ẩn: Yêu thi (Cực Âm) x00116
+- ~~x00499 **đô thi của Cực Âm** (ro 1105): Thi thể ma hóa, hắc âm khí~~ ẩn: Yêu thi (Cực Âm) x00116
 - x00500 **Quỷ Cưu** (ro 1118): Chim hơn trượng, hắc khí quấn thân, mắt xanh biếc, mào đỏ như máu
-- x00504 **lạn nhục yêu thú** (ro 1136): Hình dáng cổ quái
+- ~~x00504 **lạn nhục yêu thú** (ro 1136): Hình dáng cổ quái~~ ẩn: cổ thú vô danh ở hồ ốc đảo x00411, cùng yêu đan hắc bạch
 - x00508 **Song giác ma vật** (ro 1160): Vảy hình đồng tiền, sừng dê, đuôi xanh
 - x00509 **ma vật bốn mắt** (ro 1160): Đỏ máu, tay chân như bạc, đầu tam giác, bốn mắt
 
@@ -670,29 +670,29 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00511 **ô giáp thi vương** (ro 1174): Thi giáp đen, thân cứng như kim cương, vũ khí giáo/thương/lang nha bổng
 - x00546 **Bán Yêu Nhân** (ro 1231): nửa người nửa yêu
 - x00557 **thạch cự nhân khôi lỗi** (ro 1241): người khổng lồ bằng đá cao sáu bảy trượng
-- x00558 **Độc Nhãn Cự Nhân** (ro 1244): người khổng lồ một mắt cao mấy trăm trượng
-- x00559 **Cự Nhân** (ro 1247): người khổng lồ một mắt, cầm Thạch Bổng
+- ~~x00558 **Độc Nhãn Cự Nhân** (ro 1244): người khổng lồ một mắt cao mấy trăm trượng~~ ẩn: x00156 Thượng Cổ Cự Nhân, cùng con độc nhãn ở 1245-1247
+- ~~x00559 **Cự Nhân** (ro 1247): người khổng lồ một mắt, cầm Thạch Bổng~~ ẩn: x00156 Thượng Cổ Cự Nhân, cùng con độc nhãn ở 1245-1247
 - x00560 **Song Diện Cự Nhân** (ro 1247): người khổng lồ hai mặt
 - x00572 **cổ thú ngụy trang Thúy trúc** (ro 1268): thú tròn phủ vảy đen, hơn chục nhục tu dài trượng trên lưng, không thấy miệng mũi
 - x00576 **Ngọc Cốt Nhân Ma** (ro 1282): ma vật cốt trảo trắng như ngọc, dáng người
 - x00578 **ảnh khôi lỗi** (ro 1286): khôi lỗi bóng xám
-- x00581 **Bách Mục Cự Nhân** (ro 1295): cự nhân nhiều mắt
+- ~~x00581 **Bách Mục Cự Nhân** (ro 1295): cự nhân nhiều mắt~~ ẩn: x00158 Thiên Mục Cự Nhân (1295 gọi Bách Mục, gặp ở 1297)
 - x00586 **khôi lỗi người đầu rồng** (ro 1300): khôi lỗi màu bạc, mình người đầu rồng
-- x00594 **quái thú của Ảnh tộc** (ro 1306): hai đầu rắn thân ếch, bốn mắt đỏ, lưỡi dài
+- ~~x00594 **quái thú của Ảnh tộc** (ro 1306): hai đầu rắn thân ếch, bốn mắt đỏ, lưỡi dài~~ ẩn: x00592 song đầu rắn thân ếch (4-04), cùng cảnh 1304-1306
 - x00605 **Vô tướng quỷ vương** (ro 1319): quỷ vương cao mười trượng, không mắt, chiến giáp, đôi cốt chùy, âm khí đen
 - x00607 **ác quỷ đỏ đậm** (ro 1320): ác quỷ màu đỏ đậm
 - x00615 **cổ thú dị tộc** (ro 1332): thú ba đầu hai cánh, đầu rồng đuôi quạ; phi xà cánh điện quang
 
 ## Lô 4-36: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (14)
 
-- x00654 **huyết quỷ khôi lỗi** (ro 1392)
-- x00657 **huyền quỷ** (ro 1396): Quỷ vật luyện từ âm khí
-- x00658 **ngân giáp quỷ vương** (ro 1398): Quỷ vương mặc giáp bạc
+- ~~x00654 **huyết quỷ khôi lỗi** (ro 1392)~~ ẩn: x00082 huyết khôi lỗi
+- ~~x00657 **huyền quỷ** (ro 1396): Quỷ vật luyện từ âm khí~~ ẩn: x00176 Âm giáp huyền quỷ
+- ~~x00658 **ngân giáp quỷ vương** (ro 1398): Quỷ vương mặc giáp bạc~~ ẩn: chỉ là dự định luyện, chưa thành
 - x00661 **Phong Hỏa Thú** (ro 1405): Cổ thú da bạc bóng loáng
-- x00662 **Đại Âm Giáp Quỷ Vương** (ro 1410): Tám bóng đen cao mười trượng mặc chiến giáp
+- ~~x00662 **Đại Âm Giáp Quỷ Vương** (ro 1410): Tám bóng đen cao mười trượng mặc chiến giáp~~ ẩn: x00676 tám quỷ vương âm giáp
 - x00663 **Kinh Không Ma** (ro 1412): Đầu lâu bạc khổng lồ, trán vệt xanh, miệng rộng, tay mọc từ hai tai
 - x00665 **kim chúc khôi lỗi** (ro 1413)
-- x00666 **Âm giáp Quỷ Vương** (ro 1414): Tám bóng đen mặc giáp
+- ~~x00666 **Âm giáp Quỷ Vương** (ro 1414): Tám bóng đen mặc giáp~~ ẩn: x00676 tám quỷ vương âm giáp
 - x00668 **khô lâu bạch cốt** (ro 1416): Bộ xương trắng, mắt hồng quang
 - x00670 **cự nhân ba đầu** (ro 1416): Cự nhân thối rữa ba đầu, dùng thú cốt
 - x00671 **cự thi độc nhãn** (ro 1416): Cự thi một mắt lông xanh cầm Lang Nha Bổng
@@ -703,14 +703,14 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-37: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
 - x00677 **tê ngưu** (ro 1420): Tê giác đỏ như máu, phun quang cầu xanh
-- x00680 **quỷ binh tinh nhuệ** (ro 1424): Quỷ binh cao lớn giáp đen
+- ~~x00680 **quỷ binh tinh nhuệ** (ro 1424): Quỷ binh cao lớn giáp đen~~ ẩn: x00176 Âm giáp huyền quỷ, cùng hắc giáp quỷ binh của Quỷ Bà
 - x00681 **khung xương quỷ vật cao vài trượng** (ro 1424): Khung xương cao vài trượng
 - x00685 **bảy khôi lỗi kim chúc** (ro 1435): Khôi lỗi kim chúc hình người, trùng, giun, kiến khắp phù văn
-- x00686 **tám âm giáp quỷ vương** (ro 1435): Quỷ vương giáp đen, hóa khô lâu
-- x00687 **quỷ binh âm giáp** (ro 1437): quỷ binh cao lớn dị thường, võ trang đao kiếm, mặc âm giáp
+- ~~x00686 **tám âm giáp quỷ vương** (ro 1435): Quỷ vương giáp đen, hóa khô lâu~~ ẩn: x00676 tám quỷ vương âm giáp
+- ~~x00687 **quỷ binh âm giáp** (ro 1437): quỷ binh cao lớn dị thường, võ trang đao kiếm, mặc âm giáp~~ ẩn: x00176 Âm giáp huyền quỷ, cùng hắc giáp quỷ binh của Quỷ Bà
 - x00688 **quỷ vật mình người mặt ngựa** (ro 1437): mình người mặt ngựa, cầm đôi trường đao
-- x00689 **tám quỷ vương** (ro 1442): tám quỷ vương hình người dữ tợn đứng quanh mỹ phụ
-- x01259 **quỷ vương (mỹ phụ đầu bạc)** (ro 1443): quỷ vương hình người, nhập thể hóa chiến giáp, âm khí
+- ~~x00689 **tám quỷ vương** (ro 1442): tám quỷ vương hình người dữ tợn đứng quanh mỹ phụ~~ ẩn: x00676 tám quỷ vương âm giáp
+- ~~x01259 **quỷ vương (mỹ phụ đầu bạc)** (ro 1443): quỷ vương hình người, nhập thể hóa chiến giáp, âm khí~~ ẩn: x00676 tám quỷ vương âm giáp
 - x00707 **Ô Giáp thú** (ro 1480): cự ngưu cao bảy tám trượng, mặc hắc lân giáp, lưng nhiều bành to
 - x00713 **quái thú đầu trâu** (ro 1490): thân xanh dài ba bốn trượng, đầu trâu, dùng lôi độn
 - x00718 **khôi lỗi thần tượng** (ro 1495)
@@ -720,17 +720,17 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 ## Lô 4-38: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
-- x00086 **Thiên Ngoại Ma Đầu** (ro 1519): Ma vật tự sinh ma giáp, gần chân linh
-- x00733 **Ma Yên Điều** (ro 1520): Quái điểu đen, miệng đỏ rực, mắt vàng
-- x00734 **thánh giai ma thú vô danh (ngủ say gần Ma Kim Sơn Mạch)** (ro 1520)
+- ~~x00086 **Thiên Ngoại Ma Đầu** (ro 1519): Ma vật tự sinh ma giáp, gần chân linh~~ ẩn: x01255 Thiên Ngoại Ma Đầu (kiếp số)
+- ~~x00733 **Ma Yên Điều** (ro 1520): Quái điểu đen, miệng đỏ rực, mắt vàng~~ ẩn: x00189 Ma Yên Điểu
+- ~~x00734 **thánh giai ma thú vô danh (ngủ say gần Ma Kim Sơn Mạch)** (ro 1520)~~ ẩn: chỉ nhắc có ma thú thánh giai ngủ say, không tên không tả
 - x00735 **kim sắc cự sư** (ro 1526): Sư tử vàng khổng lồ bốn cánh
 - x00737 **kim sí cự nhân** (ro 1531): Người khổng lồ cánh vàng
 - x00741 **phi mã khôi lỗi** (ro 1542): Ngựa đen một sừng có cánh, bọc chiến giáp
 - x00747 **Thiếu chủ (ma thú)** (ro 1552): Thân dưới mãng xà xanh, nửa trên thằn lằn, hai tay một lớn một nhỏ
 - x00748 **Cự thủ (ma thú)** (ro 1553): Đầu to chiếm gần hết thân, xám trắng, cao vài tầng lầu
 - x00755 **ma thú dạng báo** (ro 1558): Dáng báo
-- x00757 **thánh giai ma thú trong hang** (ro 1559)
-- x00767 **Huyệt linh** (ro 1572): Linh thể hóa Mặc kỳ lân, hắc bào nhân
+- ~~x00757 **thánh giai ma thú trong hang** (ro 1559)~~ ẩn: chỉ nhắc có ma thú thánh giai ngủ say, không tên không tả
+- ~~x00767 **Huyệt linh** (ro 1572): Linh thể hóa Mặc kỳ lân, hắc bào nhân~~ ẩn: x00078 Mặc kỳ lân (huyệt linh hóa kỳ lân)
 - x00770 **ma thú chuồn chuồn** (ro 1578): Ma thú to, dáng chuồn chuồn đỏ sẫm
 - x00776 **ma thú lợn rừng** (ro 1580): Giống lợn rừng, tai dài
 - x00777 **lưu ly tiểu thú** (ro 1580): Tiểu thú thân trong suốt như ngũ sắc lưu ly
@@ -739,8 +739,8 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-39: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
 - x00779 **ma thú hổ** (ro 1582): Dáng hổ
-- x00782 **ma thú ngọc lưu ly** (ro 1589): Ma thú thân ngọc lưu ly
-- x00786 **ma thú giống heo rừng** (ro 1591): Giống heo rừng
+- ~~x00782 **ma thú ngọc lưu ly** (ro 1589): Ma thú thân ngọc lưu ly~~ ẩn: x00777 lưu ly tiểu thú, cùng con ở 1580-1591
+- ~~x00786 **ma thú giống heo rừng** (ro 1591): Giống heo rừng~~ ẩn: x00776 ma thú lợn rừng, cùng nhóm ở 1580-1591
 - x00791 **Vân thú** (ro 1600): Thú hình mây của Vân tộc
 - x00801 **quái thú giống sư tử** (ro 1615): Dáng sư tử
 - x00819 **ngưu thú (quái thú hình trâu) của Hắc Nho Tộc** (ro 1629): Hình trâu, giáp xanh, mắt đỏ như máu, mũi phun khói nóng
@@ -757,10 +757,10 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 ## Lô 4-40: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (14)
 
 - x00900 **Song Đầu Ma Tích** (ro 1813): Thằn lằn hai đầu cỡ trâu nhỏ
-- x00908 **Vạn Trượng Ma Kỵ** (ro 1830)
+- ~~x00908 **Vạn Trượng Ma Kỵ** (ro 1830)~~ ẩn: x00095 Vạn Tượng Ma Kỵ, cùng ma kỵ ở 1830-1831
 - x00909 **ma thú tê giác** (ro 1830): Tê giác đen khổng lồ cao hơn trăm trượng, độc giác tối đen trên mũi
 - x00913 **kim sắc khôi lỗi** (ro 1841)
-- x00914 **ma tê** (ro 1842): Ma thú giống tê giác khổng lồ
+- ~~x00914 **ma tê** (ro 1842): Ma thú giống tê giác khổng lồ~~ ẩn: x00909 ma thú tê giác (1842 ghi là loài đã gặp ở 1830)
 - x00919 **Ma tộc mắt xanh lục bào** (ro 1842): Ma tộc cao bốn năm trượng, tay sắc nhọn, áo lục bào, mắt xanh trên trán
 - x00924 **cự lang cánh điện** (ro 1847): Cự lang có ngân sắc điện hồ bao quanh, cánh điện bạc dài ba bốn trượng
 - x00927 **khôi lỗi ngân sắc** (ro 1849)
@@ -768,7 +768,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00929 **khôi lỗi lưu ly** (ro 1849)
 - x00930 **khôi lỗi trong suốt Hợp Thể** (ro 1850)
 - x00932 **Ma tộc huyết sắc bất tử** (ro 1852): Ma tộc thân huyết sắc lờ mờ, phun huyết quang trụ, bất tử hồi phục
-- x00956 **tê ngưu ma thú** (ro 1896): Ma thú giống tê ngưu, mắt đỏ, miệng phun quang trụ trắng, siêu cấp ma thú
+- ~~x00956 **tê ngưu ma thú** (ro 1896): Ma thú giống tê ngưu, mắt đỏ, miệng phun quang trụ trắng, siêu cấp ma thú~~ ẩn: x00909 ma thú tê giác, cũng gọi ma tê (1896)
 - x00957 **mộc nhân khổng lồ** (ro 1896): Cự nhân gỗ cao hơn mười trượng, tay hóa cự chùy, thân cứng cỏi
 
 ## Lô 4-41: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
@@ -783,7 +783,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x00985 **Thú Vương** (ro 1953): ma thú đen thui, đầu mọc hai sừng năm màu, trên người đầy cục máu
 - x00986 **Ngân Cảnh Thú** (ro 1953): ma thú màu bạc, thân cứng hơn pháp bảo
 - x00987 **lục thú** (ro 1953): ma thú biến dị màu bích lục, lông sau lưng dựng bắn lục mang
-- x00989 **Hạo Lang Thú Vương** (ro 1955)
+- ~~x00989 **Hạo Lang Thú Vương** (ro 1955)~~ ẩn: x00985 Thú Vương, cùng con đầu đàn thú triều ở 1953-1955
 - x00993 **Ma thú sơn dương hai đầu** (ro 1965): ma thú sơn dương hai đầu hai sừng, phun hồ quang lam
 - x01000 **ma thú mặc giáp thú** (ro 1973): ma thú mặc giáp
 - x01004 **Kim Hi Thử** (ro 1976): chuột lớn hơn mười trượng, lông ánh vàng
@@ -794,14 +794,14 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01007 **cự lang song đầu** (ro 1982): sói lớn hai đầu, phủ giáp đen
 - x01009 **bò cạp ma** (ro 1986): bò cạp xanh ngắt lớn một thước, đuôi cong phun độc xanh
 - x01013 **Huyễn Khiếu Ma Lang** (ro 1987): Sói ma đi bầy, chạy nhanh như gió trong sa mạc
-- x01014 **ma thú Ma Tôn hậu kỳ trong mạch khoáng** (ro 1987): Ma thú to hai mươi trượng, bao lục diễm
+- ~~x01014 **ma thú Ma Tôn hậu kỳ trong mạch khoáng** (ro 1987): Ma thú to hai mươi trượng, bao lục diễm~~ ẩn: x01016 ma thú đầu lộc, cùng con trong mạch khoáng Bạch gia
 - x01016 **ma thú đầu lộc** (ro 1991): Đầu nai, mình trâu, chân sư tử, sừng tím, bao lục diễm
 - x01017 **ma linh** (ro 1992): Bạch quang mờ ảo vô hình, mọc đầu mờ trên thi thể
 - x01018 **Lục Túc Ma Tích** (ro 1994): Ma tích sáu chân
 - x01022 **Sa Ảnh thú** (ro 2002): Ma thú am hiểu ẩn nặc, xuất quỷ nhập thần
 - x01030 **cự lang khôi lỗi** (ro 2014): Sói lớn toàn thân xanh biếc, có ban văn sọc vằn
 - x01032 **Ngụy Tiên Khôi Lỗi** (ro 2019)
-- x01035 **khôi lỗi Thanh Lang** (ro 2032): Khôi lỗi sói xanh cao hơn một trượng, sống động
+- ~~x01035 **khôi lỗi Thanh Lang** (ro 2032): Khôi lỗi sói xanh cao hơn một trượng, sống động~~ ẩn: x01030 cự lang khôi lỗi, cùng loại khôi lỗi sói xanh của Hàn Lập
 - x01052 **Tinh Tượng Thú** (ro 2076): Ma thú trong suốt, thần thông băng lạnh
 - x01059 **ba bộ xương cốt** (ro 2096)
 - x01078 **giáp sĩ rối** (ro 2147)
@@ -809,11 +809,11 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 
 ## Lô 4-43: dáng người (khôi lỗi người, thi, quỷ, cự nhân, tộc) (15)
 
-- x01125 **Ma Tinh Khôi Lỗi** (ro 2212): Khôi lỗi hung hãn, lấy từ Ma Giới
+- ~~x01125 **Ma Tinh Khôi Lỗi** (ro 2212): Khôi lỗi hung hãn, lấy từ Ma Giới~~ ẩn: x01096 Con rối Ma tinh, cùng loại lấy ở Ma giới
 - x01126 **quỷ phong** (ro 2213): Ong ma có hình mặt quỷ
-- x01148 **Không Ngư Tộc nhân** (ro 2234): nửa người nửa cá
+- ~~x01148 **Không Ngư Tộc nhân** (ro 2234): nửa người nửa cá~~ ẩn: x01115 Không Ngư (4-45), cùng tộc nửa người nửa cá
 - x01162 **Hoàng Tuyền Quỷ Vương** (ro 2268)
-- x01163 **khôi lỗi sói** (ro 2272): khôi lỗi hình sói kéo xe
+- ~~x01163 **khôi lỗi sói** (ro 2272): khôi lỗi hình sói kéo xe~~ ẩn: x01030 cự lang khôi lỗi của Hàn Lập
 - x01168 **quỷ đầu** (ro 2282): đầu ma mặt xanh nanh vàng
 - x01169 **khôi lỗi cát vàng** (ro 2282): khôi lỗi cát vàng cầm binh khí
 - x01173 **khôi lỗi cáo đỏ năm đuôi** (ro 2286): khôi lỗi cáo đỏ năm đuôi, quét đuôi ra màn sáng đỏ thẫm
@@ -821,7 +821,7 @@ User 2026-12-27: chạy nốt toàn bộ, không dừng duyệt giữa các đ�
 - x01184 **khôi lỗi huyết giáp** (ro 2291)
 - x01187 **Huyết Sát Thi** (ro 2292): bộ xương khổng lồ buộc xích huyết sắc, hai mắt lửa xanh, phun huyết hà
 - x01197 **năm quỷ yêu màu vàng** (ro 2308): tóc tím xõa ngang vai, mặt xanh nanh nhọn, mười ngón sắc, huyết diễm bao quanh, màu vàng
-- x01198 **năm quỷ yêu** (ro 2309): tóc tím, mặt xanh nanh nhọn, hóa đầu lâu vàng
+- ~~x01198 **năm quỷ yêu** (ro 2309): tóc tím, mặt xanh nanh nhọn, hóa đầu lâu vàng~~ ẩn: x01197 năm quỷ yêu của Hung Tư Vương
 - x01224 **ác quỷ Hợp thể kỳ** (ro 2337): ác quỷ đàn, từ cờ trắng bay ra
 - x01244 **ma lang song thủ** (ro 2372): sói hai tay kéo xe đen
 
