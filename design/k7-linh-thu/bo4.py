@@ -87,15 +87,16 @@ CANH06 = 'M30,-140 C50,-200 110,-196 146,-256 C156,-232 150,-208 136,-194 C146,-
 _canh = [0]
 
 
-def canh_vu(mau, vien_nhat='#FFFFFF'):
+def canh_vu(mau, vien_nhat='#FFFFFF', duong=None):
     """Cánh lông vũ theo đúng dáng cánh khung 06 user vẽ, gốc quanh (57,-124) như d.mot_canh; mau = màu lông từ trên xuống (nhiều màu thì chia theo nan quạt từ gốc)."""
     import math
     _canh[0] += 1
+    duong = duong or CANH06
     n, quat = len(mau), ''
     for i in range(n):
         g0, g1 = math.radians(-54 + 80 * i / n - (30 if i == 0 else 0)), math.radians(-54 + 80 * (i + 1) / n + (30 if i == n - 1 else 1))
         quat += G.p(f'M10,-112 L{10 + 260 * math.cos(g0):.1f},{-112 + 260 * math.sin(g0):.1f} L{10 + 260 * math.cos(g1):.1f},{-112 + 260 * math.sin(g1):.1f}Z', mau[i], 0)
-    s = G.p(CANH06, mau[-1], 0) + G.cat(f'cvu{_canh[0]}', CANH06, quat, 3.6)
+    s = G.p(duong, mau[-1], 0) + G.cat(f'cvu{_canh[0]}', duong, quat, 3.6)
     s += n_('M124,-206 C130,-214 137,-224 141,-234 M116,-166 C130,-170 142,-178 150,-187 M104,-126 C120,-128 134,-134 143,-143 M52,-150 C72,-176 96,-184 112,-196 M54,-128 C74,-140 92,-146 106,-156 M56,-104 C70,-106 84,-108 96,-112', 2.8, vien_nhat)
     return G.dat(25, -12, 1, s)
 

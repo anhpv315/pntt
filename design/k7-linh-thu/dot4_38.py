@@ -27,10 +27,11 @@ def phi_ma_kl():
     b = dict(sam='#17181C', dam='#2E3036', vua='#44464C', sang='#595A5C', vien='#9A8450')
     s = G.to(G.doc('01'), {'#F0B72F': b['sang'], '#B9822A': b['dam'], '#FFE08A': b['vien']})
     s = G.bo(s, 'M-28,-100')
-    s = kl_than(b, s)
-    cv = lambda: canh_vu((b['vua'], b['dam'], b['sam']), b['vien'])
-    s = G.truoc(s, '<path d="M-40,-128', canh_o(cv(), -56, -140, .98, True, -6) + canh_o(cv(), 56, -140, .98, goc=-6))
-    than = s[:s.index(d.DAU01)] + guoc_(b['sam'])
+    s = kl_than(b, s, canh=True)
+    cv = lambda: canh_vu((b['vua'], b['dam'], b['sam']), b['vien'], CANH_VAI)
+    sau, truoc = canh_vai(cv(), goc=4, x=62, y=-108)
+    s = G.truoc(s, '<path d="M-40,-128', sau)
+    than = s[:s.index(d.DAU01)] + guoc_(b['sam']) + truoc
     sung = p('M-9,-58 C-8,-96 -3,-126 0,-146 C3,-126 8,-96 9,-58 C6,-50 -6,-50 -9,-58Z', b['vien'], 3.6) + n_('M-8,-76 L8,-84 M-6,-98 L6,-106', 2.8, b['sam'])
     dau = dau_ngua(b['sang'], b['vua'], b['sam'], d.NEON) + d.doi_(e(30, -14, 10, 11, d.NEON, 3.2) + e(30, -14, 4.4, 5, d.NEON_SANG, 0)) + p('M-26,-42 L26,-42 L18,30 L-18,30Z', b['vua'], 3.4) + n_('M0,-40 L0,28', 2.8, b['vien']) + sung
     return bay(G.dat(22, 0, .96, bo_bong(d.T(than + G.dat(0, -174, 1, dau) + '</g>'))), 16)

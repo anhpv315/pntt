@@ -2,20 +2,20 @@
 
 <!-- STATUS:BEGIN -->
 project: pntt
-updated: 2026-12-28
+updated: 2026-12-29
 branch: web-wiki
 task: Linh thú đợt 4: vẽ 51 lô, audit, xuất web
 state: BLOCKED
-stopped_at: Xong 593 con, audit xong (audit-dot4.md), đã xuất 721 hình vào web/ và commit; chưa push, chưa deploy
-next: User xem audit-dot4.md và các bảng dot4-4-*.png; sửa theo góp ý, rồi push và deploy kèm DB ẩn 562 mục
-blocker: Chờ user duyệt hình và cho phép push, deploy
+stopped_at: Xong 593 con; user chốt kiểu cánh thú bốn chân, đã áp cho 10 con và xuất web; đã commit và push, chưa deploy
+next: User duyệt tiếp các bảng dot4-4-*.png và chốt G-148, G-149; rồi deploy kèm DB ẩn 562 mục
+blocker: Chờ user duyệt hình và cho phép deploy
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
 <!-- STATUS:END -->
 
 ### ✅ 2026-12-28 — Linh thú đợt 4: vẽ đủ 51/51 lô (593 con), audit xong, đã xuất 721 hình vào web/ (chưa deploy)
 - Công cụ: phieu4/, tra.py, bo4.py, an_muc.py, ghep_soi.py, chot_lo.py (cách dùng ở SKILL.md pntt-linh-thu)
 - Thứ tự A bọ, B chim, C vượn gấu, D thú, E dáng riêng, F dáng người; chạy liền không dừng duyệt, hết đợt tự log và commit; xong 51 lô thì audit (ke-hoach-audit.md), push và deploy hỏi user
-- Việc chờ user: G-147, G-148, G-149; deploy và push
+- Việc chờ user: G-147, G-148, G-149; deploy
 
 ### ✅ 2026-12-26 — Lô 4-02 linh thú hoàn tất
 - 9 con trong dot4.py (LO['4-02']); ẩn 5 trùng hình/tên chung (G-146)

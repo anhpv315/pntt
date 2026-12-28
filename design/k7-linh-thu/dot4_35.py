@@ -118,7 +118,7 @@ def co_thu_di_toc():
     T1 = ('#A8744A', '#74492A', '#E2C08E')
     hv = G.dat(-29, -52, .5, HV.moc_s(), -10) + G.dat(58, -50, .5, HV.moc_s(), 10)
     ho_ = G.dat(-78, -16, .66, dau01(T1, '#F0C040'), -12) + G.dat(78, -16, .66, dau01(T1, '#F0C040'), 12) + G.dat(0, 8, .84, dau01(T1, '#F0C040'))
-    ba = thu_canh(T1, ho_, ['#C99A66', '#A8744A', '#74492A'], '#F2DDB8', 'ct1', k_canh=.86, duoi=hv)
+    ba = thu_canh(T1, ho_, ['#C99A66', '#A8744A', '#74492A'], '#F2DDB8', 'ct1', k_canh=.88, duoi=hv)
     T2 = ('#4E7E78', '#345854', '#BFD8C2')
     qua = ''.join(G.dat(132, -146, 1, p('M-15,8 C-24,-44 -16,-92 0,-122 C16,-92 24,-44 15,8Z', f, 3.4) + n_('M0,-4 L0,-100', 2.6, '#5A6070'), g) for g, f in ((-6, '#23262E'), (70, '#23262E'), (12, '#2E323C'), (52, '#2E323C'), (32, '#363B46')))
     long_ = thu(T2, dau_rong(MA_RONG(T2[0], T2[1], T2[2], '#D8A23A', '#E8DCC0', '#F2C23A', '#D8F0E0'), '#C8C0AC'), 'ct2', duoi=hv + qua, bo_nguc=True, vay=T2[1])

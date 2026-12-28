@@ -60,9 +60,9 @@ def van_thanh_ve():
 def cu_lang_kl():
     """1687: "hai đầu Cự Lang khôi lỗi thú trên lưng đều mọc ra cặp cánh", kéo phi xa của Hàn Lập. Vẽ một con: sói đồng sỉn ngả xanh rêu, cánh kim loại, bay."""
     b = d.XANH_DONG if hasattr(d, 'XANH_DONG') else d.DONG
-    cv = lambda: canh_vu((b['vien'], b['sang'], b['vua'], b['dam']), b['vien'])
-    canh = canh_o(cv(), -56, -140, 1.0, True, -8) + canh_o(cv(), 56, -140, 1.0, goc=-8)
-    return bay(G.dat(22, 0, .96, bo_bong(kl_soi(b, sau=canh))), 16)
+    cv = lambda: canh_vu((b['vien'], b['sang'], b['vua'], b['dam']), b['vien'], CANH_VAI)
+    sau, truoc = canh_vai(cv())
+    return bay(G.dat(22, 0, .96, bo_bong(G.bo(kl_soi(b, sau=sau, tren=truoc), 'M-28,-100'))), 16)
 
 
 def trau_ho():

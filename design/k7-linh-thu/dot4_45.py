@@ -5,9 +5,10 @@ from thu6 import *
 def lang_canh():
     """1607: "một cự lang có cánh, trên lưng là một giáp sĩ" bay ra nghênh đón. Lông xanh xám, cánh xám (màu tự chọn)."""
     F, DM, S = '#7E8E9A', '#4E5C68', '#E4EAEE'
-    cv = canh_vu(('#5E6E7C', '#8496A4', '#AEBCC8', '#D8E0E6'))
-    s = soi(F, DM, S, '#F2C23A', sau=canh_o(cv, -58, -140, .88, True, goc=4), tren=canh_o(cv, 58, -140, .88, goc=4))
-    return bay(s, 26, .92)
+    cv = canh_vu(('#5E6E7C', '#8496A4', '#AEBCC8', '#D8E0E6'), duong=CANH_VAI)
+    sau, truoc = canh_vai(cv)
+    s = soi(F, DM, S, '#F2C23A', sau=sau, tren=truoc)
+    return bay(G.bo(s, 'M-28,-100'), 26, .92)
 
 
 def muc_dau_nguoi():

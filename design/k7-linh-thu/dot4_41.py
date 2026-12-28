@@ -140,7 +140,7 @@ def da_yem():
     h = s[k:s.rindex('</g></g>')]
     dau = lambda x, y, c, g: G.dat(x, y, c, G.dat(0, 167, 1, re.sub(r'(id="|url\(#)(ma-[0-9A-F]+)', rf'\g<1>\g<2>{abs(x)}{int(x > 0)}', h)), g)
     khi = nhoe(ma('dy'), p('M-180,-4 C-210,-120 -130,-290 0,-310 C140,-310 216,-190 196,-50 C186,-4 140,10 50,10 C-30,14 -140,12 -180,-4Z', '#3A3448', 0), .42, 15)
-    return khi + G.dat(18, 0, 1, sang_vien(d.T(s[:i] + dau(-66, -176, .74, -8) + dau(64, -166, .8, 8) + '</g>'), '#121318'))
+    return khi + G.dat(18, 0, 1, sang_vien(d.T(G.bo(s[:i], 'M-28,-100') + dau(-66, -176, .74, -8) + dau(64, -166, .8, 8) + '</g>'), '#121318'))
 
 
 DS = [('ma vật thân người đầu ngựa', ma_dau_ngua), ('ma thú hình cọp răng kiếm', rang_kiem), ('thi khôi lỗi', thi_kl), ('khôi lỗi đen mặt xanh nanh vàng', hac_kl), ('Huyễn Khiếu ma phong', ma_phong), ('ma thú một sừng có lân phiến', mot_sung_vay),

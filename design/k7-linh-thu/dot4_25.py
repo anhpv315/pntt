@@ -20,7 +20,7 @@ def tam_dau_hoan():
     F, S = '#6E6660', '#2F2C30'
     ben = lambda x, g: G.dat(x, 10, .74, dau_hoan('#E6E0D4', S, '#E8503A'), g)
     dau = ben(-72, -12) + ben(72, 12) + G.dat(0, -4, .92, dau_hoan('#F4F0E6', S, '#E8503A'))
-    return thu((F, '#46403E', '#BDB2A4'), dau, 'tdh', y_dau=-172)
+    return thu((F, '#46403E', '#BDB2A4'), dau, 'tdh', y_dau=-172, bo_nguc=True)
 
 
 def chuot_bay():

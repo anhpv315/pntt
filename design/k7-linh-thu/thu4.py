@@ -153,14 +153,28 @@ def chan_giua(x, mau, *, y=0, goc=0, vuot=''):
     return G.dat(x, -56 + y, 1, n_(D_, 11, '#2A2E33') + n_(D_, 4.4, mau) + vuot, goc)
 
 
-def thu_canh(mau, dau, canh, vien, ma, *, k_canh=.88, **kw):
-    """Thú khung 01 thay đầu, hai cánh lông vũ bằng nhau đối xứng qua đầu (mẫu phi_ho). canh: 4 màu canh_vu, hoặc chuỗi cánh vẽ sẵn (phải, gốc (0,0))."""
+def thu_canh(mau, dau, canh, vien, ma, *, k_canh=.88, vai=None, **kw):
+    """Thú khung 01 thay đầu, hai cánh lông vũ bằng nhau mọc từ hai vai (canh_vai). canh: 4 màu canh_vu, hoặc chuỗi cánh vẽ sẵn (phải, gốc (0,0))."""
     if isinstance(canh, str):
         t_, f_ = f'<g transform="scale(-1,1)">{G.dat(60, -140, k_canh, canh)}</g>', G.dat(60, -140, k_canh, canh)
     else:
-        cv = canh_vu(canh, vien)
-        t_, f_ = canh_o(cv, -58, -140, k_canh, True, 4), canh_o(cv, 58, -140, k_canh, goc=4)
-    return G.dat(24, 0, 1, thu(mau, dau, ma, sau_than=t_, tren_than=f_, **kw))
+        t_, f_ = canh_vai(canh_vu(canh, vien, CANH_VAI), k_canh, **(vai or {}))
+    return G.dat(24, 0, 1, thu(mau, dau, ma, sau_than=t_, tren_than=f_, **{'bo_nguc': True, **kw}))
+
+
+# Cánh khung 06 thuôn về gốc ngắn: vết nối là đoạn thẳng (36,-120)-(56,-98)
+CANH_VAI = CANH06.replace('M30,-140 C50,-200', 'M36,-120 C52,-188').replace('C86,-60 54,-62 34,-84Z', 'C86,-64 66,-76 56,-98 Q47,-110 36,-120Z')
+
+
+def canh_mang(xuong, mang):
+    """Cánh màng d.mot_canh thuôn về gốc ngắn, cho canh_vai()."""
+    return d.mot_canh(xuong, mang).replace('M40,-140 C64,-186', 'M50,-134 C70,-184').replace('84,-124 74,-108Z', '84,-124 74,-110 Q63,-121 50,-134Z').replace('88,-150 74,-108"', '88,-150 76,-114"')
+
+
+def canh_vai(canh, k=1.0, goc=8, *, x=66, y=-103, goc_canh=(71, -121), nap=16):
+    """Đôi cánh mọc từ hai vai thú khung 01 (user chỉnh 2026-12-29): trả (sau_than, tren_than) cho thu(). Hai cánh là HAI NỬA GƯƠNG qua trục thân (x = 0), cùng cỡ, cùng góc, xoay nhẹ lên. Gốc cánh ngắn, sát cổ, vết nối gần thẳng vát chéo ra lưng: cánh trái dịch vào trong nap đơn vị để vai trái che một phần gốc cánh (user 2026-12-29), cánh phải trên thân. canh: canh_vu(..., duong=CANH_VAI) hoặc canh_mang(); goc_canh: tâm vết nối trong toạ độ cánh; (x, y): chỗ đặt vết nối trên vai phải."""
+    w = G.dat(x, y, 1, G.dat(0, 0, k, G.dat(-goc_canh[0], -goc_canh[1], 1, canh)), goc)
+    return G.dat(nap, 0, 1, G.lat(w)), w
 
 
 NGU_SAC = ['#D8483E', '#F0A23A', '#F2D85A', '#4FAE6E', '#3F8FCC']

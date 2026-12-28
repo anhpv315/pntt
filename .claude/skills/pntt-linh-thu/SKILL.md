@@ -178,6 +178,13 @@ Con lơ lửng (cưỡi mây, khối khói, đám mây, hình bóng không xác 
 - Dùng hàm cuối `bo4.py`: `ong_chinh`, `ong_ben`, `muoi`, `sen`, `ngua`, `canh_ve`, `trung_nho` (đàn), `chop` (quầng sáng); Nhân Diện Trùng: `dot4_20._nhan_dien`.
 - Lỗi hay gặp: con nhỏ trong đàn bị cánh, râu con chính che; cánh ong nghiêng cao, dễ chạm mép trên; tia sét phải nằm trên thân.
 
+### Gốc bộ phận gắn thêm (user 2026-12-28, chồn bạc 4-28 cánh rời thân)
+- Cánh cắm vào VAI (thân), không cắm vào má hay tai (user chỉnh năm lần, chốt 2026-12-29). Thú khung 01 dùng `thu4.canh_vai(cánh, k, góc, x=, y=)` với `canh_vu(màu, viền, CANH_VAI)` hoặc `canh_mang()`: (1) hai cánh là hai nửa gương qua trục thân, cùng cỡ, cùng góc; (2) gốc cánh thuôn lại, vết nối NGẮN, sát cổ, gần thẳng, vát chéo nhẹ ra lưng; (3) cánh xoay nhẹ lên, không dựng đứng áp vào má, đuôi vẫn thấy; (4) cánh phải nằm trên thân; cánh trái dịch vào trong (`nap=16`) để vai trái che một phần gốc cánh, không để gốc chỉ chạm mép vai. Đầu to có lông má thì đặt vết nối thấp hơn (mặc định y=-103), đầu nhỏ y=-110. Không dùng cánh gốc rộng rồi cắt bớt (vết cắt dài, hở viền). Mẫu: `chon_bac()`, tiểu thú mang sí 4-26. Phải phóng to hai gốc cánh để soi.
+- Chùm lông ngực của khung 01 (`M-28,-100`): là râu thì phải dính liền cằm, không có râu thì bỏ (`bo_nguc=True` hoặc `G.bo(s, 'M-28,-100')`) (user 2026-12-28). Thay đầu nhỏ hơn đầu khung (chồn, lửng), nhiều đầu hoặc có cánh thì bỏ luôn. Khôi lỗi có cánh: bỏ đinh neon dưới cánh (`kl_than(..., canh=True)`).
+- `d.mot_canh` và `canh_thit` có gốc ở (57,-124): đặt bằng `canh_o()`, không tự bù tọa độ.
+- Chân dưới bụng: vẽ trước thân để bụng che gốc, không dán đầu phẳng lên bụng.
+- Xong lô phải phóng to từng con có cánh, sừng, chân, tay gắn thêm và lần theo gốc xem mọc từ đâu.
+
 ### Cách chạy một lô đợt 4 (từ 4-03)
 1. Đọc `phieu4/<lô>.md`; thiếu câu tả thì `python3 -B tra.py <ro> 'từ khóa|...'` (số ro, không phải tên file). Mục trùng, tên chung: `an_muc.py`.
 2. Viết `dot4_NN.py`, `from bo4 import *`; xem `bo4.py` trước khi tự vẽ bộ phận (đầu giao, rắn, heo, chuột, trâu; cổ nhiều đầu; cánh lông vũ dáng khung 06 `canh_vu`; cánh màng `canh_thit`; thú khung 01 thay đầu `thu`; vượn; rắn có chân; cá voi). Chim: `chim4.py` (`chim`, `phuong`, `cong`, `hac`, `hac_bay`, `dau_chim`, `luong_lua`). Dơi, thú đứng hai chân, đầu thú, bộ xương chim, cánh ngũ sắc, nhiều đầu chim, thú có cánh: `thu4.py` (`doi_bay`, `dung`, `dau_gau/ngua/de/hoan/chon/huou/cu`, `chim_xuong`, `chim_ngu`, `nhieu_dau_chim`, `thu_canh`, `vuon_dau`, `dau_vuon`, `long_xu` lông rủ); lô mới `from thu4 import *` là có hết.

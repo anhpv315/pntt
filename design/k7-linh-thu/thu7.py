@@ -102,13 +102,13 @@ def nguoi_dau_thu(da, dau, y=-226, k=.8, **kw):
 
 
 # ---------- khôi lỗi thú bốn chân ----------
-def kl_than(b, s):
-    """Khớp, tấm ghép, đinh neon cho thân khung 01 đã đổi sang màu đồng."""
+def kl_than(b, s, canh=False):
+    """Khớp, tấm ghép, đinh neon cho thân khung 01 đã đổi sang màu đồng. canh: có cánh che lưng thì bỏ hai đinh trên lưng."""
     than = G.duong(s, 'M-40,-128')
     x = G.p('M48,-190 L170,-190 L170,-112 L48,-112Z', b['vua'], 0) + G.n_('M40,-112 L170,-112 M92,-190 L92,-40', 3, b['sam'])
     x += ''.join(G.p(f'M{q},-44 L{q + 56},-44 L{q + 56},-33 L{q},-33Z', b['vien'], 2.8) for q in (-69, 13, 104)) + G.n_('M126,-186 L160,-178 M130,-206 L162,-202 M130,-226 L160,-228', 2.8, b['sam'])
     s = G.sau(s, 'M-40,-128', G.cat(ma('kl'), than, x))
-    neon = ''.join(d.cham_neon(a, c, 3.6) for a, c in ((-41, -38), (41, -38), (132, -38), (70, -126), (112, -126)))
+    neon = ''.join(d.cham_neon(a, c, 3.6) for a, c in ((-41, -38), (41, -38), (132, -38), (70, -126), (112, -126))[:3 if canh else 5])
     return s.replace(d.DAU01, neon + d.DAU01, 1)
 
 
@@ -126,7 +126,7 @@ def kl_soi(b=None, sau='', tren=''):
     b = b or d.DONG
     s = G.to(G.doc('01'), {'#F0B72F': b['sang'], '#B9822A': b['dam'], '#FFE08A': b['vien'], '#D3DBE6': d.NEON})
     s = d.mat_neon(d.dau_soi(s, b['vien'], b['sam']))
-    s = kl_than(b, G.sau(s, 'M116,-114', d.duoi_bong(b['sang'], b['dam'])))
+    s = kl_than(b, G.sau(s, 'M116,-114', d.duoi_bong(b['sang'], b['dam'])), canh=bool(tren))
     tam = G.p('M-15,-230 L15,-230 L12,-206 L0,-194 L-12,-206Z', b['vien'], 3) + d.cham_neon(0, -214, 4.2) + d.doi_(e(60, -198, 4, 4, b['vien'], 2.2)) + G.n_('M-86,-164 L-66,-158 M86,-164 L66,-158', 2.8, b['sam'])
     s = trong_dau(d.lang(s, b['sang'], b['vien']), tam)
     s = G.bo(s, 'M-28,-100')

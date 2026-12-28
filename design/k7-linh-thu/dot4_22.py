@@ -6,10 +6,10 @@ def hinh_nha():
     """581: Hinh Nha Thú, hải thú dài ba bốn trượng, "lân giáp màu xanh, răng nanh thật nhỏ, một đôi mắt cực đại", "dưới tai sinh ra một đôi gấp khúc tiêm giác cốt thú". Thú bốn chân vảy xanh, tai vây (hải thú, tự chọn), sừng xương gãy khúc mọc dưới tai."""
     s = d.vay_than('hnt-v', G.bo(thu_goc(('#3E86A8', '#27607E', '#BFE0E8'), '#F2D23A'), *d.TAI01, 'M-11,-232', 'M9,-117'), '#27607E')
     vay_ = d.doi_(p('M52,-216 C70,-250 96,-262 122,-262 C116,-250 118,-242 124,-234 C112,-230 110,-222 112,-212 C98,-208 82,-200 74,-190Z', '#5FA9C4') + n_('M66,-208 L108,-250 M72,-200 L108,-224', 2.6, '#27607E'))
-    sung = d.doi_(p('M74,-166 L112,-176 L122,-144 L154,-158 L128,-116 L104,-128 L98,-148 L74,-144Z', '#EFE6CF'))
-    s = d.chen_dau(s, vay_ + sung)
+    sung = d.doi_('<g transform="translate(9,14)">' + p('M72,-178 C78,-186 86,-184 92,-182 L120,-190 L126,-158 L158,-176 L130,-128 L110,-138 L104,-162 L84,-158 C72,-158 66,-168 72,-178Z', '#EFE6CF') + n_('M80,-180 Q86,-170 82,-160', 2.6, '#A89A78') + '</g>')
+    s = d.chen_dau(s, vay_)
     i = s.rindex('</g></g>')
-    mat_ = d.doi_(e(35, -166, 24, 25, '#F2D23A', 3.6) + e(34, -164, 10, 15, '#17191F', 0) + e(28, -174, 6, 7, '#FFFFFF', 0)) + d.doi_(p('M9,-118 L13,-107 L17,-119Z', '#FFFFFF', 2.2))
+    mat_ = d.doi_(e(35, -166, 24, 25, '#F2D23A', 3.6) + e(34, -164, 10, 15, '#17191F', 0) + e(28, -174, 6, 7, '#FFFFFF', 0)) + d.doi_(p('M9,-118 L13,-107 L17,-119Z', '#FFFFFF', 2.2)) + sung
     return d.T(s[:i] + mat_ + s[i:])
 
 

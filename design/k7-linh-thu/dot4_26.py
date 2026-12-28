@@ -33,7 +33,7 @@ def phong_nhan():
 
 def tieu_dieu():
     """1631: "tiểu thú trông như mang sí tiểu điêu, ngoài thân phóng ra ngũ sắc quang mang". Chồn nhỏ nâu vàng (tự chọn) có cánh, ngũ sắc quang nhạt."""
-    s = thu_canh(('#B98A56', '#80592F', '#F4E2C0'), dau_chon('#B98A56', '#F4E2C0', '#4AA0D8'), ['#FFFDF6', '#F6EEDC', '#EADDC2', '#D9C8A4'], '#C0A878', 'mst', k_canh=.86, k_dau=1.0)
+    s = thu_canh(('#B98A56', '#80592F', '#F4E2C0'), dau_chon('#B98A56', '#F4E2C0', '#4AA0D8'), ['#FFFDF6', '#F6EEDC', '#EADDC2', '#D9C8A4'], '#C0A878', 'mst', k_canh=.94, k_dau=1.0, vai=dict(goc=4, x=60, y=-110))
     return quang_ngu('mstq', -150, 210) + G.dat(0, 0, .96, s)
 
 

@@ -118,9 +118,10 @@ def khoi_loi_ma_giao():
     dau = dau_giao(b['sang'], b['vua'], d.NEON, 'klm', b['vien'])
     dau = re.sub(r'(<path[^>]*)#A6ABBE', r'\1' + b['dam'], dau)
     kh = n_('M20,-132 C34,-116 38,-100 36,-84 M88,-150 C96,-130 96,-112 90,-96 M-34,-60 L24,-60 M110,-60 L150,-66', 3, b['sam'])
-    canh = canh_vu([b['vien'], b['sang'], b['vua'], b['dam']], b['sam'])
-    s = thu((b['sang'], b['dam'], b['vua']), dau, 'klm', k_dau=.98, y_dau=-174, guoc=b['sam'], bo_nguc=True, sau_than=canh_o(canh, -74, -138, .86, True, 4),
-            tren_than=kh + d.cham_neon(28, -108, 4) + d.cham_neon(120, -120, 4) + d.cham_neon(-34, -40, 3.4) + d.cham_neon(44, -40, 3.4) + canh_o(canh, 74, -138, .86, goc=4))
+    from thu4 import CANH_VAI, canh_vai
+    sau, truoc = canh_vai(canh_vu([b['vien'], b['sang'], b['vua'], b['dam']], b['sam'], CANH_VAI))
+    s = thu((b['sang'], b['dam'], b['vua']), dau, 'klm', k_dau=.98, y_dau=-174, guoc=b['sam'], bo_nguc=True, sau_than=sau,
+            tren_than=kh + d.cham_neon(-34, -40, 3.4) + d.cham_neon(44, -40, 3.4) + truoc)
     return G.dat(24, 0, 1, d.quang(s, '#8FF0D8', ((30, .16), (14, .3))).replace('width="600"', 'width="700"') + s)
 
 

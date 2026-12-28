@@ -77,8 +77,8 @@ def chim_gay():
 
 def chon_bac():
     """2307: tiểu thú của Văn Tâm Phượng hóa thành "một con Chồn lớn màu bạc có hai cánh thịt mọc sau lưng"."""
-    canh = G.dat(-34, 128, 1, d.mot_canh('#8E8AA0', '#D8B8C4'))
-    return thu_canh(('#D3DAE4', '#97A2B2', '#FFFFFF'), dau_chon('#D3DAE4', '#FFFFFF', '#8A6AD0'), canh, '', 'cbac', k_canh=.94)
+    sau, truoc = canh_vai(canh_mang('#8E8AA0', '#D8B8C4'), 1.04, 4, x=60, y=-110, goc_canh=(62, -122))
+    return G.dat(24, 0, 1, thu(('#D3DAE4', '#97A2B2', '#FFFFFF'), dau_chon('#D3DAE4', '#FFFFFF', '#8A6AD0'), 'cbac', sau_than=sau, tren_than=truoc, bo_nguc=True))
 
 
 def cu_tuoc():

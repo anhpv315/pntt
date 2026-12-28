@@ -28,9 +28,10 @@ def chien_loc():
 def phi_lang():
     """1238: đàn phi lang bay phun phong nhận. Sói xám lam hai cánh lông vũ bằng nhau, đang bay nên không bóng đất."""
     F, DM, S = '#8C9CB0', '#55647A', '#EAF0F5'
-    cv = canh_vu(('#AEBBCB', '#8C9CB0', '#6E7F96', '#55647A'), '#E4ECF3')
-    s = soi(F, DM, S, '#F2C23A', sau=canh_o(cv, -58, -140, .88, True, 4), tren=canh_o(cv, 58, -140, .88, goc=4))
-    return G.dat(20, -44, .98, G.bo(s, 'cx="14" cy="0" rx="122"'))
+    cv = canh_vu(('#AEBBCB', '#8C9CB0', '#6E7F96', '#55647A'), '#E4ECF3', CANH_VAI)
+    sau, truoc = canh_vai(cv)
+    s = soi(F, DM, S, '#F2C23A', sau=sau, tren=truoc)
+    return G.dat(20, -44, .98, G.bo(s, 'M-28,-100', 'cx="14" cy="0" rx="122"'))
 
 
 def ngan_dau():

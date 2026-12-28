@@ -67,11 +67,12 @@ def phi_ho():
     s = G.bo(thu_goc(('#F6F8FA', '#C9D1DA', '#FFFFFF'), '#5AB0E0'), 'M-28,-100', 'M-11,-232')
     van = n_('M-16,-212 L16,-212 M-13,-201 L13,-201 M-16,-190 L16,-190 M0,-212 L0,-190', 5, '#3A3F4A') + d.doi_(p('M86,-176 L56,-168 L86,-162Z M88,-150 L62,-146 L84,-138Z', '#3A3F4A', 0) + p('M50,-216 L38,-196 L58,-206Z', '#3A3F4A', 0))
     than_v = p('M64,-166 L74,-128 L82,-168Z M96,-172 L104,-130 L114,-172Z M150,-128 L118,-120 L150,-110Z M148,-92 L122,-88 L146,-78Z M-60,-70 L-36,-64 L-58,-56Z M60,-70 L36,-64 L58,-56Z M156,-196 L140,-202 L156,-210Z M154,-222 L138,-226 L150,-234Z', '#3A3F4A', 0)
-    cv = canh_vu(['#FFFFFF', '#F1F4F8', '#E3E9F0', '#D3DCE6'], '#AEBBCB')
+    from thu4 import CANH_VAI, canh_vai
+    sau, truoc = canh_vai(canh_vu(['#FFFFFF', '#F1F4F8', '#E3E9F0', '#D3DCE6'], '#AEBBCB', CANH_VAI))      # user chốt kiểu cánh 2026-12-29
     than_d = G.duong(s, 'M-40,-128')
     i = s.index(d.DAU01)
-    than = G.truoc(s[:i], '<path d="M-40,-128', canh_o(cv, -74, -140, .88, True, 4))      # user 2026-12-27: hai cánh bằng nhau, đối xứng qua đầu
-    than += f'<clipPath id="ph-t"><path d="{than_d}"/></clipPath><g clip-path="url(#ph-t)">{than_v}</g>' + canh_o(cv, 74, -140, .88, goc=4)
+    than = G.truoc(s[:i], '<path d="M-40,-128', sau)
+    than += f'<clipPath id="ph-t"><path d="{than_d}"/></clipPath><g clip-path="url(#ph-t)">{than_v}</g>' + truoc
     j = s.rindex('</g></g>')
     return G.dat(24, 0, 1, d.T(than + s[i:j] + van + '</g></g>'))
 
