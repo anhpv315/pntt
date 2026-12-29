@@ -4,13 +4,19 @@
 project: pntt
 updated: 2026-12-29
 branch: web-wiki
-task: Rà soát nội dung tồn đọng và đóng gap
-state: DONE
-stopped_at: Xong rà soát nội dung (commit 46e5438a); DB máy đã nạp, chưa deploy; quote/tóm tắt sửa hôm nay chưa rà độc lập
-next: -
-blocker: -
-changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
+task: Vật phẩm: khung dáng bảo vật (K8), rồi bù ngoại hình và vẽ
+state: PAUSED
+stopped_at: Đã dựng 33 khung sau 4 vòng góp ý; chờ user duyệt vòng cuối
+next: Chốt khung, gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món), vẽ lên khung
+blocker: User duyệt bảng khung
+changelog: agent-logs/changelogs/2026-12-29-khung-bao-vat.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-29 — Khung bảo vật K8
+- - design/k8-vat-pham/khung_vat.py: 33 khung (khung.png); chạy python3 khung_vat.py trong thư mục đó.
+- - Đợt 1 bù ngoại hình: vũ khí/trang bị nhắc ≥ 3 lô, 30 thiếu + 44 mô tả mỏng; chưa chạy.
+- - Chưa làm khung: đan dược, linh dược, ngọc giản, lệnh bài, phù, túi, ngọc bội; 15 Vòng/trạc giữ tạm.
+- - web/ và design/k6-nhan-vat/ còn thay đổi chưa commit của phiên khác.
 
 ### ✅ 2026-12-29 — 2026-12-29 — Rà soát nội dung: chốt phiên
 - Đóng phần lớn gap nội dung; Côn Bằng giữ song song x00042 và c00280; G-072 còn 920 nhãn low (hiện '?').

@@ -1,6 +1,7 @@
 # Gaps
 
 ## Đang mở
+- **G-151** 🟠 🔓 (2026-12-29) `i00064` Trấn Ma Tỏa mang tên gọi khác "hộp gỗ", "hộp gỗ nhũ bạch/trắng sữa/trắng như ngọc" → dò theo tên trúng ~90 câu về các hộp gỗ không liên quan. Cần xem lại và gỡ tên gọi chung trước khi bù ngoại hình vật phẩm.
 
 - **G-144** 🟠 🔓 Máy Mac (Anhs-MacBook-Pro) thiếu môi trường: không có `sha256sum`, `google-chrome` (cần shim trong PATH), key SSH là `~/.ssh/thuyengiay_ed25519` (đặt `PNTT_KEY`). DB đã thay bằng bản máy chủ 2026-12-25 + curate hidden; luôn kiểm `data/pntt.db` mới nhất trước khi deploy vì `deploy.sh` chép đè DB khác máy chủ. Đề xuất: thêm shim/tự dò vào `deploy.sh`, `xuat_linh_thu.py`.
 
