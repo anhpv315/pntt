@@ -4,13 +4,16 @@
 project: pntt
 updated: 2026-12-29
 branch: web-wiki
-task: Linh thú đợt 4: sửa theo góp ý user, xuất web
+task: Bù dữ liệu nội dung tồn đọng (B14, ngoại hình linh thú)
 state: DONE
-stopped_at: Linh thú đợt 4 đã sửa theo 4 vòng góp ý, user duyệt, commit và deploy 2026-12-29
+stopped_at: B14 đủ 100%, thêm 70 mục ngoại hình, đóng 6 gaps; DB local đã nạp, chưa deploy
 next: -
 blocker: -
-changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
+changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-29 — Bù dữ liệu nội dung
+- B14 D2 97/97, D4 954/954; ngoại hình sinh vật qua curate.json looks_add; G-124 chờ user chốt; chưa deploy.
 
 ### ✅ 2026-12-29 — Linh thú đợt 4: duyệt và deploy
 - 4 vòng góp ý (67 + 22 + 4 + 1 mục) đã sửa, user duyệt; deploy code (--no-db, DB máy và web giống nhau, 562 mục ẩn). G-147/148/149 đóng.
