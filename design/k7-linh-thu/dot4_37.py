@@ -21,7 +21,7 @@ def khung_xuong():
 
 
 def bay_kl():
-    """1435: bảy khôi lỗi "tất cả đều được luyện chế thành từ kim chúc, mặt ngoài thân thể trải rộng phù văn": phi linh nhân, nửa người nửa yêu, hai linh trùng, "một con giun thật lớn", con giống kiến càng. Gộp bốn dáng: người có cánh, nửa yêu, giun, kiến."""
+    """1435: bảy khôi lỗi "tất cả đều được luyện chế thành từ kim chúc, mặt ngoài thân thể trải rộng phù văn": phi linh nhân, nửa người nửa yêu, hai linh trùng, "một con giun thật lớn", con giống kiến càng. Gộp bốn dáng: người có cánh, nửa yêu, giun, kiến. User 2026-12-29: giun có đủ đầu (mắt, miệng)."""
     b = BAC
     v = b['vien']
     pv = phu_van(-26, -120, .8, v) + phu_van(26, -84, .7, v) + phu_van(-24, -78, .7, v)
@@ -34,8 +34,8 @@ def bay_kl():
     kien = d.T(kien) + d.cham_neon(0, -96, 4)
     gd = [(-30, -100, -84, -100, -86, -52), (-88, -8, -20, -2, 14, -14), (54, -28, 84, -26, 118, -10)]
     giun_d = thuon_d((24, -78), gd, 34, .3)
-    giun = d.bong(100) + p(giun_d, b['sang'], 3.6) + G.cat(ma('gi'), giun_d, ''.join(n_(f'M{x},{y - 26} Q{x + 8},{y} {x},{y + 26}', 3, b['sam']) for x, y in ((4, -80), (-14, -84), (-34, -90), (-20, -8), (0, -8), (22, -14), (42, -22), (62, -24), (82, -22))) + n_('M-108,-72 L-60,-64 M-110,-52 L-60,-50 M-108,-34 L-62,-38', 3, b['sam']), 3.6)
-    giun += e(26, -78, 17, 20, b['vua'], 3.4) + e(28, -78, 8, 10, b['sam'], 0) + d.cham_neon(-6, -84, 3.4) + d.cham_neon(-83, -58, 3.4)
+    giun = d.bong(100) + p(giun_d, b['sang'], 3.6) + G.cat(ma('gi'), giun_d, ''.join(n_(f'M{x},{y - 26} Q{x + 8},{y} {x},{y + 26}', 3, b['sam']) for x, y in ((-14, -84), (-34, -90), (-20, -8), (0, -8), (22, -14), (42, -22), (62, -24), (82, -22))) + n_('M-108,-72 L-60,-64 M-110,-52 L-60,-50 M-108,-34 L-62,-38', 3, b['sam']), 3.6)
+    giun += e(30, -86, 36, 34, b['sang'], 3.6) + d.doi_(e(0, 0, 0, 0, b['sang'], 0)) + e(18, -94, 9, 10, d.NEON, 3) + e(46, -94, 9, 10, d.NEON, 3) + n_('M8,-108 L26,-104 M56,-108 L38,-104', 4.4) + p('M14,-72 Q32,-80 50,-72 Q46,-58 32,-58 Q18,-58 14,-72Z', b['sam'], 3) + p('M18,-72 L22,-63 L27,-73Z M37,-73 L42,-63 L46,-72Z', '#FFFFFF', 1.6) + d.cham_neon(-6, -84, 3.4) + d.cham_neon(-83, -58, 3.4)
     return G.dat(-82, -132, .66, linh) + G.dat(92, -142, .66, ban) + G.dat(-96, 0, .82, giun) + G.dat(98, 0, .56, kien)
 
 
@@ -50,14 +50,14 @@ def mat_ngua():
 
 
 def o_giap_thu():
-    """1480: "một đàn cự ngưu cao ước chừng bảy tám trượng", "cả người mặc hắc lân giáp", trên lưng "có một cái bành to như cái nhà", trong có bóng người Ô La Tộc. Vẽ một con, một bành."""
+    """1480: "một đàn cự ngưu cao ước chừng bảy tám trượng", "cả người mặc hắc lân giáp", trên lưng "có một cái bành to như cái nhà". Vẽ một con, một bành. User 2026-12-29: bành đặt sát trên lưng, không que chống."""
     T_ = ('#4A4E5A', '#2C2F38', '#7E8492')
-    banh = p('M-46,8 L46,8 L42,-54 L-42,-54Z', '#6E4A2E', 3.6) + p('M-24,8 L-24,-38 Q0,-52 24,-38 L24,8Z', '#241C1A', 3.2) + p('M-60,-52 L60,-52 L36,-86 Q0,-98 -36,-86Z', '#3A3230', 3.6) + n_('M-42,-54 L-18,-90 M42,-54 L18,-90 M0,-54 L0,-92', 2.8, '#6E5A48') + p('M-52,8 L52,8 L52,17 L-52,17Z', '#8A6238', 3.2)
+    banh = p('M-46,8 L46,8 L42,-54 L-42,-54Z', '#6E4A2E', 3.6) + p('M-24,8 L-24,-38 Q0,-52 24,-38 L24,8Z', '#241C1A', 3.2) + p('M-60,-52 L60,-52 L36,-86 Q0,-98 -36,-86Z', '#3A3230', 3.6) + n_('M-42,-54 L-18,-90 M42,-54 L18,-90 M0,-54 L0,-92', 2.8, '#6E5A48') + p('M-58,6 C-20,0 20,0 58,6 L54,26 C20,18 -20,18 -54,26Z', '#8E2A2E', 3.4)
     s = G.to(G.doc('01'), {'#F0B72F': T_[0], '#B9822A': T_[1], '#FFE08A': T_[2]})
     s = G.bo(s, 'M-28,-100')
     i = s.index(d.DAU01)
     than = d.vay_than(ma('og'), s[:i], '#7A8192')
-    x = d.T(than + guoc_('#1E2026') + G.dat(112, -176, .98, banh) + G.dat(-4, -150, .82, dau_trau(T_[0], '#8A8F9C', '#E0483A', '#D9CFB6')) + '</g>')
+    x = d.T(than + guoc_('#1E2026') + G.dat(88, -168, .9, banh) + G.dat(-24, -144, .76, dau_trau(T_[0], '#8A8F9C', '#E0483A', '#D9CFB6')) + '</g>')
     return G.dat(-4, 0, 1.12, x)
 
 

@@ -4,11 +4,11 @@
 project: pntt
 updated: 2026-12-29
 branch: web-wiki
-task: Linh thú đợt 4: vẽ 51 lô, audit, xuất web
-state: BLOCKED
-stopped_at: Xong 593 con; user chốt kiểu cánh thú bốn chân, đã áp cho 10 con và xuất web; đã commit và push, chưa deploy
-next: User duyệt tiếp các bảng dot4-4-*.png và chốt G-148, G-149; rồi deploy kèm DB ẩn 562 mục
-blocker: Chờ user duyệt hình và cho phép deploy
+task: Linh thú đợt 4: sửa theo góp ý user, xuất web
+state: DONE
+stopped_at: Linh thú đợt 4 đã sửa theo 4 vòng góp ý, user duyệt, commit và deploy 2026-12-29
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
 <!-- STATUS:END -->
 

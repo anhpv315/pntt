@@ -4,27 +4,23 @@ from thu7 import *
 
 
 def phong_hoa_thu():
-    """1405: cổ thú tinh thông phong hỏa, ngủ ở nơi âm hàn; da "phát ra ánh bạc chói mắt", có "những hoa văn lớn nhỏ". Truyện không tả hình: thú bốn chân tự chọn. Hoa văn cổ trên thân, chân."""
+    """1405: cổ thú tinh thông phong hỏa; da "phát ra ánh bạc chói mắt", có "những hoa văn lớn nhỏ". Thú bốn chân tự chọn.
+    User 2026-12-29: ba hoa văn ở giữa ba chân nhìn thấy, sát móng; hai hoa văn đối xứng ở ngực, hai bên chùm râu."""
     s = soi('#CBD2DC', '#8D97A6', '#F0F3F7', '#F0802A')
-    hv = G.dat(-29, -54, .5, HV.moc_s(), -10) + G.dat(58, -52, .5, HV.moc_s(), 10) + G.dat(86, -112, .66, HV.moc_s(), 80) + G.dat(132, -126, .5, HV.moc_s(), 60)
-    s = tren_minh(s, hv)
+    hv = ''.join(G.dat(x, y, .4, HV.moc_s(), g) for x, y, g in ((-68, -28, 0), (8, -28, 0), (94, -34, 0))) + G.dat(-70, -80, .46, HV.moc_s(), -16) + G.lat(G.dat(8, -80, .46, HV.moc_s(), -16))
     a, b = gio_quanh([(14, -66, 186, 32, -30, 215, 22, -8)])
-    return aura_ngon(ma('ph'), 20, -4, .92, .86) + a + s + b
+    return aura_ngon(ma('ph'), 20, -4, .92, .86) + a + s + b + hv
 
 
 def kinh_khong():
-    """1412: "ngân sắc đầu lâu", trán có "một vệt dài màu xanh, miệng rất rộng, răng nhỏ nhưng lại cực kỳ sắc bén", mắt "hai hố đen sâu thẳm", chỉ có đầu, "đôi tay mọc ra từ hai lỗ tai", tay đầy lông bạc. Lơ lửng trong hư không."""
-    B, DM = '#D3D9E1', '#97A1B0'
-    tay = d.ong('M112,-196 C168,-214 188,-170 176,-122 C172,-100 164,-86 158,-74', 32, B)
-    long_ = n_('M140,-198 l10,-10 M160,-190 l13,-6 M172,-170 l13,0 M176,-148 l13,4 M172,-126 l12,6 M166,-104 l11,7', 3.4, DM) + n_('M150,-176 l8,8 M160,-150 l6,9 M158,-126 l5,9', 3, DM)
-    ban = e(152, -62, 24, 22, B, 3.6) + ''.join(G.dat(152 + x, -48, 1, d.ong('M0,0 L0,20', 11, B) + p('M-5,22 L1,44 L6,22Z', '#5E6776', 2.4), g) for x, g in ((-17, 14), (-1, 2), (14, -10)))
-    DA_ = 'M-122,-186 C-126,-270 -66,-316 0,-316 C66,-316 126,-270 122,-186 C122,-140 106,-104 78,-70 C50,-46 -50,-46 -78,-70 C-106,-104 -122,-140 -122,-186Z'
-    m = d.doi_(p('M18,-190 C24,-232 88,-236 98,-196 C96,-152 34,-146 18,-190Z', '#14151B', 3.6)) + p('M0,-172 L-11,-148 L11,-148Z', '#14151B', 0)
-    m += p('M-7,-306 C-2,-280 -12,-262 -4,-228 L5,-228 C10,-256 3,-280 8,-306Z', '#2FA88E', 3)
-    MI = 'M-92,-128 Q0,-104 92,-128 C84,-84 44,-64 0,-64 C-44,-64 -84,-84 -92,-128Z'
-    rang_ = ''.join(p(f'M{x - 6},-134 L{x},{-103 + abs(x) * -.08:.0f} L{x + 6},-134Z', '#FFFFFF', 2) for x in range(-84, 85, 12)) + ''.join(p(f'M{x - 6},-58 L{x},{-82 - abs(x) * .06:.0f} L{x + 6},-58Z', '#FFFFFF', 2) for x in range(-72, 73, 12))
-    m += p(MI, '#2A1418', 3.8) + G.cat(ma('kk'), MI, rang_, 3.8) + n_('M-108,-226 L-88,-244 M96,-250 L84,-236 L92,-222', 3, DM)
-    return d.doi_(tay + long_ + ban) + p(DA_, B, 3.8) + m
+    """1412: "ngân sắc đầu lâu", trán có "một vệt dài màu xanh, miệng rất rộng, răng nhỏ nhưng lại cực kỳ sắc bén", mắt "hai hố đen sâu thẳm", chỉ có đầu, "đôi tay mọc ra từ hai lỗ tai", tay đầy lông bạc.
+    User 2026-12-29: đầu lâu y như x00668 (không vẽ miệng to đè lên), tay là xương tay như x00668."""
+    B = '#D3D9E1'
+    tay = d.ong('M84,-182 C136,-196 166,-164 168,-124', 11, B) + d.ong('M168,-116 C172,-96 172,-80 170,-64', 10, B) + e(168, -120, 9, 9, B, 3.4)
+    ngon = ''.join(p(f'M{170 + q * 9 - 4},-50 L{170 + q * 15},-14 L{170 + q * 9 + 4},-50Z', B, 2.6) for q in (-1, 0, 1))
+    ban = ngon + e(170, -54, 15, 12, B, 3.4)
+    so = so_nguoi(B, '#FF2A38', '#14151B', '#FFD0C8', p('M-7,-96 C-3,-76 -10,-62 -4,-36 L5,-36 C10,-62 3,-76 8,-96Z', '#2FA88E', 3), k=1.3, y=-188)
+    return d.doi_(tay + ban) + so
 
 
 def kim_chuc():
@@ -52,7 +48,7 @@ def cu_nhan_ba_dau():
     khuc = G.dat(84, -66, 1, d.ong('M0,40 L0,-150', 24, '#E6DFC8') + ''.join(e(x, y, 19, 17, '#E6DFC8', 3.6) for x, y in ((-13, -160), (14, -160), (-12, 44), (12, 44))) + p('M-10,30 L10,30 L10,-148 L-10,-148Z', '#E6DFC8', 0) + n_('M-3,20 L-4,-40 M4,-60 L3,-120', 3, '#A89E80'), 14)
     than_ = khoi(-28, -120, 15) + khoi(-6, -98, 10) + khoi(26, -112, 12) + khoi(-30, -80, 9)
     kho = p('M-54,-80 Q0,-68 54,-80 L60,-42 L40,-50 L24,-34 L2,-48 L-20,-34 L-38,-50 L-60,-42Z', '#4A4038', 3.6)
-    s = d.nguoi(DA, DA, DA, DA, dau(-72, -216, .72, -10, '#F0C23A') + dau(72, -216, .72, 10, '#F0C23A') + dau(0, -220, .9, 0, '#F0C23A'), to_tay=1.5, them=than_ + kho, cam=khuc, nam=14)
+    s = d.nguoi(DA, DA, DA, DA, dau(-56, -196, .72, -12, '#F0C23A') + dau(56, -196, .72, 12, '#F0C23A') + dau(0, -204, .9, 0, '#F0C23A'), to_tay=1.5, them=than_ + kho, cam=khuc, nam=14)
     return s
 
 
@@ -62,7 +58,9 @@ def cu_thi():
     long_ = lambda ds: n_(ds, 3.2, XD)
     m = p('M-34,-12 Q0,-46 34,-12 Q0,20 -34,-12Z', '#F2EDD8', VD) + e(0, -13, 13, 15, '#D8A22A', 0) + e(0, -13, 5, 10, '#17191F', 0) + n_('M-42,-32 Q0,-62 42,-32', 9) + d.rang(48, 56, 30, '#F2EBD8') + n_('M-6,26 Q0,31 6,26', 4) + d.vet_khau(62, 22, .8, 42, '#5E6A54')
     bo = 'M-100,30 L-124,18 L-106,2 L-128,-20 L-106,-32 L-118,-62 L-92,-66 L-90,-98 L-62,-92 L-48,-124 L-22,-104 L0,-132 L22,-104 L48,-124 L62,-92 L90,-98 L92,-66 L118,-62 L106,-32 L128,-20 L106,2 L124,18 L100,30 L112,56 L84,60 L84,88 L56,84 L42,112 L18,98 L0,118 L-18,98 L-42,112 L-56,84 L-84,88 L-84,60 L-112,56Z'
-    dau = G.dat(0, -222, K_, p(bo, X, VD) + p('M-74,8 C-78,-46 -44,-70 0,-70 C44,-70 78,-46 74,8 C72,58 40,86 0,86 C-40,86 -72,58 -74,8Z', DA, VD) + m)
+    # user 2026-12-29: đầu như đầu nhân vật (tóc xõa xanh), một mắt
+    a, b_ = toc_xoa(XD)
+    dau = d.dau_nguoi(DA, m + b_, tai=True, sau=a, y=-222)
     lt = long_('M-34,-138 l-5,12 M-14,-130 l-4,12 M8,-138 l-2,13 M30,-130 l4,12 M-38,-106 l-4,12 M-18,-98 l-3,12 M6,-106 l0,12 M28,-98 l4,12 M-34,-78 l-3,11 M-10,-74 l-2,10 M16,-76 l2,11 M38,-80 l3,11')
     chan = d.doi_(long_('M18,-52 l-2,12 M34,-50 l2,12 M24,-32 l-1,11 M40,-30 l2,10 M72,-118 l8,9 M78,-98 l7,10'))
     return d.nguoi(X, X, X, XD, dau, to_tay=1.45, them=lt, cam=G.dat(84, -66, 1, G.dat(-84, 66, 1, chuy_gai(sat='#7E838E'))) , nam=14).replace('<g transform="translate(0,-222)', chan + '<g transform="translate(0,-222)', 1)

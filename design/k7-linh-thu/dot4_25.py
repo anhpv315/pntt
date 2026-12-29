@@ -53,13 +53,21 @@ def doi_kim_van():
 
 
 def bat_tuc():
-    """1563: Bát túc nguyên thú, chỉ nhắc tên (tám chân). Thú khung 01 thêm bốn chân thành tám, lông xám lam (tự chọn)."""
+    """1563: Bát túc nguyên thú, chỉ nhắc tên (tám chân). Lông xám lam (tự chọn). User 2026-12-29: dựng theo mẫu mau-user/gau_vector.svg (năm chân gần, ba chân xa sẫm màu, bàn chân sau cao dần)."""
     F, X, S = '#6F8AA0', '#46596C', '#D5E0E6'
-    chan = lambda x0, x1, m: d.ong(f'M{x0},-84 C{x0 + (x1 - x0) * .6:.0f},-66 {x1},-44 {x1},-12', 17, m) + p(f'M{x1 - 21},-14 C{x1 - 22},2 {x1 - 16},4 {x1 - 8},4 L{x1 + 10},4 C{x1 + 18},4 {x1 + 23},0 {x1 + 21},-14Z', m) + n_(f'M{x1 - 5},-5 V3 M{x1 + 7},-5 V3', 2.4)
-    sau_ = chan(-44, -92, X) + chan(66, 70, X) + chan(150, 188, X) + chan(0, 0, X)
-    dau = dau_gau(F, S, '#F2C23A', '#46596C')
-    return G.dat(-14, 0, .94, thu((F, X, S), dau, 'btn', k_dau=.98, sau_than=sau_))
 
+    def chan(x, y, mau):
+        d = (f'M{x - 13},-88 L{x - 13},{y - 15} C{x - 21},{y - 9} {x - 20},{y} {x - 9},{y} '
+             f'L{x + 6},{y} C{x + 15},{y} {x + 16},{y - 8} {x + 14},{y - 18} L{x + 14},-88')
+        return p(d, mau) + n_(f'M{x - 8},{y - 1} q-2,-8 2,-11 M{x + 1},{y - 1} q-2,-8 2,-11', 2.4)
+
+    xa = ''.join(chan(x, y, X) for x, y in ((-23, -5), (31, -13), (71, -12)))
+    duoi = p('M126,-142 C148,-162 156,-184 143,-207 C163,-197 168,-166 156,-145 C152,-136 146,-128 139,-122Z', F)
+    than = p('M10,-168 C56,-172 118,-164 130,-146 C143,-128 141,-108 133,-94 C128,-78 108,-76 90,-78 '
+             'L-30,-78 C-62,-90 -66,-140 -40,-160Z', F)
+    gan = ''.join(chan(x, y, F) for x, y in ((-58, 0), (2, 0), (44, -2), (89, -5), (119, -12)))
+    dau = G.dat(-46, -154, .98, dau_gau(F, S, '#F2C23A', '#46596C'))
+    return G.dat(-14, -4, .96, bong_dat(122) + xa + duoi + than + gan + dau)
 
 def bat_tu_dieu():
     """1563: Bất tử điểu, chỉ nhắc linh huyết của nó. Chim phượng lửa đỏ vàng (theo tên), một ngọn lửa mờ phía sau."""

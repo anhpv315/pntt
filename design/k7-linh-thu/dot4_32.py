@@ -53,11 +53,10 @@ def toan_nghe():
 
 
 def la_ma():
-    """569: ma thú trong truyền thuyết, ẩn dưới đáy biển, "có thể thôn phệ nhật nguyệt". Truyện không tả hình: kình ma tím đen miệng khổng lồ (suy đoán)."""
-    m = 'M-138,-128 C-116,-146 -20,-146 4,-128 C4,-84 -28,-58 -67,-58 C-106,-58 -138,-84 -138,-128Z'
-    rang = ''.join(p(f'M{x - 9},-148 L{x},-108 L{x + 9},-148Z', '#EDE6D2', 2.2) for x in range(-122, 0, 19)) + ''.join(p(f'M{x - 9},-50 L{x},-84 L{x + 9},-50Z', '#EDE6D2', 2.2) for x in range(-103, -20, 19))
-    mt = M_('#E83A4A', .95, -66, -176)
-    return G.dat(-14, -18, .94, sang_vien(ca_voi('#4A4260', '#8A7E9C', '#2E283E', ma('lm'), mt + G.cat(ma('lm'), m, p(m, '#180E1C', 0) + rang, 4)), '#1C1826'))
+    """569: ma thú trong truyền thuyết, ẩn dưới đáy biển, "có thể thôn phệ nhật nguyệt". Truyện không tả hình: kình ma tím đen miệng rộng (suy đoán).
+    User 2026-12-29: thân và bụng theo mẫu cá đã sửa, miệng nhỏ lại, nằm cao, không chạm bụng."""
+    import to_cu_kinh as C
+    return bay(C.kinh('#4A4260', '#8A7E9C', '#2E283E', '#E83A4A', vay=False, dy=-58, mieng=C.ham_rang('#180E1C', y=446, w=96)), 24)
 
 
 def thiet_boi():

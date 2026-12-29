@@ -43,7 +43,7 @@ def ma_linh():
 def luc_tuc():
     """1994: "một con Lục Túc Ma Tích" đại hán hứa tặng, chỉ nhắc tên. Cùng họ Bát Túc Ma Tích (đã duyệt, 1986): dùng dáng con đó, còn sáu chân, không yên, vảy nâu (tự chọn)."""
     c = inspect.getsource(dot1.bat_tuc)
-    for cu, moi in (('(-34, 24, 82, 136)', '(-18, 62, 136)'), ('(-84, -14, 48, 108)', '(-76, 8, 104)'), ('dat(20, 14, .92, yen) + ', ''), ("M('#3C4048', '#8B8F98', '#23262C', '#565B66', mat='#E9B93A'", "M('#8A6844', '#DCC49A', '#573E26', '#6A4C2E', mat='#7AE05A'"), ('def bat_tuc', 'def _luc')):
+    for cu, moi in (('(-34, 24, 82, 136)', '(-28, 34, 90)'), ('(-84, -14, 48, 108)', '(-70, -6, 58)'), ('dat(-94, -138, .96, d)', 'dat(-104, -140, .98, d)'), ('dat(20, 14, .92, yen) + ', ''), ("M('#3C4048', '#8B8F98', '#23262C', '#565B66', mat='#E9B93A'", "M('#8A6844', '#DCC49A', '#573E26', '#6A4C2E', mat='#7AE05A'"), ('def bat_tuc', 'def _luc')):
         assert cu in c, cu
         c = c.replace(cu, moi)
     ns = dict(vars(dot1))

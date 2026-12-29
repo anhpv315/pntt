@@ -28,11 +28,10 @@ def bao_ba_mat():
 
 
 def loi_kinh():
-    """475: chỉ nhắc Man Hồ Tử giết một con, lấy Hấp Lôi thạch; 1200: nội đan "lam sắc viên châu". Cá voi (kình) lam sẫm, tia sét nằm trên thân."""
-    m = d.doi_(e(38, 0, 9, 10, '#BFE8FF', 3) + e(38, 1, 4, 6, '#17191F', 0) + e(35, -4, 2.4, 2.8, '#FFFFFF', 0) + n_('M22,-18 L54,-24', 4.6))
-    mieng = n_('M-44,34 Q0,54 44,34', 4)
-    tia = tia_set(((4, -196, .62, 62), (70, -166, .5, 50), (-96, -196, .34, -30), (122, -188, .3, 40)))
-    return G.dat(-14, -36, .9, ca_voi('#3C5C9C', '#D4E2F2', '#27407A', 'lk', G.dat(-66, -150, 1, m + mieng) + tia))
+    """475: chỉ nhắc Man Hồ Tử giết một con, lấy Hấp Lôi thạch; 1200: nội đan "lam sắc viên châu". Kình lam sẫm, tia sét nằm trên thân. User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    tia = ''.join(C.tai(x, y, tia_set(((0, 0, k, g),))) for x, y, k, g in ((290, 340, .5, 0), (530, 380, .62, 40), (690, 400, .52, 50), (890, 280, .34, 30)))
+    return bay(C.kinh('#3C5C9C', '#D4E2F2', '#27407A', '#BFE8FF', vay=False, tren=tia), 24)
 
 
 def yem_nao():

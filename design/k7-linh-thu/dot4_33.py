@@ -42,12 +42,13 @@ def kl_bach_lang():
 def yeu_vat_phong_an():
     """803: cự đại yêu vật cao hơn ba mươi trượng "nằm trong một khối thủy tinh như lửa không nhúc nhích"; "hai đầu bốn tay, trên đầu có một cái sừng, cả người đen nhánh như mực, lân phiến sáng lập lòe", răng nanh lộ ra ngoài."""
     DA, DM = '#3A3C48', '#23252E'
-    dau = lambda x, g, k: G.dat(x, -236, k, dau_quy(DA, '#F25A2A', sung=mot_sung('#8E8896', '#5A5664'), y=0, tai=False), g)
+    dau = lambda x, g, k: G.dat(x, -188, k, dau_quy(DA, '#F25A2A', sung=mot_sung('#8E8896', '#5A5664'), y=0, tai=False), g)
+    # user 2026-12-29: đầu gắn sát thân; bốn tay: đôi trên dang lên từ vai, đôi dưới buông
     vay = n_(''.join(f'M{x - 9},{y} Q{x},{y + 10} {x + 9},{y} ' for i, y in enumerate(range(-150, -60, 14)) for x in range(-45 + (9 if i % 2 else 0), 50, 18)), 2.4, '#7A7E92')
     than_ = 'M-44,-164 C-58,-134 -54,-94 -52,-62 C-30,-54 30,-54 52,-62 C54,-94 58,-134 44,-164Z'
-    tay2 = d.ong('M42,-150 C78,-164 98,-184 104,-210', 20, DA) + ''.join(p(f'M{a - 5},-218 L{a + c},-248 L{a + 6},-218Z', '#C9C5D0', 2.4) for a, c in ((94, -10), (105, 0), (116, 10))) + e(105, -214, 15, 14, DA, 3.6)
+    tay2 = d.ong('M36,-140 C90,-122 124,-142 130,-176', 21, DA) + ''.join(p(f'M{a - 5},-184 L{a + c},-212 L{a + 6},-184Z', '#C9C5D0', 2.4) for a, c in ((120, -8), (131, 0), (142, 8))) + e(131, -180, 15, 14, DA, 3.6)
     than = d.nguoi(DA, DA, DM, DA, '', ao=DA, vuot='#C9C5D0', to_tay=1.15, sau=tay2 + G.lat(tay2), them=G.cat(ma('yv'), than_, vay, 3.6))
-    con = than + dau(-46, -8, .94) + dau(46, 8, .94)
+    con = than + dau(-40, -10, .84) + dau(40, 10, .84)
     khoi_ = 'M-118,-6 L-172,-96 L-150,-262 L-62,-372 L48,-384 L146,-292 L176,-120 L126,-4 L0,14Z'
     sau = p(khoi_, '#F28A3A', 4).replace('/>', ' fill-opacity=".45"/>')
     canh = n_('M-150,-262 L-96,-228 L-118,-6 M-62,-372 L-96,-228 M146,-292 L112,-236 L126,-4 M48,-384 L112,-236', 2.6, '#FFD9A0')

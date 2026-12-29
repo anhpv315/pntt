@@ -5,24 +5,20 @@ from thu6 import *
 
 
 def bich_lan():
-    """388: quái ngư "vảy cá) màu xám", "đầu dài giống rắn", bụng "một đôi lợi trảo thật lớn" (bỏ lỗ máu trên lưng: lúc đó đã chết). Mắt vàng tự chọn."""
+    """388: quái ngư "vảy cá) màu xám", "đầu dài giống rắn", bụng "một đôi lợi trảo thật lớn". User 2026-12-29: dùng mẫu cá voi, thân thuôn dài hơn một chút. Đôi vuốt mọc sau bụng."""
+    import to_cu_kinh as C
     F, B, DM = '#8E979E', '#DDE2E2', '#5E686F'
-    T_ = 'M-204,-196 C-196,-222 -160,-234 -126,-222 C-92,-212 -62,-214 -24,-220 C50,-232 112,-212 164,-172 C120,-120 58,-92 -8,-92 C-62,-94 -92,-126 -112,-158 C-138,-166 -170,-164 -192,-174 C-202,-180 -206,-188 -204,-196Z'
-    duoi = p('M148,-174 C166,-208 184,-236 208,-256 C210,-222 202,-196 190,-172 C200,-154 206,-136 204,-114 C182,-126 162,-146 148,-174Z', DM)
-    lung = p('M-30,-216 C-10,-256 30,-276 78,-272 C70,-250 78,-228 100,-206Z', DM) + n_('M-4,-226 C10,-246 28,-256 46,-260 M34,-226 C44,-240 54,-248 66,-252', 3, F)
-    vay = ''.join(f'M{x - 11},{y} Q{x},{y + 12} {x + 11},{y} ' for i, y in enumerate(range(-206, -110, 14)) for x in range(-90 + (11 if i % 2 else 0), 150, 22))
-    trao = lambda x, k: G.dat(x, -104, k, thuon((0, 0), [(4, 26, -14, 42, -26, 54)], 34, F, 3.4, .6) + ''.join(p(f'M{-34 + q * 13},{48 + abs(q) * 2} C{-44 + q * 16},{66} {-46 + q * 18},{82} {-58 + q * 20},{94} C{-36 + q * 18},{90} {-22 + q * 14},{72} {-20 + q * 13},{52}Z', '#EDE6D2', 3) for q in (-1, 0, 1)) + e(-26, 50, 20, 13, F, 3.4))
-    s = trao(38, .86) + trao(-26, 1) + duoi + lung + p(T_, F) + G.cat('bl4', T_, n_(vay, 2.4, DM) + G.p('M-206,-178 C-160,-160 -120,-168 -96,-142 C-60,-108 60,-104 176,-160 L176,-70 L-206,-70Z', B, 0), 3.6)
-    s += n_('M-200,-188 C-180,-180 -158,-180 -140,-188', 3.6) + e(-150, -206, 10, 11, '#F2C23A', 3.2) + e(-151, -205, 3.4, 8, '#17191F', 0) + n_('M-168,-214 L-138,-222', 5) + e(-194, -200, 2.6, 2.2, '#3A424A', 0)
-    return G.dat(0, -6, .98, s)
+    vay_ = C.tai(0, 0, n_(''.join(f'M{x - 5},{y} Q{x},{y + 6} {x + 5},{y} ' for i, y in enumerate(range(108, 196, 9)) for x in range(196 + (5 if i % 2 else 0), 330, 11)), 1.4, DM))
+    trao = lambda x, k: C.tai(x, 612, thuon((0, 0), [(4, 22, -4, 34, -10, 44)], 36, F, 3.4, .6) + ''.join(p(f'M{-18 + q * 12},{38 + abs(q) * 2} C{-26 + q * 15},{56} {-26 + q * 17},{70} {-36 + q * 19},{84} C{-16 + q * 17},{78} {-4 + q * 14},{62} {-4 + q * 12},{42}Z', '#EDE6D2', 3) for q in (-1, 0, 1)) + e(-10, 42, 20, 12, F, 3.4), k)
+    return G.dat(0, -52, 1, C.kinh(F, B, DM, '#F2C23A', hoa=vay_, tron=True, sau=trao(330, 1), tren=trao(520, .96), kx=1.06, ky=.84))
 
 
 def ma_nao():
-    """502: truyện chỉ cho thấy cặp sừng dài hơn thước, "trong suốt, mũi nhọn hình xoắn ốc", phát lam quang. Thân dê núi xám lam tự chọn; vẽ hai sừng."""
+    """502: truyện chỉ cho thấy cặp sừng dài hơn thước, "trong suốt, mũi nhọn hình xoắn ốc", phát lam quang. Thân dê núi xám lam tự chọn. User 2026-12-29: đầu thấp xuống."""
     F, DM, S = '#8C97A8', '#5E6878', '#E6EBF2'
     sung = ''.join(G.dat(x, -40, 1, G.cat(ma('mn'), 'M-13,2 C-12,-40 -6,-80 0,-112 C6,-80 12,-40 13,2Z', p('M-13,2 C-12,-40 -6,-80 0,-112 C6,-80 12,-40 13,2Z', '#BFE6FA', 0) + n_('M-16,-2 L16,-20 M-16,-22 L14,-40 M-14,-44 L12,-60 M-10,-64 L10,-78 M-8,-82 L8,-94', 4, '#5FB2E6') + n_('M-5,-6 C-4,-40 -2,-64 0,-90', 3, '#FFFFFF'), 3.4), g) for x, g in ((-24, -14), (24, 14)))
     dau = G.bo(dau_de(F, S, '#3E8AD8', nanh=False), 'M14,-54 C22', 'M34,-86')
-    return thu((F, DM, S), dau + G.dat(0, -10, 1, sung), 'mn4', y_dau=-176, guoc='#3A3E48')
+    return thu((F, DM, S), dau + G.dat(0, -10, 1, sung), 'mn4', y_dau=-144, guoc='#3A3E48', bo_nguc=True)
 
 
 def thon_hai():
@@ -42,9 +38,10 @@ def o_long():
 
 
 def ngoa_ho_sa():
-    """522: chỉ có tên, yêu thú cấp sáu. Tên là "ngọa hổ sa": cá mập vằn hổ, mắt vàng (tự chọn)."""
-    van = ''.join(p(f'M{x - 8},-240 C{x - 2},-210 {x + 8},-190 {x + 2},-{150 - k} C{x + 16},-184 {x + 14},-214 {x + 12},-240Z', '#4A3A2C', 0) for x, k in ((-84, 0), (-10, 4), (24, 6), (56, 10), (88, 4), (118, -8)))
-    return G.dat(-10, -30, .96, ca_map('#C99A5A', '#F6EBD2', '#8A5E34', '#F2D23A', van))
+    """522: chỉ có tên, yêu thú cấp sáu. "Ngọa hổ sa": cá vằn hổ, mắt vàng (tự chọn). User 2026-12-29: dùng mẫu cá voi đã sửa; thêm vây lưng, răng, vằn hổ."""
+    import to_cu_kinh as C
+    van = ''.join(f'<path d="M{x - 20},240 C{x - 4},300 {x + 16},350 {x + 2},{h} C{x + 40},370 {x + 38},300 {x + 28},240Z" fill="#4A3A2C"/>' for x, h in ((470, 470), (550, 480), (630, 450), (706, 420), (770, 380))) + ''.join(f'<path d="M{x - 12},244 C{x - 4},270 {x},300 {x},{h} C{x + 14},300 {x + 16},270 {x + 14},244Z" fill="#4A3A2C"/>' for x, h in ((236, 330), (300, 350), (364, 330)))
+    return bay(C.kinh('#C99A5A', '#F6EBD2', '#8A5E34', '#F2D23A', vay=False, sau=C.vay_lung('#8A5E34'), hoa=van, dy=-46, mieng=C.ham_rang(w=58, y=452)), 24)
 
 
 def co_thu_thit():
@@ -79,8 +76,9 @@ def moc_khoi():
 
 
 def bach_lo():
-    """1090, 1094: chỉ có tên và nội đan giải độc. Tên là "bạch lộ" (sương trắng): cá trắng, vây xanh nhạt (tự chọn)."""
-    return G.dat(0, -24, .96, ca25('#F2F6F8', '#FFFFFF', '#A9CBD8', '#6CB4E8'))
+    """1090, 1094: chỉ có tên và nội đan giải độc. "Bạch lộ" (sương trắng): cá trắng, vây xanh nhạt (tự chọn). User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    return bay(C.kinh('#F2F6F8', '#DCEBF2', '#A9CBD8', '#6CB4E8'), 24)
 
 
 def hoa_lang_thu():
@@ -95,15 +93,16 @@ def moc_la():
 
 
 def man_ngu():
-    """1327: man ngư sống trong hồ nước lớn, ngang hóa thần kỳ, thủy hệ thần thông mạnh (DB). Cá khung 25 rêu nâu, nổi trong nước (màu tự chọn)."""
-    return G.dat(0, 22, 1, ca25('#6E7A52', '#DDD8B0', '#46502F', '#F2B83A')) + nuoc(-46)
+    """1327: man ngư sống trong hồ nước lớn, ngang hóa thần kỳ, thủy hệ thần thông mạnh (DB). Rêu nâu, nổi trong nước (màu tự chọn). User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    return C.kinh('#6E7A52', '#DDD8B0', '#46502F', '#F2B83A') + nuoc(-46)
 
 
 def nguoi_muc():
-    """1338: nửa trên "hình dạng nam tử da ngăm đen, song chưởng cầm một kiện cốt xoa, khuôn mặt dữ tợn"; nửa dưới là mực cực lớn, xúc tu thô to."""
+    """1338: nửa trên "hình dạng nam tử da ngăm đen, song chưởng cầm một kiện cốt xoa, khuôn mặt dữ tợn"; nửa dưới là mực cực lớn, xúc tu thô to. User 2026-12-29: nét đầu mảnh lại."""
     DA, F, DM, S = '#8A6248', '#5A4A66', '#3C3048', '#A894B4'
     xoa = n_('M-128,-108 L128,-190', 15) + n_('M-128,-108 L128,-190', 8.5, '#EDE4CC') + G.dat(128, -190, 1, lien_khoi(['M-8,10 L-8,-14 L8,-14 L8,10Z', 'M-30,-16 L30,-16 L30,-4 L-30,-4Z', 'M-32,-6 C-36,-30 -32,-46 -26,-62 C-22,-46 -20,-30 -20,-6Z', 'M-6,-6 C-8,-40 -4,-60 0,-78 C4,-60 8,-40 6,-6Z', 'M32,-6 C36,-30 32,-46 26,-62 C22,-46 20,-30 20,-6Z'], '#EDE4CC', 3.2), 72)
-    dau = dau_k6('Hùng Đại Lực', 0, -262, 62, da=DA, toc='#22202A', rau='#22202A')
+    dau = dau_k6('Hùng Đại Lực', 0, -262, 62, manh=True, da=DA, toc='#3A3644', rau='#3A3644')
     ban = lambda x, y: e(x, y, 13, 13, DA, 3.6) + n_(f'M{x - 7},{y - 5} L{x - 5},{y + 6} M{x + 1},{y - 7} L{x + 3},{y + 5}', 2.6)
     T1 = 'M-46,-214 C-66,-186 -58,-146 -48,-90 L48,-90 C58,-146 66,-186 46,-214Z'
     nguoi_ = p(T1, DA) + n_('M-28,-170 Q-14,-160 -2,-168 M28,-170 Q14,-160 2,-168 M0,-158 L0,-132', 3, '#5E3E2C')
@@ -113,15 +112,16 @@ def nguoi_muc():
 
 
 def ngu_yeu_tu_chi():
-    """1341: dài nửa trượng, vảy vàng, bụng mọc tứ chi, đầu cá mang khuôn mặt nam tử Nhân tộc. Đầu lấy từ nhân vật đã vẽ, da ngả vàng, vây thay tóc hai bên."""
+    """1341: dài nửa trượng, vảy vàng, bụng mọc tứ chi, đầu cá mang khuôn mặt nam tử Nhân tộc. User 2026-12-29: mẫu cá voi đã sửa, hai chân trước đè lên thân, hai chân sau nằm sau thân, đều liền sát thân."""
+    import to_cu_kinh as C
     F, B, DM = '#E2B23A', '#F8EBC0', '#A87A1E'
-    s = ca25(F, B, DM, '#17191F')
-    T = re.search(r'd="(M[^"]*C-128-56-166-96-166-148[^"]*)"', s)[1]
-    s = G.bo(s, 'M20-78C24-46', 'M-146-110C-176', 'M8-134C42-140', 'M24-120C38-114')
-    vay = ''.join(f'M{x - 11},{y} Q{x},{y + 12} {x + 11},{y} ' for i, y in enumerate(range(-230, -130, 14)) for x in range(-20 + (11 if i % 2 else 0), 150, 22))
-    s = G.sau(s, f'<path d="{T}" fill="none"', G.cat(ma('nt'), T, n_(vay, 2.4, DM)))
-    chan = lambda x, k, m: G.dat(x, -84, k, G.p('M-17,-6 C-18,20 -20,40 -20,62 L16,62 C16,40 18,20 19,-6Z', m, 0) + n_('M-17,-4 C-18,20 -20,40 -20,62 M16,62 C16,40 18,20 19,-4', 3.6) + p('M-22,60 C-34,64 -40,74 -36,80 L18,80 C22,72 20,64 16,60Z', m) + n_('M-24,79 L-22,71 M-10,79 L-9,71', 2.6))
-    return bong_dat(120) + chan(-58, .92, DM) + chan(84, .92, DM) + s + chan(-104, 1, F) + chan(40, 1, F) + dau_k6('Bạch Giao', -84, -160, 72, da='#F0CE86', toc=DM, phu=[])
+    vay_ = C.tai(0, 0, n_(''.join(f'M{x - 5},{y} Q{x},{y + 6} {x + 5},{y} ' for i, y in enumerate(range(106, 200, 9)) for x in range(150 + (5 if i % 2 else 0), 330, 11)), 1.4, DM))
+    D_ = 'M-19,-26 C-20,10 -21,30 -21,48 C-34,51 -40,60 -36,68 L19,68 C22,60 21,53 18,48 C18,30 20,6 21,-26'
+    chan = lambda x, y, m: G.dat(x, y, 1, G.p(D_ + 'Z', m, 0) + n_(D_, 3.6) + n_('M-22,67 L-20,59 M-8,67 L-7,59', 2.6))
+    than = G.dat(4, -46, 1, C.kinh(F, B, DM, '', vay=False, hoa=vay_, tron=True, mat_rieng='', mieng=''))
+    xa = chan(-44, -112, DM) + chan(64, -116, DM)
+    gan = chan(-72, -90, F) + chan(28, -90, F)
+    return bong_dat(130) + xa + than + gan + dau_k6('Bạch Giao', -116, -192, 70, manh=True, da='#F0CE86', toc=DM, phu=[])
 
 
 def hac_hoa():
@@ -150,13 +150,9 @@ def minh_ha_ngu():
 
 
 def quai_ngu_sung():
-    """1492: "một con quái ngư một sừng cả người đen thui", mồm đầy răng nanh. Cá khung 25 xám đen, một sừng giữa trán, miệng há đầy răng."""
-    s = ca25('#454A55', '#6E7482', '#2C3038', '#F2503A')
-    s = G.bo(s, 'M-66-228C-50-282', 'M-24-240C-14-264')
-    m = 'M-128,-118 C-112,-130 -48,-130 -32,-118 C-36,-84 -58,-68 -80,-68 C-102,-68 -124,-84 -128,-118Z'
-    rang = ''.join(p(f'M{x - 8},-130 L{x},-103 L{x + 8},-130Z', '#F6F1E2', 2.2) for x in range(-116, -40, 15)) + ''.join(p(f'M{x - 7},-64 L{x},-88 L{x + 7},-64Z', '#F6F1E2', 2.2) for x in range(-104, -52, 15))
-    sung = G.dat(-80, -226, 1, e(0, 0, 15, 7, '#C9C2B2', 3.2) + p('M-13,-1 C-12,-34 -4,-66 6,-92 C8,-62 14,-30 13,-1Z', '#E4DCCA') + n_('M-10,-20 Q0,-15 12,-20 M-7,-42 Q2,-38 11,-42', 2.6, '#9A9280'))
-    return G.dat(0, -20, .96, sang_vien(s, '#7A8194') + G.cat(ma('qn'), m, p(m, '#4A1016', 0) + rang, 3.8) + sung)
+    """1492: "một con quái ngư một sừng cả người đen thui", mồm đầy răng nanh. User 2026-12-29: dùng mẫu cá voi đã sửa (có sẵn một sừng)."""
+    import to_cu_kinh as C
+    return bay(C.kinh('#454A55', '#7E8492', '#2C3038', '#F2503A', sung=('#E4DCCA', '#C9C2B2'), vay=False, dy=-46, mieng=C.ham_rang(w=64, y=450)), 24)
 
 
 DS = [('Bích lân ngư yêu', bich_lan), ('Mã Não thú', ma_nao), ('Thôn Hải Ngư', thon_hai), ('Ô Long', o_long), ('Ngọa Hổ Sa', ngoa_ho_sa), ('cổ thú vô danh ở hồ ốc đảo', co_thu_thit), ('yêu vật hóa đại thụ', yeu_thu_cay), ('Mộc Khôi', moc_khoi), ('Bạch Lộ Ngư Yêu', bach_lo),

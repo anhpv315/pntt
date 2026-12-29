@@ -107,7 +107,8 @@ def nhan_dien_tu_giao():
     s = s[:s.index('<g transform="translate(0,-254)')]
     DA = '#C99A78'
     # user 2026-12-27: đầu lấy từ nhân vật k6 (Hùng Đại Lực: tóc râu rối), tóc tím đen
-    return s + dau_k6('Hùng Đại Lực', 0, -262, 84, da=DA, toc='#2C2230', rau='#2C2230')
+    # user 2026-12-29: đầu mặt theo mẫu hình nhân vật, mặt rõ, nét mảnh
+    return s + dau_k6('Hắc Kiêu Vương', 0, -262, 84, manh=True, da=DA, toc='#3A2A44')
 
 
 def cu_mang_hai_dau():

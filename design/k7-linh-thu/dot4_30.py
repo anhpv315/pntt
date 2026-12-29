@@ -88,18 +88,21 @@ def khoi_loi_dau_ho():
     s = s[:s.index(DAU04)]
     ho = G.to(G.doc('01'), {'#F0B72F': b['sang'], '#B9822A': b['dam'], '#FFE08A': '#D9C68E', '#D3DBE6': d.NEON})
     ho = d.mat_neon(ho)
-    h = G.bo(ho[ho.index(d.DAU01) + len(d.DAU01):ho.rindex('</g></g>')], 'M-11,-232', 'cy="-128"', 'cy="-124"')
+    h = G.bo(ho[ho.index(d.DAU01) + len(d.DAU01):ho.rindex('</g></g>')], 'M-11,-232', 'cy="-128"', 'cy="-124"', 'M34,-222', 'M50,-224')
+    # user 2026-12-29: hai tai dịch sang hai bên; truyện không nói hai sừng nên một sừng vàng nhỏ giữa trán
+    h = d.doi_(G.dat(-16, 10, 1, p('M58,-210 C70,-244 94,-256 112,-254 C118,-232 112,-208 96,-188Z', b['sang']) + p('M72,-214 C80,-232 90,-240 101,-241 C103,-226 100,-214 92,-204Z', b['sam'], 3))) + h
     van = n_('M-16,-212 L16,-212 M-13,-201 L13,-201 M-16,-190 L16,-190 M0,-212 L0,-190', 5, b['sam']) + d.doi_(p('M86,-176 L56,-168 L86,-162Z M88,-150 L62,-146 L84,-138Z', b['sam'], 0) + e(60, -196, 4, 4, b['vien'], 2.2))
-    gac = d.doi_(nen('M26,-222 C34,-258 66,-274 66,-326 M44,-256 C66,-262 90,-268 98,-296 M62,-284 C50,-298 44,-310 42,-328', 12, '#E8B52E') + n_('M30,-230 C38,-256 62,-272 64,-300', 2.6, '#FBE48A'))
-    return G.dat(0, 0, .96, s + G.dat(0, -66 - .9 * 6, .86, gac + h + van) + ('</g>' if s.count('<g') > s.count('</g>') else ''))
+    gac = p('M-14,-222 C-12,-254 -6,-276 0,-292 C6,-276 12,-254 14,-222Z', '#E8B52E') + n_('M-4,-232 C-4,-250 -2,-262 0,-274', 2.6, '#FBE48A')
+    return G.dat(0, 0, .96, s + G.dat(0, -66 - .9 * 6, .86, h + van + gac) + ('</g>' if s.count('<g') > s.count('</g>') else ''))
 
 
 def gau_cho():
     """1558: "hai gã giống như ma thú gấu chó", "cao mấy trượng mà bốn bàn tay to lớn vung lên", đầu ngón phóng trảo mang. Gấu ngựa đen bốn tay, yếm ngực trắng ngà, vuốt dài."""
     F, S = '#45414A', '#C9B79C'
-    vuot = lambda: ''.join(p(f'M{x - 5},2 C{x - 5},14 {x - 1},22 {x + 2},28 C{x + 6},20 {x + 7},10 {x + 6},2Z', '#F2ECDC', 2.6) for x in (-10, 1, 12))
-    tay_tren = d.doi_(d.ong('M46,-152 C84,-160 112,-180 122,-214', 25, F) + G.dat(124, -224, 1.05, G.dat(0, -6, 1, vuot(), 180) + e(0, 0, 18, 17, '#6A6470')))
-    vuot_duoi = d.doi_(G.dat(88, -40, .95, vuot()))
+    # user 2026-12-29: vuốt khớp bàn tay, bốn tay để tự nhiên
+    vuot = lambda: ''.join(p(f'M{x - 5},0 C{x - 5},10 {x - 2},18 {x},24 C{x + 3},18 {x + 5},10 {x + 5},0Z', '#F2ECDC', 2.6) for x in (-10, 0, 10))
+    tay_tren = d.doi_(d.ong('M46,-150 C82,-146 108,-156 114,-190', 25, F) + G.dat(115, -198, 1, G.dat(0, -9, 1, vuot(), 180) + e(0, 0, 18, 17, '#6A6470')))
+    vuot_duoi = d.doi_(G.dat(88, -41, 1, vuot()) + e(88, -50, 17, 17, '#6A6470'))
     nguc = p('M-30,-146 C-22,-122 -8,-114 0,-122 C8,-114 22,-122 30,-146 C20,-132 8,-130 0,-138 C-8,-130 -20,-132 -30,-146Z', '#EADFC4', 3)
     s = dung(F, '#5A5560', dau_gau(F, S, '#E8402E', '#2C2930'), da='#6A6470', k_dau=.94, sau=tay_tren)
     return G.dat(0, 0, 1.0, s + vuot_duoi + G.dat(0, 6, 1, nguc))

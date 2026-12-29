@@ -45,7 +45,7 @@ def tam_nhan():
 
 def hai_dau_am():
     """1622: hai ngân mục ám thú dung hợp "thành cự thú hai đầu", lông ngân sắc, mắt bạc, yêu mục thứ ba phun ngân quang. Hai đầu gắn thẳng vai."""
-    s = soi_nhieu('#B4BCC8', '#737C8C', '#EDF1F5', '#DCE6F2', [(92, -172, .74, 9), (-64, -164, .86, -6)], mat3='#8FB4E8')
+    s = soi_nhieu('#B4BCC8', '#737C8C', '#EDF1F5', '#DCE6F2', [(52, -148, .76, 10), (-36, -148, .86, -7)], mat3='#8FB4E8')
     return G.dat(4, 0, 1, s)
 
 

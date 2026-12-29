@@ -8,10 +8,10 @@ def nhan_dien_giao():
     i = s.index('<g transform="translate(0,-254)')
     DA = '#F3E2D6'
     vay = ''.join(G.e(x, y, 4.4, 3.6, '#C9D2DC', 1.8) for x, y in ((-6, 28), (6, 28), (0, 21), (-58, 40), (-66, 32), (58, 40), (66, 32)))
-    tai = d.doi_(G.p('M88,2 C108,-22 128,-26 144,-20 C134,-8 136,2 146,12 C132,14 128,22 132,34 C114,34 98,30 88,24Z', '#8E9AA8', d.VD))
+    tai = d.doi_(G.p('M70,2 C86,-14 102,-18 116,-14 C108,-4 110,4 118,12 C107,14 104,22 107,32 C93,33 80,30 70,24Z', '#8E9AA8', 2.6))
     sung = G.p('M-12,-88 C-12,-120 -4,-146 4,-164 C12,-140 14,-116 12,-88 Q0,-82 -12,-88Z', '#E9E2CC', d.VD) + G.n_('M-10,-108 Q0,-103 11,-108 M-7,-126 Q2,-122 10,-126', 3.6, '#B5AA88')
     # user 2026-12-27: đầu lấy từ nhân vật k6 (Bạch Giao), tóc bạc; giữ vảy bạc mũi, tai vây và sừng
-    return s[:i] + G.dat(0, -262, 1, tai) + dau_k6('Bạch Giao', 0, -262, 82, da=DA, toc='#A9B4C4') + G.dat(0, -262, 1, vay) + G.dat(0, -291, .58, sung)
+    return s[:i] + G.dat(0, -262, 1, tai) + dau_k6('Bạch Giao', 0, -262, 82, manh=True, da=DA, toc='#A9B4C4') + G.dat(0, -262, 1, vay) + G.dat(0, -291, .58, sung)
 
 
 def tan_nhan_linh_thu():
@@ -79,20 +79,20 @@ def ngoc_thu():
 
 
 def cuu_muc_kinh():
-    """1626: Cửu Mục Thánh Kình của Hải Vương Tộc (chỉ có tên): kình chín mắt. Cá voi xanh thẫm, chín mắt nằm gọn trong mặt nhỏ dần lên trên; lơ lửng như đang bơi."""
-    mt = lambda x, y, r: e(x, y, r, r * 1.08, '#F2D24A', 3) + e(x, y + 1, r * .42, r * .62, '#17191F', 0) + e(x - r * .3, y - r * .4, r * .24, r * .28, '#FFFFFF', 0)
-    mat_ = mt(-116, -132, 15) + mt(-30, -132, 15) + mt(-100, -166, 11) + mt(-46, -166, 11) + mt(-73, -172, 11) + mt(-90, -192, 8.5) + mt(-56, -192, 8.5) + mt(-73, -200, 7.5) + mt(-73, -142, 9)
-    mieng = n_('M-104,-98 Q-73,-84 -42,-98', 4)
-    van = n_('M10,-196 C30,-198 50,-194 66,-186 M24,-180 C42,-181 58,-177 72,-170 M96,-186 C108,-192 118,-200 124,-210', 3, '#5E93B8')
-    return G.dat(-14, -34, .92, ca_voi('#2F5E86', '#DCE9F0', '#1F4262', 'cmk', van + mat_ + mieng))
+    """1626: Cửu Mục Thánh Kình của Hải Vương Tộc (chỉ có tên): kình chín mắt. Cá voi mẫu xanh thẫm (user 2026-12-29), chín mắt nằm gọn trong mặt nhỏ dần lên trên; lơ lửng như đang bơi."""
+    import to_cu_kinh as C
+    mt = lambda x, y, r: C.tai(x, y, e(0, 0, r, r * 1.08, '#F2D24A', 3) + e(0, 1, r * .42, r * .62, '#17191F', 0) + e(-r * .3, -r * .4, r * .24, r * .28, '#FFFFFF', 0))
+    m = ''.join(mt(290 + k * a, y, r) for k in (-1, 1) for a, y, r in ((108, 452, 15), (74, 376, 11), (42, 312, 8))) + mt(290, 446, 10) + mt(290, 390, 9) + mt(290, 340, 7.5)
+    return bay(C.kinh('#2F5E86', '#DCE9F0', '#1F4262', '', vay=False, mat_rieng=m), 24)
 
 
 def ran_moi_sau_chan():
-    """1659: "một con quái thú giống như rắn mối toàn thân vàng sẫm ... có sáu chân, trên lưng có hai đôi cánh thịt thật lớn". Thân rắn mối mập, ba chân gần ba chân xa, bốn cánh màng."""
+    """1659: "một con quái thú giống như rắn mối toàn thân vàng sẫm ... có sáu chân, trên lưng có hai đôi cánh thịt thật lớn". Thân rắn mối mập, ba chân gần ba chân xa, bốn cánh màng.
+    User 2026-12-29: hai đôi cánh sát nhau, gốc nằm trong thân, đôi trước đè đôi sau; cánh phía xa sẫm hơn để không lẫn."""
     F, DM = '#C8962E', '#8E6618'
-    c = canh_thit('#D8A07A', '#A8704E')
-    xa = canh_o(c, 34, -120, .88, goc=-6) + canh_o(c, -14, -124, .98, goc=-20)
-    gan = canh_o(c, 74, -104, .84, goc=22) + canh_o(c, 26, -108, 1.0, goc=0)
+    c, cx = canh_thit('#D8A07A', '#A8704E'), canh_thit('#B47E5C', '#8A563A')
+    xa = canh_o(cx, 46, -112, .74, goc=-8) + canh_o(cx, -14, -108, .84, goc=-20)
+    gan = canh_o(c, 42, -92, .72, goc=28) + canh_o(c, -8, -96, .96, goc=2)
     dau = dau_ran(F, '#F4E2A8', DM, '#5AB83A').replace('#C8414B', '#D8606A')
     return ran_chan('rm6', F, '#F4E2A8', DM, '#5AB83A', DM, chan_x=(-56, 18, 92), chan_xa=(-28, 48, 122), xa=xa, gan=gan, dau=dau)
 

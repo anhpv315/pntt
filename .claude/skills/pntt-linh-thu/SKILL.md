@@ -297,3 +297,11 @@ Chụp riêng từng con gấp đôi: `python3 -B dot2.py soi <scratchpad>/soi <
 ## Giới hạn hiện tại
 - Khung dáng người (quỷ thi, khôi lỗi người, cự nhân): dùng `nguoi()`, `dau_nguoi()` trong `dot2.py`, mặt theo khung nhân vật k6; user đã duyệt cả lô 2-5 vẽ bằng khung này (2026-12-25).
 - `tools/xuat_linh_thu.py` chạy bằng `.venv/bin/python` (đã có Pillow). Chạy xong xem `git status`: hình ngoài phạm vi bị đổi theo thì trả lại bản cũ, hỏi user trước (Mặc Giao, Chân Long, Thiên Long đang như vậy).
+
+### Góp ý duyệt cả đợt 4 (user 2026-12-29)
+- Cá voi, cá lớn, cá mập: dùng mẫu cự kình nét user vẽ, `to_cu_kinh.kinh()` (đặt chi tiết bằng `tai()`, `vay_lung()`, `ham_rang()`), không dùng `ca_voi`/`ca25`.
+- Mọi loài ong: dùng mẫu đàn ong đỏ khung 20, `bo4.ong_mau()`, đổi màu và thêm chi tiết; không dùng ong nhìn nghiêng `ong_ben`.
+- Đầu nhân vật gắn lên thú, trùng: `dau_k6(..., manh=True)` để nét co theo đầu, không đậm hơn thân.
+- Nhiều đầu: kéo sát nhau, lún xuống thân; đầu, chân, tay không được hở khỏi thân.
+- Bóng đất nằm ngoài viền sáng web (`ruot()` trong `tools/xuat_linh_thu.py` tự tách).
+- Duyệt cả đợt: `duyet_html.py` -> `duyet-dot4.html`; không góp ý = đã duyệt; góp ý ghi `duyet-gop-y.json`.

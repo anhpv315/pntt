@@ -10,8 +10,8 @@ def quy_toc_do():
 
 def ngan_lang():
     """976-977: song thủ ngân lang vượt trăm trượng, "bộ lông ngân quang lấp lánh"; một đầu bạc ngủ say, một "Lang thủ màu đen" mắt tử mang; trên người vô số xiềng xích đen."""
-    s = soi_nhieu('#C6CFDA', '#8A94A4', '#F2F5F9', '#B06AF0', [(76, -176, .8, 8), (-44, -168, .86, -5)])
-    i = s.index('<g transform="translate(76,-176)'); j = s.index('<g transform="translate(-44,-168)')
+    s = soi_nhieu('#C6CFDA', '#8A94A4', '#F2F5F9', '#B06AF0', [(46, -156, .8, 11), (-30, -154, .86, -7)])
+    i = s.index('<g transform="translate(46,-156)'); j = s.index('<g transform="translate(-30,-154)')
     den = s[i:j].replace('#C6CFDA', '#3A3D48').replace('#8A94A4', '#24262E').replace('#F2F5F9', '#6A6F7E')
     k, sau_ = j, 0      # hết nhóm đầu bạc
     while True:
@@ -77,7 +77,7 @@ def ma_bon_mat():
     gai = ''.join(G.dat(0, -128, 1, p(f'M-9,0 L0,-{h} L9,0Z', '#7E1418', 3), a) for a, h in ((-112, 84), (-94, 100), (-76, 108), (-58, 116), (58, 116), (76, 108), (94, 100), (112, 84)))
     D_ = 'M-104,-74 C-60,-104 60,-104 104,-74 C96,-20 40,64 0,92 C-40,64 -96,-20 -104,-74Z'
     m = p(D_, DA, VD) + d.doi_(p('M14,-14 C24,-38 54,-44 68,-32 C62,-8 34,2 14,-14Z', '#3FD8A8', 4) + e(41, -22, 4.6, 9, '#17191F', 0) + p('M20,-52 C28,-68 52,-74 64,-64 C58,-48 36,-42 20,-52Z', '#3FD8A8', 3.6) + e(43, -58, 3.6, 6.4, '#17191F', 0)) + d.rang(26, 26, 30, '#F4EEDC', n=5)
-    return d.nguoi(BC, BC, BC, '#8E98A6', G.dat(0, -222, K_ * 1.06, m), ao=DA, vuot='#6E7886', to_tay=1.15, sau=gai)
+    return d.nguoi(BC, BC, BC, '#8E98A6', G.dat(0, -196, K_ * 1.06, m), ao=DA, vuot='#6E7886', to_tay=1.15, sau=gai)
 
 
 DS = [('ác quỷ tóc đỏ', quy_toc_do), ('Ngân Nguyệt lang yêu', ngan_lang), ('ác quỷ trong Âm La Phiên', quy_am_la), ('nhân hình khôi lỗi', nhan_hinh_kl), ('Âm Sát huyết thi', huyet_thi), ('Quỷ Cưu', quy_cuu), ('Song giác ma vật', ma_sung_de), ('ma vật bốn mắt', ma_bon_mat)]

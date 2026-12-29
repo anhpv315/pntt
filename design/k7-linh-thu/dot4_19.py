@@ -1,6 +1,7 @@
 """Lô 4-19 linh thú đợt 4 (trùng Ma giới, Huyễn Khiếu sa mạc, Hấp Ma Nghĩ, Minh Trùng). Số trong docstring là read_order chương gốc; "tự chọn" là chi tiết truyện không tả. Phiếu thô: phieu4/4-19.md."""
 import dot_bu
 from bo4 import *
+from thu4 import bong_dat
 
 
 def _bo18(F, SANG, DM, mat, mom='#4A1A20'):
@@ -31,8 +32,11 @@ def _nghi(ma, F='#7A48B8', S='#B48AE0', DM='#43246E', mat='#F6D83A'):
 
 
 def hap_ma_nghi():
-    """1970: Hấp Ma Nghĩ, ma trùng màu tím hình dáng như chiếc đũa, thành đàn. Ba con kiến que so le."""
-    return BONG_DAT(150, 14) + G.dat(60, -300, .62, _nghi('a'), -4) + G.dat(-44, -196, .78, _nghi('b'), 0) + G.dat(10, -64, 1.02, _nghi('c'))
+    """1970: Hấp Ma Nghĩ, ma trùng màu tím hình dáng như chiếc đũa, thành đàn. User 2026-12-29: khung kiến, ống hút thay càng và miệng, bụng thuôn dài, cánh dài kiểu chuồn chuồn."""
+    def con():
+        voi = p('M-7,-178 L7,-178 L3,-124 L0,-112 L-3,-124Z', '#43246E', 3) + n_('M0,-172 L0,-128', 2, '#C6A0EC')
+        return _trung_hut('#7A48B8', '#43246E', '#C6A0EC', '#F6D83A', '#8E5CCB', voi)
+    return bong_dat(130) + G.dat(-112, -140, .5, con(), -10) + G.dat(112, -140, .5, con(), 10) + G.dat(0, -52, .92, con())
 
 
 def cu_nghi():
@@ -44,15 +48,18 @@ def cu_nghi():
 
 
 def muoi_mau():
-    """1974: muỗi hút máu lớn gấp trăm lần muỗi thường. Màu xám nâu tự chọn, bụng căng máu đỏ."""
-    return BONG_DAT(140) + G.dat(0, -148, 1.22, muoi('mm', '#7A6A66', '#3E3432', '#E6E4E0', '#E8342A', bung_no='#C8202A'))
+    """1974: muỗi hút máu lớn gấp trăm lần muỗi thường. User 2026-12-29: tạo hình như Hấp Ma Nghĩ (khung kiến, ống hút, bụng dài, cánh dài), bụng căng máu đỏ, ống hút dài hơn."""
+    voi = p('M-7,-178 L7,-178 L2.6,-96 L0,-82 L-2.6,-96Z', '#4A3E3C', 3) + p('M0,-64 C6,-72 6,-78 0,-88 C-6,-78 -6,-72 0,-64Z', '#C8202A', 2.4)
+    return bong_dat(100) + G.dat(0, -56, 1.04, _trung_hut('#7A6A66', '#4A3E3C', '#B8A8A4', '#E8342A', '#C8202A', voi))
 
 
 def lac_hon():
-    """1987: Lạc Hồn Phong, chỉ nhắc tên trong Tam Thiên Ma Hại ở Huyễn Khiếu sa mạc. Vẽ ong theo mục DB: ong xám tím, mắt trắng đục, khói hồn quanh thân (theo tên "lạc hồn")."""
-    s = ong_ben('lh', '#8E84B4', '#3E3660', '#E4E0F4', '#E8F6FF', GAN='#A89CD0', kim='#3E3660', kim_dai=36)
+    """1987: Lạc Hồn Phong, chỉ nhắc tên trong Tam Thiên Ma Hại. User 2026-12-29: mẫu ong đã duyệt, xám tím, mắt trắng đục, xoáy trên trán và bụng, khói hồn quanh thân (theo tên "lạc hồn")."""
+    xoay = n_('M2,-88 C-12,-92 -16,-74 -2,-72 C10,-72 12,-86 2,-88 C-20,-96 -30,-66 -6,-60', 3.2, '#E4DCFA')
+    s = ong_mau('#8E84B4', '#3E3660', '#E4E0F4', '#E8F6FF', GAN='#A89CD0', LONG='#C8BCEC', kim='#3E3660', tren=xoay)
     khoi = ''.join(e(x, y, r, r * .7, '#B8A8E8', 0) for x, y, r in ((-110, -90, 70), (100, -90, 80), (0, -60, 90), (-60, -250, 60), (110, -230, 60)))
-    return nhoe('lhk', khoi, .5, 18) + G.dat(-6, -176, 1.14, s)
+    hon = ''.join(nhoe(f'lh{i}', p('M0,-16 C14,-16 18,0 12,10 C8,18 14,28 24,32 C6,34 -6,26 -8,16 C-18,8 -16,-16 0,-16Z', '#F4F0FF', 0), .85, 1.5) .join((f'<g transform="translate({x},{y})">', '</g>')) for i, (x, y) in enumerate(((-134, -130), (136, -196), (126, -60))))
+    return nhoe('lhk', khoi, .5, 18) + hon + G.dat(0, -40, 1.0, s)
 
 
 def huyet_la():
@@ -87,13 +94,28 @@ def huyet_co():
 
 
 def hai_dau_minh():
-    """2142: quái trùng gần một trượng, thuộc Minh Trùng xám, hai đầu, hai cánh. Theo dáng Minh Trùng đã duyệt, bỏ đôi cánh dưới, hai đầu gắn thẳng vào thân."""
+    """2142: quái trùng gần một trượng, thuộc Minh Trùng xám, hai đầu, hai cánh. Theo dáng Minh Trùng đã duyệt, bỏ đôi cánh dưới, hai đầu gắn thẳng vào thân; user 2026-12-29: bốn tai giống hệt nhau và đều lộ."""
     s = D1.minh_trung()
     s = re.sub(r'<g transform="translate\(40,-170\) rotate\(-22\)">.*?</g>', '', s)
     i = [m.start() for m in re.finditer(r'<g transform="translate\(0(?:\.0)?,-214', s)][-1]
-    dau = s[i:]
-    dau = re.sub(r'^<g transform="[^"]*">', '<g>', dau)
-    return s[:i] + G.dat(58, -228, .68, dau, 12) + G.dat(-50, -216, .72, dau, -10)
+    dau = re.sub(r'^<g transform="[^"]*">', '<g>', s[i:])
+    dau = re.sub(r'<path d="M34-44C38-66[^>]*/>', '', dau)
+    tai = p('M-13,6 C-14,-18 -6,-38 6,-50 C12,-32 16,-12 13,6Z', '#54565E', 3.6)
+    cac = ''.join(G.dat(x + k * 26, -250, 1, tai, k * 30) for x in (-54, 54) for k in (-1, 1))
+    return s[:i] + cac + ''.join(G.dat(x, -224, .68, dau, g) for x, g in ((54, 8), (-54, -8)))
+
+
+def _trung_hut(F, DM, S, mat, bung, voi, rau=''):
+    """Khung kiến (19) biến thành trùng hút: bỏ càng ngàm và miệng, ống hút mọc từ chỗ miệng, bụng thuôn dài, bốn cánh dài kiểu chuồn chuồn (user 2026-12-29)."""
+    s = G.to(G.doc('19'), {'#C65D33': F, '#7D321B': DM, '#F3CB97': S, '#F0A92B': mat})
+    s = G.bo(bo_bong(s), 'M8,26 C34,20', 'M-9,12 Q0,19.2')
+    s = G.bo(s, 'M0,-120 C30,-120', 'M0,-108 C18,-108', 'M-26,-78', 'M-26,-54')
+    B_ = 'M0,-124 C30,-122 42,-96 36,-62 C30,-26 14,10 0,44 C-14,10 -30,-26 -36,-62 C-42,-96 -30,-122 0,-124Z'
+    than = p(B_, bung) + G.cat('th-' + bung[1:], B_, ''.join(n_(f'M-50,{y} Q0,{y + 14} 50,{y}', 6, DM) for y in (-92, -68, -44, -20, 2)), 3.8)
+    canh = canh_ve(16, -138, 1.34, -20, '#F2F0FA', '#9A90B8') + canh_ve(16, -120, 1.2, 14, '#F2F0FA', '#9A90B8')
+    i = s.index('<ellipse cx="0" cy="-128"')
+    s = s[:i] + canh + than + s[i:]
+    return d.T(s) + rau + voi
 
 
 DS = [('Hắc Cốt Ma Trùng', hac_cot), ('Hấp Ma Nghĩ', hap_ma_nghi), ('Cự Nghĩ biến dị', cu_nghi), ('muỗi hút máu', muoi_mau), ('Lạc Hồn Phong', lac_hon), ('Huyết La Phong', huyet_la),

@@ -20,13 +20,14 @@ def minh_cao_cap():
 
 
 def _nhan_dien(giap=None, con='#6E5236', con_dam='#4A3522', toc=None):
-    """Nhân Diện Trùng: dáng minh_trung_mat_nguoi đã duyệt, mỗi càng trước cầm một côn."""
+    """Nhân Diện Trùng: dáng minh_trung_mat_nguoi đã duyệt; user 2026-12-29: nét đầu mảnh, hai bàn tay nắm ống côn."""
     s = minh_trung_mat_nguoi()
     if toc:
         s = s.replace('#5E9E48', toc)
-    cang = 'M104-200C96-240 120-276 164-288C146-264 140-246 142-230C146-212 136-196 122-192C112-190 106-194 104-200Z'
+    s = re.sub(r'<path[^>]*d="M104-200C96-240[^>]*/>', '', s)
     gay = p('M-9,96 C-12,96 -14,90 -13,84 L-19,-112 C-19,-126 19,-126 19,-112 L13,84 C14,90 12,96 9,96Z', con, 3.6) + n_('M-18,-92 Q0,-84 18,-92 M-17,-74 Q0,-66 17,-74 M-13,70 Q0,76 13,70', 3.4, con_dam) + n_('M-8,-104 L-5,40', 3, '#FFFFFF').replace('/>', ' opacity=".28"/>')
-    s = s + d.doi_(G.dat(124, -214, 1, gay, 14) + p(cang, '#434A5A'))
+    ban = p('M-22,-14 C-22,-26 18,-26 22,-14 C28,4 22,22 4,24 C-16,24 -26,6 -22,-14Z', '#CDB08E', 3.6) + n_('M-20,-6 Q-2,0 14,-6 M-20,6 Q-4,12 12,6 M8,-20 C24,-16 26,-2 16,4', 3)
+    s = s + d.doi_(G.dat(124, -214, 1, gay, 14) + G.dat(119, -196, 1, ban, 14))
     return _doi_mau(s, giap) if giap else s
 
 
@@ -41,9 +42,9 @@ def nhan_dien_dau_dan():
 
 
 def trung_mat_nguoi():
-    """2159: hai con trùng mặt người đen thui. Hai con so le."""
-    den = {'#434A5A': '#1F2028', '#565E70': '#282A33', '#616A7D': '#2F313C', '#6C7486': '#363946', '#78819A': '#3F4250', '#AEB7C8': '#7E8598', '#CDB08E': '#6E6058'}
-    con = lambda: _doi_mau(minh_trung_mat_nguoi(), den)
+    """2159: hai con trùng mặt người đen thui. Hai con so le; user 2026-12-29: bàn tay cầm ống côn."""
+    den = {'#434A5A': '#1F2028', '#565E70': '#282A33', '#616A7D': '#2F313C', '#6C7486': '#363946', '#78819A': '#3F4250', '#AEB7C8': '#7E8598'}
+    con = lambda: _nhan_dien(den, con='#25262E', con_dam='#6A7080')
     return G.dat(-84, -150, .66, bo_bong(con())) + G.dat(56, 0, .78, con())
 
 
@@ -88,11 +89,12 @@ def hai_cot_mau():
 
 
 def ong_mat_van():
-    """2191: ong Mật Vân, loài ong nhỏ rất độc sinh từ màn sương độc lục nhạt. Đàn ong nhỏ sọc lục đen (màu hệ độc, tự chọn) hiện ra trong sương lục."""
-    con = lambda x, y, k, r=0: trung_nho('#A8D04A', '#26331C', '#EEF8DC', '#F2E24A', x, y, k, r)
+    """2191: ong Mật Vân, loài ong nhỏ rất độc sinh từ màn sương độc lục nhạt. User 2026-12-29: mẫu ong đã duyệt, sọc lục đen (màu hệ độc, tự chọn), đốm độc; đàn nhỏ trong sương lục."""
+    dom = ''.join(e(x, y, 4.4, 4.4, '#5A8A20', 0) for x, y in ((-18, -112), (20, -108), (0, -40)))
+    con = lambda k, x, y, r=0, mo=dom: G.dat(x, y, k, ong_mau('#A8D04A', '#26331C', '#EEF8DC', '#F2E24A', GAN='#8AB06A', LONG='#F0FAD0', kim='#4A7A1E', tren=mo), r)
     suong = ''.join(e(x, y, r, r * .72, '#A6DC8A', 0) for x, y, r in ((-110, -90, 80), (0, -60, 100), (112, -100, 80), (-90, -230, 80), (80, -250, 84), (0, -170, 100)))
-    ds = ((-146, -300, .36, -14), (-52, -330, .32, 8), (60, -326, .36, -8), (150, -286, .32, 14), (-158, -196, .34, 10), (160, -178, .36, -10), (-120, -84, .4, -12), (124, -76, .4, 12), (0, -44, .36, 0))
-    return nhoe('omv', suong, .66, 18) + ''.join(con(*q) for q in ds) + con(-62, -226, .78, -10) + con(76, -218, .7, 10) + con(4, -132, 1.0)
+    nho = ''.join(con(*q) for q in ((.24, -142, -236, -14), (.22, -46, -290, 8), (.22, 62, -286, -8), (.24, 146, -228, 14), (.24, -130, -66, -12), (.24, 132, -62, 12)))
+    return nhoe('omv', suong, .66, 18) + nho + con(.82, 0, -38)
 
 
 def bo_tot_ong():

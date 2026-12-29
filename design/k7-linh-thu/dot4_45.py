@@ -22,10 +22,11 @@ def muc_dau_nguoi():
 
 
 def kinh_sau_mat():
-    """1615: trên trán "có sáu con mắt màu vàng" (đoạn sau ghi chín; giữ theo câu tả đầu). Kình xám xanh, nổi trên mặt hồ."""
-    mt = lambda x, y, r: e(x, y, r, r * 1.05, '#F2CC3A', 3) + e(x, y + 1, r * .36, r * .66, '#17191F', 0) + e(x - r * .3, y - r * .4, r * .24, r * .28, '#FFFFFF', 0)
-    m = ''.join(mt(-66 + k * a, y, r) for k in (-1, 1) for a, y, r in ((44, -142, 14), (32, -174, 11), (17, -200, 9))) + n_('M-100,-104 Q-66,-90 -32,-104', 4)
-    return G.dat(-14, -2, .92, ca_voi('#4E6472', '#D6DFE2', '#354854', ma('km'), m)) + nuoc(-54)
+    """1615: trên trán "có sáu con mắt màu vàng" (đoạn sau ghi chín; giữ theo câu tả đầu). Kình xám xanh, nổi trên mặt hồ. User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    mt = lambda x, y, r: C.tai(x, y, e(0, 0, r, r * 1.05, '#F2CC3A', 3) + e(0, 1, r * .36, r * .66, '#17191F', 0) + e(-r * .3, -r * .4, r * .24, r * .28, '#FFFFFF', 0))
+    m = ''.join(mt(290 + k * a, y, r) for k in (-1, 1) for a, y, r in ((108, 448, 15), (78, 368, 11.5), (44, 306, 9)))
+    return C.kinh('#5C7482', '#D6DFE2', '#354854', '', vay=False, mat_rieng=m) + nuoc(-46)
 
 
 def quy_thu():
@@ -42,11 +43,11 @@ def quy_thu():
 
 
 def ngua_ca():
-    """1627: "hình thể giống như ngựa nhưng không phải là ngựa, giống cá mà không phải là cá", to như núi nhỏ, từng cột nước phun ra từ mình, nổi trên mặt hồ. Đầu ngựa, mình cá có vây (suy từ câu tả)."""
+    """1627: "hình thể giống như ngựa nhưng không phải là ngựa, giống cá mà không phải là cá", to như núi nhỏ, từng cột nước phun ra từ mình, nổi trên mặt hồ. User 2026-12-29: mình dùng mẫu cá voi đã sửa, đầu ngựa to hơn."""
+    import to_cu_kinh as C
     F, B, DM = '#5E90A6', '#DDEBEE', '#3C667A'
-    cot = nhoe(ma('cn'), G.p('M28,-208 C24,-260 18,-300 -10,-330 C10,-340 24,-330 38,-312 C50,-334 70,-342 88,-330 C62,-306 56,-262 52,-208Z', '#BFE4F4', 0), .95, 2.5) + n_('M36,-216 C34,-262 30,-296 12,-318 M44,-216 C46,-262 52,-296 72,-320', 3.4, '#FFFFFF')
-    s = cot + ca_voi(F, B, DM, ma('nc'), '')
-    return G.dat(-16, 0, .9, s + G.dat(-74, -176, 1.0, dau_ngua(F, B, DM, '#F2C23A'))) + nuoc(-54)
+    cot = nhoe(ma('cn'), G.p('M38,-186 C34,-240 28,-280 0,-310 C0,-320 34,-310 48,-292 C60,-314 80,-322 98,-310 C72,-286 66,-242 62,-186Z', '#BFE4F4', 0), .95, 2.5) + n_('M46,-190 C44,-242 40,-276 22,-298 M54,-190 C56,-242 62,-276 82,-300', 3.4, '#FFFFFF')
+    return cot + C.kinh(F, B, DM, '', mat_rieng='', mieng='') + G.dat(-96, -160, 1.22, dau_ngua(F, B, DM, '#F2C23A')) + nuoc(-46)
 
 
 def sen_truy_tung():
@@ -57,14 +58,11 @@ def sen_truy_tung():
 
 
 def ngu_yeu_ho():
-    """1791: "vô số ngư yêu thân hình cực lớn" bơi trong hồ xanh biếc. Cá vảy lam lục có râu (màu, vảy tự chọn)."""
-    F, B, DM = '#2F9A94', '#E2F2E4', '#1C6A6C'
-    s = ca25(F, B, DM, '#F2D24A')
-    T = re.search(r'd="(M[^"]*C-128-56-166-96-166-148[^"]*)"', s)[1]
-    vay = ''.join(f'M{x - 11},{y} Q{x},{y + 12} {x + 11},{y} ' for i, y in enumerate(range(-230, -136, 14)) for x in range(8 + (11 if i % 2 else 0), 150, 22))
-    s = G.bo(G.sau(s, f'<path d="{T}" fill="none"', G.cat(ma('ny'), T, n_(vay, 2.4, DM))))
-    rau = ''.join(dai_thon(bez((-80 + k * 30, -108), (-80 + k * 52, -98, -80 + k * 62, -84, -80 + k * 58, -64)), 8, F, '#22262C', 2.6) for k in (-1, 1))
-    return G.dat(0, -10, 1.04, s + rau)
+    """1791: "vô số ngư yêu thân hình cực lớn" bơi trong hồ xanh biếc. Cá vảy lam lục có râu (màu, vảy tự chọn). User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    F, DM = '#2F9A94', '#1C6A6C'
+    rau = ''.join(C.tai(290 + k * 60, 512, dai_thon(bez((0, 0), (k * 22, 8, k * 34, 24, k * 28, 50)), 8, '#7FD0C4', '#22262C', 2.6)) for k in (-1, 1))
+    return bay(C.kinh(F, '#E2F2E4', DM, '#F2D24A', tren=rau), 24)
 
 
 def loi_nguu():
@@ -76,11 +74,10 @@ def loi_nguu():
 
 
 def ma_ca_map():
-    """1945: đội Ma tộc "cưỡi ma thú có cánh giống như cá mập", bay lững lờ mà cực nhanh. Cánh màng, thân tím xám (màu tự chọn)."""
+    """1945: đội Ma tộc "cưỡi ma thú có cánh giống như cá mập", bay lững lờ mà cực nhanh. Cánh màng, thân tím xám (màu tự chọn). User 2026-12-29: cánh lùi lên gần đầu."""
     F, B, DM = '#5E566E', '#CFC8D6', '#3E374C'
     cv = canh_thit('#8A6E9C', '#3E374C')
-    s = ca_map(F, B, DM, '#F2503A', sau=G.dat(-70, -86, .8, cv, -22))
-    s = G.bo(s, 'M-6,-222') + G.dat(-12, -72, .96, cv, 0)
+    s = G.bo(ca_map(F, B, DM, '#F2503A', sau=canh_o(cv, -62, -196, .8, goc=-26)), 'M-6,-222') + canh_o(cv, -40, -186, .96, goc=-6)
     return G.dat(-10, -4, .94, s)
 
 
@@ -96,14 +93,13 @@ def lam_mang():
 
 
 def keo_thuyen():
-    """2012: hải thú "bộ dáng như cá voi" kéo hắc lục cự thuyền. Kình lam đen có dây kéo quàng thân (thuyền không vẽ)."""
-    m = M_('#E8D8A0', .9, -66, -150) + n_('M-92,-108 Q-66,-96 -40,-108', 4)
-    F, B, DM = '#3A5A78', '#DCE6EC', '#263E58'
-    day = n_('M44,-226 C28,-190 28,-120 52,-62', 14) + n_('M44,-226 C28,-190 28,-120 52,-62', 8, '#8A6A3E') + n_('M40,-214 L30,-204 M33,-188 L25,-176 M31,-160 L23,-148 M32,-132 L25,-120 M38,-104 L31,-92', 2.4, '#4E3A1E')
-    s = ca_voi(F, B, DM, ma('kt'), m)
-    keo = n_('M44,-216 C110,-226 176,-150 206,-44', 11) + n_('M44,-216 C110,-226 176,-150 206,-44', 6, '#8A6A3E')
-    T_ = re.search(r'd="(M[^"]*C-130,-44[^"]*)"', s)[1]
-    return G.dat(-14, -2, .92, keo + s + G.cat(ma('kt'), T_, day, 3.6) + p('M10,-104 C44,-108 72,-82 78,-44 C46,-38 18,-52 2,-78 C-4,-90 0,-102 10,-104Z', DM)) + nuoc(-54)
+    """2012: hải thú "bộ dáng như cá voi" kéo hắc lục cự thuyền. Kình lam đen có dây kéo quàng thân (thuyền không vẽ). User 2026-12-29: dùng mẫu cá voi đã sửa."""
+    import to_cu_kinh as C
+    V = lambda q, w, m: f'<path d="{q}" fill="none" stroke="{m}" stroke-width="{w}" stroke-linecap="round"/>'
+    q = 'M600,300 C560,380 552,470 590,640'
+    day = V(q, 40, C.NET) + V(q, 23, '#A07C48') + V('M594,330 L574,350 M578,378 L556,394 M568,430 L548,444 M566,484 L550,496', 7, '#4E3A1E')
+    k = 'M598,316 C720,330 840,420 960,640'
+    return C.kinh('#3A5A78', '#DCE6EC', '#263E58', '#E8D8A0', hoa=day, sau=V(k, 32, C.NET) + V(k, 17, '#A07C48')) + nuoc(-46)
 
 
 def thanh_thu():
@@ -142,12 +138,13 @@ def to_linh():
 
 
 def kim_kinh():
-    """2371: kim sắc cự kình dài ngàn trượng trôi nổi, "trên người trải rộng các loại vết thương", hấp hối. Mắt khép hờ."""
-    F, B, DM = '#E2B02E', '#FBEFC4', '#A67A18'
-    m = n_('M-104,-150 Q-88,-138 -72,-150 M-60,-150 Q-44,-138 -28,-150', 5) + n_('M-108,-168 L-78,-176 M-24,-168 L-54,-176', 4.4) + n_('M-86,-104 Q-66,-114 -46,-104', 4)
-    vt = lambda x, y, g, k: G.dat(x, y, k, p('M-30,0 C-14,-8 12,-8 30,0 C12,8 -14,8 -30,0Z', '#B8342A', 2.6), g)
-    s = ca_voi(F, B, DM, ma('kk'), m + vt(30, -178, 34, .9) + vt(92, -170, -28, .8) + vt(-4, -208, -16, .7) + vt(-130, -186, -60, .6) + vt(-76, -80, 8, .7))
-    return G.dat(-14, -30, .92, s)
+    """2371: kim sắc cự kình dài ngàn trượng trôi nổi, "trên người trải rộng các loại vết thương", hấp hối. User 2026-12-29: dùng mẫu cá voi đã sửa, vẽ lại mặt: mắt lim dim, mày rủ, miệng mếu nhẹ."""
+    import to_cu_kinh as C
+    V = lambda q, w, m=C.NET: f'<path d="{q}" fill="none" stroke="{m}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+    mat1 = lambda x, k: f'<g transform="translate({x},446) scale({k},1)"><path d="M-40,-2 C-20,-8 20,-8 40,-2 C32,18 14,24 0,24 C-14,24 -32,18 -40,-2Z" fill="#FFF6D6" stroke="{C.NET}" stroke-width="5"/><path d="M-13,-5 L13,-5 C13,10 7,17 0,17 C-7,17 -13,10 -13,-5Z" fill="{C.NET}"/>' + V('M-46,2 C-24,-10 20,-10 44,-4', 9) + V('M-40,-26 C-22,-44 8,-50 30,-54', 9) + '</g>'
+    vt = lambda x, y, g, k: C.tai(x, y, p('M-30,0 C-14,-8 12,-8 30,0 C12,8 -14,8 -30,0Z', '#B8342A', 2.6), k, g)
+    vet = vt(560, 370, 32, .9) + vt(700, 400, -34, .85) + vt(470, 310, -14, .7) + vt(160, 366, -58, .5) + vt(330, 600, 8, .8) + vt(880, 280, 20, .6)
+    return bay(C.kinh('#E2B02E', '#FBEFC4', '#A67A18', '', hoa=vet, mat_rieng=mat1(192, 1) + mat1(400, -1), mieng=V('M262,524 Q292,504 322,524', 6)), 24)
 
 
 DS = [('cự lang có cánh', lang_canh), ('bạch tuộc đen đầu người (hải thú tiểu đảo)', muc_dau_nguoi), ('quái kình sáu mắt', kinh_sau_mat), ('quỷ thụ', quy_thu), ('quái thú ngựa-cá', ngua_ca), ('ốc sên truy tung', sen_truy_tung), ('ngư yêu', ngu_yeu_ho),

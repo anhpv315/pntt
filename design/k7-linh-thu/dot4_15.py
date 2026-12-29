@@ -1,11 +1,12 @@
 """Lô 4-15 linh thú đợt 4 (bướm, ve, dế, kiến, trùng). Số trong docstring là read_order chương gốc; "tự chọn" là chi tiết truyện không tả. Phiếu thô: phieu4/4-15.md."""
 from bo4 import *
+from thu4 import bong_dat
 
 
 def buom_canh_gioi():
-    """178: "bươm bướm nhiều màu ... màu sắc trên người cũng dần dần biến ảo cho phù hợp với cảnh vật xung quanh". Bướm nhiều màu; hai con phía sau mờ dần theo màu nền (đang ẩn mình)."""
+    """178: "bươm bướm nhiều màu ... màu sắc trên người cũng dần dần biến ảo cho phù hợp với cảnh vật xung quanh". Bướm nhiều màu, thân màu sáng (user 2026-12-29); hai con phía sau mờ dần theo màu nền (đang ẩn mình)."""
     van = G.p('M30,-160 C52,-206 92,-238 132,-240 C140,-214 134,-184 112,-164 C84,-152 54,-152 30,-160Z', '#F2A53A', 0) + G.p('M44,-166 C62,-196 92,-218 120,-220 C124,-200 118,-182 102,-172 C82,-162 60,-162 44,-166Z', '#F2D86A', 0) + e(100, -196, 13, 13, '#4A8AD8', 2.8) + e(100, -196, 5, 5, '#FFFFFF', 0) + G.p('M34,-138 C60,-138 92,-126 104,-104 C100,-86 84,-78 68,-84 C48,-96 36,-116 34,-138Z', '#6FC88A', 0) + e(84, -104, 9, 9, '#D8487A', 2.6)
-    mot = lambda: bo_bong(nga('#E0567A', '#6A4A3A', '#3A2A24', '#2A2E33', van=van))
+    mot = lambda: bo_bong(nga('#E0567A', '#F6E2BC', '#C99A62', '#2A2E33', van=van))
     return G.dat(-116, -216, .42, f'<g opacity=".34">{mot()}</g>', -14) + G.dat(122, -196, .46, f'<g opacity=".5">{mot()}</g>', 12) + G.dat(0, -30, .92, mot())
 
 
@@ -42,23 +43,19 @@ def kim_thien():
 
 
 def hac_trung_de():
-    """422: "một con hắc trùng giống như dế mèn ... vây quanh quang đoàn màu trắng, không ngừng kêu to", bay ra từ khúc xương. Dế mèn đen nhìn chếch, râu dài, đùi sau to; quang đoàn trắng bên cạnh."""
-    F, V = '#33343E', '#767B8C'
-    q = lambda D_, m=F, w=3.8: G.p(D_, m, w).replace('stroke="#2A2E33"', f'stroke="{V}"')
-    nn = lambda D_, w=3, m=V: n_(D_, w, m)
-    ong_ = lambda D_, w: n_(D_, w + 7, V) + n_(D_, w, F)
-    s = nn('M150,-60 L186,-78 M150,-50 L190,-52', 5)
-    s += ong_('M30,-50 L44,-22 L30,0', 6) + ong_('M-20,-48 L-10,-20 L-26,0', 6)
-    s += q('M-46,-78 C-30,-108 60,-118 120,-92 C150,-78 162,-58 152,-46 C120,-30 0,-28 -40,-44 C-54,-52 -54,-66 -46,-78Z') + ''.join(nn(f'M{x},-46 Q{x + 8},-40 {x + 16},-36') for x in (20, 46, 72, 98))
-    s += q('M-40,-88 C-10,-116 70,-118 128,-86 C100,-76 30,-70 -20,-74Z', '#454752') + nn('M-16,-86 C20,-100 70,-100 112,-88 M10,-78 C30,-92 56,-98 80,-98', 2.6)
-    s += q('M60,-64 C74,-116 96,-140 114,-148 C126,-142 122,-116 96,-60 C84,-48 66,-50 60,-64Z') + ong_('M114,-140 L146,-66 L168,-2 L184,0', 5) + nn('M130,-104 l10,-2 M138,-86 l10,-2 M146,-64 l10,-2', 3)
-    s += q('M-46,-96 C-28,-104 -14,-96 -14,-70 C-14,-46 -28,-38 -46,-40Z', '#454752')
-    s += q('M-46,-104 C-86,-110 -112,-84 -108,-56 C-104,-34 -76,-28 -48,-36 C-36,-56 -36,-86 -46,-104Z')
-    s += e(-78, -76, 13, 15, '#E8B52E', 3) + e(-80, -75, 6, 8.6, '#17181D', 0) + e(-84, -81, 3, 3.6, '#FFFFFF', 0) + nn('M-102,-46 Q-90,-40 -78,-44', 3.2)
-    s += nn('M-84,-106 C-96,-168 -60,-226 0,-240 M-96,-98 C-128,-140 -168,-158 -200,-150', 4) + ong_('M-34,-40 L-52,-16 L-70,0', 6)
-    keu = n_('M-128,-66 C-136,-60 -136,-46 -128,-40 M-142,-74 C-154,-62 -154,-44 -142,-32', 3.4, '#9AA0B0')
-    quang_ = nhoe('dem', e(-120, -230, 40, 38, '#FFFFFF', 0), .95, 9) + e(-120, -230, 20, 19, '#FFFFFF', 0)
-    return BONG_DAT(150, 20) + quang_ + s + keu
+    """422: "một con hắc trùng giống như dế mèn ... vây quanh quang đoàn màu trắng, không ngừng kêu to". User 2026-12-29: bớt chi tiết; chân sau gập khuỷu như kiến; cánh xanh nhạt trong như cánh ve."""
+    F, SANG = '#33343E', '#8A90A2'
+    chan = lambda q, w=8: n_(q, w + 7, SANG) + n_(q, w, F)
+    s = chan('M26,-56 L52,-30 L48,0', 7) + chan('M-30,-56 L-12,-30 L-20,0', 7)
+    s += p('M-30,-74 C0,-102 90,-104 140,-74 C160,-58 150,-40 110,-36 C50,-30 -10,-34 -30,-50Z', F, 3.8) + n_('M40,-40 Q52,-62 44,-84 M78,-38 Q92,-60 82,-88 M112,-40 Q126,-58 118,-82', 3.2, SANG)
+    canh = lambda d_, gan: f'<g opacity=".88">{p(d_, "#CDEAF8", 3.4)}{n_(gan, 2.4, "#7FB0C8")}</g>'
+    s += canh('M-10,-88 C20,-156 110,-186 176,-154 C156,-110 80,-84 -10,-80Z', 'M0,-88 C50,-126 110,-148 166,-152 M42,-112 L96,-102 M78,-132 L134,-124')
+    s += canh('M-16,-80 C30,-124 120,-128 182,-84 C140,-56 60,-56 -16,-70Z', 'M-4,-78 C56,-96 120,-96 172,-84 M50,-92 L98,-72')
+    s += chan('M62,-58 L108,-104 L150,-8 L170,0', 11) + chan('M-16,-52 L-48,-28 L-62,0') + chan('M10,-48 L0,-24 L14,0', 9)
+    s += n_('M-86,-118 C-96,-170 -70,-206 -34,-214 M-104,-110 C-136,-150 -164,-158 -192,-146', 4.4)
+    s += e(-72, -76, 48, 46, F, 3.8) + e(-86, -82, 14, 16, '#E8B52E', 3) + e(-88, -81, 6.4, 9, '#17181D', 0) + e(-92, -87, 3, 3.6, '#FFFFFF', 0) + n_('M-108,-52 Q-96,-44 -82,-48', 3.4, SANG)
+    quang_ = nhoe('dem', e(-132, -226, 40, 38, '#FFFFFF', 0), .95, 9) + e(-132, -226, 20, 19, '#FFFFFF', 0)
+    return bong_dat(150) + quang_ + s
 
 
 def thien_tinh_kien():

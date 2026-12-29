@@ -11,20 +11,12 @@ def thanh_trung():
 
 
 def ngan_quang_sa():
-    """1488, 1491: Ngân Quang Sa, linh thú của Ngân Sa cư sĩ, "trời sinh đã có một loại thần thông truy tung thần bí", dẫn đường tìm hải thú. Truyện không tả hình; hiểu "sa" là cá mập (sống ở biển, đánh hơi tìm mồi). Cá mập bạc nhìn chếch, khe mang, răng nhọn, ánh bạc."""
-    F, B, DM = '#AEBBCA', '#F2F6FA', '#7C8CA0'
-    T_ = 'M-186,-150 C-150,-206 -76,-236 0,-228 C70,-220 122,-196 168,-158 C124,-130 70,-104 6,-96 C-60,-90 -110,-100 -142,-120 C-160,-126 -176,-136 -186,-150Z'
-    duoi = p('M150,-162 C166,-196 182,-230 208,-262 C212,-222 204,-192 190,-164 C200,-150 206,-136 206,-112 C184,-122 164,-138 150,-162Z', DM)
-    vay = p('M-6,-222 C6,-262 34,-296 74,-312 C70,-278 74,-246 88,-212Z', DM) + p('M60,-108 C72,-88 92,-72 116,-66 C114,-88 108,-106 98,-124Z', DM)
-    vay_xa = p('M-70,-104 C-88,-84 -96,-62 -94,-36 C-68,-48 -48,-68 -36,-98Z', DM)
-    vay_gan = p('M-34,-122 C-8,-122 8,-108 12,-88 C18,-58 34,-36 60,-20 C16,-14 -22,-40 -40,-84 C-48,-104 -46,-120 -34,-122Z', DM) + n_('M-18,-104 C-8,-76 8,-54 30,-38', 2.8, F)
-    bung = G.p('M-190,-146 C-140,-140 -60,-128 20,-138 C80,-146 130,-156 172,-160 L172,-60 L-190,-60Z', B, 0)
-    mang = n_('M-62,-176 Q-52,-156 -62,-136 M-46,-178 Q-36,-156 -46,-134 M-30,-178 Q-20,-156 -30,-134', 3.6, DM)
-    s = vay_xa + duoi + vay + p(T_, F) + G.cat('nqs', T_, bung + mang + n_('M-120,-206 C-70,-224 -20,-222 30,-214', 6, '#FFFFFF'), 3.6)
-    s += p('M-160,-132 C-140,-128 -114,-128 -92,-140 C-96,-120 -124,-110 -142,-120Z', '#5A2A34', 3) + p('M-152,-131 L-147,-121 L-140,-130Z M-134,-129 L-128,-118 L-121,-130Z M-115,-132 L-109,-121 L-103,-136Z', '#FFFFFF', 1.8)
-    s += e(-118, -172, 13, 14, '#4A8AD8', 3.2) + e(-120, -171, 6, 8, '#17191F', 0) + e(-123, -177, 3, 3.6, '#FFFFFF', 0) + n_('M-138,-186 L-102,-194', 5.4) + e(-164, -156, 3, 2.4, '#4A5666', 0)
-    sao = ''.join(d.sao4(x, y, r) for x, y, r in ((-40, -198, 7), (30, -190, 7), (84, -176, 6), (54, -246, 6), (182, -214, 6)))
-    return G.dat(-10, -26, .94, s + sao)
+    """1488, 1491: Ngân Quang Sa, linh thú của Ngân Sa cư sĩ, dẫn đường tìm hải thú. Truyện không tả hình; hiểu "sa" là cá mập. User 2026-12-29: dùng cá mẫu đã sửa trước (cự kình), thêm vây lưng, khe mang, răng cá mập, ánh bạc."""
+    import to_cu_kinh as C
+    DM = '#7C8CA0'
+    mang = ''.join(f'<path d="M{x},400 Q{x + 24},450 {x},500" fill="none" stroke="{DM}" stroke-width="8" stroke-linecap="round"/>' for x in (508, 546, 584))
+    sao = ''.join(C.tai(x, y, d.sao4(0, 0, r)) for x, y, r in ((190, 350, 7), (400, 320, 8), (640, 400, 7), (760, 350, 6), (900, 280, 6)))
+    return bay(C.kinh('#AEBBCA', '#F2F6FA', DM, '#6CB4F0', vay=False, sau=C.vay_lung(DM), hoa=mang, tren=sao, dy=-46, mieng=C.ham_rang(w=58, y=452)), 24)
 
 
 def phi_nghi_pha_le():
@@ -100,10 +92,10 @@ def duong_lang_xe():
 
 
 def huyet_sac_doc_phong():
-    """1715: Huyết Sắc Độc Phong, ba bốn trăm con thả từ túi da đỏ máu, tụ thành đoàn huyết vân. Ong đỏ máu nhìn nghiêng (khác đàn ong đỏ 2095 nhìn thẳng), huyết vân mờ, ba con nhỏ."""
-    con = lambda ma: ong_ben(ma, '#C4202A', '#4A0A10', '#F6D4D2', '#F2E04A', GAN='#D89A9A', kim='#7ED23A', kim_dai=36)
-    van = ''.join(e(x, y, a, b, '#C8323A', 0) for x, y, a, b in ((-110, -130, 80, 60), (0, -90, 110, 56), (110, -130, 80, 60), (-80, -270, 80, 54), (80, -270, 84, 54), (0, -200, 120, 90)))
-    return nhoe('hsp', van, .42, 20) + G.dat(-166, -322, .28, con('h1'), 6) + G.dat(40, -34, .26, con('h2'), -10) + G.dat(-134, -66, .24, con('h3')) + G.dat(-4, -182, 1.0, con('h4'))
+    """1715: Huyết Sắc Độc Phong, ba bốn trăm con thả từ túi da đỏ máu, tụ thành đoàn huyết vân. User 2026-12-29: mẫu ong đã duyệt, tô đỏ máu, thêm nọc độc lục, giọt máu trên cánh; huyết vân, ba con nhỏ."""
+    con = lambda: ong_mau('#9E1420', '#2A0408', '#F2C4C4', '#F2E04A', GAN='#A8303A', LONG='#4A0A10', kim='#7ED23A', tren=d.doi_(p('M10,-200 L17,-186 L23,-201Z', '#FFFFFF', 2)))
+    van = ''.join(e(x, y, a, b, '#B0202C', 0) for x, y, a, b in ((-110, -130, 80, 60), (0, -90, 110, 56), (110, -130, 80, 60), (-80, -270, 80, 54), (80, -270, 84, 54), (0, -200, 120, 90)))
+    return nhoe('hsp', van, .42, 20) + G.dat(-146, -240, .28, con(), -10) + G.dat(148, -236, .28, con(), 10) + G.dat(-132, -40, .25, con(), 8) + G.dat(0, -44, .86, con())
 
 
 def hoa_trung():

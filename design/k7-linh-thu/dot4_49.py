@@ -118,16 +118,12 @@ def minh_ha():
 
 
 def hai_thu_bien_di():
-    """1486: "Từ xa nhìn lại giống như một đầu cự kình"; 1492: "có rất nhiều vảy, phía trên đầu lại có một cái sừng màu vàng cùng một đôi xúc tua thật dài", hơi giống đầu rồng."""
-    F, B, DM = '#4A8290', '#DCEBE6', '#2C5864'
-    vay = ''.join(n_(f'M{x},{y} q9,13 18,0', 2.6, DM) for r in range(7) for c in range(16) for x, y in ((-40 + c * 18 + (9 if r % 2 else 0), -224 + r * 17),) if y < -86 - max(0, x - 40) * .55 and y > -228 + abs(x) * .06)
-    s = ca_voi(F, B, DM, 'htb')
-    T = re.search(r'clipPath id="htb-b"[^>]*><path d="([^"]+)"', s).group(1)
-    v = f'<clipPath id="htbv"><path d="{T}"/></clipPath><g clip-path="url(#htbv)">{G.dat(30, 0, 1, vay)}</g>'
-    m = d.doi_(e(38, 0, 11, 11, '#F2C23A', 3) + e(38, 1, 3.6, 8, '#17191F', 0) + e(35, -4, 2.4, 2.8, '#FFFFFF', 0) + p('M20,-16 C32,-28 48,-28 62,-22 C50,-20 40,-16 28,-10Z', DM, 0)) + n_('M-50,34 Q0,56 50,34', 4) + d.doi_(p('M26,44 L31,58 L38,40Z', '#FFFFFF', 2.2) + e(12, 18, 3.6, 4.6, '#17191F', 0))
-    sung = p('M-16,-52 C-18,-92 -10,-130 6,-158 C16,-124 20,-88 17,-54 Q0,-42 -16,-52Z', '#F0BE3A') + n_('M-16,-74 Q2,-66 18,-76 M-12,-100 Q4,-94 17,-102', 3, '#A87A1E')
-    rau = ''.join(dai_thon(bez(*q), 13, '#7FC0C4', '#2A2E33', 3, 1, .6) for q in (((-40, 22), (-74, 34, -96, 20, -104, 50), (-110, 80, -84, 96, -96, 132)), ((40, 22), (80, 40, 70, 84, 96, 100), (120, 112, 134, 96, 126, 78))))
-    return G.dat(-8, -44, .88, s + v + G.dat(-66, -150, 1, rau + m + sung))
+    """1486: "Từ xa nhìn lại giống như một đầu cự kình"; 1492: "có rất nhiều vảy, phía trên đầu lại có một cái sừng màu vàng cùng một đôi xúc tua thật dài", hơi giống đầu rồng. User 2026-12-29: dùng mẫu cá voi đã sửa; thêm nanh và râu rồng."""
+    import to_cu_kinh as C
+    nanh = ''.join(f'<path d="M{290 + k * 44 - 11},505 L{290 + k * 46},540 L{290 + k * 44 + 11},505Z" fill="#fff" stroke="{C.NET}" stroke-width="5"/>' for k in (-1, 1)) + f'<path d="M216,498 Q290,522 364,498" fill="none" stroke="{C.NET}" stroke-width="7" stroke-linecap="round"/>'
+    rau = ''.join(C.tai(290 + k * 84, 486, dai_thon(bez((0, 0), (k * 26, 4, k * 40, 22, k * 34, 58)), 8, '#8FD0D0', '#2A2E33', 2.6)) for k in (-1, 1))
+    vay_ = ''.join(f'M{x - 14},{y} Q{x},{y + 15} {x + 14},{y} ' for i, y in enumerate(range(292, 470, 19)) for x in range(532 + (14 if i % 2 else 0), 800, 28))
+    return bay(C.kinh('#4A8290', '#DCEBE6', '#2C5864', '#F2C23A', sung=('#F0BE3A', '#C89428'), mieng=nanh, tren=rau, hoa=f'<path d="{vay_}" fill="none" stroke="#2C5864" stroke-width="3.4" stroke-linecap="round"/>'), 24)
 
 
 DS = [('Thanh Lang thú', thanh_lang), ('Hồng Lang', hong_lang), ('Hoàng Lang', hoang_lang), ('Chiến thú hình hươu', chien_loc), ('Phi Lang', phi_lang), ('Ngân Đầu Thú', ngan_dau),

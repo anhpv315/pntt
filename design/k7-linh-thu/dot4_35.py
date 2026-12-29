@@ -114,14 +114,17 @@ def ac_quy_do():
 
 
 def co_thu_di_toc():
-    """1332: đàn cổ thú dị tộc cưỡi, "Hoặc ba đầu hai cánh, hoặc đầu rồng đuôi quạ", và phi xà mang cánh "toàn thân điện quang lóng lánh". Gộp hai con so le; màu, loài đầu tự chọn; hoa văn cổ ở chân."""
+    """1332: đàn cổ thú dị tộc cưỡi, "Hoặc ba đầu hai cánh, hoặc đầu rồng đuôi quạ". Gộp hai con so le; màu, loài đầu tự chọn; hoa văn cổ ở chân.
+    User 2026-12-29: chỉ một đuôi là chùm lông quạ chụm, đặt đúng chỗ lông đuôi cũ."""
+    from thu5 import duoi_cut
     T1 = ('#A8744A', '#74492A', '#E2C08E')
     hv = G.dat(-29, -52, .5, HV.moc_s(), -10) + G.dat(58, -50, .5, HV.moc_s(), 10)
-    ho_ = G.dat(-78, -16, .66, dau01(T1, '#F0C040'), -12) + G.dat(78, -16, .66, dau01(T1, '#F0C040'), 12) + G.dat(0, 8, .84, dau01(T1, '#F0C040'))
+    ho_ = G.dat(-58, 14, .66, dau01(T1, '#F0C040'), -12) + G.dat(58, 14, .66, dau01(T1, '#F0C040'), 12) + G.dat(0, 8, .84, dau01(T1, '#F0C040'))
     ba = thu_canh(T1, ho_, ['#C99A66', '#A8744A', '#74492A'], '#F2DDB8', 'ct1', k_canh=.88, duoi=hv)
     T2 = ('#4E7E78', '#345854', '#BFD8C2')
-    qua = ''.join(G.dat(132, -146, 1, p('M-15,8 C-24,-44 -16,-92 0,-122 C16,-92 24,-44 15,8Z', f, 3.4) + n_('M0,-4 L0,-100', 2.6, '#5A6070'), g) for g, f in ((-6, '#23262E'), (70, '#23262E'), (12, '#2E323C'), (52, '#2E323C'), (32, '#363B46')))
-    long_ = thu(T2, dau_rong(MA_RONG(T2[0], T2[1], T2[2], '#D8A23A', '#E8DCC0', '#F2C23A', '#D8F0E0'), '#C8C0AC'), 'ct2', duoi=hv + qua, bo_nguc=True, vay=T2[1])
+    qua = ''.join(G.dat(134, -138, 1, p('M-11,8 C-20,-36 -13,-78 0,-112 C13,-78 20,-36 11,8Z', f, 3.4) + n_('M0,-4 L0,-92', 2.6, '#5A6070'), g) for g, f in ((14, '#23262E'), (46, '#23262E'), (30, '#363B46')))
+    long_ = duoi_cut(thu(T2, dau_rong(MA_RONG(T2[0], T2[1], T2[2], '#D8A23A', '#E8DCC0', '#F2C23A', '#D8F0E0'), '#C8C0AC'), 'ct2', duoi=hv, bo_nguc=True, vay=T2[1]))
+    long_ = G.truoc(long_, '<path d="M-40,-128', qua)
     return G.dat(-74, -128, .72, bo_bong(ba)) + G.dat(50, 0, .76, long_)
 
 

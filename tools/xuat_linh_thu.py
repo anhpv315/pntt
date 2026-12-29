@@ -233,9 +233,25 @@ CO_WEB = {i: k for k, ds in {
 
 
 def ruot(s):
-    """Bóng dưới chân để ngoài viền sáng."""
-    bong, than = re.match(r'(<ellipse[^>]*/>|<g[^>]*><ellipse[^>]*/></g>)?(.*)', s, re.S).groups()
-    return f'{HAO}{bong or ""}<g filter="url(#hao)">{than}</g>'
+    """Bóng đất để ngoài viền sáng (user 2026-12-29, G-149): bóng nằm ở nhóm con nào cũng tách ra, giữ nguyên transform của các nhóm bọc ngoài."""
+    than, bong, chong, cuoi = [], [], [], 0
+    for m in re.finditer(r'<(/?)([\w:-]+)([^>]*?)(/?)>', s):
+        dong, ten, thuoc, tu_dong = m.groups()
+        if ten == 'ellipse' and re.search(r'fill="#(?:808080|D8D1BF)"', thuoc) and not any(t in ('clipPath', 'defs', 'mask') for t, _ in chong):
+            than.append(s[cuoi:m.start()])
+            cuoi = m.end() if tu_dong else s.index('</ellipse>', m.end()) + 10
+            x = m.group(0) if tu_dong else m.group(0)[:-1] + '/>'
+            for _, a in reversed(chong):
+                if a:
+                    x = f'<g{a}>{x}</g>'
+            bong.append(x)
+        elif dong:
+            if ten != 'ellipse':
+                chong.pop()
+        elif not tu_dong:
+            chong.append((ten, ''.join(re.findall(r' (?:transform|opacity)="[^"]*"', thuoc))))
+    than.append(s[cuoi:])
+    return f'{HAO}{"".join(bong)}<g filter="url(#hao)">{"".join(than)}</g>'
 
 
 def do_nhom(ds, cot=6):

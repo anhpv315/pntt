@@ -1,5 +1,6 @@
 """Lô 4-18 linh thú đợt 4 (Phệ Kim Trùng biến dị, trùng của Hư Linh, ma trùng, hỏa phong). Số trong docstring là read_order chương gốc; "tự chọn" là chi tiết truyện không tả. Phiếu thô: phieu4/4-18.md."""
 from bo4 import *
+from chim4 import luong_lua
 
 
 def phu_tam_ti():
@@ -24,14 +25,14 @@ def phe_kim_bien_di():
 
 
 def doc_phong():
-    """1781: Độc Phong ở Lan Độc đầm lầy, lẫn trong "một loại hoa lan mang theo kịch độc". Ong đen xanh lá neon (màu hệ độc), đậu trên cành lan độc tím."""
-    con = sang_vien(ong_ben('dp', '#3E4A3A', '#1C221C', '#CFE8B8', '#D8F23A', GAN='#8AB06A', kim='#7EF03A', kim_dai=34, bung=''.join(e(x, y, 6, 6, '#8EF04A', 0) for x, y in ((58, 8), (90, 18), (116, 44)))), '#7E8A78')
-    canh = p('M-150,10 C-120,-20 -60,-40 0,-44 C60,-48 120,-66 150,-96 L156,-88 C130,-54 64,-36 2,-32 C-56,-28 -108,-8 -136,14Z', '#4E7A3E', 3.4)
+    """1781: Độc Phong ở Lan Độc đầm lầy, lẫn trong "một loại hoa lan mang theo kịch độc". User 2026-12-29: mẫu ong đã duyệt, tô đen xanh neon (màu hệ độc), đốm độc, giọt nọc; dưới là cành lan độc tím."""
+    dom = ''.join(e(x, y, 5, 5, '#8EF04A', 0) for x, y in ((-20, -116), (22, -100), (-12, -52), (18, -40)))
+    con = sang_vien(ong_mau('#3E5A40', '#16201A', '#D8F0C0', '#E8FA4A', GAN='#7AA05A', LONG='#8AB04A', kim='#7EF03A', tren=dom), '#4E5A4A')
     def lan_(x, y, k, r):
         c = ''.join(G.dat(0, 0, 1, p('M0,0 C-14,-10 -18,-34 0,-46 C18,-34 14,-10 0,0Z', m, 3), g) for g, m in ((180, '#7A3AA8'), (108, '#A060D0'), (-108, '#A060D0'), (54, '#8E4AC0'), (-54, '#8E4AC0')))
         return G.dat(x, y, k, c + p('M-10,-4 C-14,12 14,12 10,-4 C6,-12 -6,-12 -10,-4Z', '#D8F23A', 2.6) + e(0, 0, 3, 4, '#5A2A1E', 0), r)
-    la = p('M-70,-36 C-84,-4 -72,8 -40,10 C-36,-10 -48,-30 -70,-36Z', '#5E9048', 3.2) + p('M60,-44 C52,-14 70,2 100,0 C100,-24 82,-42 60,-44Z', '#5E9048', 3.2)
-    return chop('dpq', 0, -60, 170, 60, '#A8E07A', .5, 18) + la + canh + lan_(-112, -34, 1.0, -14) + lan_(64, -48, .9, 14) + lan_(-22, -28, .8, 0) + G.dat(-8, -206, 1.0, con)
+    canh = p('M-150,10 C-120,-10 -60,-26 0,-30 C60,-34 120,-48 150,-78 L156,-70 C130,-38 64,-20 2,-18 C-56,-14 -108,-2 -136,16Z', '#4E7A3E', 3.4)
+    return chop('dpq', 0, -80, 170, 70, '#A8E07A', .5, 18) + canh + lan_(-116, -28, 1.0, -14) + lan_(118, -50, .9, 14) + lan_(0, -20, .8, 0) + G.dat(0, -62, .92, con)
 
 
 def bo_hu_linh():
@@ -132,19 +133,30 @@ def ong_lua(ma, F, S, canh, lua1, lua2, phun=False):
 
 
 def hoa_phong():
-    """1843-1845: từ ba hồ lô phun ra Hỏa Phong cỡ ngón tay, hóa "ba đoàn Hỏa Vân", "tam sắc hỏa phong". Đàn ong lửa ba màu (đỏ, vàng, lam tự chọn), mỗi màu một đoàn mây lửa mờ."""
-    may_ = chop('hp1', -92, -258, 104, 84, '#FF7A4A', .6, 18) + chop('hp2', 98, -240, 100, 84, '#FFD04A', .6, 18) + chop('hp3', 0, -90, 124, 84, '#6AB8FF', .55, 18)
-    A, B, C = ('#E8482A', '#6E1810', '#FFE0C8'), ('#F2B42A', '#8A4E0E', '#FFF6D0'), ('#3A8AE0', '#1A3A78', '#DCF0FF')
-    nho = ''.join(trung_nho(m[0], m[1], m[2], '#FFF6C0', x, y, k, r) for m, x, y, k, r in ((A, -160, -310, .34, -16), (A, -56, -318, .3, 10), (A, -150, -204, .3, -10), (B, 54, -306, .3, -10), (B, 160, -296, .34, 14), (B, 166, -200, .3, 10), (C, -110, -110, .32, -12), (C, 112, -108, .32, 12), (C, -74, -34, .28, 10), (C, 76, -36, .28, -10)))
-    return may_ + nho + ''.join(trung_nho(m[0], m[1], m[2], '#FFF6C0', x, y, .86, r) for m, x, y, r in ((A, -96, -254, -8), (B, 100, -238, 8), (C, 0, -84, 0)))
+    """1843-1845: từ ba hồ lô phun ra Hỏa Phong cỡ ngón tay, hóa ba đoàn Hỏa Vân, "tam sắc hỏa phong". User 2026-12-29: mẫu ong đã duyệt, ba màu (đỏ, vàng, lam tự chọn), mỗi màu một đoàn mây lửa mờ."""
+    cho = ((-92, -172), (96, -168), (0, -34))
+    may_ = ''.join(chop(f'hp{i}', x, y - 70, 96, 84, BA_LUA[i][4], .55, 18) for i, (x, y) in enumerate(cho))
+    lon = ''.join(G.dat(x, y, .5, _hoa(*BA_LUA[i][:4], BA_LUA[i][4])) for i, (x, y) in enumerate(cho))
+    nho = ''.join(trung_nho(BA_LUA[i][0], BA_LUA[i][1], BA_LUA[i][2], '#FFF6C0', x, y, k, r) for i, x, y, k, r in ((0, -166, -300, .3, -16), (0, -40, -312, .26, 10), (1, 50, -308, .26, -10), (1, 168, -296, .3, 14), (2, -108, -60, .28, -12), (2, 110, -56, .28, 12)))
+    return may_ + nho + lon
 
 
 def hoa_phong_vuong():
-    """1846: "ba con ong rất lớn, chúng phun ra ba loại hoả diễm khác nhau ... chính là ba con Hoả Phong Vương". Ba ong chúa lửa so le, mỗi con phun một màu lửa (đỏ, vàng, lam tự chọn)."""
-    a = ong_lua('v1', '#E8482A', '#6E1810', '#FFE0C8', '#FF6A3A', '#FFC86A', True)
-    b = ong_lua('v2', '#F2B42A', '#8A4E0E', '#FFF6D0', '#FFB82A', '#FFF0A0', True)
-    c = ong_lua('v3', '#3A8AE0', '#1A3A78', '#DCF0FF', '#4AA0F8', '#C8ECFF', True)
-    return G.dat(108, -300, .52, b) + G.dat(-82, -184, .6, a) + G.dat(82, -66, .62, c)
+    """1846: "ba con ong rất lớn, chúng phun ra ba loại hoả diễm khác nhau ... ba con Hoả Phong Vương". User 2026-12-29: mẫu ong đã duyệt, ba ong chúa có mào lửa, mỗi con một màu lửa (đỏ, vàng, lam tự chọn) phả xuống."""
+    def mot(i, x, y, k):
+        c = BA_LUA[i]
+        return chop(f'hv{i}', x, y - 110 * k / .6, 92, 90, c[4], .45, 18) + G.dat(x, y, k, _hoa(*c[:4], c[4], True) + luong_lua(f'hvl{i}', -166, 40, 18, c[4], c[2]))
+    return mot(1, 74, -176, .5) + mot(2, -84, -124, .54) + mot(0, 44, -16, .62)
+
+
+def _hoa(F, S, canh, mat, lua, vuong=False):
+    """Ong lửa trên mẫu ong đã duyệt; vuong: ong chúa có mào lửa và hơi lửa phả xuống."""
+    mao = p('M-22,-236 C-34,-258 -26,-276 -20,-288 C-14,-270 -8,-268 -4,-276 C-4,-292 2,-300 8,-312 C10,-292 24,-280 20,-262 C28,-266 30,-274 32,-282 C40,-262 34,-244 22,-236 C8,-244 -8,-244 -22,-236Z', lua, 3) if vuong else ''
+    nguc = p('M-10,-52 C-16,-66 -4,-72 -2,-86 C6,-76 0,-70 8,-66 C10,-72 14,-74 14,-80 C22,-64 14,-48 2,-46 C-4,-46 -8,-48 -10,-52Z', lua, 2.6)
+    return ong_mau(F, S, canh, mat, GAN=lua, LONG=canh, kim=S, tren=mao + nguc)
+
+
+BA_LUA = (('#E8482A', '#6E1810', '#FFE0C8', '#FFF6C0', '#FF8A3A'), ('#F2B42A', '#8A4E0E', '#FFF6D0', '#FFFFFF', '#FF7A2A'), ('#3A8AE0', '#1A3A78', '#DCF0FF', '#FFF6C0', '#8AE0FF'))
 
 
 DS = [('Phụ Tâm Ti', phu_tam_ti), ('Phệ Kim Trùng biến dị', phe_kim_bien_di), ('Độc Phong', doc_phong), ('bọ cánh cứng của Hư Linh', bo_hu_linh), ('Vạn khôn trùng', van_khon_trung), ('Tử điện trùng', tu_dien_trung),

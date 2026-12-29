@@ -112,25 +112,26 @@ def minh_trung_mat_nguoi():
     bong_ = G.n_('M-44,-176 C-38,-190 -28,-198 -14,-202', 7, '#DDE4F0') + ''.join(G.n_(f'M{-x},{y} Q{-x * .8:.0f},{y + 7} {-x * .45:.0f},{y + 12}', 4.4, SANG) for x, y in ((49, -140), (43, -106), (32, -74)))
     s += G.cat('mtn-than', T, dot + bong_, 3.8)
     # đầu người của bộ nhân vật k6, gắn thẳng vào thân, không cổ
-    return G.dat(0, 0, 1, BONG_DAT(150) + s + dau_k6('Ô Sửu', 0, -226, 74, toc='#5E9E48', da='#CDB08E', mieng='meo', phu=dau_k6_phu('Chung Ngô') + ['nep_mat']))
+    return G.dat(0, 0, 1, BONG_DAT(150) + s + dau_k6('Ô Sửu', 0, -226, 74, manh=True, toc='#5E9E48', da='#CDB08E', mieng='meo', phu=dau_k6_phu('Chung Ngô') + ['nep_mat']))
 
 
 def sau_nhieu_mat():
-    """2165: quái vật "to lớn như trâu, thân thể trong suốt như được những giọt nước ngưng tụ thành đang lơ lửng ... trải rộng trên toàn thân của nó là những con mắt lớn có bé có"; "hai cái xúc tua của nó rất dài". Sâu nước trong xanh, mắt khắp thân, lơ lửng."""
-    m = lambda x, y, r: e(x, y, r, r, '#FFFFFF', 2.6) + e(x, y, r * .6, r * .62, '#3A6EC0', 0) + e(x, y, r * .28, r * .34, '#14202E', 0) + e(x - r * .3, y - r * .34, r * .2, r * .2, '#FFFFFF', 0)
-    mat_ = ''.join(m(*q) for q in ((170, -66, 9), (144, -46, 12), (134, -20, 7), (106, -44, 15), (92, -14, 8), (56, -52, 13), (40, -20, 11), (66, -22, 6), (6, -62, 15), (-14, -28, 10), (16, -30, 7), (-36, -92, 14), (-66, -72, 10), (-46, -54, 7), (-78, -104, 8), (-22, -118, 8), (-70, -126, 6)))
-    dau = G.dat(-62, -186, 1, m(0, -34, 11) + m(-46, 26, 7) + m(46, 26, 7) + m(-60, -2, 5.4) + m(60, -2, 5.4) + m(-26, -44, 5.4) + m(26, -44, 5.4))
-    tua = ''.join(thuon(a, b, 15, '#A9DCF0', 3.4, .2) for a, b in (((-86, -240), [(-96, -300, -150, -320, -176, -276), (-192, -244, -178, -200, -194, -160), (-200, -138, -184, -126, -174, -138)]), ((-38, -240), [(-30, -306, 30, -330, 66, -290), (90, -260, 82, -216, 108, -190), (122, -176, 138, -184, 134, -198)])))
-    s = tam('#A9DCF0', '#C6ECF8', '#6FB4D0', '#3A6EC0', van=mat_, them=dau, rau=False, chan=False)
-    i = s.index('/>') + 2
-    return G.dat(8, -32, .94, bo_bong(tua + '<g opacity=".88">' + s[i:] + '</g>'))
+    """2165: quái vật "to lớn như trâu, thân thể trong suốt như được những giọt nước ngưng tụ thành đang lơ lửng ... trải rộng trên toàn thân của nó là những con mắt lớn có bé có"; "hai cái xúc tua của nó rất dài".
+    User 2026-12-29: thân xanh đậm hơn, bỏ hết giọt nước trên thân."""
+    TH = '#6CB6DC'
+    m = lambda x, y, r: e(x, y, r, r, '#FFFFFF', 2.6) + e(x, y, r * .6, r * .62, '#2A5AA8', 0) + e(x, y, r * .28, r * .34, '#14202E', 0) + e(x - r * .3, y - r * .34, r * .2, r * .2, '#FFFFFF', 0)
+    than = ''.join(e(x, y, r, r, TH, 3.6) for x, y, r in ((152, -96, 22), (122, -88, 30), (82, -92, 40), (30, -104, 50)))
+    than += ''.join(m(*q) for q in ((154, -96, 8), (124, -88, 8), (84, -90, 13), (40, -114, 12), (24, -86, 9)))
+    tua = ''.join(thuon(a, b, 13, TH, 3.4, .2) for a, b in (((-84, -204), [(-116, -250, -164, -248, -176, -208), (-184, -178, -170, -160, -160, -150)]), ((-28, -204), [(-20, -262, 34, -282, 62, -248), (82, -222, 76, -194, 96, -180)])))
+    dau = e(-56, -154, 62, 62, TH, 3.6) + m(-80, -150, 15) + m(-32, -150, 15) + m(-56, -186, 8) + e(-61, -135, 2.6, 3, '#1E3A55', 0) + e(-51, -135, 2.6, 3, '#1E3A55', 0) + n_('M-70,-126 Q-56,-116 -42,-126', 3.4)
+    return tua + than + dau
 
 
 def ret_toa_ky():
     """2287, 2316: "Một lão giả đang ngồi khoanh chân trên con rết khổng lồ", linh trùng tọa kỵ của một trong Vu Linh tam thánh. Rết đỏ sẫm khổng lồ, ngấn đen, phù văn vu tím, đệm ngồi trên đầu."""
     dem = p('M-34,-252 C-36,-272 36,-272 34,-252 C20,-243 -20,-243 -34,-252Z', '#5A2E7A', 3.2) + n_('M-28,-254 C-14,-248 14,-248 28,-254', 2.4, '#E0B45A')
     van = n_('M-20,-226 L-10,-220 L0,-230 L10,-220 L20,-226', 3, '#D8A0F0')
-    return G.dat(0, 0, 1.06, ret('#9A3226', '#E8A07A', '#5A1610', '#5A2A1E', '#F2D03A', them=dem + van))
+    return G.dat(0, 0, 1.06, ret('#9A3226', '#E8A07A', '#5A1610', '#5A2A1E', '#F2D03A', them=van))
 
 
 DS = [('rết bảo vệ Tử hầu hoa', ret_tu_hau), ('Phi thiên ngô công', phi_thien_ngo_cong), ('Băng Tuyết tằm', bang_tuyet_tam), ('ngô công ngàn chân', ngo_cong_ngan_chan), ('Cẩm Mạt Ngân Tằm', ngan_tam),

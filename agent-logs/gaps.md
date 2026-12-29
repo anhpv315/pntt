@@ -192,17 +192,23 @@
   - c02671 "mắt ti hí" không xác định được là tên dùng ngân thương hay hắc thuẫn (s1714–1716).
 - **G-143** 🟠 🟡 Lọc đợt 4 xong 2026-12-25: 999 mục -> vẽ 758 (757 chưa có hình; x00186 ma phong đã vẽ, giữ dù worker xếp phép), ẩn 241 (phép 192, pháp khí 8, chung 25, nhân vật 5, trùng hình 11). User chốt: khôi lỗi hình người vẽ; nhân vật đã có hình thì ẩn. Đã ghi `hidden` vào curate.json (tổng 398) và DB tại máy; chờ deploy. Chi tiết: `design/k7-linh-thu/loc4/ket-qua.md`, `sua-tay.json`.
 
-### G-149 ⚪ 🔓 Hình linh thú trên web: bóng đất bị viền sáng bọc thành mảng kem
+### G-149 ⚪ ✅ Hình linh thú trên web: bóng đất bị viền sáng bọc thành mảng kem
 - `ruot()` trong `tools/xuat_linh_thu.py` chỉ tách được bóng nằm đầu chuỗi SVG; bóng nằm trong nhóm con (khung 01 và nhiều khung khác) bị bọc viền sáng, thấy rõ trên nền tối. Có ở cả hình cũ đang chạy lẫn hình đợt 4. Sửa thì đổi luôn hình user đã duyệt, chờ user chốt.
 
-### G-148 🟠 🔓 Âm thú bốn mắt x00124: câu gốc có cánh, hình đã duyệt không cánh
+### G-148 🟠 ✅ Âm thú bốn mắt x00124: câu gốc có cánh, hình đã duyệt không cánh
 - Ro 567 tả "một đôi cánh khổng lồ"; hình ở `dot_bu.py` user đã duyệt không vẽ cánh. Chờ user chốt có thêm cánh không, không tự sửa.
 
-### G-147 🟠 🔓 Lô 4-03 tới hết đợt 4 linh thú: 4-10 đến 4-15 user tạm duyệt, từ 4-16 chưa duyệt (user cho chạy nốt rồi audit một lần, 2026-12-27)
+### G-147 🟠 ✅ Lô 4-03 tới hết đợt 4 linh thú: 4-10 đến 4-15 user tạm duyệt, từ 4-16 chưa duyệt (user cho chạy nốt rồi audit một lần, 2026-12-27)
 - 2026-12-27: ba con đầu người (xà yêu 4-04, Nhân Diện Giao 4-06, nhân diện tử giao 4-07) đã đổi sang đầu nhân vật k6, chờ user xem lại.
 - Chỗ suy đoán của 4-16 đến 4-20: xem changelog 2026-12-26-linh-thu-dot4-lo-03-51.
 - Chờ user: xem lại các mục đã ẩn và các chỗ suy đoán (danh sách trong changelog lô 03-51).
 - 2026-12-28: vẽ xong 51/51 lô; suy đoán đợt F (4-32 đến 4-43) ở mục "Đợt F" của changelog.
+- 2026-12-29 user chốt: con nào không góp ý là đã duyệt, tạm chấp nhận. Duyệt qua `design/k7-linh-thu/duyet-dot4.html` (sinh bằng `duyet_html.py`); góp ý ghi vào `duyet-gop-y.json`, viền đỏ = chưa sửa, viền vàng = đã sửa chờ xem lại. Đang chờ user dán danh sách góp ý.
+- 2026-12-29: user góp ý 67 con + G-148, G-149; đã sửa 65 mục, xuất web, chờ xem lại (viền vàng). Còn x00857, x00721, x00724, x00791: góp ý chưa rõ cần sửa gì, hỏi user.
+- 2026-12-29 vòng 2: user duyệt tất cả trừ 22 con; đã sửa cả 22 và xuất web, chờ xem lại. Bốn con x00857, x00721, x00724, x00791 coi là đã duyệt.
+  Vòng 3 (2026-12-29): user duyệt phần còn lại; sửa 4 con: x00761 theo mẫu `design/k7-linh-thu/mau-user/gau_vector.svg`, x00826 dời cánh về phía đầu, x01088 bỏ giọt nước, x00747 bỏ vạch móng. Chờ user xem.
+  Vòng 4: user duyệt tất cả trừ móng vuốt x00747; đã vẽ lại, chờ xem. Trang duyệt đánh dấu sẵn "Được" cho mục không góp ý.
+  2026-12-29: user duyệt cả đợt 4 ("ok rồi"), commit và deploy. Đóng.
 - Audit xong 2026-12-28 (`design/k7-linh-thu/audit-dot4.md`); hình đã xuất vào `web/`, chưa deploy.
 - DB tại máy đang ẩn 562 mục, máy chủ chưa deploy.
 - 2026-12-29: user chốt kiểu cánh thú bốn chân (`thu4.canh_vai()`), đã áp cho 10 con; các con còn lại vẫn chờ duyệt.

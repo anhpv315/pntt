@@ -86,7 +86,7 @@ def ac_quy():
 
 def ma_lang_song_thu():
     """2372: "song thủ ma lang" kéo xe đen của vệ sĩ Ma tộc; hiểu là sói hai đầu (suy đoán). Lông đen xám, đai cổ kéo xe, không giáp để khác cự lang song đầu (1982)."""
-    s = soi_nhieu('#4A4A56', '#34343E', '#7E7E8C', '#E0402E', [(-66, -172, .74, -7), (60, -166, .82, 7)])
+    s = soi_nhieu('#4A4A56', '#34343E', '#7E7E8C', '#E0402E', [(-44, -154, .76, -7), (44, -154, .82, 7)])
     dai = p('M-62,-108 C-30,-86 60,-86 104,-108 L104,-92 C60,-70 -30,-70 -62,-92Z', '#7A4A30', 3.2) + ''.join(e(x, y, 4, 4, '#C8A45A', 2) for x, y in ((-34, -88), (4, -80), (44, -80), (82, -90)))
     return sang_vien(tren_minh(s, dai), '#8C8CA0')
 

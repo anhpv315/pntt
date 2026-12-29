@@ -405,14 +405,17 @@ def _k6():
     return NV, {c.ten: c for _t, ds in luot_lon.BANG.values() for c in ds}
 
 
-def dau_k6(ten, x, y, r, **doi):
+def dau_k6(ten, x, y, r, manh=False, **doi):
     """Đầu người lấy nguyên từ nhân vật k6 đã vẽ (tóc sau + đầu), tâm (x, y), bán kính r; doi: thuộc tính đổi (toc, da, phu...)."""
     import copy
     NV, ds = _k6()
     c = copy.copy(ds[ten])
     for k, v in doi.items():
         setattr(c, k, v)
-    return f'<g transform="translate({x},0)">' + NV.back_hair(c, y, r, 1) + NV.head(c, y, r) + '</g>'
+    o = NV.back_hair(c, y, r, 1) + NV.head(c, y, r)
+    if manh:      # user 2026-12-29: nét đầu bị đậm hơn thân (nét k6 không co theo cỡ hình); cho nét co theo đầu
+        o = o.replace(' vector-effect="non-scaling-stroke"', '')
+    return f'<g transform="translate({x},0)">' + o + '</g>'
 
 
 def dau_k6_phu(ten):
@@ -503,3 +506,12 @@ def trung_nho(F, DM, CANH, mat, x=0, y=0, k=1, r=0):
 def chop(ma, x, y, rx, ry, mau, mo=.5, do=12):
     """Quầng sáng, đám mây màu mép nhòe."""
     return nhoe(ma, e(x, y, rx, ry, mau, 0), mo, do)
+
+def ong_mau(F, SOC, CANH, mat, *, GAN='#A9C4D0', LONG='#FFF1C4', kim=None, tren='', sau=''):
+    """Ong mẫu đàn ong đỏ (khung 20, đã duyệt đợt 2; user 2026-12-29: mọi loài ong đợt 4 dùng mẫu này, tô lại màu và thêm chi tiết):
+    hai đôi cánh, cổ lông, dấu trán, ba đốt chót bụng. Gốc giữa chân y=0, cao ~290."""
+    canh2 = d.doi_(p('M24,-108 C56,-122 108,-104 112,-70 C114,-44 82,-34 58,-48 C42,-60 30,-84 24,-108Z', CANH) + n_('M34,-102 C64,-94 86,-78 100,-58', 3, GAN))
+    dau = p('M0,-236 L7,-224 L0,-212 L-7,-224Z', kim or SOC, 2.6) + tren
+    s = ong_chinh(F, SOC, CANH, mat, LONG=LONG, GAN=GAN, kim=kim, kim_dai=14, sau=sau + canh2, tren=dau)
+    return bo_bong(s)
+

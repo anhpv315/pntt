@@ -33,13 +33,12 @@ def khue_trung():
 
 
 def thiet_phong():
-    """1286: hắc viên châu hóa thiết phong trên mình ngoằn ngoèo hồ quang ... to cỡ nắm tay, đen tuyền; là khôi lỗi. Đồng sỉn ngả đen, tấm ghép đinh tán, mắt và khớp neon (quy tắc khôi lỗi); hồ quang dáng tia đã chốt."""
-    F, S = '#5E5A4C', '#2E2D2A'
-    dinh = ''.join(e(x, y, 3.2, 3.2, '#B8A878', 1.8) for x, y in ((-26, -24), (0, -24), (60, -14), (94, 8), (114, 40)))
-    s = ong_ben('tp', F, S, '#B9BDB4', d.NEON, DM='#3A3934', GAN='#6E6A58', kim='#B8A878', kim_dai=34, them=dinh + d.cham_neon(-14, -4, 6) + d.cham_neon(84, 22, 5))
-    s = s.replace('#1A1C20', d.NEON_SANG)
-    tia = tia_set(((-44, 8, .42, 24), (66, -36, .42, -20), (112, 60, .4, 62), (48, 52, .34, 8)))
-    return G.dat(-6, -176, 1.16, s + tia)
+    """1286: thiết phong trên mình ngoằn ngoèo hồ quang, to cỡ nắm tay, đen tuyền; là khôi lỗi. User 2026-12-29: mẫu ong đã duyệt ở dạng khôi lỗi (đồng sỉn ngả đen, tấm ghép đinh tán, mắt và khớp neon), hồ quang."""
+    dinh = ''.join(e(x, y, 3.4, 3.4, '#B8A878', 1.8) for x, y in ((-28, -128), (28, -128), (-34, -76), (34, -76), (-34, -218), (34, -218)))
+    ghep = n_('M-44,-112 L-20,-104 L20,-104 L44,-112 M0,-240 L0,-236 M-52,-186 L-36,-180 M52,-186 L36,-180', 3, '#1C1B18')
+    s = ong_mau('#5E5A4C', '#2E2D2A', '#B9BDB4', d.NEON, GAN='#6E6A58', LONG='#8A846E', kim='#B8A878', tren=dinh + ghep + d.cham_neon(0, -126, 7)).replace('#1A1C20', d.NEON_SANG)
+    tia = tia_set(((-70, -96, .42, 24), (74, -130, .42, -20), (-96, -250, .34, 60), (96, -256, .34, -50)))
+    return G.dat(0, -34, 1.04, s + tia)
 
 
 def tieu_trung_do():

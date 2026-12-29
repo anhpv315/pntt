@@ -94,7 +94,7 @@ def la_mien():
 
 
 def am_thu_bon_mat():
-    """567-568: cự thú đứng hai chân, tay cầm cự bổng, bốn mắt huyết quang, lông cứng dựng đứng màu đen, da dày; phun âm phong. Dáng vượn suy từ "cánh tay vung cự bổng".
+    """567-568: cự thú đứng hai chân, một đôi cánh khổng lồ, tay cầm cự bổng, bốn mắt huyết quang, lông cứng dựng đứng màu đen, da dày; phun âm phong. Dáng vượn suy từ "cánh tay vung cự bổng".
     User 2026-12-25: lông chỉ gai gai như cự viên, Báo Lân Thú, không vẽ gai nhọn; bốn mắt vẽ đẹp hơn, thưa ra."""
     f = '#3B3A45'
     s = G.to(G.doc('04'), {'#53565F': f, '#757983': '#5A5966', '#6B6F79': '#26252E', '#B3A299': '#77727E', '#CDBDB3': '#94909A', '#7FD26A': '#F0303A'})
@@ -117,6 +117,10 @@ def am_thu_bon_mat():
     bong_ = G.dat(88, -50, 1, G.p('M-7,40 L-9,-20 C-18,-70 -26,-120 -20,-150 C-10,-168 14,-168 22,-150 C28,-120 18,-70 9,-20 L7,40Z', '#7A5636', 3.6)
                   + G.n_('M-8,-40 L-12,-88 M8,-60 L12,-112 M-2,-92 L-4,-128', 3, '#54381F') + ''.join(G.e(x, y, 5, 5, '#54381F', 0) for x, y in ((4, -136), (-12, -112), (6, -30))), 20)
     s = G.truoc(s, '<path d="M76,-68', bong_)
+    # user 2026-12-29 (G-148): chương 567 tả "một đôi cánh khổng lồ"; cánh màng sau lưng, hai nửa đối xứng
+    from bo4 import canh_o, canh_thit
+    c = canh_thit('#5A4A5E', '#2E2A36')
+    s = canh_o(c, 46, -138, 1.04, goc=-4) + canh_o(c, -46, -138, 1.04, trai=True, goc=-4) + s
     return d.T(s)
 
 
