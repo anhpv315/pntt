@@ -31,3 +31,4 @@ Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.
 
 ## Đợt 4
 - Áp các ca chốt (U-4 đến U-12, U-S1, U-S2), bỏ A171, G-049 không tính tầng công pháp; còn Côn Bằng.
+- Côn Bằng gộp về c00280. Tiêu chí: có linh trí, sống theo tộc, tu luyện = nhân vật; còn lại là linh thú/trùng.

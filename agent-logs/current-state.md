@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-29
 branch: web-wiki
 task: Rà soát nội dung tồn đọng và đóng gap
-state: PAUSED
-stopped_at: Đã áp các ca user chốt; còn Côn Bằng (G-090) chờ quyết; chưa deploy
-next: áp ca Côn Bằng; deploy khi user đồng ý
-blocker: user quyết ca Côn Bằng
+state: DONE
+stopped_at: Đã áp mọi ca user chốt, đóng gap nội dung tương ứng; DB local đã nạp, chưa deploy
+next: -
+blocker: -
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
 <!-- STATUS:END -->
 
