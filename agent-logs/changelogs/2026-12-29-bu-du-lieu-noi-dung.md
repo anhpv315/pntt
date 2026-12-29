@@ -24,3 +24,7 @@ Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.
 - Rà độc lập ngoại hình: bỏ 6, sửa 4 (khớp quote chưa đủ, phải kiểm đúng đối tượng).
 - SQL ngoài curate: data/audit/ra-soat/dong-gap.sql (chạy lại nếu dựng DB từ B5).
 - Vật phẩm (G-067, G-076, G-077) để phiên sau. Chưa deploy.
+
+## Đợt 3: quyết định của user
+- Gộp: Thiên Hỏa vào Hỏa Điểu, quả thực vào Trảm Linh Kiếm, Sơn Nhạc vào Kim Mao; gỡ Lâm Hiên; ẩn Huyền Thiên chi bảo. Quy tắc: danh tính suy luận không gộp.
+- Nạp phần bù vào DB (tools/pha2_bu_lo.py), nối place_id cho dòng đời, hồ sơ ca chờ chốt.

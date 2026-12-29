@@ -138,6 +138,11 @@ def load():
                          "UNION ALL SELECT entity_id, name FROM entity_names"):
         by[r['name'].strip().lower()].add(r['id'])
     name_id = {k: next(iter(v)) for k, v in by.items() if len(v) == 1}
+    locs = defaultdict(set)  # place chỉ tra trong địa danh: tên trùng với thế lực vẫn nối được (G-075)
+    for r in con.execute("SELECT n.entity_id id, n.name FROM entity_names n JOIN entities e ON e.id = n.entity_id "
+                         "WHERE e.etype = 'location'"):
+        locs[r['name'].strip().lower()].add(r['id'])
+    loc_id = {k: next(iter(v)) for k, v in locs.items() if len(v) == 1}
     rows, bad = [], []
     for p in sorted(glob.glob(os.path.join(OUT, 'result_*.json'))):
         x = json.load(open(p, encoding='utf-8'))
@@ -150,7 +155,7 @@ def load():
             place = (it.get('place') or '').strip()
             rows.append((x['id'], 1 if it.get('pre') else 0, at, seq2ro[at] if at else None, rv, seq2ro[rv],
                          it['type'], it['title'].strip(), (it.get('desc') or '').strip(), place,
-                         name_id.get(place.lower()) if place else None, (it.get('quote') or '').strip(),
+                         (loc_id.get(place.lower()) or name_id.get(place.lower())) if place else None, (it.get('quote') or '').strip(),
                          it.get('conf') or 'med'))
     con.executescript("""
     DROP TABLE IF EXISTS life_events;

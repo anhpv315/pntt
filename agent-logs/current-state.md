@@ -5,10 +5,10 @@ project: pntt
 updated: 2026-12-29
 branch: web-wiki
 task: Rà soát nội dung tồn đọng và đóng gap
-state: DONE
-stopped_at: Đã rà, sửa và đóng gap nội dung; còn các ca chờ user chốt; DB local đã nạp, chưa deploy
-next: -
-blocker: -
+state: PAUSED
+stopped_at: Đã áp quyết định của user, đóng thêm gap; còn các ca trong ho-so-cho-chot.md chờ chốt; chưa deploy
+next: áp các ca user chốt; deploy khi user đồng ý
+blocker: user chốt ho-so-cho-chot.md, G-049
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
 <!-- STATUS:END -->
 

@@ -3331,6 +3331,34 @@
    "from": [
     "l01306"
    ]
+  },
+  {
+   "code": "U-2",
+   "keep": "i00017",
+   "from": [
+    "i00126"
+   ]
+  },
+  {
+   "code": "U-3",
+   "keep": "x00008",
+   "from": [
+    "x00010"
+   ]
+  },
+  {
+   "code": "DD-1",
+   "keep": "i00049",
+   "from": [
+    "i00593"
+   ]
+  },
+  {
+   "code": "DD-2",
+   "keep": "c00274",
+   "from": [
+    "c01964"
+   ]
   }
  ],
  "cross": [
@@ -3525,6 +3553,13 @@
    "keep": "t00211",
    "from": [
     "i03399"
+   ]
+  },
+  {
+   "code": "U-1",
+   "keep": "x00006",
+   "from": [
+    "i00039"
    ]
   }
  ],
@@ -4094,7 +4129,8 @@
   "i00125",
   "i00046",
   "i02767",
-  "f00236"
+  "f00236",
+  "i00012"
  ],
  "retype": {
   "i00447": "thần thông"
@@ -4385,7 +4421,8 @@
  "not_char": {
   "c02923": "người dịch, ghi chú ngoài truyện",
   "c02901": "pháp tướng công pháp, không phải nhân vật",
-  "c03249": "pháp tướng công pháp, không phải nhân vật"
+  "c03249": "pháp tướng công pháp, không phải nhân vật",
+  "c01396": "tên lạc do lỗi nguồn (user chốt: không có nhân vật Lâm Hiên)"
  },
  "looks": [
   [

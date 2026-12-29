@@ -1,0 +1,244 @@
+[
+ {
+  "gap": "G-049",
+  "y": "289 lượt / 271 chuỗi cảnh giới chưa nhận diện",
+  "loai": "khong_sua",
+  "bang_chung": "data/pha2/realm_aliases.json unmapped: còn 271 chuỗi, đa số 1-3 lượt, là câu mô tả (võ công, mất công lực, Cự Viên, Kim Phù...), không phải bậc cảnh giới.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-049",
+  "y": "Quy 'Trường Xuân công tầng N' ≈ Luyện Khí tầng N",
+  "loai": "mo_ho",
+  "bang_chung": "Cần user đồng ý. Hàn Lập (c00001): DB ghi Trường Xuân công tầng 3 ở ch.30, tầng 6 ch.42, tầng 8 ch.74, nhưng 'Luyện Khí tầng tám' mãi ch.128; ch.137 lại ghi 'Trường Xuân công tầng 9', ch.143 'Luyện khí kỳ tầng chín' (hai cách gọi khớp nhau). Nếu đồng ý thì mốc Luyện Khí sớm lên khoảng ch.30; sửa ở tools/pha2_b2_realms.py rồi chạy lại B2.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-049",
+  "y": "Cấp yêu thú, Linh tộc, Ma tộc chưa quy đổi sang thang tu tiên",
+  "loai": "khong_sua",
+  "bang_chung": "Tính năng thiết kế thang cảnh giới (bảng realms đã giữ bậc riêng theo world); cần quyết định thiết kế, không phải lỗi dữ liệu.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "8 tên trong quyết định không khớp (override_unmatched)",
+  "loai": "da_xu_ly",
+  "bang_chung": "character_names đã có: Địa Huyết đạo hữu (c00054), linh khu của Hàn Lập (c00170), (Mộ Lan) thần sư họ Trọng (c00199), lão giả một sừng (c00171), lục bào lão giả (c00125), Ngân phát lão giả (c00232), Linh Lung đạo hữu (c00002).",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Tên còn thiếu: 'Nam Cung Nguyệt', 'Cung Uyển'",
+  "loai": "khong_sua",
+  "bang_chung": "ch.749 chỉ là lỗi dịch một lần ('người đánh lén Nam Cung Nguyệt'); 'Cung Uyển' là chuỗi cụt. Không có giá trị làm tên gọi.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Kim Đồng / Phệ Kim Trùng Vương; Minh Nhất / Minh Trùng Mẫu; Thanh Long thượng nhân / Thanh Huyết Nhân",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00180 có tên 'Phệ Kim Trùng Vương' (x00005 đã hidden); c00070 có 'Minh Nhất' (x00013 hidden); c00174 có 'Thanh Huyết Nhân'.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Linh Lung / Lung Mộng / Ngân Nguyệt",
+  "loai": "khong_sua",
+  "bang_chung": "'Linh Lung đạo hữu' đã vào c00002; c00120 Lung Mộng giữ trang riêng (nửa nguyên thần tách ra). User chốt: danh tính suy luận không gộp.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Niết Sào / Niết Bàn",
+  "loai": "khong_sua",
+  "bang_chung": "c03137 (ch.2093): mô tả ghi 'truyện không nói rõ có phải Niết Bàn hay không'. Suy luận, không gộp.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Lăng Phi Tiên",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00594 một trang, gồm 'Lăng Phi Tiên' (ch.2044, 2387) và 'Thạch Tiêm Vân' (ch.2385), cả hai đều được gọi là mẹ của Chu Quả Nhi.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Nhóm Xa huynh / Ô tiên tử / Minh đạo hữu; Địa Mộng / Phụng tông chủ / Thiên Khuyết; Vạn Linh / Linh Vân",
+  "loai": "da_xu_ly",
+  "bang_chung": "Đã là các id riêng (c03227, c03503, c00620, c03502, x00857); 'Xa huynh', 'Minh đạo hữu' là cách xưng hô dùng cho nhiều người; không còn thực thể 'Linh Vân'. Không có căn cứ gộp thêm.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-050",
+  "y": "Nhân vật cách gọi chung chưa ghép người có tên",
+  "loai": "khong_sua",
+  "bang_chung": "Còn khoảng 2.276 id cờ generic (lúc ghi gap là 2.663); đang ẩn. Chỉ ghép khi văn bản nói rõ; rà hết cần khoảng 45 lô x 50 id.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-072",
+  "y": "Nhãn B11 chủ yếu suy từ mô tả, conf low",
+  "loai": "khong_sua",
+  "bang_chung": "entity_class conf low còn 1.538 (item 1.019, technique 306, creature 213), khoảng 31 lô x 50. Web đã hiện '?'. Nếu muốn làm một phần: chỉ 35 mục conf low có tier >= 4, đủ cho 1 subagent.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(1) B13 chỉ đọc chương ứng viên, thiếu mốc lớn",
+  "loai": "da_xu_ly",
+  "bang_chung": "B14 Dòng đời thay B13 cho đối tượng chính (744 sinh vật/vật phẩm và nhân vật chính); web ẩn mục B13 khi có B14.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(2) Đa số chỉ 1 giai đoạn, lô đọc lướt",
+  "loai": "khong_sua",
+  "bang_chung": "Chỉ ảnh hưởng các đối tượng chưa có B14 (146 subj còn dùng transforms). Muốn đủ thì chạy B14 cho chúng, khoảng 7 lượt subagent.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(3) Sơ đồ một chuỗi thẳng, chưa vẽ nhánh",
+  "loai": "khong_sua",
+  "bang_chung": "Tính năng web.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(4a) i01818 'thi thể Triệu thành chủ' thực là thi thể Tử bào đại hán",
+  "loai": "da_xu_ly",
+  "bang_chung": "Không phải lỗi: ch.1225 Tử bào đại hán tự xưng 'Triệu mỗ', bị hỏi về cháu gái Đại Nhi, tức chính là Triệu thành chủ; ch.1226 là thi thể ấy. Tên giữ nguyên.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(4b) i00111 'Ngân chung' gộp chuông ch.1935",
+  "loai": "da_xu_ly",
+  "bang_chung": "curate va.bo_transform [i00111,1935] đã áp; lần nhắc của i00111 chỉ còn ch.597-741.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-074",
+  "y": "(4c) x00145 / c01964 Thiên Sát Ma Thi trùng",
+  "loai": "can_sua",
+  "bang_chung": "x00145 đã redirect vào c00274, còn c01964 (1 lần nhắc, ch.1137). ch.1137 'Thiên Sát ma Thi bị lạc trong Truỵ Ma Cốc năm xưa' là đúng con của Hàn Lập mà c00274 đã mang tên (ch.1133, 1143). Đã chạy thử trên bản sao.",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DD-2",
+    "keep": "c00274",
+    "from": [
+     "c01964"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-074",
+  "y": "(5) Nhiều giai đoạn ghi ở chương kể lại, conf low/med",
+  "loai": "khong_sua",
+  "bang_chung": "Đúng cách ghi at/reveal; chỉ còn ở B13.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-075",
+  "y": "(1) Ngân Nguyệt có trở lại thân phận vương phi không",
+  "loai": "da_xu_ly",
+  "bang_chung": "Gap tự ghi ĐÃ GIẢI QUYẾT, có 2 mốc sửa tay trong result_Z_manual.json.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-075",
+  "y": "(2) at khác reveal, quote lấy câu kề",
+  "loai": "khong_sua",
+  "bang_chung": "Thiết kế chống spoil; quote kề cận đã gắn conf med.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-075",
+  "y": "(3) Hàn Lập phần 1-2 đọc theo tóm tắt ngoài chương trọng điểm",
+  "loai": "khong_sua",
+  "bang_chung": "Muốn đọc toàn văn cần đọc lại hàng trăm chương, khoảng 4-6 subagent; chưa thấy lỗi cụ thể.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-075",
+  "y": "(4) Nhiều mốc chưa nối place_id",
+  "loai": "can_sua",
+  "bang_chung": "2.281 mốc có place mà thiếu place_id; 1.655 mốc (68 địa danh) khớp đúng một địa danh, hụt vì load() đòi tên duy nhất trên MỌI loại (vd Thiên Uyên Thành f00065 + l00004). Sửa trong tools/pha2_b14_life.py load(): place_id tra từ điển chỉ gồm etype='location' (SQL tay sẽ mất khi load lại; lower() của SQLite không xử lý chữ Việt). Đã chạy thử đoạn Python trên bản sao: 1.655 dòng, integrity ok.",
+  "thao_tac": {
+   "op": "code",
+   "entry": {
+    "file": "tools/pha2_b14_life.py",
+    "sua": "thêm loc_id = {tên.lower(): id} từ entity_names JOIN entities WHERE etype='location' (chỉ tên trỏ 1 id); place_id = loc_id.get(place.lower()) or name_id.get(place.lower())",
+    "ap_ngay": "UPDATE life_events SET place_id=:id WHERE rowid=:rid AND place_id IS NULL (lặp bằng Python)"
+   }
+  }
+ },
+ {
+  "gap": "G-075",
+  "y": "(5) Ngoại hình sinh vật/vật phẩm thiếu",
+  "loai": "khong_sua",
+  "bang_chung": "Đã bù phần lớn; còn 25 sinh vật và 233 vật phẩm có dòng đời nhưng chưa có ngoại hình. Vật phẩm thuộc phần vẽ để phiên sau; 25 sinh vật bù được bằng 1 subagent nếu cần.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-105",
+  "y": "i00593 'linh nhũ' ch.1871 là vật nào",
+  "loai": "can_sua",
+  "bang_chung": "Văn bản nói rõ: ch.1807 Hàn Lập chào đổi 'Minh Hà linh nhũ' (lọ cuối) với Lũng gia lão tổ; ch.1871 lão tổ thu linh nhũ, giao Kình Thiên Cự Thuyền. Là i00049 Minh Hà thần nhũ (cho-chot mục 7 ghi bằng chứng yếu; nay đã đọc chương). Đã chạy thử trên bản sao.",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DD-1",
+    "keep": "i00049",
+    "from": [
+     "i00593"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-105",
+  "y": "i00459 'Hỏa Đỉnh' ch.1773",
+  "loai": "da_xu_ly",
+  "bang_chung": "curate va.bo_nhac [i00459,[1773]] đã áp; i00459 chỉ còn lần nhắc ch.1044-1074.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-105",
+  "y": "c00538 La Hầu 1 hay 2 cá thể (với x00177)",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1448 Hàn Lập chỉ suy đoán Minh Hà chi địa là xác một con La Hầu khác con ở Nhân giới; ch.2387 là Chân Linh La Hầu chết trong Tiểu Linh Thiên. Suy luận, giữ riêng (user chốt không gộp).",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-105",
+  "y": "alias, owner, mốc conf low/thiếu; mốc trùng ý; mốc phần tách về id gốc",
+  "loai": "da_xu_ly",
+  "bang_chung": "Gap ghi đã rà 156 mục 2026-12-24, phần mơ hồ sang G-124; ý load lại đã sửa ở G-112.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-113",
+  "y": "(a) split không chuyển mốc pre (vd i00509)",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00509 hiện 0 mốc. Đã soát mọi mốc pre của nguồn các split: reveal đều không trỏ vào phần tách (i00294 reveal 1875 thuộc chính hồ lô 1649-1875 còn ở id gốc). Code vẫn không tự chuyển mốc pre, lưu ý khi thêm split mới.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-113",
+  "y": "(b) ngưỡng 150/3 chương trong resplit_life là heuristic",
+  "loai": "khong_sua",
+  "bang_chung": "Chỉ tác động khi có file kết quả B14 mới; đổi sang danh sách mốc trong curate.json là việc refactor, chưa thấy lỗi.",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-113",
+  "y": "(c) log lỗi Caddy có ghi IP thô không",
+  "loai": "khong_sua",
+  "bang_chung": "deploy/pntt.caddy không bật access log; log lỗi nằm trên server, chưa kiểm được từ repo. web/templates/privacy.html đã ghi 'có thể ghi IP vào nhật ký lỗi ngắn hạn'.",
+  "thao_tac": null
+ }
+]
