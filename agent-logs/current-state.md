@@ -4,9 +4,9 @@
 project: pntt
 updated: 2026-12-29
 branch: web-wiki
-task: Bù dữ liệu nội dung tồn đọng (B14, ngoại hình linh thú)
+task: Rà soát nội dung tồn đọng và đóng gap
 state: DONE
-stopped_at: B14 đủ 100%, thêm 70 mục ngoại hình, đóng 6 gaps; DB local đã nạp, chưa deploy
+stopped_at: Đã rà, sửa và đóng gap nội dung; còn các ca chờ user chốt; DB local đã nạp, chưa deploy
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md

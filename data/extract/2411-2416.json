@@ -274,6 +274,26 @@
       ],
       "named": false,
       "first_chapter": 2414
+    },
+    {
+      "name": "Hỏa Tu Tử",
+      "aliases": [
+        "người tí hon đỏ đậm",
+        "Đốm lửa"
+      ],
+      "gender": "",
+      "race": "",
+      "origin": "do Mã Lương mang từ Tiên giới tới (theo suy đoán của Hiên Cửu Linh)",
+      "age_note": "",
+      "appearance": "người tí hon đỏ đậm, hiện ra từ đốm lửa cỡ quả trứng gà",
+      "personality": "",
+      "description": "Bị Mã Lương cấm chế thần hồn, điều khiển đi phá mắt trận; thua Hiên Cửu Linh rồi bị phong vào hộp ngọc.",
+      "identity_hints": [
+        "gắn với Hỏa Tu Thú",
+        "người tí hon trong hộp ngọc của Mã Lương"
+      ],
+      "named": true,
+      "first_chapter": 2411
     }
   ],
   "creatures": [
@@ -316,6 +336,14 @@
       "abilities": "",
       "owner": "lão già nắm gậy vàng",
       "first_chapter": 2414
+    },
+    {
+      "name": "huyết linh khổng lồ",
+      "type": "khác",
+      "description": "Bốn người khổng lồ đỏ rực đầu trọc do đám mây máu của Mã Lương hóa thành.",
+      "abilities": "thân bất tử, tan thành mây máu rồi tái tạo; xúc tua đỏ",
+      "owner": "Mã Lương",
+      "first_chapter": 2411
     }
   ],
   "locations": [
@@ -476,6 +504,38 @@
       "effects": "hợp từ hai cự kiếm vàng của Pháp Tướng Ô Linh, chống huyết ấn",
       "owner": "Ô Linh phu nhân",
       "first_chapter": 2415
+    },
+    {
+      "name": "vật hình con thoi màu bạc",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Dài hơn trăm trượng, xuyên phá huyết giao.",
+      "owner": "Ngân Cương Tử",
+      "first_chapter": 2412
+    },
+    {
+      "name": "búa lớn bảy màu",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Bóng búa dài hơn ngàn trượng chém huyết ấn.",
+      "owner": "nữ tử mặc cung trang xanh nhạt",
+      "first_chapter": 2414
+    },
+    {
+      "name": "phi đao của Minh Tôn",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Phun từ miệng, hóa cầu vồng chém khung xương Mã Lương.",
+      "owner": "Minh Tôn",
+      "first_chapter": 2416
+    },
+    {
+      "name": "chiến giáp như thủy tinh",
+      "type": "pháp bảo",
+      "grade": "",
+      "effects": "Phù văn tím vàng đẩy bật phi kiếm và đòn công kích.",
+      "owner": "Mã Lương",
+      "first_chapter": 2416
     }
   ],
   "techniques": [
@@ -1064,6 +1124,28 @@
       "chapter": 2416,
       "note": "",
       "quote": "biến hoá thành một hư ảnh mờ mờ",
+      "kind": "explicit"
+    },
+    {
+      "entity": "Dương Lộc",
+      "entity_type": "creature",
+      "attribute": "status",
+      "old_value": "giao chiến",
+      "new_value": "chết, bị chặt đầu",
+      "chapter": 2411,
+      "note": "Mã Lương thấy qua quầng sáng",
+      "quote": "sách thêm cái đầu của con thú không lồ",
+      "kind": "inferred"
+    },
+    {
+      "entity": "Hiên Cửu Linh",
+      "entity_type": "character",
+      "attribute": "location",
+      "old_value": "chỗ đấu Hỏa Tu Thú",
+      "new_value": "được truyền tống về vầng trăng của Minh Tôn",
+      "chapter": 2412,
+      "note": "mất nửa thân thể",
+      "quote": "Một pháp trận bằng ánh sáng hiện ra trên vầng tròn",
       "kind": "explicit"
     }
   ],

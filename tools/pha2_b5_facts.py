@@ -22,6 +22,11 @@ ETYPE_TABLE = {"character": "character", "creature": "creature", "item": "item",
                "location": "location"}
 
 
+def as_list(v):
+    """Vài lô ghi consequences là chuỗi "a|b" thay vì list."""
+    return [t.strip() for t in v.split('|') if t.strip()] if isinstance(v, str) else v or []
+
+
 def clamp(e, skip):
     """Chương kết thúc rơi vào skip_seq (vd khối trùng 1808-1870, G-036) -> lùi về seq hợp lệ gần nhất."""
     while e is not None and e in skip:
@@ -197,7 +202,7 @@ def main():
                 "consequences,winner,methods,time_marker,kind) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
                     b, ev.get("name"), ev.get("type"), s, e, ro.get(s), ro.get(e), ev.get("location"),
                     L.link(ev.get("location"), b, s, "location") if ev.get("location") else None, ev.get("cause"),
-                    ev.get("outcome"), json.dumps(ev.get("consequences") or [], ensure_ascii=False), ev.get("winner"),
+                    ev.get("outcome"), json.dumps(as_list(ev.get("consequences")), ensure_ascii=False), ev.get("winner"),
                     ev.get("methods"), ev.get("time_marker"), ev.get("kind")))
             eid = cur.lastrowid
             ev_key[(b, norm(ev.get("name")))] = eid

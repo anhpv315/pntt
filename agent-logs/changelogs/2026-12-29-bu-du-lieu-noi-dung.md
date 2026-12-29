@@ -18,3 +18,9 @@ Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.
 - B14: thêm dòng đời cho 9 đối tượng.
 - curate.json looks_add: +70 mục; b13/result_06.json: Lục Dực Sương Công mốc 1157 bốn cánh.
 - Chưa deploy.
+
+## Đợt 2: rà soát và đóng gap
+- Sửa 230 quote/số chương, viết lại 48 tóm tắt, xoá 3 quan hệ sai, gộp/tách thực thể, sửa 119 sự kiện có consequences lưu sai dạng (pha2_b5_facts.py).
+- Rà độc lập ngoại hình: bỏ 6, sửa 4 (khớp quote chưa đủ, phải kiểm đúng đối tượng).
+- SQL ngoài curate: data/audit/ra-soat/dong-gap.sql (chạy lại nếu dựng DB từ B5).
+- Vật phẩm (G-067, G-076, G-077) để phiên sau. Chưa deploy.

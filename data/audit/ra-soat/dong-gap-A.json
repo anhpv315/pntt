@@ -1,0 +1,709 @@
+[
+ {
+  "gap": "G-007",
+  "y": "Từ Hưng/Dư Hưng, Lữ/Lỗ Thiên Mông, Trung/Chung Ngô",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00900, c00386, c00132 đã có alias cả hai cách viết, một id",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Yểm Nguyệt/Nguyện/Nguyêt",
+  "loai": "da_xu_ly",
+  "bang_chung": "f00013 Yểm Nguyệt Tông một id",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Mặc Phương/Phượng/Phong Vũ",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00152 Mặc Phượng Vũ một id",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Bạch Tri chu = Huyết Ngọc tri chu",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00016 có alias Bạch Tri chu",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Điền mỗ = Điền Bất Khuyết",
+  "loai": "can_sua",
+  "bang_chung": "ch.355 \"nam tử diễm lệ ... gặp qua ở Yến Linh bảo\" (tức ch.254 c00895), cùng đoạn xưng \"Điền công tử\"; ch.259 nêu tên Điền Bất Khuyết",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-1",
+    "keep": "c00258",
+    "from": [
+     "c00895"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-007",
+  "y": "Lữ Lạc = trung niên họ Lữ (seq 658)",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00029 đã có alias trung niên họ Lữ; ch.652 cùng người",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "\"lão giả họ Hồ\" ra lệnh cấm địa là lão giả họ Phùng",
+  "loai": "can_sua",
+  "bang_chung": "ch.619: người cầm đầu ra lệnh là \"lão giả họ Phùng\"; \"gian tế họ Hồ\" là người khác (chỉ được nhắc). Alias \"lão giả họ Hồ\" gán sai",
+  "thao_tac": {
+   "op": "strip",
+   "entry": {
+    "code": "DA-2",
+    "from": "c01277",
+    "aliases": [
+     "lão giả họ Hồ"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-007",
+  "y": "Cổ Kiếm Viện (582) = Cổ Kiếm Môn",
+  "loai": "can_sua",
+  "bang_chung": "ch.582 bộ ba \"Cổ Kiếm Viện, Lạc Vân Tông, Bách Xảo Viện\", ch.583 cùng bộ ba viết \"Cổ Kiếm Môn\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-3",
+    "keep": "f00030",
+    "from": [
+     "f00345"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-007",
+  "y": "Tử Tinh = Tử Linh",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00004 có alias Tử Tinh",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Vị trí Khê Quốc mâu thuẫn; Tam/Tứ muội seq 297",
+  "loai": "khong_sua",
+  "bang_chung": "mâu thuẫn trong nguồn, không có trường DB cần đổi",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "seq 262 gộp chương, thiếu chương, nhiễu \"Quyển N\"",
+  "loai": "khong_sua",
+  "bang_chung": "thuộc nguồn/chia chương (pntt-audit), không phải thực thể",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-007",
+  "y": "Tóm tắt ngắn seq 77, 441, 728-730, 750, 760",
+  "loai": "da_xu_ly",
+  "bang_chung": "chapter_summaries các seq này hiện đều đủ 3 câu trở lên",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "Hoàng/Hỏa Long Sơn; Âm/Ấm thượng sư; Trọng thần sư",
+  "loai": "da_xu_ly",
+  "bang_chung": "l00075, c01379, c00199 đều một id",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "Nam Cung Uyển/Nguyệt/Cung Uyển; Nam Cung Bình",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00003 một id; Nam Cung Bình là tên giả của chính nàng (ch.689-693)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "Mộ Phái Linh bị gọi \"Mạc đạo hữu\"",
+  "loai": "khong_sua",
+  "bang_chung": "ch.750 lỗi nguồn, giữ làm alias như các lỗi gõ khác (đã nằm trong c00017)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "Lữ sư huynh/\"Cổ tiền bối\"",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00029 một id, không còn mục Cổ riêng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "Trần Xảo Thiên/Thiến",
+  "loai": "khong_sua",
+  "bang_chung": "ch.766: Thiên là anh, Thiến là em; hai id c01457/c00112 đúng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-011",
+  "y": "\"Lâm Hiên\" lạ ở seq 723",
+  "loai": "mo_ho",
+  "bang_chung": "ch.723 \"Lâm Hiên than thở\" trả lời Hàn Lập trong đại điện Thiên Đạo Minh, chỉ xuất hiện 1 lần, người hỏi trước là Long Hàm/lão giả họ Huống; nghi lỗi nguồn. Đề xuất: gỡ khỏi danh sách nhân vật (not_char)",
+  "thao_tac": {
+   "op": "not_char",
+   "entry": {
+    "c01396": "tên lạc trong nguồn seq 723"
+   }
+  }
+ },
+ {
+  "gap": "G-011",
+  "y": "Nữ tử họ Nhạc = đệ nhất nữ thượng sư Mộ Lan",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00084 đã gộp alias",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(1) \"Vương môn chủ\" seq 1153 = môn chủ Quỷ Linh Môn",
+  "loai": "can_sua",
+  "bang_chung": "c01972 (quan hệ cha con với Vương Thiền) là môn chủ đã chết trong Trụy Ma cốc, ch.812/824 = c00286",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-4",
+    "keep": "c00286",
+    "from": [
+     "c01972"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(1) Vương Thiên Cổ tách khỏi Vương môn chủ",
+  "loai": "can_sua",
+  "bang_chung": "ch.812 \"Vương môn chủ cùng Vương Thiên Cổ đạo hữu đã chết\": hai người; c00053 còn alias \"Vương môn chủ\" sai",
+  "thao_tac": {
+   "op": "strip",
+   "entry": {
+    "code": "DA-5",
+    "from": "c00053",
+    "aliases": [
+     "Vương môn chủ"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(2) Hoàn Thương Kì và biến thể; Quỳnh Thử; Hoàng Lương",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00517, f00142, c00215 đã gộp; không còn mục thừa",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(3) Diệp Dĩnh = bạch bào thiếu nữ",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00041 đã gộp",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(3) \"Tiếu Sinh Sinh\" không phải tên",
+  "loai": "can_sua",
+  "bang_chung": "ch.1305 \"bạch bào thiếu nữ tiếu sinh sinh đang đứng\" là từ tả dáng; đang là alias của c00041",
+  "thao_tac": {
+   "op": "strip",
+   "entry": {
+    "code": "DA-6",
+    "from": "c00041",
+    "aliases": [
+     "Tiếu Sinh Sinh"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(4)(5) Lũng Đông, Lý huynh, Du tiên tử=Tiểu Hồng; \"Du Hồng\"",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00103, c00523, c00080",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(6) Phong Nguyên = Thiên Nguyên đại lục",
+  "loai": "can_sua",
+  "bang_chung": "ch.1346 bán đảo nối \"Phong Nguyên đại lục\", ch.1347 cùng hành trình tới \"bờ biển của Thiên Nguyên đại lục\"; 1704/1736 dùng cho đại lục của Nhân tộc",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-7",
+    "keep": "l00011",
+    "from": [
+     "l00079"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(8) thanh bào lão giả / nhị yêu Phương Tiêm",
+  "loai": "khong_sua",
+  "bang_chung": "ch.880-884 truyện không nói thẳng danh tính",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(9) lão già họ Lý/Vương; \"Hình sảo\"",
+  "loai": "khong_sua",
+  "bang_chung": "nguồn không phân định; ch.827 \"Hình sảo\" là một người thật",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(10) Viên đạo hữu / Tĩnh Viễn đại sư",
+  "loai": "khong_sua",
+  "bang_chung": "không đủ căn cứ ghép, là mục generic",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Thanh/Tranh Trúc; Minh lão quái=Phỉ Thúy Giao Long; Ô/Điểu linh tộc; Lão xích tu; \"nam tử họ Từ\"; Hiên Nghiễm",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00001, c00165, c00532 đã gộp; mô tả c02149 ghi \"hai năm trước\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Công Tôn lão ma = Công Dương Kĩ",
+  "loai": "can_sua",
+  "bang_chung": "ch.1263 bảo đi tìm \"Công Dương Kĩ\" mượn phiên rồi nói \"sẽ nợ Công Tôn lão ma một món nợ nhân tình\": cùng người",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-8",
+    "keep": "c02140",
+    "from": [
+     "c02141"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Tư trưởng lão (1777) = Tư trưởng lão Thiên Bằng",
+  "loai": "can_sua",
+  "bang_chung": "ch.1777 lão giả râu đỏ Hợp Thể sơ kỳ Thiên Bằng tộc, trùng c00532",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-9",
+    "keep": "c00532",
+    "from": [
+     "c02777"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Đại Nguyên kiếm trận = Đại Canh Kiếm Trận",
+  "loai": "can_sua",
+  "bang_chung": "ch.1323 \"bày ra đại nguyên kiếm trận\" rồi ngay sau \"uy lực của đại canh kiếm trận\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-10",
+    "keep": "t00010",
+    "from": [
+     "t00176"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Quỷ Bà = Quỷ Phiền",
+  "loai": "can_sua",
+  "bang_chung": "ch.1410 Nghiên Lệ \"được Quỷ Phiền thu làm môn hạ\", Hàn đáp \"môn hạ của Quỷ Bà\"; \"quỷ bà\" 1417 cùng người",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-11",
+    "keep": "c00081",
+    "from": [
+     "c02351",
+     "c02353"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(11) Giám Sát Thiên Vệ mặt sẹo; Bị Thức/giác thứu tộc; sào huyệt tầng 2/3",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1367-1368 hai tộc khác nhau; phần còn lại truyện không nói",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Nguyên Lệ; Vô huynh=Nguyên; Nanh huynh; Lục phu nhân (1497); Giản đạo hữu; \"Phong Vô đại lục\"",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00027, c00543, c00545, c00544, c02385; không còn mục Phong Vô",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Mẫn đạo hữu (1465) = thanh niên một sừng (1467)",
+  "loai": "can_sua",
+  "bang_chung": "ch.1465 thanh niên một sừng được gã mắt cá gọi \"Mẫn đạo hữu\"; ch.1467 lại gọi \"Mẫn huynh\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-12",
+    "keep": "c02384",
+    "from": [
+     "c02381"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Hoằng huynh (1494) = Hoằng mỗ (1497)",
+  "loai": "can_sua",
+  "bang_chung": "ch.1494 Nguyên gọi dị tộc trong hồng quang là \"Hoằng huynh\"; ch.1497 dị tộc trong hồng quang xưng \"Hoằng mỗ\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-13",
+    "keep": "c02414",
+    "from": [
+     "c02413"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Đại hỏa lục vs Lôi Minh đại hỏa lục",
+  "loai": "mo_ho",
+  "bang_chung": "ch.1491 \"trở lại Đại hỏa lục\", ch.1493 \"truyền tống trở về Lôi Minh đại hỏa lục\"; đề xuất gộp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-M1",
+    "keep": "l00973",
+    "from": [
+     "l00972"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Thạch Kiền tộc vs Thạch Kiến tộc",
+  "loai": "mo_ho",
+  "bang_chung": "ch.1515-1517 viết \"Thạch Kiền\", từ 1529 viết \"Thạch Kiến\", đều trong Thiên Vân; không có câu nối thẳng. Đề xuất gộp vào f00051",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-M2",
+    "keep": "f00051",
+    "from": [
+     "f00230"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Giác Đổng vs Giác Xi tộc",
+  "loai": "khong_sua",
+  "bang_chung": "hai tộc khác nhau (ch.1517 kể Giác Đổng cạnh Dạ tộc)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-018",
+  "y": "(12) Huyền Thiên Quả Thật = Huyền Thiên quả thực",
+  "loai": "can_sua",
+  "bang_chung": "ch.1409/1469 \"Huyền Thiên Quả Thật\" là quả Hàn Lập nuôi bằng lục dịch, cùng vật ch.1264-1265. Trảm Linh Kiếm vẫn giữ riêng (cho-chot #6)",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-14",
+    "keep": "i00126",
+    "from": [
+     "i00297"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-021",
+  "y": "\"ấn ký\" ghi item (1443)",
+  "loai": "da_xu_ly",
+  "bang_chung": "không còn item tên ấn ký",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-021",
+  "y": "concepts còn \"?\"; hai Đại Tế Ti",
+  "loai": "da_xu_ly",
+  "bang_chung": "không còn concept chứa \"?\"; c02383/c02403 là hai người ở hai cảnh khác nhau",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-021",
+  "y": "consequences bị tách sai",
+  "loai": "can_sua",
+  "bang_chung": "118 events có consequences bị cắt thành từng ký tự (vd #676 seq 745 \"Hai bên ngừng chiến\"), do chuỗi bị coi như list. Chưa có op trong curate: sửa tools/pha2_b5_facts.py (str thì split(\"|\")) và chạy UPDATE tương đương cho DB",
+  "thao_tac": {
+   "op": "code:events.consequences",
+   "entry": {
+    "code": "DA-CQ",
+    "rule": "nếu mọi phần tử dài <=1 thì consequences = ''.join(list).split('|')"
+   }
+  }
+ },
+ {
+  "gap": "G-021",
+  "y": "realms chứa \"yêu vương Lục Túc\", \"kiếm tâm thông linh\"",
+  "loai": "khong_sua",
+  "bang_chung": "realms không còn; realm_alias \"yêu vương Lục Túc\" đã phân loại yeu_vuong, không bản ghi dùng; \"kiếm tâm thông linh\" là concept đúng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-021",
+  "y": "seq 1449 chỉ đọc bản xem trước",
+  "loai": "da_xu_ly",
+  "bang_chung": "tóm tắt seq 1449 khớp đoạn mở đầu (truyền tống tới ngọc thai cùng Nghiên Lệ)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-024",
+  "y": "Tiêm Tiêm / Tinh Tộc nữ tử",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00067: ch.1544 \"Tinh tộc nữ tử Tiêm Tiêm\", cùng người",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-024",
+  "y": "Thực Tâm thảo = Thực Độc thảo (kể cả Thực Độc tiên thảo)",
+  "loai": "can_sua",
+  "bang_chung": "ch.1643 tiêu đề \"Thực Độc thảo\", thân bài tả đúng cây đó là \"Thực Tâm thảo\"; i02804 ghi \"còn gọi Thực Độc thảo\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-15",
+    "keep": "i00214",
+    "from": [
+     "i02477",
+     "i02804"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-024",
+  "y": "Việt Tông Hóa Thần hậu/trung kỳ",
+  "loai": "khong_sua",
+  "bang_chung": "mâu thuẫn nguồn (1544/1545), không có state_change cảnh giới",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-024",
+  "y": "chuột bay ở hai bảng; Lục Phát; Thái tiền bối = Thải Lưu Anh",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00746 chỉ ở creatures; c00222, c00056 đã gộp",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-024",
+  "y": "\"Thiếu chủ\"/\"Cự thủ\"",
+  "loai": "khong_sua",
+  "bang_chung": "mục generic, Cự thủ đã chốt giữ ẩn (cho-chot #12)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-024",
+  "y": "Thải Lưu Anh bị tạo thành item",
+  "loai": "can_sua",
+  "bang_chung": "ch.1773 \"vận dụng Thải Lưu Anh đổi lấy Tinh Nguyệt Dịch\": là người c00056, không phải vật",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "i02767"
+  }
+ },
+ {
+  "gap": "G-024",
+  "y": "Xuân Lệ = Xuân Lê kiếm trận (công pháp)",
+  "loai": "can_sua",
+  "bang_chung": "ch.1457/1555/1586 cùng một kiếm trận của Hàn Lập, hai cách viết",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-17",
+    "keep": "t00045",
+    "from": [
+     "t00103"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-024",
+  "y": "item \"Xuân Lệ kiếm trận\" trùng công pháp",
+  "loai": "can_sua",
+  "bang_chung": "ch.1566 là kiếm trận, không phải vật",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DA-18",
+    "keep": "t00045",
+    "from": [
+     "i02319"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-024",
+  "y": "Cự thừ = Cự thử",
+  "loai": "can_sua",
+  "bang_chung": "ch.1592 \"tin tức Cự thừ bị Hàn Lập đánh chết\" là Cự thử ở ch.1578-1584",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DA-19",
+    "keep": "x00193",
+    "from": [
+     "c02536"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-024",
+  "y": "hai \"Ám thú vương\" gộp một mục",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1619-1620 đúng là hai con, nhưng x00027 là tên loại (đầu đàn), mỗi con không có tên; tách không thêm thông tin",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-025",
+  "y": "\"quyển đan dược đỏ đậm\"",
+  "loai": "can_sua",
+  "bang_chung": "ch.1659 \"một khoả đan dược màu đỏ đậm\" cho ốc sên ăn",
+  "thao_tac": {
+   "op": "va.ten",
+   "entry": [
+    "i02518",
+    "viên đan dược đỏ đậm"
+   ]
+  }
+ },
+ {
+  "gap": "G-025",
+  "y": "tên mô tả cho rắn mối, ốc sên",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1659 nguồn không đặt tên",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-025",
+  "y": "\"Yên đạo hữu\"/\"Bảo đạo hữu\"",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1702 nguồn xưng hô lẫn, c02655 đã ghi cả hai",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-025",
+  "y": "Mê Thận/Mê Trận Ảo Cảnh; Bạch Quả Nhi; Nguyệt Hoa; Cửu Linh/Tiên sơn; Thâm/Thiên Uyên",
+  "loai": "da_xu_ly",
+  "bang_chung": "t00854, c00043, c00565, l00051 (l00815 Cửu Linh Sơn ch.1136 là nơi khác); không có mục Thâm Uyên",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-025",
+  "y": "Kinh Chập Quyết ở items và techniques",
+  "loai": "can_sua",
+  "bang_chung": "ch.1697 là công pháp",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DA-21",
+    "keep": "t00036",
+    "from": [
+     "i02596"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-025",
+  "y": "Thiên Nguyên thánh hoàng ở factions",
+  "loai": "can_sua",
+  "bang_chung": "f00236 (chức vị) trùng nhân vật c00039, không có bản ghi tham chiếu",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "f00236"
+  }
+ },
+ {
+  "gap": "G-025",
+  "y": "Kim Mao Cự Viên, đại diện Cốc gia inferred; named:false; câu sai chữ tóm tắt 1730",
+  "loai": "khong_sua",
+  "bang_chung": "suy luận đã đánh dấu inferred; tóm tắt 1730 đọc lại không thấy lỗi nghĩa",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-028",
+  "y": "Lực lão quái/Lệ, Bạch giáp; Tu La/Tu Quỷ Vương; Xa Kỵ Cung; Thiết Long=Tàng huynh; Phi Nha=Lãnh huynh",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00171, c02860, c00125, c00172, c00173",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-028",
+  "y": "Khỉ/Ỷ Thiên thành; \"hàn lập\"",
+  "loai": "da_xu_ly",
+  "bang_chung": "chỉ còn l00039/f00614 Ỷ Thiên; c00001",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-028",
+  "y": "\"Cổ huynh\"/\"Cốc huynh\": Cốc trưởng lão Thiên Uyên tách 3 id",
+  "loai": "can_sua",
+  "bang_chung": "ch.1877 Kim Việt gọi Cốc trưởng lão là \"Cổ huynh\" (lỗi gõ); 1702 là trưởng lão hội Thiên Uyên, cùng c00232",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DA-23",
+    "keep": "c00232",
+    "from": [
+     "c02654",
+     "c02834"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-028",
+  "y": "ghép trong khối 1813-1869 (Lam tôn giả, Dương Sát, Huyết Quang 1833, Chi Tiên 1833, Thạch Cảm, Hàn trung kỳ 1860...)",
+  "loai": "khong_sua",
+  "bang_chung": "khối trùng đã bỏ (G-036); Thạch Cảm là tên chung trong nguồn",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-028",
+  "y": "named:false, vật không tên, quan hệ inferred 1773-1812",
+  "loai": "khong_sua",
+  "bang_chung": "đúng quy ước, không phải lỗi",
+  "thao_tac": null
+ }
+]

@@ -1,0 +1,984 @@
+[
+ {
+  "gap": "G-022",
+  "y": "Rác seq 993 \"Giới thiệu:\", chữ ký, ngày giờ",
+  "loai": "da_xu_ly",
+  "bang_chung": "chapters.text: 0 chương còn \"Giới thiệu:\"; không chương nào kết bằng dòng tiêu đề \"Chương N\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-022",
+  "y": "Đoạn lặp seq 910 / tự lặp seq 2165, ghi chú người dịch (2327)",
+  "loai": "khong_sua",
+  "bang_chung": "910 lặp 1 đoạn/48; 2165 lặp 53 đoạn (lỗi nguồn). web/ không hiển thị chapters.text, không ảnh hưởng nội dung; là việc của bộ lọc B1 nếu chạy lại. Không thấy ghi chú dịch dạng ngoặc ở 2327",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(1) Ghép nhân vật xuyên lô 1876-1993",
+  "loai": "da_xu_ly",
+  "bang_chung": "G-050: phần nhân vật đã duyệt (char_merges.json); \"Kim Duyệt đại sư\" đã là tên gọi của c00050; Thiết Long/Phi Nha là id riêng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(2) Tên lệch/OCR trong văn bản nguồn",
+  "loai": "khong_sua",
+  "bang_chung": "Lỗi chính tả của nguồn, không phải dữ liệu trích xuất hiển thị",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(3) Samus là dịch giả",
+  "loai": "da_xu_ly",
+  "bang_chung": "curate.json not_char c02923",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(3) Cửu Ma Tử Mẫu thương ở cả items và techniques",
+  "loai": "can_sua",
+  "bang_chung": "seq 1993: \"Cửu Ma Tử Mẫu thương này ... dụng tới thần thông này\" -> giữ technique t00214, gộp i03021",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DB-C1",
+    "keep": "t00214",
+    "from": [
+     "i03021"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-030",
+  "y": "(3) \"Phạm Thánh kim thân/pháp tướng\" nằm ở danh sách nhân vật",
+  "loai": "can_sua",
+  "bang_chung": "c02901, c03249 còn trong web_char; là pháp tướng của công pháp t00023, không phải nhân vật",
+  "thao_tac": {
+   "op": "not_char",
+   "entry": {
+    "c02901": "pháp tướng công pháp, không phải nhân vật",
+    "c03249": "pháp tướng công pháp, không phải nhân vật"
+   }
+  }
+ },
+ {
+  "gap": "G-030",
+  "y": "(3) Ma tôn/Ma tôn giả, Thánh Giới/Cổ Ma giới, Hỗn độn nhị khí, Linh khu",
+  "loai": "khong_sua",
+  "bang_chung": "Trùng ở mức realm raw/concept không hiển thị thành trang trùng; Thánh giới l00010 và Cổ Ma giới l00116 là hai mục riêng, nguồn không nói rõ là một",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(4) thiếu mục linh hoàng, đan trắng, con mắt đen; (6) inferred; (7) nhiễu header",
+  "loai": "khong_sua",
+  "bang_chung": "Mục phụ, đã đánh dấu inferred đúng quy ước; header cuối chương không còn trong chapters.text",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-030",
+  "y": "(5) mô tả realms Hợp Thể/Hóa Thần/Nguyên Anh rỗng",
+  "loai": "khong_sua",
+  "bang_chung": "Bảng realms của web không dùng description của lô trích xuất",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Tên Nghiễm Nguyên, Thi Hoả, Tiểu Quán, Hải Nguyệt Thiên, Giải Đạo Nhân, Thanh Huyết Nhân, Mạc Giản Ly, Phỉ Tiểu Tịch",
+  "loai": "da_xu_ly",
+  "bang_chung": "DB: mỗi tên chỉ còn một id (f00094, c03146, c00065, c00011, c00025, c00174 có alias \"Thanh Huyết Nhân\", c00007, c00605)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Lục Dực Sương Công ở cả characters và creatures",
+  "loai": "khong_sua",
+  "bang_chung": "x00004 gắn cờ also_character, c00093 là dạng hoá hình về sau; tách trang có chủ đích",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Tinh/Tịnh Linh Liên",
+  "loai": "can_sua",
+  "bang_chung": "seq 2131 \"Tinh Linh Liên\" là linh vật đã tẩy thân Hàn Lập = Tịnh Linh Liên i00053",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-M1",
+    "keep": "i00053",
+    "from": [
+     "i03318"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-032",
+  "y": "Vô/Vong Tình Quyết trùng item và technique",
+  "loai": "can_sua",
+  "bang_chung": "seq 2141: Ngân Nguyệt tu luyện Vong Tình Quyết (công pháp); giữ ngọc giản i02976",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DB-C2",
+    "keep": "t00073",
+    "from": [
+     "i03337"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-032",
+  "y": "Phạm Thánh Kim Thân trùng item và technique",
+  "loai": "can_sua",
+  "bang_chung": "seq 2131: Phạm Thánh Kim Thân \"cô đọng thành thực thể\" của công pháp t00023",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DB-C3",
+    "keep": "t00023",
+    "from": [
+     "i03317"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-032",
+  "y": "Seq 2138 chỉ có link ảnh",
+  "loai": "da_xu_ly",
+  "bang_chung": "G-046 đã nạp văn bản; chapters.text 2138 không còn photobucket",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Tóm tắt mỏng 2156-2157",
+  "loai": "da_xu_ly",
+  "bang_chung": "summary 268/272 ký tự; 0 chương <130",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Phù đạo hữu, Xa huynh/Ô tiên tử/Minh đạo hữu",
+  "loai": "mo_ho",
+  "bang_chung": "Nguồn không nói rõ (G-050 cùng nhận định); cần user chốt hoặc để tách",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-034",
+  "y": "(0),(1),(2) chạy lại lô, nghi mất chương",
+  "loai": "da_xu_ly",
+  "bang_chung": "Đã chạy lại 2026-12-17; seq 2440/2441 đã nạp 2026-12-18",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-034",
+  "y": "(3) Kim Mao Cự Viên: hai technique trùng (t00207, t00213); creature là mục khác",
+  "loai": "can_sua",
+  "bang_chung": "t00207 \"biến thân kim mao cự viên\" và t00213 \"Kim Mao Cự Viên\" đều mô tả biến thân cự viên",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-M2",
+    "keep": "t00207",
+    "from": [
+     "t00213"
+    ],
+    "name": "Biến thân Kim Mao Cự Viên"
+   }
+  }
+ },
+ {
+  "gap": "G-034",
+  "y": "(3) Ghép danh tính suy luận: áo vàng=Vạn Phong, áo đen=lão họ Dịch, Huyền Thiên=Huyết Thiên, đeo mặt nạ=Tiêu Minh, Địa Mộng/Phụng tông chủ/Thiên Khuyết",
+  "loai": "mo_ho",
+  "bang_chung": "Các id vẫn tách (c00620, c03503, c03502); gaps ghi là suy luận, cần user chốt hoặc đọc sâu",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-034",
+  "y": "(3) Giải Đạo Nhân = Hoàng Kim Cự Giải",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00025 mang cả hai tên",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-034",
+  "y": "(4) inferred; Hàn Lập ngang Việt Long; chủ Cự Giải",
+  "loai": "khong_sua",
+  "bang_chung": "Quan hệ inferred đã gắn nhãn; so sánh thực lực không phải đổi cảnh giới",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-038",
+  "y": "Tóm tắt <130; 67 tên vừa characters vừa creatures; 53 chuỗi đổi chủ hở; seq 2138 lặp",
+  "loai": "da_xu_ly",
+  "bang_chung": "0 summary <130; 0 nhân vật trùng tên creature chưa gắn cờ; chuỗi đổi chủ xử lý ở G-045",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-038",
+  "y": "246 quan hệ quote sau start, quote >15 từ, explicit không quote, 68 cặp lô lệch",
+  "loai": "khong_sua",
+  "bang_chung": "Tiêu chí schema/pipeline, không làm sai nội dung hiển thị",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-038",
+  "y": "seq 1401 \"Hóa Thần Sơ Kỳ\" mâu thuẫn trung kỳ",
+  "loai": "khong_sua",
+  "bang_chung": "Nguyên văn seq 1401 đúng là \"Hóa Thần Sơ Kỳ\"; state_change đã có note; web hiện tên bậc \"Hóa Thần\" nên không lệch",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00113 <- i01318",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V1",
+    "keep": "i00113",
+    "from": [
+     "i01318"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00116 <- i01608",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V2",
+    "keep": "i00116",
+    "from": [
+     "i01608"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00117 <- i01780",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V3",
+    "keep": "i00117",
+    "from": [
+     "i01780"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00150 <- i00443",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V4",
+    "keep": "i00150",
+    "from": [
+     "i00443"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00168 <- i01218",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V5",
+    "keep": "i00168",
+    "from": [
+     "i01218"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00189 <- i01580",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V6",
+    "keep": "i00189",
+    "from": [
+     "i01580"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00271 <- i01778",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V7",
+    "keep": "i00271",
+    "from": [
+     "i01778"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00273 <- i01493",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V8",
+    "keep": "i00273",
+    "from": [
+     "i01493"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) i00423 <- i01326",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V9",
+    "keep": "i00423",
+    "from": [
+     "i01326"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) l00183 <- l00564",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V10",
+    "keep": "l00183",
+    "from": [
+     "l00564"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) l00610 <- l00617",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V11",
+    "keep": "l00610",
+    "from": [
+     "l00617"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) t00016 <- t00496",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V12",
+    "keep": "t00016",
+    "from": [
+     "t00496"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) t00096 <- t00452",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V13",
+    "keep": "t00096",
+    "from": [
+     "t00452"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "Biến thể chính tả (oả/oà, tuỷ/tủy) t00173 <- t00809",
+  "loai": "can_sua",
+  "bang_chung": "Cùng etype, tên chỉ khác vị trí dấu, mô tả khớp",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-V14",
+    "keep": "t00173",
+    "from": [
+     "t00809"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-038",
+  "y": "hoả độn thuật t00608 / t00910",
+  "loai": "mo_ho",
+  "bang_chung": "Cùng tên nhưng là độn thuật chung của hai người khác nhau (Hàn Lập trong dung nham, Kim Diễm Hậu); gộp hay không tuỳ user",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(1) entity_type không có technique; (6) audit_extract đếm lạ",
+  "loai": "khong_sua",
+  "bang_chung": "Việc schema/công cụ, không sửa nội dung",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(2) ch976 phần cuối cổ ma/quái nhân ngoài summary",
+  "loai": "khong_sua",
+  "bang_chung": "Cảnh tiếp liền sang 977, đã có trong summary 977 và event \"Huyết Diễm gặp thánh tổ trong Trấn Ma tháp\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(3) Minh Vương Quyết tầng 3/4; (4) lệch số in 1215-1220; (5) đoạn suy luận",
+  "loai": "khong_sua",
+  "bang_chung": "Mâu thuẫn thuộc nguồn, đã ghi note; lệch số in xử lý bằng goc_map",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(7) seq 1364 \"Linh Tương\" làm cảnh giới Hàn Lập tụt từ Hóa Thần hậu kỳ",
+  "loai": "can_sua",
+  "bang_chung": "hl_realm_at() (web/db.py:220) lấy bản ghi reliable mới nhất kể cả path linh binh; seq 1364-1443 là cách dị tộc gọi/đoán (seq 1364 \"một kẻ Linh Tương\" do đối thủ nói)",
+  "thao_tac": {
+   "op": "sql",
+   "entry": "UPDATE state_changes SET reliable=0 WHERE entity_id='c00001' AND attribute='cultivation' AND realm_id IN ('linh_tuong','linh_suat') AND reliable=1"
+  }
+ },
+ {
+  "gap": "G-040",
+  "y": "(7) seq 1353 Thánh chủ Thiên Bằng chết",
+  "loai": "khong_sua",
+  "bang_chung": "seq 1353: Hàn Lập nói đã ngã xuống, thiếu nữ đáp \"Sao ngươi biết việc này\" = xác nhận",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(8) Nhung Tộc \"chết\" inferred; dòng gộp 1676-1681",
+  "loai": "khong_sua",
+  "bang_chung": "seq 1675: đồ bị thu rồi \"dùng Phệ Linh Thiên Hoả thôn phệ hoàn toàn\"; inferred đúng. Dòng gộp đã nêu đủ hai tên",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(8) chạy lại 1467-1473/1578-1583; (9) ch2420, quote 2312",
+  "loai": "da_xu_ly",
+  "bang_chung": "G-042, G-041 đã làm",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-040",
+  "y": "(9) Nghịch Linh Chân Âm Đại Pháp ở cả item và technique",
+  "loai": "can_sua",
+  "bang_chung": "seq 2182: \"là một bí thuật nghịch thiên được ghi bên trong Kim Khuyết Ngọc Thư\"",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DB-C4",
+    "keep": "t00211",
+    "from": [
+     "i03399"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-044",
+  "y": "B1 merge ranh giới lô; medium/low chưa kiểm",
+  "loai": "da_xu_ly",
+  "bang_chung": "B5 chỉ áp high và medium liền chương; DB: các sự kiện điểm lạ (Lôi Vân Tử, Tần tiên sư, Hoàn hồn thuật) mỗi cái 1 dòng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-044",
+  "y": "B2 mâu thuẫn trạng thái; trận lô sau không mở sự kiện",
+  "loai": "khong_sua",
+  "bang_chung": "B2 đã xong (conflicts.json, xem G-045); thiếu event nối tiếp không làm sai nội dung",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "Cảnh giới: 5 lỗi thật + 17 mục (giả)",
+  "loai": "da_xu_ly",
+  "bang_chung": "seq 1233/2318/240 không còn dòng cultivation sai (240 đã là other); mọi giá trị \"(giả)/nguỵ trang\" có reliable=0",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "6 lỗi \"chết rồi xuất hiện\"",
+  "loai": "da_xu_ly",
+  "bang_chung": "789 -> other, 591 \"giả chết\", 977 \"bị phụ thể, còn sống\", 1052 -> other, bỏ status 1160 và 1222; web_char các id này không có death sai",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "Đổi chủ: own-1,3,4,13,14,15,16,18,20,22,31,37,39,40,42,43,44,56,63,65,72,78",
+  "loai": "da_xu_ly",
+  "bang_chung": "DB: dòng sai đã bỏ/sửa hoặc tách id (i00169/i03903, i00176/i03904); seq 266 và 304 cùng chủ Hàn Lập; 987 và 989 là hai cây Âm La Phiên đúng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "own-27/28 Hư Thiên đỉnh trao Huyết Linh",
+  "loai": "khong_sua",
+  "bang_chung": "seq 1711: \"sau khi trả lại Hư Thiên đỉnh cho nàng\" -> bản ghi đúng, verdict audit sai; 2199 chuỗi liền mạch",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "own-7 Thiên lôi tử (vật tiêu hao nhiều viên)",
+  "loai": "khong_sua",
+  "bang_chung": "Một trang đại diện cho nhiều viên, chuỗi chủ không tách được có ích",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-045",
+  "y": "own-0: owner gắn vào nhân vật Hàn Lập; Cửu Khúc Linh Sâm ghi ngược chiều ở 439",
+  "loai": "can_sua",
+  "bang_chung": "seq 439: Huyền Cốt nói \"Cửu Khúc Linh Sâm này người cầm lấy đi\" rồi ném hộp cho Hàn Lập, nhưng i00025 ghi chủ mới là Huyền Cốt",
+  "thao_tac": {
+   "op": "sql",
+   "entry": [
+    "UPDATE state_changes SET new_value='Hàn Lập', old_value='Huyền Cốt thượng nhân', value_id='c00001' WHERE entity_id='i00025' AND attribute='owner' AND seq=439",
+    "DELETE FROM state_changes WHERE entity_id='c00001' AND attribute='owner' AND seq IN (422,440)"
+   ]
+  }
+ },
+ {
+  "gap": "G-045",
+  "y": "own-38 Cấm chế lệnh bài gộp 3 vật khác nhau (694 Khốn Tâm Thuật; 1206 bảo tháp Huyết Sắc; 1254 động phủ)",
+  "loai": "can_sua",
+  "bang_chung": "seq 694/1206/1254",
+  "thao_tac": {
+   "op": "split",
+   "entry": [
+    {
+     "code": "DB-S1",
+     "from": "i00254",
+     "seqs": [
+      1206
+     ],
+     "name": "Cấm chế lệnh bài (bảo tháp Huyết Sắc cấm địa)"
+    },
+    {
+     "code": "DB-S2",
+     "from": "i00254",
+     "seqs": [
+      1254
+     ],
+     "name": "Cấm chế lệnh bài (động phủ Thiên Uyên)",
+     "rename": "Cấm chế lệnh bài (Khốn Tâm Thuật)"
+    }
+   ]
+  }
+ },
+ {
+  "gap": "G-045",
+  "y": "own-38 dọn chủ còn sót trên i00254",
+  "loai": "can_sua",
+  "bang_chung": "extra còn owner Hàn Lập (1254) và Nam Cung Uyển (1206) của vật đã tách",
+  "thao_tac": {
+   "op": "va",
+   "entry": {
+    "bo_chu": [
+     [
+      "i00254",
+      "Hàn Lập"
+     ],
+     [
+      "i00254",
+      "Nam Cung Uyển"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-045",
+  "y": "own-66 Nghiễm Hàn Lệnh: lệnh khác của Giác Xi Tộc lọt vào chuỗi chủ",
+  "loai": "can_sua",
+  "bang_chung": "state_change seq 1527 \"Nghiễm Hàn Lệnh (khác của mười ba tộc)\" không phải khối của Hàn Lập",
+  "thao_tac": {
+   "op": "sql",
+   "entry": "UPDATE state_changes SET attribute='other' WHERE entity_id='i00129' AND attribute='owner' AND new_value='Giác Xi Tộc'"
+  }
+ },
+ {
+  "gap": "G-045",
+  "y": "own-68 Chi tiên: phỏng đoán của Ma tộc ghi thành đổi chủ",
+  "loai": "can_sua",
+  "bang_chung": "seq 1590: \"chỉ sợ cũng đã không rơi vào tay chúng ta ... hơn phân nửa đã rơi vào ngoại lai nhân\" (chính là Hàn Lập)",
+  "thao_tac": {
+   "op": "sql",
+   "entry": "DELETE FROM state_changes WHERE entity_id='x00088' AND attribute='owner' AND new_value='ngoại lai nhân (suy đoán)'"
+  }
+ },
+ {
+  "gap": "G-051",
+  "y": "(1) bình nhỏ thần bí = Chưởng Thiên Bình",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00097 đã mang các tên \"bình nhỏ thần bí\", \"tiểu bình\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-051",
+  "y": "(1) còn sót: i01401, i01807 là Chưởng Thiên Bình",
+  "loai": "can_sua",
+  "bang_chung": "seq 821 \"chính là tiểu bình chí bảo thần bí của Hàn Lập\"; seq 1211 \"cái bình nhỏ thần bí màu xanh biếc\"",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-M3",
+    "keep": "i00097",
+    "from": [
+     "i01401",
+     "i01807"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-051",
+  "y": "(1) còn sót: các mục lục dịch",
+  "loai": "can_sua",
+  "bang_chung": "seq 1341, 1784: lục dịch thần bí của Hàn Lập (i03269 là giọt đã giao làm thù lao, để riêng)",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-M4",
+    "keep": "i00024",
+    "from": [
+     "i02015",
+     "i02790"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-051",
+  "y": "(2) vật trùng tên nhiều món; (3) quan hệ \"khác\"",
+  "loai": "khong_sua",
+  "bang_chung": "Vật tiêu hao để một trang; \"khác\" còn 249, đều có note (G-055 đã chuẩn hoá)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-051",
+  "y": "(4) death_wrong 9 mục",
+  "loai": "da_xu_ly",
+  "bang_chung": "web_char: death của Ngao Khiếu (seq 2297), Lũng gia (2088), Thiên Thu (2082), Bạch Thích (2086) đã đúng; Hàn Lập/Khúc Hồn không có death",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-052",
+  "y": "(1) death_ch chưa duyệt tay",
+  "loai": "da_xu_ly",
+  "bang_chung": "death_overrides.json (139 mốc, 2026-12-19); Mạc Giản Ly seq 2438 \"cuối cùng cũng ngã xuống\", Huyền Cốt seq 480 \"hóa thành tro bụi\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-052",
+  "y": "(3) không có cảnh giới Hàn Lập trước gốc 129",
+  "loai": "da_xu_ly",
+  "bang_chung": "DB có bản ghi cultivation từ seq 7",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00033 <- l00100",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L1",
+    "keep": "l00033",
+    "from": [
+     "l00100"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00004 <- l00096",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L2",
+    "keep": "l00004",
+    "from": [
+     "l00096"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00011 <- l00124",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L3",
+    "keep": "l00011",
+    "from": [
+     "l00124"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00079 <- l01388",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L4",
+    "keep": "l00079",
+    "from": [
+     "l01388"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00013 <- l00222",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L5",
+    "keep": "l00013",
+    "from": [
+     "l00222"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00083 <- l00438",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L6",
+    "keep": "l00083",
+    "from": [
+     "l00438"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00202 <- l01116",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L7",
+    "keep": "l00202",
+    "from": [
+     "l01116"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00069 <- l01375",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L8",
+    "keep": "l00069",
+    "from": [
+     "l01375"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00132 <- l01376",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L9",
+    "keep": "l00132",
+    "from": [
+     "l01376"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(2) địa danh trùng đảo thứ tự l00221 <- l01306",
+  "loai": "can_sua",
+  "bang_chung": "Cùng tên \"X <loại>\"/\"<loại> X\", mô tả không mâu thuẫn",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DB-L10",
+    "keep": "l00221",
+    "from": [
+     "l01306"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-052",
+  "y": "(4) ranh giới arc Ma giới/Đại Thừa (gốc 2143) so Quyển 11 (~2176)",
+  "loai": "mo_ho",
+  "bang_chung": "arcs: ma_gioi 2011-2142, dai_thua 2143-2446; là phán đoán theo chương neo, cần user chốt",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-082",
+  "y": "transforms sai/gán nhầm i00052@1019",
+  "loai": "can_sua",
+  "bang_chung": "bị 1033/1160/1187 bác bỏ (web hiện ẩn vì có dòng đời)",
+  "thao_tac": {
+   "op": "va",
+   "entry": {
+    "bo_transform": [
+     [
+      "i00052",
+      1019
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-082",
+  "y": "transforms sai/gán nhầm i00046@1496",
+  "loai": "can_sua",
+  "bang_chung": "\"pháp bàn\" là tên chung, còn dùng 1544-1889",
+  "thao_tac": {
+   "op": "va",
+   "entry": {
+    "bo_transform": [
+     [
+      "i00046",
+      1496
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-082",
+  "y": "transforms sai/gán nhầm i00162@2310",
+  "loai": "can_sua",
+  "bang_chung": "tên chung cho nhiều tàn bảo, còn nhắc 2391/2431",
+  "thao_tac": {
+   "op": "va",
+   "entry": {
+    "bo_transform": [
+     [
+      "i00162",
+      2310
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-082",
+  "y": "transforms sai/gán nhầm i00111@1935",
+  "loai": "can_sua",
+  "bang_chung": "chuông của Hắc vũ thượng nhân, không phải Ngân chung đã bị hoà tan ở 718",
+  "thao_tac": {
+   "op": "va",
+   "entry": {
+    "bo_transform": [
+     [
+      "i00111",
+      1935
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-082",
+  "y": "Rà các mốc bi_huy còn lại",
+  "loai": "da_xu_ly",
+  "bang_chung": "135 mốc bi_huy; đối tượng có life_events thì web hiển thị dòng đời B14 thay transforms; phần không có life đã lọc theo lần nhắc sau mốc, ngoài 3 mục trên không thấy mâu thuẫn rõ",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-032",
+  "y": "Mô tả thưa (cùng G-030(5), G-038): 241 vật phẩm, 83 công pháp, 5 địa danh, 1 thế lực chưa có mô tả",
+  "loai": "mo_ho",
+  "bang_chung": "đếm trên entities không ẩn; muốn bù phải chạy lô subagent đọc chương, cần user quyết phạm vi",
+  "thao_tac": null
+ }
+]

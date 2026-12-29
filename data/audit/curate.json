@@ -644,6 +644,23 @@
    "aliases": [
     "sư nương"
    ]
+  },
+  {
+   "code": "DB-S1",
+   "from": "i00254",
+   "seqs": [
+    1206
+   ],
+   "name": "Cấm chế lệnh bài (bảo tháp Huyết Sắc cấm địa)"
+  },
+  {
+   "code": "DB-S2",
+   "from": "i00254",
+   "seqs": [
+    1254
+   ],
+   "name": "Cấm chế lệnh bài (động phủ Thiên Uyên)",
+   "rename": "Cấm chế lệnh bài (Khốn Tâm Thuật)"
   }
  ],
  "merge": [
@@ -3014,6 +3031,306 @@
    "from": [
     "c03032"
    ]
+  },
+  {
+   "code": "DA-1",
+   "keep": "c00258",
+   "from": [
+    "c00895"
+   ]
+  },
+  {
+   "code": "DA-3",
+   "keep": "f00030",
+   "from": [
+    "f00345"
+   ]
+  },
+  {
+   "code": "DA-4",
+   "keep": "c00286",
+   "from": [
+    "c01972"
+   ]
+  },
+  {
+   "code": "DA-7",
+   "keep": "l00011",
+   "from": [
+    "l00079"
+   ]
+  },
+  {
+   "code": "DA-8",
+   "keep": "c02140",
+   "from": [
+    "c02141"
+   ]
+  },
+  {
+   "code": "DA-9",
+   "keep": "c00532",
+   "from": [
+    "c02777"
+   ]
+  },
+  {
+   "code": "DA-10",
+   "keep": "t00010",
+   "from": [
+    "t00176"
+   ]
+  },
+  {
+   "code": "DA-11",
+   "keep": "c00081",
+   "from": [
+    "c02351",
+    "c02353"
+   ]
+  },
+  {
+   "code": "DA-12",
+   "keep": "c02384",
+   "from": [
+    "c02381"
+   ]
+  },
+  {
+   "code": "DA-13",
+   "keep": "c02414",
+   "from": [
+    "c02413"
+   ]
+  },
+  {
+   "code": "DA-14",
+   "keep": "i00126",
+   "from": [
+    "i00297"
+   ]
+  },
+  {
+   "code": "DA-15",
+   "keep": "i00214",
+   "from": [
+    "i02477",
+    "i02804"
+   ]
+  },
+  {
+   "code": "DA-17",
+   "keep": "t00045",
+   "from": [
+    "t00103"
+   ]
+  },
+  {
+   "code": "DA-23",
+   "keep": "c00232",
+   "from": [
+    "c02654",
+    "c02834"
+   ]
+  },
+  {
+   "code": "DB-M1",
+   "keep": "i00053",
+   "from": [
+    "i03318"
+   ]
+  },
+  {
+   "code": "DB-M2",
+   "keep": "t00207",
+   "from": [
+    "t00213"
+   ],
+   "name": "Biến thân Kim Mao Cự Viên"
+  },
+  {
+   "code": "DB-V1",
+   "keep": "i00113",
+   "from": [
+    "i01318"
+   ]
+  },
+  {
+   "code": "DB-V2",
+   "keep": "i00116",
+   "from": [
+    "i01608"
+   ]
+  },
+  {
+   "code": "DB-V3",
+   "keep": "i00117",
+   "from": [
+    "i01780"
+   ]
+  },
+  {
+   "code": "DB-V4",
+   "keep": "i00150",
+   "from": [
+    "i00443"
+   ]
+  },
+  {
+   "code": "DB-V5",
+   "keep": "i00168",
+   "from": [
+    "i01218"
+   ]
+  },
+  {
+   "code": "DB-V6",
+   "keep": "i00189",
+   "from": [
+    "i01580"
+   ]
+  },
+  {
+   "code": "DB-V7",
+   "keep": "i00271",
+   "from": [
+    "i01778"
+   ]
+  },
+  {
+   "code": "DB-V8",
+   "keep": "i00273",
+   "from": [
+    "i01493"
+   ]
+  },
+  {
+   "code": "DB-V9",
+   "keep": "i00423",
+   "from": [
+    "i01326"
+   ]
+  },
+  {
+   "code": "DB-V10",
+   "keep": "l00183",
+   "from": [
+    "l00564"
+   ]
+  },
+  {
+   "code": "DB-V11",
+   "keep": "l00610",
+   "from": [
+    "l00617"
+   ]
+  },
+  {
+   "code": "DB-V12",
+   "keep": "t00016",
+   "from": [
+    "t00496"
+   ]
+  },
+  {
+   "code": "DB-V13",
+   "keep": "t00096",
+   "from": [
+    "t00452"
+   ]
+  },
+  {
+   "code": "DB-V14",
+   "keep": "t00173",
+   "from": [
+    "t00809"
+   ]
+  },
+  {
+   "code": "DB-M3",
+   "keep": "i00097",
+   "from": [
+    "i01401",
+    "i01807"
+   ]
+  },
+  {
+   "code": "DB-M4",
+   "keep": "i00024",
+   "from": [
+    "i02015",
+    "i02790"
+   ]
+  },
+  {
+   "code": "DB-L1",
+   "keep": "l00033",
+   "from": [
+    "l00100"
+   ]
+  },
+  {
+   "code": "DB-L2",
+   "keep": "l00004",
+   "from": [
+    "l00096"
+   ]
+  },
+  {
+   "code": "DB-L3",
+   "keep": "l00011",
+   "from": [
+    "l00124"
+   ]
+  },
+  {
+   "code": "DB-L4",
+   "keep": "l00011",
+   "from": [
+    "l01388"
+   ]
+  },
+  {
+   "code": "DB-L5",
+   "keep": "l00013",
+   "from": [
+    "l00222"
+   ]
+  },
+  {
+   "code": "DB-L6",
+   "keep": "l00083",
+   "from": [
+    "l00438"
+   ]
+  },
+  {
+   "code": "DB-L7",
+   "keep": "l00202",
+   "from": [
+    "l01116"
+   ]
+  },
+  {
+   "code": "DB-L8",
+   "keep": "l00069",
+   "from": [
+    "l01375"
+   ]
+  },
+  {
+   "code": "DB-L9",
+   "keep": "l00132",
+   "from": [
+    "l01376"
+   ]
+  },
+  {
+   "code": "DB-L10",
+   "keep": "l00221",
+   "from": [
+    "l01306"
+   ]
   }
  ],
  "cross": [
@@ -3159,6 +3476,55 @@
    "keep": "c00225",
    "from": [
     "i03290"
+   ]
+  },
+  {
+   "code": "DA-18",
+   "keep": "t00045",
+   "from": [
+    "i02319"
+   ]
+  },
+  {
+   "code": "DA-19",
+   "keep": "x00193",
+   "from": [
+    "c02536"
+   ]
+  },
+  {
+   "code": "DA-21",
+   "keep": "t00036",
+   "from": [
+    "i02596"
+   ]
+  },
+  {
+   "code": "DB-C1",
+   "keep": "t00214",
+   "from": [
+    "i03021"
+   ]
+  },
+  {
+   "code": "DB-C2",
+   "keep": "t00073",
+   "from": [
+    "i03337"
+   ]
+  },
+  {
+   "code": "DB-C3",
+   "keep": "t00023",
+   "from": [
+    "i03317"
+   ]
+  },
+  {
+   "code": "DB-C4",
+   "keep": "t00211",
+   "from": [
+    "i03399"
    ]
   }
  ],
@@ -3726,7 +4092,9 @@
   "x01231",
   "x01082",
   "i00125",
-  "i00046"
+  "i00046",
+  "i02767",
+  "f00236"
  ],
  "retype": {
   "i00447": "thần thông"
@@ -3986,6 +4354,27 @@
    "aliases": [
     "Vương Nhi"
    ]
+  },
+  {
+   "code": "DA-2",
+   "from": "c01277",
+   "aliases": [
+    "lão giả họ Hồ"
+   ]
+  },
+  {
+   "code": "DA-5",
+   "from": "c00053",
+   "aliases": [
+    "Vương môn chủ"
+   ]
+  },
+  {
+   "code": "DA-6",
+   "from": "c00041",
+   "aliases": [
+    "Tiếu Sinh Sinh"
+   ]
   }
  ],
  "gender": {
@@ -3994,7 +4383,9 @@
   "c00135": "nữ"
  },
  "not_char": {
-  "c02923": "người dịch, ghi chú ngoài truyện"
+  "c02923": "người dịch, ghi chú ngoài truyện",
+  "c02901": "pháp tướng công pháp, không phải nhân vật",
+  "c03249": "pháp tướng công pháp, không phải nhân vật"
  },
  "looks": [
   [
@@ -4287,6 +4678,10 @@
    [
     "x00114",
     "Kim Bối Yêu Lang"
+   ],
+   [
+    "i02518",
+    "viên đan dược đỏ đậm"
    ]
   ],
   "them_ten": [
@@ -4369,6 +4764,14 @@
    [
     "i00505",
     "Thải Lưu Anh"
+   ],
+   [
+    "i00254",
+    "Hàn Lập"
+   ],
+   [
+    "i00254",
+    "Nam Cung Uyển"
    ]
   ],
   "bo_moc": [
@@ -4528,6 +4931,22 @@
    [
     "c00240",
     2363
+   ],
+   [
+    "i00052",
+    1019
+   ],
+   [
+    "i00046",
+    1496
+   ],
+   [
+    "i00162",
+    2310
+   ],
+   [
+    "i00111",
+    1935
    ]
   ],
   "ckind": [

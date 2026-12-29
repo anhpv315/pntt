@@ -1,0 +1,133 @@
+{
+ "them": {
+  "1584-1589": {
+   "techniques": [
+    {
+     "name": "Ký phụ hoá thân",
+     "type": "bí thuật",
+     "levels": "",
+     "effects": "Dùng Ma cốt châu luyện hoá thân ký phụ vào thủ hạ, phát huy hai ba thành thần thông bản thể.",
+     "owner": "Thiết sí ma",
+     "first_chapter": 1588
+    }
+   ]
+  },
+  "2405-2410": {
+   "items": [
+    {
+     "name": "thẻ lệnh màu tím hồng",
+     "type": "lệnh bài",
+     "grade": "",
+     "effects": "Hóa ký hiệu gọi bốn chân linh Hắc Nghê đến.",
+     "owner": "Minh Tôn",
+     "first_chapter": 2407
+    },
+    {
+     "name": "cán cờ nhỏ màu đen",
+     "type": "trận kỳ",
+     "grade": "",
+     "effects": "Phất cờ mở pháp trận truyền tống người đến mắt trận và đưa về.",
+     "owner": "Minh Tôn",
+     "first_chapter": 2408
+    }
+   ]
+  },
+  "2411-2416": {
+   "characters": [
+    {
+     "name": "Hỏa Tu Tử",
+     "aliases": [
+      "người tí hon đỏ đậm",
+      "Đốm lửa"
+     ],
+     "gender": "",
+     "race": "",
+     "origin": "do Mã Lương mang từ Tiên giới tới (theo suy đoán của Hiên Cửu Linh)",
+     "age_note": "",
+     "appearance": "người tí hon đỏ đậm, hiện ra từ đốm lửa cỡ quả trứng gà",
+     "personality": "",
+     "description": "Bị Mã Lương cấm chế thần hồn, điều khiển đi phá mắt trận; thua Hiên Cửu Linh rồi bị phong vào hộp ngọc.",
+     "identity_hints": [
+      "gắn với Hỏa Tu Thú",
+      "người tí hon trong hộp ngọc của Mã Lương"
+     ],
+     "named": true,
+     "first_chapter": 2411
+    }
+   ],
+   "creatures": [
+    {
+     "name": "huyết linh khổng lồ",
+     "type": "khác",
+     "description": "Bốn người khổng lồ đỏ rực đầu trọc do đám mây máu của Mã Lương hóa thành.",
+     "abilities": "thân bất tử, tan thành mây máu rồi tái tạo; xúc tua đỏ",
+     "owner": "Mã Lương",
+     "first_chapter": 2411
+    }
+   ],
+   "items": [
+    {
+     "name": "vật hình con thoi màu bạc",
+     "type": "pháp bảo",
+     "grade": "",
+     "effects": "Dài hơn trăm trượng, xuyên phá huyết giao.",
+     "owner": "Ngân Cương Tử",
+     "first_chapter": 2412
+    },
+    {
+     "name": "búa lớn bảy màu",
+     "type": "pháp bảo",
+     "grade": "",
+     "effects": "Bóng búa dài hơn ngàn trượng chém huyết ấn.",
+     "owner": "nữ tử mặc cung trang xanh nhạt",
+     "first_chapter": 2414
+    },
+    {
+     "name": "phi đao của Minh Tôn",
+     "type": "pháp bảo",
+     "grade": "",
+     "effects": "Phun từ miệng, hóa cầu vồng chém khung xương Mã Lương.",
+     "owner": "Minh Tôn",
+     "first_chapter": 2416
+    },
+    {
+     "name": "chiến giáp như thủy tinh",
+     "type": "pháp bảo",
+     "grade": "",
+     "effects": "Phù văn tím vàng đẩy bật phi kiếm và đòn công kích.",
+     "owner": "Mã Lương",
+     "first_chapter": 2416
+    }
+   ],
+   "state_changes": [
+    {
+     "entity": "Dương Lộc",
+     "entity_type": "creature",
+     "attribute": "status",
+     "old_value": "giao chiến",
+     "new_value": "chết, bị chặt đầu",
+     "chapter": 2411,
+     "note": "Mã Lương thấy qua quầng sáng",
+     "quote": "sách thêm cái đầu của con thú không lồ",
+     "kind": "inferred"
+    },
+    {
+     "entity": "Hiên Cửu Linh",
+     "entity_type": "character",
+     "attribute": "location",
+     "old_value": "chỗ đấu Hỏa Tu Thú",
+     "new_value": "được truyền tống về vầng trăng của Minh Tôn",
+     "chapter": 2412,
+     "note": "mất nửa thân thể",
+     "quote": "Một pháp trận bằng ánh sáng hiện ra trên vầng tròn",
+     "kind": "explicit"
+    }
+   ]
+  }
+ },
+ "ket_luan": {
+  "G-023": "Đọc đủ 1584-1589, chỉ tìm thêm được 1 mục có tên gọi cụ thể (Ký phụ hoá thân); không xác định được đó có đúng là phần tử bị cắt hay không. Phần còn lại là chiêu không tên hoặc đã ghi ở items/creatures. Đề xuất đóng.",
+  "G-035": "Ý (2): 2405-2410 đã có state_changes truyền tống (Lục Dực, Băng Phượng, Hiên Cửu Linh) và truyện không nêu thêm công pháp có tên, ít techniques là đúng nguồn; chỉ bù 2 bảo vật. 2411-2416 bù Hỏa Tu Tử, huyết linh khổng lồ, bảo vật phụ, cái chết Dương Lộc (inferred), Hiên Cửu Linh trở về. Đề xuất đóng ý (2).",
+  "G-017": "Mẫu 0010-0019: mật độ thấp chủ yếu do truyện (đời thường, tả cảnh/tâm lý, ít thực thể, không yêu thú/cảnh giới). Nhân vật, công pháp, vật phẩm, sự kiện chính đã đủ; chỉ thấy sót nhỏ (địa danh Thải Hà sơn). Không cần chạy lại các lô đầu; mẫu này chỉ đại diện đoạn đầu truyện, không kết luận cho seq 229-785."
+ }
+}
