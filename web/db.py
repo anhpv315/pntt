@@ -197,7 +197,8 @@ def hinh(cid, L):
     """Tên file tĩnh của hình nhân vật nếu ngoại hình trong hình đã lộ ở mốc L; chưa thì hình bóng chung, không hợp dáng người thì None."""
     ro = _hinh().get(cid)
     if ro and ro <= L:
-        return f'nhanvat/{cid}.svg'
+        moc, ten = _hinh('hinh-doi').get(cid) or (None, None)  # hình đổi theo cốt truyện
+        return f'nhanvat/{ten if moc and moc <= L else cid}.svg'
     dang = _hinh('bong').get(cid)
     return f'nhanvat/bong-{dang}.svg' if dang else None
 
