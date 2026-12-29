@@ -6,7 +6,7 @@ updated: 2026-12-29
 branch: web-wiki
 task: Rà soát nội dung tồn đọng và đóng gap
 state: DONE
-stopped_at: Đã áp mọi ca user chốt, đóng gap nội dung tương ứng; DB local đã nạp, chưa deploy
+stopped_at: Đóng G-072, G-014; DB local đã nạp, chưa deploy
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md

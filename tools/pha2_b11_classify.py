@@ -397,7 +397,7 @@ def main():
                 t = t if t in TIER_NAMES else None
                 # Chỉ conf high mới được NÂNG phẩm cấp so với luật (subagent hay đoán "pháp bảo của
                 # tu sĩ cấp cao = linh bảo"); med/low giữ cấp luật, luật chưa có thì tối đa Pháp bảo.
-                if r.get("conf") != "high" and t and t > (rec["tier"] or 0):
+                if not r.get("soat") and r.get("conf") != "high" and t and t > (rec["tier"] or 0):
                     t = rec["tier"] or min(t, 2)
                 rec["tier"] = t
                 rec["tier_src"] = "llm"

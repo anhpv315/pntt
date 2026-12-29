@@ -73,6 +73,14 @@ def check(name):
         for k in ("chapter_start", "chapter_end"):
             if e.get(k) not in rng:
                 warns.append(f"event '{e.get('name')}': {k}={e.get(k)} ngoài lô")
+    for c in d.get("chapters", []):  # G-014: agent đọc nhầm file chương
+        seq = c.get("seq")
+        if seq in rng and Path(f"data/chapters/{seq:04d}.txt").exists():
+            head = Path(f"data/chapters/{seq:04d}.txt").read_text(encoding="utf-8").split("\n", 1)[0]
+            h, t = (set(norm(re.sub(r"(?i)ch[uư][oơ]ng\s*\d+|\(.*?\)", " ", x or ""))) for x in (head, c.get("title")))
+            same = "".join(norm(c.get("title") or "")) in "".join(norm(head))  # nguồn hay dính chữ: "Thứcphá"
+            if h and t and not same and len(h & t) / min(len(h), len(t)) < 0.5:
+                warns.append(f"TIÊU ĐỀ LỆCH seq {seq}: tóm tắt ghi '{c.get('title')}', file là '{head.strip()}'")
     nch = max(1, len(d.get("chapters", [])))
     if len(d.get("state_changes", [])) / nch < 0.3:
         warns.append(f"MỎNG: chỉ {len(d.get('state_changes', []))} state_changes cho {nch} chương (thường >= 0.3/chương)")
