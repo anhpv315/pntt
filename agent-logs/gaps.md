@@ -161,7 +161,7 @@
 - **G-016** ✅ **Đóng 2026-12-29:** lỗi nguồn (gộp chương), đã audit; chấp nhận.
 - **G-021** ✅ **Đóng 2026-12-29:** đã rà và sửa (data/audit/ra-soat/dong-gap-*.json) hoặc đã xử lý từ trước.
 - **G-022** ✅ **Đóng 2026-12-29:** B1 đã lọc nhiễu.
-- **G-023** ✅ **Đóng 2026-12-29:** bổ sung 1 công pháp vào extract (chưa nạp DB).
+- **G-023** ✅ **Đóng 2026-12-29:** bổ sung 1 công pháp, đã nạp DB (tools/pha2_bu_lo.py).
 - **G-024** ✅ **Đóng 2026-12-29:** đã rà và sửa (data/audit/ra-soat/dong-gap-*.json) hoặc đã xử lý từ trước.
 - **G-025** ✅ **Đóng 2026-12-29:** đã rà và sửa (data/audit/ra-soat/dong-gap-*.json) hoặc đã xử lý từ trước.
 - **G-026** ✅ **Đóng 2026-12-29:** đã rà và sửa (data/audit/ra-soat/dong-gap-*.json) hoặc đã xử lý từ trước.
