@@ -2,7 +2,7 @@
 
 date: 2026-12-29
 state: DONE
-commit: -
+commit: 46e5438a
 
 ## Mục tiêu
 Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.

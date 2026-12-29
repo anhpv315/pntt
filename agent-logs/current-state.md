@@ -6,11 +6,17 @@ updated: 2026-12-29
 branch: web-wiki
 task: Rà soát nội dung tồn đọng và đóng gap
 state: DONE
-stopped_at: Đóng G-072, G-014; DB local đã nạp, chưa deploy
+stopped_at: Xong rà soát nội dung (commit 46e5438a); DB máy đã nạp, chưa deploy; quote/tóm tắt sửa hôm nay chưa rà độc lập
 next: -
 blocker: -
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-29 — 2026-12-29 — Rà soát nội dung: chốt phiên
+- Đóng phần lớn gap nội dung; Côn Bằng giữ song song x00042 và c00280; G-072 còn 920 nhãn low (hiện '?').
+- Tiêu chí: có linh trí, sống theo tộc, tu luyện = nhân vật; danh tính suy luận không gộp.
+- Phiên sau: vật phẩm (G-067, G-076, G-077). Dựng lại DB nhớ chạy data/audit/ra-soat/dong-gap.sql và tools/pha2_bu_lo.py --write.
+- web/ và design/k6-nhan-vat/ có thay đổi chưa commit của phiên khác.
 
 ### ✅ 2026-12-29 — Bù dữ liệu nội dung
 - B14 D2 97/97, D4 954/954; ngoại hình sinh vật qua curate.json looks_add; G-124 chờ user chốt; chưa deploy.
