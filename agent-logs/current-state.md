@@ -6,9 +6,9 @@ updated: 2026-12-29
 branch: web-wiki
 task: Rà soát nội dung tồn đọng và đóng gap
 state: PAUSED
-stopped_at: Đã áp quyết định của user, đóng thêm gap; còn các ca trong ho-so-cho-chot.md chờ chốt; chưa deploy
-next: áp các ca user chốt; deploy khi user đồng ý
-blocker: user chốt ho-so-cho-chot.md, G-049
+stopped_at: Đã áp các ca user chốt; còn Côn Bằng (G-090) chờ quyết; chưa deploy
+next: áp ca Côn Bằng; deploy khi user đồng ý
+blocker: user quyết ca Côn Bằng
 changelog: agent-logs/changelogs/2026-12-29-bu-du-lieu-noi-dung.md
 <!-- STATUS:END -->
 

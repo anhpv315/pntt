@@ -661,6 +661,31 @@
    ],
    "name": "Cấm chế lệnh bài (động phủ Thiên Uyên)",
    "rename": "Cấm chế lệnh bài (Khốn Tâm Thuật)"
+  },
+  {
+   "code": "U-S1",
+   "from": "c00633",
+   "names": [
+    "Nguyệt Sơ",
+    "thiếu nữ tên Nguyệt"
+   ],
+   "name": "Nguyệt Sơ",
+   "rename": "Vân Đạm",
+   "set": {
+    "gender": "nữ"
+   }
+  },
+  {
+   "code": "U-S2",
+   "from": "c00594",
+   "names": [
+    "Thạch Tiêm Vân"
+   ],
+   "name": "Thạch Tiêm Vân",
+   "aliases": [
+    "Thạch đạo hữu",
+    "thiếu phụ"
+   ]
   }
  ],
  "merge": [
@@ -1996,13 +2021,6 @@
    "keep": "x00192",
    "from": [
     "x01046"
-   ]
-  },
-  {
-   "code": "A171",
-   "keep": "c00594",
-   "from": [
-    "c03541"
    ]
   },
   {
@@ -3358,6 +3376,75 @@
    "keep": "c00274",
    "from": [
     "c01964"
+   ]
+  },
+  {
+   "code": "U-4",
+   "keep": "c00089",
+   "from": [
+    "c00475"
+   ]
+  },
+  {
+   "code": "U-5",
+   "keep": "c01404",
+   "from": [
+    "c01416",
+    "c01428"
+   ]
+  },
+  {
+   "code": "U-6",
+   "keep": "c00227",
+   "from": [
+    "c02126"
+   ]
+  },
+  {
+   "code": "U-7",
+   "keep": "c01399",
+   "from": [
+    "c01275"
+   ]
+  },
+  {
+   "code": "U-8",
+   "keep": "c00451",
+   "from": [
+    "c01999",
+    "c02002",
+    "c02015"
+   ]
+  },
+  {
+   "code": "U-9",
+   "keep": "i00007",
+   "from": [
+    "i00293"
+   ]
+  },
+  {
+   "code": "U-10",
+   "keep": "l00013",
+   "from": [
+    "l00972",
+    "l00973"
+   ]
+  },
+  {
+   "code": "U-11",
+   "keep": "f00051",
+   "from": [
+    "f00230",
+    "f00552"
+   ]
+  },
+  {
+   "code": "U-12",
+   "keep": "t00461",
+   "from": [
+    "t00608",
+    "t00910"
    ]
   }
  ],
@@ -4719,6 +4806,10 @@
    [
     "i02518",
     "viên đan dược đỏ đậm"
+   ],
+   [
+    "t00461",
+    "Hỏa độn thuật"
    ]
   ],
   "them_ten": [

@@ -28,3 +28,6 @@ Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.
 ## Đợt 3: quyết định của user
 - Gộp: Thiên Hỏa vào Hỏa Điểu, quả thực vào Trảm Linh Kiếm, Sơn Nhạc vào Kim Mao; gỡ Lâm Hiên; ẩn Huyền Thiên chi bảo. Quy tắc: danh tính suy luận không gộp.
 - Nạp phần bù vào DB (tools/pha2_bu_lo.py), nối place_id cho dòng đời, hồ sơ ca chờ chốt.
+
+## Đợt 4
+- Áp các ca chốt (U-4 đến U-12, U-S1, U-S2), bỏ A171, G-049 không tính tầng công pháp; còn Côn Bằng.
