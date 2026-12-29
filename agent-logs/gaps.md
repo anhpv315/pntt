@@ -93,8 +93,8 @@
 
 - **G-014** ✅ **Đóng 2026-12-29:** check_extract.py đã có phép so tiêu đề JSON với dòng đầu file chương; 407 lô không lệch.
 - **G-072** ✅ **Đóng 2026-12-29:** đã đối chiếu 1.544 nhãn conf low: nâng 624 (153 high, 471 med), 920 vẫn thiếu căn cứ nên giữ low (web hiện "?").
-- **G-090** ✅ **Đóng 2026-12-29:** Côn Bằng gộp về nhân vật c00280 theo tiêu chí user chốt.
-- **G-094** ✅ **Đóng 2026-12-29:** Côn Bằng gộp về nhân vật c00280 theo tiêu chí user chốt.
+- **G-090** ✅ **Đóng 2026-12-29:** Côn Bằng: user chốt giữ song song trang linh thú x00042 và nhân vật c00280.
+- **G-094** ✅ **Đóng 2026-12-29:** Côn Bằng: user chốt giữ song song trang linh thú x00042 và nhân vật c00280.
 - **G-018** ✅ **Đóng 2026-12-29:** gộp Đại hỏa lục vào Lôi Minh đại lục, gộp ba cách viết Thạch Kiến Tộc.
 - **G-038** ✅ **Đóng 2026-12-29:** gộp thành một thuật "Hỏa độn thuật".
 - **G-049** ✅ **Đóng 2026-12-29:** user chốt: Trường Xuân công tầng N không tính là Luyện Khí tầng N.

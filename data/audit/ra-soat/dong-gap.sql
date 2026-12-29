@@ -8,5 +8,3 @@ DELETE FROM state_changes WHERE entity_id='c00101' AND seq=1958 AND new_value='t
 UPDATE life_events SET subj_id=(SELECT id FROM characters WHERE name='Thạch Tiêm Vân') WHERE subj_id='c00594' AND at_seq IN (2385,2386);
 UPDATE characters SET gender='nam' WHERE id='c00633';
 UPDATE web_char SET gender='nam' WHERE id='c00633';
-UPDATE appearances SET ref_id='c00280' WHERE ref_id='x00042';
-UPDATE appearance_parts SET ref_id='c00280' WHERE ref_id='x00042';

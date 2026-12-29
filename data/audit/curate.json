@@ -3650,13 +3650,6 @@
    ]
   },
   {
-   "code": "U-13",
-   "keep": "c00280",
-   "from": [
-    "x00042"
-   ]
-  },
-  {
    "code": "U-14",
    "keep": "x00002",
    "from": [
@@ -4513,13 +4506,6 @@
    "aliases": [
     "Tiếu Sinh Sinh"
    ]
-  },
-  {
-   "code": "U-S3",
-   "from": "c00280",
-   "aliases": [
-    "Côn Bằng (đại bàng của Hàn Lập)"
-   ]
   }
  ],
  "gender": {
@@ -4800,7 +4786,7 @@
     ]
    ],
    [
-    "c00280",
+    "x00042",
     [
      1511,
      2139
@@ -5566,7 +5552,7 @@
    "quote": "hóa thành con nhện ba đầu độc nhất vô nhị"
   },
   {
-   "id": "c00280",
+   "id": "x00042",
    "seq": 1352,
    "parts": [
     [

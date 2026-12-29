@@ -36,3 +36,4 @@ Xử lý tồn đọng về nội dung trong gaps.md bằng subagent.
 ## Đợt 5: G-072, G-014
 - 8 subagent đối chiếu 1.544 nhãn; chỉ áp high/med (624). Loader B11 áp đủ kết quả có cờ `soat`.
 - check_extract.py kiểm tiêu đề chương. Đề Hồn gộp vào x00002, ẩn "Ô Long" (vật phẩm trích nhầm).
+- Khôi phục linh thú Côn Bằng (x00042) song song với nhân vật c00280 (user: giữ cả hai).
