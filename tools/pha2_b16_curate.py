@@ -222,7 +222,7 @@ def va(con, s, ro):
                     n += con.execute('UPDATE entities SET extra=?, extra_ro=? WHERE id=?',
                                      ('|'.join(x for x in r[0].split('|') if x != f'owner:{a[0]}'), json.dumps(d, ensure_ascii=False), i)).rowcount
             elif k == 'bo_moc':
-                n += con.execute('DELETE FROM life_events WHERE subj_id=? AND at_seq=? AND type=?', (i, *a)).rowcount
+                n += con.execute('DELETE FROM life_events WHERE subj_id=? AND at_seq IS ? AND type=?', (i, *a)).rowcount
             elif k == 'loai_moc':
                 n += con.execute('UPDATE life_events SET type=? WHERE subj_id=? AND at_seq=? AND type=?', (a[2], i, a[0], a[1])).rowcount
             elif k == 'mo_ta':

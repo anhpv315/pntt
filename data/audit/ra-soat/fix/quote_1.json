@@ -1,0 +1,1235 @@
+[
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 4,
+  "seq": 5,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 5,
+   "end_chapter": null,
+   "note": "thân truyền từ ch8",
+   "quote": "thân truyền đệ tử của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 5,
+  "seq": 5,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Trương Thiết",
+   "start_chapter": 5,
+   "end_chapter": null,
+   "note": "ký danh, dạy Tượng giáp công",
+   "quote": "đệ tử ký danh của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 6,
+  "seq": 6,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "đồng minh",
+   "target": "Trương Thiết",
+   "start_chapter": 6,
+   "end_chapter": null,
+   "note": "bạn thân",
+   "quote": "hai người trở nên thân mật",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0010-0019",
+  "sec": "relations",
+  "i": 1,
+  "seq": 10,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Trương Thiết",
+   "start_chapter": 10,
+   "end_chapter": 15,
+   "note": "dạy Tượng giáp công",
+   "quote": "Mặc đại phu dùng gậy gỗ đánh",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0010-0019",
+  "sec": "relations",
+  "i": 2,
+  "seq": 10,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "huynh đệ",
+   "target": "Trương Thiết",
+   "start_chapter": 10,
+   "end_chapter": null,
+   "note": "sư huynh kiêm hảo hữu",
+   "quote": "sư huynh kiêm hảo hữu Trương Thiết",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0030-0039",
+  "sec": "relations",
+  "i": 3,
+  "seq": 32,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "thành viên",
+   "target": "Thất Huyền môn",
+   "start_chapter": 32,
+   "end_chapter": null,
+   "note": "bán nội môn đệ tử",
+   "quote": "bán nội môn đệ tử",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0040-0049",
+  "sec": "relations",
+  "i": 0,
+  "seq": 40,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 40,
+   "end_chapter": null,
+   "note": "truyện gọi đồ đệ",
+   "quote": "đồ đệ thân ái của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0050-0058",
+  "sec": "relations",
+  "i": 0,
+  "seq": 50,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 50,
+   "end_chapter": null,
+   "note": "Hàn Lập gọi đệ tử",
+   "quote": "Mặc lão, ... đệ tử",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0059-0068",
+  "sec": "relations",
+  "i": 0,
+  "seq": 59,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 59,
+   "end_chapter": null,
+   "note": "danh nghĩa, thực chất đối đầu",
+   "quote": "danh nghĩa là sư phụ đệ tử",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0069-0078",
+  "sec": "relations",
+  "i": 6,
+  "seq": 69,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "khác",
+   "target": "Lệ Phi Vũ",
+   "start_chapter": 69,
+   "end_chapter": null,
+   "note": "bạn tốt",
+   "quote": "người bạn tốt này của mình",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0089-0098",
+  "sec": "relations",
+  "i": 0,
+  "seq": 89,
+  "row": {
+   "source": "Vương Tuyệt Sở",
+   "relation": "khác",
+   "target": "hán tử khôi ngô",
+   "start_chapter": 89,
+   "end_chapter": null,
+   "note": "hán tử là sư thúc của Vương Tuyệt Sở",
+   "quote": "hai vị sư thúc còn lại của Vương Tuyệt Sở",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0089-0098",
+  "sec": "relations",
+  "i": 2,
+  "seq": 89,
+  "row": {
+   "source": "Chu Nho",
+   "relation": "đồng minh",
+   "target": "Cổ Thiên Long",
+   "start_chapter": 89,
+   "end_chapter": 93,
+   "note": "được mời làm trấn sơn",
+   "quote": "trấn sơn của Dã Lang bang",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 0,
+  "seq": 99,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 99,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Đệ tử Hàn Lập, phụng lệnh của Mặc sư",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 1,
+  "seq": 99,
+  "row": {
+   "source": "Tôn nhị cẩu",
+   "relation": "thành viên",
+   "target": "Tứ bình bang",
+   "start_chapter": 99,
+   "end_chapter": null,
+   "note": "quản sự bến đò Tây thành",
+   "quote": "quản sự ở bến đò của Tây thành Tứ bình bang",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 4,
+  "seq": 99,
+  "row": {
+   "source": "Tôn nhị cẩu",
+   "relation": "kẻ thù",
+   "target": "Hắc Hùng",
+   "start_chapter": 99,
+   "end_chapter": 102,
+   "note": "đối thủ bến đò",
+   "quote": "là đối thủ của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0141-0148",
+  "sec": "relations",
+  "i": 4,
+  "seq": 143,
+  "row": {
+   "source": "Diệp Tính",
+   "relation": "thành viên",
+   "target": "Hoàng Phong Cốc",
+   "start_chapter": 143,
+   "end_chapter": null,
+   "note": "quản sự, đường chủ",
+   "quote": "sư thúc ta chính là quản sự",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0176-0183",
+  "sec": "relations",
+  "i": 2,
+  "seq": 176,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "gã râu quai nón",
+   "start_chapter": 176,
+   "end_chapter": 181,
+   "note": "",
+   "quote": "phải lấy cái mạng nhỏ của ngươi",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0210-0215",
+  "sec": "relations",
+  "i": 3,
+  "seq": 210,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "thành viên",
+   "target": "Hoàng phong cốc",
+   "start_chapter": 210,
+   "end_chapter": null,
+   "note": "",
+   "quote": "mặc phục sức Hoàng phong cốc",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0216-0222",
+  "sec": "relations",
+  "i": 4,
+  "seq": 217,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Linh nhãn chi tuyền",
+   "start_chapter": 217,
+   "end_chapter": null,
+   "note": "dùng làm mật thất luyện công",
+   "quote": "biến Linh tuyền nham động này thành mật thất",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0223-0228",
+  "sec": "relations",
+  "i": 0,
+  "seq": 226,
+  "row": {
+   "source": "Hoàng Long",
+   "relation": "đồng minh",
+   "target": "Thiên Trúc Giáo",
+   "start_chapter": 226,
+   "end_chapter": null,
+   "note": "Hộ Giáo Pháp Vương",
+   "quote": "bỏ mặc không làm Hộ Giáo Pháp Vương của Thiên Trúc Giáo",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0241-0246",
+  "sec": "state_changes",
+  "i": 0,
+  "seq": 242,
+  "row": {
+   "entity": "Đổng Huyên Nhi",
+   "entity_type": "character",
+   "attribute": "status",
+   "old_value": "bị giam",
+   "new_value": "được thả đi Yến gia cùng Hàn Lập",
+   "chapter": 242,
+   "note": "",
+   "quote": "Hồng Phất tiễn hai người rời Lục Ba động",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 0,
+  "seq": 247,
+  "row": {
+   "source": "Mặc đại phu",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 247,
+   "end_chapter": null,
+   "note": "có danh phận thầy trò",
+   "quote": "Mặc sư cùng ta có danh phận thầy trò",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 3,
+  "seq": 247,
+  "row": {
+   "source": "Nghiêm thị",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 247,
+   "end_chapter": null,
+   "note": "Hàn Lập gọi tứ sư mẫu",
+   "quote": "Tứ sư mẫu khỏe chứ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 7,
+  "seq": 252,
+  "row": {
+   "source": "Yến gia lão tổ",
+   "relation": "khác",
+   "target": "Yến Như Yên",
+   "start_chapter": 252,
+   "end_chapter": null,
+   "note": "yêu thương nhất trong các cháu",
+   "quote": "đứa cháu yêu thương nhất",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0254-0259",
+  "sec": "relations",
+  "i": 3,
+  "seq": 254,
+  "row": {
+   "source": "Hồng Phất",
+   "relation": "sư phụ",
+   "target": "Đổng Huyên Nhi",
+   "start_chapter": 254,
+   "end_chapter": null,
+   "note": "suy ra từ việc dặn dò",
+   "quote": "sư phó của bọn họ",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0265-0271",
+  "sec": "relations",
+  "i": 3,
+  "seq": 270,
+  "row": {
+   "source": "Tề Vân Tiêu",
+   "relation": "chủ sở hữu",
+   "target": "chưởng quầy Thanh Tuyền trà quán",
+   "start_chapter": 270,
+   "end_chapter": null,
+   "note": "chưởng quầy là hạ nhân của Tề Vân Tiêu",
+   "quote": "Tề thiếu gia đã sớm phân phó",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0272-0278",
+  "sec": "relations",
+  "i": 0,
+  "seq": 273,
+  "row": {
+   "source": "Tề Vân Tiêu",
+   "relation": "khác",
+   "target": "Tân Như Âm",
+   "start_chapter": 273,
+   "end_chapter": null,
+   "note": "si tình, yêu nàng",
+   "quote": "yêu nàng lâu năm",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0293-0299",
+  "sec": "relations",
+  "i": 0,
+  "seq": 295,
+  "row": {
+   "source": "Lý Hóa Nguyên",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 295,
+   "end_chapter": null,
+   "note": "gọi là vị sư phó",
+   "quote": "vị sư phó này",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0300-0306",
+  "sec": "relations",
+  "i": 6,
+  "seq": 300,
+  "row": {
+   "source": "Mông Sơn tứ hữu",
+   "relation": "đệ tử",
+   "target": "Hàn Lập",
+   "start_chapter": 300,
+   "end_chapter": null,
+   "note": "đi theo, gọi tiền bối",
+   "quote": "thu phục mấy người này",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 0,
+  "seq": 308,
+  "row": {
+   "source": "Lý Hóa Nguyên",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 308,
+   "end_chapter": null,
+   "note": "",
+   "quote": "vợ chồng Lý Hóa Nguyên",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 1,
+  "seq": 308,
+  "row": {
+   "source": "Lưu Tĩnh",
+   "relation": "huynh đệ",
+   "target": "Hàn Lập",
+   "start_chapter": 308,
+   "end_chapter": null,
+   "note": "Tam sư huynh",
+   "quote": "Tam sư huynh Lưu Tĩnh",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 5,
+  "seq": 307,
+  "row": {
+   "source": "Thiết La",
+   "relation": "thành viên",
+   "target": "Hắc Sát giáo",
+   "start_chapter": 307,
+   "end_chapter": null,
+   "note": "Tứ đại huyết thị",
+   "quote": "Thuộc hạ Thiết La",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0314-0320",
+  "sec": "relations",
+  "i": 1,
+  "seq": 316,
+  "row": {
+   "source": "Tuyết Hồng",
+   "relation": "đạo lữ",
+   "target": "bạn lữ song tu của Tuyết Hồng",
+   "start_chapter": 316,
+   "end_chapter": 316,
+   "note": "",
+   "quote": "bạn lữ song tu của mình",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0314-0320",
+  "sec": "relations",
+  "i": 2,
+  "seq": 314,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "Thanh Văn",
+   "start_chapter": 314,
+   "end_chapter": 320,
+   "note": "Thanh Văn liên quan vụ ám sát năm xưa",
+   "quote": "báo mối thù bị ám toán năm đó",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0328-0334",
+  "sec": "relations",
+  "i": 1,
+  "seq": 331,
+  "row": {
+   "source": "Anh Trữ",
+   "relation": "con",
+   "target": "Mặc Ngọc Châu",
+   "start_chapter": 331,
+   "end_chapter": null,
+   "note": "con gái",
+   "quote": "tiểu nữ Anh Trữ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0342-0348",
+  "sec": "relations",
+  "i": 3,
+  "seq": 344,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Khúc Hồn",
+   "start_chapter": 344,
+   "end_chapter": null,
+   "note": "Khúc Hồn là thi thể luyện chế",
+   "quote": "một thi thể được tại hạ luyện chế",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0356-0362",
+  "sec": "relations",
+  "i": 6,
+  "seq": 357,
+  "row": {
+   "source": "Nam Cung Bình",
+   "relation": "thành viên",
+   "target": "Yểm Nguyệt Tông",
+   "start_chapter": 357,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Yểm Nguyệt Tông chúng ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0375-0381",
+  "sec": "relations",
+  "i": 1,
+  "seq": 375,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Khúc Hồn",
+   "start_chapter": 375,
+   "end_chapter": null,
+   "note": "Khúc Hồn nghe lệnh",
+   "quote": "Dưới lệnh của hắn, thân hình Khúc Hồn",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0382-0388",
+  "sec": "relations",
+  "i": 0,
+  "seq": 382,
+  "row": {
+   "source": "Khúc Hồn",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 382,
+   "end_chapter": null,
+   "note": "Hàn Lập xưng Khúc Hồn là sư thúc với người ngoài; Khúc Hồn nghe lệnh Hàn Lập",
+   "quote": "tại hạ và sư thúc",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0389-0395",
+  "sec": "relations",
+  "i": 5,
+  "seq": 394,
+  "row": {
+   "source": "Triệu trưởng lão",
+   "relation": "khác",
+   "target": "Phạm Tĩnh Mai",
+   "start_chapter": 394,
+   "end_chapter": null,
+   "note": "tình nhân",
+   "quote": "ngoài ngươi sẽ không nam nhân thứ hai",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0409-0415",
+  "sec": "relations",
+  "i": 3,
+  "seq": 412,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "quái nhân (đảo chủ)",
+   "start_chapter": 412,
+   "end_chapter": 414,
+   "note": "",
+   "quote": "đã cùng quái nhân này kết thành thâm cừu",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0416-0422",
+  "sec": "relations",
+  "i": 2,
+  "seq": 417,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Khúc Hồn",
+   "start_chapter": 417,
+   "end_chapter": 419,
+   "note": "phân thân Sát Đan, bị Tiêu Sá đoạt",
+   "quote": "phân thần vẫn còn bên trong cơ thể Khúc Hồn",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0431-0437",
+  "sec": "relations",
+  "i": 1,
+  "seq": 433,
+  "row": {
+   "source": "Huyền Cốt thượng nhân",
+   "relation": "kẻ thù",
+   "target": "Cực Âm tổ sư",
+   "start_chapter": 433,
+   "end_chapter": null,
+   "note": "",
+   "quote": "tiêu diệt tên nghịch đồ Cực Âm",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0438-0444",
+  "sec": "relations",
+  "i": 2,
+  "seq": 441,
+  "row": {
+   "source": "Ô Sửu",
+   "relation": "con",
+   "target": "Cực Âm Tổ Sư",
+   "start_chapter": 441,
+   "end_chapter": null,
+   "note": "tôn tử",
+   "quote": "tôn tử của ngươi",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0445-0451",
+  "sec": "relations",
+  "i": 3,
+  "seq": 446,
+  "row": {
+   "source": "Huyền Cốt lão ma",
+   "relation": "đồng minh",
+   "target": "Hàn Lập",
+   "start_chapter": 446,
+   "end_chapter": null,
+   "note": "hợp tác",
+   "quote": "hợp tác cùng với Huyền Cốt lão quỷ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0459-0465",
+  "sec": "relations",
+  "i": 0,
+  "seq": 460,
+  "row": {
+   "source": "Cực Âm tổ sư",
+   "relation": "sư phụ",
+   "target": "Hàn Lập",
+   "start_chapter": 460,
+   "end_chapter": null,
+   "note": "danh nghĩa",
+   "quote": "tiểu đồ đã đến rồi",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0466-0472",
+  "sec": "relations",
+  "i": 4,
+  "seq": 468,
+  "row": {
+   "source": "Man Hồ Tử",
+   "relation": "chủ sở hữu",
+   "target": "báo ba mắt",
+   "start_chapter": 468,
+   "end_chapter": null,
+   "note": "",
+   "quote": "con báo ba mắt của ngươi",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 1,
+  "seq": 512,
+  "row": {
+   "source": "Bích Vân Môn",
+   "relation": "kẻ thù",
+   "target": "Hàn Lập",
+   "start_chapter": 512,
+   "end_chapter": null,
+   "note": "Hàn Lập từng diệt tu sĩ của họ",
+   "quote": "bổn môn cùng tiểu tử nọ có thâm cừu đại hận",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 2,
+  "seq": 513,
+  "row": {
+   "source": "Cực Âm Tổ Sư",
+   "relation": "kẻ thù",
+   "target": "Hàn Lập",
+   "start_chapter": 513,
+   "end_chapter": null,
+   "note": "nói tôn tử bị Hàn Lập hại ở Hư Thiên Điện",
+   "quote": "bắt sống hắn mà trừu hồn luyện thần",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 3,
+  "seq": 513,
+  "row": {
+   "source": "đạo sĩ họ Tề",
+   "relation": "thành viên",
+   "target": "Bích Vân Môn",
+   "start_chapter": 513,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Bích Vân Môn ta biết được sự việc",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0526-0532",
+  "sec": "relations",
+  "i": 2,
+  "seq": 530,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "Độc Giao",
+   "start_chapter": 530,
+   "end_chapter": null,
+   "note": "từng giao chiến ở biển, đối phương chưa nhận ra",
+   "quote": "Sau này nếu gặp ta cũng không khách sáo",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0540-0546",
+  "sec": "relations",
+  "i": 2,
+  "seq": 541,
+  "row": {
+   "source": "Vận Cầm",
+   "relation": "đệ tử",
+   "target": "Vân Thiên Khiếu",
+   "start_chapter": 541,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Đệ tử của Vân Trưởng lão thật giỏi",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0540-0546",
+  "sec": "relations",
+  "i": 3,
+  "seq": 543,
+  "row": {
+   "source": "Phong Hi",
+   "relation": "kẻ thù",
+   "target": "Hàn Lập",
+   "start_chapter": 543,
+   "end_chapter": null,
+   "note": "truy sát đoạt Phong Lôi Sí",
+   "quote": "không hận Hàn Lập đến thấu xương",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0547-0553",
+  "sec": "relations",
+  "i": 3,
+  "seq": 551,
+  "row": {
+   "source": "Nghiên Lệ",
+   "relation": "huynh đệ",
+   "target": "Nguyên Dao",
+   "start_chapter": 551,
+   "end_chapter": null,
+   "note": "sư tỷ muội, cùng môn phái",
+   "quote": "Nghiên Lệ sư tỷ từ nhỏ cùng ta lớn lên",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0554-0560",
+  "sec": "relations",
+  "i": 5,
+  "seq": 557,
+  "row": {
+   "source": "Ôn Thiên Nhân",
+   "relation": "kẻ thù",
+   "target": "Hàn Lập",
+   "start_chapter": 557,
+   "end_chapter": null,
+   "note": "",
+   "quote": "tuyệt không thể để cho đối phương còn sống",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0568-0573",
+  "sec": "relations",
+  "i": 1,
+  "seq": 572,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Đề Hồn Thú",
+   "start_chapter": 572,
+   "end_chapter": null,
+   "note": "nuôi trong Túi linh thú",
+   "quote": "tiểu hầu... Đề Hồn Thú",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0624-0630",
+  "sec": "relations",
+  "i": 3,
+  "seq": 628,
+  "row": {
+   "source": "La",
+   "relation": "huynh đệ",
+   "target": "đại hán đầu bóng lưỡng",
+   "start_chapter": 628,
+   "end_chapter": null,
+   "note": "Bành Dịch Song Hung",
+   "quote": "Bành Dịch Song Hung chúng ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0631-0636",
+  "sec": "relations",
+  "i": 4,
+  "seq": 631,
+  "row": {
+   "source": "Phó Thiên Hóa",
+   "relation": "đồng minh",
+   "target": "Ma Diễm Môn",
+   "start_chapter": 631,
+   "end_chapter": null,
+   "note": "Phó Gia nịnh Ma Diễm Môn",
+   "quote": "lấy lòng Ma Diễm Môn",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0664-0669",
+  "sec": "relations",
+  "i": 7,
+  "seq": 669,
+  "row": {
+   "source": "Mục Thượng Sư",
+   "relation": "khác",
+   "target": "Hoàng Sa Bộ",
+   "start_chapter": 669,
+   "end_chapter": null,
+   "note": "nghi hiềm khích giữa Thiên Phong Bộ và Hoàng Sa Bộ",
+   "quote": "hai bộ lạc không hòa thuận",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 0,
+  "seq": 670,
+  "row": {
+   "source": "Vương Thiên Cổ",
+   "relation": "khác",
+   "target": "Vương Thiền",
+   "start_chapter": 670,
+   "end_chapter": null,
+   "note": "bậc trưởng bối với vãn bối",
+   "quote": "Ta cùng hai vị vãn bối",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 1,
+  "seq": 670,
+  "row": {
+   "source": "Vương Thiên Cổ",
+   "relation": "khác",
+   "target": "Yến Như Yên",
+   "start_chapter": 670,
+   "end_chapter": null,
+   "note": "bậc trưởng bối với vãn bối",
+   "quote": "Ta cùng hai vị vãn bối",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 5,
+  "seq": 671,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "kẻ thù",
+   "target": "Mục lão giả",
+   "start_chapter": 671,
+   "end_chapter": null,
+   "note": "Nguyên Anh Mục lão giả bỏ trốn",
+   "quote": "ánh mắt cực kỳ oán độc liếc Hàn Lập",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0684-0690",
+  "sec": "relations",
+  "i": 6,
+  "seq": 689,
+  "row": {
+   "source": "Nam Cung Uyển",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 689,
+   "end_chapter": null,
+   "note": "Hàn Lập coi nàng là nữ nhân của mình",
+   "quote": "xuân phong nhất độ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0698-0704",
+  "sec": "relations",
+  "i": 3,
+  "seq": 700,
+  "row": {
+   "source": "Mộ Phái Linh",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 700,
+   "end_chapter": null,
+   "note": "thị thiếp",
+   "quote": "thị thiếp của công tử",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0698-0704",
+  "sec": "relations",
+  "i": 4,
+  "seq": 700,
+  "row": {
+   "source": "Lữ sư huynh",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 700,
+   "end_chapter": null,
+   "note": "sư huynh cùng Lạc Vân Tông",
+   "quote": "Hàn sư đệ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0712-0717",
+  "sec": "relations",
+  "i": 4,
+  "seq": 714,
+  "row": {
+   "source": "Cốc Song Bồ",
+   "relation": "chủ sở hữu",
+   "target": "song vĩ phỉ thúy xà",
+   "start_chapter": 714,
+   "end_chapter": 717,
+   "note": "",
+   "quote": "trải qua trăm năm bồi dưỡng tỉ mỉ của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0725-0730",
+  "sec": "relations",
+  "i": 1,
+  "seq": 727,
+  "row": {
+   "source": "Lữ Lạc",
+   "relation": "huynh đệ",
+   "target": "Hàn Lập",
+   "start_chapter": 727,
+   "end_chapter": null,
+   "note": "sư huynh đệ cùng tông",
+   "quote": "Hàn sư đệ",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0725-0730",
+  "sec": "relations",
+  "i": 4,
+  "seq": 728,
+  "row": {
+   "source": "Đổng Huyên Nhi",
+   "relation": "khác",
+   "target": "Vân Lộ lão ma",
+   "start_chapter": 728,
+   "end_chapter": null,
+   "note": "quan hệ không tầm thường, đi theo lão",
+   "quote": "mang Đổng Huyên Nhi đi theo",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0745-0750",
+  "sec": "relations",
+  "i": 1,
+  "seq": 745,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "chủ sở hữu",
+   "target": "Đề Hồn Thú",
+   "start_chapter": 745,
+   "end_chapter": null,
+   "note": "",
+   "quote": "túi linh thú bên hông",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0751-0756",
+  "sec": "relations",
+  "i": 1,
+  "seq": 751,
+  "row": {
+   "source": "Nam Cung Uyển",
+   "relation": "đạo lữ",
+   "target": "Hàn Lập",
+   "start_chapter": 751,
+   "end_chapter": null,
+   "note": "song tu bạn lữ",
+   "quote": "bạn lữ của ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0757-0761",
+  "sec": "relations",
+  "i": 0,
+  "seq": 757,
+  "row": {
+   "source": "Ngân Nguyệt",
+   "relation": "khác",
+   "target": "Hàn Lập",
+   "start_chapter": 757,
+   "end_chapter": null,
+   "note": "khí linh, gọi chủ nhân",
+   "quote": "bị chủ nhân thu làm khí linh tới nay, chủ nhân",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0762-0767",
+  "sec": "relations",
+  "i": 3,
+  "seq": 762,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "thành viên",
+   "target": "Lạc Vân Tông",
+   "start_chapter": 762,
+   "end_chapter": null,
+   "note": "",
+   "quote": "Lạc Vân Tông chúng ta",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0768-0773",
+  "sec": "relations",
+  "i": 5,
+  "seq": 771,
+  "row": {
+   "source": "Vương Thiên Thắng",
+   "relation": "cha mẹ",
+   "target": "Vương Thiền",
+   "start_chapter": 771,
+   "end_chapter": null,
+   "note": "",
+   "quote": "khuyển tử",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0774-0779",
+  "sec": "relations",
+  "i": 0,
+  "seq": 775,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "đồng minh",
+   "target": "Nam Lũng Hầu",
+   "start_chapter": 775,
+   "end_chapter": null,
+   "note": "hợp tác vào cốc",
+   "quote": "ba người liên thủ",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0774-0779",
+  "sec": "relations",
+  "i": 1,
+  "seq": 775,
+  "row": {
+   "source": "Hàn Lập",
+   "relation": "đồng minh",
+   "target": "Lỗ Vệ Anh",
+   "start_chapter": 775,
+   "end_chapter": null,
+   "note": "hợp tác vào cốc",
+   "quote": "ba người liên thủ",
+   "kind": "inferred"
+  }
+ },
+ {
+  "batch": "0786-0791",
+  "sec": "relations",
+  "i": 1,
+  "seq": 786,
+  "row": {
+   "source": "Nam Lũng Hầu",
+   "relation": "đồng minh",
+   "target": "Lỗ Vệ Anh",
+   "start_chapter": 786,
+   "end_chapter": null,
+   "note": "tương giao nhiều năm, đồng hành mở Huyết chú chi môn",
+   "quote": "ta cùng đạo hữu tương giao nhiều năm",
+   "kind": "explicit"
+  }
+ },
+ {
+  "batch": "0792-0797",
+  "sec": "relations",
+  "i": 5,
+  "seq": 794,
+  "row": {
+   "source": "Ngụy Vô Nhai",
+   "relation": "đồng minh",
+   "target": "Quỷ Linh Môn môn chủ",
+   "start_chapter": 794,
+   "end_chapter": null,
+   "note": "hợp tác tiến vào Linh Miểu Viên",
+   "quote": "đưa ta tiến vào Linh miểu viên",
+   "kind": "inferred"
+  }
+ }
+]

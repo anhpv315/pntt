@@ -1,0 +1,772 @@
+[
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 4,
+  "seq": 5,
+  "old": "thân truyền đệ tử của ta",
+  "new": "một gã hái thuốc đệ tử, hai người này theo ta đi",
+  "verdict": "ok",
+  "note": "ch5 mới thu làm ký danh đệ tử"
+ },
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 5,
+  "seq": 5,
+  "old": "đệ tử ký danh của ta",
+  "new": "hai người này là ký danh đệ tử",
+  "verdict": "ok",
+  "note": "hai người = Hàn Lập và Trương Thiết; câu không nêu tên"
+ },
+ {
+  "batch": "0001-0009",
+  "sec": "relations",
+  "i": 6,
+  "seq": 6,
+  "old": "hai người trở nên thân mật",
+  "new": "Sau này có gì cần ta giúp đỡ cứ nói, ta sẽ cố giúp cho.",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0010-0019",
+  "sec": "relations",
+  "i": 1,
+  "seq": 10,
+  "old": "Mặc đại phu dùng gậy gỗ đánh",
+  "new": "hướng Mặc đại phu cầu tình, cho Trương Thiết có thể thay đổi tu luyện",
+  "verdict": "ok",
+  "note": "suy ra: Mặc đại phu quyết định công pháp Trương Thiết tu luyện"
+ },
+ {
+  "batch": "0010-0019",
+  "sec": "relations",
+  "i": 2,
+  "seq": 10,
+  "old": "sư huynh kiêm hảo hữu Trương Thiết",
+  "new": "có thể giúp bằng hữu tìm ra con đường thoát khỏi khổ ải",
+  "verdict": "ok",
+  "note": "bằng hữu = Trương Thiết; chương không gọi là sư huynh"
+ },
+ {
+  "batch": "0030-0039",
+  "sec": "relations",
+  "i": 3,
+  "seq": 32,
+  "old": "bán nội môn đệ tử",
+  "new": "thủ lĩnh của đám đệ tử chúng ta",
+  "verdict": "ok",
+  "note": "chương không nêu 'bán nội môn đệ tử'"
+ },
+ {
+  "batch": "0040-0049",
+  "sec": "relations",
+  "i": 0,
+  "seq": 40,
+  "old": "đồ đệ thân ái của ta",
+  "new": "đệ tử quyết định tìm một chỗ an tĩnh khác ở trên núi",
+  "verdict": "ok",
+  "note": "thư Hàn Lập gửi Mặc lão"
+ },
+ {
+  "batch": "0050-0058",
+  "sec": "relations",
+  "i": 0,
+  "seq": 50,
+  "old": "Mặc lão, ... đệ tử",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch50 không có câu nào nói sư đồ; dùng ch40"
+ },
+ {
+  "batch": "0059-0068",
+  "sec": "relations",
+  "i": 0,
+  "seq": 59,
+  "old": "danh nghĩa là sư phụ đệ tử",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch59 không có câu nói danh nghĩa sư đồ"
+ },
+ {
+  "batch": "0069-0078",
+  "sec": "relations",
+  "i": 6,
+  "seq": 69,
+  "old": "người bạn tốt này của mình",
+  "new": "lập tức làm mặt quỷ trêu Hàn Lập",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0089-0098",
+  "sec": "relations",
+  "i": 0,
+  "seq": 89,
+  "old": "hai vị sư thúc còn lại của Vương Tuyệt Sở",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "đúng, nhưng câu ở ch88: 'một trong ba vị sư thúc của Vương Tuyệt Sở'"
+ },
+ {
+  "batch": "0089-0098",
+  "sec": "relations",
+  "i": 2,
+  "seq": 89,
+  "old": "trấn sơn của Dã Lang bang",
+  "new": "Cổ Thiên Long này có sự giúp đở của kiếm tiên",
+  "verdict": "ok",
+  "note": "kiếm tiên = Chu Nho (Kim quang thượng nhân)"
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 0,
+  "seq": 99,
+  "old": "Đệ tử Hàn Lập, phụng lệnh của Mặc sư",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu này ở ch108"
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 1,
+  "seq": 99,
+  "old": "quản sự ở bến đò của Tây thành Tứ bình bang",
+  "new": "Tôn nhị cẩu ở bang hội “Tứ bình bang”",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0099-0108",
+  "sec": "relations",
+  "i": 4,
+  "seq": 99,
+  "old": "là đối thủ của ta",
+  "new": "Hai người cùng coi đối phương cực kỳ không vừa mắt",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0141-0148",
+  "sec": "relations",
+  "i": 4,
+  "seq": 143,
+  "old": "sư thúc ta chính là quản sự",
+  "new": "những người này đều là nhân viên quản sự của Hoàng Phong Cốc",
+  "verdict": "ok",
+  "note": "chương không nêu chức đường chủ"
+ },
+ {
+  "batch": "0176-0183",
+  "sec": "relations",
+  "i": 2,
+  "seq": 176,
+  "old": "phải lấy cái mạng nhỏ của ngươi",
+  "new": "làm cho gã râu quai nón tức giận đến đỏ bừng mặt",
+  "verdict": "ok",
+  "note": "mức thù địch ở ch176 chỉ là gây gổ"
+ },
+ {
+  "batch": "0210-0215",
+  "sec": "relations",
+  "i": 3,
+  "seq": 210,
+  "old": "mặc phục sức Hoàng phong cốc",
+  "new": "Hàn Lập tại Hoàng phong cốc đột nhiên thanh danh bay cao",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0216-0222",
+  "sec": "relations",
+  "i": 4,
+  "seq": 217,
+  "old": "biến Linh tuyền nham động này thành mật thất",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'biến Linh tuyền nham động này thành mật thất' ở ch218"
+ },
+ {
+  "batch": "0223-0228",
+  "sec": "relations",
+  "i": 0,
+  "seq": 226,
+  "old": "bỏ mặc không làm Hộ Giáo Pháp Vương của Thiên Trúc Giáo",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu Hộ Giáo Pháp Vương và tên Hoàng Long ở ch227"
+ },
+ {
+  "batch": "0241-0246",
+  "sec": "state_changes",
+  "i": 0,
+  "seq": 242,
+  "old": "Hồng Phất tiễn hai người rời Lục Ba động",
+  "new": "Hàn Lập và Đổng Huyên Nhi ngự khí bay lên",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 0,
+  "seq": 247,
+  "old": "Mặc sư cùng ta có danh phận thầy trò",
+  "new": "Mặc đại phu, mà mình từng gọi là tiểu sư muội",
+  "verdict": "ok",
+  "note": "gián tiếp: con gái Mặc đại phu là sư muội; chương không có chữ 'danh phận thầy trò'"
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 3,
+  "seq": 247,
+  "old": "Tứ sư mẫu khỏe chứ",
+  "new": "Tứ sư mẫu cũng ở tại Yến linh bảo",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0247-0253",
+  "sec": "relations",
+  "i": 7,
+  "seq": 252,
+  "old": "đứa cháu yêu thương nhất",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'đứa cháu yêu thương nhất' ở ch253"
+ },
+ {
+  "batch": "0254-0259",
+  "sec": "relations",
+  "i": 3,
+  "seq": 254,
+  "old": "sư phó của bọn họ",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch254 chỉ có 'Hồng Phất sư bá'; ch242 có 'vị đồ đệ kia của Hồng Phất tiên cô'"
+ },
+ {
+  "batch": "0265-0271",
+  "sec": "relations",
+  "i": 3,
+  "seq": 270,
+  "old": "Tề thiếu gia đã sớm phân phó",
+  "new": "quán trà này chính là một vị hạ nhân của hắn mở ra",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0272-0278",
+  "sec": "relations",
+  "i": 0,
+  "seq": 273,
+  "old": "yêu nàng lâu năm",
+  "new": "Tề Vân Tiêu có cơ hội thân cận với người yêu dấu",
+  "verdict": "ok",
+  "note": "chương không nêu 'lâu năm'"
+ },
+ {
+  "batch": "0293-0299",
+  "sec": "relations",
+  "i": 0,
+  "seq": 295,
+  "old": "vị sư phó này",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch295 chỉ nhắc 'giao phó với Lý Hóa Nguyên', không có chữ sư phụ"
+ },
+ {
+  "batch": "0300-0306",
+  "sec": "relations",
+  "i": 6,
+  "seq": 300,
+  "old": "thu phục mấy người này",
+  "new": "",
+  "verdict": "sai",
+  "note": "Mông Sơn tứ hữu không phải đệ tử Hàn Lập; ch300 chỉ gọi 'Hàn tiền bối' (quan hệ tiền bối - vãn bối, được giúp)"
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 0,
+  "seq": 308,
+  "old": "vợ chồng Lý Hóa Nguyên",
+  "new": "Bát sư đệ, ta ở chỗ sư phụ đã sớm nghe",
+  "verdict": "ok",
+  "note": "lời sư huynh đồng môn; sư phụ = Lý Hóa Nguyên"
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 1,
+  "seq": 308,
+  "old": "Tam sư huynh Lưu Tĩnh",
+  "new": "Là Tam sư huynh và Thất sư Tỷ.",
+  "verdict": "ok",
+  "note": "ch308 không nêu tên Lưu Tĩnh"
+ },
+ {
+  "batch": "0307-0313",
+  "sec": "relations",
+  "i": 5,
+  "seq": 307,
+  "old": "Thuộc hạ Thiết La",
+  "new": "Trước hết đợi ta thỉnh tội với Giáo chủ",
+  "verdict": "ok",
+  "note": "người nói là đại hán đầu bóng lưỡng = Thiết La; chương không nêu 'Tứ đại huyết thị' cho riêng hắn trong câu này"
+ },
+ {
+  "batch": "0314-0320",
+  "sec": "relations",
+  "i": 1,
+  "seq": 316,
+  "old": "bạn lữ song tu của mình",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "tên Tuyết Hồng và 'sư huynh song tu' ở ch317"
+ },
+ {
+  "batch": "0314-0320",
+  "sec": "relations",
+  "i": 2,
+  "seq": 314,
+  "old": "báo mối thù bị ám toán năm đó",
+  "new": "muốn giết chết tên Thanh Văn đạo sĩ này",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0328-0334",
+  "sec": "relations",
+  "i": 1,
+  "seq": 331,
+  "old": "tiểu nữ Anh Trữ",
+  "new": "sẽ làm tỉnh giấc Anh Trữ nhà ta",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0342-0348",
+  "sec": "relations",
+  "i": 3,
+  "seq": 344,
+  "old": "một thi thể được tại hạ luyện chế",
+  "new": "Khúc Hồn vẫn đứng phía sau không nhúc nhích, bộ dáng rất trung thành",
+  "verdict": "ok",
+  "note": "ch344 không nói Khúc Hồn là thi thể luyện chế"
+ },
+ {
+  "batch": "0356-0362",
+  "sec": "relations",
+  "i": 6,
+  "seq": 357,
+  "old": "Yểm Nguyệt Tông chúng ta",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch357 không nói Nam Cung Bình thuộc Yểm Nguyệt Tông; ch689 có"
+ },
+ {
+  "batch": "0375-0381",
+  "sec": "relations",
+  "i": 1,
+  "seq": 375,
+  "old": "Dưới lệnh của hắn, thân hình Khúc Hồn",
+  "new": "vội vàng thầm kêu Khúc Hồn tăng lớn pháp lực",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0382-0388",
+  "sec": "relations",
+  "i": 0,
+  "seq": 382,
+  "old": "tại hạ và sư thúc",
+  "new": "Khúc Hồn, giết bọn họ! Không để cho một ai chạy thoát!",
+  "verdict": "ok",
+  "note": "ch382 không có chữ sư thúc"
+ },
+ {
+  "batch": "0389-0395",
+  "sec": "relations",
+  "i": 5,
+  "seq": 394,
+  "old": "ngoài ngươi sẽ không nam nhân thứ hai",
+  "new": "ta sẽ không để cho nam nhân thứ hai đụng tới",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0409-0415",
+  "sec": "relations",
+  "i": 3,
+  "seq": 412,
+  "old": "đã cùng quái nhân này kết thành thâm cừu",
+  "new": "trước tiên đánh quái nhân đối diện rồi mới nói sau",
+  "verdict": "ok",
+  "note": "ch412 không nói 'thâm cừu'"
+ },
+ {
+  "batch": "0416-0422",
+  "sec": "relations",
+  "i": 2,
+  "seq": 417,
+  "old": "phân thần vẫn còn bên trong cơ thể Khúc Hồn",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch417 chỉ cho thấy Khúc Hồn chiến đấu cùng Hàn Lập, không nói phân thân/phân thần"
+ },
+ {
+  "batch": "0431-0437",
+  "sec": "relations",
+  "i": 1,
+  "seq": 433,
+  "old": "tiêu diệt tên nghịch đồ Cực Âm",
+  "new": "để đối phó nghịch đồ Cực Âm",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0438-0444",
+  "sec": "relations",
+  "i": 2,
+  "seq": 441,
+  "old": "tôn tử của ngươi",
+  "new": "Hàn Lập, gia tổ không truy cứu ngươi",
+  "verdict": "ok",
+  "note": "lời Ô Sửu"
+ },
+ {
+  "batch": "0445-0451",
+  "sec": "relations",
+  "i": 3,
+  "seq": 446,
+  "old": "hợp tác cùng với Huyền Cốt lão quỷ",
+  "new": "sau khi vượt qua Băng Hỏa đạo ta sẽ liên hệ với ngươi",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0459-0465",
+  "sec": "relations",
+  "i": 0,
+  "seq": 460,
+  "old": "tiểu đồ đã đến rồi",
+  "new": "Cực Âm tổ sư đối với thái độ “tôn sư trọng đạo” của Hàn Lập",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0466-0472",
+  "sec": "relations",
+  "i": 4,
+  "seq": 468,
+  "old": "con báo ba mắt của ngươi",
+  "new": "vỗ vào túi linh thú ở bên hông, một đạo hoàng quang",
+  "verdict": "ok",
+  "note": "con thú hiện ra là báo ba mắt"
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 1,
+  "seq": 512,
+  "old": "bổn môn cùng tiểu tử nọ có thâm cừu đại hận",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'thâm cừu đại hận' ở ch513"
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 2,
+  "seq": 513,
+  "old": "bắt sống hắn mà trừu hồn luyện thần",
+  "new": "đạo hữu vẫn lấy cớ lệnh tôn chết trên tay người này",
+  "verdict": "ok",
+  "note": "'Điểu đạo hữu' = Cực Âm; câu 'trừu hồn luyện thần' ở ch514"
+ },
+ {
+  "batch": "0512-0518",
+  "sec": "relations",
+  "i": 3,
+  "seq": 513,
+  "old": "Bích Vân Môn ta biết được sự việc",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch513 không nêu môn phái của Tề mỗ; câu 'Bích Vân Môn ta' ở ch514"
+ },
+ {
+  "batch": "0526-0532",
+  "sec": "relations",
+  "i": 2,
+  "seq": 530,
+  "old": "Sau này nếu gặp ta cũng không khách sáo",
+  "new": "Độc Giao ngày đó ở vùng biển phụ cận từng ra tay",
+  "verdict": "ok",
+  "note": "đối phương chưa nhận ra Hàn Lập"
+ },
+ {
+  "batch": "0540-0546",
+  "sec": "relations",
+  "i": 2,
+  "seq": 541,
+  "old": "Đệ tử của Vân Trưởng lão thật giỏi",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'Đệ tử của Vân Trưởng lão thật giỏi' ở ch544"
+ },
+ {
+  "batch": "0540-0546",
+  "sec": "relations",
+  "i": 3,
+  "seq": 543,
+  "old": "không hận Hàn Lập đến thấu xương",
+  "new": "khả năng bị yêu thú Phong Hi tìm đến trước cửa càng lớn",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0547-0553",
+  "sec": "relations",
+  "i": 3,
+  "seq": 551,
+  "old": "Nghiên Lệ sư tỷ từ nhỏ cùng ta lớn lên",
+  "new": "Nghiên Lệ sư tỷ xuất thân cùng một tiểu phái tu tiên",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0554-0560",
+  "sec": "relations",
+  "i": 5,
+  "seq": 557,
+  "old": "tuyệt không thể để cho đối phương còn sống",
+  "new": "tại nơi đây chính là mồ chôn của ngươi",
+  "verdict": "ok",
+  "note": "lời Ôn Thiên Nhân"
+ },
+ {
+  "batch": "0568-0573",
+  "sec": "relations",
+  "i": 1,
+  "seq": 572,
+  "old": "tiểu hầu... Đề Hồn Thú",
+  "new": "vì Minh Hồn Châu trong bụng nên có thể miễn cưỡng chỉ huy",
+  "verdict": "ok",
+  "note": "nói về Đề Hồn thú"
+ },
+ {
+  "batch": "0624-0630",
+  "sec": "relations",
+  "i": 3,
+  "seq": 628,
+  "old": "Bành Dịch Song Hung chúng ta",
+  "new": "Chúng ta huynh đệ hai người đi Phó gia chúc thọ",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0631-0636",
+  "sec": "relations",
+  "i": 4,
+  "seq": 631,
+  "old": "lấy lòng Ma Diễm Môn",
+  "new": "hai vị hộ pháp Ma Diễm Môn hôm nay cũng tới đây chúc thọ",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0664-0669",
+  "sec": "relations",
+  "i": 7,
+  "seq": 669,
+  "old": "hai bộ lạc không hòa thuận",
+  "new": "hai bộ lạc chúng ta nguyên bản vốn không thế nào thực sự hòa thuận",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 0,
+  "seq": 670,
+  "old": "Ta cùng hai vị vãn bối",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'Ta cùng hai vị vãn bối' ở ch674"
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 1,
+  "seq": 670,
+  "old": "Ta cùng hai vị vãn bối",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'Ta cùng hai vị vãn bối' ở ch674"
+ },
+ {
+  "batch": "0670-0676",
+  "sec": "relations",
+  "i": 5,
+  "seq": 671,
+  "old": "ánh mắt cực kỳ oán độc liếc Hàn Lập",
+  "new": "cự kiếm không khách khí chém thẳng vào lão giả họ Mục",
+  "verdict": "ok",
+  "note": "Mục lão giả bỏ trốn và liếc oán độc ở ch673"
+ },
+ {
+  "batch": "0684-0690",
+  "sec": "relations",
+  "i": 6,
+  "seq": 689,
+  "old": "xuân phong nhất độ",
+  "new": "giữa Nam Cung Uyển và Hàn Lập không phải là dạng bình thường",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0698-0704",
+  "sec": "relations",
+  "i": 3,
+  "seq": 700,
+  "old": "thị thiếp của công tử",
+  "new": "Vị thị thiếp kia của ta",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0698-0704",
+  "sec": "relations",
+  "i": 4,
+  "seq": 700,
+  "old": "Hàn sư đệ",
+  "new": "cùng Lạc Vân Tông Lữ sư huynh",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0712-0717",
+  "sec": "relations",
+  "i": 4,
+  "seq": 714,
+  "old": "trải qua trăm năm bồi dưỡng tỉ mỉ của ta",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch714 chưa nêu tên kẻ dùng rắn; câu 'trăm năm bồi dưỡng tỉ mỉ của ta' (Cốc Song Bồ) ở ch715"
+ },
+ {
+  "batch": "0725-0730",
+  "sec": "relations",
+  "i": 1,
+  "seq": 727,
+  "old": "Hàn sư đệ",
+  "new": "Hàn sư thúc của các ngươi đã bế quan mấy ngày rồi",
+  "verdict": "ok",
+  "note": "Lữ Lạc gọi thay cho vãn bối, ngang hàng sư huynh đệ"
+ },
+ {
+  "batch": "0725-0730",
+  "sec": "relations",
+  "i": 4,
+  "seq": 728,
+  "old": "mang Đổng Huyên Nhi đi theo",
+  "new": "nhìn Đổng Huyên Nhi phía sau thản nhiên hỏi",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0745-0750",
+  "sec": "relations",
+  "i": 1,
+  "seq": 745,
+  "old": "túi linh thú bên hông",
+  "new": "Ngươi để ý Đề Hồn Thú, không thể để cho nó gặp chuyện nguy hiểm",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "0751-0756",
+  "sec": "relations",
+  "i": 1,
+  "seq": 751,
+  "old": "bạn lữ của ta",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch751 không có chữ bạn lữ; ch752 có 'bạn lữ của ta'"
+ },
+ {
+  "batch": "0757-0761",
+  "sec": "relations",
+  "i": 0,
+  "seq": 757,
+  "old": "bị chủ nhân thu làm khí linh tới nay, chủ nhân",
+  "new": "Ta chỉ đang nghĩ xem chủ nhân sau này",
+  "verdict": "ok",
+  "note": "lời Ngân Nguyệt; ch757 không nêu chữ khí linh"
+ },
+ {
+  "batch": "0762-0767",
+  "sec": "relations",
+  "i": 3,
+  "seq": 762,
+  "old": "Lạc Vân Tông chúng ta",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "ch762 chỉ có người Lạc Vân Tông gọi 'Hàn sư thúc', không nêu tên tông; ch751 có 'một phần tử của Lạc Vân Tông'"
+ },
+ {
+  "batch": "0768-0773",
+  "sec": "relations",
+  "i": 5,
+  "seq": 771,
+  "old": "khuyển tử",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'khuyển tử' ở ch772"
+ },
+ {
+  "batch": "0774-0779",
+  "sec": "relations",
+  "i": 0,
+  "seq": 775,
+  "old": "ba người liên thủ",
+  "new": "trực tiếp thương lượng chuyện diệt sát hỏa thiềm thú",
+  "verdict": "ok",
+  "note": "chủ ngữ 'Ba người' gồm Nam Lũng Hầu"
+ },
+ {
+  "batch": "0774-0779",
+  "sec": "relations",
+  "i": 1,
+  "seq": 775,
+  "old": "ba người liên thủ",
+  "new": "rồi ba người hóa thành ba đạo độn quang bay vụt đi",
+  "verdict": "ok",
+  "note": "ba người gồm Lỗ Vệ Anh"
+ },
+ {
+  "batch": "0786-0791",
+  "sec": "relations",
+  "i": 1,
+  "seq": 786,
+  "old": "ta cùng đạo hữu tương giao nhiều năm",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "câu 'tương giao nhiều năm' ở ch789"
+ },
+ {
+  "batch": "0792-0797",
+  "sec": "relations",
+  "i": 5,
+  "seq": 794,
+  "old": "đưa ta tiến vào Linh miểu viên",
+  "new": "đám người Quỷ Linh Môn môn chủ cùng Ngụy Vô Nhai",
+  "verdict": "ok",
+  "note": ""
+ }
+]

@@ -1,0 +1,772 @@
+[
+ {
+  "batch": "1113-1119",
+  "sec": "relations",
+  "i": 10,
+  "seq": 1116,
+  "old": "Tiền bối biết gia sư?",
+  "new": "tàng bảo động phủ của sư phó thật chứ",
+  "verdict": "ok",
+  "note": "Lam bào (Lôi sư đệ) gọi Man sư là sư phó"
+ },
+ {
+  "batch": "1125-1129",
+  "sec": "relations",
+  "i": 0,
+  "seq": 1125,
+  "old": "Sư phụ, xảy ra chuyện gì sao?",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Chương 1125 không có câu về quan hệ thầy trò; câu cũ ở 1126, bái sư/ký danh ở 1128"
+ },
+ {
+  "batch": "1125-1129",
+  "sec": "relations",
+  "i": 10,
+  "seq": 1126,
+  "old": "Mặc dù ta nhận tên Phụng Chí này làm đệ tử",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ nằm ở chương 1127"
+ },
+ {
+  "batch": "1136-1141",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1136,
+  "old": "tại hạ đúng là Lạc Vân Tông Đại trưởng lão",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ nằm ở chương 1138"
+ },
+ {
+  "batch": "1136-1141",
+  "sec": "relations",
+  "i": 7,
+  "seq": 1139,
+  "old": "nhất định ta phải thu hồi nó lại",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "1139 chỉ nói muốn tìm lại đệ nhị Nguyên Anh, không thể hiện thù địch; 'mối đại họa tâm phúc' ở 1143"
+ },
+ {
+  "batch": "1136-1141",
+  "sec": "relations",
+  "i": 8,
+  "seq": 1136,
+  "old": "Hàn mỗ đã đáp ứng tuyệt nhiên không đổi ý",
+  "new": "cứ theo lời Thiên Lan đạo hữu nói như vậy đi",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1142-1147",
+  "sec": "relations",
+  "i": 5,
+  "seq": 1142,
+  "old": "coi đối phương là mối đại họa tâm phúc",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ ở 1143 (chính tả 'đại họa')"
+ },
+ {
+  "batch": "1148-1153",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1149,
+  "old": "Phệ Kim Trùng đã bị hắn thu vào túi linh thú",
+  "new": "túi linh thú bên hông, vô số kim quang từ trong túi bắn ra",
+  "verdict": "ok",
+  "note": "Trùng vân Phệ Kim từ túi của Hàn Lập"
+ },
+ {
+  "batch": "1154-1159",
+  "sec": "relations",
+  "i": 12,
+  "seq": 1157,
+  "old": "cuộc tranh đấu của Tinh Cung và Nghịch Tinh Minh",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ ở 1159"
+ },
+ {
+  "batch": "1161-1166",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1162,
+  "old": "bị Nghịch Tinh Minh phát ra Truy Sát lệnh đuổi giết",
+  "new": "Sau khi chém giết sạch sẽ cả bọn Kết đan tu sĩ canh giữ",
+  "verdict": "ok",
+  "note": "Hàn Lập giết tu sĩ Nghịch Tinh Minh; Truy Sát lệnh nhắc ở 1163"
+ },
+ {
+  "batch": "1161-1166",
+  "sec": "relations",
+  "i": 8,
+  "seq": 1165,
+  "old": "vị đệ nhất trưởng lão Hàn Lập",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu 'đệ nhất trưởng lão Hàn Lập' ở 1166"
+ },
+ {
+  "batch": "1179-1184",
+  "sec": "relations",
+  "i": 10,
+  "seq": 1183,
+  "old": "ta và ngươi tương giao cũng nhiều năm",
+  "new": "nàng và Hàn Lập là những người đã từng quen biết nhau",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1191-1196",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1194,
+  "old": "Hàn huynh từng có đại ân với bản cung",
+  "new": "cam đoan tuyệt đối không để bất kỳ kẻ nào quấy rầy Hàn huynh",
+  "verdict": "ok",
+  "note": "Chương không nói chữ 'đại ân' (note 'mang ơn' chưa được chứng minh)"
+ },
+ {
+  "batch": "1191-1196",
+  "sec": "relations",
+  "i": 7,
+  "seq": 1195,
+  "old": "Phong Hi ta cùng đạo hữu giao tình không ít",
+  "new": "nếu đạo hữu không mang Phong mỗ đến đây",
+  "verdict": "ok",
+  "note": "Note 'nhổ trồng' sai: chương nói Long Lân Quả nhổ trồng sẽ khô héo; chỉ là cùng đi lấy quả"
+ },
+ {
+  "batch": "1197-1202",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1197,
+  "old": "gã này năm xưa là đại địch mà hắn vô cùng úy kỵ",
+  "new": "Hàn Lập nhàn nhạt liếc mắt nhìn Phong Hi hùng hổ công kích",
+  "verdict": "ok",
+  "note": "Câu 'đại địch năm xưa' ở 1198"
+ },
+ {
+  "batch": "1209-1214",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1210,
+  "old": "phu nhân lúc trước đã giao cho ta vật này",
+  "new": "ngay cả bốn người chúng ta cũng không có mang theo",
+  "verdict": "ok",
+  "note": "Thị nữ nói về Hà phu nhân"
+ },
+ {
+  "batch": "1235-1240",
+  "sec": "relations",
+  "i": 7,
+  "seq": 1237,
+  "old": "thân thể thủy linh của ta",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "1237 không nêu Thủy Linh Tộc, chỉ tả thủy nhân"
+ },
+ {
+  "batch": "1241-1246",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1241,
+  "old": "Đây chính là con linh trùng của Hoàn Thiên Kỳ",
+  "new": "trên vai đậu một con bướm phát quang, chính là thiếu niên họ Hoàn",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1241-1246",
+  "sec": "relations",
+  "i": 10,
+  "seq": 1242,
+  "old": "bảo vật Bát Quái Kính lại xuất hiện",
+  "new": "tay áo bào run lên, nhất thời một mặt Bát Quái Kính",
+  "verdict": "ok",
+  "note": "Chủ ngữ là Hoàng Lương Linh Quân"
+ },
+ {
+  "batch": "1270-1273",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1270,
+  "old": "tai hoạ sẽ đổ xuống đầu Hứa gia các ngươi",
+  "new": "Đó là tổ tiên của Hứa gia",
+  "verdict": "ok",
+  "note": "Hứa tiên tử nói về tổ tiên mình"
+ },
+ {
+  "batch": "1270-1273",
+  "sec": "relations",
+  "i": 7,
+  "seq": 1271,
+  "old": "Thầy trò Hoàng Bảo đều xuất thân từ một cái tiểu tông môn",
+  "new": "Hứa tiên tử muốn thất ước với tiểu đồ sao",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1270-1273",
+  "sec": "relations",
+  "i": 14,
+  "seq": 1270,
+  "old": "Đây chính là bổn mạng pháp bảo do nàng tu luyện, Băng Tinh Kiếm",
+  "new": "nếu không Băng Tinh Kiếm của vãn bối đã bị huỷ rồi",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1288-1293",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1288,
+  "old": "Ngươi cùng ta đã giao dịch bao nhiêu lần",
+  "new": "Lần trước sau khi giao dich xong",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1312-1317",
+  "sec": "relations",
+  "i": 9,
+  "seq": 1312,
+  "old": "Hắn từ khi thu phục con thú này",
+  "new": "Ở Mộc Tộc, hắn để con thú này cùng Đề Hồn thú ở chung",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1324-1329",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1324,
+  "old": "vị Mộc Linh tộc nhân trước mắt này",
+  "new": "Đây mới là tướng mạo vốn có của Mộc Tộc chi nhân",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1342-1347",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1342,
+  "old": "Đây chính là thủ cấp của Bảo Quang tôn giả",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "1342 chỉ tìm đến động phủ; 'thủ cấp của Bảo Quang tôn giả' ở 1344 (end_chapter nên là 1344)"
+ },
+ {
+  "batch": "1372-1377",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1372,
+  "old": "đưa ánh mắt bất thiện nhìn Hàn Lập",
+  "new": "nắm tay nhấc lên hướng thẳng tới phía Hàn Lập điểm một cái",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1378-1384",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1378,
+  "old": "mang theo hai người Lôi Lan khu sử linh xa",
+  "new": "đưa cho hai người bạn đồng hành",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1378-1384",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1378,
+  "old": "Bạch Bích có chút tín phục đối với Hàn Lập",
+  "new": "đưa cho hai người bạn đồng hành",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1378-1384",
+  "sec": "relations",
+  "i": 8,
+  "seq": 1383,
+  "old": "tên gọi là Phí Dạ, người của Nam Lũng Tộc",
+  "new": "Phí Dạ của Nam Lũng Tộc",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1385-1391",
+  "sec": "relations",
+  "i": 6,
+  "seq": 1388,
+  "old": "muốn mượn chúng diệt sát vài tên Phi Linh Tộc Linh Tương kỳ",
+  "new": "Huyết khôi lỗi, là phân thân khôi lỗi của Địa Huyết đại nhân",
+  "verdict": "ok",
+  "note": "Phân thân của Địa Huyết tấn công Hàn Lập; câu cũ ở 1389"
+ },
+ {
+  "batch": "1399-1405",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1399,
+  "old": "có thể gặp lại Nguyên Dao một lần nữa",
+  "new": "phảng phất như chưa bao giờ thấy Hàn Lập",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1399-1405",
+  "sec": "relations",
+  "i": 5,
+  "seq": 1399,
+  "old": "hủy Kim Đan để Nghiên Lệ hoàn hồn",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Việc hủy Kim Đan nêu ở 1400"
+ },
+ {
+  "batch": "1406-1412",
+  "sec": "relations",
+  "i": 11,
+  "seq": 1409,
+  "old": "tử huyết khôi lỗi của Huyết lão quỷ",
+  "new": "đem nguyên thần hòa hợp cùng thân thể khôi lỗi này",
+  "verdict": "ok",
+  "note": "Người nói trong khôi lỗi (bổn tọa)"
+ },
+ {
+  "batch": "1406-1412",
+  "sec": "relations",
+  "i": 13,
+  "seq": 1407,
+  "old": "Mộc Thanh và quỷ bà đã đạt thành hiệp nghị gì đó",
+  "new": "Mộc Thanh và mỹ phụ đã đạt thành ước định gì về hắn",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1419-1424",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1421,
+  "old": "Tại hạ cảm thấy được Lục Túc huynh không phải đang nói dối",
+  "new": "phía trên đầu khôi lỗi cũng có một hắc bào nhân đang đứng",
+  "verdict": "ok",
+  "note": "Lục Túc đứng trên khôi lỗi của Địa Huyết; câu cũ ở 1423"
+ },
+ {
+  "batch": "1419-1424",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1420,
+  "old": "cứ làm theo lời Lam tỷ tỷ vậy",
+  "new": "mỹ phụ đầu bạc và Mộc Thanh liếc mắt nhìn nhau",
+  "verdict": "ok",
+  "note": "Xưng 'Lam tỷ tỷ' ở 1421"
+ },
+ {
+  "batch": "1419-1424",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1419,
+  "old": "tất cả là nhờ Nguyên tiên tử cùng Nghiên đạo hữu",
+  "new": "ba người lại mang theo một đám quỷ binh",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1419-1424",
+  "sec": "relations",
+  "i": 5,
+  "seq": 1419,
+  "old": "tất cả là nhờ Nguyên tiên tử cùng Nghiên đạo hữu",
+  "new": "ba người lại mang theo một đám quỷ binh",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1443-1448",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1444,
+  "old": "Ta cùng sư muột quả thực đang cần",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'Ta cùng sư muột' ở 1445"
+ },
+ {
+  "batch": "1449-1454",
+  "sec": "relations",
+  "i": 1,
+  "seq": 1449,
+  "old": "tỷ muội từ thủa nhỏ với Dao nhi",
+  "new": "Nguyên đạo hữu cùng Nghiên cô nương tỷ muội tình thâm",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1474-1479",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1478,
+  "old": "Chủ nhân!",
+  "new": "lập tức ngồi trên đầu vai Hàn Lập cười hì hì",
+  "verdict": "ok",
+  "note": "Đề Hồn chui ra từ túi của Hàn Lập"
+ },
+ {
+  "batch": "1497-1502",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1498,
+  "old": "Ngươi quả nhiên có liên quan với Giác Xi Tộc",
+  "new": "Nếu ngươi thức thời thì mau giao cái hộp ngọc cho ta",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1538-1543",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1540,
+  "old": "ngay cả đối phương cùng hắn có chút giao tình",
+  "new": "Đạo hữu cũng đừng quên đã từng đáp ứng ta như thế nào",
+  "verdict": "ok",
+  "note": "Thanh niên họ Phỉ nói với Đồ đạo hữu"
+ },
+ {
+  "batch": "1538-1543",
+  "sec": "relations",
+  "i": 11,
+  "seq": 1538,
+  "old": "Tiêu mỗ đại biểu cho tộc cấp thêm cho bốn vị thêm hai thành nữa",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'thêm hai thành' ở 1542"
+ },
+ {
+  "batch": "1572-1577",
+  "sec": "relations",
+  "i": 0,
+  "seq": 1572,
+  "old": "con Phệ Kim Trùng mà Hàn Lập phái ra đi truy tung",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ ở 1573"
+ },
+ {
+  "batch": "1572-1577",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1572,
+  "old": "lưỡng chủng thần niệm tạm thời hợp lại",
+  "new": "Hiện giờ tuy nó và Tiêm Tiêm hoá thành một thể",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1601-1607",
+  "sec": "relations",
+  "i": 10,
+  "seq": 1602,
+  "old": "bọn Giác Xi tộc đánh tới",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu 'bọn Giác Xi tộc đánh tới' ở 1603, và đó là giả định, chưa chắc là thù của Hàn Lập"
+ },
+ {
+  "batch": "1628-1633",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1628,
+  "old": "Thạch đạo hữu",
+  "new": "Vì thế ba người vội vàng truyền âm vài câu sau đó phân ra",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1664-1669",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1667,
+  "old": "Hàn mỗ cũng cùng nhị vị từ Vân thành tiến vào giới này",
+  "new": "cùng với hắn tiến vào Nghiễm Hàn Giới, Nguyệt tiên tử",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1713-1717",
+  "sec": "relations",
+  "i": 2,
+  "seq": 1714,
+  "old": "A, là ngoại tổ mẫu !",
+  "new": "tới Phường thị tìm ngoại tổ mẩu đến đây cứu ta",
+  "verdict": "ok",
+  "note": "Nhạc Hoa được nhắc tên ngay sau trong chương"
+ },
+ {
+  "batch": "1713-1717",
+  "sec": "relations",
+  "i": 7,
+  "seq": 1715,
+  "old": "Hàn Lập vừa dừng tay",
+  "new": "hãy giết ba tên tiểu tặc này",
+  "verdict": "ok",
+  "note": "Thạch Luân chết ở 1716"
+ },
+ {
+  "batch": "1718-1723",
+  "sec": "relations",
+  "i": 3,
+  "seq": 1720,
+  "old": "con gái yêu của hắn",
+  "new": "ta cùng nhạc mẫu đại nhân đều kiểm tra qua",
+  "verdict": "ok",
+  "note": "Bạch Hóa Cập nói về con gái Quá Nhi"
+ },
+ {
+  "batch": "1718-1723",
+  "sec": "relations",
+  "i": 4,
+  "seq": 1719,
+  "old": "nhạc mẫu đại nhân",
+  "new": "",
+  "verdict": "sai",
+  "note": "Không phải vợ chồng: Nhạc Hoa là nhạc mẫu (mẹ vợ) của Bạch Hóa Cập (1717, 1720)"
+ },
+ {
+  "batch": "1744-1749",
+  "sec": "relations",
+  "i": 8,
+  "seq": 1746,
+  "old": "hai ta nên đến lối vào",
+  "new": "trước khi xuất phát, lão đạo còn có mấy lời trước với đạo hữu",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "1756-1762",
+  "sec": "relations",
+  "i": 5,
+  "seq": 1758,
+  "old": "Cốc gia chi chủ Hiểu Phong tiên tử",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'Cốc gia chi chủ Hiểu Phong tiên tử' ở 1759"
+ },
+ {
+  "batch": "1767-1772",
+  "sec": "relations",
+  "i": 0,
+  "seq": 1770,
+  "old": "đệ tử ký danh của Hàn Lập",
+  "new": "thân nhân của sư tôn?” Đôi nhãn châu đen nhánh của Bạch Quả Nhi",
+  "verdict": "ok",
+  "note": "Chứng minh thầy trò; không nêu chữ 'ký danh'"
+ },
+ {
+  "batch": "2000-2005",
+  "sec": "relations",
+  "i": 6,
+  "seq": 2004,
+  "old": "Kim Cổ trưởng lão thuộc kim hệ nhất mạch trong Linh Tộc",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ ở 2005"
+ },
+ {
+  "batch": "2012-2017",
+  "sec": "relations",
+  "i": 5,
+  "seq": 2012,
+  "old": "Huy trưởng lão bên cạnh Lũng gia lão tổ",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Câu cũ ở 2013"
+ },
+ {
+  "batch": "2018-2023",
+  "sec": "relations",
+  "i": 4,
+  "seq": 2018,
+  "old": "đám người Thiên Thu",
+  "new": "cho dù chúng ta hợp lực đánh tan",
+  "verdict": "ok",
+  "note": "Lời Thiên Thu thánh nữ"
+ },
+ {
+  "batch": "2072-2076",
+  "sec": "relations",
+  "i": 3,
+  "seq": 2072,
+  "old": "Hàn huynh, có thể đi được rồi",
+  "new": "Hàn Lập và vũ y thiếu nữ đã dò xét suốt hai ngày",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2087-2092",
+  "sec": "relations",
+  "i": 0,
+  "seq": 2089,
+  "old": "Vâng, đại nhân!",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "2089 chỉ thấy Hắc Ngạc đi cùng Bảo Hoa, không câu nào nêu thuộc hạ"
+ },
+ {
+  "batch": "2087-2092",
+  "sec": "relations",
+  "i": 6,
+  "seq": 2087,
+  "old": "Hắc Ma Chủy của bổn tọa",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'Hắc Ma Chủy của bổn tọa' ở 2089"
+ },
+ {
+  "batch": "2093-2098",
+  "sec": "relations",
+  "i": 3,
+  "seq": 2094,
+  "old": "Ta và Lục Cực có thể áp chế chúng.",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'Ta và Lục Cực có thể áp chế chúng' ở 2095"
+ },
+ {
+  "batch": "2199-2204",
+  "sec": "relations",
+  "i": 3,
+  "seq": 2199,
+  "old": "phân thân của tổ tiên",
+  "new": "Phân thân Băng Phách đạo hữu Huyết Hồn",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2199-2204",
+  "sec": "relations",
+  "i": 5,
+  "seq": 2200,
+  "old": "tổ phụ của muội và Mạc tiền bối",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'tổ phụ của muội và Mạc tiền bối' ở 2204"
+ },
+ {
+  "batch": "2211-2215",
+  "sec": "relations",
+  "i": 5,
+  "seq": 2212,
+  "old": "Đúng là chiếc Tiểu Huyễn Thiên Kính của nàng",
+  "new": "Tiểu Huyễn Thiên Kính trong tay Bảo Hoa đạo hữu",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2238-2243",
+  "sec": "relations",
+  "i": 0,
+  "seq": 2240,
+  "old": "chúng ta cũng về Linh giới thôi",
+  "new": "Ngân Nguyệt còn không kìm được lòng trực tiếp bay tới đón chào",
+  "verdict": "ok",
+  "note": "Note 'cùng về Linh giới' không thấy nói về Ngân Nguyệt"
+ },
+ {
+  "batch": "2244-2249",
+  "sec": "relations",
+  "i": 4,
+  "seq": 2246,
+  "old": "Chúng ta đã quen biết nhau cả vạn năm",
+  "new": "ta và Ngao Khiếu huynh đã nằm lại ở Ma giới rồi",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2250-2255",
+  "sec": "relations",
+  "i": 6,
+  "seq": 2251,
+  "old": "tế luyện con Phệ Kim Trùng Vương",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'tế luyện con Phệ Kim Trùng Vương' ở 2252"
+ },
+ {
+  "batch": "2256-2261",
+  "sec": "relations",
+  "i": 5,
+  "seq": 2258,
+  "old": "vốn là lão phu đã ước hẹn với đạo hữu Thạch Tâm trước",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "Hẹn trước với Thạch Tâm nêu ở 2259-2260"
+ },
+ {
+  "batch": "2262-2267",
+  "sec": "relations",
+  "i": 6,
+  "seq": 2262,
+  "old": "Linh mỗ",
+  "new": "không dễ dàng đáp ứng giao dịch với bọn họ như vừa nãy",
+  "verdict": "ok",
+  "note": "'bọn họ' là Mạc Giản Ly/Ngao Khiếu, đối chiếu với giao dịch vừa làm với Hàn Lập"
+ },
+ {
+  "batch": "2307-2311",
+  "sec": "relations",
+  "i": 1,
+  "seq": 2307,
+  "old": "Ta cùng Thanh Nguyên Tử có thâm cừu huyết hận",
+  "new": "tên khốn Thanh Nguyên Tử này quả là xảo trá",
+  "verdict": "ok",
+  "note": "'thâm cừu huyết hận' ở 2309"
+ },
+ {
+  "batch": "2324-2329",
+  "sec": "relations",
+  "i": 2,
+  "seq": 2325,
+  "old": "chủ sự Thương Minh ở Phong Nguyên",
+  "new": "",
+  "verdict": "khong_co",
+  "note": "'Minh Tôn chủ sự Thương Minh ở Phong Nguyên' ở 2326"
+ },
+ {
+  "batch": "2330-2335",
+  "sec": "relations",
+  "i": 0,
+  "seq": 2330,
+  "old": "đảm nhiệm sự vụ tại đây",
+  "new": "đã là tổng phụ trách của quý minh tại Huyết Thiên",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2330-2335",
+  "sec": "relations",
+  "i": 1,
+  "seq": 2330,
+  "old": "Hàn sư",
+  "new": "Nếu là Hàn tiền bối có gì không may trong đó",
+  "verdict": "ok",
+  "note": ""
+ },
+ {
+  "batch": "2330-2335",
+  "sec": "relations",
+  "i": 3,
+  "seq": 2330,
+  "old": "che chở giúp",
+  "new": "với thần thông của Hàn tiền bối thì cho dù có gặp chuyện gì",
+  "verdict": "ok",
+  "note": "Huyết Phách đi cùng; chương không nói việc ước định"
+ }
+]

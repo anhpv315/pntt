@@ -1,0 +1,1174 @@
+[
+ {
+  "gap": "G-078",
+  "y": "Huyền Thiên chi bảo (i00012) gộp nhiều vật cùng tên",
+  "loai": "mo_ho",
+  "bang_chung": "i00012 là tên loại: owner nhiều bên, 25 mốc trộn Quả Thực/tàn nhận/Trảm Linh Kiếm/Như Ý. Đề xuất ẩn như các tên loại khác, nhưng trang đang có nhiều nội dung nên cần user chốt",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "i00012"
+  }
+ },
+ {
+  "gap": "G-078",
+  "y": "Lang Nha Bổng (i00125) nhiều chủ",
+  "loai": "can_sua",
+  "bang_chung": "ch.1309 quái thú hồng sắc, 1416 cự thi độc nhãn, 1990/2107 ma nhân/Hắc Ngạc, 2369 ma nhân giáp đen, 2415 Ô Linh phu nhân: tên loại binh khí, dòng đời rỗng",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "i00125"
+  }
+ },
+ {
+  "gap": "G-078",
+  "y": "Hỏa Điểu (x00031)",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00031 đã hidden trong curate.json; Phệ Linh Hỏa Điểu có trang riêng x00006",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-078",
+  "y": "pháp bàn (i00046)",
+  "loai": "can_sua",
+  "bang_chung": "pháp bàn chỉ là đạo cụ chung: ch.1123 (tìm nhà Văn Tư Nguyệt), 1335, 1435, 1496..1889 nhiều chủ; dòng đời rỗng",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "i00046"
+  }
+ },
+ {
+  "gap": "G-078",
+  "y": "hộp gỗ",
+  "loai": "da_xu_ly",
+  "bang_chung": "T18 đã tách; i00346 chỉ còn ch.142",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-078",
+  "y": "ngọc bội",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00419 đã hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-078",
+  "y": "c00065 mô tả cũ seq 1328 của nữ tu họ Tiêu",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T45 (seqs 1328,1330) tách sang \"Tiêu tiên tử\"; c00065 không còn lần nhắc 1328",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-083",
+  "y": "x00008 Kim Mao Cự Viên và x00010 Sơn Nhạc Cự Viên trùng biến thân của Hàn Lập",
+  "loai": "mo_ho",
+  "bang_chung": "Cả hai còn riêng; dòng đời trùng arc 1741-1784, 1912. Đề xuất gộp vào x00010 (x00008 là hình thái lông vàng), user chốt",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DG-C1",
+    "keep": "x00010",
+    "from": [
+     "x00008"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-083",
+  "y": "x00007 Thiên Phượng gộp chân linh + biến hoá của Hàn Lập",
+  "loai": "khong_sua",
+  "bang_chung": "Cùng cách xử lý chân linh khác (x00044 gộp A169): một trang chân linh kèm mốc biến thân",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-084",
+  "y": "x00013 Minh Trùng Mẫu (sinh vật) trùng c00070",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00013 đã hidden; trang hiển thị là c00070",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-084",
+  "y": "i00063 Nguyên từ cực sơn chồng nghĩa Nguyên Từ Thần Sơn",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A23: i00063 -> i00004",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-084",
+  "y": "i00059 Nghịch Tinh Bàn gộp bản thật và bản phỏng chế",
+  "loai": "can_sua",
+  "bang_chung": "ch.1455 \"không phải Nghịch Tinh Bàn chân chính mà chỉ là một kiện phỏng chế\"; 1777 bản được tặng; 2203 Hàn Lập phóng ra (suy ra là bản phỏng chế, conf vừa). 1020-1151 và 1964 là bản thật",
+  "thao_tac": {
+   "op": "split",
+   "entry": {
+    "code": "DG-T1",
+    "from": "i00059",
+    "seqs": [
+     1455,
+     1777,
+     2203
+    ],
+    "name": "Nghịch Tinh Bàn (phỏng chế)"
+   }
+  }
+ },
+ {
+  "gap": "G-085",
+  "y": "c00113 Văn Tư Nguyệt chỉ phủ tới 1207, tên còn ở 1608-1681, 2385",
+  "loai": "khong_sua",
+  "bang_chung": "grep \"Tư Nguyệt\" trong data/chapters: không có file nào sau 1125; mốc cuối 1092+ đã phủ đủ",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-085",
+  "y": "i00075 Lưỡng Nghi hoàn âm/dương lẫn (705 vs 981)",
+  "loai": "khong_sua",
+  "bang_chung": "Không mâu thuẫn: ch.705 Hàn Lập cầm âm hoàn; ch.981 chiếc nhẫn đen là dương hoàn; dòng đời ghi hai nhẫn (685, 699)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-085",
+  "y": "i00070 Long Lân Quả chỗ trồng 1199 (Dược Viên) vs 1205 (Truỵ Ma Cốc)",
+  "loai": "khong_sua",
+  "bang_chung": "Nguồn viết đúng như vậy (ch.1199 dược viên trong không gian, ch.1205 cây trồng ở Truỵ Ma Cốc); không đủ căn cứ để coi là sai",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-086",
+  "y": "x00016/x00017 cùng một cặp Huyết Ngọc Tri Chu",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A17: x00017, x00115 -> x00016",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-086",
+  "y": "c00117..c00128 dòng đời chỉ phủ arc của task",
+  "loai": "da_xu_ly",
+  "bang_chung": "So lần nhắc cuối với mốc cuối: không id nào lệch > 100 chương",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-087",
+  "y": "Tách c00135 Thanh nhi thành 3 người",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T50 (Phan Thanh, 1215-1223), T51 (Thanh nhi Phó gia, 631); c00135 còn ái cơ Hinh Vương (282-286)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-087",
+  "y": "Giới tính c00135 đang \"nam\" có thể sai",
+  "loai": "can_sua",
+  "bang_chung": "ch.286 \"Hinh Vương và vị thiếp tên Thanh nhi\"; characters.gender vẫn nam",
+  "thao_tac": {
+   "op": "gender",
+   "entry": {
+    "c00135": "nữ"
+   }
+  }
+ },
+ {
+  "gap": "G-088",
+  "y": "x00026 Minh Lôi Thú (2 con)",
+  "loai": "khong_sua",
+  "bang_chung": "Một đôi cùng canh thần nhũ, mô tả đã ghi \"có một đôi\"; một trang chung là đúng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-088",
+  "y": "x00027 Ám thú vương (nhiều con)",
+  "loai": "khong_sua",
+  "bang_chung": "Là cấp bậc trong loài ám thú; giữ trang loại, dòng đời rỗng là chủ ý",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-088",
+  "y": "x00028 Bát Túc Ma Tích là tên chủng loài",
+  "loai": "khong_sua",
+  "bang_chung": "Trang loài, không cần dòng đời",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-088",
+  "y": "i00111 Ngân chung gộp nhiều vật",
+  "loai": "can_sua",
+  "bang_chung": "ch.597-741 là ngân chung của Hàn Lập; ch.1935 là chuông của Hắc Vũ thượng nhân vây thạch linh (vật khác)",
+  "thao_tac": [
+   {
+    "op": "split",
+    "entry": {
+     "code": "DG-T2",
+     "from": "i00111",
+     "seqs": [
+      1935
+     ],
+     "name": "ngân chung (Hắc Vũ thượng nhân)"
+    }
+   },
+   {
+    "op": "va.bo_chu",
+    "entry": [
+     "i00111",
+     "Hắc vũ thượng nhân"
+    ]
+   }
+  ]
+ },
+ {
+  "gap": "G-089",
+  "y": "c00150 Lý thị gộp nhiều người",
+  "loai": "can_sua",
+  "bang_chung": "ch.69 \"sư nương Lý thị\" là vợ Lý trưởng lão; ch.103/109/122/247 là nhị phu nhân Mặc phủ. Gap nhắc ch.234 (vợ Lý Hóa Nguyên) không nằm trong lần nhắc",
+  "thao_tac": {
+   "op": "split",
+   "entry": {
+    "code": "DG-T3",
+    "from": "c00150",
+    "seqs": [
+     69
+    ],
+    "v": 2,
+    "name": "Lý thị (vợ Lý trưởng lão)",
+    "aliases": [
+     "sư nương"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-089",
+  "y": "i00125 Lang Nha Bổng nhiều chủ",
+  "loai": "can_sua",
+  "bang_chung": "Như ý ở G-078 (cùng thao tác, chỉ áp một lần)",
+  "thao_tac": {
+   "op": "hidden",
+   "entry": "i00125"
+  }
+ },
+ {
+  "gap": "G-090",
+  "y": "x00031 Hỏa Điểu nhiều con; Phệ Linh Hỏa Điểu cần dòng đời riêng",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00031 hidden; x00006 có 51 mốc (A16, A168)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00032 Anh Lý Thú dòng đời rỗng",
+  "loai": "khong_sua",
+  "bang_chung": "Trang yêu thú một lần săn (374-424), không phải tên nhiều chủ; không bắt buộc dòng đời",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00034 Ngân Lang",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden + va.bo_nhac",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00038 hỏa giao, x00046 Thải Phượng, i00138 ngân câu",
+  "loai": "da_xu_ly",
+  "bang_chung": "đều đã hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00042 Côn Bằng dòng đời rỗng",
+  "loai": "mo_ho",
+  "bang_chung": "Chồng nghĩa với c00280; xem ý Côn Bằng ở G-094",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00044 Ngũ Sắc Khổng Tước",
+  "loai": "da_xu_ly",
+  "bang_chung": "A169; đã có dòng đời, va.bo_chu",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00048 Minh Trùng / Minh Trùng Mẫu cần dòng đời riêng",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00070 Minh Trùng Mẫu có 23 mốc 2207-2227+; x00048 là tên loài",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00035 Độc Giao trùng c00158",
+  "loai": "da_xu_ly",
+  "bang_chung": "cross C16: x00035 -> c00158",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00036 Liệt Phong Thú trùng c00115 Phong Hi",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00036 giữ làm trang loài, va.bo_moc đã gỡ mốc của Phong Hi (còn 2 mốc nền)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-090",
+  "y": "x00033/x00018 cự viên khôi lỗi",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A13",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-091",
+  "y": "i00162 Huyền Thiên tàn bảo, i00167 Ngụy Tiên Bảo tên chung",
+  "loai": "da_xu_ly",
+  "bang_chung": "đều đã hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00153=i00002, i00141/i00144=i00097",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A37, A36",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00194 Âu Dương, c00202 Kim lão quái, i00139 Ngân kiếm gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T1,T2,T3,T10; strip S1,S2",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00142 cổ kính nhiều gương",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00539 trùng c00225",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A9",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00205 lẫn Phong Nhạc ở 870/878",
+  "loai": "da_xu_ly",
+  "bang_chung": "va.bo_nhac c00205",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "Phệ Linh Hỏa Điểu trùng x00056.. x00706, x00147",
+  "loai": "da_xu_ly",
+  "bang_chung": "merge A16, A168 (x00006)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "Thiên Lan thánh thú, Thanh Long, x00474",
+  "loai": "da_xu_ly",
+  "bang_chung": "A10, A15, C2, A3, B7, C4, A14",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00051, x00055 tên chung",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00050 hỏa mãng, i00169 Dưỡng tinh đan gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T29, T30, T11",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00176 gộp nhầm; i00197 đổi tên",
+  "loai": "da_xu_ly",
+  "bang_chung": "T12; T13/T14, tên đã là \"Ma Long Huyết Nhận (phỏng chế)\"",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00178,184,188,192 gộp nhầm/khái niệm",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00117 và i01603/09/39; i00185 alias vạn niên linh nhũ",
+  "loai": "da_xu_ly",
+  "bang_chung": "A42; A39",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00014,i00023,i00017,i00210,i00222 nghi trùng",
+  "loai": "da_xu_ly",
+  "bang_chung": "A25, A22, A20, C8, A32/B1",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00209 ~ t00758,t00947",
+  "loai": "da_xu_ly",
+  "bang_chung": "cross C13",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00207,i00212,i00219 tên chung",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "Alias Thanh Văn/Tùng Vân, Điền công tử, Vân Tường; Vu sư huynh không phải c00249",
+  "loai": "da_xu_ly",
+  "bang_chung": "names của c00247, c00258, c00264 đã có; c00249 chỉ còn 148-158",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00411<-c00270, c00274<-x00352/x00040/x00145",
+  "loai": "da_xu_ly",
+  "bang_chung": "A7; C7, C17, A12",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00280 lẫn Côn Bằng Bối Diệp Tông; c00297, c00295",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T4, T6, T5 (+S3)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00303 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T7",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00324 mốc 1699 conf low",
+  "loai": "da_xu_ly",
+  "bang_chung": "không còn mốc 1699 của c00324",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00002<-x00066",
+  "loai": "da_xu_ly",
+  "bang_chung": "A11",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00060,61,64,68 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; T31, T32",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "t00022/x00006 Phệ Linh; x00090 trùng i00210; x00069..x00092 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "C12, A16, C8; hidden, T33",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00099~c02914; x00105 chim lửa bạc",
+  "loai": "da_xu_ly",
+  "bang_chung": "C6; A16",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00096,98,101,103,100, i00232",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; T34, T35",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00256=i00257; i00253~i00001; Hàn Trần Đan",
+  "loai": "da_xu_ly",
+  "bang_chung": "A27; A38; va.them_ten",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00239, i00241",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; T15",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00052 Cửu Khúc Linh Sâm và i00261~i00060",
+  "loai": "da_xu_ly",
+  "bang_chung": "C9; A26/B4",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00262, i00279; alias Băng Linh Hoa",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; va.them_ten i00275",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00294~i02833; i00294 ba hồ lô; i00305",
+  "loai": "da_xu_ly",
+  "bang_chung": "A33; B5a, B5b; T16, T17",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00286,289,299,300,301,306,307",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00309 Chi tiên thiếu mốc sau 1687",
+  "loai": "da_xu_ly",
+  "bang_chung": "dòng đời đã tới 2298",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00321=i00312=i00039; Hỗn Nguyên Xích",
+  "loai": "da_xu_ly",
+  "bang_chung": "A34; A24",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00310,311,315,326,319; conf i00322 2424",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; va.bo_nhac i00322",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00312 còn xuất hiện sau 1687",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00039 có mốc tới 2422",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00400=c00247, c00401=c00186, c00392 lẫn c00398",
+  "loai": "da_xu_ly",
+  "bang_chung": "A4, A51, A82",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00479=c00026; c00434; c00491 alias",
+  "loai": "da_xu_ly",
+  "bang_chung": "A1; T8; S-R4",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00534 lẫn c00536; c03635=c00101",
+  "loai": "da_xu_ly",
+  "bang_chung": "B6; A2",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00550~c00207/c02514, c00555=c00319",
+  "loai": "da_xu_ly",
+  "bang_chung": "A5, A6",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00558 mốc 2191/2199/2249, gộp Bạch Quả dị tộc 1659",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00558->c00043 (A83,T9) có đủ 2191/2199/2249, lần nhắc từ 1714",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00604 Điệp tiên tử; c00594 Thạch Tiêm Vân",
+  "loai": "da_xu_ly",
+  "bang_chung": "A52/A108; A171",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00633=c03589/90; x00115=x00016; owner x00112, x00113",
+  "loai": "da_xu_ly",
+  "bang_chung": "A8; A17/C11; va.bo_chu",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00145=x00040, x00146=x00009; x00138, x00129",
+  "loai": "da_xu_ly",
+  "bang_chung": "A12, A46, C10; T37, T36",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00127 mốc ngoài arc",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00127->x00018 (A13)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00151~x00148, x00172=x00044, x00166=x00006",
+  "loai": "da_xu_ly",
+  "bang_chung": "A49, A169, A16",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00154,161,164,165,170,171, x00162 gộp nhầm/mốc ngoài arc",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00358=i00173, i00357=i00873, i00346 hộp khác",
+  "loai": "da_xu_ly",
+  "bang_chung": "A28, A45, T18",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00386=i00004=i00063; i00364,373,378,379,369,370; i00377",
+  "loai": "da_xu_ly",
+  "bang_chung": "A23; hidden; T54",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00405,i00402 nên ẩn; i00388 tách; i00408; i00392 link 528; i00391 mô tả",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; T19; A160; va.bo_nhac; va.mo_ta",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00426~i00423; i00412..i00429 gộp nhầm; i00434",
+  "loai": "da_xu_ly",
+  "bang_chung": "A30; hidden; va.bo_nhac 2119",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "D4 29: i00438,457,458,459,453,456 trùng; 435,440,451,442,447",
+  "loai": "da_xu_ly",
+  "bang_chung": "A39, A40, A41, A43, A157, A44/A166; hidden, A161, C18",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "D4 30: bình xanh, thuyền vàng, i00462/463/469, i00474/476/483",
+  "loai": "da_xu_ly",
+  "bang_chung": "A36, A31/B2, T20-T22; hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "Alias c00193 Lý Anh Ninh",
+  "loai": "da_xu_ly",
+  "bang_chung": "names c00193 đã có",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00204, c00613, c00324, c00464, c00493, c00487, c00489, c00538, c00579, c00594, c00591, i00238, i00252, i00317, i00351, x00... mốc conf low",
+  "loai": "khong_sua",
+  "bang_chung": "Mốc đã gắn cờ conf=low đúng bản chất suy luận; đã đọc đoạn liên quan, không thấy mâu thuẫn (ch.2258 xác nhận Thạch Tâm chết; ch.2032 Dương lão nhị chạy thoát, số phận không rõ)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00280 Côn Bằng ~ x00042, x00632, x00073",
+  "loai": "mo_ho",
+  "bang_chung": "c00280 còn 1352/1456 (chân thánh Côn Bằng) trùng nghĩa x00042; x00632 đã hidden; x00073 Du Thiên Côn Bằng có thể là cùng tổ (ch.1353). Đề xuất gộp x00042 vào c00280, giữ x00073; đụng hình linh thú nên cần user chốt",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DG-C2",
+    "keep": "c00280",
+    "from": [
+     "x00042"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-094",
+  "y": "x00059 Cửu Mục Huyết Thiềm là chân thân Tiêu Minh",
+  "loai": "khong_sua",
+  "bang_chung": "Trang sinh vật (biến thân) có chủ Tiêu Minh, khác trang nhân vật",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00174 linh tuyền chỉ dựng cho vật chiếm đa số",
+  "loai": "khong_sua",
+  "bang_chung": "8 mốc 217-637 cùng Linh nhãn chi tuyền",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00374 Đinh lão ch.353/548 nghi người khác",
+  "loai": "da_xu_ly",
+  "bang_chung": "c00374 chỉ còn lần nhắc 162-163",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "Alias c00366 Độc Bá/Độc phách sơn trang",
+  "loai": "khong_sua",
+  "bang_chung": "Là tên sơn trang (cùng nơi, hai cách dịch ch.122/248), không phải tên người",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00379 Tiểu Hắc gộp nhầm tráng hán ch.219",
+  "loai": "da_xu_ly",
+  "bang_chung": "split B8 đã tách ch.219",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00379 còn lại (Tiểu Hắc ch.1653) trùng c00225 Đệ nhị Nguyên Anh (phát hiện mới)",
+  "loai": "can_sua",
+  "bang_chung": "ch.1653 \"đệ nhị Nguyên anh Tiểu hắc của hắn\"; c00379 có 21 mốc song song với c00225",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DG-A1",
+    "keep": "c00225",
+    "from": [
+     "c00379"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-094",
+  "y": "c00408 \"Thanh đạo hữu\" lẫn Thanh Dịch cư sĩ",
+  "loai": "khong_sua",
+  "bang_chung": "ch.373 \"Thanh đạo hữu\" nói với lão giả trong nhóm Thanh Toán Tử; không có Thanh Dịch ở 373-375",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00562 hint sai cảnh giới Luyện Hư",
+  "loai": "khong_sua",
+  "bang_chung": "ch.1692 \"Cốc Vân... là một gã Luyện Hư hậu kỳ\": đúng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00475 ~ c00089",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 1",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "c00509/c00510 danh xưng tập thể; i00293 ~ i00007 linh thú trạc",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 11",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00039 ~ x00006 Phệ Linh Thiên Hỏa / Hỏa Điểu",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 5",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "conf low ket_cuc 1246 của c00511/512/516",
+  "loai": "can_sua",
+  "bang_chung": "ch.1246 chỉ là Linh tộc rút lui, không phải kết cục; c00511 đã sửa (va.loai_moc), c00512 và c00516 còn type ket_cuc",
+  "thao_tac": [
+   {
+    "op": "va.loai_moc",
+    "entry": [
+     "c00512",
+     1246,
+     "ket_cuc",
+     "su_kien"
+    ]
+   },
+   {
+    "op": "va.loai_moc",
+    "entry": [
+     "c00516",
+     1246,
+     "ket_cuc",
+     "su_kien"
+    ]
+   }
+  ]
+ },
+ {
+  "gap": "G-094",
+  "y": "c00538 nghi gộp 2 cá thể La Hầu",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 10",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00093 Phệ Kim Trùng ~ Trùng Vương Kim Đồng",
+  "loai": "khong_sua",
+  "bang_chung": "Là các giai đoạn khác nhau (hậu tuyển 1801-2099, Ngụy Trùng Vương x00106, Kim Đồng c00180). Ghi chú: x01067 Hậu Tuyển Trùng Vương (ch.2174) nhiều khả năng trùng x00093, ngoài gap này",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00116, x00124 thẻ loài/cả bộ",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00116 đổi tên \"Yêu thi (Cực Âm)\"; x00124 là trang loài Âm thú, giữ",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "x00126 mốc 1133-1141 (nghi đệ nhị Nguyên Anh)",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00126 đã hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00265 Ma Long Nhận gộp bản gốc + bản phỏng chế; i00276 đôi đỉnh",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00265 đã đổi tên \"(phỏng chế)\"; i00276 đúng là một đôi đỉnh dùng chung (ch.1054-1066)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-094",
+  "y": "i00197 và i00265 là cùng một huyết nhận phỏng chế (phát hiện mới)",
+  "loai": "can_sua",
+  "bang_chung": "Cùng mốc 988, 990, 1006, 1027, 1028, 1030, 1033",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DG-A2",
+    "keep": "i00265",
+    "from": [
+     "i00197"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-094",
+  "y": "i00339 ~ công pháp Trường Xuân công; i00362 nguyên liệu nhiều khối",
+  "loai": "khong_sua",
+  "bang_chung": "i00339 là sách \"Trường sinh kinh\" chép khẩu quyết, khác thực thể công pháp; thiết tinh là trang vật liệu",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-096",
+  "y": "i00505 ngân châm gộp châm Tinh Tộc với bộ của Hàn Lập",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T23 (ch.1533)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-096",
+  "y": "i00505 còn owner Thải Lưu Anh và phân loại B11 lineage \"Dị tộc\"",
+  "loai": "can_sua",
+  "bang_chung": "owner:Thải Lưu Anh thuộc phần đã tách. entity_class.note \"ngân châm Thải Lưu Anh\"; lineage sai này curate.json không có thao tác, phải sửa ở nguồn data/audit/b11 rồi nạp lại",
+  "thao_tac": {
+   "op": "va.bo_chu",
+   "entry": [
+    "i00505",
+    "Thải Lưu Anh"
+   ]
+  }
+ },
+ {
+  "gap": "G-096",
+  "y": "i00494 mộc hạp, i00490 vạn năm linh dược",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-096",
+  "y": "i00486 thiếu mốc 1409-1678",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00486->i00126 (A21), mốc tới 1678",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-097",
+  "y": "i00509 Tinh Viêm Ti gộp 1383/1734",
+  "loai": "da_xu_ly",
+  "bang_chung": "split T24 -> i03915",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-097",
+  "y": "i00509 còn mốc nền \"Linh tơ do Hỏa trùng dung nham nhả ra\" của phần đã tách (G-113)",
+  "loai": "can_sua",
+  "bang_chung": "Câu gốc ở ch.1734 (phần i03915). Cần đổi va.bo_moc trong tools/pha2_b16_curate.py thành \"at_seq IS ?\" vì \"=\" không khớp NULL",
+  "thao_tac": {
+   "op": "va.bo_moc",
+   "entry": [
+    "i00509",
+    null,
+    "xuat_than"
+   ]
+  }
+ },
+ {
+  "gap": "G-097",
+  "y": "i00521, i00522, i00527 gộp nhầm; i00529 gộp Nguyên Từ",
+  "loai": "da_xu_ly",
+  "bang_chung": "T25; hidden; T26; A23",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-097",
+  "y": "i00519 Thiên Bằng/Côn Bằng xá lợi",
+  "loai": "khong_sua",
+  "bang_chung": "Một vật (mốc 1358, 1359, 1462), không trùng Nguyên Từ sơn",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-097",
+  "y": "i00513 owner Hàn Lập; i00514 thiếu 2202, 2322",
+  "loai": "da_xu_ly",
+  "bang_chung": "va.bo_chu + bo_nhac i00513; i00514 đã có 2202, 2322",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-098",
+  "y": "i00534,537,538,542,545,548,550 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-098",
+  "y": "i00535, i00557 trùng; thiếu mốc 1160-1306; i00544 mô tả",
+  "loai": "da_xu_ly",
+  "bang_chung": "A38, A23 (mốc 1160..); va.mo_ta i00544",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-099",
+  "y": "i00567/i00568; i00582; i00578 thiếu mốc",
+  "loai": "da_xu_ly",
+  "bang_chung": "A24; hidden; i00578 đã có 705, 988",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-099",
+  "y": "i00558/i00561 chưa chắc một vật",
+  "loai": "khong_sua",
+  "bang_chung": "Là hai vật khác nhau (lư hương vs viên hoàn), đang tách riêng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-099",
+  "y": "i00566 lẫn tên Lâm Hiên ch.1753",
+  "loai": "khong_sua",
+  "bang_chung": "Lỗi của bản dịch nguồn (ch.1753 ghi \"Lâm Hiên\"); DB không có mốc nào mang tên này",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-099",
+  "y": "i00562 thiếu 2215-2216",
+  "loai": "khong_sua",
+  "bang_chung": "ch.2215-2216 là Tiểu Huyễn Thiên Kính / chiếc gương lớn cỡ bàn tay, không phải \"gương bạc\" ch.2081",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-100",
+  "y": "Gộp Hỗn Nguyên Xích, Minh Hà linh nhũ; i00598; i00606; i00587",
+  "loai": "da_xu_ly",
+  "bang_chung": "A24, A35, A22, A164, A163; i00024 có mốc 2103, 2131",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-100",
+  "y": "i00591,596,597,599 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-100",
+  "y": "i00593 ~ i00049",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 7",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-101",
+  "y": "i00611,612,617,619,621,630,613,608",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-101",
+  "y": "i00624 lẫn lục dịch tiểu bình; i00627 alias",
+  "loai": "da_xu_ly",
+  "bang_chung": "i00624 chỉ còn Tham Thiên Tạo Hóa Lộ (2087, 2101); i00627 có \"Huyền Thiên Thánh Thụ\" (A165)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-102",
+  "y": "i00646, i00641, i00648, i00637",
+  "loai": "da_xu_ly",
+  "bang_chung": "T28; T27; hidden; va.ten",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-102",
+  "y": "x00177 trộn hai cá thể La Hầu Thú",
+  "loai": "mo_ho",
+  "bang_chung": "cho-chot.md mục 10",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-103",
+  "y": "x00194/x00006, x00182/x00090, x00184/x00047",
+  "loai": "da_xu_ly",
+  "bang_chung": "A16, A19, A50",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-103",
+  "y": "x00181, x00188, x00190 gộp nhầm; x00195 tên loại",
+  "loai": "da_xu_ly",
+  "bang_chung": "T38, T39, T40; hidden",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-103",
+  "y": "x00191 gộp nhầm",
+  "loai": "da_xu_ly",
+  "bang_chung": "va.bo_moc 1546, 1571; mốc còn lại đều về Chân linh Kỳ lân",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-103",
+  "y": "x00192, x00200 thiếu mốc sau giới hạn arc",
+  "loai": "da_xu_ly",
+  "bang_chung": "x00192 hidden; x00200->c00225 (C3)",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-104",
+  "y": "x00217/219, x00225/227, Giải Đạo Nhân, x00231/c03557",
+  "loai": "da_xu_ly",
+  "bang_chung": "A47, A48, A18/C1, C5",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-104",
+  "y": "x00208, x00215 biến thân; x00210,228,230 gộp nhầm; x00204,213 tên chung",
+  "loai": "da_xu_ly",
+  "bang_chung": "hidden; T41, T42",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-119",
+  "y": "Đợt tách/gộp đã duyệt (T43-T53, A53-A115, S1-S5, gộp thêm c01679, c01764, c01762, c01773, i00566)",
+  "loai": "da_xu_ly",
+  "bang_chung": "ghi ngay trong gap, có trong curate.json, đã lên prod",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-119",
+  "y": "Còn nghi: c01677, c01623/4, c01504/7, c03567/8, c00302, c00041 (2340), c01757, c02119, c02671",
+  "loai": "khong_sua",
+  "bang_chung": "Gap đã ghi \"không đủ căn cứ nên giữ riêng\"; chuyển thành quyết định giữ nguyên khi đóng",
+  "thao_tac": null
+ },
+ {
+  "gap": "G-127",
+  "y": "i03290 \"Ma Anh\" là c00225 Đệ nhị Nguyên Anh",
+  "loai": "can_sua",
+  "bang_chung": "ch.2115 \"tạm thời phong ấn đoàn lục khí này trong Ma Anh\"; khớp mốc c00225 seq 2023. Gap ghi chờ user chốt: căn cứ rõ, coordinator nên báo user khi áp",
+  "thao_tac": {
+   "op": "cross",
+   "entry": {
+    "code": "DG-C3",
+    "keep": "c00225",
+    "from": [
+     "i03290"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-150",
+  "y": "c01580 alias \"Vương Nhi\"",
+  "loai": "can_sua",
+  "bang_chung": "ch.873-874: Vương Nhi là con trai thi vương (đã có trang c01578); phu nhân gọi \"Vương Nhi\" khi kể về con",
+  "thao_tac": {
+   "op": "strip",
+   "entry": {
+    "code": "DG-S1",
+    "from": "c01580",
+    "aliases": [
+     "Vương Nhi"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-150",
+  "y": "c03049 \"Bỉnh Thiên Đan\" vs \"Bỉnh Thiên Nhận\"",
+  "loai": "can_sua",
+  "bang_chung": "ch.2019 thành chủ Huyết Nha \"Bỉnh Thiên Đan\", Ma tôn trung giai; ch.2025 cùng chức vị, tu vi là Bỉnh Thiên Nhận. Đang có hai trang c03032 và c03049",
+  "thao_tac": {
+   "op": "merge",
+   "entry": {
+    "code": "DG-A3",
+    "keep": "c03049",
+    "from": [
+     "c03032"
+    ]
+   }
+  }
+ },
+ {
+  "gap": "G-150",
+  "y": "x00095 \"Vạn Tượng\" lẫn \"Vạn Trượng Ma Kỵ\"",
+  "loai": "can_sua",
+  "bang_chung": "ch.1894/1904 nguồn dùng cả hai cách viết cho cùng đạo quân; thêm tên gọi để tìm ra",
+  "thao_tac": {
+   "op": "va.them_ten",
+   "entry": [
+    "x00095",
+    "Vạn Trượng Ma Kỵ",
+    "vạn trượng ma kỵ"
+   ]
+  }
+ }
+]

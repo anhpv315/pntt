@@ -614,6 +614,36 @@
     646
    ],
    "name": "Lục Dực Sương Công (nữ tu Ngự Linh Tông)"
+  },
+  {
+   "code": "DG-T1",
+   "from": "i00059",
+   "seqs": [
+    1455,
+    1777,
+    2203
+   ],
+   "name": "Nghịch Tinh Bàn (phỏng chế)"
+  },
+  {
+   "code": "DG-T2",
+   "from": "i00111",
+   "seqs": [
+    1935
+   ],
+   "name": "ngân chung (Hắc Vũ thượng nhân)"
+  },
+  {
+   "code": "DG-T3",
+   "from": "c00150",
+   "seqs": [
+    69
+   ],
+   "v": 2,
+   "name": "Lý thị (vợ Lý trưởng lão)",
+   "aliases": [
+    "sư nương"
+   ]
   }
  ],
  "merge": [
@@ -2963,6 +2993,27 @@
     "x00906",
     "x00926"
    ]
+  },
+  {
+   "code": "DG-A1",
+   "keep": "c00225",
+   "from": [
+    "c00379"
+   ]
+  },
+  {
+   "code": "DG-A2",
+   "keep": "i00265",
+   "from": [
+    "i00197"
+   ]
+  },
+  {
+   "code": "DG-A3",
+   "keep": "c03049",
+   "from": [
+    "c03032"
+   ]
   }
  ],
  "cross": [
@@ -3101,6 +3152,13 @@
    "keep": "t00097",
    "from": [
     "i00447"
+   ]
+  },
+  {
+   "code": "DG-C3",
+   "keep": "c00225",
+   "from": [
+    "i03290"
    ]
   }
  ],
@@ -3666,7 +3724,9 @@
   "x01163",
   "x01125",
   "x01231",
-  "x01082"
+  "x01082",
+  "i00125",
+  "i00046"
  ],
  "retype": {
   "i00447": "thần thông"
@@ -3919,11 +3979,19 @@
     "seq": 2082,
     "note": "bị bổ thành hai nửa"
    }
+  },
+  {
+   "code": "DG-S1",
+   "from": "c01580",
+   "aliases": [
+    "Vương Nhi"
+   ]
   }
  ],
  "gender": {
   "c00593": "nữ",
-  "c00620": "nam"
+  "c00620": "nam",
+  "c00135": "nữ"
  },
  "not_char": {
   "c02923": "người dịch, ghi chú ngoài truyện"
@@ -4246,6 +4314,11 @@
     "x00114",
     "Kim Bối Yêu Lang",
     "kim bối yêu lang"
+   ],
+   [
+    "x00095",
+    "Vạn Trượng Ma Kỵ",
+    "vạn trượng ma kỵ"
    ]
   ],
   "bo_chu": [
@@ -4288,6 +4361,14 @@
    [
     "x00186",
     "thanh phong"
+   ],
+   [
+    "i00111",
+    "Hắc vũ thượng nhân"
+   ],
+   [
+    "i00505",
+    "Thải Lưu Anh"
    ]
   ],
   "bo_moc": [
@@ -4390,11 +4471,28 @@
     "x00036",
     587,
     "su_kien"
+   ],
+   [
+    "i00509",
+    null,
+    "xuat_than"
    ]
   ],
   "loai_moc": [
    [
     "c00511",
+    1246,
+    "ket_cuc",
+    "su_kien"
+   ],
+   [
+    "c00512",
+    1246,
+    "ket_cuc",
+    "su_kien"
+   ],
+   [
+    "c00516",
     1246,
     "ket_cuc",
     "su_kien"
@@ -4867,21 +4965,6 @@
   },
   {
    "id": "x00225",
-   "seq": 2268,
-   "parts": [
-    [
-     "pháp tướng nhện đỏ như máu, lớn như ngọn núi",
-     "dang"
-    ],
-    [
-     "hai mắt lập lòe hàn quang",
-     "mat2"
-    ]
-   ],
-   "quote": "hư ảnh một con nhện màu đỏ như máu lớn tựa như một ngọn núi bỗng chốc hiện ra"
-  },
-  {
-   "id": "x00225",
    "seq": 2275,
    "parts": [
     [
@@ -4908,44 +4991,10 @@
   },
   {
    "id": "x00042",
-   "seq": 1096,
-   "parts": [
-    [
-     "cự cầm thân hình mấy ngàn trượng, che phủ cả bầu trời",
-     "dang"
-    ],
-    [
-     "vuốt chim màu xanh ngọc bích lớn như tòa núi",
-     "than"
-    ],
-    [
-     "lông vũ linh màu xanh",
-     "da"
-    ]
-   ],
-   "quote": "Cự vật không biết tên nọ rõ ràng có móng vuốt của yêu cầm, có màu xanh ngọc bích, phần lộ ra lớn mấy trăm trượng, phảng phất như một tòa núi lớn đang từ trong hư không hiện lên."
-  },
-  {
-   "id": "x00042",
-   "seq": 1096,
-   "parts": [
-    [
-     "thân hình ước mấy ngàn trượng",
-     "dang"
-    ]
-   ],
-   "quote": "Mà chiếu theo tỷ lệ của cự trảo này mà nói, thì yêu cầm kia thân hình cũng phải lớn mấy ngàn trượng."
-  },
-  {
-   "id": "x00042",
    "seq": 1352,
    "parts": [
     [
-     "hư ảnh đại điểu toàn thân đen nhạt",
-     "da"
-    ],
-    [
-     "hai cánh vũ động bao trùm cả thạch tháp",
+     "hai cánh vũ động bao trùm cả thạch tháp (hư ảnh)",
      "than"
     ]
    ],
@@ -4977,10 +5026,6 @@
     [
      "con rùa lớn trong suốt kỳ dị",
      "dang"
-    ],
-    [
-     "ánh sáng màu lam",
-     "da"
     ]
    ],
    "quote": "Đó là một con tiểu giao màu trắng lớn chừng mấy trượng và một con rùa lớn trong suốt kỳ dị."
@@ -5003,25 +5048,6 @@
     ]
    ],
    "quote": "Sau khi quang hoa thu liễm liền xuất hiện sáu con rùa to lớn, thân cao ba trượng, linh quang toàn thân lấp lóe. Đó chính là khôi lỗi thú cự quy mà Hàn Lập vừa mới luyện chế thành.\n\nHàn Lập dùng thần thức ra lệnh, trên quy xác của sáu con khôi lỗi thú đột nhiên xuất hiện những cây băng trùy dài giống nhau, khoảng một thước, sắc nhọn lấp lánh"
-  },
-  {
-   "id": "x00155",
-   "seq": 1208,
-   "parts": [
-    [
-     "sói khổng lồ màu xanh, cao chừng hai trượng, vẻ dữ tợn",
-     "dang"
-    ],
-    [
-     "một sừng dài đen nhánh dựng trên đỉnh đầu",
-     "than"
-    ],
-    [
-     "mang giáp dày từ eo lưng đến tứ chi",
-     "than"
-    ]
-   ],
-   "quote": "Đó là một loại Thanh sắc Cự lang quái thú, trên đỉnh đầu có một cái sừng dài đen nhánh dựng đứng, từ eo lưng đến tứ chi đều mang áo giáp dày, cao chừng hai trượng, lộ vẻ dữ tợn dị thường."
   },
   {
    "id": "x00187",
@@ -5070,7 +5096,7 @@
    "parts": [
     [
      "khoác thú giáp ánh bạc bó sát như lớp vảy",
-     "da"
+     "y"
     ]
    ],
    "quote": "trên thân tám đầu cự tê đều hiện ra một tấm giáp ngân quang lập lòe, dán chặt vào thân ngoài không một khe hở giống như lớp vảy trời sinh đã có"
@@ -5117,35 +5143,24 @@
    "quote": "Nhìn kĩ lại thì trong mỗi khối cầu này lại chứa thêm ảo ảnh của một con quỷ nào đó. Chúng to có, nhỏ có, trắng có, đen có."
   },
   {
-   "id": "x00044",
-   "seq": 2277,
-   "parts": [
-    [
-     "chim khổng tước ngũ sắc lớn cỡ mấy trượng, tỏa quầng sáng năm màu",
-     "dang"
-    ],
-    [
-     "hai mắt tinh quang chớp động lạnh lẽo",
-     "mat2"
-    ]
-   ],
-   "quote": "một quầng sáng năm màu tỏa ra, từ đó hiện lên một con Ngũ Sắc Khổng Tước*** lớn cỡ mấy trượng, nó ngửa đầu lạnh lùng quét qua Hàn Lập, hai con mắt tinh quang chớp động"
-  },
-  {
    "id": "x00104",
    "seq": 2324,
    "parts": [
     [
-     "rồng vàng năm móng, giống hệt hậu duệ kim long",
+     "rồng năm móng, hậu duệ giống hệt chân linh Thiên Long",
      "dang"
     ],
     [
-     "vảy phủ khắp thân, sắc vàng kim",
+     "vảy trên thân thấy rõ",
      "da"
     ],
     [
      "bốn chiếc râu trước miệng",
      "than"
+    ],
+    [
+     "sắc vàng kim",
+     "da"
     ]
    ],
    "quote": "Con Kim Long này chỉ dài vài tấc nhưng lại hiện rõ cả ngũ trảo, vảy trên thân cũng có thể thấy rõ. Bốn chiếc râu phía trước miệng đong đưa, so sánh với Thiên Long chân linh đúng là hoàn toàn giống nhau."
@@ -5320,21 +5335,6 @@
    "quote": "hơn mười con bọ cánh cứng lớn chừng nắm tay, trên lưng mỗi con đều phát ra kim quang chói lọi, cũng trải rộng các vằn màu tử kim. Đồng thời ở phần bụng phía dưới lại trở nên trong suốt có thể nhìn thấu, phảng phất như là hổ phách."
   },
   {
-   "id": "x00093",
-   "seq": 2241,
-   "parts": [
-    [
-     "trùng to lớn màu vàng",
-     "dang"
-    ],
-    [
-     "ban văn tím lúc ẩn lúc hiện ngoài thân",
-     "da"
-    ]
-   ],
-   "quote": "Ba con trùng màu vàng to lớn xuất hiện trước mắt Hàn Lập, bên ngoài thân còn có ban văn màu tím lúc ẩn lúc hiện."
-  },
-  {
    "id": "x00124",
    "seq": 580,
    "parts": [
@@ -5429,6 +5429,21 @@
     ]
    ],
    "quote": "Màn sáng măm màu bên ngoài thân cự thú lưu chuyển một hồi, thân hình đột nhiên trở nên trong suốt, lại giống như hóa thân thành một khối thủy tinh cực lớn sáng long lanh"
+  },
+  {
+   "id": "x00106",
+   "seq": 2241,
+   "parts": [
+    [
+     "trùng to lớn màu vàng",
+     "dang"
+    ],
+    [
+     "ban văn tím lúc ẩn lúc hiện ngoài thân",
+     "da"
+    ]
+   ],
+   "quote": "Ba con trùng màu vàng to lớn xuất hiện trước mắt Hàn Lập, bên ngoài thân còn có ban văn màu tím lúc ẩn lúc hiện."
   }
  ]
 }
