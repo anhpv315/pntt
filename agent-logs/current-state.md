@@ -12,6 +12,10 @@ blocker: -
 changelog: agent-logs/changelogs/2026-12-26-linh-thu-dot4-lo-03-51.md
 <!-- STATUS:END -->
 
+### ✅ 2026-12-29 — Linh thú đợt 4: duyệt và deploy
+- 4 vòng góp ý (67 + 22 + 4 + 1 mục) đã sửa, user duyệt; deploy code (--no-db, DB máy và web giống nhau, 562 mục ẩn). G-147/148/149 đóng.
+- Mẫu vẽ chốt thêm: cá voi (to_cu_kinh.kinh), ong (bo4.ong_mau), thú tám chân (dot4_25.bat_tuc); quy tắc ở SKILL.md pntt-linh-thu.
+
 ### ✅ 2026-12-28 — Linh thú đợt 4: vẽ đủ 51/51 lô (593 con), audit xong, đã xuất 721 hình vào web/ (chưa deploy)
 - Công cụ: phieu4/, tra.py, bo4.py, an_muc.py, ghep_soi.py, chot_lo.py (cách dùng ở SKILL.md pntt-linh-thu)
 - Thứ tự A bọ, B chim, C vượn gấu, D thú, E dáng riêng, F dáng người; chạy liền không dừng duyệt, hết đợt tự log và commit; xong 51 lô thì audit (ke-hoach-audit.md), push và deploy hỏi user
