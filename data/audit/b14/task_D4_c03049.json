@@ -1,0 +1,86 @@
+{
+ "id": "c03049",
+ "related_ids": [],
+ "note": "Bỉnh Thiên Nhận (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Ma giới",
+   "seq_from": 2005,
+   "seq_to": 2136
+  }
+ ],
+ "seq_range": [
+  2005,
+  2136
+ ],
+ "summary_mentions": [
+  2014,
+  2025,
+  2028,
+  2029,
+  2030,
+  2031,
+  2032
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bỉnh Thiên Nhận",
+    "first_seq": 2025
+   },
+   {
+    "name": "Bỉnh tiền bối",
+    "first_seq": 2025
+   },
+   {
+    "name": "Bỉnh đạo hữu",
+    "first_seq": 2025
+   },
+   {
+    "name": "Huyết Nha thành chủ",
+    "first_seq": 2025
+   },
+   {
+    "name": "Thành chủ đại nhân",
+    "first_seq": 2025
+   },
+   {
+    "name": "ngân nhãn lão giả",
+    "first_seq": 2025
+   },
+   {
+    "name": "Bỉnh huynh",
+    "first_seq": 2030
+   },
+   {
+    "name": "Nguyên Anh lão giả",
+    "first_seq": 2030
+   },
+   {
+    "name": "lão giả",
+    "first_seq": 2030
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Ma tôn",
+    "first_seq": 2025
+   },
+   {
+    "realm": "Hợp Thể",
+    "first_seq": 2029
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Ma giới": [
+    {
+     "place": "ngoài thành vạn dặm",
+     "first_seq": 2029,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "c01399",
+ "related_ids": [],
+ "note": "Đoạn sư điệt (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  607
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Phong chủ Hoả Vân Phong",
+    "first_seq": 607
+   },
+   {
+    "name": "hồng sam lão giả",
+    "first_seq": 607
+   },
+   {
+    "name": "Đoàn huynh",
+    "first_seq": 607
+   },
+   {
+    "name": "Đoạn sư đệ",
+    "first_seq": 607
+   },
+   {
+    "name": "Phong chủ Hỏa Vân Phong",
+    "first_seq": 721
+   },
+   {
+    "name": "Đoạn sư điệt",
+    "first_seq": 727
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}

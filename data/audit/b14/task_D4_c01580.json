@@ -1,0 +1,45 @@
+{
+ "id": "c01580",
+ "related_ids": [],
+ "note": "Ngọc Hoa phu nhân (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  884
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Ngọc Hoa phu nhân",
+    "first_seq": 874
+   },
+   {
+    "name": "Vương Nhi",
+    "first_seq": 874
+   },
+   {
+    "name": "nữ tử có thanh âm ngọt ngào",
+    "first_seq": 874
+   },
+   {
+    "name": "ái phi",
+    "first_seq": 874
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

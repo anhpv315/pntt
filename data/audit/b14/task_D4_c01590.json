@@ -1,0 +1,62 @@
+{
+ "id": "c01590",
+ "related_ids": [],
+ "note": "Cuồng Sa (2 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  881,
+  882,
+  883,
+  884
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Cuồng Sa",
+    "first_seq": 879
+   },
+   {
+    "name": "Cuồng Sa huynh",
+    "first_seq": 879
+   },
+   {
+    "name": "Cuồng Sa lão quỷ",
+    "first_seq": 881
+   },
+   {
+    "name": "Cuồng Sa thượng nhân",
+    "first_seq": 881
+   },
+   {
+    "name": "Hoàng mỗ",
+    "first_seq": 881
+   },
+   {
+    "name": "hoàng bào đại hán",
+    "first_seq": 881
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": [
+    {
+     "place": "rút lui cùng Thiên Phong chân quân",
+     "first_seq": 884,
+     "n": 1
+    }
+   ]
+  },
+  "b13_draft": []
+ }
+}

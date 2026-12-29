@@ -1,0 +1,79 @@
+{
+ "id": "c01697",
+ "related_ids": [],
+ "note": "Thường Chỉ Phương (4 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  867,
+  1207
+ ],
+ "summary_mentions": [
+  893,
+  914,
+  928,
+  940,
+  941,
+  948,
+  950,
+  953,
+  954,
+  955,
+  959,
+  1056,
+  1057
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Thường Chỉ Phương",
+    "first_seq": 940
+   },
+   {
+    "name": "Thường sư muội",
+    "first_seq": 940
+   },
+   {
+    "name": "hắc y mỹ phụ",
+    "first_seq": 940
+   },
+   {
+    "name": "mỹ phụ",
+    "first_seq": 940
+   },
+   {
+    "name": "Thường đạo hữu",
+    "first_seq": 948
+   },
+   {
+    "name": "hắc y mỹ phụ họ Thường",
+    "first_seq": 948
+   },
+   {
+    "name": "nữ tử họ Thường",
+    "first_seq": 948
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Nguyên Anh",
+    "first_seq": 953
+   }
+  ],
+  "affiliations": [
+   {
+    "seq": 950,
+    "value": "trưởng lão Cửu U Tông"
+   }
+  ],
+  "locations_by_arc": {
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

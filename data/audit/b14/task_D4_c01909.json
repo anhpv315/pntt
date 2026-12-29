@@ -1,0 +1,92 @@
+{
+ "id": "c01909",
+ "related_ids": [],
+ "note": "Quy yêu (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Loạn Tinh Hải",
+   "seq_from": 346,
+   "seq_to": 581
+  },
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  },
+  {
+   "name": "Đại Tấn và phi thăng",
+   "seq_from": 867,
+   "seq_to": 1207
+  }
+ ],
+ "seq_range": [
+  346,
+  1207
+ ],
+ "summary_mentions": [
+  506,
+  508,
+  530,
+  531,
+  535,
+  537,
+  538,
+  539,
+  767,
+  784,
+  978,
+  1030,
+  1108,
+  1110,
+  1111
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Quy Xác Thanh Diện",
+    "first_seq": 530
+   },
+   {
+    "name": "Quy yêu",
+    "first_seq": 530
+   },
+   {
+    "name": "Quy đạo hữu",
+    "first_seq": 530
+   },
+   {
+    "name": "Thanh Diện Yêu Quy",
+    "first_seq": 530
+   },
+   {
+    "name": "Cự Quy",
+    "first_seq": 533
+   },
+   {
+    "name": "Quy mỗ",
+    "first_seq": 533
+   },
+   {
+    "name": "Yêu quy",
+    "first_seq": 533
+   },
+   {
+    "name": "Ô đạo hữu",
+    "first_seq": 1108
+   }
+  ],
+  "realms": [
+   {
+    "realm": "Hóa Hình",
+    "first_seq": 530
+   }
+  ],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Loạn Tinh Hải": [],
+   "Lạc Vân Tông": [],
+   "Đại Tấn và phi thăng": []
+  },
+  "b13_draft": []
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": "c01373",
+ "related_ids": [],
+ "note": "Bặc Vân Hạc (3 lô): từ chương đầu đến cuối của đối tượng",
+ "arcs": [
+  {
+   "name": "Lạc Vân Tông",
+   "seq_from": 582,
+   "seq_to": 866
+  }
+ ],
+ "seq_range": [
+  582,
+  866
+ ],
+ "summary_mentions": [
+  710
+ ],
+ "hints": {
+  "names": [
+   {
+    "name": "Bặc Vân Hạc",
+    "first_seq": 708
+   },
+   {
+    "name": "Bặc Đà Tử",
+    "first_seq": 708
+   },
+   {
+    "name": "Bặc đạo hữu",
+    "first_seq": 708
+   },
+   {
+    "name": "Bặc huynh",
+    "first_seq": 718
+   }
+  ],
+  "realms": [],
+  "affiliations": [],
+  "locations_by_arc": {
+   "Lạc Vân Tông": []
+  },
+  "b13_draft": []
+ }
+}
