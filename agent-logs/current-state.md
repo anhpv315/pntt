@@ -4,13 +4,18 @@
 project: pntt
 updated: 2026-12-30
 branch: web-wiki
-task: Vật phẩm: khung dáng bảo vật (K8), rồi bù ngoại hình và vẽ
+task: Vật phẩm: vẽ bảo vật trên khung K8, rồi bù ngoại hình
 state: IN_PROGRESS
-stopped_at: User đã duyệt 33 khung bảo vật; chưa chạy bù ngoại hình
-next: Gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món vũ khí/trang bị nhắc ≥ 3 lô), rồi vẽ lên khung
+stopped_at: Xong vòng sửa 8 bảo vật Hàn Lập; user duyệt bộ hoa văn mây, hoa, lá, sóng
+next: User chọn mẫu lá và hoa văn Chưởng Thiên Bình; gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món), vẽ tiếp
 blocker: -
-changelog: agent-logs/changelogs/2026-12-29-khung-bao-vat.md
+changelog: agent-logs/changelogs/2026-12-30-bao-vat-han-lap-hoa-van.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-30 — Bảo vật Hàn Lập và hoa văn cổ
+- 8 món ở mau_han_lap.py; hoa văn ở van_may.py, hoa_la_song.py (design/k8-vat-pham).
+- Chờ user chọn: mẫu lá 1-4; Chưởng Thiên Bình dùng hoa văn cuộn (hiện tại), vân mây hay lá; có vẽ thêm dạng gậy gỗ của Trảm Linh Kiếm không.
+- Chưa đưa hình vật phẩm nào lên web.
 
 ### ✅ 2026-12-30 — Khung bảo vật K8: user duyệt 33 khung
 - - design/k8-vat-pham/khung_vat.py; quy tắc mảng tối ghi ở đầu file.
