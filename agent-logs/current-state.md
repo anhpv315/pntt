@@ -5,12 +5,16 @@ project: pntt
 updated: 2026-12-30
 branch: web-wiki
 task: Vật phẩm: khung dáng bảo vật (K8), rồi bù ngoại hình và vẽ
-state: PAUSED
-stopped_at: 33 khung đã sửa theo góp ý, ấn nghê đã chốt; chờ user duyệt cả bảng
-next: Gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món), vẽ lên khung
-blocker: User duyệt cả bảng khung
+state: IN_PROGRESS
+stopped_at: User đã duyệt 33 khung bảo vật; chưa chạy bù ngoại hình
+next: Gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món vũ khí/trang bị nhắc ≥ 3 lô), rồi vẽ lên khung
+blocker: -
 changelog: agent-logs/changelogs/2026-12-29-khung-bao-vat.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-30 — Khung bảo vật K8: user duyệt 33 khung
+- - design/k8-vat-pham/khung_vat.py; quy tắc mảng tối ghi ở đầu file.
+- - Còn hỏi user: mô tả chương gốc thắng chủ nhân; vật đổi chủ thì hình theo mốc chương.
 
 ### 🚧 2026-12-30 — Khung bảo vật K8: chốt ấn nghê
 - - Ấn dùng đầu Lân (k7) trên thân liền đế; lô đỉnh 1B, đèn sen một lớp, cung tên một hình; chuyên tách riêng.

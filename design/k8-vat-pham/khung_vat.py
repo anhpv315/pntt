@@ -1,5 +1,6 @@
 """Khung dáng bảo vật (K8). Mỗi khung vẽ trong ô 160x160, tâm (80,80).
 Ba lớp tuỳ biến: DÁNG (hàm khung) · MÔ TẢ (m=Mau: màu, hoa văn, số món) · CHỦ NHÂN (hiệu ứng, màu nhấn).
+Quy tắc mảng tối (user 2026-12-30): chỉ dùng cho vật có khối cong hoặc mặt gấp; vật phẳng (kỳ, quạt, thước, gương, thuẫn, áo, tranh) tô một màu.
 Chạy: python3 khung_vat.py -> khung.png, thu-bien-the.png
 """
 import math, subprocess, shutil, pathlib
@@ -58,7 +59,7 @@ def chuy(m):   # chùy, phủ
     return quay(R(75, 62, 10, 82, m.t) + P('M80 8 L104 18 L114 42 L104 66 L80 74 L56 66 L46 42 L56 18 Z', m.c)
         + P('M104 18 L114 42 L104 66 L80 74 Q104 54 104 18 Z', m.t, 0) + C(80, 42, 11, m.p) + C(80, 148, 7, m.p), 35)
 def thuoc(m):  # thước = xích
-    return quay(R(68, 12, 24, 134, m.c, 7) + R(81, 18, 8, 122, m.t, 3, 0) + R(64, 34, 32, 8, m.p)
+    return quay(R(68, 12, 24, 134, m.c, 7) + R(64, 34, 32, 8, m.p)
         + R(64, 114, 32, 8, m.p) + ''.join(L(f'M72 {y} h10') for y in (54, 66, 78, 90, 102)))
 def truong(m):  # trượng: gậy dài, đầu chạm ngậm châu
     return G(P('M74 46 L72 148 Q80 156 88 148 L86 46 Z', m.t)
@@ -67,13 +68,13 @@ def truong(m):  # trượng: gậy dài, đầu chạm ngậm châu
 def cham(m):   # châm, đinh, toản: cả bộ
     one = P('M80 10 L86 40 L82 128 L78 128 L74 40 Z', m.c, 3) + C(80, 136, 7, m.p, 3)
     return quay(G(one, 'translate(-32 12) rotate(-12 80 80)') + one + G(one, 'translate(32 12) rotate(12 80 80)'), 20)
-def cung(m):   # cung bên trái, hai mũi tên đứng bên phải
-    canh = 'M30 8 Q78 28 78 80 Q78 132 30 152'
-    cg = (L('M32 10 L32 150') + L(canh, NET, 15) + L(canh, m.c, 8) + R(68, 62, 19, 36, m.p, 7)
-        + P('M24 2 Q38 0 44 14 Q32 18 26 12 Z', m.p, 3) + P('M24 158 Q38 160 44 146 Q32 142 26 148 Z', m.p, 3))
-    ten = lambda x: (R(x-3, 30, 6, 108, m.t, 2, 2.4) + P(f'M{x} 4 L{x+11} 36 L{x} 30 L{x-11} 36 Z', m.c, 3)
-        + P(f'M{x} 116 L{x+11} 130 V154 L{x} 142 L{x-11} 154 V130 Z', m.p, 3))
-    return cg + ten(112) + ten(140)
+def cung(m):   # cung mảnh dài và hai mũi tên, cùng đặt chéo
+    canh = 'M50 -6 Q84 24 84 80 Q84 136 50 166'
+    cg = (L('M51 -4 V164', NET, 2.2) + L(canh, NET, 11) + L(canh, m.c, 5) + R(77, 64, 13, 32, m.p, 5, 3)
+        + P('M46 -12 Q56 -12 60 0 Q52 3 47 -2 Z', m.p, 2.6) + P('M46 172 Q56 172 60 160 Q52 157 47 162 Z', m.p, 2.6))
+    ten = lambda x: (L(f'M{x} 12 V158', NET, 4) + P(f'M{x} -8 L{x+7} 16 L{x} 12 L{x-7} 16 Z', m.c, 2.8)
+        + P(f'M{x} 142 L{x+5} 148 V163 L{x} 158 L{x-5} 163 V148 Z', m.p, 2.4))
+    return G(quay(cg + ten(104) + ten(123)), 'translate(5 4) scale(.9)')
 # ---------- VẬT TRÒN / KHỐI ----------
 def chau(m):
     return (C(80, 72, 46, m.c) + P('M112 40 Q132 84 96 110 Q76 122 54 110 Q100 110 112 40 Z', m.t, 0)
@@ -88,15 +89,22 @@ def luan(m):   # luân: vành lưỡi, tay cầm chữ S nằm gọn trong vành
     S = 'M80 30 C46 44 54 76 80 80 C106 84 114 116 80 130'
     return (rang + L(S, NET, 16) + L(S, m.p, 9)
         + f'<path d="{ring}" fill="{m.c}" fill-rule="evenodd" stroke="{NET}" stroke-width="3.6"/>')
-def hoan(m):   # hoàn: nhẫn bản to
-    return (P('M20 62 C20 28 140 28 140 62 L140 100 C140 148 20 148 20 100 Z', m.c)
-        + P('M112 84 Q130 78 140 62 L140 100 C140 122 116 134 96 136 Q118 116 112 84 Z', m.t, 0)
-        + E(80, 62, 60, 27, m.c) + E(80, 63, 44, 17, m.t, 3) + P('M38 68 C50 52 110 52 122 68 C108 84 52 84 38 68 Z', '#EFE9DC', 2.4)
-        + L('M22 86 C40 112 120 112 138 86', m.p, 9) + E(80, 108, 13, 15, m.p, 3))
+def hoan(m):   # hoàn: nhẫn bản to, hai đường lượn sóng quanh thân
+    def song(t):   # sóng đều chạy theo độ cong thân nhẫn, t: 0 mép trên, 1 mép dưới
+        ds = []
+        for i in range(0, 121):
+            g = math.pi * i / 120
+            y0, y1 = 62 + 27 * math.sin(g), 100 + 36 * math.sin(g)
+            ds.append(f'{80 - 59 * math.cos(g):.1f} {y0 + (y1 - y0) * t + 4 * math.sin(g * 12):.1f}')
+        return L('M' + ' L'.join(ds), m.p, 4)
+    than = 'M20 62 C20 28 140 28 140 62 L140 100 C140 148 20 148 20 100 Z'
+    return (P(than, m.c) + P('M112 84 Q130 78 140 62 L140 100 C140 122 116 134 96 136 Q118 116 112 84 Z', m.t, 0)
+        + song(.34) + song(.7) + P(than, 'none')
+        + E(80, 62, 60, 27, m.c) + E(80, 63, 44, 17, m.t, 3) + P('M38 68 C50 52 110 52 122 68 C108 84 52 84 38 68 Z', '#EFE9DC', 2.4))
 def kinh(m):   # gương bát quái, không tay cầm
     vach = ''.join(G(L('M70 15 H90 M70 22 H77 M83 22 H90', NET, 3), f'rotate({a} 80 80)') for a in range(0, 360, 45))
     return (bat_giac(78, 80, 1, m.p) + vach + C(80, 80, 45, m.c)
-        + P('M108 47 Q132 90 98 116 Q72 132 50 110 Q98 114 108 47 Z', m.t, 0) + L('M54 72 Q60 54 78 48', '#fff', 6) + C(80, 80, 45, 'none'))
+        + L('M54 72 Q60 54 78 48', '#fff', 6) + C(80, 80, 45, 'none'))
 def dau_nghe(m, cx, cy, k=.43):
     """Đầu Lân user đã chốt (k7-linh-thu/dot2.py, lan(co_lua=False)), giữ nguyên đường nét; bỏ ria, lòng tai; nét đậm bù thu nhỏ."""
     w, w2 = 3.5 / k, 2.7 / k
@@ -120,10 +128,10 @@ def an(m):     # ấn núm nghê: thân, chân, đế liền một khối; đầ
     nua = L('M66 90 V106 M50 116 Q50 106 58 107 Q66 104 72 109 Q76 111 75 116 M38 108 Q42 106 46 109', NET, 3.4)
     mat_an = P('M24 132 H136 V146 Q136 152 130 152 H30 Q24 152 24 146 Z', m.p)
     return duoi + khoi + nua + G(nua, 'matrix(-1 0 0 1 160 0)') + mat_an + dau_nghe(m, 80, 56)
-def chuyen(m):  # chuyên: viên gạch chữ nhật, một mặt khắc chữ
-    return (P('M40 40 L104 20 L132 36 V126 L68 148 L40 130 Z', m.c) + P('M68 58 L132 36 V126 L68 148 Z', m.t) + L('M40 40 L68 58 V148', NET, 3.6)
-        + P('M56 41 L102 27 L116 35 L70 50 Z', m.p, 3) + P('M80 68 L120 54 V116 L80 130 Z', m.p, 3)
-        + L('M90 76 L110 69 M90 92 L110 85 M90 108 L110 101 M100 72 V106', NET, 3))
+def chuyen(m):  # chuyên: viên gạch nằm ngang, chữ khắc ở mặt trên
+    chu_ = R(12, 7, 84, 30, m.p, 2, 3) + L('M24 14 H42 M24 22 H42 M24 30 H42 M33 14 V30 M48 14 V30 M60 14 V30 M48 22 H60 M66 14 H84 M75 14 V30 M66 30 H84', NET, 2.4)
+    return (P('M8 84 L44 40 H152 L116 84 Z', m.c) + P('M116 84 L152 40 V76 L116 120 Z', m.t) + P('M8 84 H116 V120 H8 Z', m.c)
+        + G(chu_, 'matrix(1 0 -.818 1 44 40)'))
 def nap_vong(m, y):  # núm khuyên tròn trên nắp, đỉnh nắp ở y
     return C(80, y-9, 10, 'none', 9) + C(80, y-9, 10, 'none', 3.6, m.p) + R(71, y-3, 18, 8, m.p, 3, 3)
 def dinh(m):   # đỉnh, lô: ba chân choãi, quai cong lên, nắp trùm miệng
@@ -137,8 +145,7 @@ def chung(m):  # chuông, tua lông phía dưới
     return (C(80, 16, 11, 'none', 7) + P('M80 24 Q114 26 116 60 Q118 94 140 110 Q80 126 20 110 Q42 94 44 60 Q46 26 80 24 Z', m.c)
         + P('M94 27 Q116 36 116 60 Q118 94 140 110 Q120 115 100 117 Q112 70 94 27 Z', m.t, 0)
         + L('M46 54 Q80 64 114 54', NET, 3) + L('M36 92 Q80 104 124 92', NET, 3)
-        + P('M72 124 Q50 134 58 150 Q62 160 72 157 Q66 152 68 148 Q72 158 82 158 Q92 158 94 148 Q96 154 90 157 Q100 160 103 150 Q110 134 88 124 Z', m.p, 3)
-        + L('M74 130 Q62 142 68 148 M80 130 V150 M86 130 Q98 142 94 148', NET, 2) + R(69, 117, 22, 11, m.t, 5, 3))
+        + P('M76 126 Q74 142 66 154 L73 153 L76 158 L80 154 L84 158 L87 153 L94 154 Q86 142 84 126 Z', m.p, 3) + L('M78 136 L76 146 M82 136 L84 146', NET, 1.8) + R(73, 118, 14, 9, m.t, 4, 3))
 def bat(m):    # bát, tráo úp chụp
     return (P('M20 66 Q26 138 80 138 Q134 138 140 66 Z', m.c) + P('M112 72 H140 Q134 134 86 138 Q120 118 112 72 Z', m.t, 0)
         + E(80, 66, 60, 17, m.p) + E(80, 67, 46, 10, m.t, 3) + P('M56 133 Q80 141 104 133 Q106 142 112 148 Q80 158 48 148 Q54 142 56 133 Z', m.p)
@@ -158,17 +165,17 @@ def son(m):    # núi nhỏ
         + P('M76 16 L104 76 L116 62 L150 136 Q120 144 96 146 L86 84 Z', m.t)
         + P('M62 54 L76 16 L90 46 L80 42 L74 56 Z', m.p, 3))
 # ---------- VẬT MỀM / GIẤY ----------
-def phien(m):  # kỳ đuôi con thoi, treo dây giữa cột
-    return (R(76, 6, 8, 148, m.t) + E(80, 153, 24, 6, m.p, 3) + C(80, 8, 7, m.p) + L('M80 16 L46 38 M80 16 L114 38', NET, 3.6)
-        + P('M42 36 H118 L114 88 L80 122 L46 88 Z', m.c) + P('M100 38 H118 L114 88 L80 122 Q102 88 100 38 Z', m.t, 0)
-        + R(36, 31, 88, 11, m.p, 5) + C(80, 70, 19, m.p) + L('M72 64 q14 -8 16 6 q0 12 -14 8') + C(80, 16, 5, m.p, 2.4))
+def phien(m):  # kỳ đuôi con thoi treo giữa cán; một đường viền trong, không hoa văn, không đế
+    return (R(76, 6, 8, 150, m.t) + C(80, 8, 7, m.p) + L('M80 16 L46 38 M80 16 L114 38', NET, 3.6)
+        + P('M42 36 H118 L114 92 L80 128 L46 92 Z', m.c) + L('M53 50 H107 L104 88 L80 113 L56 88 Z', m.p, 4)
+        + R(36, 31, 88, 11, m.p, 5) + C(80, 16, 5, m.p, 2.4))
 def phienquat(m):  # quạt
-    return (P('M80 134 L8 70 Q34 22 80 20 Q126 22 152 70 Z', m.c) + P('M80 134 L116 24 Q138 36 152 70 Z', m.t, 0)
+    return (P('M80 134 L8 70 Q34 22 80 20 Q126 22 152 70 Z', m.c)
         + ''.join(L(f'M80 134 L{x} {y}') for x, y in ((28, 44), (52, 26), (80, 20), (108, 26), (132, 44)))
         + P('M80 134 L50 108 Q80 82 110 108 Z', m.p) + C(80, 134, 8, m.t) + L('M80 142 q-6 8 2 14', m.p, 5))
-def do(m):     # đồ, quyển trục
-    return (R(30, 36, 100, 88, m.c, 2) + L('M42 102 L64 70 L76 86 L96 56 L118 102', NET, 3) + C(106, 56, 9, m.p, 3)
-        + R(18, 22, 124, 18, m.p, 8) + R(18, 120, 124, 18, m.p, 8) + ''.join(R(x, y, 10, 24, m.t, 3) for x in (10, 140) for y in (19, 117)))
+def do(m):     # đồ, quyển trục mở ngang: hai thanh cuộn ở hai bên
+    return (R(26, 34, 108, 92, m.c, 2) + L('M42 106 L64 72 L78 90 L98 58 L118 106', NET, 3) + C(60, 54, 8, m.p, 3)
+        + ''.join(R(x+4, y, 10, 14, m.t, 3) for x in (12, 130) for y in (11, 135)) + R(12, 22, 18, 116, m.p, 8) + R(130, 22, 18, 116, m.p, 8))
 def vong(m):   # lưới thu miệng, rủ xuống
     than = 'M72 34 Q62 58 34 92 Q10 126 20 146 Q42 114 46 150 Q62 116 80 154 Q98 116 114 150 Q118 114 140 146 Q150 126 126 92 Q98 58 88 34 Z'
     mat = ''.join(L(f'M{x} 20 L{x+90} 160 M{x+90} 20 L{x} 160', m.t, 3) for x in range(-60, 160, 22))
@@ -183,11 +190,10 @@ def dang(m):   # đèn hoa sen
 # ---------- HỘ THÂN / CÔNG CỤ ----------
 def thuan(m):
     return (P('M80 10 Q110 28 140 28 Q144 110 80 152 Q16 110 20 28 Q50 28 80 10 Z', m.c)
-        + P('M80 10 Q110 28 140 28 Q144 110 80 152 Z', m.t, 0) + L('M80 26 Q104 40 126 41 Q126 102 80 134 Q34 102 34 41 Q56 40 80 26 Z', NET, 3)
+        + L('M80 26 Q104 40 126 41 Q126 102 80 134 Q34 102 34 41 Q56 40 80 26 Z', NET, 3)
         + C(80, 74, 20, m.p) + ''.join(C(x, y, 4, m.p, 2.4) for x, y in ((46, 52), (114, 52), (80, 116))))
 def giap(m):   # áo bào
     return (P('M58 8 L36 18 L6 94 L34 106 L48 70 L36 154 Q80 162 124 154 L112 70 L126 106 L154 94 L124 18 L102 8 L80 30 Z', m.c)
-        + P('M100 11 L102 8 L124 18 L154 94 L126 106 L112 70 L124 154 Q112 157 100 158 Z', m.t, 0)
         + L('M58 8 L80 52 L102 8 M80 52 V157', NET, 3.6) + P('M46 80 H114 L115 94 H45 Z', m.p) + P('M72 94 L68 136 L78 128 L80 94 Z', m.p, 3))
 def chu(m):    # phi chu, phi xa
     return (P('M8 82 Q24 92 40 90 H126 Q140 84 154 58 Q156 112 118 128 H52 Q18 120 8 82 Z', m.c)
