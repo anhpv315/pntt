@@ -1,8 +1,8 @@
 # Bảo vật Hàn Lập và bộ hoa văn cổ
 
 date: 2026-12-30
-state: IN_PROGRESS
-commit: -
+state: DONE
+commit: 7ba74f45
 
 ## Mục tiêu
 Vẽ 8 bảo vật của Hàn Lập trên khung K8; dựng bộ hoa văn cổ dùng chung cho vật phẩm.
@@ -19,3 +19,5 @@ Vẽ 8 bảo vật của Hàn Lập trên khung K8; dựng bộ hoa văn cổ d�
 
 ## Thay đổi quan trọng
 - `design/k8-vat-pham/`: `mau_han_lap.py` (8 món, `hao()`, bộ ký tự `PHU`), `van_may.py` (6 mẫu mây), `hoa_la_song.py` (2 hoa, 4 lá, 2 sóng); mỗi file sinh ra PNG và SVG cùng tên.
+
+Các vòng sửa sau và quyết định thay thế: xem `2026-12-30-ve-bao-vat-hang-a-b-c.md`.

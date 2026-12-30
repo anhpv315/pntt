@@ -31,9 +31,9 @@ def quay(s, a=45):
     return G(s, f'rotate({a} 80 80)')
 
 # ---------- BINH KHÍ ----------
-def kiem(m):
+def kiem(m):   # chắn kiếm là thanh thẳng, hai đầu mút bầu cong nhẹ, không hất (user 2026-12-30)
     return quay(P('M80 8 L91 28 L89 108 L71 108 L69 28 Z', m.c) + P('M80 12 L89 29 L87 106 L80 106 Z', m.t, 0)
-        + L('M80 26 L80 102') + P('M56 108 Q80 100 104 108 L100 119 Q80 114 60 119 Z', m.p)
+        + L('M80 26 L80 102') + P('M61 107.5 H99 Q101.5 113 99 118.5 H61 Q58.5 113 61 107.5 Z', m.p)
         + R(74, 118, 12, 25, m.t) + C(80, 148, 7, m.p))
 def dao(m):
     return quay(P('M70 108 L70 34 Q74 14 104 8 Q96 30 98 56 Q100 88 90 108 Z', m.c)
@@ -238,12 +238,13 @@ def xuat(ten, body, W, H):
     subprocess.run([chrome, '--headless', '--disable-gpu', '--hide-scrollbars', f'--window-size={W},{H}', f'--screenshot={D / (ten + ".png")}', f'file://{svg.resolve()}'], capture_output=True, timeout=90, check=True)
 
 def bang_khung(N=7):
+    from khung_moi import KHUNG_MOI   # khung 34-56, nạp tại đây để tránh import vòng
     s, y, i = '', 10, 0
-    for nhom, ds in KHUNG:
+    for nhom, ds in KHUNG + KHUNG_MOI:
         s += f'<text x="14" y="{y+18}" font-size="19" font-weight="bold" fill="{NET}">{nhom}</text>'
         y += 28
         for k, (ten, f) in enumerate(ds):
-            i += 1
+            i += 1 + (i == 46)   # 47 đã bỏ
             s += o(10 + (k % N) * 192, y + (k // N) * 208, f'{i:02d} {ten}', f(Mau()))
         y += ((len(ds) - 1) // N + 1) * 208 + 8
     xuat('khung', s, 10 + N * 192, y)

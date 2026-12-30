@@ -1,6 +1,9 @@
 # Gaps
 
 ## Đang mở
+- **G-154** ⚪ 🔓 (2026-12-30) Mục vật phẩm đề xuất không vẽ, chờ user đồng ý: Thông Thiên Linh Bảo, Hỗn Độn Vạn Linh Bảng, Nguyên Từ Thần Quang, Phá Diệt Pháp Mục (không phải đồ vật); Nhân hình Khôi Lỗi (thuộc K7); Kiềm Lam Băng Diễm (xem G-152), Tịch Tà Thần Lôi (nghi là Ích Tà Thần Lôi), Bát Linh Thước (nghi là Bát Linh Xích) dùng chung hình → sau khi chốt thì gộp mục trong DB.
+- **G-153** ⚪ 🔓 (2026-12-30) Nghi trùng vật: "Âm La Phiên" (i00090, mô tả ghi còn gọi Quỷ La phiên) với "Quỷ La Phiên"; "Cực Sơn" (i00082, ch.2124 gọi Nguyên Từ Cực Sơn) với "Nguyên Từ Thần Sơn" → đối chiếu chương rồi gộp hoặc giữ riêng.
+- **G-152** ⚪ 🔓 (2026-12-30) "Kiền Lam Băng Diễm" và "Kiềm Lam Băng Diễm" là hai mục item riêng, nghi cùng một vật (khác chính tả) → đối chiếu chương rồi gộp.
 - **G-151** 🟠 🔓 (2026-12-29) `i00064` Trấn Ma Tỏa mang tên gọi khác "hộp gỗ", "hộp gỗ nhũ bạch/trắng sữa/trắng như ngọc" → dò theo tên trúng ~90 câu về các hộp gỗ không liên quan. Cần xem lại và gỡ tên gọi chung trước khi bù ngoại hình vật phẩm.
 
 - **G-144** 🟠 🔓 Máy Mac (Anhs-MacBook-Pro) thiếu môi trường: không có `sha256sum`, `google-chrome` (cần shim trong PATH), key SSH là `~/.ssh/thuyengiay_ed25519` (đặt `PNTT_KEY`). DB đã thay bằng bản máy chủ 2026-12-25 + curate hidden; luôn kiểm `data/pntt.db` mới nhất trước khi deploy vì `deploy.sh` chép đè DB khác máy chủ. Đề xuất: thêm shim/tự dò vào `deploy.sh`, `xuat_linh_thu.py`.

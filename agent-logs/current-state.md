@@ -4,17 +4,23 @@
 project: pntt
 updated: 2026-12-30
 branch: web-wiki
-task: Vật phẩm: vẽ bảo vật trên khung K8, rồi bù ngoại hình
+task: Vật phẩm K8: vẽ bảo vật theo hạng phổ biến, user duyệt từng vòng
 state: IN_PROGRESS
-stopped_at: Xong vòng sửa 8 bảo vật Hàn Lập; user duyệt bộ hoa văn mây, hoa, lá, sóng
-next: User chọn mẫu lá và hoa văn Chưởng Thiên Bình; gỡ tên gọi chung (G-151), bù ngoại hình đợt 1 (74 món), vẽ tiếp
-blocker: -
-changelog: agent-logs/changelogs/2026-12-30-bao-vat-han-lap-hoa-van.md
+stopped_at: Hạng A chốt 45, hạng B chốt 88/95; 7 món B sửa lại và 23 món hạng C lô 1 chờ duyệt vòng 14
+next: Đọc design/k8-vat-pham/chon-khung.json, chuyển vào vong-14, sửa món chưa đạt, vẽ hạng C lô 2 (thuẫn, giáp, thuyền, lưới, đèn, trận bàn)
+blocker: chờ user duyệt vòng 14 và G-154
+changelog: agent-logs/changelogs/2026-12-30-ve-bao-vat-hang-a-b-c.md
 <!-- STATUS:END -->
 
-### 🚧 2026-12-30 — Bảo vật Hàn Lập và hoa văn cổ
+### 🚧 2026-12-30 — Vẽ bảo vật K8 hạng A, B, C (vòng 1-14)
+- Trang duyệt: cd design/k8-vat-pham && python3 chon_server.py 8765; user nhắn "xong" thì đọc chon-khung.json.
+- Mã món vòng 14: 307, 602, 610, 612, 619, 620, 621 (sửa lại, 3 mẫu) và 701-723 (hang_c1.py).
+- Hạng C còn: lô 2 trên khung 25-33, rồi nhóm khung mới (dịch, đan, khoáng, quả, lửa, ngọc giản, phù); 3 khôi lỗi thuộc K7.
+- Chưa đưa hình vật phẩm nào lên web; hạng E dùng hình khung chung là đề xuất, user chưa trả lời.
+
+### ✅ 2026-12-30 — Bảo vật Hàn Lập và hoa văn cổ
 - 8 món ở mau_han_lap.py; hoa văn ở van_may.py, hoa_la_song.py (design/k8-vat-pham).
-- Chờ user chọn: mẫu lá 1-4; Chưởng Thiên Bình dùng hoa văn cuộn (hiện tại), vân mây hay lá; có vẽ thêm dạng gậy gỗ của Trảm Linh Kiếm không.
+- User đã duyệt bộ 8 món sau nhiều vòng sửa; chữ vàng trên Trảm Linh Kiếm chưa được xác nhận riêng.
 - Chưa đưa hình vật phẩm nào lên web.
 
 ### ✅ 2026-12-30 — Khung bảo vật K8: user duyệt 33 khung
