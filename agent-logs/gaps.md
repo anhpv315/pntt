@@ -1,7 +1,9 @@
 # Gaps
 
 ## Đang mở
-- **G-154** ⚪ 🔓 (2026-12-30) Mục vật phẩm đề xuất không vẽ, chờ user đồng ý: Thông Thiên Linh Bảo, Hỗn Độn Vạn Linh Bảng, Nguyên Từ Thần Quang, Phá Diệt Pháp Mục (không phải đồ vật); Nhân hình Khôi Lỗi (thuộc K7); Kiềm Lam Băng Diễm (xem G-152), Tịch Tà Thần Lôi (nghi là Ích Tà Thần Lôi), Bát Linh Thước (nghi là Bát Linh Xích) dùng chung hình → sau khi chốt thì gộp mục trong DB.
+- **G-159** ⚪ 🔓 (2026-12-30) Hạng E user chấp nhận tạm, chưa duyệt hẳn: 18 món còn câu hỏi (cột cuối `design/k8-vat-pham/hang-e/khai/*.tsv`), đang giữ hình tạm; 987 món dùng khung phụ, trong đó côn/gậy, lệnh bài tam giác, gương tam giác giữ dáng riêng dù gần khung chính; chưa ai xem từng hình → user lướt bằng `luot_e.py` rồi chốt.
+- **G-158** ⚪ 🔓 (2026-12-30) Audit hạng E thấy nhiều mục item nghi cùng một vật, DB chưa gộp: i02316, i02187, i01717 (Hư Thiên đỉnh); i01645, i01779 (Càn/Kiền Lam đỉnh); i03028, i02321 (vòng chứa Phệ Kim Trùng); i02407, i02429 (lam sắc ngọc phiến); các dòng ghi "trùng iXXXXX" trong `design/k8-vat-pham/hang-e/khai/*.tsv`. Nghi trích sai: i02378 Chung Sơn phong, ngoại hình của i00469 → đối chiếu chương rồi gộp hoặc sửa.
+- **G-154** ⚪ 🔓 (2026-12-30) Mục vật phẩm đề xuất không vẽ, chờ user đồng ý: Thông Thiên Linh Bảo, Hỗn Độn Vạn Linh Bảng, Nguyên Từ Thần Quang, Phá Diệt Pháp Mục (không phải đồ vật); Nhân hình Khôi Lỗi (thuộc K7); Kiềm Lam Băng Diễm (xem G-152), Tịch Tà Thần Lôi (nghi là Ích Tà Thần Lôi), Bát Linh Thước (đã gộp vào Bát Linh Xích 2026-12-30) dùng chung hình → sau khi chốt thì gộp mục trong DB.
 - **G-153** ⚪ 🔓 (2026-12-30) Nghi trùng vật: "Âm La Phiên" (i00090, mô tả ghi còn gọi Quỷ La phiên) với "Quỷ La Phiên"; "Cực Sơn" (i00082, ch.2124 gọi Nguyên Từ Cực Sơn) với "Nguyên Từ Thần Sơn" → đối chiếu chương rồi gộp hoặc giữ riêng.
 - **G-152** ⚪ 🔓 (2026-12-30) "Kiền Lam Băng Diễm" và "Kiềm Lam Băng Diễm" là hai mục item riêng, nghi cùng một vật (khác chính tả) → đối chiếu chương rồi gộp.
 - **G-151** 🟠 🔓 (2026-12-29) `i00064` Trấn Ma Tỏa mang tên gọi khác "hộp gỗ", "hộp gỗ nhũ bạch/trắng sữa/trắng như ngọc" → dò theo tên trúng ~90 câu về các hộp gỗ không liên quan. Cần xem lại và gỡ tên gọi chung trước khi bù ngoại hình vật phẩm.
@@ -94,6 +96,9 @@
 - Đuôi dị thú đầu cá (x00839) và mép bụng cự kình (x00715) sửa nhiều vòng vẫn chưa đạt; user "để tạm" 2026-12-26.
 - Trấn tông tam thú (x00385) đã vẽ gộp ba con ở lô 4-48 (2026-12-28), duyệt cùng G-147.
 ## Đã đóng
+- **G-157** ✅ **Đóng 2026-12-30:** user giữ bông hoa cho Hoa Lam Cổ Bảo.
+- **G-156** ✅ **Đóng 2026-12-30:** user đồng ý 13 mục hạng D không vẽ; gộp 9 cặp trong DB (curate.json mã K8-1 đến K8-9).
+- **G-155** ✅ **Đóng 2026-12-30:** user đồng ý không vẽ Chi Tiên, Chi Tiên Linh Khu, Linh Thị; hai cặp phù đã gộp.
 
 - **G-014** ✅ **Đóng 2026-12-29:** check_extract.py đã có phép so tiêu đề JSON với dòng đầu file chương; 407 lô không lệch.
 - **G-072** ✅ **Đóng 2026-12-29:** đã đối chiếu 1.544 nhãn conf low: nâng 624 (153 high, 471 med), 920 vẫn thiếu căn cứ nên giữ low (web hiện "?").

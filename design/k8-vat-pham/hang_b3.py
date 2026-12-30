@@ -43,12 +43,12 @@ def loi_bao():
     ph = phu(((0, 58, 64, 1.2), (2, 56, 112, 1.5), (3, 62, 136, 1.4), (1, 30, 80, 1.2)), '#8A5A10', 2.2) + phu(((1, 102, 64, 1.2), (3, 103, 112, 1.5), (0, 98, 136, 1.4), (2, 130, 80, 1.2)), '#4F6382', 2.2)
     return nho(hao(s + ph, ('#8FC4FF', 8, 6, .75), ('#FFFFFF', 3, 3, 1)) + loi(((26, 116, 8, 140, 2.6), (134, 116, 152, 142, 2.6), (128, 14, 148, 34, 2.4), (32, 14, 12, 36, 2.4)), 23, '#5FA8FF', '#2E63B8'), .88)
 CANH06 = 'M30,-140 C50,-200 110,-196 146,-256 C156,-232 150,-208 136,-194 C146,-194 154,-198 160,-204 C162,-178 150,-160 130,-152 C140,-149 148,-151 155,-156 C151,-130 134,-114 112,-112 C120,-107 128,-107 135,-110 C124,-88 104,-80 84,-84 C90,-78 97,-76 104,-77 C86,-60 54,-62 34,-84Z'   # cánh lông vũ khung thú 06 (K7)
-def ngu_phong_xa(kieu='A'):
-    """User 2026-12-30: thân thuyền, hai cánh kiểu cánh thú cỡ vừa, đỏ đen tối, đặt gần trùng nhau, phù văn nhỏ màu vàng. ch.670: thân trắng tinh nhẵn nhụi, không thú kéo, không bánh, hai bên vươn cánh gỗ đỏ đậm có phù văn; ch.735: bạch quang."""
-    m = Mau('#FAF8F1', '#D9D4C6', '#E9E4D6')
+def ngu_phong_xa(kieu='B', sac='nau_cam'):
+    """User vòng 14: phù văn nhỏ nữa, thuyền đổi thành màu ; user chốt nâu cam 2026-12-30. User 2026-12-30: thân thuyền, hai cánh kiểu cánh thú cỡ vừa, đỏ đen tối, đặt gần trùng nhau, phù văn nhỏ màu vàng. ch.670: thân trắng tinh nhẵn nhụi, không thú kéo, không bánh, hai bên vươn cánh gỗ đỏ đậm có phù văn; ch.735: bạch quang."""
+    m = Mau(*{'trang': ('#FAF8F1', '#D9D4C6', '#E9E4D6'), 'vang': ('#E9C46A', '#B98D36', '#FBE9B0'), 'do': ('#C9564A', '#8E3029', '#F2C98A'), 'lam': ('#6FAEDC', '#3F7CB0', '#DCEFFA'), 'nau_cam': ('#C9743A', '#8A4820', '#F2C98A')}[sac])
     def canh(k, goc, x, y, lat=False):
         c = P(CANH06, '#6E1A1C', 3.4/k) + L('M124,-206 C130,-214 137,-224 141,-234 M104,-126 C120,-128 134,-134 143,-143 M54,-128 C74,-140 92,-146 106,-156', '#38090C', 2.6/k)
-        c += ''.join(G(L(d, '#FFD04A', 1.8/k/2.6), f'translate({a} {b}) scale(2.6)') for d, a, b in (('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 128, -196), ('M-4 4 Q-5 -4 0 -5 Q5 -4 3 1', 122, -172), ('M0 -5 Q5 -2 0 0 Q-5 2 0 5', 98, -168), ('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 118, -140), ('M-4 4 Q-5 -4 0 -5 Q5 -4 3 1', 84, -134), ('M0 -5 Q5 -2 0 0 Q-5 2 0 5', 86, -104), ('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 60, -112)))
+        c += ''.join(G(L(d, '#FFD04A', 1.5/k/1.7), f'translate({a} {b}) scale(1.7)') for d, a, b in (('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 128, -196), ('M-4 4 Q-5 -4 0 -5 Q5 -4 3 1', 122, -172), ('M0 -5 Q5 -2 0 0 Q-5 2 0 5', 98, -168), ('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 118, -140), ('M-4 4 Q-5 -4 0 -5 Q5 -4 3 1', 84, -134), ('M0 -5 Q5 -2 0 0 Q-5 2 0 5', 86, -104), ('M-4 -3 Q0 -6 4 -3 M0 -4 V5', 60, -112)))
         return G(G(c, 'translate(-32 112)'), f'translate({x} {y}) scale({-k if lat else k} {k}) rotate({goc})')
     than = bo(K.chu(m), L('M30 138 h50 M96 144 h40', m.p, 5))
     g, x, lat = {'A': (20, 62, False), 'B': (34, 58, False), 'C': (20, 96, True)}[kieu]; d = -1 if lat else 1

@@ -14,9 +14,11 @@ def o_long():
            + R(74, 44, 12, 84, '#3A3744', 3) + R(72, 74, 16, 34, '#7C2430', 4) + L('M73 82 H87 M73 91 H87 M73 100 H87', '#45101A', 2.4) + P('M66 126 H94 L80 152 Z', '#3A3744') + P('M66 60 L52 68 L66 72 Z M94 60 L108 68 L94 72 Z', '#57535F', 2.8))
     return nho(hao(G(mot, 'translate(-14 2) rotate(-32 80 80) scale(.96)'), ('#6E6880', 7, 6, .7), TR) + hao(G(mot, 'translate(20 2) rotate(32 80 80) scale(.96)'), ('#6E6880', 7, 6, .7), TR), .76)
 def tu_van(kieu='A'):
-    """Khung 28 lưới (user 2026-12-30). ch.686: tầng tầng lớp lớp ti võng nhẹ như tơ tằm, ánh vẻ trong suốt, màu tím."""
+    """User vòng 14: thêm vài chiếc lông chim dưới các hạt tròn. Khung 28 lưới (user 2026-12-30). ch.686: tầng tầng lớp lớp ti võng nhẹ như tơ tằm, ánh vẻ trong suốt, màu tím."""
     m = {'A': Mau('#D9C2F7', '#7E48C4', '#F0E4FF'), 'B': Mau('#C39CF0', '#6A35AE', '#EBD9FF'), 'C': Mau('#EEE3FC', '#A174DA', '#C9A8F0')}[kieu]
     s = K.vong(m).replace('luoi', f'luoi{kieu}')
+    long_ = lambda x, y, g: G(P('M0 0 C-9 8 -9 24 0 36 C9 24 9 8 0 0 Z', m.p, 2.8) + L('M0 0 V28 M-6 17 L0 21 M6 13 L0 17', m.t, 2), f'translate({x} {y}) rotate({g})')
+    s = G(''.join(long_(*v) for v in ((20, 150, 14), (46, 154, 6), (80, 158, 0), (114, 154, -6), (140, 150, -14))) + s, 'translate(12 -4) scale(.85)')
     return nho(hao(s, ('#A56BEA', 9, 7, .75), TR), .88)
 def ngu_long():
     """ch.1424: trát đao màu trắng bạc, mặt ngoài sáng bóng như gương, không có vẻ kỳ diệu nào khác; DB ch.1428, 1437: thi triển hóa năm giao long năm sắc. Vẽ lưỡi trơn, năm sắc chỉ là quầng sau."""

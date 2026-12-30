@@ -5,12 +5,28 @@ project: pntt
 updated: 2026-12-30
 branch: web-wiki
 task: Vật phẩm K8: vẽ bảo vật theo hạng phổ biến, user duyệt từng vòng
-state: IN_PROGRESS
-stopped_at: Hạng A chốt 45, hạng B chốt 88/95; 7 món B sửa lại và 23 món hạng C lô 1 chờ duyệt vòng 14
-next: Đọc design/k8-vat-pham/chon-khung.json, chuyển vào vong-14, sửa món chưa đạt, vẽ hạng C lô 2 (thuẫn, giáp, thuyền, lưới, đèn, trận bàn)
-blocker: chờ user duyệt vòng 14 và G-154
+state: PAUSED
+stopped_at: Hạng E vẽ đủ 3.182 món, đã sửa theo khung duyệt; user chấp nhận tạm, 18 câu hỏi còn mở (G-159)
+next: Xuất hình vật phẩm K8 lên web (bước 7); user góp ý thêm thì đọc gop-y-hang-e.json rồi sửa tsv
+blocker: -
 changelog: agent-logs/changelogs/2026-12-30-ve-bao-vat-hang-a-b-c.md
 <!-- STATUS:END -->
+
+### 🚧 2026-12-30 — Bảo vật hạng E: vẽ và audit đủ 3.182 món
+- Khai báo: design/k8-vat-pham/hang-e/khai/NN.tsv (27 lô), quy ước ở hang-e/huong-dan.md, kết quả audit ở hang-e/audit/NN.md. Sửa một món = sửa một dòng tsv, rồi `python3 hang_e.py kiem`.
+- Trang lướt: cd design/k8-vat-pham && python3 luot_e.py 8765; góp ý lưu ở gop-y-hang-e.json. Sửa tsv thì tải lại trang là thấy; sửa mã Python thì chạy lại server.
+- User "tạm vậy đi" (chấp nhận tạm); 18 câu hỏi và khung phụ còn mở ở G-159. `hang-e/phieu/` và `soi/` không commit, dựng lại phiếu bằng `hang-e/lap_phieu.py` trước khi chạy `kiem`.
+- Góp ý vòng 17: khung phụ vẽ lại vật đã có hình duyệt. Đã trả về hình hạng A-D, xóa 10 khung phụ thừa; trang lướt có mục xem theo khung (/khung/K).
+- Đã bỏ 9 dòng trùng (mục đã gộp trong DB) khỏi hang_c2, hang_c3, hang_d1, hang_d2 theo góp ý vòng 16; bản cũ ở vong-16/.
+
+### 🚧 2026-12-30 — Bảo vật hạng D: vẽ 197 món
+- hang_d1.py (67), hang_d2.py (57), hang_d3.py (73); 13 mục không vẽ ở hang_d3.BO; 3 khôi lỗi thuộc K7.
+- Vòng 16: mã 812-1008 hạng D, 307.1-307.3 màu thuyền, 5 món hạng C đã sửa. Góp ý vòng 15 giữ ở vong-15/.
+
+### 🚧 2026-12-30 — Bảo vật hạng C: vẽ đủ 111 món
+- hang_c2.py (36 món), hang_c3.py (52 món); nguồn từng món ở cột mô tả của DS, SL = suy luận.
+- Trang lướt: khung_chon.LUOT = True, chon_server.py hiện lưới gọn; mã 724-811, thuyền 307.1-307.3.
+- Góp ý và mã nguồn vòng 14 giữ ở design/k8-vat-pham/vong-14/.
 
 ### 🚧 2026-12-30 — Vẽ bảo vật K8 hạng A, B, C (vòng 1-14)
 - Trang duyệt: cd design/k8-vat-pham && python3 chon_server.py 8765; user nhắn "xong" thì đọc chon-khung.json.

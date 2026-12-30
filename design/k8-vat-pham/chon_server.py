@@ -2,6 +2,7 @@
 Lựa chọn và góp ý tự lưu vào chon-khung.json: {"34": {"chon": "A", "gop_y": "..."}}; chon có thể là "cu" (khung cũ), "chua" (chưa mẫu nào đạt), "bo" (bỏ khung)."""
 import html, json, os, sys, threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import khung_chon
 from khung_chon import CHON, CU, CHU_CU, GHI_CHU, NHAN, TIEU_DE
 from khung_vat import D, Mau
 
@@ -31,7 +32,19 @@ s.addEventListener('change',e=>{if(e.target.type=='radio'){demLai();luu(s)}});
 s.querySelector('textarea').addEventListener('input',()=>{bao('Đang nhập…');clearTimeout(hen[k]);hen[k]=setTimeout(()=>{delete hen[k];luu(s)},500)})});
 addEventListener('beforeunload',e=>{if(cho||Object.keys(hen).length)e.preventDefault()});demLai();"""
 
+CSS_LUOT = '''main{max-width:1500px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}main section{padding:10px;border:1px solid #DDD5C3;border-radius:10px;background:#FBF8F1}main section.rong{grid-column:1/-1}
+main h2{font-size:15px;line-height:1.3}main .to{margin:0 auto 6px}main p{font-size:13px;line-height:1.35;margin:4px 0 8px;color:#555B62}summary{cursor:pointer;font-size:13px}section:has(textarea:not(:placeholder-shown)){border-color:#B3261E}'''
+def trang_luot():   # lưới gọn để lướt; ô góp ý mở khi cần
+    d = doc(); m = Mau(); s = ''
+    for so, ten, gy, ds in CHON:
+        g = html.escape(d.get(str(so), {}).get('gop_y', ''))
+        s += f'<section data-so="{so}">{svg(ds[0][2](m), "to")}<h2>{html.escape(ten)}</h2><p>{html.escape(gy)}</p><details{" open" if g else ""}><summary>Góp ý</summary><textarea aria-label="Góp ý {html.escape(ten)}" placeholder="Cần sửa gì">{g}</textarea></details></section>'
+    s += f'<section class="rong"><h2>Góp ý chung</h2><textarea aria-label="Góp ý chung" placeholder="Nhận xét cho cả bộ">{html.escape(d.get("chung", {}).get("gop_y", ""))}</textarea></section>'
+    js = JS.replace("dem.textContent=n+'/'+document.querySelectorAll('section[data-so]').length+' mục đã chọn'", "dem.textContent=document.querySelectorAll('section[data-so]').length+' hình. SL = suy luận, truyện không tả'")
+    return f'<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TIEU_DE}</title><style>{CSS}{CSS_LUOT}</style><header><h1>{TIEU_DE}</h1><span id="dem"></span><span id="tt" role="status">Góp ý tự lưu khi gõ</span></header><main>{s}</main><script>{js}</script></html>'
+
 def trang():
+    if getattr(khung_chon, 'LUOT', False): return trang_luot()
     d = doc(); m = Mau(); s = ''
     for so, ten, gy, ds in CHON:
         k = d.get(str(so), {}); ck = lambda v: ' checked' if k.get('chon') == v else ''

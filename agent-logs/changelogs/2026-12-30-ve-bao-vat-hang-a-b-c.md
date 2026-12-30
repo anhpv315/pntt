@@ -21,7 +21,13 @@ Phân loại vật phẩm theo độ phổ biến, bổ sung khung dáng còn th
 - Số chương trong DB có chỗ lệch số file; trong mã, "DB ch." là chi tiết chưa mở lại chương gốc.
 - Mục nghi trùng hoặc không phải đồ vật: G-152, G-153, G-154.
 
+- Hạng D: Hoa Lam là giỏ trúc, Ích Lôi Tán là dù bạc nhỏ, Lôi Giao Tiễn là kéo, Hoàng Lật Hoàn là viên thức ăn chim, Tu La Tâm là đá đỏ có lỗ. Mục trùng và không vẽ: G-155, G-156, G-157.
+
 ## Thay đổi quan trọng
+- Vòng 14, 15: vẽ nốt hạng C (`hang_c2.py`, `hang_c3.py`), sửa theo góp ý; vòng 16: hạng D 197 món (`hang_d1.py` đến `hang_d3.py`). Trang lướt gọn: `khung_chon.LUOT`.
 - `design/k8-vat-pham/`: `khung_moi.py` (khung 34-56), `hang_a.py`, `hang_a2.py`, `hang_b1.py` đến `hang_b5.py`, `hang_c1.py`; mỗi file sinh PNG và SVG cùng tên.
 - `phan_loai.py` sinh `phan-loai.tsv` (3.703 món); `ke-hoach.md` là checklist các bước.
 - `chon_server.py` + `khung_chon.py`: trang duyệt, lưu `chon-khung.json`; `vong-1/` đến `vong-13/` giữ góp ý và bản cũ từng vòng (`khung_chon.py` nạp bản cũ từ đây, không xoá).
+- Hạng E: 3.182 món khai báo trong `hang-e/khai/*.tsv`, subagent vẽ, subagent khác audit; `hang_e.py` dựng hình, `khung_phu.py` thêm khung phụ, `luot_e.py` là trang lướt chia theo lô.
+- Ngự Phong Xa: thuyền nâu cam (user chọn). Gộp 9 cặp trùng trong DB (K8-1 đến K8-9 ở `data/audit/curate.json`), bỏ dòng trùng khỏi danh sách vẽ hạng C, D.
+- Vòng 17: user báo nhiều hình hạng E không theo khung đã có. Nguyên nhân: `khung_phu.py` vẽ dáng mới cho vật đã có hình duyệt, audit chỉ so với khung phụ. Đã lấy lại hình duyệt (mảnh đồng, truyền tống trận, bình phong, mai rùa, tên, vảy, cát, châm, dù, ao, tráo, tỳ bà), đưa phủ, lệnh bài, xa, quạt, cỏ, kim loại về khung chính.
