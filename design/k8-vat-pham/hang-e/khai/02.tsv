@@ -1,6 +1,6 @@
 i00805	03	#E8C24A	#8A6A32	#FFE58A	n	-	CH	ch.177,183: bộ Kim phù tử mẫu nhận, tử nhận hóa kim quang	-
 i00787	03	#D9AE3C	#6E7178	#F8DC80	n	-	CH	ch.162: một mẫu đao tám tử đao, luyện bằng vàng và sắt nguyên chất	-
-i00945	05	#E0A83A	#B8483E	#F5B45A	2	-	SL	tên kim xoa kim nhận, bộ pháp khí kim hồng ô quang ch.314	Vẽ xoa vàng (đang chọn) hay lưỡi đao vàng cho món gộp này?
+i00945	05+03	#E0A83A+#E0A83A	#B8483E+#B8483E	#F5B45A	2	-	SL	tên kim xoa kim nhận, ch.314: một xoa một nhận vàng; user chốt 2026-12-30	-
 i01602	03	#D4523E	#E0B04A	#FF9A6A	2	lua	SL	đôi loan đao hồng nhận hóa hỏa quang theo mô tả	-
 i01893	03	#5FB58A	#3F6E58	#9EF0C4	1	-	CH	ch.1272: thanh lục sắc phi đao, hóa từ độc giác lục giao	-
 i02865	03	#C9D0DA	#7A6A9E	#DCE4F4	1	-	CH	ch.1890: thanh Ngân Sắc Đoản Nhận Nguyên Anh cầm	-
@@ -107,7 +107,7 @@ i03569	08	#5A3C6A	#3E3E4A	#B478D8	1	-	CH	ch.2282: Mộc Thước màu tím đen,
 i01734	08	#4CA878	#8A6A44	#98EAB0	1	-	CH	ch.1146: cây Mộc Xích xanh biếc	-
 i02861	08	#D0D8E4	#6A7A98	#DCECFF	1	-	CH	ch.1889: ngân sắc cự thước	-
 i01582	08	#B0986A	#5A8A80	#E8D8A0	1	-	SL	Tứ Tượng Thước phỏng chế Bát Linh Thước, ch.993 không tả	-
-i03781	-	-	-	-	-	-	BO	xiềng xích pháp tắc: lực pháp tắc hóa hình	Xiềng pháp tắc tử kim này có cần vẽ (khung xiềng xích) không?
+i03781	lien	#9A6CC8	#E0B24A	#C9A0F0	1	-	CH	ch.2393: xiềng xích pháp tắc tử kim; user chốt 2026-12-30	-
 i01467	08	#E89A40	#B04830	#FFCC60	1	-	SL	tên chí dương xích: sắc dương cam vàng, ch.881	-
 i03198	14	#C83E38	#E0A848	#FF8868	2	-	CH	ch.2073: cặp xích hồng viên hoàn	-
 i01284	08	#D2DAE4	#6E5A3C	#F0F4FF	1	-	CH	ch.711: ngân bạch giới xích, ngân quang	-

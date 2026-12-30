@@ -280,7 +280,26 @@ def ty_ba(m):           # hạng D, Sá Linh Tỳ Bà
     d = 'M72 48 C70 68 34 84 34 116 C34 142 56 152 80 152 C104 152 126 142 126 116 C126 84 90 68 88 48 Z'
     s = P('M74 8 Q66 -2 78 -4 Q92 -4 88 10 L88 50 H72 Z', m.p) + kho(d, m, 'M96 50 C128 96 118 134 70 154 H134 V50 Z') + ''.join(L(f'M{x} 4 V126', '#FBF3D8', 1.8) for x in (75.5, 79, 82.5, 86)) + R(62, 124, 38, 8, m.p, 3, 3) + ''.join(L(f'M72 {y} H89', NET, 2.4) for y in (24, 34, 44)) + ''.join(L(f'M{x} {y} h12', NET, 5) for x, y in ((60, 6), (60, 16), (90, 6), (90, 16))) + E(56, 108, 4, 8, m.p, 2.4) + E(104, 108, 4, 8, m.p, 2.4)
     return G(s, 'rotate(22 80 80)')
-PHU = {k: v for k, v in dict(ty_ba=(ty_ba, 'đàn tỳ bà', 'cần đàn'),
+def canh_trung(m):   # cánh côn trùng (chuồn chuồn, bọ): hai cặp cánh màng dài có gân, không lông
+    tr = G(P('M0 0 C-14 -20 -52 -40 -68 -30 C-78 -20 -60 -2 0 6 Z', m.c) + L('M-4 0 C-24 -10 -46 -20 -66 -24 M-20 -8 L-30 -26 M-36 -15 L-48 -32 M-24 -8 L-40 -3 M-42 -16 L-58 -10', m.t, 2.6), 'translate(74 66)')
+    du = G(P('M0 0 C-22 2 -52 20 -56 42 C-54 58 -34 52 0 12 Z', m.p) + L('M-4 6 C-20 14 -38 28 -50 44 M-18 13 L-34 14 M-32 25 L-48 26 M-22 17 L-24 32', m.t, 2.6), 'translate(74 76)')
+    return tr + du + G(tr + du, 'matrix(-1 0 0 1 160 0)')
+def ky_tu(m):        # phù văn, ký tự phát sáng: chỉ nét chữ, không giấy
+    d = 'M80 18 V142 M44 44 H116 M34 78 Q80 62 126 78 M52 44 Q50 104 28 128 M108 44 Q110 104 132 128 M62 104 H98 M66 126 Q80 114 94 126'
+    return L(d, NET, 17) + L(d, m.c, 9.5) + C(80, 78, 8, m.p, 3)
+def te(m):           # tượng con tê giác nhỏ, đầu quay trái
+    xa = P('M58 104 H76 V136 H56 Z M118 102 H134 V136 H116 Z', m.t)
+    than = 'M30 74 C36 60 48 54 58 56 C76 40 116 40 134 58 C148 72 148 96 138 108 V140 H116 V116 Q96 122 76 116 V140 H54 V108 C46 106 44 100 40 98 C28 102 14 98 12 88 C12 80 22 78 30 74 Z'
+    return (L('M142 74 Q156 82 152 100', NET, 9) + L('M142 74 Q156 82 152 100', m.c, 3.6) + xa + kho(than, m, 'M12 98 Q80 104 150 84 V150 H12 Z')
+            + P('M14 84 C6 70 6 52 14 40 C18 54 24 66 32 74 Z', m.p) + P('M33 73 C31 66 33 60 37 56 C39 62 42 66 44 68 Z', m.p, 3)
+            + P('M56 58 C50 44 56 36 64 34 C70 44 70 52 66 60 Z', m.c, 3.4) + C(40, 80, 3.6, NET, 0) + L('M72 58 Q82 78 74 102 M118 56 Q110 76 118 100 M16 92 Q24 94 30 90', NET, 3))
+def lan_giap(m):     # dáng Hoàng Lân Giáp đã duyệt (hạng B), đổi màu theo món
+    from hang_b3 import hoang_lan
+    t = hoang_lan()
+    for cu, moi in (('#2C2E37', m.t), ('#3A3D48', m.c), ('#F2F4F6', m.c), ('#8A90A0', m.p)): t = t.replace(cu, moi)
+    return t
+PHU = {k: v for k, v in dict(canh_trung=(canh_trung, 'cánh côn trùng', 'cặp cánh dưới'), ky_tu=(ky_tu, 'phù văn, ký tự phát sáng (không giấy)', 'chấm giữa'), te=(te, 'tượng tê giác', 'sừng'), lan_giap=(lan_giap, 'nội giáp phủ vảy, dáng Hoàng Lân Giáp', 'viền cổ, đai'),
+ ty_ba=(ty_ba, 'đàn tỳ bà', 'cần đàn'),
  manh=(manh, 'mảnh, phiến đồng / đá / ngọc khắc chữ', 'chữ khắc'), pham_thanh=(pham_thanh, 'Phạm Thánh Chân Phiến', '(bỏ)'), long_trao=(trao_, 'tráo, lồng chắn', 'đường nối'), xac_ret=(xac_ret, 'xác rết', 'đầu'),
  thuan_tron=(thuan_tron, 'thuẫn tròn', 'núm, đinh'), tran_mau=(tran_mau, 'trận kỳ nhiều màu (năm cờ ngũ sắc cố định), than là màu bàn', 'âm dương'),
  quat_long=(quat_long, 'quạt lông vũ', 'cán'), quat_ba_tieu=(quat_ba_tieu, 'quạt ba tiêu', 'cán'), binh_phong=(binh_phong, 'bình phong', 'khung gỗ'), guong_tam_giac=(guong_tam_giac, 'gương tam giác', 'viền'),

@@ -31,3 +31,15 @@ Phân loại vật phẩm theo độ phổ biến, bổ sung khung dáng còn th
 - Hạng E: 3.182 món khai báo trong `hang-e/khai/*.tsv`, subagent vẽ, subagent khác audit; `hang_e.py` dựng hình, `khung_phu.py` thêm khung phụ, `luot_e.py` là trang lướt chia theo lô.
 - Ngự Phong Xa: thuyền nâu cam (user chọn). Gộp 9 cặp trùng trong DB (K8-1 đến K8-9 ở `data/audit/curate.json`), bỏ dòng trùng khỏi danh sách vẽ hạng C, D.
 - Vòng 17: user báo nhiều hình hạng E không theo khung đã có. Nguyên nhân: `khung_phu.py` vẽ dáng mới cho vật đã có hình duyệt, audit chỉ so với khung phụ. Đã lấy lại hình duyệt (mảnh đồng, truyền tống trận, bình phong, mai rùa, tên, vảy, cát, châm, dù, ao, tráo, tỳ bà), đưa phủ, lệnh bài, xa, quạt, cỏ, kim loại về khung chính.
+
+## Gộp vật trùng hạng E (G-158)
+- Đối chiếu 54 nhóm nghi trùng, gộp 48 nhóm (58 mục). Hư Thiên đỉnh, Càn Lam Đỉnh, Bạch Tê bội và hai tòa cực sơn gộp về mục chính ở hạng cao hơn.
+- Thánh Sào (i02150) gộp vào Tiểu Thần Sào (i02134), không phải Thần Sào: ch.1456 nói rõ đó là vật phỏng chế.
+- Không gộp vì khác vật hoặc chỉ cùng bộ: Hỏa xà phù (ch.189/850), Hám địa phù và Hãm Địa Phù, Thần Sào chính phẩm, ba khối và bốn khối Thánh Chuyên, cờ xanh và năm cờ nhỏ, núi ba màu (ch.2193 của người khác, ch.2420 của Hàn Lập).
+- `luot_e.py` ẩn các id đã gộp theo `ent_redirects.json`; danh sách còn 3.124 món.
+
+## Chốt 18 câu hỏi hạng E (G-159)
+- Thêm khung phụ: canh_trung (cánh bọ), ky_tu (phù văn phát sáng), te (tượng tê giác), lan_giap (dáng Hoàng Lân Giáp). Cột khung nhận dạng `30+50+07+09` để vẽ nhiều vật khác loại trong một hình.
+- Bỏ vẽ Bạch Liên (chiêu thức) và Chân linh bản nguyên (năng lượng). Thanh La chuyển thành bóng vật.
+- Gộp thêm K8-58, K8-59 (DB trước khi gộp: `data/pntt.db.bak-k8g159`): Âm La phiến là Âm La Phiên (ch.843, 848); Huyền Thiên Như Ý tàn phiến là Huyền Thiên tàn nhận (ch.1952 gọi "Huyền Thiên Như Ý Nhận"), không phải quạt.
+- Thanh La (i01747, ch.1160): user chốt giữ bóng vật có dấu hỏi. Người dịch chú nguyên văn 青镂 và không rõ là vật gì.

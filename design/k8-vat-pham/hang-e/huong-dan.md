@@ -214,3 +214,5 @@ Khung số 01-56 và hình hạng A-D là gốc. Vật thuộc loại đã có t
 | long_trao | tráo, lồng chắn | đường nối |
 | xac_ret | xác rết | đầu |
 | ty_ba | đàn tỳ bà | cần đàn |
+
+Nhiều vật khác loại trong một hình: cột khung ghi `30+50+07+09`, cột so ghi đúng số vật (2, 3, 4).

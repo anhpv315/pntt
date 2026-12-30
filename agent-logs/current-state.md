@@ -6,11 +6,16 @@ updated: 2026-12-30
 branch: web-wiki
 task: Vật phẩm K8: vẽ bảo vật theo hạng phổ biến, user duyệt từng vòng
 state: PAUSED
-stopped_at: Hạng E vẽ đủ 3.182 món, đã sửa theo khung duyệt; user chấp nhận tạm, 18 câu hỏi còn mở (G-159)
-next: Xuất hình vật phẩm K8 lên web (bước 7); user góp ý thêm thì đọc gop-y-hang-e.json rồi sửa tsv
+stopped_at: Hạng E: chốt xong 18 câu hỏi (G-159), gộp 50 nhóm vật trùng (G-158); còn 968 món khung phụ chưa duyệt hẳn
+next: Xuất hình vật phẩm K8 lên web (bước 7); DB đã gộp nhưng web chưa cập nhật
 blocker: -
 changelog: agent-logs/changelogs/2026-12-30-ve-bao-vat-hang-a-b-c.md
 <!-- STATUS:END -->
+
+### ✅ 2026-12-30 — Chốt câu hỏi hạng E và gộp vật trùng
+- Gộp 50 nhóm (60 mục) trong data/pntt.db, mã K8-10…K8-59 ở data/audit/curate.json; id cũ chuyển hướng qua ent_redirects.json.
+- Hạng E còn 3.122 mục: 2.864 có hình, 134 bóng vật, 124 không vẽ. Trang lướt tự ẩn id đã gộp.
+- Khi xuất lên web: bỏ qua id có trong ent_redirects.json; cột khung có thể ghi nhiều khung dạng 30+50+07+09.
 
 ### 🚧 2026-12-30 — Bảo vật hạng E: vẽ và audit đủ 3.182 món
 - Khai báo: design/k8-vat-pham/hang-e/khai/NN.tsv (27 lô), quy ước ở hang-e/huong-dan.md, kết quả audit ở hang-e/audit/NN.md. Sửa một món = sửa một dòng tsv, rồi `python3 hang_e.py kiem`.

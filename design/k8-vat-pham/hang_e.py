@@ -29,19 +29,20 @@ CHEO = set('01 02 03 04 05 06 07 08 09 54 55 go sao ten mot_cham vo_kiem tram xu
 _ch = lambda n, b, k: tuple((round(80 + (i - (n-1)/2)*b - 80*k, 1), round(80 + (i - (n-1)/2)*b - 80*k, 1), k) for i in range(n))
 XEP_CHEO = {'2': _ch(2, 44, .78), '3': _ch(3, 34, .7), '4': _ch(4, 28, .66), 'n': _ch(5, 23, .62)}
 def xep(k, so):
+    if '+' in k: return XEP[so]   # nhiều khung trong một hình (khung ghi dạng 30+50): xếp lưới
     if k == 'lien': return tuple((x, round(160 - y - 160*z, 1), z) for x, y, z in XEP_CHEO[so])
     if k in ('05', '07', '09', 'riu'): return _ch({'2': 2, '3': 3, '4': 4, 'n': 5}[so], {'2': 56, '3': 40, '4': 32, 'n': 27}[so], {'2': .68, '3': .56, '4': .5, 'n': .44}[so])
     return (XEP_CHEO if k in CHEO else XEP)[so]
 def toi(h, k=.68): r, g, b = (int(h[i:i+2], 16) / 255 for i in (1, 3, 5)); hh, l, s = colorsys.rgb_to_hls(r, g, b); return '#' + ''.join(f'{round(x*255):02X}' for x in colorsys.hls_to_rgb(hh, l*k, s*.95))
 def ve(r):
     _KIEU[0] = int(re.sub(r'\D', '', r['id'])[-3:] or 0)
-    f = KHUNG.get(r['khung']); bong = r['muc'] == 'BONG'
+    fs = [KHUNG.get(k) for k in r['khung'].split('+')]; f = fs[0]; bong = r['muc'] == 'BONG'
     if bong:
         q = suong('b' + r['id'], ((80, 84, 58, 58),), '#8B90A0', .5, 11)
         if r['khung'] == 'mo': than = suong('m' + r['id'], ((80, 60, 34, 30), (52, 92, 32, 28), (110, 94, 32, 28), (80, 108, 44, 26)), '#4A4F5E', 1, 5)
         else: than = re.sub(r'(fill|stroke)="#[0-9A-Fa-f]{3,6}"', lambda m: m[1] + '="#4A4F5E"', f(Mau()))
         return nho(q + than + '<text x="80" y="99" text-anchor="middle" font-size="54" font-weight="bold" fill="#E9ECF3">?</text>', .9)
-    mt, mp = r['than'].split('+'), r['phu'].split('+'); hinh = lambda i: f(Mau(mt[i % len(mt)], toi(mt[i % len(mt)]), mp[i % len(mp)]))
+    mt, mp = r['than'].split('+'), r['phu'].split('+'); hinh = lambda i: fs[i % len(fs)](Mau(mt[i % len(mt)], toi(mt[i % len(mt)]), mp[i % len(mp)]))
     if r['so'] == '1' and len(mt) > 1:   # một vật nhiều màu: thân loang đều các màu
         g = f"mau{r['id']}"; n = len(mt) - 1; dai = ''.join(f'<stop offset="{i/n:.2f}" stop-color="{h}"/>' for i, h in enumerate(mt))
         nen = f'<linearGradient id="{g}" gradientUnits="userSpaceOnUse" x1="24" y1="24" x2="136" y2="136">{dai}</linearGradient>'
@@ -64,7 +65,7 @@ def kiem(p):   # trả danh sách lỗi của một file, so với phiếu cùng
         if r['muc'] not in ('CH', 'SL', 'BONG', 'BO'): e('muc'); continue
         if not r['can_cu'].strip(): e('thiếu căn cứ')
         if r['muc'] == 'BO': continue
-        if r['khung'] not in KHUNG and not (r['muc'] == 'BONG' and r['khung'] == 'mo'): e('khung ' + r['khung']); continue
+        if any(k not in KHUNG for k in r['khung'].split('+')) and not (r['muc'] == 'BONG' and r['khung'] == 'mo'): e('khung ' + r['khung']); continue
         if r['muc'] == 'BONG': continue
         if any(not re.fullmatch('#[0-9A-F]{6}', h) for k in ('than', 'phu') for h in r[k].split('+')) or not re.fullmatch('#[0-9A-F]{6}', r['aura']): e('màu phải dạng #RRGGBB hoa'); continue
         if r['so'] == '1' and '+' in r['phu']: e('phu nhiều màu chỉ dùng khi so là 2, 3, 4, n')

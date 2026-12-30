@@ -1,6 +1,6 @@
 """Trang lướt hạng E, chia trang theo lô, chỉ nghe trên máy này. Chạy: python3 luot_e.py [cổng] -> http://127.0.0.1:8765
 / : món còn câu hỏi. /lo/NN : cả lô. /khung/K : mọi món dùng khung K. Góp ý tự lưu vào gop-y-hang-e.json, dạng {"i01234": {"chon": "", "gop_y": "..."}}."""
-import collections, html, sys
+import collections, html, json, sys
 import chon_server as S, hang_e as E
 LO = sorted(p.stem for p in (E.DE / 'khai').glob('*.tsv'))
 S.F = E.D / 'gop-y-hang-e.json'
@@ -8,10 +8,12 @@ S.HOP_LE = {r['id']: {''} for n in LO for r in E.doc(E.DE / 'khai' / f'{n}.tsv')
 MUC = {'CH': 'truyện tả', 'SL': 'SL', 'BONG': 'bóng', 'BO': 'không vẽ'}
 CSS = 'nav{display:flex;flex-wrap:wrap;gap:4px;width:100%}nav a{color:#FBF8F1;padding:2px 8px;border-radius:6px;text-decoration:none}nav a[aria-current]{background:#D9B45B;color:#2A2E33}nav select{font:inherit;margin-left:8px;padding:2px 6px;border-radius:6px;max-width:320px}nav a:hover{text-decoration:underline}main p.hoi{color:#8A2A1E;font-weight:600}'
 hoi = lambda r: r['hoi'].strip() not in ('', '-') and not r['hoi'].strip().lower().startswith('trùng')
-def tat_ca(): return [r for n in LO for r in E.doc(E.DE / 'khai' / f'{n}.tsv')]
+GOP = set(json.loads((E.D.parents[1] / 'data/pha2/ent_redirects.json').read_text(encoding='utf-8'))['redirects'])   # id đã gộp vào vật khác: không hiện nữa
+def lo_(n): return [r for r in E.doc(E.DE / 'khai' / f'{n}.tsv') if r['id'] not in GOP]
+def tat_ca(): return [r for n in LO for r in lo_(n)]
 def trang(lo, khung=''):
     d = S.doc(); tm = E.ten_mon(); al = tat_ca(); s = ''; dem = collections.Counter(r['khung'] for r in al if r['muc'] in ('CH', 'SL'))
-    ds = [r for r in al if r['khung'] == khung and r['muc'] in ('CH', 'SL')] if khung else E.doc(E.DE / 'khai' / f'{lo}.tsv') if lo else [r for r in al if hoi(r)]
+    ds = [r for r in al if r['khung'] == khung and r['muc'] in ('CH', 'SL')] if khung else lo_(lo) if lo else [r for r in al if hoi(r)]
     ds.sort(key=lambda r: (r['muc'] == 'BO', not hoi(r)))
     for r in ds:
         g = html.escape(d.get(r['id'], {}).get('gop_y', '')); t = html.escape(tm.get(r['id'], r['id']))
